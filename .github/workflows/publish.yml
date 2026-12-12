@@ -1,0 +1,56 @@
+name: publish
+
+on:
+  push:
+    branches: [main, 'claude/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: startsWith(github.ref, 'refs/heads/claude/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Allow only feed files
+        run: |
+          bad=$(git diff --name-only origin/main...HEAD | grep -v -E '^([0-9]{4}-[0-9]{2}-[0-9]{2}/|index\.json$|history\.json$)' || true)
+          if [ -n "$bad" ]; then
+            echo "Not publishing: these files are outside the feed:"; echo "$bad"; exit 1
+          fi
+      - name: Merge into main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout main
+          git merge --no-edit "$GITHUB_SHA"
+          git push origin main
+          git push origin --delete "$GITHUB_REF_NAME"
+
+  deploy:
+    needs: merge
+    if: ${{ !cancelled() && (needs.merge.result == 'success' || needs.merge.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,213 @@
+{
+  "edition": {
+    "title": "The World Synthesis",
+    "tagline": "A daily reading of the world press, in its own languages",
+    "ear_left": "Lausanne edition",
+    "date_long": "Thursday 10 December 2026",
+    "coverage": "80 outlets · 30 countries · 6 languages",
+    "edition_label": "Sample edition",
+    "coverage_note": "Sample data for app development, abridged from the 10 December edition. Thin: Caribbean, Oceania."
+  },
+  "headlines": [
+    { "text": "Knesset votes today on Eisenkot's minority government, which would end the Netanyahu era.", "story": 1 },
+    { "text": "Congo's Ebola epidemic passes 12,800 confirmed cases as fighting cuts supply routes.", "story": 2 },
+    { "text": "Houthi missiles hit Riyadh again; Saudi-led raids strike Yemen's Red Sea coast.", "story": 3 },
+    { "text": "Nigeria lets states form police forces after at least 80 are killed in Plateau.", "story": 4 },
+    { "text": "AfD's Siegmund becomes Germany's first far-right state premier.", "story": 5 },
+    { "text": "Papua's worst unrest in a decade barely registers abroad.", "tag": "Under-covered" }
+  ],
+  "stories": [
+    {
+      "score": 31,
+      "kicker": "Middle East · Israel",
+      "status": "Vote today",
+      "title": "Knesset votes today on Eisenkot government that would end Netanyahu era",
+      "dek": "A minority coalition relying on outside support from Arab parties would be a first in Israeli politics.",
+      "facts": [
+        "Israel's parliament holds a confidence vote today on a minority government led by **Gadi Eisenkot**, which would replace Benjamin Netanyahu after his bloc lost its majority.",
+        "The coalition depends on outside support from Ra'am and the Joint List, which would abstain or vote in favour without joining the cabinet. Ultra-Orthodox parties have said they will vote against."
+      ],
+      "views": [
+        { "who": "Israeli centrist press (Times of Israel):", "view": "argues Netanyahu lacks the votes to block the government once it is sworn in." },
+        { "who": "Israeli right-wing press (Israel Hayom):", "view": "calls reliance on Arab parties a red line and predicts a short-lived cabinet." },
+        { "who": "Arab press (The National):", "view": "focuses on what a change of government could mean for Gaza and the West Bank." },
+        { "who": "European press (Le Monde):", "view": "describes the vote as the end of an era but stresses how fragile the coalition is." }
+      ],
+      "place": { "lon": 35.2, "lat": 31.78, "label": "Jerusalem", "span": 9, "highlight": ["Israel"], "secondary": ["Palestine"] },
+      "seats": {
+        "title": "Knesset, 120 seats (sample)",
+        "total": 120,
+        "majority": 61,
+        "parties": [
+          { "name": "Eisenkot coalition", "seats": 56 },
+          { "name": "Outside support", "seats": 9, "color": "#C49A5A" },
+          { "name": "Netanyahu bloc", "seats": 55, "color": "#8A9BB0" }
+        ],
+        "source": "Sample figures for layout testing"
+      },
+      "timeline": [
+        { "date": "Oct 2026", "text": "Election leaves Netanyahu's bloc short of a majority" },
+        { "date": "Nov 2026", "text": "Coalition talks between centre and left parties" },
+        { "date": "8 Dec", "text": "Eisenkot presents his cabinet" },
+        { "date": "10 Dec", "text": "Knesset confidence vote" }
+      ]
+    },
+    {
+      "score": 29,
+      "kicker": "Central Africa · Health",
+      "status": "Developing",
+      "title": "Congo's Ebola epidemic passes 12,800 cases as fighting cuts supplies",
+      "dek": "North Kivu has overtaken Ituri as the main source of new cases.",
+      "facts": [
+        "The Ebola outbreak in eastern **Democratic Republic of Congo** has passed 12,800 confirmed cases, according to health authorities, with fighting cutting the roads used to bring in vaccines and supplies.",
+        "Analysts say North Kivu has overtaken Ituri as the main source of new cases, even as 18 health zones have gone 42 days without one."
+      ],
+      "views": [
+        { "who": "Congolese press (Actualite.cd):", "view": "blames armed groups for blocking health workers and calls for safe corridors." },
+        { "who": "Ugandan press (Daily Monitor):", "view": "stresses border screening and the risk of cross-border spread." },
+        { "who": "Health workers quoted by Radio Okapi:", "view": "describe staff shortages and unpaid wages in treatment centres." }
+      ],
+      "place": { "lon": 29.2, "lat": 0.5, "label": "North Kivu", "span": 18, "highlight": ["Dem. Rep. Congo"], "secondary": ["Uganda", "Rwanda"] },
+      "stats": [
+        { "value": "12,800+", "label": "confirmed cases" },
+        { "value": "18", "label": "health zones 42 days without a case" }
+      ]
+    },
+    {
+      "score": 27,
+      "kicker": "Middle East · Yemen war",
+      "status": "Day 5",
+      "title": "Houthi missiles hit Riyadh again as Saudi-led raids strike Yemen",
+      "facts": [
+        "Houthi forces fired missiles at Riyadh for a second time this week. The Saudi-led coalition backing Yemen's recognised government announced air strikes on Red Sea ports."
+      ],
+      "views": [
+        { "who": "Saudi press (Asharq Al-Awsat):", "view": "calls the Houthis a \"terrorist militia\" and does not tie the strike to Tehran." },
+        { "who": "Iranian state media (Tasnim, state):", "view": "presents the strikes as a response to \"Saudi aggression\" in Yemen." },
+        { "who": "Qatari broadcaster (Al Jazeera):", "view": "focuses on civilian damage in Hodeidah." }
+      ],
+      "place": { "lon": 46.68, "lat": 24.71, "label": "Riyadh", "span": 30, "highlight": ["Saudi Arabia"], "secondary": ["Yemen"], "extra": [{ "lon": 42.95, "lat": 14.8, "label": "Hodeidah" }] }
+    },
+    {
+      "score": 25,
+      "kicker": "West Africa · Nigeria",
+      "status": "New",
+      "title": "Nigeria lets states form police after 80 killed in Plateau",
+      "facts": [
+        "Nigeria's president signed a law allowing states to create their own police forces, days after at least 80 people were killed in attacks in Plateau state."
+      ],
+      "views": [
+        { "who": "Nigerian press (Premium Times):", "view": "welcomes the law but warns governors could use state police against opponents." },
+        { "who": "Nigerian press (Punch):", "view": "says the federal police are badly overstretched and calls the reform overdue." },
+        { "who": "Residents quoted by BBC Hausa:", "view": "say attackers struck villages that had asked for protection." }
+      ],
+      "place": { "lon": 8.9, "lat": 9.2, "label": "Plateau", "span": 14, "highlight": ["Nigeria"] }
+    },
+    {
+      "score": 22,
+      "kicker": "Europe · Germany",
+      "status": "New",
+      "title": "AfD's Siegmund becomes Germany's first far-right state premier",
+      "facts": [
+        "Ulrich Siegmund of the AfD was elected premier of Saxony-Anhalt, the first time the party has led a German state government."
+      ],
+      "views": [
+        { "who": "German press (Süddeutsche Zeitung):", "view": "calls it a turning point for the post-war consensus." },
+        { "who": "Estonian press (ERR):", "view": "asks what it means for Germany's support for Ukraine." }
+      ],
+      "place": { "lon": 11.63, "lat": 52.13, "label": "Magdeburg", "span": 9, "highlight": ["Germany"] },
+      "chart": {
+        "title": "Landtag vote for premier",
+        "bars": [
+          { "label": "Siegmund (AfD)", "value": 44, "highlight": true },
+          { "label": "Zieschang (CDU)", "value": 25 }
+        ],
+        "mark": 42,
+        "mark_label": "majority",
+        "source": "Sample figures for layout testing"
+      }
+    }
+  ],
+  "markets": [
+    { "name": "Brent", "value": "$90.41", "change": "-0.4%", "series": [93.73, 91.63, 90.75, 90.41], "asof": "Closes of 9 Dec" },
+    { "name": "S&P 500", "value": "7,257", "change": "+0.5%", "series": [7190, 7201, 7222, 7257] },
+    { "name": "EUR/CHF", "value": "0.932", "change": "-0.1%", "series": [0.935, 0.934, 0.933, 0.932] },
+    { "name": "Gold", "value": "$4,180", "change": "+0.3%", "series": [4150, 4162, 4168, 4180] },
+    { "name": "SMI", "value": "12,890", "change": "0.0%", "series": [12850, 12880, 12891, 12890] },
+    { "name": "USD/COP", "value": "3,500", "change": "+0.2%", "series": [3480, 3492, 3493, 3500] }
+  ],
+  "missing": [
+    {
+      "where": "Indonesia · Papua",
+      "title": "Papua's worst unrest in a decade",
+      "text": "Riots spread across several towns in Papua after a shooting. Local press reports dozens dead and thousands displaced.",
+      "why": "One of the deadliest episodes in Papua in years.",
+      "evidence": "Led Kompas and Tempo; only short wire items abroad.",
+      "place": { "lon": 138.5, "lat": -4.0, "label": "Papua", "span": 30, "highlight": ["Indonesia"] }
+    },
+    {
+      "where": "India · Kerala",
+      "title": "Two Nipah virus deaths in Kerala",
+      "text": "Kerala confirmed two deaths from Nipah virus and placed contacts under observation.",
+      "why": "Nipah has no approved vaccine and a high fatality rate.",
+      "evidence": "Led The Hindu's health pages; absent from most Western front pages.",
+      "place": { "lon": 76.27, "lat": 10.85, "label": "Kerala", "span": 14, "highlight": ["India"] }
+    }
+  ],
+  "roundup": [
+    { "where": "Mexico", "text": "President Sheinbaum said she would seek to avoid new US tariffs at her next meeting with Donald Trump.", "countries": ["Mexico"] },
+    { "where": "Venezuela", "text": "Rights group Foro Penal updated its count of political prisoners.", "countries": ["Venezuela"] },
+    { "where": "Serbia", "text": "Parliament speaker called a presidential election for 27 December.", "countries": ["Serbia"] },
+    { "where": "Ukraine", "text": "Russia struck Zaporizhzhia and the Kyiv region overnight as US mediators sought a prisoner swap by Christmas.", "countries": ["Ukraine", "Russia"] },
+    { "where": "Armenia", "text": "Pashinyan defended the TRIPP transit route deal in parliament.", "countries": ["Armenia", "Azerbaijan"] },
+    { "where": "Ethiopia", "text": "Researchers reported 2.6-million-year-old butchery marks at an Afar site.", "countries": ["Ethiopia"] },
+    { "where": "Lebanon", "text": "Hezbollah supporters protested in Beirut's southern suburbs.", "countries": ["Lebanon"] },
+    { "where": "India", "text": "The Lok Sabha passed delimitation and women's reservation bills.", "countries": ["India"] },
+    { "where": "South Korea", "text": "Chief judges opposed the ruling party's push to impeach the Chief Justice.", "countries": ["South Korea"] },
+    { "where": "New Zealand", "text": "The Reserve Bank raised its cash rate to 3%.", "countries": ["New Zealand"] }
+  ],
+  "swiss": [
+    { "where": "Federal Council", "text": "Marco Chiesa was elected to the Federal Council by the Federal Assembly." },
+    { "where": "SNB", "text": "The Swiss National Bank announces its rate decision at 09:30 today." }
+  ],
+  "local": [
+    { "where": "City council", "text": "Lausanne's council rejected the 2027 budget by 46 votes to 45, a first for the city." },
+    { "where": "Canton", "text": "Vaud public-sector unions held a strike day over pay and pensions." }
+  ],
+  "local_chart": {
+    "title": "Lausanne budget vote",
+    "bars": [{ "label": "Against", "value": 46, "highlight": true }, { "label": "For", "value": 45 }],
+    "source": "Source: 24 heures"
+  },
+  "colombia": [
+    { "where": "Security", "text": "President De la Espriella said an explosive drone that killed a woman in Pasto was aimed at his helicopter." },
+    { "where": "Economy", "text": "Annual inflation stood at 6.62% in November, according to DANE." }
+  ],
+  "opinion": [
+    { "field": "Germany · AfD", "where": "European press", "title": "Europe's papers weigh the AfD's first state government", "text": "German papers split between calls to engage AfD voters and warnings against normalising the party; Baltic and Polish commentators focus on security policy." },
+    { "field": "Colombia · Security", "where": "El Espectador (Colombia)", "title": "Strategy over noise against armed groups", "text": "The paper's editorial urges the government to answer drone attacks with intelligence work rather than rhetoric." }
+  ],
+  "business": [
+    { "field": "Central banks", "where": "United States", "title": "Fed raises rates to 4.00–4.25%", "text": "The Federal Reserve raised its policy range by a quarter point, citing persistent inflation.", "stats": [{ "value": "4.00–4.25%", "label": "Fed funds target" }] },
+    { "field": "Central banks", "where": "New Zealand", "title": "RBNZ hikes to 3%", "text": "The Reserve Bank of New Zealand raised its cash rate by 25 basis points, as 25 of 27 economists polled had expected." }
+  ],
+  "science": [
+    { "field": "Archaeology", "where": "Ethiopia · Afar", "title": "Stone tools found around a 2.6-million-year-old elephant carcass", "text": "Researchers describe more than 500 flaked tools and a rib with cut marks at the Ali Toyta 2 site. Peer-reviewed paper.", "why": "Among the oldest evidence of hominins butchering large animals." },
+    { "field": "Space", "where": "Europe · Japan", "title": "BepiColombo prepares to split at Mercury", "text": "The ESA–JAXA mission's two orbiters are preparing to separate after arriving at Mercury in November. Agency press release." }
+  ],
+  "week": [
+    { "date": "Thu 10 Dec", "where": "Switzerland", "text": "SNB rate decision, 09:30" },
+    { "date": "Thu 10 Dec", "where": "Israel", "text": "Knesset confidence vote" },
+    { "date": "Sun 27 Dec", "where": "Serbia", "text": "Presidential election" }
+  ],
+  "sources": [
+    { "region": "Europe", "items": [{ "name": "Le Monde" }, { "name": "Süddeutsche Zeitung" }] },
+    { "region": "Switzerland", "items": [{ "name": "Le Temps" }, { "name": "NZZ" }] },
+    { "region": "Lausanne & Vaud", "items": [{ "name": "24 heures" }] },
+    { "region": "Middle East & N. Africa", "items": [{ "name": "Times of Israel" }, { "name": "Asharq Al-Awsat" }, { "name": "Tasnim (state)" }] },
+    { "region": "Sub-Saharan Africa", "items": [{ "name": "Premium Times" }, { "name": "Actualite.cd" }] },
+    { "region": "Colombia", "items": [{ "name": "El Espectador" }] },
+    { "region": "Oceania & Pacific", "items": [] }
+  ],
+  "gaps": "This is sample data bundled with the app for development. Real editions come from the daily feed."
+}
