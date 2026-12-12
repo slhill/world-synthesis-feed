@@ -30,7 +30,13 @@ This policy covers the World Synthesis app and its website
   articles and share buttons (Bluesky, X, WhatsApp) open those services, which
   have their own policies.
 - **Data on your device.** The app stores downloaded editions so you can read
-  them offline. It keeps the newest 21 editions and deletes older ones.
-  Deleting the app removes them all, along with its random ID.
+  them offline. It keeps the newest 21 editions and deletes older ones. Your
+  settings (the regions you follow, home pages, and the reminder time) are
+  also kept only on the device. Deleting the app removes them all, along with
+  its random ID.
+- **Morning reminder.** If you switch it on, the app schedules a daily
+  notification on your device. It uses no push service: no device token or
+  notification data is sent to us or to anyone else. You can turn it off in
+  the app or in your phone's settings.
 
 Questions: contact the publisher at the address given on the app's store page.
