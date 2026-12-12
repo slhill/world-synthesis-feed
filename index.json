@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-12T00:00:00Z",
+  "updated": "2026-12-12T16:21:03Z",
   "editions": [
     {
-      "date": "sample",
-      "date_long": "Thursday 10 December 2026",
-      "headlines": ["Sample edition: replaced by the first real edition"],
-      "json": "sample/briefing.json"
+      "date": "2026-12-12",
+      "date_long": "Saturday 12 December 2026",
+      "headlines": [
+        "Moscow and Kyiv back holiday truces; Kyiv says drones killed 25 on buses.",
+        "Eisenkot's minority government ends the Netanyahu era in Israel.",
+        "Kabila-led rebels push toward Uvira; Congo's Ebola cases pass 13,000."
+      ],
+      "json": "2026-12-12/briefing.json",
+      "pdf": "2026-12-12/World Synthesis 2026-12-12.pdf"
     }
   ]
 }

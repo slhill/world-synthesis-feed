@@ -1,0 +1,2209 @@
+{
+ "edition": {
+  "title": "The World Synthesis",
+  "tagline": "A daily reading of the world press, in its own languages",
+  "ear_left": "Lausanne edition",
+  "date_long": "Saturday 12 December 2026",
+  "coverage": "91 outlets · 40 countries · 7 languages",
+  "edition_label": "Weekend edition",
+  "coverage_note": "Coverage today: 13 of 15 regions, 18 of 22 sub-regions. Thin: Oceania & Pacific, Nordic & Baltic, Central Europe, Caucasus & Central Asia."
+ },
+ "headlines": [
+  {
+   "text": "Moscow and Kyiv back holiday truces; Kyiv says drones killed 25 on buses.",
+   "story": 1
+  },
+  {
+   "text": "Eisenkot's minority government ends the Netanyahu era in Israel.",
+   "story": 2
+  },
+  {
+   "text": "Kabila-led rebels push toward Uvira; Congo's Ebola cases pass 13,000.",
+   "story": 3
+  },
+  {
+   "text": "Blasts at a Serbian explosives plant injure about 700.",
+   "story": 4
+  },
+  {
+   "text": "Oil falls 6% on Iran hopes as Iranians face blackouts.",
+   "story": 5
+  },
+  {
+   "text": "Somalia: 480 soldiers missing after a federal–state clash.",
+   "tag": "Under-covered"
+  }
+ ],
+ "stories": [
+  {
+   "score": 34,
+   "kicker": "Europe · Russia–Ukraine war",
+   "status": "Truce from 31 Dec",
+   "title": "Moscow and Kyiv back holiday truces; Kyiv says Russian drones killed 25 on buses",
+   "dek": "Two short ceasefires and the war's largest prisoner exchange are the first agreed pauses since the spring, after repeated broken truces.",
+   "facts": [
+    "After separate calls with Donald Trump on Thursday, Vladimir Putin and Volodymyr Zelensky backed ceasefires from 31 December to 2 January and from 6 to 8 January, around New Year and Orthodox Christmas; a pause over 24–26 December is still under discussion. Kremlin adviser Yuri Ushakov said Putin proposed the truces; Zelensky said Kyiv hoped not to return to war afterwards.",
+    "Both sides also backed a swap of 1,702 prisoners each, agreed in Abu Dhabi and tentatively set for 15–16 December, the war's largest. The news came on a bloody day: Ukrainian officials said Russian drone attacks on two buses in Zaporizhzhia killed at least 25, and a car bomb in Kyiv killed four, reportedly including Brig. Gen. Serhii Sirchenko. Putin repeated that Russia means to take all of Zaporizhzhia region and the rest of Donetsk."
+   ],
+   "views": [
+    {
+     "who": "Ukrainian press (Kyiv Independent):",
+     "view": "sceptical; leads on the bus strikes and recalls 10,721 alleged Russian breaches of April's Easter truce.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/",
+       "title": "Putin agrees to 'Holiday Ceasefire' over New Year, Orthodox Christmas, Trump says"
+      }
+     ]
+    },
+    {
+     "who": "The Kremlin (Ushakov, via Al Jazeera/AP):",
+     "view": "casts Putin as the truces' author; silent on the bus strikes.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+       "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?"
+      }
+     ]
+    },
+    {
+     "who": "Al Jazeera (Qatar), analysis:",
+     "view": "significant, but past pauses “never lasted any great length of time”.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+      }
+     ]
+    },
+    {
+     "who": "Indian press (National Herald):",
+     "view": "stresses that no final deal is confirmed on either side.",
+     "links": [
+      {
+       "outlet": "National Herald",
+       "url": "https://www.nationalheraldindia.com/international/russia-ukraine-signal-support-for-trump-backed-christmas-new-year-ceasefires",
+       "title": "Russia, Ukraine signal support for Trump-backed Christmas, New Year ceasefires"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+     "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+    },
+    {
+     "outlet": "National Herald",
+     "url": "https://www.nationalheraldindia.com/international/russia-ukraine-signal-support-for-trump-backed-christmas-new-year-ceasefires"
+    }
+   ],
+   "place": {
+    "lon": 35.14,
+    "lat": 47.84,
+    "label": "Zaporizhzhia",
+    "span": 14,
+    "highlight": [
+     "Ukraine"
+    ],
+    "secondary": [
+     "Russia"
+    ],
+    "extra": [
+     {
+      "lon": 30.52,
+      "lat": 50.45,
+      "label": "Kyiv"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "25",
+     "label": "killed in drone strikes on two buses, Ukrainian officials say"
+    },
+    {
+     "value": "3,404",
+     "label": "prisoners in the planned swap, 1,702 from each side"
+    },
+    {
+     "value": "2 + 1",
+     "label": "truces agreed; a third, 24–26 Dec, under discussion"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Apr 2026",
+     "text": "Easter truce; both sides allege breaches"
+    },
+    {
+     "date": "May 2026",
+     "text": "Victory Day truce; rival dates, mutual accusations"
+    },
+    {
+     "date": "Nov 2026",
+     "text": "Abu Dhabi talks agree prisoner swap"
+    },
+    {
+     "date": "11 Dec",
+     "text": "Trump calls Putin and Zelensky"
+    },
+    {
+     "date": "31 Dec–2 Jan",
+     "text": "First holiday truce"
+    },
+    {
+     "date": "6–8 Jan",
+     "text": "Second truce, Orthodox Christmas"
+    }
+   ]
+  },
+  {
+   "score": 32,
+   "kicker": "Middle East · Israel",
+   "status": "New government",
+   "title": "Eisenkot's minority government takes office, ending Netanyahu's four years in power",
+   "dek": "Israel's first government to rely on outside support from an Arab party takes over amid the Iran war and a fragile Gaza ceasefire.",
+   "facts": [
+    "Gadi Eisenkot, a former army chief, was sworn in on Thursday as Israel's 15th prime minister after the Knesset approved his government 58–50. His Yashar party (21 seats) governs with the Democrats, Yisrael Beytenu, United Torah Judaism, Yesh Atid and six defectors from Naftali Bennett's camp, with outside support from Mansour Abbas's Ra'am. Liberman takes defence and Lapid foreign affairs.",
+    "Eisenkot promised a state inquiry into 7 October, a military-service law and a crackdown on settler violence. Netanyahu called it a “dangerous left-wing government” reliant on parties that “support terrorism”. Al Jazeera reported at least 14 killed by Israeli strikes in Gaza since Friday."
+   ],
+   "views": [
+    {
+     "who": "Israeli press (Times of Israel, Ynet):",
+     "view": "dwell on the coalition's fragility and on Iran; ToI relays a report that Eisenkot resisted Netanyahu's call for an immediate strike.",
+     "links": [
+      {
+       "outlet": "Times of Israel",
+       "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+      },
+      {
+       "outlet": "Ynetnews",
+       "url": "https://ynetnews.com/article/sy9fswug7e"
+      }
+     ]
+    },
+    {
+     "who": "Turkish press (TRT World, state; Hürriyet):",
+     "view": "TRT recalls the ICC warrant for Netanyahu; Ankara urges the new government to halt raids into Syria.",
+     "links": [
+      {
+       "outlet": "TRT World (state)",
+       "url": "https://www.trtworld.com/article/1f9828341789"
+      },
+      {
+       "outlet": "Hürriyet Daily News",
+       "url": "https://www.hurriyetdailynews.com/turkiye-urges-israels-new-government-to-halt-raids-in-syria-230472"
+      }
+     ]
+    },
+    {
+     "who": "Palestinians (AP, in Hürriyet):",
+     "view": "wary; Gaza residents hope for rebuilding, West Bank residents for an end to settler attacks.",
+     "links": [
+      {
+       "outlet": "Hürriyet Daily News",
+       "url": "https://www.hurriyetdailynews.com/palestinians-wary-as-us-europe-welcome-israels-new-premier-230465"
+      }
+     ]
+    },
+    {
+     "who": "Iran (Mohsen Rezaei, via ToI):",
+     "view": "calls the ouster a defeat for Netanyahu's “expansionist” plans.",
+     "links": [
+      {
+       "outlet": "Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Ynetnews",
+     "url": "https://ynetnews.com/article/sy9fswug7e",
+     "title": "Gadi Eisenkot becomes Israel's 15th prime minister in 58-50 Knesset vote"
+    },
+    {
+     "outlet": "AP (Anchorage Daily News)",
+     "url": "https://www.adn.com/nation-world/2026/12/10/eisenkot-topples-netanyahu-to-become-israels-new-prime-minister/"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+    }
+   ],
+   "place": {
+    "lon": 35.21,
+    "lat": 31.77,
+    "label": "Jerusalem",
+    "span": 8,
+    "highlight": [
+     "Israel"
+    ],
+    "secondary": [
+     "Palestine",
+     "Lebanon",
+     "Syria",
+     "Jordan"
+    ]
+   },
+   "seats": {
+    "title": "Knesset, 120 seats: Eisenkot's camp",
+    "total": 120,
+    "majority": 61,
+    "parties": [
+     {
+      "name": "Yashar",
+      "seats": 21
+     },
+     {
+      "name": "Democrats",
+      "seats": 8
+     },
+     {
+      "name": "Yisrael Beytenu",
+      "seats": 7
+     },
+     {
+      "name": "UTJ",
+      "seats": 7
+     },
+     {
+      "name": "Bennett defectors",
+      "seats": 6
+     },
+     {
+      "name": "Yesh Atid",
+      "seats": 5
+     },
+     {
+      "name": "Ra'am (outside)",
+      "seats": 8,
+      "color": "#b9a77a"
+     },
+     {
+      "name": "Others",
+      "seats": 58,
+      "color": "#c9ced6"
+     }
+    ],
+    "source": "Source: AP, Times of Israel; seat counts as reported 10 Dec"
+   }
+  },
+  {
+   "score": 29,
+   "kicker": "Africa · DR Congo",
+   "status": "Developing",
+   "title": "Kabila-led rebels near Uvira as Congo's Ebola cases pass 13,000",
+   "facts": [
+    "Fighters of the Front for the Refoundation of the Nation (FRN), led by former president Joseph Kabila and built on the AFC/M23 rebellion, are advancing on Uvira on Lake Tanganyika; Rwanda's Taarifa says they took Sange on Saturday, unconfirmed by Kinshasa. UN News counts 156,000 displaced in Uvira territory since 20 November.",
+    "WHO chief Tedros told the Security Council that insecurity is now the main obstacle to ending the Ebola epidemic and asked for a six-month truce. Confirmed cases have reached 13,037, with 6,495 deaths, 94% of them in Ituri and North Kivu."
+   ],
+   "views": [
+    {
+     "who": "Congolese government media (Radio Moto):",
+     "view": "call the FRN a Rwandan proxy; the health ministry said on 8 Dec Ebola was “improving”.",
+     "links": [
+      {
+       "outlet": "Radio Moto",
+       "url": "https://www.radiomoto.net/2026/12/09/rdc-la-situation-epidemiologique-debola-en-amelioration-selon-le-ministere-de-la-sante/",
+       "lang": "French"
+      }
+     ]
+    },
+    {
+     "who": "Rwandan press (Taarifa, pro-Kigali):",
+     "view": "presents Uvira as about to fall and blames the Congolese army.",
+     "links": [
+      {
+       "outlet": "Taarifa",
+       "url": "https://taarifa.rw/2026/12/12/frn-rebels-capture-sange-last-line-of-defence-for-uvira/"
+      }
+     ]
+    },
+    {
+     "who": "UN News; HRW (via allAfrica):",
+     "view": "tie the epidemic's spread to the fighting and warn of drone strikes on civilians.",
+     "links": [
+      {
+       "outlet": "UN News",
+       "url": "https://news.un.org/fr/story/2026/12/1159996",
+       "lang": "French"
+      },
+      {
+       "outlet": "allAfrica",
+       "url": "https://allafrica.com/stories/202612110204.html"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org/fr/story/2026/12/1159996",
+     "lang": "French",
+     "title": "DRC: Ebola passes 13,000 cases as violence hampers the response"
+    },
+    {
+     "outlet": "Breakthrough News",
+     "url": "https://breakthroughnews.org/2026/12/10/conflict-in-drc-deepens-as-frn-fighters-advance-towards-uvira/"
+    },
+    {
+     "outlet": "Taarifa",
+     "url": "https://taarifa.rw/2026/12/12/frn-rebels-capture-sange-last-line-of-defence-for-uvira/"
+    }
+   ],
+   "place": {
+    "lon": 29.14,
+    "lat": -3.4,
+    "label": "Uvira",
+    "span": 12,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Burundi",
+     "Rwanda",
+     "Uganda"
+    ],
+    "extra": [
+     {
+      "lon": 30.25,
+      "lat": 1.56,
+      "label": "Ituri"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "13,037",
+     "label": "confirmed Ebola cases; 6,495 deaths"
+    },
+    {
+     "value": "156,000",
+     "label": "displaced in Uvira territory since 20 Nov"
+    },
+    {
+     "value": "119",
+     "label": "attacks on health workers and sites since May"
+    }
+   ]
+  },
+  {
+   "score": 29,
+   "kicker": "Europe · Serbia",
+   "status": "New",
+   "title": "Explosions at Serbian munitions plant injure about 700 near Belgrade",
+   "facts": [
+    "More than ten detonations tore through the Prva Iskra–Namenska explosives plant in Barič, 20 km southwest of Belgrade, from about 3:40 a.m. on Saturday. Officials said about 700 people were hurt, including 60 children examined at the Tiršova clinic; at least one firefighter was killed, and Prime Minister Đuro Macut said the full toll was not yet known.",
+    "The director said the first blast hit a building used to dry explosives. Barič was evacuated for fear a second block could explode, and the organised-crime prosecutor is investigating."
+   ],
+   "views": [
+    {
+     "who": "Pro-government media (B92):",
+     "view": "emotive coverage of the rescue and an emergency cabinet session; campaign events suspended.",
+     "links": [
+      {
+       "outlet": "B92",
+       "url": "https://www.b92.net/info/hronika/292864/eksplozija-u-fabrici-prva-iskra-u-baricu/vest",
+       "lang": "Serbian"
+      }
+     ]
+    },
+    {
+     "who": "Independent weekly Vreme:",
+     "view": "flags conflicting casualty figures, power cuts and unsafe water.",
+     "links": [
+      {
+       "outlet": "Vreme",
+       "url": "https://vreme.com/drustvo/eksplozija-baric-prva-iskra-namenska-evakuacija-naselja/",
+       "lang": "Serbian"
+      }
+     ]
+    },
+    {
+     "who": "RFE/RL Serbian (US-funded); Euronews:",
+     "view": "RFE/RL recalls a long run of defence-industry accidents and stalled trials.",
+     "links": [
+      {
+       "outlet": "Radio Slobodna Evropa",
+       "url": "https://www.slobodnaevropa.org/a/srbija-fabrika-namenska-baric-eksplozije/33918382.html",
+       "lang": "Serbian"
+      },
+      {
+       "outlet": "Euronews",
+       "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-midday"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Vreme",
+     "url": "https://vreme.com/drustvo/eksplozija-baric-prva-iskra-namenska-evakuacija-naselja/",
+     "lang": "Serbian",
+     "title": "Devastating explosion in Barič: what is known so far"
+    },
+    {
+     "outlet": "B92",
+     "url": "https://www.b92.net/info/hronika/292864/eksplozija-u-fabrici-prva-iskra-u-baricu/vest",
+     "lang": "Serbian"
+    },
+    {
+     "outlet": "Radio Slobodna Evropa",
+     "url": "https://www.slobodnaevropa.org/a/srbija-fabrika-namenska-baric-eksplozije/33918382.html",
+     "lang": "Serbian"
+    }
+   ],
+   "place": {
+    "lon": 20.25,
+    "lat": 44.65,
+    "label": "Barič",
+    "span": 6,
+    "highlight": [
+     "Serbia"
+    ],
+    "secondary": [
+     "Bosnia and Herz.",
+     "Croatia",
+     "Hungary",
+     "Romania"
+    ],
+    "extra": [
+     {
+      "lon": 20.46,
+      "lat": 44.82,
+      "label": "Belgrade"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "~700",
+     "label": "injured, officials say"
+    },
+    {
+     "value": "340",
+     "label": "left homeless, housed in schools"
+    }
+   ]
+  },
+  {
+   "score": 29,
+   "kicker": "Middle East · Iran war",
+   "status": "Month 10",
+   "title": "Oil falls 6% on Iran hopes as Tehran rations power",
+   "facts": [
+    "Brent crude fell 6% on Friday to $84.77, its lowest since August, as traders bet that Israel's new government and a House vote against the war would ease the US–Iran conflict, now in its tenth month. The non-binding resolution passed 213–208 on Thursday, with four Republicans joining Democrats.",
+    "Inside Iran, war and blockade have brought two-hour blackouts and two weekly shutdown days; President Pezeshkian said Iranians had “every right” to hold him accountable. Gulf News says Hormuz traffic is about 80% below pre-war levels."
+   ],
+   "views": [
+    {
+     "who": "Iranian officials (via Al Jazeera):",
+     "view": "Pezeshkian owns the blackouts but blames US “cruelty”.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts"
+      }
+     ]
+    },
+    {
+     "who": "UAE press (Gulf News):",
+     "view": "leads on shipping and Houthi fire at Riyadh, little on Iranian civilians.",
+     "links": [
+      {
+       "outlet": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
+      }
+     ]
+    },
+    {
+     "who": "US press (CBS News):",
+     "view": "the House's fourth rebuke; the Senate rejected the last in November.",
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://cbsnews.com/news/house-war-powers-iran-resolution-vote"
+      }
+     ]
+    },
+    {
+     "who": "EnergyNow (Canada):",
+     "view": "also credits rising US stocks and weaker Chinese imports.",
+     "links": [
+      {
+       "outlet": "EnergyNow",
+       "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "EnergyNow",
+     "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts"
+    },
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
+    }
+   ],
+   "place": {
+    "lon": 54.0,
+    "lat": 29.5,
+    "label": "Iran",
+    "span": 22,
+    "highlight": [
+     "Iran"
+    ],
+    "secondary": [
+     "Oman",
+     "United Arab Emirates",
+     "Saudi Arabia",
+     "Iraq"
+    ],
+    "extra": [
+     {
+      "lon": 56.3,
+      "lat": 26.6,
+      "label": "Hormuz"
+     },
+     {
+      "lon": 51.39,
+      "lat": 35.69,
+      "label": "Tehran"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "$84.77",
+     "label": "Brent, −6% on Friday"
+    },
+    {
+     "value": "213–208",
+     "label": "House vote to end the war"
+    }
+   ]
+  },
+  {
+   "score": 28,
+   "kicker": "Africa · Nigeria",
+   "status": "Developing",
+   "title": "Plateau community leaders say 98 killed in Nigeria village attacks",
+   "facts": [
+    "A community group in Plateau State says 98 people were killed and more than 2,000 homes destroyed in attacks on villages in Barkin Ladi; the government has not confirmed the count. President Tinubu sent his security adviser to Jos and the army deployed 1,000 extra troops. In Kogi State, police say 25 pupils were abducted from a school in Ogga on Tuesday; three have been rescued."
+   ],
+   "views": [
+    {
+     "who": "Nigerian press (Premium Times):",
+     "view": "frames the killings as a land and resource conflict with ethnic and religious overtones.",
+     "links": [
+      {
+       "outlet": "Premium Times",
+       "url": "https://www.premiumtimesng.com/news/top-news/931498-plateau-killings-tinubu-sends-security-adviser-to-affected-communities.html"
+      }
+     ]
+    },
+    {
+     "who": "US State Department:",
+     "view": "speaks of ending “attacks on Christians”, a framing Abuja avoids.",
+     "links": [
+      {
+       "outlet": "Premium Times",
+       "url": "https://www.premiumtimesng.com/news/top-news/931799-tinubu-commends-us-renewed-commitment-to-support-nigerias-fight-against-terrorism.html"
+      }
+     ]
+    },
+    {
+     "who": "Peoples Gazette:",
+     "view": "leads on the Kogi abduction and police revisions.",
+     "links": [
+      {
+       "outlet": "Peoples Gazette",
+       "url": "https://gazettengr.com/three-of-25-abducted-kogi-students-rescued-police/"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Premium Times",
+     "url": "https://www.premiumtimesng.com/news/top-news/931498-plateau-killings-tinubu-sends-security-adviser-to-affected-communities.html"
+    },
+    {
+     "outlet": "Peoples Gazette",
+     "url": "https://gazettengr.com/three-of-25-abducted-kogi-students-rescued-police/"
+    }
+   ],
+   "place": {
+    "lon": 8.89,
+    "lat": 9.9,
+    "label": "Jos",
+    "span": 11,
+    "highlight": [
+     "Nigeria"
+    ],
+    "secondary": [
+     "Niger",
+     "Cameroon",
+     "Benin"
+    ],
+    "extra": [
+     {
+      "lon": 5.7,
+      "lat": 8.25,
+      "label": "Kogi"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "98",
+     "label": "dead, community count (unconfirmed)"
+    },
+    {
+     "value": "25",
+     "label": "pupils abducted in Kogi"
+    }
+   ]
+  },
+  {
+   "score": 21,
+   "kicker": "Americas · Diplomacy",
+   "status": "Opens Sunday",
+   "title": "Xi to attend Trump's G20 in Miami as tariff rift looms",
+   "facts": [
+    "Xi Jinping will attend the G20 summit Donald Trump hosts in Miami, going “at the invitation” of the US president, Beijing said; leaders meet on 14–15 December. Hong Kong's SCMP reports Brazil may reject wording that legitimises US tariffs, alongside China and Canada."
+   ],
+   "views": [
+    {
+     "who": "Xinhua (state):",
+     "view": "terse; stresses the invitation and hopes for a “fruitful” summit.",
+     "links": [
+      {
+       "outlet": "Xinhua (state)",
+       "url": "https://english.news.cn/20261211/5996269362cb4afab7e6fd6cdb01920f/c.html"
+      }
+     ]
+    },
+    {
+     "who": "SCMP (Hong Kong):",
+     "view": "highlights the trade split with Washington.",
+     "links": [
+      {
+       "outlet": "SCMP",
+       "url": "https://scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs"
+      }
+     ]
+    },
+    {
+     "who": "allAfrica:",
+     "view": "urges the AU to defend debt relief and climate finance.",
+     "links": [
+      {
+       "outlet": "allAfrica",
+       "url": "https://allafrica.com/stories/202612110204.html"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Xinhua (state)",
+     "url": "https://english.news.cn/20261211/5996269362cb4afab7e6fd6cdb01920f/c.html",
+     "title": "Xi to attend G20 summit in U.S."
+    },
+    {
+     "outlet": "SCMP",
+     "url": "https://scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs"
+    }
+   ],
+   "place": {
+    "lon": -80.19,
+    "lat": 25.76,
+    "label": "Miami",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": [
+     "Mexico",
+     "Cuba"
+    ]
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "Brent",
+   "value": "$84.77",
+   "change": "−6.0%",
+   "series": [
+    91.63,
+    89.7,
+    90.18,
+    84.77
+   ],
+   "asof": "Closes of Fri 11 Dec"
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,066",
+   "change": "+0.3%",
+   "series": [
+    7046.57,
+    7066.17
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "48,994",
+   "change": "−0.3%"
+  },
+  {
+   "name": "Nikkei 225",
+   "value": "57,565",
+   "change": "−3.8%"
+  },
+  {
+   "name": "SMI",
+   "value": "14,869",
+   "change": "−0.3%",
+   "series": [
+    15144.25,
+    15129.49,
+    15129.19,
+    14918.22,
+    14868.78
+   ]
+  },
+  {
+   "name": "USD/COP",
+   "value": "3,507",
+   "change": "−0.7%",
+   "series": [
+    3490.52,
+    3490.52,
+    3486.37,
+    3530.93,
+    3507.07
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "where": "Somalia · Baidoa",
+   "title": "Federal–state clash over Baidoa leaves 480 soldiers missing",
+   "text": "South West State's president says Turkish aircraft struck Baidoa on the federal president's orders; Ankara denies it and Mogadishu blames an al-Shabaab drone. A preliminary defence-ministry tally lists 480 soldiers missing after state forces overran the Gorgor base on 8 December.",
+   "why": "An armed split between Mogadishu and a member state weakens the fight against al-Shabaab and draws in Turkey and the UAE.",
+   "evidence": "Led Garowe Online and other Somali outlets; no Reuters, AP, BBC or Al Jazeera English coverage found in today's reading.",
+   "links": [
+    {
+     "outlet": "Garowe Online",
+     "url": "https://garoweonline.com/en/news/somalia/south-west-state/baidoa-in-numbers-one-attack-five-stories-and-480-soldiers-missing",
+     "title": "Baidoa in numbers: one attack, five stories and 480 soldiers missing"
+    }
+   ],
+   "place": {
+    "lon": 43.65,
+    "lat": 3.11,
+    "label": "Baidoa",
+    "span": 14,
+    "highlight": [
+     "Somalia"
+    ],
+    "secondary": [
+     "Ethiopia",
+     "Kenya"
+    ]
+   }
+  },
+  {
+   "where": "Pakistan · Khyber Pakhtunkhwa",
+   "title": "Police tell court they cannot find KP's elected chief minister",
+   "text": "Sohail Afridi of Imran Khan's PTI, chief minister of Khyber Pakhtunkhwa, has not been seen since governor's rule was imposed on 11 October. On Friday a Peshawar police officer told a court he “could not be traced”; officials say he is in “protective custody”, his brother says he was abducted.",
+   "why": "An elected provincial leader's disappearance under emergency rule tests Pakistan's courts and federal system.",
+   "evidence": "Led Dawn's national pages on 12 Dec; absent from the international outlets read today.",
+   "links": [
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2050677/mystery-deepens-as-kp-police-fail-to-trace-afridi"
+    },
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2050624/25-activists-held-in-dir-for-protesting-fazls-detention"
+    }
+   ],
+   "place": {
+    "lon": 71.57,
+    "lat": 34.01,
+    "label": "Peshawar",
+    "span": 10,
+    "highlight": [
+     "Pakistan"
+    ],
+    "secondary": [
+     "Afghanistan"
+    ]
+   }
+  }
+ ],
+ "business": [
+  {
+   "field": "Central banks",
+   "where": "United States · Eurozone",
+   "title": "Fed hikes again; ECB expected to follow on Thursday",
+   "text": "The Federal Reserve raised its range by a quarter point to 4.00–4.25% on 9 December, its second hike of 2026; November inflation was 3.7%. Markets price an ECB rise from 2.50% to 2.75% on 17 December.",
+   "stats": [
+    {
+     "value": "4.00–4.25%",
+     "label": "Fed funds target"
+    },
+    {
+     "value": "3.7%",
+     "label": "US inflation, Nov"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "outlet": "TradingNews",
+     "url": "https://www.tradingnews.com/news/eur-usd-sits-at-1-0853-into-cpi-after-fed-hike-1-0860-reclaim-targets-1-1010-usd-before-ecb"
+    }
+   ]
+  },
+  {
+   "field": "Markets · AI",
+   "where": "Global",
+   "title": "Fears over AI financing hit Wall Street and Asia",
+   "text": "The S&P 500 fell 2.9% on Thursday after data-centre developer Nscale paused a project and Nvidia warned that funding limits could slow AI build-out. New York recovered a little on Friday, but the Nikkei lost 3.8% and the KOSPI 5.4%.",
+   "chart": {
+    "title": "Losses, %",
+    "bars": [
+     {
+      "label": "KOSPI, Fri",
+      "value": 5.4,
+      "highlight": true
+     },
+     {
+      "label": "Nikkei, Fri",
+      "value": 3.76
+     },
+     {
+      "label": "S&P 500, week",
+      "value": 3.2
+     },
+     {
+      "label": "SMI, week",
+      "value": 2.0
+     }
+    ],
+    "source": "Source: AP, InvestingCube, MarketScreener"
+   },
+   "links": [
+    {
+     "outlet": "AP (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+    },
+    {
+     "outlet": "InvestingCube",
+     "url": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
+    }
+   ]
+  },
+  {
+   "field": "Swiss economy",
+   "where": "Switzerland · SNB",
+   "title": "SNB holds at zero as inflation creeps up",
+   "text": "The SNB kept its rate at 0% on Thursday, its sixth hold, but saw “first signs” of broader inflation, which reached 1.4% in November on energy costs. Most economists polled by AWP expect a first hike in June 2027. It forecasts 0.9% inflation in 2027 and growth of about 1.5%, and the franc eased to about 0.93 per euro after the decision.",
+   "stats": [
+    {
+     "value": "0%",
+     "label": "SNB policy rate"
+    },
+    {
+     "value": "1.4%",
+     "label": "Swiss inflation, Nov"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "SNB",
+     "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+    },
+    {
+     "outlet": "Le Temps",
+     "url": "https://www.letemps.ch/en/economy/finance/the-snb-goes-it-alone-by-keeping-rates-at-zero-but-steps-up-its-vigilance-on-inflation"
+    }
+   ]
+  },
+  {
+   "field": "Trade",
+   "where": "China · France",
+   "title": "Paris presses Beijing over a record surplus",
+   "text": "China's January–November surplus reached $1.16 trillion. In Beijing, French minister Jean-Noël Barrot called the EU's deficit “untenable”; Xinhua has Wang Yi promising more imports of French goods. November exports alone rose 30.2% on a year.",
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/11/barrot-presses-china-on-eu-trade-deficit-during-beijing-visit"
+    },
+    {
+     "outlet": "Xinhua (state)",
+     "url": "https://english.www.gov.cn/news/202612/11/content_WS6b1b6693c6d00ca5f9a0ed55.html"
+    }
+   ]
+  },
+  {
+   "field": "Emerging markets",
+   "where": "Ethiopia",
+   "title": "Ethiopia's bond-swap deadline passes with result pending",
+   "text": "Holders of Ethiopia's defaulted $1bn Eurobond faced a Friday deadline to accept $880m of new 2029 notes, a 12% haircut; 75% must agree. Settlement is planned for 18 December. About 45% had signed by late November, and the IMF's sixth programme review has slipped to early 2027.",
+   "links": [
+    {
+     "outlet": "Rio Times",
+     "url": "https://www.riotimesonline.com/ethiopia-bondholders-friday-deadline-bond-swap/"
+    },
+    {
+     "outlet": "Addis Standard (allAfrica)",
+     "url": "https://allafrica.com/stories/202612110300.html"
+    }
+   ]
+  }
+ ],
+ "opinion": [
+  {
+   "field": "Israel · Eisenkot",
+   "where": "Israeli, Qatari and Turkish press",
+   "title": "A new prime minister, but how new?",
+   "text": "Times of Israel columnists urge Eisenkot to seize a diplomatic initiative while his coalition holds. Al Jazeera's analysts (Qatar) say his rise is “not an ‘Obama moment’”, citing his record as army chief. Turkey's state TRT World stresses the ICC warrant for Netanyahu.",
+   "links": [
+    {
+     "outlet": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+    },
+    {
+     "outlet": "TRT World (state)",
+     "url": "https://www.trtworld.com/article/1f9828341789"
+    }
+   ]
+  },
+  {
+   "field": "Ukraine · Truces",
+   "where": "Ukrainian, Qatari and Indian press",
+   "title": "A pause, or a prelude to peace?",
+   "text": "The Kyiv Independent treats the truces with suspicion, given Russia's record. Al Jazeera's analysis calls them significant but likely short-lived. India's National Herald reads them as a possible opening for talks.",
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+    },
+    {
+     "outlet": "National Herald",
+     "url": "https://www.nationalheraldindia.com/international/russia-ukraine-signal-support-for-trump-backed-christmas-new-year-ceasefires"
+    }
+   ]
+  },
+  {
+   "field": "Argentina · Milei at three",
+   "where": "Argentine press",
+   "title": "Three years of Milei divide Buenos Aires",
+   "text": "Business daily El Cronista weighs macro gains against inflation near 31% and unemployment of 7.9%. In Perfil, Jorge Fontevecchia calls 2026 an “annus horribilis”. Página/12, on the left, warns of an “authoritarian drift”.",
+   "links": [
+    {
+     "outlet": "El Cronista",
+     "url": "https://www.cronista.com/economia-politica/tres-anos-de-milei-los-logros-macro-y-el-talon-de-aquiles-de-la-economia/",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Perfil",
+     "url": "https://www.perfil.com/modo-fontevecchia/dia-1095-annus-horribilis-de-la-luna-de-miel-a-la-resaca-aGVDa3T94HkL",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "field": "Colombia · Tax reform",
+   "where": "Colombian press",
+   "title": "“Abelardo versus Abelardo”",
+   "text": "Cambio lists the president's U-turns on his own tax bill and calls it improvisation. La Silla Vacía says the concessions leave the “fiscal rescue lame”; coalition allies say he listened to truckers and motorcyclists.",
+   "links": [
+    {
+     "outlet": "Cambio",
+     "url": "https://cambiocolombia.com/poder/articulo/2026/12/abelardo-vs-abelardo-los-reversazos-del-presidente-en-la-reforma-tributaria-de-su-propio-gobierno",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "La Silla Vacía",
+     "url": "https://www.lasillavacia.com/silla-nacional/de-la-espriella-cede-ante-impuestos-impopulares-y-deja-el-rescate-fiscal-cojo/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "field": "G20 · China and the US",
+   "where": "Chinese and African press",
+   "title": "What Miami means for the rest of the world",
+   "text": "China Daily says cooperation with Washington is possible but strategic competition is the “core challenge”. An allAfrica analysis urges the AU to keep debt and climate finance on the agenda.",
+   "links": [
+    {
+     "outlet": "China Daily (state)",
+     "url": "https://www.chinadailyhk.com/article/643991"
+    },
+    {
+     "outlet": "allAfrica",
+     "url": "https://allafrica.com/stories/202612110204.html"
+    }
+   ]
+  },
+  {
+   "field": "Japan · Rearmament",
+   "where": "Chinese state press",
+   "title": "Beijing's editorials see Tokyo crossing a line",
+   "text": "The Global Times editorial page casts Japan's missile build-up as a break with post-war restraint and hails a China–Russia–Mongolia statement as a “slap in the face” to Tokyo. Japan's government replies that stand-off missiles are deterrence aimed at no country.",
+   "links": [
+    {
+     "outlet": "Global Times (state)",
+     "url": "https://www.globaltimes.cn/page/202612/1375957.shtml"
+    },
+    {
+     "outlet": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869325"
+    }
+   ]
+  }
+ ],
+ "science": [
+  {
+   "field": "Energy · Materials",
+   "where": "Switzerland · EPFL",
+   "title": "EPFL perovskite solar cell keeps 97% of output after three months at 85°C",
+   "text": "Christophe Ballif's lab reports cells above 25% efficiency that kept 97% of peak output for over three months at 85°C without encapsulation, and 98% of expected output over eight months on a Berlin rooftop. Peer-reviewed in *Science*.",
+   "why": "Durability, not efficiency, has kept perovskites off rooftops.",
+   "image": {
+    "file": "images/epfl_perovskite.jpg",
+    "caption": "Perovskite test cells on a rooftop in Berlin",
+    "credit": "EPFL PV-lab, CC BY-SA 4.0"
+   },
+   "links": [
+    {
+     "outlet": "EPFL",
+     "url": "https://news.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3/"
+    }
+   ]
+  },
+  {
+   "field": "Climate",
+   "where": "United Kingdom · Met Office",
+   "title": "Met Office forecasts 2027 as the hottest year on record",
+   "text": "The forecast puts 2027 at 1.58–1.82°C above pre-industrial levels, central estimate 1.70°C, beating 2024's 1.55°C, with a strong El Niño on top of greenhouse warming. An agency forecast, not a peer-reviewed study.",
+   "chart": {
+    "title": "Global temperature, °C above 1850–1900",
+    "bars": [
+     {
+      "label": "2024 (record)",
+      "value": 1.55
+     },
+     {
+      "label": "2026 (likely)",
+      "value": 1.5
+     },
+     {
+      "label": "2027 forecast",
+      "value": 1.7,
+      "highlight": true
+     }
+    ],
+    "source": "Source: UK Met Office, 10 Dec"
+   },
+   "links": [
+    {
+     "outlet": "UK Met Office",
+     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+    },
+    {
+     "outlet": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/2027-likely-earth-hottest-year-on-record-uk-weather-agency"
+    }
+   ]
+  },
+  {
+   "field": "Health · Stroke",
+   "where": "China · 40 hospitals",
+   "title": "Oral edaravone improves recovery in Chinese stroke trial",
+   "text": "In a double-blind phase-3 trial of 614 patients who had no clot-removing treatment, 65.4% on oral edaravone had little or no disability at 90 days, against 47.1% on placebo. Peer-reviewed in *Science Bulletin*.",
+   "chart": {
+    "title": "No or minimal disability at 90 days, %",
+    "bars": [
+     {
+      "label": "Edaravone",
+      "value": 65.4,
+      "highlight": true
+     },
+     {
+      "label": "Placebo",
+      "value": 47.1
+     }
+    ],
+    "source": "Source: ERASE-STROKE, Science Bulletin"
+   },
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+    }
+   ]
+  },
+  {
+   "field": "Space",
+   "where": "Europe · Japan · ESA/JAXA",
+   "title": "BepiColombo's two orbiters separate at Mercury",
+   "text": "ESA's Mercury Planetary Orbiter and JAXA's Mio separated late on 9 December, eight years after launch and about 200 million km from Earth; a thruster fault had cut short the orbit-entry burn, but science operations should begin in April 2027. Agency announcements (ESA, DLR).",
+   "links": [
+    {
+     "outlet": "ESA",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+    },
+    {
+     "outlet": "DLR",
+     "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury"
+    }
+   ]
+  },
+  {
+   "field": "Space · Exoplanets",
+   "where": "United States · UCLA, TESS",
+   "title": "A giant planet stops crossing its star's face",
+   "text": "Transits of the hot Jupiter TOI-2535 b, about 1,000 light-years away and watched by NASA's TESS since 2019, had vanished by 2026 after their timing drifted by up to six hours; the team argues an unseen neighbouring planet is tilting its orbit, hiding it for 30–50 years. Peer-reviewed in *ApJ Letters*; the neighbour is inferred, not detected.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+    }
+   ]
+  },
+  {
+   "field": "Health · Ageing",
+   "where": "Japan · JAGES cohort",
+   "title": "Cooking at home linked to lower dementia risk in older Japanese",
+   "text": "Among 10,978 adults over 65 followed for six years, those who cooked from scratch weekly had about a quarter lower dementia risk. Peer-reviewed (*J Epidemiol Community Health*); an association, not proof of cause.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm"
+    }
+   ]
+  },
+  {
+   "field": "Environment · Air",
+   "where": "China · CRAES, Peking University",
+   "title": "Cleaner Chinese cars emit a more toxic mix of fumes",
+   "text": "Cold-start emissions of volatile organic compounds fell 75% from China IV to China VI cars, but the share of oxygenated compounds, often more reactive or toxic, rose to 35%. Peer-reviewed in *Environmental Science and Ecotechnology*; only seven cars were tested.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm"
+    }
+   ]
+  },
+  {
+   "field": "AI · Creativity",
+   "where": "United States · Cornell",
+   "title": "AI makes stories more creative but more alike",
+   "text": "In an experiment in which 879 participants revised stories over 25 rounds and nearly 600 others rated them, AI revisions were judged more creative, but AI-only groups converged on similar plots; mixed human–AI groups best balanced novelty and diversity. Peer-reviewed in *PNAS*; one prompt, mostly GPT-4o.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+    }
+   ],
+   "why": "Suggests AI tools may narrow creative variety even as they polish individual work."
+  }
+ ],
+ "week": [
+  {
+   "date": "Sun 13 Dec",
+   "where": "Nigeria · Belgium",
+   "text": "ECOWAS summit in Abuja; EU–Gulf ministerial meeting in Brussels"
+  },
+  {
+   "date": "13–16 Dec",
+   "where": "United States",
+   "text": "G20 summit in Miami; leaders meet 14–15 Dec, Xi attending"
+  },
+  {
+   "date": "Mon 14 Dec",
+   "where": "Switzerland",
+   "text": "National Council on budget 2027 and the Bilaterals III package (to 15 Dec)"
+  },
+  {
+   "date": "Mon 14 Dec",
+   "where": "Colombia",
+   "text": "Tax-bill report for second debate; floor votes due before 16 Dec"
+  },
+  {
+   "date": "15–16 Dec",
+   "where": "Russia · Ukraine",
+   "text": "Planned 1,702-for-1,702 prisoner exchange (tentative)"
+  },
+  {
+   "date": "15–16 Dec",
+   "where": "Vaud",
+   "text": "Grand Conseil continues first debate on the 2027 cantonal budget"
+  },
+  {
+   "date": "Wed 16 Dec",
+   "where": "Thailand",
+   "text": "Royal cremation of Queen Mother Sirikit in Bangkok"
+  },
+  {
+   "date": "Thu 17 Dec",
+   "where": "Eurozone",
+   "text": "ECB rate decision; a rise to 2.75% is priced in"
+  },
+  {
+   "date": "Thu 17 Dec",
+   "where": "Tunisia · Lausanne",
+   "text": "UGTT national march in Tunis; last issue of Lausanne Cités"
+  },
+  {
+   "date": "17–18 Dec",
+   "where": "Japan",
+   "text": "Bank of Japan policy meeting"
+  },
+  {
+   "date": "Fri 18 Dec",
+   "where": "Colombia",
+   "text": "Banco de la República rate decision; a 25bp rise expected from 12.25%"
+  },
+  {
+   "date": "Fri 18 Dec",
+   "where": "Switzerland",
+   "text": "Final votes end parliament's winter session"
+  }
+ ],
+ "roundup": [
+  {
+   "where": "Mexico",
+   "text": "Sheinbaum rejected Secretary of State Rubio's claim that organised crime controls some areas more than the state, and said the armed forces will leave public-security duties by 2028.",
+   "countries": [
+    "Mexico"
+   ],
+   "links": [
+    {
+     "outlet": "Uno TV",
+     "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-10-de-diciembre-de-2026/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Venezuela",
+   "text": "The supreme court upheld a 60-day extension of acting leader Delcy Rodríguez's economic-emergency decree, and Rubio warned it would be “extremely destructive” if a future María Corina Machado government reviewed this year's US oil deals.",
+   "countries": [
+    "Venezuela"
+   ],
+   "links": [
+    {
+     "outlet": "Aporrea",
+     "url": "https://www.aporrea.org/economia/n427262.html",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Aporrea",
+     "url": "https://www.aporrea.org/actualidad/n427263.html",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Brazil",
+   "text": "The electoral court certified Lula for a fourth term; he promised a bill to cut the highest public salaries and political and judicial reform.",
+   "countries": [
+    "Brazil"
+   ],
+   "links": [
+    {
+     "outlet": "O Liberal / Estadão",
+     "url": "https://www.oliberal.com/politica/lula-diz-que-vai-apresentar-projeto-para-reducao-de-altos-salarios-ao-ser-diplomado-no-tse-1.1203293",
+     "lang": "Portuguese"
+    }
+   ]
+  },
+  {
+   "where": "Argentina",
+   "text": "Javier Milei marked three years in office with the economy in technical recession, unemployment at 7.9% and a Pulso poll showing 58.7% disapproval.",
+   "countries": [
+    "Argentina"
+   ],
+   "links": [
+    {
+     "outlet": "El Cronista",
+     "url": "https://www.cronista.com/economia-politica/tres-anos-de-milei-los-logros-macro-y-el-talon-de-aquiles-de-la-economia/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Spain",
+   "text": "Former Catalan leader Carles Puigdemont returned to Catalonia on Saturday after nine years in Belgium, the Supreme Court having closed his case under the amnesty law.",
+   "countries": [
+    "Spain"
+   ],
+   "links": [
+    {
+     "outlet": "Catalan News",
+     "url": "https://www.catalannews.com/politics/item/puigdemont-to-return-to-catalonia-on-december-12-after-nine-years-in-exile-in-belgium"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-midday"
+    }
+   ]
+  },
+  {
+   "where": "Burkina Faso",
+   "text": "On independence day, Capt. Ibrahim Traoré warned that neighbours hosting foreign bases used against Burkina would “bear the consequences”; Ghana's President Mahama attended.",
+   "countries": [
+    "Burkina Faso"
+   ],
+   "links": [
+    {
+     "outlet": "Journal du Faso",
+     "url": "https://journaldufaso.com/ibrahim-traore-mise-en-garde-bases-militaires-etrangeres/",
+     "lang": "French"
+    },
+    {
+     "outlet": "Wakat Séra",
+     "url": "https://www.wakatsera.com/11-decembre-ibrahim-traore-revisite-lhistoire-coloniale-et-affirme-sa-determination-a-defendre-la-souverainete-du-pays/",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Sudan",
+   "text": "Army chief Abdel Fattah al-Burhan rejected “any truce imposed from outside” after Rubio called for a 90-day ceasefire; shelling of Dilling killed three, and a new report says both sides use starvation as a weapon.",
+   "countries": [
+    "Sudan"
+   ],
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322249"
+    },
+    {
+     "outlet": "Radio Dabanga",
+     "url": "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war"
+    }
+   ]
+  },
+  {
+   "where": "South Sudan",
+   "text": "A record 8.7 million people face severe hunger in next year's lean season, 111,000 at catastrophe level, with famine risk flagged in five counties.",
+   "countries": [
+    "S. Sudan"
+   ],
+   "links": [
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168980"
+    }
+   ]
+  },
+  {
+   "where": "Ethiopia · Eritrea",
+   "text": "On the Algiers Agreement's 26th anniversary the US and EU urged both countries to demarcate their border and avoid force; Fitch warns renewed conflict threatens regional stability.",
+   "countries": [
+    "Ethiopia",
+    "Eritrea"
+   ],
+   "links": [
+    {
+     "outlet": "Addis Standard (allAfrica)",
+     "url": "https://allafrica.com/stories/202612110300.html"
+    }
+   ]
+  },
+  {
+   "where": "Angola",
+   "text": "The ruling MPLA chose Interior Minister Manuel Homem, 47, as its 2027 presidential candidate, while re-electing President João Lourenço as party leader.",
+   "countries": [
+    "Angola"
+   ],
+   "links": [
+    {
+     "outlet": "RNA (state)",
+     "url": "https://rna.ao/rna.ao/2026/12/10/conheca-o-perfil-biografico-de-manuel-homem-candidato-do-mpla-a-presidencia-da-republica-nas-eleicoes-de-2027/",
+     "lang": "Portuguese"
+    },
+    {
+     "outlet": "Observador / Lusa",
+     "url": "https://observador.pt/2026/12/10/pela-mao-de-joao-lourenco-esta-escolhido-o-candidato-do-mpla-para-as-eleicoes-de-2027-manuel-homem/",
+     "lang": "Portuguese"
+    }
+   ]
+  },
+  {
+   "where": "South Africa",
+   "text": "Daily Maverick and EWN named 12 special-forces soldiers accused over the 2023 killing of a police investigator and alleged the army chief blocked arrests; the army has not responded.",
+   "countries": [
+    "South Africa"
+   ],
+   "links": [
+    {
+     "outlet": "Daily Maverick",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-10-the-sandf-murder-squad-identities-exposed/"
+    },
+    {
+     "outlet": "EWN",
+     "url": "https://www.ewn.co.za/2026/12/10/sandf-chief-accused-of-shielding-murder-suspects-as-hawks-investigators-pulled-from-case"
+    }
+   ]
+  },
+  {
+   "where": "Tunisia",
+   "text": "The UGTT union led marches in Gafsa, Tozeur, Kebili and Sidi Bouzid for jobs and the release of jailed critics, ahead of a national march on 17 December.",
+   "countries": [
+    "Tunisia"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue"
+    }
+   ]
+  },
+  {
+   "where": "Yemen · Saudi Arabia",
+   "text": "Saudi-led coalition forces intercepted two Houthi ballistic missiles fired at Riyadh on Saturday, days after a strike injured 13 at the Kingdom Tower; the Houthis have cut communications to besieged Taiz.",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "links": [
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/middle-east-war-houthis-threaten-jeddah-port-and-riyadh-towers-gaza-strikes-kill-10-1.500780930"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city"
+    }
+   ]
+  },
+  {
+   "where": "Nepal",
+   "text": "Protesters shut the Birgunj border crossing with India after a Nepali youth was killed by an Indian-registered car; India's border force reportedly arrested the driver.",
+   "countries": [
+    "Nepal"
+   ],
+   "links": [
+    {
+     "outlet": "Kathmandu Post",
+     "url": "https://kathmandupost.com/national/2026/12/12/nepali-youth-killed-by-indian-car-protesters-shut-birgunj-border"
+    }
+   ]
+  },
+  {
+   "where": "Japan · Koreas",
+   "text": "Japan began operating Type-25 glide missiles in Hokkaido, about 250 km from the Russian-held Kurils; Moscow protested and Beijing voiced “great concern”. North Korea fired ballistic missiles on 9 and 10 December.",
+   "countries": [
+    "Japan",
+    "North Korea"
+   ],
+   "links": [
+    {
+     "outlet": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869325"
+    },
+    {
+     "outlet": "SCMP",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul"
+    }
+   ]
+  },
+  {
+   "where": "Thailand",
+   "text": "Bangkok has readied 93 sites for public tributes during Queen Mother Sirikit's royal cremation on 16 December, as the interior ministry widened a probe into sham naturalisations linked to e-waste firms.",
+   "countries": [
+    "Thailand"
+   ],
+   "links": [
+    {
+     "outlet": "The Nation",
+     "url": "https://www.nationthailand.com/news/general/40074562"
+    },
+    {
+     "outlet": "The Nation",
+     "url": "https://www.nationthailand.com/news/general/40074560"
+    }
+   ]
+  }
+ ],
+ "swiss": [
+  {
+   "where": "Federal Council",
+   "text": "Parliament elected Ticino senator Marco Chiesa (SVP) in the third round on Wednesday, 132 votes to 78 for Thomas Aeschi, to replace Vaud's Guy Parmelin from 1 January; Ticino will hold two seats for the first time. Chiesa takes the economy, education and research department; Ignazio Cassis will be president in 2027.",
+   "links": [
+    {
+     "outlet": "Le Temps",
+     "url": "https://www.letemps.ch/en/switzerland/ticino/three-rounds-and-a-dramatic-twist-the-day-marco-chiesa-was-elected-to-the-federal-council"
+    },
+    {
+     "outlet": "swissinfo",
+     "url": "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-elects-marco-chiesa-to-federal-council/92511081"
+    }
+   ]
+  },
+  {
+   "where": "Parliament",
+   "text": "The National Council's finance committee backed a compromise on the 2027 federal budget, 14 to 7, broadly following the Council of States, including about CHF 101m more for armaments. If the chamber agrees on Monday, Switzerland avoids an emergency budget.",
+   "links": [
+    {
+     "outlet": "cash.ch / AWP",
+     "url": "https://cash.ch/news/kompromiss-antrag-kann-das-budget-2027-auf-die-beine-bringen-992126",
+     "lang": "German"
+    }
+   ]
+  },
+  {
+   "where": "Markets",
+   "text": "The SMI lost about 2% on the week, ending Friday at 14,869; every index stock fell on Thursday, Roche dropping 2.9% after a downgrade, as investors fretted about Fed tightening and AI financing.",
+   "links": [
+    {
+     "outlet": "Panthere Group",
+     "url": "https://www.pantheregroup.com/2026/12/11/swiss-market-ends-weak-again-10/"
+    },
+    {
+     "outlet": "aktiencheck.de",
+     "url": "https://aktiencheck.de/artikel/smi-analyse-des-tages-abend-2026-12-10",
+     "lang": "German"
+    }
+   ]
+  }
+ ],
+ "swiss_line": {
+  "title": "SMI, daily close",
+  "unit": "",
+  "points": [
+   {
+    "x": "7 Dec",
+    "y": 15144.25
+   },
+   {
+    "x": "8 Dec",
+    "y": 15129.49
+   },
+   {
+    "x": "9 Dec",
+    "y": 15129.19
+   },
+   {
+    "x": "10 Dec",
+    "y": 14918.22
+   },
+   {
+    "x": "11 Dec",
+    "y": 14868.78,
+    "label": "14,869"
+   }
+  ],
+  "source": "Source: aktiencheck.de, Panthere Group"
+ },
+ "local": [
+  {
+   "where": "City council",
+   "text": "Lausanne's Conseil communal rejected the 2027 budget by one vote, 46 to 45, on Wednesday night, the centre-right and radical left opposing it for opposite reasons. The city starts the year on essential spending only: 200 new childcare places are frozen and subsidies to Vidy, the Opéra and Caritas suspended.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/lausanne-le-conseil-communal-refuse-le-budget-2027",
+     "lang": "French"
+    },
+    {
+     "outlet": "Le Temps",
+     "url": "https://www.letemps.ch/en/switzerland/vaud/lausanne-to-begin-2027-without-a-budget"
+    }
+   ]
+  },
+  {
+   "where": "Grand Conseil",
+   "text": "The Grand Conseil's right-wing majority upheld health and social cuts in the cantonal budget, including CHF 6m at the CHUV and CHF 41m in insurance subsidies; debate resumes on 15–16 December.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/actualite/articles/budget-2027-vaudois-le-grand-conseil-accepte-les-coupes-dans-la-sante-et-les-subsides",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Media",
+   "text": "The free weekly Lausanne Cités prints its last issue on 17 December after 46 years; 36 jobs go.",
+   "links": [
+    {
+     "outlet": "La Radio Plus",
+     "url": "https://www.laradioplus.com/news/locales/129936/lausanne-la-disparition-du-journal-lausanne-cites-inquiete-la-municipalite",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Lake & town",
+   "text": "CGN boats between Evian and Lausanne are saved for 2027; the city's wine auction sold all 10,116 bottles for CHF 147,120.",
+   "links": [
+    {
+     "outlet": "LFM",
+     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/cgn-les-navettes-entre-evian-et-lausanne-sont-sauvees-pour-2027/",
+     "lang": "French"
+    },
+    {
+     "outlet": "LFM",
+     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/succes-pour-la-mise-aux-encheres-des-vins-de-la-ville-de-lausanne/",
+     "lang": "French"
+    }
+   ]
+  }
+ ],
+ "colombia": [
+  {
+   "where": "Security",
+   "text": "An explosive drone was launched as President Abelardo de la Espriella's helicopter landed in Pasto on Wednesday; it fell on a house, killing a woman. He blamed FARC dissidents; four suspects were arrested.",
+   "links": [
+    {
+     "outlet": "Cambio",
+     "url": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/los-detalles-detras-del-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Pulzo",
+     "url": "https://www.pulzo.com/nacion/atentado-contra-espriella-pasto-cuatro-capturados-PP5376927",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Antioquia",
+   "text": "An air strike on a Clan del Golfo camp in Valdivia killed 20 members, the government says; independent accounts were not available.",
+   "links": [
+    {
+     "outlet": "Blu Radio",
+     "url": "https://www.bluradio.com/regiones/antioquia/bombardeo-en-valdivia-antioquia-dejo-20-delincuentes-del-clan-del-golfo-abatidos-rg10",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Congress",
+   "text": "The president dropped the end of the diesel subsidy and of a motorcycle-insurance discount from his “Ley de Rescate” tax bill; the fiscal council sees debt reaching 81.8% of GDP by 2030. The second-debate report is due on Monday.",
+   "links": [
+    {
+     "outlet": "La Silla Vacía",
+     "url": "https://www.lasillavacia.com/silla-nacional/de-la-espriella-cede-ante-impuestos-impopulares-y-deja-el-rescate-fiscal-cojo/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Economy",
+   "text": "Inflation rose to 6.62% in November; analysts expect the central bank to lift its 12.25% rate on 18 December.",
+   "links": [
+    {
+     "outlet": "Portafolio",
+     "url": "https://www.portafolio.co/economia/gobierno/estiman-un-nuevo-aumento-de-la-tasa-de-interes-del-banco-de-la-republica-tras-aumento-de-la-inflacion-en-noviembre-507983",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Blu Radio",
+     "url": "https://www.bluradio.com/economia/salario-minimo-2027-empresarios-proponen-subir-118-536-centrales-obreras-280-145-so35",
+     "lang": "Spanish"
+    }
+   ]
+  }
+ ],
+ "colombia_line": {
+  "title": "Peso: official rate (TRM), COP per $",
+  "unit": "",
+  "points": [
+   {
+    "x": "8 Dec",
+    "y": 3490.52
+   },
+   {
+    "x": "9 Dec",
+    "y": 3490.52
+   },
+   {
+    "x": "10 Dec",
+    "y": 3486.37
+   },
+   {
+    "x": "11 Dec",
+    "y": 3530.93
+   },
+   {
+    "x": "12 Dec",
+    "y": 3507.07,
+    "label": "3,507"
+   }
+  ],
+  "source": "Source: dolar-colombia.com (TRM in force each day)"
+ },
+ "sources": [
+  {
+   "region": "Europe",
+   "items": [
+    {
+     "name": "Vreme (RS)",
+     "url": "https://vreme.com/drustvo/eksplozija-baric-prva-iskra-namenska-evakuacija-naselja/"
+    },
+    {
+     "name": "B92 (RS)",
+     "url": "https://www.b92.net/info/hronika/292864/eksplozija-u-fabrici-prva-iskra-u-baricu/vest"
+    },
+    {
+     "name": "RTV Vojvodina (RS, public)",
+     "url": "https://rtv.rs/sr_lat/hronika/razorne-eksplozije-u-fabrici-namenske-industrije-u-baricu-kod-obrenovca-veliki-broj-povredjenih-evakuacija-mestana_1765794.html"
+    },
+    {
+     "name": "Radio Slobodna Evropa",
+     "url": "https://www.slobodnaevropa.org/a/srbija-fabrika-namenska-baric-eksplozije/33918382.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/11/barrot-presses-china-on-eu-trade-deficit-during-beijing-visit"
+    },
+    {
+     "name": "Catalan News",
+     "url": "https://www.catalannews.com/politics/item/puigdemont-to-return-to-catalonia-on-december-12-after-nine-years-in-exile-in-belgium"
+    },
+    {
+     "name": "Observador (PT)",
+     "url": "https://observador.pt/2026/12/10/pela-mao-de-joao-lourenco-esta-escolhido-o-candidato-do-mpla-para-as-eleicoes-de-2027-manuel-homem/"
+    }
+   ]
+  },
+  {
+   "region": "Switzerland",
+   "items": [
+    {
+     "name": "Le Temps",
+     "url": "https://www.letemps.ch/en/switzerland/ticino/three-rounds-and-a-dramatic-twist-the-day-marco-chiesa-was-elected-to-the-federal-council"
+    },
+    {
+     "name": "swissinfo / Keystone-SDA",
+     "url": "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-elects-marco-chiesa-to-federal-council/92511081"
+    },
+    {
+     "name": "cash.ch / AWP",
+     "url": "https://cash.ch/news/kompromiss-antrag-kann-das-budget-2027-auf-die-beine-bringen-992126"
+    },
+    {
+     "name": "Federal Council (admin.ch)",
+     "url": "https://www.admin.ch/de/newnsb/qqeYrnTfgO5w"
+    },
+    {
+     "name": "Swiss Parliament",
+     "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261209124752735194158159026_bsd134.aspx"
+    },
+    {
+     "name": "SRF Tagesschau",
+     "url": "https://www.srf.ch/play/tv/tagesschau/video/tagesschau-vom-11-12-2026-hauptausgabe?urn=urn%3Asrf%3Avideo%3Aebc6c6b3-e9a8-4d2f-ac06-b79c6c460e07"
+    }
+   ]
+  },
+  {
+   "region": "Lausanne & Vaud",
+   "items": [
+    {
+     "name": "La Télé",
+     "url": "https://latele.ch/articles/lausanne-le-conseil-communal-refuse-le-budget-2027"
+    },
+    {
+     "name": "Le Temps (Vaud)",
+     "url": "https://www.letemps.ch/en/switzerland/vaud/lausanne-to-begin-2027-without-a-budget"
+    },
+    {
+     "name": "LFM",
+     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/cgn-les-navettes-entre-evian-et-lausanne-sont-sauvees-pour-2027/"
+    },
+    {
+     "name": "La Radio Plus",
+     "url": "https://www.laradioplus.com/news/locales/129936/lausanne-la-disparition-du-journal-lausanne-cites-inquiete-la-municipalite"
+    },
+    {
+     "name": "État de Vaud (vd.ch)",
+     "url": "https://www.vd.ch/gc/seances-du-grand-conseil/detail-seance/seance-gc/1033722"
+    }
+   ]
+  },
+  {
+   "region": "Russia, Ukraine & C. Asia",
+   "items": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+    }
+   ]
+  },
+  {
+   "region": "Middle East & N. Africa",
+   "items": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
+    {
+     "name": "Ynetnews",
+     "url": "https://ynetnews.com/article/sy9fswug7e"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts"
+    },
+    {
+     "name": "Gulf News (UAE)",
+     "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
+    },
+    {
+     "name": "Khaleej Times (UAE)",
+     "url": "https://www.khaleejtimes.com/world/2027-likely-earth-hottest-year-on-record-uk-weather-agency"
+    },
+    {
+     "name": "Hürriyet Daily News (TR)",
+     "url": "https://www.hurriyetdailynews.com/turkiye-urges-israels-new-government-to-halt-raids-in-syria-230472"
+    },
+    {
+     "name": "TRT World (state, TR)",
+     "url": "https://www.trtworld.com/article/1f9828341789"
+    }
+   ]
+  },
+  {
+   "region": "Sub-Saharan Africa",
+   "items": [
+    {
+     "name": "Premium Times (NG)",
+     "url": "https://www.premiumtimesng.com/news/top-news/931498-plateau-killings-tinubu-sends-security-adviser-to-affected-communities.html"
+    },
+    {
+     "name": "Peoples Gazette (NG)",
+     "url": "https://gazettengr.com/three-of-25-abducted-kogi-students-rescued-police/"
+    },
+    {
+     "name": "CrispNG (NG)",
+     "url": "https://crispng.com/nigeria-evening-news-wrap-december-10-2026/"
+    },
+    {
+     "name": "Wakat Séra (BF)",
+     "url": "https://www.wakatsera.com/11-decembre-ibrahim-traore-revisite-lhistoire-coloniale-et-affirme-sa-determination-a-defendre-la-souverainete-du-pays/"
+    },
+    {
+     "name": "Journal du Faso (BF)",
+     "url": "https://journaldufaso.com/ibrahim-traore-mise-en-garde-bases-militaires-etrangeres/"
+    },
+    {
+     "name": "Impact.sn (SN)",
+     "url": "https://www.impact.sn/Les-actualites-du-11-decembre-2026-en-region-ouest-africaine_a60193.html"
+    },
+    {
+     "name": "Taarifa (RW)",
+     "url": "https://taarifa.rw/2026/12/12/frn-rebels-capture-sange-last-line-of-defence-for-uvira/"
+    },
+    {
+     "name": "SOS Médias Burundi",
+     "url": "https://www.sosmediasburundi.org/2026/12/10/rdc-burundi-le-frn-exige-le-retrait-des-troupes-de-ndayishimiye-et-met-le-president-burundais-face-a-ses-responsabilites/"
+    },
+    {
+     "name": "Radio Moto (CD)",
+     "url": "https://www.radiomoto.net/2026/12/09/rdc-la-situation-epidemiologique-debola-en-amelioration-selon-le-ministere-de-la-sante/"
+    },
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322249"
+    },
+    {
+     "name": "Radio Dabanga (SD)",
+     "url": "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war"
+    },
+    {
+     "name": "Garowe Online (SO)",
+     "url": "https://garoweonline.com/en/news/somalia/south-west-state/baidoa-in-numbers-one-attack-five-stories-and-480-soldiers-missing"
+    },
+    {
+     "name": "Addis Standard via allAfrica (ET)",
+     "url": "https://allafrica.com/stories/202612110300.html"
+    },
+    {
+     "name": "allAfrica",
+     "url": "https://allafrica.com/stories/202612110204.html"
+    },
+    {
+     "name": "RNA (state, AO)",
+     "url": "https://rna.ao/rna.ao/2026/12/10/conheca-o-perfil-biografico-de-manuel-homem-candidato-do-mpla-a-presidencia-da-republica-nas-eleicoes-de-2027/"
+    },
+    {
+     "name": "Daily Maverick (ZA)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-10-the-sandf-murder-squad-identities-exposed/"
+    },
+    {
+     "name": "EWN (ZA)",
+     "url": "https://www.ewn.co.za/2026/12/10/sandf-chief-accused-of-shielding-murder-suspects-as-hawks-investigators-pulled-from-case"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168980"
+    }
+   ]
+  },
+  {
+   "region": "South Asia",
+   "items": [
+    {
+     "name": "Dawn (PK)",
+     "url": "https://www.dawn.com/news/2050677/mystery-deepens-as-kp-police-fail-to-trace-afridi"
+    },
+    {
+     "name": "Kathmandu Post (NP)",
+     "url": "https://kathmandupost.com/national/2026/12/12/nepali-youth-killed-by-indian-car-protesters-shut-birgunj-border"
+    },
+    {
+     "name": "Dhaka Tribune (BD)",
+     "url": "https://www.dhakatribune.com/bangladesh/427378/pm-inaugurates-six-month-national-cultural"
+    },
+    {
+     "name": "Afghanistan International",
+     "url": "https://www.afintl.com/en/202612116145"
+    },
+    {
+     "name": "National Herald (IN)",
+     "url": "https://www.nationalheraldindia.com/international/russia-ukraine-signal-support-for-trump-backed-christmas-new-year-ceasefires"
+    }
+   ]
+  },
+  {
+   "region": "East Asia",
+   "items": [
+    {
+     "name": "Xinhua (state)",
+     "url": "https://english.news.cn/20261211/5996269362cb4afab7e6fd6cdb01920f/c.html"
+    },
+    {
+     "name": "Global Times (state)",
+     "url": "https://www.globaltimes.cn/page/202612/1375957.shtml"
+    },
+    {
+     "name": "China MFA (state)",
+     "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261211_12078063.html"
+    },
+    {
+     "name": "SCMP (HK)",
+     "url": "https://scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs"
+    },
+    {
+     "name": "Yonhap (KR)",
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452572"
+    },
+    {
+     "name": "Taipei Times (TW)",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869325"
+    },
+    {
+     "name": "Focus Taiwan / CNA",
+     "url": "https://focustaiwan.tw/society/202612100004"
+    }
+   ]
+  },
+  {
+   "region": "Southeast Asia",
+   "items": [
+    {
+     "name": "The Nation (TH)",
+     "url": "https://www.nationthailand.com/news/general/40074562"
+    },
+    {
+     "name": "Manila Bulletin (PH)",
+     "url": "https://mb.com.ph/article/10948052/world/russia-protests-japans-missile-deployment-in-hokkaido"
+    }
+   ]
+  },
+  {
+   "region": "Colombia",
+   "items": [
+    {
+     "name": "La Silla Vacía",
+     "url": "https://www.lasillavacia.com/silla-nacional/de-la-espriella-cede-ante-impuestos-impopulares-y-deja-el-rescate-fiscal-cojo/"
+    },
+    {
+     "name": "Cambio",
+     "url": "https://cambiocolombia.com/poder/articulo/2026/12/abelardo-vs-abelardo-los-reversazos-del-presidente-en-la-reforma-tributaria-de-su-propio-gobierno"
+    },
+    {
+     "name": "Blu Radio",
+     "url": "https://www.bluradio.com/regiones/antioquia/bombardeo-en-valdivia-antioquia-dejo-20-delincuentes-del-clan-del-golfo-abatidos-rg10"
+    },
+    {
+     "name": "Noticias RCN",
+     "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-10-de-diciembre-de-2026-1090481"
+    },
+    {
+     "name": "Portafolio",
+     "url": "https://www.portafolio.co/economia/gobierno/estiman-un-nuevo-aumento-de-la-tasa-de-interes-del-banco-de-la-republica-tras-aumento-de-la-inflacion-en-noviembre-507983"
+    },
+    {
+     "name": "Pulzo",
+     "url": "https://www.pulzo.com/nacion/atentado-contra-espriella-pasto-cuatro-capturados-PP5376927"
+    }
+   ]
+  },
+  {
+   "region": "Latin America & Caribbean",
+   "items": [
+    {
+     "name": "Uno TV (MX)",
+     "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-10-de-diciembre-de-2026/"
+    },
+    {
+     "name": "O Liberal / Estadão (BR)",
+     "url": "https://www.oliberal.com/politica/lula-diz-que-vai-apresentar-projeto-para-reducao-de-altos-salarios-ao-ser-diplomado-no-tse-1.1203293"
+    },
+    {
+     "name": "El Cronista (AR)",
+     "url": "https://www.cronista.com/economia-politica/tres-anos-de-milei-los-logros-macro-y-el-talon-de-aquiles-de-la-economia/"
+    },
+    {
+     "name": "Perfil (AR)",
+     "url": "https://www.perfil.com/modo-fontevecchia/dia-1095-annus-horribilis-de-la-luna-de-miel-a-la-resaca-aGVDa3T94HkL"
+    },
+    {
+     "name": "Página/12 (AR)",
+     "url": "https://www.pagina12.com.ar/812803-la-deriva-autoritaria-de-milei"
+    },
+    {
+     "name": "Aporrea (VE)",
+     "url": "https://www.aporrea.org/actualidad/n427263.html"
+    },
+    {
+     "name": "El Diario (VE)",
+     "url": "https://eldiario.com/2026/12/09/noticias-del-9-de-diciembre/"
+    },
+    {
+     "name": "Periódico Cubano (exile)",
+     "url": "https://www.periodicocubano.com/esta-es-la-fecha-en-que-trump-y-rubio-podrian-autorizar-una-operacion-militar-en-cuba-segun-the-atlantic/"
+    },
+    {
+     "name": "Emol (CL)",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/10/1219522/nuevo-rol-arenas-kast-100.html"
+    },
+    {
+     "name": "Expreso (PE)",
+     "url": "https://www.expreso.com.pe/politica/congreso-convoca-a-pleno-conjunto-este-viernes-11-de-diciembre-para-delegar-facultades-a-la-comision-permanente-noticia/1338739/"
+    }
+   ]
+  },
+  {
+   "region": "North America",
+   "items": [
+    {
+     "name": "AP (via Anchorage Daily News)",
+     "url": "https://www.adn.com/nation-world/2026/12/10/eisenkot-topples-netanyahu-to-become-israels-new-prime-minister/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/house-war-powers-iran-resolution-vote"
+    },
+    {
+     "name": "USNI News",
+     "url": "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands"
+    }
+   ]
+  },
+  {
+   "region": "Oceania & Pacific",
+   "items": []
+  },
+  {
+   "region": "Business & markets",
+   "items": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "name": "Swiss National Bank",
+     "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+    },
+    {
+     "name": "AP markets (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+    },
+    {
+     "name": "EnergyNow",
+     "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+    },
+    {
+     "name": "InvestingCube",
+     "url": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
+    },
+    {
+     "name": "SCMP Economy",
+     "url": "https://scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record"
+    },
+    {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/ethiopia-bondholders-friday-deadline-bond-swap/"
+    },
+    {
+     "name": "aktiencheck.de",
+     "url": "https://aktiencheck.de/artikel/smi-analyse-des-tages-abend-2026-12-10"
+    }
+   ]
+  },
+  {
+   "region": "Science & technology",
+   "items": [
+    {
+     "name": "EPFL News",
+     "url": "https://news.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3/"
+    },
+    {
+     "name": "UK Met Office",
+     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+    },
+    {
+     "name": "ESA",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+    },
+    {
+     "name": "DLR",
+     "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury"
+    },
+    {
+     "name": "ERC",
+     "url": "https://erc.europa.eu/news-events/news/erc-2026-consolidator-grants-results"
+    }
+   ]
+  }
+ ],
+ "gaps": "Today's web-search allowance ran out mid-run, so several regions are thin. Oceania & Pacific had no usable reporting; Nordic & Baltic, Central Europe and the Caucasus & Central Asia were not reached. Russia, Ukraine & Central Asia rests on one regional outlet (no TASS, Meduza or Novaya Gazeta; the Kremlin's view comes via Al Jazeera/AP). There is no Arabic, Persian or Turkish-language press (Iranian views come via English-language reports), Southeast Asia has only two outlets, and North America has no Canadian or right-leaning outlet. Nature, Heise, New Scientist, 24 heures, RTS and Addis Standard blocked automated reading; we used ScienceDaily, La Télé, LFM and allAfrica copies instead. Only one freely licensed photograph could be verified."
+}
