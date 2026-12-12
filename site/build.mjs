@@ -10,7 +10,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { editionCard, editionGlobe, storyCards } from './lib/cards.mjs';
-import { archivePage, editionPage, storyPage } from './lib/html.mjs';
+import { archivePage, editionPage, storyPage, textPage } from './lib/html.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FEED = resolve(process.env.FEED_DIR ?? join(HERE, '..'));
@@ -74,5 +74,14 @@ if (shown.length) {
   const latest = shown[0];
   write(join(OUT, 'index.html'), editionPage({ briefing: latest.briefing, ed: latest, site, isFront: true }));
   write(join(OUT, 'archive', 'index.html'), archivePage({ editions: shown, site }));
+}
+// Plain pages, also linked from the app.
+const cardImage = shown[0] ? `${site.base}/${shown[0].dir}/card.png` : undefined;
+for (const [slug, title, description] of [
+  ['about', 'How this is made', 'How The World Synthesis is written, sourced and corrected.'],
+  ['privacy', 'Privacy policy', 'What the World Synthesis app and website collect, and what they do not.'],
+]) {
+  const md = readFileSync(new URL(`./content/${slug}.md`, import.meta.url), 'utf8');
+  write(join(OUT, slug, 'index.html'), textPage({ md, slug, title, description, site, image: cardImage }));
 }
 console.log(`site built in ${((Date.now() - t0) / 1000).toFixed(1)}s → ${OUT}`);

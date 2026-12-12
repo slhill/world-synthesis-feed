@@ -74,7 +74,7 @@ function footer(root, extra = '') {
   return `<footer class="foot">
   ${extra}
   <p><strong>How this is made.</strong> Each morning an AI model (Claude, by Anthropic) reads newspapers and broadcasters around the world in their own languages, and writes up what they agree on and where they differ. It names the outlets it read, and it can make mistakes.</p>
-  <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20">Report an error</a> · <a href="${root}">Latest edition</a> · <a href="${root}archive/">Archive</a></p>
+  <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20">Report an error</a> · <a href="${root}about/">How this is made</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}">Latest edition</a> · <a href="${root}archive/">Archive</a></p>
 </footer>`;
 }
 
@@ -316,6 +316,67 @@ ${topbar(root)}
 <ul class="archive">${editions
     .map((ed) => `<li><a href="${root}${ed.dir}/"><time>${esc(ed.date_long)}</time>${(ed.headlines ?? []).slice(0, 2).map((h) => `<span>${esc(plain(h))}</span>`).join('')}</a></li>`)
     .join('')}</ul>
+</main>
+${footer(root)}
+</body></html>`;
+}
+
+// ---------- plain text pages (how this is made, privacy) ----------
+
+/** Minimal Markdown: # and ## headings, paragraphs, nested "- " lists, **bold**, *italic*, [links](url). */
+function markdown(md) {
+  const inline = (t) =>
+    esc(t)
+      .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>')
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  const out = [];
+  const stack = [];
+  let para = [];
+  const flushPara = () => {
+    if (para.length) out.push(`<p>${inline(para.join(' '))}</p>`);
+    para = [];
+  };
+  const closeTo = (depth) => {
+    while (stack.length > depth) out.push(stack.pop() === 'li' ? '</li>' : '</ul>');
+  };
+  for (const raw of md.split('\n')) {
+    const item = raw.match(/^(\s*)- (.*)$/);
+    if (item) {
+      flushPara();
+      const depth = Math.floor(item[1].length / 2) * 2 + 2; // ul + li per level
+      if (stack.length < depth - 1) {
+        out.push('<ul>');
+        stack.push('ul');
+      } else closeTo(depth - 1);
+      out.push(`<li>${inline(item[2])}`);
+      stack.push('li');
+      continue;
+    }
+    if (stack.length && raw.match(/^\s+\S/)) {
+      out.push(` ${inline(raw.trim())}`);
+      continue;
+    }
+    closeTo(0);
+    const h = raw.match(/^(#{1,2}) (.*)$/);
+    if (h) {
+      flushPara();
+      out.push(h[1] === '#' ? `<h1>${inline(h[2])}</h1>` : `<h2>${inline(h[2])}</h2>`);
+    } else if (!raw.trim()) flushPara();
+    else para.push(raw.trim());
+  }
+  flushPara();
+  closeTo(0);
+  return out.join('\n');
+}
+
+export function textPage({ md, slug, title, description, site, image }) {
+  const root = '../';
+  return `${head({ title: `${title} · The World Synthesis`, description, url: `${site.base}/${slug}/`, image, type: 'website', root })}
+<body>
+${topbar(root)}
+<main class="prose">
+${markdown(md)}
 </main>
 ${footer(root)}
 </body></html>`;
