@@ -16,7 +16,7 @@ const PH_HOST = CONFIG.posthogHost || 'https://eu.i.posthog.com';
 const ANALYTICS = PH_KEY
   ? `<script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-posthog.init(${JSON.stringify(PH_KEY)}, { api_host: ${JSON.stringify(PH_HOST)}, defaults: '2026-08-30', cookieless_mode: 'always', person_profiles: 'identified_only', autocapture: false, disable_session_recording: true, disable_surveys: true });
+posthog.init(${JSON.stringify(PH_KEY)}, { api_host: ${JSON.stringify(PH_HOST)}, defaults: '2026-08-30', cookieless_mode: 'always', person_profiles: 'identified_only', autocapture: false, disable_session_recording: true, disable_surveys: true, capture_exceptions: true });
 </script>`
   : '';
 
@@ -70,12 +70,23 @@ function topbar(root, right = '') {
   return `<header class="top"><a class="mark" href="${root}">World<i></i>Synthesis</a>${right}</header>`;
 }
 
+// Click events for links marked data-ph (event name) and data-ph-target (what was clicked).
+const TRACK_JS = `<script>
+document.addEventListener('click', (e) => {
+  const el = e.target.closest && e.target.closest('[data-ph]');
+  if (!el) return;
+  const props = el.dataset.phTarget ? { target: el.dataset.phTarget } : {};
+  window.posthog?.capture(el.dataset.ph, props);
+});
+</script>`;
+
 function footer(root, extra = '') {
   return `<footer class="foot">
   ${extra}
   <p><strong>How this is made.</strong> Each morning an AI model (Claude, by Anthropic) reads newspapers and broadcasters around the world in their own languages, and writes up what they agree on and where they differ. It names the outlets it read, and it can make mistakes.</p>
-  <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20">Report an error</a> · <a href="${root}about/">How this is made</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}">Latest edition</a> · <a href="${root}archive/">Archive</a></p>
-</footer>`;
+  <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20" data-ph="report_error_clicked">Report an error</a> · <a href="${root}about/">How this is made</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}">Latest edition</a> · <a href="${root}archive/">Archive</a></p>
+</footer>
+${TRACK_JS}`;
 }
 
 function shareBar({ url, title, image, text, what }) {
@@ -246,7 +257,7 @@ export function editionPage({ briefing, ed, site, isFront }) {
       const t = tintOf({ kicker: s.kicker, place: s.place });
       // The lead shows its photo when the routine found a freely licensed one, as in the PDF.
       const pic = i === 0 && s.image?.file ? `${prefix}${s.image.file}` : `${storyLink(i)}map.png`;
-      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyLink(i)}" style="--t:${t}"><img src="${esc(pic)}" width="1600" height="800" alt="${esc(i === 0 ? s.image?.caption ?? '' : '')}" loading="${i < 2 ? 'eager' : 'lazy'}"><div>${i === 0 && s.image?.credit ? `<p class="credit">${esc(s.image.credit)}</p>` : ''}<span class="chip" style="--t:${t}"><i></i>${esc(storyKicker(s))}</span><h3>${esc(plain(s.title))}</h3>${s.dek ? `<p>${rich(s.dek)}</p>` : ''}</div></a>`;
+      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyLink(i)}" data-ph="story_card_clicked" data-ph-target="${i + 1}" style="--t:${t}"><img src="${esc(pic)}" width="1600" height="800" alt="${esc(i === 0 ? s.image?.caption ?? '' : '')}" loading="${i < 2 ? 'eager' : 'lazy'}"><div>${i === 0 && s.image?.credit ? `<p class="credit">${esc(s.image.credit)}</p>` : ''}<span class="chip" style="--t:${t}"><i></i>${esc(storyKicker(s))}</span><h3>${esc(plain(s.title))}</h3>${s.dek ? `<p>${rich(s.dek)}</p>` : ''}</div></a>`;
     })
     .join('');
 
@@ -274,7 +285,7 @@ export function editionPage({ briefing, ed, site, isFront }) {
     : '';
   const sources = briefing.sources?.length
     ? `<div class="sources">${briefing.sources
-        .map((r) => `<div><h4>${esc(r.region)}</h4><p>${r.items.map((s) => (s.url ? `<a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a>` : esc(s.name))).join(', ')}</p></div>`)
+        .map((r) => `<div><h4>${esc(r.region)}</h4><p>${r.items.map((s) => (s.url ? `<a href="${esc(s.url)}" rel="noopener" data-ph="source_link_clicked" data-ph-target="${esc(s.name)}">${esc(s.name)}</a>` : esc(s.name))).join(', ')}</p></div>`)
         .join('')}</div>${briefing.gaps ? `<p class="note">${esc(briefing.gaps)}</p>` : ''}`
     : '';
 

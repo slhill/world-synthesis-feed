@@ -11,6 +11,9 @@ import { fileURLToPath } from 'node:url';
 
 import { editionCard, editionGlobe, storyCards } from './lib/cards.mjs';
 import { archivePage, editionPage, storyPage, textPage } from './lib/html.mjs';
+import { buildLog } from './lib/build-log.mjs';
+
+const log = await buildLog();
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FEED = resolve(process.env.FEED_DIR ?? join(HERE, '..'));
@@ -33,12 +36,14 @@ for (const e of index.editions ?? []) {
   const file = join(FEED, e.json);
   if (!existsSync(file)) {
     console.warn(`skip ${e.date}: ${e.json} not found`);
+    log.warn('edition skipped: feed file not found', { edition: e.date });
     continue;
   }
   try {
     editions.push({ ...e, dir: dirname(e.json), briefing: JSON.parse(readFileSync(file, 'utf8')) });
   } catch (err) {
     console.warn(`skip ${e.date}: ${err.message}`);
+    log.warn('edition skipped: feed file could not be parsed', { edition: e.date });
   }
 }
 // A real edition replaces the bundled sample on the public site.
@@ -68,6 +73,7 @@ for (const ed of shown) {
     write(join(sdir, 'map.png'), img.hero);
   }
   console.log(`built ${ed.dir}: ${briefing.stories.length} stories`);
+  log.info('edition built', { edition: ed.dir, stories: briefing.stories.length });
 }
 
 if (shown.length) {
@@ -85,3 +91,6 @@ for (const [slug, title, description] of [
   write(join(OUT, slug, 'index.html'), textPage({ md, slug, title, description, site, image: cardImage }));
 }
 console.log(`site built in ${((Date.now() - t0) / 1000).toFixed(1)}s → ${OUT}`);
+log.info('site build finished', { editions: shown.length, duration_ms: Date.now() - t0 });
+// Flush the exported lines once, with a bounded wait, before the process exits.
+await log.shutdown();
