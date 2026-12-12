@@ -18,7 +18,7 @@ const OUT = resolve(FEED, process.env.SITE_OUT ?? '_site');
 const base = (process.env.SITE_URL ?? 'https://slhill.github.io/world-synthesis-feed').replace(/\/$/, '');
 const site = { base, host: base.replace(/^https?:\/\//, '') };
 
-const SKIP = new Set(['site', '.github', '.git', 'node_modules', '_site']);
+const SKIP = new Set(['site', 'tools', '.github', '.git', 'node_modules', '_site', 'README.md']);
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 for (const name of readdirSync(FEED)) {

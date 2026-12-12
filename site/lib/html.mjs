@@ -36,6 +36,27 @@ const rich = (s) =>
     .replace(/\*([^*]+)\*/g, '<em>$1</em>');
 
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
+/** "https://www.haaretz.co.il/…" → "haaretz.co.il"; empty for anything that is not http(s). */
+const hostOf = (url) => (/^https?:\/\/([^/?#:@\s]+)/i.exec(String(url ?? ''))?.[1] ?? '').toLowerCase().replace(/^www\./, '');
+
+/**
+ * Links to the original articles ("links": [{outlet, url, title?, lang?}]),
+ * as a row of outlet chips. Only http(s) links, each once, at most four.
+ */
+function sourceLinks(links, tint, where, heading = '') {
+  const seen = new Set();
+  const list = (Array.isArray(links) ? links : []).filter((l) => l && hostOf(l.url) && !seen.has(l.url) && seen.add(l.url)).slice(0, 4);
+  if (!list.length) return '';
+  const a = list
+    .map((l) => {
+      const outlet = String(l.outlet || hostOf(l.url)).trim();
+      const label = `${outlet} article${l.title ? `: ${l.title}` : ''}${l.lang ? ` (${l.lang})` : ''}`;
+      return `<a class="src" href="${esc(l.url)}" target="_blank" rel="noopener nofollow" title="${esc(label)}" data-outlet="${esc(outlet)}" data-where="${where}">${esc(outlet)}${l.lang ? `<span> · ${esc(l.lang)}</span>` : ''}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a>`;
+    })
+    .join('');
+  return `<div class="srcs" style="--t:${tint}">${heading ? `<h4>${heading}</h4>` : ''}${a}</div>`;
+}
 const tintOf = (opts) => pal.region[regionOf(opts)];
 
 function head({ title, description, url, image, imageW = 1200, imageH = 630, type = 'article', root }) {
@@ -92,6 +113,7 @@ function shareBar({ url, title, image, text, what }) {
 }
 
 const SHARE_JS = `<script>
+for (const a of document.querySelectorAll('a.src')) a.addEventListener('click', () => window.posthog?.capture('article_opened', { outlet: a.dataset.outlet, host: a.hostname.replace(/^www\\./, ''), where: a.dataset.where }));
 for (const bar of document.querySelectorAll('.share')) {
   const url = bar.dataset.url, title = bar.dataset.title;
   for (const el of bar.querySelectorAll('[data-via]')) el.addEventListener('click', () => window.posthog?.capture('shared', { what: bar.dataset.what, via: el.dataset.via, url }));
@@ -189,7 +211,7 @@ export function storyPage({ briefing, story, n, ed, site }) {
 <div class="views">${views
         .map((v) => {
           const t = tintOf({ kicker: v.who });
-          return `<blockquote style="--t:${t}"><cite>${esc(v.who.replace(/:\s*$/, ''))}</cite><p>${rich(cap(v.view))}</p></blockquote>`;
+          return `<blockquote style="--t:${t}"><cite>${esc(v.who.replace(/:\s*$/, ''))}</cite><p>${rich(cap(v.view))}</p>${sourceLinks(v.links, t, 'view')}</blockquote>`;
         })
         .join('')}</div></section>`
     : '';
@@ -210,6 +232,7 @@ ${topbar(root, `<a class="date" href="../../">${esc(briefing.edition.date_long)}
 ${story.dek ? `<p class="dek">${rich(story.dek)}</p>` : ''}
 ${photo(story.image, '../../')}
 ${(story.facts ?? []).map((f) => `<p>${rich(f)}</p>`).join('\n')}
+${sourceLinks(story.links, tint, 'story', 'Original reporting')}
 ${graphics(story, tint)}
 ${viewsHtml}
 ${shareBar({ url, title: plain(story.title), image: 'share.png', text: shareText, what: 'story' })}
@@ -221,8 +244,8 @@ ${SHARE_JS}
 </body></html>`;
 }
 
-function lineItem({ title, text, where, why, tint, image, base = '' }) {
-  return `<li class="item" style="--t:${tint}">${where ? `<span class="where">${esc(where)}</span>` : ''}${title ? `<h4>${rich(title)}</h4>` : ''}${photo(image, base, 'photo small')}${text ? `<p>${rich(text)}</p>` : ''}${why ? `<p class="why">${rich(why)}</p>` : ''}</li>`;
+function lineItem({ title, text, where, why, tint, image, base = '', links, kind = 'item' }) {
+  return `<li class="item" style="--t:${tint}">${where ? `<span class="where">${esc(where)}</span>` : ''}${title ? `<h4>${rich(title)}</h4>` : ''}${photo(image, base, 'photo small')}${text ? `<p>${rich(text)}</p>` : ''}${why ? `<p class="why">${rich(why)}</p>` : ''}${sourceLinks(links, tint, kind)}</li>`;
 }
 
 export function editionPage({ briefing, ed, site, isFront }) {
@@ -254,7 +277,7 @@ export function editionPage({ briefing, ed, site, isFront }) {
   const list = (items) => (items?.length ? `<ul class="items">${items.join('')}</ul>` : '');
 
   const missing = list(
-    (briefing.missing ?? []).map((m) => lineItem({ where: m.where, title: m.title, text: m.text, why: m.evidence ?? m.why, tint: tintOf({ kicker: m.where, place: m.place }), image: m.image, base: prefix })),
+    (briefing.missing ?? []).map((m) => lineItem({ where: m.where, title: m.title, text: m.text, why: m.evidence ?? m.why, tint: tintOf({ kicker: m.where, place: m.place }), image: m.image, base: prefix, links: m.links, kind: 'missing' })),
   );
   const byRegion = new Map();
   for (const r of briefing.roundup ?? []) {
@@ -265,16 +288,16 @@ export function editionPage({ briefing, ed, site, isFront }) {
   const world = [...byRegion]
     .map(
       ([reg, rs]) =>
-        `<h4 class="region">${chip(REGION_LABEL[reg], pal.region[reg])}</h4><ul class="items">${rs.map((r) => lineItem({ title: r.where, text: r.text, tint: pal.region[reg] })).join('')}</ul>`,
+        `<h4 class="region">${chip(REGION_LABEL[reg], pal.region[reg])}</h4><ul class="items">${rs.map((r) => lineItem({ title: r.where, text: r.text, tint: pal.region[reg], links: r.links, kind: 'world' })).join('')}</ul>`,
     )
     .join('');
-  const items = (arr) => list((arr ?? []).map((x) => lineItem({ where: [x.field, x.where].filter(Boolean).join(' · '), title: x.title, text: x.text, tint: tintOf({ kicker: x.field ?? x.where }), image: x.image, base: prefix })));
+  const items = (arr, kind) => list((arr ?? []).map((x) => lineItem({ where: [x.field, x.where].filter(Boolean).join(' · '), title: x.title, text: x.text, tint: tintOf({ kicker: x.field ?? x.where }), image: x.image, base: prefix, links: x.links, kind })));
   const week = briefing.week?.length
     ? `<ul class="week">${briefing.week.map((w) => `<li><time>${esc(w.date)}</time><span>${w.where ? `<b>${esc(w.where)}</b> ` : ''}${esc(w.text)}</span></li>`).join('')}</ul>`
     : '';
   const sources = briefing.sources?.length
     ? `<div class="sources">${briefing.sources
-        .map((r) => `<div><h4>${esc(r.region)}</h4><p>${r.items.map((s) => (s.url ? `<a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a>` : esc(s.name))).join(', ')}</p></div>`)
+        .map((r) => `<div><h4>${esc(r.region)}</h4><p>${r.items.map((s) => (s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a>` : esc(s.name))).join(', ')}</p></div>`)
         .join('')}</div>${briefing.gaps ? `<p class="note">${esc(briefing.gaps)}</p>` : ''}`
     : '';
 
@@ -295,9 +318,9 @@ ${shareBar({ url, title: `The World Synthesis · ${e.date_long}`, image: `${pref
 <section><h2 class="eyebrow">Top stories</h2><h3 class="sub">What happened</h3><div class="cards">${cards}</div></section>
 ${section('missing', 'Under the radar', 'Missing from the world’s front pages', missing)}
 ${section('world', 'Around the world', 'Elsewhere today', world)}
-${section('opinion', 'Opinion', 'What commentators are arguing', items(briefing.opinion))}
-${section('business', 'Business', 'Money and markets', items(briefing.business))}
-${section('science', 'Science', 'Discoveries and research', items(briefing.science))}
+${section('opinion', 'Opinion', 'What commentators are arguing', items(briefing.opinion, 'opinion'))}
+${section('business', 'Business', 'Money and markets', items(briefing.business, 'business'))}
+${section('science', 'Science', 'Discoveries and research', items(briefing.science, 'science'))}
 ${section('week', 'Week ahead', 'Coming up', week)}
 ${section('sources', 'Sources', 'Who we read today', sources)}
 </main>

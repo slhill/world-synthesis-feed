@@ -154,3 +154,13 @@ blockquote p { margin: 0; font-size: 17px; line-height: 1.5; }
 .prose li { margin: 6px 0; }
 .prose strong { color: var(--ink); }
 .prose a { color: var(--accent); }
+
+/* Links to the original articles */
+.srcs { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
+.srcs h4 { flex-basis: 100%; margin: 0 0 2px; font: 700 11px/1.2 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.srcs a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px 6px 12px; border-radius: 999px; font: 600 14px/1.2 var(--body); color: var(--ink); text-decoration: none; background: color-mix(in srgb, var(--t) 13%, transparent); border: 1px solid color-mix(in srgb, var(--t) 30%, transparent); }
+.srcs a:hover, .srcs a:focus-visible { background: color-mix(in srgb, var(--t) 24%, transparent); }
+.srcs a span { color: var(--muted); font-weight: 500; }
+.srcs svg { width: 13px; height: 13px; fill: none; stroke: var(--t); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+blockquote .srcs, .item .srcs { margin-top: 12px; }
+blockquote .srcs a, .item .srcs a { font-size: 13px; padding: 5px 9px 5px 11px; }
