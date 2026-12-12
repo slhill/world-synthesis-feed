@@ -4,7 +4,22 @@
 import { clip, plain, storyKicker } from './cards.mjs';
 import { PALETTE, REGION_LABEL, regionOf } from './regions.mjs';
 
+import { readFileSync } from 'node:fs';
+
 const pal = PALETTE.dark;
+const CONFIG = JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
+const PH_KEY = (process.env.POSTHOG_KEY ?? CONFIG.posthogKey ?? '').trim();
+const PH_HOST = CONFIG.posthogHost || 'https://eu.i.posthog.com';
+
+// Anonymous page analytics (PostHog EU). Cookieless: no cookies or browser storage;
+// PostHog counts unique visitors with a daily server-side hash. Off without a key.
+const ANALYTICS = PH_KEY
+  ? `<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init(${JSON.stringify(PH_KEY)}, { api_host: ${JSON.stringify(PH_HOST)}, defaults: '2026-08-30', cookieless_mode: 'always', person_profiles: 'identified_only', autocapture: false, disable_session_recording: true, disable_surveys: true });
+</script>`
+  : '';
+
 const REPO = 'https://github.com/slhill/world-synthesis-feed';
 
 export const esc = (s) =>
@@ -47,6 +62,7 @@ function head({ title, description, url, image, imageW = 1200, imageH = 630, typ
 <meta name="twitter:image" content="${esc(image)}">
 <link rel="icon" href="${root}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${root}site.css">
+${ANALYTICS}
 </head>`;
 }
 
@@ -62,28 +78,36 @@ function footer(root, extra = '') {
 </footer>`;
 }
 
-function shareBar({ url, title, image, text }) {
+function shareBar({ url, title, image, text, what }) {
   const t = encodeURIComponent(text);
   const u = encodeURIComponent(url);
-  return `<div class="share" data-url="${esc(url)}" data-title="${esc(title)}">
-  <button class="btn primary" data-act="share" hidden>Share</button>
-  <button class="btn" data-act="copy">Copy link</button>
-  <a class="btn" href="${esc(image)}" download>Download image</a>
-  <a class="btn" href="https://bsky.app/intent/compose?text=${encodeURIComponent(`${text} ${url}`)}" target="_blank" rel="noopener">Bluesky</a>
-  <a class="btn" href="https://x.com/intent/post?text=${t}&amp;url=${u}" target="_blank" rel="noopener">X</a>
-  <a class="btn" href="https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}" target="_blank" rel="noopener">WhatsApp</a>
+  return `<div class="share" data-url="${esc(url)}" data-title="${esc(title)}" data-what="${what}">
+  <button class="btn primary" data-act="share" data-via="native" hidden>Share</button>
+  <button class="btn" data-act="copy" data-via="copy">Copy link</button>
+  <a class="btn" href="${esc(image)}" download data-via="image">Download image</a>
+  <a class="btn" href="https://bsky.app/intent/compose?text=${encodeURIComponent(`${text} ${url}`)}" target="_blank" rel="noopener" data-via="bluesky">Bluesky</a>
+  <a class="btn" href="https://x.com/intent/post?text=${t}&amp;url=${u}" target="_blank" rel="noopener" data-via="x">X</a>
+  <a class="btn" href="https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}" target="_blank" rel="noopener" data-via="whatsapp">WhatsApp</a>
 </div>`;
 }
 
 const SHARE_JS = `<script>
 for (const bar of document.querySelectorAll('.share')) {
   const url = bar.dataset.url, title = bar.dataset.title;
+  for (const el of bar.querySelectorAll('[data-via]')) el.addEventListener('click', () => window.posthog?.capture('shared', { what: bar.dataset.what, via: el.dataset.via, url }));
   const native = bar.querySelector('[data-act=share]');
   if (navigator.share) { native.hidden = false; native.onclick = () => navigator.share({ title, url }).catch(() => {}); }
   const copy = bar.querySelector('[data-act=copy]');
   copy.onclick = async () => { try { await navigator.clipboard.writeText(url); copy.textContent = 'Copied'; setTimeout(() => (copy.textContent = 'Copy link'), 1600); } catch {} };
 }
 </script>`;
+
+/** A freely licensed photo from the routine, with its caption and credit. `base` leads to the edition folder. */
+function photo(image, base, cls = 'photo') {
+  if (!image?.file) return '';
+  const cap = [image.caption && esc(image.caption), image.credit && `<span>${esc(image.credit)}</span>`].filter(Boolean).join(' ');
+  return `<figure class="${cls}"><img src="${esc(base + image.file)}" alt="${esc(image.caption ?? '')}" loading="lazy">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
+}
 
 function chip(text, tint) {
   return `<span class="chip" style="--t:${tint}"><i></i>${esc(text)}</span>`;
@@ -184,10 +208,11 @@ ${topbar(root, `<a class="date" href="../../">${esc(briefing.edition.date_long)}
 <h1>${esc(plain(story.title))}</h1>
 <i class="rule" style="background:${tint}"></i>
 ${story.dek ? `<p class="dek">${rich(story.dek)}</p>` : ''}
+${photo(story.image, '../../')}
 ${(story.facts ?? []).map((f) => `<p>${rich(f)}</p>`).join('\n')}
 ${graphics(story, tint)}
 ${viewsHtml}
-${shareBar({ url, title: plain(story.title), image: 'share.png', text: shareText })}
+${shareBar({ url, title: plain(story.title), image: 'share.png', text: shareText, what: 'story' })}
 ${nav}
 </article>
 </main>
@@ -196,8 +221,8 @@ ${SHARE_JS}
 </body></html>`;
 }
 
-function lineItem({ title, text, where, why, tint }) {
-  return `<li class="item" style="--t:${tint}">${where ? `<span class="where">${esc(where)}</span>` : ''}${title ? `<h4>${rich(title)}</h4>` : ''}${text ? `<p>${rich(text)}</p>` : ''}${why ? `<p class="why">${rich(why)}</p>` : ''}</li>`;
+function lineItem({ title, text, where, why, tint, image, base = '' }) {
+  return `<li class="item" style="--t:${tint}">${where ? `<span class="where">${esc(where)}</span>` : ''}${title ? `<h4>${rich(title)}</h4>` : ''}${photo(image, base, 'photo small')}${text ? `<p>${rich(text)}</p>` : ''}${why ? `<p class="why">${rich(why)}</p>` : ''}</li>`;
 }
 
 export function editionPage({ briefing, ed, site, isFront }) {
@@ -219,7 +244,9 @@ export function editionPage({ briefing, ed, site, isFront }) {
   const cards = briefing.stories
     .map((s, i) => {
       const t = tintOf({ kicker: s.kicker, place: s.place });
-      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyLink(i)}" style="--t:${t}"><img src="${storyLink(i)}map.png" width="1600" height="800" alt="" loading="${i < 2 ? 'eager' : 'lazy'}"><div><span class="chip" style="--t:${t}"><i></i>${esc(storyKicker(s))}</span><h3>${esc(plain(s.title))}</h3>${s.dek ? `<p>${rich(s.dek)}</p>` : ''}</div></a>`;
+      // The lead shows its photo when the routine found a freely licensed one, as in the PDF.
+      const pic = i === 0 && s.image?.file ? `${prefix}${s.image.file}` : `${storyLink(i)}map.png`;
+      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyLink(i)}" style="--t:${t}"><img src="${esc(pic)}" width="1600" height="800" alt="${esc(i === 0 ? s.image?.caption ?? '' : '')}" loading="${i < 2 ? 'eager' : 'lazy'}"><div>${i === 0 && s.image?.credit ? `<p class="credit">${esc(s.image.credit)}</p>` : ''}<span class="chip" style="--t:${t}"><i></i>${esc(storyKicker(s))}</span><h3>${esc(plain(s.title))}</h3>${s.dek ? `<p>${rich(s.dek)}</p>` : ''}</div></a>`;
     })
     .join('');
 
@@ -227,7 +254,7 @@ export function editionPage({ briefing, ed, site, isFront }) {
   const list = (items) => (items?.length ? `<ul class="items">${items.join('')}</ul>` : '');
 
   const missing = list(
-    (briefing.missing ?? []).map((m) => lineItem({ where: m.where, title: m.title, text: m.text, why: m.evidence ?? m.why, tint: tintOf({ kicker: m.where, place: m.place }) })),
+    (briefing.missing ?? []).map((m) => lineItem({ where: m.where, title: m.title, text: m.text, why: m.evidence ?? m.why, tint: tintOf({ kicker: m.where, place: m.place }), image: m.image, base: prefix })),
   );
   const byRegion = new Map();
   for (const r of briefing.roundup ?? []) {
@@ -241,7 +268,7 @@ export function editionPage({ briefing, ed, site, isFront }) {
         `<h4 class="region">${chip(REGION_LABEL[reg], pal.region[reg])}</h4><ul class="items">${rs.map((r) => lineItem({ title: r.where, text: r.text, tint: pal.region[reg] })).join('')}</ul>`,
     )
     .join('');
-  const items = (arr) => list((arr ?? []).map((x) => lineItem({ where: [x.field, x.where].filter(Boolean).join(' · '), title: x.title, text: x.text, tint: tintOf({ kicker: x.field ?? x.where }) })));
+  const items = (arr) => list((arr ?? []).map((x) => lineItem({ where: [x.field, x.where].filter(Boolean).join(' · '), title: x.title, text: x.text, tint: tintOf({ kicker: x.field ?? x.where }), image: x.image, base: prefix })));
   const week = briefing.week?.length
     ? `<ul class="week">${briefing.week.map((w) => `<li><time>${esc(w.date)}</time><span>${w.where ? `<b>${esc(w.where)}</b> ` : ''}${esc(w.text)}</span></li>`).join('')}</ul>`
     : '';
@@ -264,7 +291,7 @@ ${e.coverage ? `<p class="coverage">${esc(e.coverage)}</p>` : ''}
 <img class="globe" src="${prefix}globe.png" width="900" height="900" alt="Globe showing the countries in today's top stories">
 </div>
 ${brief ? `<section><h2 class="eyebrow">Today in brief</h2><ol class="brief">${brief}</ol></section>` : ''}
-${shareBar({ url, title: `The World Synthesis · ${e.date_long}`, image: `${prefix}card.png`, text: `The world press, read in its own languages: ${e.date_long}` })}
+${shareBar({ url, title: `The World Synthesis · ${e.date_long}`, image: `${prefix}card.png`, text: `The world press, read in its own languages: ${e.date_long}`, what: 'edition' })}
 <section><h2 class="eyebrow">Top stories</h2><h3 class="sub">What happened</h3><div class="cards">${cards}</div></section>
 ${section('missing', 'Under the radar', 'Missing from the world’s front pages', missing)}
 ${section('world', 'Around the world', 'Elsewhere today', world)}
