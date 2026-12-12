@@ -1,0 +1,295 @@
+// HTML for the public pages: one per story, one per edition, and the front page.
+// Plain static HTML with a little JavaScript for the share buttons; no tracking,
+// no third-party requests.
+import { clip, plain, storyKicker } from './cards.mjs';
+import { PALETTE, REGION_LABEL, regionOf } from './regions.mjs';
+
+const pal = PALETTE.dark;
+const REPO = 'https://github.com/slhill/world-synthesis-feed';
+
+export const esc = (s) =>
+  String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+
+/** The routine's **bold** and *italic*, as HTML. */
+const rich = (s) =>
+  esc(s)
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const tintOf = (opts) => pal.region[regionOf(opts)];
+
+function head({ title, description, url, image, imageW = 1200, imageH = 630, type = 'article', root }) {
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<link rel="canonical" href="${esc(url)}">
+<meta name="theme-color" content="${pal.bg}">
+<meta property="og:site_name" content="The World Synthesis">
+<meta property="og:type" content="${type}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${esc(url)}">
+<meta property="og:image" content="${esc(image)}">
+<meta property="og:image:width" content="${imageW}">
+<meta property="og:image:height" content="${imageH}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${esc(image)}">
+<link rel="icon" href="${root}favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="${root}site.css">
+</head>`;
+}
+
+function topbar(root, right = '') {
+  return `<header class="top"><a class="mark" href="${root}">World<i></i>Synthesis</a>${right}</header>`;
+}
+
+function footer(root, extra = '') {
+  return `<footer class="foot">
+  ${extra}
+  <p><strong>How this is made.</strong> Each morning an AI model (Claude, by Anthropic) reads newspapers and broadcasters around the world in their own languages, and writes up what they agree on and where they differ. It names the outlets it read, and it can make mistakes.</p>
+  <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20">Report an error</a> · <a href="${root}">Latest edition</a> · <a href="${root}archive/">Archive</a></p>
+</footer>`;
+}
+
+function shareBar({ url, title, image, text }) {
+  const t = encodeURIComponent(text);
+  const u = encodeURIComponent(url);
+  return `<div class="share" data-url="${esc(url)}" data-title="${esc(title)}">
+  <button class="btn primary" data-act="share" hidden>Share</button>
+  <button class="btn" data-act="copy">Copy link</button>
+  <a class="btn" href="${esc(image)}" download>Download image</a>
+  <a class="btn" href="https://bsky.app/intent/compose?text=${encodeURIComponent(`${text} ${url}`)}" target="_blank" rel="noopener">Bluesky</a>
+  <a class="btn" href="https://x.com/intent/post?text=${t}&amp;url=${u}" target="_blank" rel="noopener">X</a>
+  <a class="btn" href="https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}" target="_blank" rel="noopener">WhatsApp</a>
+</div>`;
+}
+
+const SHARE_JS = `<script>
+for (const bar of document.querySelectorAll('.share')) {
+  const url = bar.dataset.url, title = bar.dataset.title;
+  const native = bar.querySelector('[data-act=share]');
+  if (navigator.share) { native.hidden = false; native.onclick = () => navigator.share({ title, url }).catch(() => {}); }
+  const copy = bar.querySelector('[data-act=copy]');
+  copy.onclick = async () => { try { await navigator.clipboard.writeText(url); copy.textContent = 'Copied'; setTimeout(() => (copy.textContent = 'Copy link'), 1600); } catch {} };
+}
+</script>`;
+
+function chip(text, tint) {
+  return `<span class="chip" style="--t:${tint}"><i></i>${esc(text)}</span>`;
+}
+
+// ---------- graphics ----------
+
+function stats(list) {
+  if (!list?.length) return '';
+  return `<div class="stats">${list.map((s) => `<div><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join('')}</div>`;
+}
+
+function bars(ch, tint) {
+  if (!ch?.bars?.length) return '';
+  const max = Math.max(...ch.bars.map((b) => b.value), ch.mark ?? 0) || 1;
+  const mark = ch.mark != null ? `<i class="mark-line" style="left:${(ch.mark / max) * 100}%"></i>` : '';
+  return `<figure class="panel"><figcaption>${esc(ch.title)}</figcaption>${ch.bars
+    .map(
+      (b) =>
+        `<div class="bar"><div class="bl"><span>${esc(b.label)}</span><b${b.highlight !== false ? ` style="color:${tint}"` : ''}>${esc(b.value.toLocaleString('en-GB'))}</b></div><div class="track">${mark}<i style="width:${(b.value / max) * 100}%;background:${b.highlight ? tint : pal.muted}"></i></div></div>`,
+    )
+    .join('')}${ch.mark_label ? `<p class="note">${esc(ch.mark_label)}</p>` : ''}${ch.source ? `<p class="src">${esc(ch.source)}</p>` : ''}</figure>`;
+}
+
+function line(ch, tint) {
+  const pts = ch?.points ?? [];
+  if (pts.length < 2) return '';
+  const W = 600, H = 180, P = 8;
+  const ys = pts.map((p) => p.y);
+  const lo = Math.min(...ys), hi = Math.max(...ys), span = hi - lo || 1;
+  const xy = pts.map((p, i) => [P + (i / (pts.length - 1)) * (W - 2 * P), P + (1 - (p.y - lo) / span) * (H - 2 * P)]);
+  const d = xy.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join('');
+  const last = pts[pts.length - 1];
+  return `<figure class="panel"><figcaption>${esc(ch.title)}${ch.unit ? ` <span>(${esc(ch.unit)})</span>` : ''}</figcaption>
+<svg viewBox="0 0 ${W} ${H}" class="spark" preserveAspectRatio="none"><path d="${d}L${W - P} ${H}L${P} ${H}Z" fill="${tint}" fill-opacity=".12"/><path d="${d}" fill="none" stroke="${tint}" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+<div class="axis"><span>${esc(pts[0].x)}</span><span>${esc(last.x)}: <b>${esc(last.label ?? last.y)}</b></span></div>${ch.source ? `<p class="src">${esc(ch.source)}</p>` : ''}</figure>`;
+}
+
+function seats(s, tint) {
+  if (!s?.parties?.length) return '';
+  const total = s.total || s.parties.reduce((a, p) => a + p.seats, 0);
+  const colors = [tint, pal.faint, pal.muted, pal.land];
+  const cols = s.parties.map((p, i) => p.color ?? colors[i % colors.length]);
+  return `<figure class="panel"><figcaption>${esc(s.title)}</figcaption><div class="seats">${s.parties
+    .map((p, i) => `<i style="flex:${p.seats};background:${cols[i]}"></i>`)
+    .join('')}${s.majority ? `<b class="maj" style="left:${(s.majority / total) * 100}%"></b>` : ''}</div><ul class="legend">${s.parties
+    .map((p, i) => `<li><i style="background:${cols[i]}"></i>${esc(p.name)} <b>${p.seats}</b></li>`)
+    .join('')}</ul>${s.majority ? `<p class="note">Majority: ${s.majority}</p>` : ''}${s.source ? `<p class="src">${esc(s.source)}</p>` : ''}</figure>`;
+}
+
+function timeline(list, tint) {
+  if (!list?.length) return '';
+  return `<figure class="panel"><figcaption>How we got here</figcaption><ol class="timeline" style="--t:${tint}">${list
+    .map((e) => `<li><time>${esc(e.date)}</time><span>${esc(e.text)}</span></li>`)
+    .join('')}</ol></figure>`;
+}
+
+function graphics(g, tint) {
+  return [stats(g.stats), bars(g.chart, tint), line(g.line, tint), seats(g.seats, tint), timeline(g.timeline, tint)].join('');
+}
+
+// ---------- pages ----------
+
+export function storyPage({ briefing, story, n, ed, site }) {
+  const root = '../../../';
+  const url = `${site.base}/${ed.dir}/s/${n}/`;
+  const region = regionOf({ kicker: story.kicker, place: story.place });
+  const tint = pal.region[region];
+  const description = plain(story.dek || story.facts?.[0] || '');
+  const stories = briefing.stories;
+  const prev = n > 1 ? stories[n - 2] : null;
+  const next = n < stories.length ? stories[n] : null;
+  const views = story.views ?? [];
+  const viewRegions = new Set(views.map((v) => regionOf({ kicker: v.who })));
+  const shareText = clip(story.title, 200);
+
+  const viewsHtml = views.length
+    ? `<section><h2 class="eyebrow" style="color:${tint}">How it is seen</h2><h3 class="sub">${views.length} perspectives, ${viewRegions.size} ${viewRegions.size === 1 ? 'region' : 'regions'}</h3>
+<div class="views">${views
+        .map((v) => {
+          const t = tintOf({ kicker: v.who });
+          return `<blockquote style="--t:${t}"><cite>${esc(v.who.replace(/:\s*$/, ''))}</cite><p>${rich(cap(v.view))}</p></blockquote>`;
+        })
+        .join('')}</div></section>`
+    : '';
+
+  const nav = `<nav class="pager">${prev ? `<a href="../${n - 1}/"><span>Previous</span>${esc(clip(prev.title, 90))}</a>` : '<span></span>'}${
+    next ? `<a class="next" href="../${n + 1}/"><span>Next story</span>${esc(clip(next.title, 90))}</a>` : `<a class="next" href="../../"><span>Back to</span>The whole edition</a>`
+  }</nav>`;
+
+  return `${head({ title: `${plain(story.title)} · The World Synthesis`, description, url, image: `${url}card.png`, root })}
+<body>
+${topbar(root, `<a class="date" href="../../">${esc(briefing.edition.date_long)}</a>`)}
+<main>
+<div class="hero"><img src="map.png" width="1600" height="800" alt="Map: ${esc(story.place?.label ?? storyKicker(story))}"></div>
+<article class="story">
+<div class="chips">${chip(storyKicker(story), tint)}${story.status ? `<span class="status">${esc(story.status)}</span>` : ''}</div>
+<h1>${esc(plain(story.title))}</h1>
+<i class="rule" style="background:${tint}"></i>
+${story.dek ? `<p class="dek">${rich(story.dek)}</p>` : ''}
+${(story.facts ?? []).map((f) => `<p>${rich(f)}</p>`).join('\n')}
+${graphics(story, tint)}
+${viewsHtml}
+${shareBar({ url, title: plain(story.title), image: 'share.png', text: shareText })}
+${nav}
+</article>
+</main>
+${footer(root)}
+${SHARE_JS}
+</body></html>`;
+}
+
+function lineItem({ title, text, where, why, tint }) {
+  return `<li class="item" style="--t:${tint}">${where ? `<span class="where">${esc(where)}</span>` : ''}${title ? `<h4>${rich(title)}</h4>` : ''}${text ? `<p>${rich(text)}</p>` : ''}${why ? `<p class="why">${rich(why)}</p>` : ''}</li>`;
+}
+
+export function editionPage({ briefing, ed, site, isFront }) {
+  const root = isFront ? '' : '../';
+  const prefix = isFront ? `${ed.dir}/` : '';
+  const url = isFront ? `${site.base}/` : `${site.base}/${ed.dir}/`;
+  const e = briefing.edition;
+  const description = (briefing.headlines ?? []).slice(0, 3).map((h) => plain(h.text)).join(' ') || e.tagline || '';
+  const storyLink = (i) => `${prefix}s/${i + 1}/`;
+
+  const brief = (briefing.headlines ?? [])
+    .map((h, i) => {
+      const t = h.story ? tintOf({ kicker: briefing.stories[h.story - 1]?.kicker, place: briefing.stories[h.story - 1]?.place }) : pal.muted;
+      const body = esc(plain(h.text));
+      return `<li style="--t:${t}"><b>${String(i + 1).padStart(2, '0')}</b>${h.story ? `<a href="${storyLink(h.story - 1)}">${body}</a>` : `<span>${body}</span>`}</li>`;
+    })
+    .join('');
+
+  const cards = briefing.stories
+    .map((s, i) => {
+      const t = tintOf({ kicker: s.kicker, place: s.place });
+      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyLink(i)}" style="--t:${t}"><img src="${storyLink(i)}map.png" width="1600" height="800" alt="" loading="${i < 2 ? 'eager' : 'lazy'}"><div><span class="chip" style="--t:${t}"><i></i>${esc(storyKicker(s))}</span><h3>${esc(plain(s.title))}</h3>${s.dek ? `<p>${rich(s.dek)}</p>` : ''}</div></a>`;
+    })
+    .join('');
+
+  const section = (id, eyebrow, title, body) => (body ? `<section id="${id}"><h2 class="eyebrow">${eyebrow}</h2><h3 class="sub">${title}</h3>${body}</section>` : '');
+  const list = (items) => (items?.length ? `<ul class="items">${items.join('')}</ul>` : '');
+
+  const missing = list(
+    (briefing.missing ?? []).map((m) => lineItem({ where: m.where, title: m.title, text: m.text, why: m.evidence ?? m.why, tint: tintOf({ kicker: m.where, place: m.place }) })),
+  );
+  const byRegion = new Map();
+  for (const r of briefing.roundup ?? []) {
+    const reg = regionOf({ kicker: r.where });
+    if (!byRegion.has(reg)) byRegion.set(reg, []);
+    byRegion.get(reg).push(r);
+  }
+  const world = [...byRegion]
+    .map(
+      ([reg, rs]) =>
+        `<h4 class="region">${chip(REGION_LABEL[reg], pal.region[reg])}</h4><ul class="items">${rs.map((r) => lineItem({ title: r.where, text: r.text, tint: pal.region[reg] })).join('')}</ul>`,
+    )
+    .join('');
+  const items = (arr) => list((arr ?? []).map((x) => lineItem({ where: [x.field, x.where].filter(Boolean).join(' · '), title: x.title, text: x.text, tint: tintOf({ kicker: x.field ?? x.where }) })));
+  const week = briefing.week?.length
+    ? `<ul class="week">${briefing.week.map((w) => `<li><time>${esc(w.date)}</time><span>${w.where ? `<b>${esc(w.where)}</b> ` : ''}${esc(w.text)}</span></li>`).join('')}</ul>`
+    : '';
+  const sources = briefing.sources?.length
+    ? `<div class="sources">${briefing.sources
+        .map((r) => `<div><h4>${esc(r.region)}</h4><p>${r.items.map((s) => (s.url ? `<a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a>` : esc(s.name))).join(', ')}</p></div>`)
+        .join('')}</div>${briefing.gaps ? `<p class="note">${esc(briefing.gaps)}</p>` : ''}`
+    : '';
+
+  return `${head({ title: `The World Synthesis · ${e.date_long}`, description, url, image: `${site.base}/${ed.dir}/card.png`, type: 'website', root })}
+<body>
+${topbar(root, `<a class="date" href="${root}archive/">Archive</a>`)}
+<main class="edition">
+<div class="masthead">
+<div>
+<p class="kicker">${esc(e.date_long)}${e.edition_label ? ` <span class="status">${esc(e.edition_label)}</span>` : ''}</p>
+<h1>The world, read in its own <em>languages.</em></h1>
+${e.coverage ? `<p class="coverage">${esc(e.coverage)}</p>` : ''}
+</div>
+<img class="globe" src="${prefix}globe.png" width="900" height="900" alt="Globe showing the countries in today's top stories">
+</div>
+${brief ? `<section><h2 class="eyebrow">Today in brief</h2><ol class="brief">${brief}</ol></section>` : ''}
+${shareBar({ url, title: `The World Synthesis · ${e.date_long}`, image: `${prefix}card.png`, text: `The world press, read in its own languages: ${e.date_long}` })}
+<section><h2 class="eyebrow">Top stories</h2><h3 class="sub">What happened</h3><div class="cards">${cards}</div></section>
+${section('missing', 'Under the radar', 'Missing from the world’s front pages', missing)}
+${section('world', 'Around the world', 'Elsewhere today', world)}
+${section('opinion', 'Opinion', 'What commentators are arguing', items(briefing.opinion))}
+${section('business', 'Business', 'Money and markets', items(briefing.business))}
+${section('science', 'Science', 'Discoveries and research', items(briefing.science))}
+${section('week', 'Week ahead', 'Coming up', week)}
+${section('sources', 'Sources', 'Who we read today', sources)}
+</main>
+${footer(root)}
+${SHARE_JS}
+</body></html>`;
+}
+
+export function archivePage({ editions, site }) {
+  const root = '../';
+  return `${head({ title: 'Archive · The World Synthesis', description: 'Every edition of The World Synthesis.', url: `${site.base}/archive/`, image: `${site.base}/${editions[0]?.dir}/card.png`, type: 'website', root })}
+<body>
+${topbar(root)}
+<main class="edition">
+<div class="masthead"><h1>Archive</h1></div>
+<ul class="archive">${editions
+    .map((ed) => `<li><a href="${root}${ed.dir}/"><time>${esc(ed.date_long)}</time>${(ed.headlines ?? []).slice(0, 2).map((h) => `<span>${esc(plain(h))}</span>`).join('')}</a></li>`)
+    .join('')}</ul>
+</main>
+${footer(root)}
+</body></html>`;
+}

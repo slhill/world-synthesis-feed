@@ -31,3 +31,13 @@ The routine pushes to a `claude/…` branch. The `publish` workflow checks that 
 ```
 
 `section` is one of `main`, `missing`, `roundup`, `swiss`, `local`, `colombia`, `opinion`, `business`, `science`, `week`. `key` is a few lowercase words naming the event, used to match it on later days.
+
+## Public site
+
+On every deploy, `site/build.mjs` turns each edition in `index.json` into public web pages:
+
+- `<edition>/s/<n>/` — one page per story, with `card.png` (link preview), `share.png` (portrait image to post) and `map.png`
+- `<edition>/` — the edition, with `card.png` and `globe.png`
+- `/` — the latest edition, and `/archive/` — every edition
+
+The bundled `sample` edition is left out once a real edition exists. Run `npm ci --prefix site && node site/build.mjs` to build into `_site/` locally.

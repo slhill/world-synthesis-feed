@@ -1,0 +1,16 @@
+{
+  "name": "world-synthesis-site",
+  "private": true,
+  "type": "module",
+  "description": "Builds the public web pages and share cards for each edition of The World Synthesis.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "d3-geo": "^3.1.2",
+    "satori": "^0.64.3",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}
