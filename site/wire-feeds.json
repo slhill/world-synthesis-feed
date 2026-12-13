@@ -1,0 +1,369 @@
+{
+ "about": "RSS and Atom feeds polled for the live wire. Add or remove outlets here; site/wire.mjs reads this list.",
+ "feeds": [
+  {
+   "outlet": "BBC News",
+   "lang": "English",
+   "region": "world",
+   "country": "UK",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+   "outlet": "Euronews",
+   "lang": "English",
+   "region": "europe",
+   "country": "EU",
+   "url": "https://www.euronews.com/rss?level=theme&name=news"
+  },
+  {
+   "outlet": "Le Monde",
+   "lang": "French",
+   "region": "europe",
+   "country": "France",
+   "url": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "outlet": "Der Spiegel",
+   "lang": "German",
+   "region": "europe",
+   "country": "Germany",
+   "url": "https://www.spiegel.de/schlagzeilen/index.rss"
+  },
+  {
+   "outlet": "El País",
+   "lang": "Spanish",
+   "region": "europe",
+   "country": "Spain",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+  },
+  {
+   "outlet": "ANSA",
+   "lang": "Italian",
+   "region": "europe",
+   "country": "Italy",
+   "url": "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml"
+  },
+  {
+   "outlet": "ERR News",
+   "lang": "English",
+   "region": "europe",
+   "country": "Estonia",
+   "url": "https://news.err.ee/rss"
+  },
+  {
+   "outlet": "Notes from Poland",
+   "lang": "English",
+   "region": "europe",
+   "country": "Poland",
+   "url": "https://notesfrompoland.com/feed/"
+  },
+  {
+   "outlet": "SRF",
+   "lang": "German",
+   "region": "home",
+   "country": "Switzerland",
+   "url": "https://www.srf.ch/news/bnf/rss/1646"
+  },
+  {
+   "outlet": "Le Temps",
+   "lang": "French",
+   "region": "home",
+   "country": "Switzerland",
+   "url": "https://www.letemps.ch/articles.rss"
+  },
+  {
+   "outlet": "RTS",
+   "lang": "French",
+   "region": "home",
+   "country": "Switzerland",
+   "url": "https://www.rts.ch/info/?format=rss/news"
+  },
+  {
+   "outlet": "Kyiv Independent",
+   "lang": "English",
+   "region": "europe",
+   "country": "Ukraine",
+   "url": "https://kyivindependent.com/news-archive/rss/"
+  },
+  {
+   "outlet": "Meduza",
+   "lang": "English",
+   "region": "europe",
+   "country": "Russia",
+   "url": "https://meduza.io/rss/en/all"
+  },
+  {
+   "outlet": "TASS",
+   "lang": "English",
+   "region": "europe",
+   "country": "Russia",
+   "url": "https://tass.com/rss/v2.xml"
+  },
+  {
+   "outlet": "Kommersant",
+   "lang": "Russian",
+   "region": "europe",
+   "country": "Russia",
+   "url": "https://www.kommersant.ru/RSS/news.xml"
+  },
+  {
+   "outlet": "Novaya Gazeta Europe",
+   "lang": "Russian",
+   "region": "europe",
+   "country": "Russia",
+   "url": "https://novayagazeta.eu/feed/rss"
+  },
+  {
+   "outlet": "Eurasianet",
+   "lang": "English",
+   "region": "europe",
+   "country": "Central Asia",
+   "url": "https://eurasianet.org/rss"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "lang": "English",
+   "region": "mena",
+   "country": "Qatar",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+   "outlet": "Times of Israel",
+   "lang": "English",
+   "region": "mena",
+   "country": "Israel",
+   "url": "https://www.timesofisrael.com/feed/"
+  },
+  {
+   "outlet": "Ynetnews",
+   "lang": "English",
+   "region": "mena",
+   "country": "Israel",
+   "url": "https://www.ynetnews.com/Integration/StoryRss3089.xml"
+  },
+  {
+   "outlet": "Arab News",
+   "lang": "English",
+   "region": "mena",
+   "country": "Saudi Arabia",
+   "url": "https://www.arabnews.com/rss.xml"
+  },
+  {
+   "outlet": "Asharq Al-Awsat",
+   "lang": "English",
+   "region": "mena",
+   "country": "Saudi Arabia",
+   "url": "https://english.aawsat.com/feed"
+  },
+  {
+   "outlet": "Middle East Eye",
+   "lang": "English",
+   "region": "mena",
+   "country": "UK",
+   "url": "https://www.middleeasteye.net/rss"
+  },
+  {
+   "outlet": "Iran International",
+   "lang": "English",
+   "region": "mena",
+   "country": "Iran",
+   "url": "https://www.iranintl.com/en/feed"
+  },
+  {
+   "outlet": "AllAfrica",
+   "lang": "English",
+   "region": "africa",
+   "country": "Africa",
+   "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
+  },
+  {
+   "outlet": "Africanews",
+   "lang": "English",
+   "region": "africa",
+   "country": "Africa",
+   "url": "https://www.africanews.com/feed/rss"
+  },
+  {
+   "outlet": "Premium Times",
+   "lang": "English",
+   "region": "africa",
+   "country": "Nigeria",
+   "url": "https://www.premiumtimesng.com/feed"
+  },
+  {
+   "outlet": "Actualite.cd",
+   "lang": "French",
+   "region": "africa",
+   "country": "DR Congo",
+   "url": "https://actualite.cd/feed"
+  },
+  {
+   "outlet": "Joy Online",
+   "lang": "English",
+   "region": "africa",
+   "country": "Ghana",
+   "url": "https://www.myjoyonline.com/feed/"
+  },
+  {
+   "outlet": "Jeune Afrique",
+   "lang": "French",
+   "region": "africa",
+   "country": "Africa",
+   "url": "https://www.jeuneafrique.com/feed/"
+  },
+  {
+   "outlet": "Dawn",
+   "lang": "English",
+   "region": "asia",
+   "country": "Pakistan",
+   "url": "https://www.dawn.com/feeds/home"
+  },
+  {
+   "outlet": "The Hindu",
+   "lang": "English",
+   "region": "asia",
+   "country": "India",
+   "url": "https://www.thehindu.com/news/international/feeder/default.rss"
+  },
+  {
+   "outlet": "Times of India",
+   "lang": "English",
+   "region": "asia",
+   "country": "India",
+   "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+  },
+  {
+   "outlet": "SCMP",
+   "lang": "English",
+   "region": "asia",
+   "country": "Hong Kong",
+   "url": "https://www.scmp.com/rss/91/feed"
+  },
+  {
+   "outlet": "NHK",
+   "lang": "Japanese",
+   "region": "asia",
+   "country": "Japan",
+   "url": "https://www3.nhk.or.jp/rss/news/cat0.xml"
+  },
+  {
+   "outlet": "Japan Times",
+   "lang": "English",
+   "region": "asia",
+   "country": "Japan",
+   "url": "https://www.japantimes.co.jp/feed/"
+  },
+  {
+   "outlet": "Global Times",
+   "lang": "English",
+   "region": "asia",
+   "country": "China",
+   "url": "https://www.globaltimes.cn/rss/outbrain.xml"
+  },
+  {
+   "outlet": "Yonhap",
+   "lang": "English",
+   "region": "asia",
+   "country": "South Korea",
+   "url": "https://en.yna.co.kr/RSS/news.xml"
+  },
+  {
+   "outlet": "Bangkok Post",
+   "lang": "English",
+   "region": "asia",
+   "country": "Thailand",
+   "url": "https://www.bangkokpost.com/rss/data/topstories.xml"
+  },
+  {
+   "outlet": "CNA",
+   "lang": "English",
+   "region": "asia",
+   "country": "Singapore",
+   "url": "https://www.channelnewsasia.com/rssfeeds/8395986"
+  },
+  {
+   "outlet": "GMA News",
+   "lang": "English",
+   "region": "asia",
+   "country": "Philippines",
+   "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml"
+  },
+  {
+   "outlet": "VnExpress",
+   "lang": "English",
+   "region": "asia",
+   "country": "Vietnam",
+   "url": "https://e.vnexpress.net/rss/news.rss"
+  },
+  {
+   "outlet": "La Nación",
+   "lang": "Spanish",
+   "region": "americas",
+   "country": "Argentina",
+   "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "outlet": "Folha de S.Paulo",
+   "lang": "Portuguese",
+   "region": "americas",
+   "country": "Brazil",
+   "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+  },
+  {
+   "outlet": "MercoPress",
+   "lang": "English",
+   "region": "americas",
+   "country": "South America",
+   "url": "https://en.mercopress.com/rss"
+  },
+  {
+   "outlet": "El Tiempo",
+   "lang": "Spanish",
+   "region": "americas",
+   "country": "Colombia",
+   "url": "https://www.eltiempo.com/rss/colombia.xml"
+  },
+  {
+   "outlet": "NPR",
+   "lang": "English",
+   "region": "americas",
+   "country": "United States",
+   "url": "https://feeds.npr.org/1001/rss.xml"
+  },
+  {
+   "outlet": "CBC News",
+   "lang": "English",
+   "region": "americas",
+   "country": "Canada",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-world"
+  },
+  {
+   "outlet": "New York Times",
+   "lang": "English",
+   "region": "americas",
+   "country": "United States",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+  },
+  {
+   "outlet": "RNZ Pacific",
+   "lang": "English",
+   "region": "oceania",
+   "country": "Pacific",
+   "url": "https://www.rnz.co.nz/rss/pacific.xml"
+  },
+  {
+   "outlet": "ABC News",
+   "lang": "English",
+   "region": "oceania",
+   "country": "Australia",
+   "url": "https://www.abc.net.au/news/feed/51120/rss.xml"
+  },
+  {
+   "outlet": "ScienceDaily",
+   "lang": "English",
+   "region": "world",
+   "country": null,
+   "url": "https://www.sciencedaily.com/rss/top/science.xml"
+  }
+ ]
+}

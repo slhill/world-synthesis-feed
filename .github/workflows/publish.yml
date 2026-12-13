@@ -3,6 +3,9 @@ name: publish
 on:
   push:
     branches: [main, 'claude/**']
+  # The live wire: refresh outlet headlines every 10 minutes (GitHub may run it a little late).
+  schedule:
+    - cron: '*/10 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -10,14 +13,14 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: publish
-  cancel-in-progress: false
-
 jobs:
   merge:
     if: startsWith(github.ref, 'refs/heads/claude/')
     runs-on: ubuntu-latest
+    # Merges run one at a time (editions arrive about hourly, so none wait long enough to be replaced).
+    concurrency:
+      group: merge
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,6 +44,11 @@ jobs:
     needs: merge
     if: ${{ !cancelled() && (needs.merge.result == 'success' || needs.merge.result == 'skipped') }}
     runs-on: ubuntu-latest
+    # One deploy at a time. A waiting deploy may be replaced by a newer one, which is fine:
+    # every deploy builds from the latest main, including any edition merged before it.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -57,6 +65,8 @@ jobs:
         run: |
           npm ci --prefix site
           node site/build.mjs
+      - name: Build the live wire
+        run: node site/wire.mjs _site/wire.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

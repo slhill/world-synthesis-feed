@@ -87,6 +87,81 @@ ${ANALYTICS}
 </head>`;
 }
 
+/** A story's address under its day: its stable id on live days, else its position from 1. */
+export function storySlug(story, i) {
+  return story.id ? encodeURIComponent(story.id) : String(i + 1);
+}
+
+/** A time, shown in the reader's own time zone by LOCAL_TIME_JS (Zurich time without JavaScript). */
+function localTime(iso, mode = 'clock') {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return '';
+  const zurich = d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Zurich' });
+  return `<time datetime="${esc(iso)}" data-local="${mode}">${zurich}</time>`;
+}
+
+const LOCAL_TIME_JS = `<script>
+(function () {
+  var now = Date.now();
+  document.querySelectorAll('time[data-local]').forEach(function (el) {
+    var t = Date.parse(el.getAttribute('datetime'));
+    if (!t) return;
+    if (el.dataset.local === 'ago') {
+      var m = Math.round((now - t) / 60000);
+      el.textContent = m < 2 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : new Date(t).toLocaleDateString([], { day: 'numeric', month: 'short' });
+    } else {
+      el.textContent = new Date(t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    }
+  });
+})();
+</script>`;
+
+/** The live wire on the front page: fetched in the browser, since wire.json changes every 10 minutes. */
+const WIRE_JS = (root) => `<script>
+(function () {
+  var box = document.getElementById('wire');
+  if (!box) return;
+  var tint = ${JSON.stringify(pal.region)};
+  function ago(t) { var m = Math.round((Date.now() - Date.parse(t)) / 60000); return m < 2 ? 'just now' : m < 60 ? m + ' min ago' : Math.round(m / 60) + ' h ago'; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  fetch('${root}wire.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (w) {
+    if (!w || !w.items || !w.items.length) return;
+    var list = box.querySelector('ul');
+    w.items.slice(0, 12).forEach(function (it) {
+      var li = document.createElement('li');
+      li.className = 'item';
+      li.style.setProperty('--t', tint[it.region] || tint.world);
+      li.innerHTML = '<span class="where"><b>' + esc(it.outlet) + '</b> · ' + ago(it.time) + (it.lang !== 'English' ? ' · ' + esc(it.lang) : '') + '</span><h4><a href="' + esc(it.url) + '" target="_blank" rel="noopener nofollow">' + esc(it.title) + '</a></h4>';
+      list.appendChild(li);
+    });
+    box.querySelector('.note').textContent = 'Headlines straight from ' + (w.feeds || 'the') + ' outlets, in their own languages, updated ' + ago(w.updated) + '. Not checked or compared: each headline is the outlet\\'s own.';
+    box.hidden = false;
+  }).catch(function () {});
+})();
+</script>`;
+
+/** A live story's first-reported and updated times, and its latest development. */
+function liveBlock(story) {
+  const times = [
+    story.published ? `First reported ${localTime(story.published)}` : '',
+    story.updated && story.updated !== story.published ? `updated ${localTime(story.updated, 'ago')}` : '',
+  ].filter(Boolean);
+  const stamp = times.length ? `<p class="stamp">${times.join(' · ')}</p>` : '';
+  const latest = story.whats_new
+    ? `<div class="latest"><span>Latest${story.updated ? ` · ${localTime(story.updated)}` : ''}</span><p>${rich(story.whats_new)}</p></div>`
+    : '';
+  return stamp + latest;
+}
+
+/** Earlier developments of a live story, newest first. */
+function developments(story, tint) {
+  if (!story.updates?.length) return '';
+  return `<section><h2 class="eyebrow" style="color:${tint}">How it developed</h2><ol class="devs" style="--t:${tint}">${story.updates
+    .map((u) => `<li><span>${localTime(u.time)} · ${localTime(u.time, 'ago')}</span><p>${rich(u.text)}</p></li>`)
+    .join('')}</ol></section>`;
+}
+
 function topbar(root, right = '') {
   return `<header class="top"><a class="mark" href="${root}">World<i></i>Synthesis</a>${right}</header>`;
 }
@@ -94,8 +169,8 @@ function topbar(root, right = '') {
 function footer(root, extra = '') {
   return `<footer class="foot">
   ${extra}
-  <p><strong>How this is made.</strong> Each morning an AI model (Claude, by Anthropic) reads newspapers and broadcasters around the world in their own languages, and writes up what they agree on and where they differ. It names the outlets it read, and it can make mistakes.</p>
-  <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20">Report an error</a> · <a href="${root}about/">How this is made</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}">Latest edition</a> · <a href="${root}archive/">Archive</a></p>
+  <p><strong>How this is made.</strong> An AI model (Claude, by Anthropic) reads newspapers and broadcasters around the world in their own languages, and writes up what they agree on and where they differ. It checks again every hour from 06:36 to 23:36 Swiss time. It names the outlets it read, and it can make mistakes.</p>
+  <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20">Report an error</a> · <a href="${root}about/">How this is made</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}">Live front page</a> · <a href="${root}archive/">Earlier days</a></p>
 </footer>`;
 }
 
@@ -195,7 +270,8 @@ function graphics(g, tint) {
 
 export function storyPage({ briefing, story, n, ed, site }) {
   const root = '../../../';
-  const url = `${site.base}/${ed.dir}/s/${n}/`;
+  const slug = storySlug(story, n - 1);
+  const url = `${site.base}/${ed.dir}/s/${slug}/`;
   const region = regionOf({ kicker: story.kicker, place: story.place });
   const tint = pal.region[region];
   const description = plain(story.dek || story.facts?.[0] || '');
@@ -216,8 +292,8 @@ export function storyPage({ briefing, story, n, ed, site }) {
         .join('')}</div></section>`
     : '';
 
-  const nav = `<nav class="pager">${prev ? `<a href="../${n - 1}/"><span>Previous</span>${esc(clip(prev.title, 90))}</a>` : '<span></span>'}${
-    next ? `<a class="next" href="../${n + 1}/"><span>Next story</span>${esc(clip(next.title, 90))}</a>` : `<a class="next" href="../../"><span>Back to</span>The whole edition</a>`
+  const nav = `<nav class="pager">${prev ? `<a href="../${storySlug(prev, n - 2)}/"><span>Previous</span>${esc(clip(prev.title, 90))}</a>` : '<span></span>'}${
+    next ? `<a class="next" href="../${storySlug(next, n)}/"><span>Next story</span>${esc(clip(next.title, 90))}</a>` : `<a class="next" href="../../"><span>Back to</span>The front page</a>`
   }</nav>`;
 
   return `${head({ title: `${plain(story.title)} · The World Synthesis`, description, url, image: `${url}card.png`, root })}
@@ -230,10 +306,12 @@ ${topbar(root, `<a class="date" href="../../">${esc(briefing.edition.date_long)}
 <h1>${esc(plain(story.title))}</h1>
 <i class="rule" style="background:${tint}"></i>
 ${story.dek ? `<p class="dek">${rich(story.dek)}</p>` : ''}
+${liveBlock(story)}
 ${photo(story.image, '../../')}
 ${(story.facts ?? []).map((f) => `<p>${rich(f)}</p>`).join('\n')}
 ${sourceLinks(story.links, tint, 'story', 'Original reporting')}
 ${graphics(story, tint)}
+${developments(story, tint)}
 ${viewsHtml}
 ${shareBar({ url, title: plain(story.title), image: 'share.png', text: shareText, what: 'story' })}
 ${nav}
@@ -241,6 +319,7 @@ ${nav}
 </main>
 ${footer(root)}
 ${SHARE_JS}
+${LOCAL_TIME_JS}
 </body></html>`;
 }
 
@@ -254,7 +333,9 @@ export function editionPage({ briefing, ed, site, isFront }) {
   const url = isFront ? `${site.base}/` : `${site.base}/${ed.dir}/`;
   const e = briefing.edition;
   const description = (briefing.headlines ?? []).slice(0, 3).map((h) => plain(h.text)).join(' ') || e.tagline || '';
-  const storyLink = (i) => `${prefix}s/${i + 1}/`;
+  const storyLink = (i) => `${prefix}s/${storySlug(briefing.stories[i] ?? {}, i)}/`;
+  // The newest day, written through the day by the hourly routine, is live.
+  const live = isFront && !!e.updated;
 
   const brief = (briefing.headlines ?? [])
     .map((h, i) => {
@@ -269,7 +350,7 @@ export function editionPage({ briefing, ed, site, isFront }) {
       const t = tintOf({ kicker: s.kicker, place: s.place });
       // The lead shows its photo when the routine found a freely licensed one, as in the PDF.
       const pic = i === 0 && s.image?.file ? `${prefix}${s.image.file}` : `${storyLink(i)}map.png`;
-      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyLink(i)}" style="--t:${t}"><img src="${esc(pic)}" width="1600" height="800" alt="${esc(i === 0 ? s.image?.caption ?? '' : '')}" loading="${i < 2 ? 'eager' : 'lazy'}"><div>${i === 0 && s.image?.credit ? `<p class="credit">${esc(s.image.credit)}</p>` : ''}<span class="chip" style="--t:${t}"><i></i>${esc(storyKicker(s))}</span><h3>${esc(plain(s.title))}</h3>${s.dek ? `<p>${rich(s.dek)}</p>` : ''}</div></a>`;
+      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyLink(i)}" style="--t:${t}"><img src="${esc(pic)}" width="1600" height="800" alt="${esc(i === 0 ? s.image?.caption ?? '' : '')}" loading="${i < 2 ? 'eager' : 'lazy'}"><div>${i === 0 && s.image?.credit ? `<p class="credit">${esc(s.image.credit)}</p>` : ''}<span class="chip" style="--t:${t}"><i></i>${esc(storyKicker(s))}</span><h3>${esc(plain(s.title))}</h3>${s.dek ? `<p>${rich(s.dek)}</p>` : ''}${s.whats_new ? `<p class="new"><b>Latest${s.updated ? ` · ${localTime(s.updated, 'ago')}` : ''}</b> ${rich(s.whats_new)}</p>` : ''}</div></a>`;
     })
     .join('');
 
@@ -307,13 +388,14 @@ ${topbar(root, `<a class="date" href="${root}archive/">Archive</a>`)}
 <main class="edition">
 <div class="masthead">
 <div>
-<p class="kicker">${esc(e.date_long)}${e.edition_label ? ` <span class="status">${esc(e.edition_label)}</span>` : ''}</p>
+<p class="kicker">${live ? `<span class="live"><i></i>Live</span> Updated ${localTime(e.updated)} · ${esc(e.date_long)}` : esc(e.date_long)}</p>
 <h1>The world, read in its own <em>languages.</em></h1>
 ${e.coverage ? `<p class="coverage">${esc(e.coverage)}</p>` : ''}
 </div>
 <img class="globe" src="${prefix}globe.png" width="900" height="900" alt="Globe showing the countries in today's top stories">
 </div>
 ${brief ? `<section><h2 class="eyebrow">Today in brief</h2><ol class="brief">${brief}</ol></section>` : ''}
+${live ? `<section id="wire" hidden><h2 class="eyebrow wire-eyebrow">Latest · from the wire</h2><h3 class="sub">Just in</h3><p class="note"></p><ul class="items wire"></ul></section>` : ''}
 ${shareBar({ url, title: `The World Synthesis · ${e.date_long}`, image: `${prefix}card.png`, text: `The world press, read in its own languages: ${e.date_long}`, what: 'edition' })}
 <section><h2 class="eyebrow">Top stories</h2><h3 class="sub">What happened</h3><div class="cards">${cards}</div></section>
 ${section('missing', 'Under the radar', 'Missing from the world’s front pages', missing)}
@@ -326,6 +408,8 @@ ${section('sources', 'Sources', 'Who we read today', sources)}
 </main>
 ${footer(root)}
 ${SHARE_JS}
+${LOCAL_TIME_JS}
+${live ? WIRE_JS(root) : ''}
 </body></html>`;
 }
 

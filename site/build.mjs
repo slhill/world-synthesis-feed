@@ -2,7 +2,7 @@
 //   index.html                  the latest edition (the front page)
 //   archive/index.html          every edition
 //   <edition>/index.html        one page per edition, plus card.png for link previews and globe.png
-//   <edition>/s/<n>/index.html  one page per story, plus card.png, share.png and map.png
+//   <edition>/s/<id or n>/index.html  one page per story, plus card.png, share.png and map.png
 // Run by the publish workflow before each deploy; output goes to ../_site.
 //   SITE_URL overrides the public address, SITE_OUT the output folder, FEED_DIR the feed to read.
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -10,7 +10,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { editionCard, editionGlobe, storyCards } from './lib/cards.mjs';
-import { archivePage, editionPage, storyPage, textPage } from './lib/html.mjs';
+import { archivePage, editionPage, storyPage, storySlug, textPage } from './lib/html.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FEED = resolve(process.env.FEED_DIR ?? join(HERE, '..'));
@@ -60,7 +60,8 @@ for (const ed of shown) {
   write(join(dir, 'globe.png'), editionGlobe(briefing));
   for (const [i, story] of briefing.stories.entries()) {
     const n = i + 1;
-    const sdir = join(dir, 's', String(n));
+    // Live stories live at s/<id>/, so a shared link keeps pointing at the same story as the order changes.
+    const sdir = join(dir, 's', decodeURIComponent(storySlug(story, i)));
     write(join(sdir, 'index.html'), storyPage({ briefing, story, n, ed, site }));
     const img = await storyCards({ story, date: short, host: site.host });
     write(join(sdir, 'card.png'), img.card);
