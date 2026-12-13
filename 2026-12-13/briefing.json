@@ -7,7 +7,7 @@
   "coverage": "95 outlets · 44 countries · 14 languages",
   "edition_label": "Sunday edition",
   "coverage_note": "Coverage today: 15 regions, all 22 sub-regions. Thin: Oceania (one outlet), North America, Brazil and Argentina.",
-  "updated": "2026-12-13T10:40:14Z"
+  "updated": "2026-12-13T11:39:30Z"
  },
  "headlines": [
   {
@@ -750,7 +750,8 @@
    "title": "Bangladesh seals border as Hasina vows to return",
    "facts": [
     "Former prime minister Sheikh Hasina, sentenced to death in absentia and living in India since 2024, says she will return by 31 December. Border guards deployed 118 platoons in nine districts on Saturday to stop illegal crossings, and the air force said it shot down an unidentified flying object over Bangladesh.",
-    "Dhaka wants India to extradite her rather than let her travel; New Delhi says it has no information on her plans. Arson and bomb attacks blamed on her banned Awami League have spread to at least 20 districts. The ruling BNP plans a large Victory Day procession on 16 December."
+    "Dhaka wants India to extradite her rather than let her travel; New Delhi says it has no information on her plans. Arson and bomb attacks blamed on her banned Awami League have spread to at least 20 districts. The ruling BNP plans a large Victory Day procession on 16 December.",
+    "Separately, the 1996 Ganges water-sharing treaty lapsed on Saturday without a successor. Dhaka hopes for a deal by 31 December, before dry-season sharing at India's Farakka barrage begins; New Delhi says new terms must reflect its states' changed needs."
    ],
    "views": [
     {
@@ -806,6 +807,16 @@
     {
      "outlet": "Khaleej Times (AFP)",
      "url": "https://www.khaleejtimes.com/world/asia/bangladesh-india-standoff-ex-pm-sheikh-hasina-return"
+    },
+    {
+     "outlet": "bdnews24",
+     "url": "https://bdnews24.com/bangladesh/omm89snjp5",
+     "title": "How will the Ganges water flow now that a 30-year Bangladesh-India treaty has expired?"
+    },
+    {
+     "outlet": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665",
+     "title": "With no consensus, Ganga water treaty expires on Dec 12"
     }
    ],
    "place": {
@@ -833,7 +844,14 @@
    ],
    "id": "bangladesh-border-hasina-return",
    "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T05:23:00Z"
+   "updated": "2026-12-13T11:39:30Z",
+   "updates": [
+    {
+     "time": "2026-12-13T11:39:30Z",
+     "text": "The 1996 Ganges Water Sharing Treaty expired on 12 December without renewal talks having formally begun. Bangladesh's water state minister says it hopes for a deal by 31 December, before dry-season sharing at Farakka from 1 January; India says its position is unchanged and that new terms must reflect population, energy and the needs of Bihar, West Bengal and other states. Dhaka officials say Hasina's stay in India is weighing on diplomacy."
+    }
+   ],
+   "whats_new": "The 30-year Ganges water-sharing treaty with India lapsed on Saturday with no successor; Dhaka calls 31 December the practical deadline before the dry-season sharing at Farakka begins."
   },
   {
    "id": "nicaragua-ortega-hospitalised",
@@ -1124,18 +1142,38 @@
   },
   {
    "where": "Serbia",
-   "text": "Blasts at the Prva Iskra explosives plant in Baric killed 11 and injured nearly 1,800; three days of mourning began and the defence minister would not rule out sabotage. Former minister Zorana Mihajlović quit the 27 December presidential race, citing bombings, arson and arrests of opponents; pro-government B92 stressed her past closeness to Vučić.",
+   "text": "Blasts at the Prva Iskra explosives plant in Baric killed 13 after rescuers found two more bodies on Sunday, and injured more than 1,700; top security officials met on the cause; three days of mourning began and the defence minister would not rule out sabotage. Former minister Zorana Mihajlović quit the 27 December presidential race, citing bombings, arson and arrests of opponents; pro-government B92 stressed her past closeness to Vučić.",
    "countries": [
     "Serbia"
    ],
    "links": [
     {
-     "outlet": "CNA",
-     "url": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836"
+     "outlet": "Korea Times (AP)",
+     "url": "https://www.koreatimes.co.kr/world/20261213/serbian-rescuers-find-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13",
+     "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13"
     },
     {
-     "outlet": "N1",
-     "url": "https://n1info.rs/english/news/former-serbian-minister-withdraws-from-presidential-race/"
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836"
+    }
+   ]
+  },
+  {
+   "where": "Moldova · Transnistria",
+   "text": "The breakaway region votes on Sunday for a successor to two-term leader Vadim Krasnoselsky, with Deputy Prime Minister Vitaly Neagu, a former customs chief close to the Sheriff conglomerate, facing lawmaker Vadim Kravchuk. Moldova and the EU do not recognise the vote, held amid an economic crisis; turnout passed 20% by late morning, Kommersant reported.",
+   "countries": [
+    "Moldova"
+   ],
+   "links": [
+    {
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/world/2234163",
+     "title": "Transnistria to hold presidential election"
+    },
+    {
+     "outlet": "Jamestown Foundation",
+     "url": "https://jamestown.org/transnistria-approaches-first-presidential-succession-in-a-decade/",
+     "title": "Transnistria approaches first presidential succession in a decade"
     }
    ]
   },
