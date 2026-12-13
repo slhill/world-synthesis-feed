@@ -7,7 +7,7 @@
   "coverage": "95 outlets · 44 countries · 14 languages",
   "edition_label": "Sunday edition",
   "coverage_note": "Coverage today: 15 regions, all 22 sub-regions. Thin: Oceania (one outlet), North America, Brazil and Argentina.",
-  "updated": "2026-12-13T17:38:00Z"
+  "updated": "2026-12-13T18:55:00Z"
  },
  "headlines": [
   {
@@ -1143,20 +1143,21 @@
   },
   {
    "where": "Moldova · Transnistria",
-   "text": "The breakaway region votes for Vadim Krasnoselsky's successor: deputy premier Vitaly Neagu, close to the Sheriff conglomerate, faces Vadim Kravchuk. Chișinău will not recognise the result.",
+   "text": "The breakaway region voted for Krasnoselsky's successor, Vitaly Neagu or Vadim Kravchuk; turnout hit 47.9% by 18:00 (35% in 2021), officials say. Chișinău will not recognise the result.",
    "countries": [
     "Moldova"
    ],
    "links": [
     {
      "outlet": "TASS (state)",
-     "url": "https://tass.com/world/2234163",
-     "title": "Transnistria to hold presidential election"
+     "url": "https://tass.ru/mezhdunarodnaya-panorama/28413073",
+     "lang": "Russian",
+     "title": "Turnout in Transnistria's presidential election reaches 47.88%"
     },
     {
-     "outlet": "Jamestown Foundation",
-     "url": "https://jamestown.org/transnistria-approaches-first-presidential-succession-in-a-decade/",
-     "title": "Transnistria approaches first presidential succession in a decade"
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/world/2234163",
+     "title": "Transnistria to hold presidential election"
     }
    ]
   },
@@ -1287,15 +1288,22 @@
    ]
   },
   {
-   "where": "South Korea",
-   "text": "The Constitutional Court opens the impeachment case against Chief Justice Jo Hee-de with a first meeting on Monday; it promises to proceed quickly.",
+   "where": "Sri Lanka · Maldives",
+   "text": "Cyclone Kaani has affected 90,410 people in 23 districts, killed one and damaged 1,363 homes, the disaster centre said on Sunday; it also crossed the Maldives.",
    "countries": [
-    "South Korea"
+    "Sri Lanka",
+    "Maldives"
    ],
    "links": [
     {
-     "outlet": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/korea/chief-justice-impeachment-trial-starts-friday/13018493"
+     "outlet": "The Peninsula (Xinhua)",
+     "url": "https://thepeninsulaqatar.com/article/13/12/2026/one-killed-90000-affected-by-cyclone-kaani-sri-lanka",
+     "title": "One killed, 90,000 affected by Cyclone Kaani in Sri Lanka"
+    },
+    {
+     "outlet": "Newswire (Sri Lanka)",
+     "url": "https://www.newswire.lk/eeb9",
+     "title": "Cyclone Kaani moves away from Sri Lanka towards Maldives"
     }
    ]
   },
@@ -1739,7 +1747,14 @@
   {
    "date": "14–15 Dec",
    "where": "United States",
-   "text": "G20 in Miami; Xi attends, Putin by video, Erdoğan meets Trump"
+   "text": "G20 in Miami: Xi arrived Sunday, Putin joins by video, Saudi crown prince cancels",
+   "links": [
+    {
+     "outlet": "The Standard (Hong Kong)",
+     "url": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom",
+     "title": "Xi arrives in Miami for G20 summit ahead of Trump dinner"
+    }
+   ]
   },
   {
    "date": "Mon 14 Dec",
@@ -2059,6 +2074,10 @@
     {
      "name": "The Hindu (IN)",
      "url": "https://rss-parrot.net/u/www.thehindu.com"
+    },
+    {
+     "name": "Newswire (LK)",
+     "url": "https://www.newswire.lk/eeb9"
     }
    ]
   },
@@ -2092,6 +2111,10 @@
     {
      "name": "Focus Taiwan (CNA)",
      "url": "https://focustaiwan.tw/society/202612120001"
+    },
+    {
+     "name": "The Standard (HK)",
+     "url": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom"
     }
    ]
   },
