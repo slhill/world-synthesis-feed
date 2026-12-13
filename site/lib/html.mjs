@@ -132,10 +132,11 @@ const WIRE_JS = (root) => `<script>
       var li = document.createElement('li');
       li.className = 'item';
       li.style.setProperty('--t', tint[it.region] || tint.world);
-      li.innerHTML = '<span class="where"><b>' + esc(it.outlet) + '</b> · ' + ago(it.time) + (it.lang !== 'English' ? ' · ' + esc(it.lang) : '') + '</span><h4><a href="' + esc(it.url) + '" target="_blank" rel="noopener nofollow">' + esc(it.title) + '</a></h4>';
+      var en = it.title_en && it.lang !== 'English';
+      li.innerHTML = '<span class="where"><b>' + esc(it.outlet) + '</b> · ' + ago(it.time) + (it.lang !== 'English' ? ' · ' + (en ? 'translated from ' : '') + esc(it.lang) : '') + '</span><h4><a href="' + esc(it.url) + '" target="_blank" rel="noopener nofollow">' + esc(en ? it.title_en : it.title) + '</a></h4>' + (en ? '<p class="orig">' + esc(it.title) + '</p>' : '');
       list.appendChild(li);
     });
-    box.querySelector('.note').textContent = 'Headlines straight from ' + (w.feeds || 'the') + ' outlets, in their own languages, updated ' + ago(w.updated) + '. Not checked or compared: each headline is the outlet\\'s own.';
+    box.querySelector('.note').textContent = 'Headlines straight from ' + (w.feeds || 'the') + ' outlets, updated ' + ago(w.updated) + (w.items.some(function (i) { return i.title_en; }) ? '. Headlines in other languages are machine-translated into English, with the original below.' : '.') + ' Not checked or compared: each headline is the outlet\\'s own.';
     box.hidden = false;
   }).catch(function () {});
 })();

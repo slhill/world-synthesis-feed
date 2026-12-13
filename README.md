@@ -40,10 +40,10 @@ All optional, so older days still read correctly.
 ```json
 { "updated": "2026-12-13T08:52:27Z", "feeds": 50,
   "items": [{ "id": "3f2a…", "outlet": "Der Spiegel", "lang": "German", "region": "europe", "country": "Germany",
-              "title": "…", "url": "https://…", "time": "2026-12-13T08:48:00Z", "seen": "2026-12-13T08:50:02Z" }] }
+              "title": "…", "title_en": "…", "url": "https://…", "time": "2026-12-13T08:48:00Z", "seen": "2026-12-13T08:50:02Z" }] }
 ```
 
-Newest first, the last 36 hours, at most 500 items. `time` is the outlet's publication time, `seen` when the wire first saw the item. Headlines stay in their original language.
+Newest first, the last 36 hours, at most 500 items. `time` is the outlet's publication time, `seen` when the wire first saw the item. `title` is the outlet's own headline. For non-English headlines, `title_en` is an English translation made by an AI model when the repository has an `ANTHROPIC_API_KEY` secret (model `claude-haiku-5-5`, or `WIRE_TRANSLATE_MODEL`); each headline is translated once and carried over while its title is unchanged. Without the key, or if translation fails, `title_en` is absent and the original is shown.
 
 ## How an edition gets published
 

@@ -66,6 +66,9 @@ jobs:
           npm ci --prefix site
           node site/build.mjs
       - name: Build the live wire
+        env:
+          # Translates non-English headlines into English; without it they stay in their own language.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node site/wire.mjs _site/wire.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

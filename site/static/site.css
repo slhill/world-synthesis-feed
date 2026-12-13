@@ -185,3 +185,4 @@ blockquote .srcs a, .item .srcs a { font-size: 13px; padding: 5px 9px 5px 11px; 
 .wire-eyebrow { color: #ff6b70; }
 .items.wire h4 a { text-decoration: none; }
 .items.wire h4 a:hover { text-decoration: underline; }
+.items.wire .orig { color: var(--faint); font-size: 14px; line-height: 1.4; margin: 4px 0 0; }
