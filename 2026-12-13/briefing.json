@@ -7,7 +7,7 @@
   "coverage": "95 outlets · 44 countries · 14 languages",
   "edition_label": "Sunday edition",
   "coverage_note": "Coverage today: 15 regions, all 22 sub-regions. Thin: Oceania (one outlet), North America, Brazil and Argentina.",
-  "updated": "2026-12-13T16:55:00Z"
+  "updated": "2026-12-13T17:38:00Z"
  },
  "headlines": [
   {
@@ -48,7 +48,7 @@
    "dek": "The deadliest single strike since the Saudi–Houthi war reignited in July, as Taiz enters its 70th day under siege.",
    "facts": [
     "A strike on Friday destroyed a prison run by the Houthis' intelligence service in Saada, in Yemen's far north. The Houthi health ministry puts the toll at 57 dead and 27 in hospital, up from a first count of 28; the AP could not verify the figures and Riyadh has not commented.",
-    "On Saturday drones killed four at the coast-guard headquarters in Aden, seat of the recognised government. In besieged Taiz, the government says the Houthis have cut phone links and closed the last road in; UNICEF says 800,000 people are cut off from aid. On Sunday the Houthis said strikes killed nine in a Saada house, six of them children, and two at the Bajil cement plant; the coalition said it downed a drone bound for Riyadh. Neither side's claims could be verified."
+    "On Saturday drones killed four at Aden's coast-guard headquarters. In besieged Taiz, the Houthis have cut phone links and the last road in; UNICEF says 800,000 people are cut off from aid. On Sunday the Houthis said strikes killed nine in a Saada house, six of them children, and claimed hits on Jeddah port and an East–West pipeline pumping station; Riyadh said it downed a drone. None of this could be verified."
    ],
    "views": [
     {
@@ -119,6 +119,11 @@
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies",
      "title": "Houthi drone downed near Riyadh as fighting in Yemen's Taiz intensifies"
+    },
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+     "title": "IRGC warns US after downing another drone; Houthis claim Saudi attacks"
     }
    ],
    "place": {
@@ -183,9 +188,13 @@
    ],
    "id": "yemen-saada-prison-strike",
    "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T14:38:16Z",
-   "whats_new": "The Houthis say Sunday strikes on a house in Saada killed nine, including six children, and two died at the Bajil cement plant; the coalition says it destroyed another drone bound for Riyadh, as fighting for Taiz enters its fourth day.",
+   "updated": "2026-12-13T17:38:00Z",
+   "whats_new": "The Houthis claim attacks on Jeddah port, an East–West pipeline pumping station and a gas plant serving Riyadh, none confirmed; Saudi Arabia says it intercepted a drone aimed at the capital.",
    "updates": [
+    {
+     "time": "2026-12-13T17:38:00Z",
+     "text": "The Houthis claim attacks on Jeddah port, an East–West pipeline pumping station and a gas plant serving Riyadh, none confirmed; Saudi Arabia says it intercepted a drone aimed at the capital."
+    },
     {
      "time": "2026-12-13T14:38:16Z",
      "text": "The Houthis say Sunday strikes on a house in Saada killed nine, including six children, and two died at the Bajil cement plant; the coalition says it destroyed another drone bound for Riyadh, as fighting for Taiz enters its fourth day."
@@ -310,8 +319,8 @@
    "status": "Day 1,754",
    "title": "Trump presses Kyiv to “make a deal” as Kherson loses heating",
    "facts": [
-    "Six guided bombs knocked out Kherson's main heat and power plant, which serves 52% of the city's heating customers, and the governor urged families with children to leave. Russian attacks killed 31 across Ukraine in the day to Saturday; in Russia, Belgorod's governor reported 20 injured in a day of Ukrainian drone strikes.",
-    "Donald Trump said Volodymyr Zelensky is “losing people” and has “got to make a deal”, while saying he would visit Ukraine only once there is peace. A 1,702-for-1,702 prisoner exchange is due on 15–16 December, according to the Kremlin."
+    "Six guided bombs knocked out Kherson's main heat and power plant, which serves 52% of the city's heating customers, and the governor urged families with children to leave.",
+    "Donald Trump said Volodymyr Zelensky has “got to make a deal”. Zelensky replied on Sunday that Russia fired about 1,740 drones, nearly 1,500 aerial bombs and over 80 missiles in a week, and warned partners against welcoming Moscow back. A 1,702-for-1,702 prisoner exchange is due on 15–16 December."
    ],
    "views": [
     {
@@ -377,6 +386,15 @@
      "outlet": "Kyiv Independent",
      "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/",
      "title": "Russian attacks kill 2, injure 23 across Ukraine over past day"
+    },
+    {
+     "outlet": "AP (via ITV)",
+     "url": "https://www.itv.com/news/2026-12-13/zelenskyy-warns-partners-against-welcoming-russia-back",
+     "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to make a deal"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/13/ukraines-zelensky-urges-allies-not-to-ignore-intensifying-russian-attacks-a812515"
     }
    ],
    "place": {
@@ -403,9 +421,13 @@
    ],
    "id": "ukraine-kherson-heating-trump-deal",
    "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T10:40:14Z",
-   "whats_new": "Putin says the nuclear-capable Sarmat ICBM is now on combat duty, and Trump claims Putin wants a deal more than Zelensky; Kyiv reports 105 drones overnight, 2 killed and 23 injured.",
+   "updated": "2026-12-13T17:38:00Z",
+   "whats_new": "Zelensky says Russia fired about 1,740 drones, nearly 1,500 aerial bombs and 80-plus missiles in a week, and urges partners not to welcome Moscow back while it strikes the grid.",
    "updates": [
+    {
+     "time": "2026-12-13T17:38:00Z",
+     "text": "Zelensky says Russia fired about 1,740 drones, nearly 1,500 aerial bombs and 80-plus missiles in a week, and urges partners not to welcome Moscow back while it strikes the grid."
+    },
     {
      "time": "2026-12-13T10:40:14Z",
      "text": "Putin tells state broadcaster VGTRK the Sarmat heavy ICBM was put on combat duty a couple of months ago; Trump says Putin wants peace more than Zelensky, though Moscow rejects a ceasefire. Ukraine's air force says 80 of 105 drones were downed overnight."
@@ -1216,7 +1238,7 @@
   },
   {
    "where": "Strait of Hormuz",
-   "text": "Iran's Revolutionary Guards say three US-escorted tankers hit mines and caught fire overnight, two north of Ghannam Island off Oman; no maritime authority has confirmed it.",
+   "text": "Iran's Revolutionary Guards now say five tankers have hit mines since Saturday night, up from three, and claim to have downed a US MQ-9 drone over Bushehr; neither claim is confirmed.",
    "countries": [
     "Iran",
     "Oman"
@@ -1229,6 +1251,11 @@
     {
      "outlet": "Arab News",
      "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+     "title": "Iran war live: Five tankers hit mines; Houthi drone downed near Riyadh"
     }
    ]
   },
