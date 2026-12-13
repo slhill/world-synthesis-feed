@@ -7,7 +7,7 @@
   "coverage": "95 outlets · 44 countries · 14 languages",
   "edition_label": "Sunday edition",
   "coverage_note": "Coverage today: 15 regions, all 22 sub-regions. Thin: Oceania (one outlet), North America, Brazil and Argentina.",
-  "updated": "2026-12-13T19:40:00Z"
+  "updated": "2026-12-13T20:38:00Z"
  },
  "headlines": [
   {
@@ -703,7 +703,7 @@
    "title": "ELN drone attacks kill six soldiers and wound five more",
    "facts": [
     "Explosive-laden drones killed six soldiers and wounded four late on Saturday in El Molino, Ábrego (Norte de Santander), during an operation in Catatumbo; the army blames the ELN's Carlos Armando Cacua Guerrero front and names its commander, alias “Guaya”, as the alleged organiser. Less than 12 hours later, drones and explosives hit the army post at Santa Rosa del Sur, Bolívar, for about three hours, wounding five soldiers; the army's First Division blames the ELN's Darío Ramírez Castro front.",
-    "On Friday a motorbike bomb in El Paujil, Caquetá, wounded 30; authorities blame the Calarcá faction of FARC dissidents. Four suspects in Wednesday's drone attack in Pasto near President Abelardo de la Espriella's landing site were jailed; former president Gustavo Petro says the official account “does not add up”."
+    "On Friday a motorbike bomb in El Paujil, Caquetá, wounded 30. Four FARC-dissident suspects in Wednesday's Pasto blast near President Abelardo de la Espriella's landing site were jailed; on Sunday he called former president Gustavo Petro the “instigator” in an open letter. Petro says the account “does not add up”; no charges name him."
    ],
    "views": [
     {
@@ -774,6 +774,17 @@
      "lang": "Spanish",
      "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataques-con-drones-dejan-seis-militares-muertos-y-52-heridos-en-5-departamentos-en-menos-de-48-horas-ellos-son-los-cabecillas-detras-del-terrorismo-3609025",
      "title": "Drone attacks leave six soldiers dead and 52 wounded in five departments in under 48 hours"
+    },
+    {
+     "outlet": "El Heraldo",
+     "url": "https://www.elheraldo.co/colombia/2026/12/13/petro-le-entrego-el-pais-al-narcoterrorismo-presidente-adle-envia-carta-abierta-a-los-colombianos/",
+     "lang": "Spanish",
+     "title": "De la Espriella sends open letter accusing Petro over the Pasto attack"
+    },
+    {
+     "outlet": "Publimetro",
+     "url": "https://www.publimetro.co/noticias/2026/12/13/merece-podrirse-en-una-carcel-de-la-espriella-arremetio-contra-petro-tras-el-atentado-en-pasto/",
+     "lang": "Spanish"
     }
    ],
    "place": {
@@ -824,9 +835,13 @@
    ],
    "id": "colombia-caqueta-bomb-pasto-drone",
    "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T16:55:00Z",
-   "whats_new": "El Tiempo tallies six soldiers killed and at least 52 people wounded, more than half of them civilians, in drone and bomb attacks across five departments since Friday; the army names an ELN commander, alias “Guaya”, as the alleged organiser of the Ábrego ambush.",
+   "updated": "2026-12-13T20:38:00Z",
+   "whats_new": "In an open letter on X, President De la Espriella calls Gustavo Petro the “instigator” of the Pasto attack and links Iván Cepeda's campaign to corruption; prosecutors have charged four FARC-dissident suspects and no one else.",
    "updates": [
+    {
+     "time": "2026-12-13T20:38:00Z",
+     "text": "In an open letter on X, President De la Espriella calls Gustavo Petro the “instigator” of the Pasto attack and links Iván Cepeda's campaign to corruption; prosecutors have charged four FARC-dissident suspects and no one else."
+    },
     {
      "time": "2026-12-13T16:55:00Z",
      "text": "El Tiempo tallies six soldiers killed and at least 52 people wounded, more than half of them civilians, in drone and bomb attacks across five departments since Friday; the army names an ELN commander, alias “Guaya”, as the alleged organiser of the Ábrego ambush."
@@ -1193,11 +1208,16 @@
   },
   {
    "where": "Moldova · Transnistria",
-   "text": "The breakaway region voted for Krasnoselsky's successor, Vitaly Neagu or Vadim Kravchuk; turnout hit 47.9% by 18:00 (35% in 2021), officials say. Chișinău will not recognise the result.",
+   "text": "The breakaway region chose Krasnoselsky's successor, Vitaly Neagu or Vadim Kravchuk, on a 50.2% turnout (35% in 2021), its election commission says; results are due Monday morning. Chișinău will not recognise the vote.",
    "countries": [
     "Moldova"
    ],
    "links": [
+    {
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/world/2234325",
+     "title": "Voter turnout at Transnistria's presidential election exceeds 50%"
+    },
     {
      "outlet": "TASS (state)",
      "url": "https://tass.ru/mezhdunarodnaya-panorama/28413073",
