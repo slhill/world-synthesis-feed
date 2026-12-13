@@ -4,385 +4,78 @@
   "tagline": "A daily reading of the world press, in its own languages",
   "ear_left": "Lausanne edition",
   "date_long": "Sunday 13 December 2026",
-  "coverage": "95 outlets · 44 countries · 14 languages",
-  "edition_label": "Sunday edition",
-  "coverage_note": "Coverage today: 15 regions, all 22 sub-regions. Thin: Oceania (one outlet), North America, Brazil and Argentina.",
-  "updated": "2026-12-13T20:38:00Z"
+  "coverage": "70 outlets · 34 countries · 12 languages",
+  "edition_label": "Late edition",
+  "coverage_note": "Coverage today: 15 regions, 19 of 22 sub-regions. Thin: Balkans, Gulf & Yemen, Central & Eastern Europe, Oceania."
  },
  "headlines": [
   {
-   "text": "Houthis say Saudi strikes killed 57 at a Saada prison and nine in a house; drones hit Aden",
+   "text": "Ukraine moves to round-the-clock power cuts in most regions as frost sets in",
    "story": 1
   },
   {
-   "text": "Belgium's government falls and the EU calls off its December budget summit, stalling Ukraine's loan",
+   "text": "Sudan's army pushes in North Kordofan as the RSF nears Damazin; a famine coalition asks for unilateral truces",
    "story": 2
   },
   {
-   "text": "Trump presses Kyiv to “make a deal” as Kherson loses its main heating plant",
+   "text": "Iranian students protest as campuses close to save gas for factories",
    "story": 3
   },
   {
-   "text": "55,000 flee insurgent attacks spreading south in northern Mozambique",
+   "text": "Gunmen kill two police guarding Pakistan's polio drive and burn their bodies",
    "story": 4
   },
   {
-   "text": "Eisenkot sets a Monday vote on an October 7 state inquiry after a night of pro-Netanyahu protest",
+   "text": "David Lisnard takes his state-cutting campaign to a big rally in Lyon",
    "story": 5
   },
   {
-   "text": "ELN blamed as attacks since Friday kill six soldiers and wound at least 52 in five departments",
-   "story": 6
-  },
-  {
-   "text": "Madagascar's parliament votes to send ex-president Rajoelina to trial",
+   "text": "Gabon raises petrol and diesel prices by a third from 1 January",
    "tag": "Under-covered"
   }
  ],
  "stories": [
   {
-   "score": 30,
-   "kicker": "Middle East · Yemen",
+   "score": 29,
+   "kicker": "Europe · Russia–Ukraine war",
    "status": "Developing",
-   "title": "Houthis say Saudi strike on Saada prison killed 57; drones hit Aden",
-   "dek": "The deadliest single strike since the Saudi–Houthi war reignited in July, as Taiz enters its 70th day under siege.",
+   "title": "Ukraine imposes round-the-clock power cuts in most regions as frost sets in",
+   "dek": "Rotating cuts now run around the clock in most regions, just as winter arrives and holiday truces are debated.",
    "facts": [
-    "A strike on Friday destroyed a prison run by the Houthis' intelligence service in Saada, in Yemen's far north. The Houthi health ministry puts the toll at 57 dead and 27 in hospital, up from a first count of 28; the AP could not verify the figures and Riyadh has not commented.",
-    "On Saturday drones killed four at Aden's coast-guard headquarters. In besieged Taiz, the Houthis have cut phone links and the last road in; UNICEF says 800,000 people are cut off from aid. On Sunday the Houthis said strikes killed nine in a Saada house, six of them children, and claimed hits on Jeddah port and an East–West pipeline pumping station; Riyadh said it downed a drone. None of this could be verified."
+    "Ukraine's grid operator Ukrenergo said on Sunday that scheduled outages would apply **around the clock in most regions**, blaming Russian attacks, as temperatures fell below zero. Rolling cuts hit several Kyiv districts, and Zhytomyr warned the whole city could lose power for up to three hours. In Chernihiv region about 67,000 customers lost electricity after a strike on a supply facility.",
+    "Repairs are slowed by constant air-raid alerts, the Energy Ministry says; it counted nearly 150 strikes on energy sites in the week to 7 December. Kyiv says Russian attacks killed two people and injured 23 over the past day. Volodymyr Zelensky told Sky News that attacks around Kherson rose 25–30% after October's Oleshky evacuation pause, and wants any holiday truce monitored."
    ],
    "views": [
     {
-     "who": "Houthi-run press (Saba, state agency in Sanaa):",
-     "view": "speaks of “Saudi enemy aircraft” and “martyrs” and threatens “a siege for a siege”; silent on who the detainees were.",
-     "links": [
-      {
-       "outlet": "Saba (Houthi-run)",
-       "url": "https://www.saba.ye/en/news3856951.htm"
-      }
-     ]
-    },
-    {
-     "who": "Saudi press (Arab News, Sabq):",
-     "view": "report only the interceptions and call the Houthis a “terrorist militia”; the prison strike goes unmentioned.",
-     "links": [
-      {
-       "outlet": "Arab News",
-       "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175"
-      },
-      {
-       "outlet": "Sabq",
-       "url": "https://sabq.org/article/12qzkrl",
-       "lang": "Arabic"
-      }
-     ]
-    },
-    {
-     "who": "Yemeni government-aligned and independent press:",
-     "view": "say most inmates were Islah party detainees and that relatives were detained at the hospital; demand an inquiry.",
-     "links": [
-      {
-       "outlet": "YemenFreedom",
-       "url": "https://yemenfreedom.net/view/35857"
-      },
-      {
-       "outlet": "Yemen Monitor",
-       "url": "https://yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190706"
-      }
-     ]
-    },
-    {
-     "who": "Qatari press (Al Jazeera):",
-     "view": "puts Taiz at the centre, citing Human Rights Watch that the siege “may amount to” starvation as a war crime.",
-     "links": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "AP (via WHEC)",
-     "url": "https://www.whec.com/ap-top-news/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/",
-     "title": "Death toll from strike on Houthi-run prison climbs to 57"
-    },
-    {
-     "outlet": "AFP (via Free Malaysia Today)",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/13/yemeni-authorities-say-4-killed-in-houthi-strike-on-aden-coastguards"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies",
-     "title": "Houthi drone downed near Riyadh as fighting in Yemen's Taiz intensifies"
-    },
-    {
-     "outlet": "Gulf News",
-     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
-     "title": "IRGC warns US after downing another drone; Houthis claim Saudi attacks"
-    }
-   ],
-   "place": {
-    "lon": 43.76,
-    "lat": 16.94,
-    "label": "Saada",
-    "span": 14,
-    "highlight": [
-     "Yemen"
-    ],
-    "secondary": [
-     "Saudi Arabia"
-    ],
-    "extra": [
-     {
-      "lon": 45.03,
-      "lat": 12.79,
-      "label": "Aden"
-     }
-    ]
-   },
-   "image": {
-    "file": "images/saada.jpg",
-    "caption": "Mud-brick houses in Saada's old city, photographed in 1986",
-    "credit": "Photo: Bernard Gagnon / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "stats": [
-    {
-     "value": "57",
-     "label": "dead in Saada prison, Houthi count (unverified)"
-    },
-    {
-     "value": "800,000",
-     "label": "cut off from aid in Taiz (UNICEF)"
-    },
-    {
-     "value": "72",
-     "label": "dead in 24 hours in Houthi areas (Houthi count)"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "Jul 2026",
-     "text": "Truce collapses; fighting resumes"
-    },
-    {
-     "date": "9 Sep",
-     "text": "Strike on a Houthi prison in Jawf kills 23"
-    },
-    {
-     "date": "9 Dec",
-     "text": "Riyadh's Kingdom Tower hit"
-    },
-    {
-     "date": "11 Dec",
-     "text": "Saada prison destroyed"
-    },
-    {
-     "date": "12 Dec",
-     "text": "Drones hit Aden; Taiz cut off"
-    }
-   ],
-   "id": "yemen-saada-prison-strike",
-   "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T17:38:00Z",
-   "whats_new": "The Houthis claim attacks on Jeddah port, an East–West pipeline pumping station and a gas plant serving Riyadh, none confirmed; Saudi Arabia says it intercepted a drone aimed at the capital.",
-   "updates": [
-    {
-     "time": "2026-12-13T17:38:00Z",
-     "text": "The Houthis claim attacks on Jeddah port, an East–West pipeline pumping station and a gas plant serving Riyadh, none confirmed; Saudi Arabia says it intercepted a drone aimed at the capital."
-    },
-    {
-     "time": "2026-12-13T14:38:16Z",
-     "text": "The Houthis say Sunday strikes on a house in Saada killed nine, including six children, and two died at the Bajil cement plant; the coalition says it destroyed another drone bound for Riyadh, as fighting for Taiz enters its fourth day."
-    }
-   ]
-  },
-  {
-   "score": 28,
-   "kicker": "Europe · Belgium · EU",
-   "status": "New",
-   "title": "Belgium's government falls and the EU calls off its budget summit",
-   "dek": "Two caretaker governments, in Brussels and Madrid, stall the EU's 2028–34 budget and its €45bn loan for Ukraine.",
-   "facts": [
-    "King Philippe accepted Bart De Wever's resignation on Saturday after his five-party coalition failed to agree a budget: the Flemish socialists of Vooruit and the francophone liberals of MR both rejected the last draft. Brussels Times lists swapping partners or early elections in February or March as the options. On Sunday N-VA's group leader Axel Ronse said his party will not back a motion to dissolve the Chamber, due on Tuesday, and CD&V floated a “De Wever II” government instead.",
-    "The same day António Costa cancelled the December EU summit on the 2028–34 budget and moved talks to late January, after Spain's caretaker prime minister wrote that he could not commit his successor. Separately, Russia's TASS, citing Polish radio, reports Poland blocked two Ukraine accession clusters due to open on Tuesday."
-   ],
-   "views": [
-    {
-     "who": "Belgian press (Brussels Times):",
-     "view": "relays a scattered field: N-VA insists all five partners “cross the finish line together”, PS refuses to prop up a “dying government”, Vlaams Belang wants snap elections; a political scientist foresees years of instability.",
-     "links": [
-      {
-       "outlet": "Brussels Times",
-       "url": "https://www.brusselstimes.com/belgium/2447454/whats-next-now-that-de-wevers-government-has-resigned/"
-      },
-      {
-       "outlet": "Brussels Times",
-       "url": "https://www.brusselstimes.com/belgium/2447640/scientist-warns-of-years-of-instability-following-de-wever-resignation"
-      }
-     ]
-    },
-    {
-     "who": "Francophone press (La Libre, analysis):",
-     "view": "argues the resignation handed leverage back to De Wever, leaving partners to avert early elections.",
-     "links": [
-      {
-       "outlet": "La Libre Belgique",
-       "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/13/en-demissionnant-bart-de-wever-a-inverse-les-rapports-de-force-en-sa-faveur-il-est-decidement-tres-fort-ZITH4AG6PZCRXONYYF3ZZZBTKQ/",
-       "lang": "French"
-      }
-     ]
-    },
-    {
-     "who": "Brussels public media (BX1, analysis):",
-     "view": "stresses that resignation does not mean elections; a 76-seat majority without Vooruit is possible, if “too fragile”.",
-     "links": [
-      {
-       "outlet": "BX1",
-       "url": "https://bx1.be/categories/news/demission-du-gouvernement-de-wever-quels-scenarios-pour-la-suite/",
-       "lang": "French"
-      }
-     ]
-    },
-    {
-     "who": "Euronews (pan-European):",
-     "view": "reports the summit's cancellation through diplomats, one of whom called it “madness”, with Meloni, Merz and Macron pulling in different directions.",
-     "links": [
-      {
-       "outlet": "Euronews",
-       "url": "https://www.euronews.com/2026/12/12/off-the-record-the-bloody-december-summit-that-never-was"
-      }
-     ]
-    },
-    {
-     "who": "Ukrainian press (Kyiv Independent):",
-     "view": "sees the loan and accession talks slipping by at least a month while Le Pen leads polls in France.",
+     "who": "Ukrainian press (Kyiv Independent, independent):",
+     "view": "reports the outages as the result of a deliberate winter campaign against the grid and stresses that alerts keep repair crews off the lines.",
      "links": [
       {
        "outlet": "Kyiv Independent",
-       "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
+       "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/",
+       "title": "Ukraine faces widespread power outages as Russia continues targeting energy infrastructure"
       }
      ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Brussels Times",
-     "url": "https://www.brusselstimes.com/belgium/2447161/de-wever-offers-resignation-to-king-in-the-afternoon"
     },
     {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/12/off-the-record-the-bloody-december-summit-that-never-was"
-    },
-    {
-     "outlet": "TASS (state)",
-     "url": "https://tass.com/world/2234169"
-    },
-    {
-     "outlet": "L'Avenir (Belga)",
-     "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/13/chute-du-gouvernement-la-n-va-ne-soutiendra-pas-une-motion-de-dissolution-la-confiance-pourra-peut-etre-remonter-selon-le-cdv-XEQXG76AYVDKVHYN5PM5ASOO7A/",
-     "lang": "French",
-     "title": "N-VA will not support a dissolution motion; confidence may recover, says CD&V"
-    },
-    {
-     "outlet": "La Libre Belgique",
-     "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/13/en-demissionnant-bart-de-wever-a-inverse-les-rapports-de-force-en-sa-faveur-il-est-decidement-tres-fort-ZITH4AG6PZCRXONYYF3ZZZBTKQ/",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": 4.35,
-    "lat": 50.85,
-    "label": "Brussels",
-    "span": 7,
-    "highlight": [
-     "Belgium"
-    ],
-    "secondary": [
-     "Netherlands",
-     "France",
-     "Germany",
-     "Luxembourg"
-    ]
-   },
-   "seats": {
-    "title": "Chamber, 150 seats: the narrowest path",
-    "total": 150,
-    "majority": 76,
-    "parties": [
-     {
-      "name": "Arizona minus Vooruit, plus Anders and Dedecker",
-      "seats": 76
-     },
-     {
-      "name": "Rest of the chamber",
-      "seats": 74,
-      "color": "#8a9bb0"
-     }
-    ],
-    "source": "Source: BX1 seat arithmetic, 12 Dec"
-   },
-   "image": {
-    "file": "images/brussels.jpg",
-    "caption": "The Palace of the Nation, seat of Belgium's parliament, in Brussels",
-    "credit": "Photo: Trougnouf (Benoit Brummer) / Wikimedia Commons, CC BY 4.0"
-   },
-   "id": "belgium-government-falls-eu-summit",
-   "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T19:40:00Z",
-   "whats_new": "N-VA says it will not back Tuesday's dissolution motion; CD&V and Les Engagés float a “De Wever II” government instead of early elections.",
-   "updates": [
-    {
-     "time": "2026-12-13T19:40:00Z",
-     "text": "N-VA says it will not back Tuesday's dissolution motion; CD&V and Les Engagés float a “De Wever II” government instead of early elections."
-    }
-   ]
-  },
-  {
-   "score": 25,
-   "kicker": "Ukraine · Russia",
-   "status": "Day 1,754",
-   "title": "Trump presses Kyiv to “make a deal” as Kherson loses heating",
-   "facts": [
-    "Six guided bombs knocked out Kherson's main heat and power plant, which serves 52% of the city's heating customers, and the governor urged families with children to leave.",
-    "Donald Trump said Volodymyr Zelensky has “got to make a deal”. Zelensky replied on Sunday that Russia fired about 1,740 drones, nearly 1,500 aerial bombs and over 80 missiles in a week, and warned partners against welcoming Moscow back. A 1,702-for-1,702 prisoner exchange is due on 15–16 December."
-   ],
-   "views": [
-    {
-     "who": "Russian state press (TASS):",
-     "view": "presents the holiday truces and the swap as Putin's proposals that Trump “immediately” backed; leaves out past truce breaches.",
+     "who": "Russian state media (TASS):",
+     "view": "lists the same strikes as successful hits on energy and communications sites serving the army; says nothing of civilian blackouts.",
      "links": [
       {
        "outlet": "TASS (state)",
-       "url": "https://tass.com/politics/2233967"
-      },
-      {
-       "outlet": "TASS (state)",
-       "url": "https://tass.com/world/2234175"
+       "url": "https://tass.com/pressreview/2233431",
+       "title": "Press review, 11 December"
       }
      ]
     },
     {
-     "who": "Ukrainian press (Kyiv Independent):",
-     "view": "leads on civilian deaths and frames Kyiv's deep strikes as hits on missile plants.",
+     "who": "Kyiv's leadership (Zelensky to Sky News):",
+     "view": "says Moscow used October's pause to regroup and wants future truces policed.",
      "links": [
       {
        "outlet": "Kyiv Independent",
-       "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
-      }
-     ]
-    },
-    {
-     "who": "Kherson residents (via Meduza):",
-     "view": "face a winter without central heating in a city under daily shelling.",
-     "links": [
-      {
-       "outlet": "Meduza",
-       "url": "https://meduza.io/en/news/2026/12/11/kherson-s-governor-urges-families-with-children-to-leave-after-russian-attacks-damage-the-city-s-main-source-of-heat"
+       "url": "https://kyivindependent.com/russian-forces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/",
+       "title": "Russian forces increased Kherson attacks by up to 30% after Oleshky ceasefire, Zelensky says"
       }
      ]
     }
@@ -390,26 +83,8 @@
    "links": [
     {
      "outlet": "Kyiv Independent",
-     "url": "https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/"
-    },
-    {
-     "outlet": "Kommersant",
-     "url": "https://www.kommersant.ru/doc/9183624",
-     "lang": "Russian"
-    },
-    {
-     "outlet": "TASS (state)",
-     "url": "https://tass.com/world/2234175"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "url": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
-     "title": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire"
-    },
-    {
-     "outlet": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/defence/international/russia-puts-sarmat-satan-nuclear-capable-missile-into-operational-service-what-to-know-about-its-icbm/articleshow/136697910.cms",
-     "title": "Russia puts Sarmat nuclear-capable missile into operational service"
+     "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/",
+     "title": "Ukraine faces widespread power outages"
     },
     {
      "outlet": "Kyiv Independent",
@@ -417,562 +92,609 @@
      "title": "Russian attacks kill 2, injure 23 across Ukraine over past day"
     },
     {
-     "outlet": "AP (via ITV)",
-     "url": "https://www.itv.com/news/2026-12-13/zelenskyy-warns-partners-against-welcoming-russia-back",
-     "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to make a deal"
-    },
-    {
-     "outlet": "The Moscow Times",
-     "url": "https://www.themoscowtimes.com/2026/12/13/ukraines-zelensky-urges-allies-not-to-ignore-intensifying-russian-attacks-a812515"
+     "outlet": "Kun.uz",
+     "url": "https://kun.uz/news/2026/12/13/tramp-zelenskiydan-moskvaga-borishni-talab-qildi-oav-64580",
+     "lang": "Uzbek",
+     "title": "Trump asked Zelensky to go to Moscow, media say"
     }
    ],
    "place": {
-    "lon": 32.62,
-    "lat": 46.64,
-    "label": "Kherson",
-    "span": 12,
+    "lon": 31.3,
+    "lat": 50.2,
+    "label": "Kyiv",
+    "span": 14,
     "highlight": [
      "Ukraine"
     ],
     "secondary": [
      "Russia"
+    ],
+    "extra": [
+     {
+      "lon": 31.29,
+      "lat": 51.5,
+      "label": "Chernihiv"
+     },
+     {
+      "lon": 28.66,
+      "lat": 50.25,
+      "label": "Zhytomyr"
+     }
     ]
    },
    "stats": [
     {
-     "value": "52%",
-     "label": "of Kherson's heating customers lose supply"
+     "value": "67,000",
+     "label": "customers cut off in Chernihiv region"
     },
     {
-     "value": "1,702",
-     "label": "prisoners each side due to be swapped"
+     "value": "~150",
+     "label": "strikes on energy sites in the week to 7 Dec"
+    },
+    {
+     "value": "105",
+     "label": "drones launched overnight, Kyiv says"
     }
    ],
-   "id": "ukraine-kherson-heating-trump-deal",
-   "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T17:38:00Z",
-   "whats_new": "Zelensky says Russia fired about 1,740 drones, nearly 1,500 aerial bombs and 80-plus missiles in a week, and urges partners not to welcome Moscow back while it strikes the grid.",
-   "updates": [
+   "timeline": [
     {
-     "time": "2026-12-13T17:38:00Z",
-     "text": "Zelensky says Russia fired about 1,740 drones, nearly 1,500 aerial bombs and 80-plus missiles in a week, and urges partners not to welcome Moscow back while it strikes the grid."
+     "date": "Late Oct",
+     "text": "Four-day Oleshky pause; nearly 2,000 evacuated"
     },
     {
-     "time": "2026-12-13T10:40:14Z",
-     "text": "Putin tells state broadcaster VGTRK the Sarmat heavy ICBM was put on combat duty a couple of months ago; Trump says Putin wants peace more than Zelensky, though Moscow rejects a ceasefire. Ukraine's air force says 80 of 105 drones were downed overnight."
+     "date": "7 Dec",
+     "text": "Ministry counts ~150 strikes on energy in a week"
+    },
+    {
+     "date": "11 Dec",
+     "text": "Kyiv car bomb kills four officers, incl. a general"
+    },
+    {
+     "date": "13 Dec",
+     "text": "Ukrenergo: round-the-clock cuts in most regions"
+    },
+    {
+     "date": "31 Dec",
+     "text": "First proposed holiday truce due to begin"
     }
-   ]
+   ],
+   "image": {
+    "file": "images/ukraine.jpg",
+    "caption": "Firefighters at a Ukrainian energy facility hit by shelling (2022 file photo)",
+    "credit": "National Police of Ukraine / Wikimedia Commons, CC BY 4.0"
+   }
   },
   {
    "score": 24,
-   "kicker": "Africa · Mozambique",
+   "kicker": "Africa · Sudan war",
    "status": "Developing",
-   "title": "55,000 flee insurgent attacks spreading south in Mozambique",
+   "title": "Sudan's army pushes into North Kordofan as RSF forces close on Damazin",
+   "dek": "Two new fronts are opening as famine spreads, and a civilian coalition asks each side to stop without waiting for the other.",
    "facts": [
-    "UN figures show at least 54,880 people displaced between 28 November and 7 December in Balama, Namuno and Montepuez, Cabo Delgado districts outside the old conflict zone; more than half are children. At least 17 were killed. The Islamic State-linked insurgents have now raided Nambuaram in Niassa province, burning homes and abducting two girls.",
-    "Cholera has broken out in Ancuabe, with 78 cases and five deaths since 18 November."
+    "Sudan's army has launched a major offensive in North Kordofan and taken large areas, AFP reports, while the RSF and its allies advance on Damazin, capital of Blue Nile state, where the army is reinforcing. Mass drone use is driving fresh displacement. The UN says about 21 million people need health aid.",
+    "In Cairo on Saturday a new Coordinating Body to Confront the Famine Catastrophe urged both commanders to declare immediate humanitarian truces without waiting for each other. It cites IPC estimates of 19.5 million people acutely short of food. The international “Quintet” opens talks in Kigali on Tuesday."
    ],
    "views": [
     {
-     "who": "UN agencies (OCHA, IOM):",
-     "view": "warn the worst-hit districts are not in the UN's 2026–27 aid plans; the IOM calls the Montepuez inflow the year's largest.",
+     "who": "Sudanese independent press (Sudan Tribune):",
+     "view": "headlines the famine coalition; in an op-ed, Yasir Arman says the Kigali process ignores famine and rewards Islamists consulted in private.",
      "links": [
       {
-       "outlet": "The Defense Post",
-       "url": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/"
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322293",
+       "title": "New coalition urges immediate humanitarian truce"
       },
       {
-       "outlet": "RTP / Lusa",
-       "url": "https://www.rtp.pt/noticias/mundo/mais-de-dez-mil-deslocados-em-cinco-dias-em-cabo-delgado_n1784033",
-       "lang": "Portuguese"
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322291",
+       "title": "Yasir Arman on the Kigali talks"
       }
      ]
     },
     {
-     "who": "Opposition (MDM, via RFI):",
-     "view": "says the government withholds information while its troops stay in the north.",
+     "who": "Pan-African press (Africanews, with AFP):",
+     "view": "centres the drone war; military analyst Fateh Al-Rahman Mohiuddin says massive drone use has made flight harder for the displaced.",
      "links": [
       {
-       "outlet": "RFI (via AllAfrica)",
-       "url": "https://fr.allafrica.com/stories/202612110260.html",
+       "outlet": "Africanews",
+       "url": "https://www.africanews.com/2026/12/13/drone-use-drives-up-civilian-casualities-as-sudan-war-rages-on/",
+       "title": "Drone use drives up civilian casualties as Sudan war rages on"
+      }
+     ]
+    },
+    {
+     "who": "Residents (Kordofan, via AFP):",
+     "view": "say many civilians have been killed and the wounded cannot be treated.",
+     "links": [
+      {
+       "outlet": "Africanews",
+       "url": "https://www.africanews.com/2026/12/13/drone-use-drives-up-civilian-casualities-as-sudan-war-rages-on/",
+       "title": "Drone use drives up civilian casualties as Sudan war rages on"
+      }
+     ]
+    },
+    {
+     "who": "UN coordinator Denise Brown:",
+     "view": "\"The people of Sudan need peace. They need it now.\"",
+     "links": [
+      {
+       "outlet": "Africanews",
+       "url": "https://www.africanews.com/2026/12/13/drone-use-drives-up-civilian-casualities-as-sudan-war-rages-on/"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Africanews",
+     "url": "https://www.africanews.com/2026/12/13/drone-use-drives-up-civilian-casualities-as-sudan-war-rages-on/",
+     "title": "Drone use drives up civilian casualties"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322293",
+     "title": "Famine coalition launched in Cairo"
+    }
+   ],
+   "place": {
+    "lon": 32.0,
+    "lat": 12.6,
+    "label": "Damazin",
+    "span": 16,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "S. Sudan",
+     "Ethiopia"
+    ],
+    "extra": [
+     {
+      "lon": 30.22,
+      "lat": 13.18,
+      "label": "El Obeid"
+     },
+     {
+      "lon": 32.53,
+      "lat": 15.6,
+      "label": "Khartoum"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "19.5m",
+     "label": "acutely short of food (IPC)"
+    },
+    {
+     "value": "21m",
+     "label": "need health aid (UN)"
+    },
+    {
+     "value": "135,000",
+     "label": "in famine conditions (IPC)"
+    }
+   ],
+   "image": {
+    "file": "images/roseires.jpg",
+    "caption": "The Roseires Dam on the Blue Nile, beside Damazin",
+    "credit": "SimonChilly / Wikimedia Commons, CC BY 3.0"
+   }
+  },
+  {
+   "score": 21,
+   "kicker": "Middle East · Iran",
+   "status": "Day 4",
+   "title": "Iranian students protest campus closures ordered to save gas",
+   "facts": [
+    "Tehran province moved schools and universities online from Saturday to 21 December and shut dormitories, cutting heat and light; 18 other provinces closed schools. War damage took about 230 million cubic metres of gas output offline, Tehran's governor told Tasnim.",
+    "Students protested at six universities, chanting that energy shortages were “the excuse” and their rights “the target”. Iran International says Basij members confronted them; IRNA says they went home after the science minister's visit, and Fars says postgraduates may keep their rooms. Students called a further gathering at Khajeh Nasir Toosi University for Sunday; no outcome had been reported by late evening."
+   ],
+   "views": [
+    {
+     "who": "Iranian state media (Tasnim, IRNA, Fars):",
+     "view": "present the closures as energy saving and flu control, and the dormitory dispute as settled after the minister met students.",
+     "links": [
+      {
+       "outlet": "Tasnim (state-aligned)",
+       "url": "https://www.tasnimnews.ir/en/news/2026/12/11/3770118/iran-shifts-schools-to-remote-learning-until-december-21/amp",
+       "title": "Iran shifts schools to remote learning until December 21"
+      }
+     ]
+    },
+    {
+     "who": "Exile media (Iran International, London):",
+     "view": "reports confrontations with the Basij and slogans demanding officials resign; ties the shutdown to industry's needs, not students'.",
+     "links": [
+      {
+       "outlet": "Iran International",
+       "url": "https://www.iranintl.com/en/202612121794",
+       "title": "Iran closed campuses to keep factories running, lawmaker says"
+      }
+     ]
+    },
+    {
+     "who": "US and Turkish outlets (Al-Monitor; Hürriyet Daily News):",
+     "view": "link the closures to US-Israeli strikes on gas facilities and US claims that a blockade is cutting oil revenue.",
+     "links": [
+      {
+       "outlet": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/iran-students-protest-move-online-classes-universities-shut-reports"
+      },
+      {
+       "outlet": "Hürriyet Daily News",
+       "url": "https://www.hurriyetdailynews.com/iran-closes-schools-in-more-than-half-of-provinces-to-save-energy-230440"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-students-protest-move-online-classes-universities-shut-reports",
+     "title": "Iran students protest move to online classes as universities shut"
+    },
+    {
+     "outlet": "Tasnim (state-aligned)",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/11/3770118/iran-shifts-schools-to-remote-learning-until-december-21/amp"
+    }
+   ],
+   "place": {
+    "lon": 51.39,
+    "lat": 35.69,
+    "label": "Tehran",
+    "span": 18,
+    "highlight": [
+     "Iran"
+    ],
+    "extra": [
+     {
+      "lon": 46.29,
+      "lat": 38.08,
+      "label": "Tabriz"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "19",
+     "label": "provinces with schools closed"
+    },
+    {
+     "value": "230m m³",
+     "label": "gas output lost to war damage; ~100m restored"
+    }
+   ],
+   "image": {
+    "file": "images/tehran.jpg",
+    "caption": "University of Tehran's School of Civil Engineering",
+    "credit": "Pirehelokan / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "score": 19,
+   "kicker": "South Asia · Pakistan",
+   "status": "New",
+   "title": "Gunmen kill two police guarding Pakistan's polio drive",
+   "facts": [
+    "Gunmen shot dead two Counter Terrorism Department head constables guarding polio teams in Kabalgram, Shangla district, on Sunday, then set their bodies and motorcycle alight. A day earlier a constable was killed and a child wounded in Bajaur; Bannu postponed its drive after a police boycott.",
+    "The campaign, to 18 December, aims to reach over 45 million children with 400,000 workers. Pakistan has 12 polio cases this year, against 31 in 2025. Ten of this year's cases are in Khyber Pakhtunkhwa, which has deployed about 48,000 security personnel for the drive."
+   ],
+   "views": [
+    {
+     "who": "Pakistani press (Dawn, liberal):",
+     "view": "places the killing in a run of attacks on polio security this year, in Hangu, Noshki, Mohmand and Bajaur.",
+     "links": [
+      {
+       "outlet": "Dawn",
+       "url": "https://dawn.com/news/2050969/2-ctd-constables-martyred-by-armed-assailants-in-kps-shangla",
+       "title": "2 CTD constables martyred by armed assailants in KP's Shangla"
+      }
+     ]
+    },
+    {
+     "who": "Saudi-owned Arab News Pakistan:",
+     "view": "stresses the fall in cases and the WHO's warning that Afghanistan's curbs on women health workers threaten vaccination next door.",
+     "links": [
+      {
+       "outlet": "Arab News Pakistan",
+       "url": "https://www.arabnews.pk/pakistan/pakistan-to-vaccinate-over-45-million-children-in-years-final-polio-campaign-3009729",
+       "title": "Pakistan to vaccinate over 45 million children in year's final polio campaign"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Dawn",
+     "url": "https://dawn.com/news/2050969/2-ctd-constables-martyred-by-armed-assailants-in-kps-shangla"
+    },
+    {
+     "outlet": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/pakistan/pakistan-to-vaccinate-over-45-million-children-in-years-final-polio-campaign-3009729"
+    }
+   ],
+   "place": {
+    "lon": 72.6,
+    "lat": 34.85,
+    "label": "Shangla",
+    "span": 9,
+    "highlight": [
+     "Pakistan"
+    ],
+    "secondary": [
+     "Afghanistan"
+    ],
+    "extra": [
+     {
+      "lon": 70.6,
+      "lat": 32.99,
+      "label": "Bannu"
+     },
+     {
+      "lon": 71.5,
+      "lat": 34.8,
+      "label": "Bajaur"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Children to be vaccinated, millions",
+    "bars": [
+     {
+      "label": "Punjab",
+      "value": 23.3
+     },
+     {
+      "label": "Sindh",
+      "value": 10.3
+     },
+     {
+      "label": "Khyber Pakhtunkhwa",
+      "value": 7.25,
+      "highlight": true
+     },
+     {
+      "label": "Balochistan",
+      "value": 2.63
+     },
+     {
+      "label": "AJK, Isl., G-B",
+      "value": 1.44
+     }
+    ],
+    "source": "Source: National EOC via Arab News Pakistan"
+   }
+  },
+  {
+   "score": 19,
+   "kicker": "Europe · France 2027",
+   "status": "Rally Sunday",
+   "title": "Lisnard takes his state-cutting campaign to Lyon",
+   "facts": [
+    "David Lisnard, the Cannes mayor running under his own Nouvelle Énergie movement, held his largest rally yet on Sunday at Eurexpo near Lyon; Euronews put the crowd at about 15,000. He promises €80bn of spending cuts in year one, rising to €200bn, about 400,000 fewer civil-service posts and retirement at 65.",
+    "On television on Thursday he cast himself as the best antidote to the extremes; the National Rally's Sébastien Chenu said he was stating the obvious. His pension plan would add a compulsory funded share to the state scheme."
+   ],
+   "views": [
+    {
+     "who": "French press (Parlons Politique):",
+     "view": "treats the rally as a test of whether his spending cuts and public-service overhaul can be made credible to voters.",
+     "links": [
+      {
+       "outlet": "Parlons Politique",
+       "url": "https://www.parlons-politique.fr/elections/a-lyon-le-meeting-de-david-lisnard-met-a-lepreuve-ses-promesses-de-baisse-des-depenses-et-de-transformation-des-services-publics_32958/",
        "lang": "French"
       }
      ]
     },
     {
-     "who": "State daily Notícias (via Club of Mozambique):",
-     "view": "reports troops deployed “to restore order” in Niassa; gives no casualty figures.",
+     "who": "Swiss press (Le Temps):",
+     "view": "notes he cites Switzerland as a model and draws RN voters, but questions whether France will vote for so sharp a cut in the state.",
      "links": [
       {
-       "outlet": "Club of Mozambique",
-       "url": "https://clubofmozambique.com/news/mozambique-terrorists-raid-nambuaram-in-nipepe-niassa-noticias/"
+       "outlet": "Le Temps",
+       "url": "https://www.letemps.ch/en/world/france/david-lisnard-the-limits-and-strengths-of-the-french-presidential-election-s-spoiler",
+       "title": "David Lisnard, the limits and strengths of the election's spoiler"
+      }
+     ]
+    },
+    {
+     "who": "Finnish and French commentary (Helsingin Sanomat; Telos):",
+     "view": "Helsingin Sanomat says a Lisnard win would be bad news for Moscow; Telos sees a “saviour” figure in the Gaullist mould, “not an extremist”.",
+     "links": [
+      {
+       "outlet": "eurotopics",
+       "url": "https://www.eurotopics.net/en/368635/france-lisnard-catching-up-in-presidential-race",
+       "title": "France: Lisnard catching up in presidential race"
       }
      ]
     }
    ],
    "links": [
     {
-     "outlet": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/"
+     "outlet": "Parlons Politique",
+     "url": "https://www.parlons-politique.fr/elections/a-lyon-le-meeting-de-david-lisnard-met-a-lepreuve-ses-promesses-de-baisse-des-depenses-et-de-transformation-des-services-publics_32958/",
+     "lang": "French"
     },
     {
-     "outlet": "Club of Mozambique",
-     "url": "https://clubofmozambique.com/news/mozambique-terrorists-raid-nambuaram-in-nipepe-niassa-noticias/"
+     "outlet": "Le Temps",
+     "url": "https://www.letemps.ch/en/world/france/david-lisnard-the-limits-and-strengths-of-the-french-presidential-election-s-spoiler"
     }
    ],
    "place": {
-    "lon": 38.99,
-    "lat": -13.12,
-    "label": "Montepuez",
+    "lon": 4.95,
+    "lat": 45.73,
+    "label": "Lyon",
     "span": 9,
     "highlight": [
-     "Mozambique"
-    ],
-    "secondary": [
-     "Tanzania",
-     "Malawi"
-    ]
-   },
-   "stats": [
-    {
-     "value": "54,880",
-     "label": "displaced 28 Nov–7 Dec (OCHA)"
-    },
-    {
-     "value": "6,600+",
-     "label": "killed since 2017 (RFI)"
-    }
-   ],
-   "id": "mozambique-cabo-delgado-displacement",
-   "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T05:23:00Z"
-  },
-  {
-   "score": 24,
-   "kicker": "Middle East · Israel",
-   "status": "Vote Monday",
-   "title": "Eisenkot sets October 7 inquiry vote after night of protest",
-   "facts": [
-    "Answering ousted prime minister Benjamin Netanyahu's call to “rise up”, thousands of his supporters rallied in Tel Aviv on Saturday night and hundreds blocked the Ayalon Highway for five hours. Police used water cannon; 30 were arrested and five officers hurt. Some protesters chanted “Death to Arabs” and smashed an Arab motorist's windscreen.",
-    "Prime Minister Gadi Eisenkot says the cabinet will approve on Monday a state commission of inquiry into the 7 October 2023 attack, which Netanyahu's government had refused; the Supreme Court president would name its five members. Taking over the foreign ministry, Yair Lapid said Israel will return its ambassador to Spain and seek to reopen its Dublin embassy, called Gaza's suffering “a human tragedy” and vowed to stop settler attacks, but ruled out a Palestinian state “in the coming years”."
-   ],
-   "views": [
-    {
-     "who": "Israeli centrist press (Times of Israel, Ynet):",
-     "view": "lead on the violence, the anti-Arab chants and attacks on journalists.",
-     "links": [
-      {
-       "outlet": "Times of Israel",
-       "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
-      },
-      {
-       "outlet": "Ynetnews",
-       "url": "https://www.ynetnews.com/article/rkuuqlseqg"
-      }
-     ]
-    },
-    {
-     "who": "Haredi press (JDN) and Likud:",
-     "view": "accuse police of harsher treatment than left-wing protesters got; JDN gives 16 arrests and omits the chants.",
-     "links": [
-      {
-       "outlet": "JDN",
-       "url": "https://www.jdn.co.il/news/2784903/",
-       "lang": "Hebrew"
-      }
-     ]
-    },
-    {
-     "who": "New government (Public Security Minister Golan):",
-     "view": "protest is protected, but “Death to Arabs” is a red line.",
-     "links": [
-      {
-       "outlet": "Times of Israel",
-       "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
-      }
-     ]
-    },
-    {
-     "who": "Egypt and Jordan:",
-     "view": "Jordan's Safadi calls Lapid, the first such contact since the Gaza war; both await “concrete” steps.",
-     "links": [
-      {
-       "outlet": "Boursorama (AFP)",
-       "url": "https://www.boursorama.com/actualite-economique/actualites/changement-de-ton-de-la-diplomatie-israelienne-qui-reconnait-la-tragedie-humaine-a-gaza-c289bd38cd25705a7896111d02263062",
-       "lang": "French",
-       "title": "Israeli diplomacy changes tone, acknowledging a 'human tragedy' in Gaza"
-      }
-     ]
-    },
-    {
-     "who": "Gulf and Qatari press (Arab News, Al Jazeera):",
-     "view": "weigh Netanyahu's comeback chances against his corruption trial and the ICC warrant.",
-     "links": [
-      {
-       "outlet": "Arab News",
-       "url": "https://www.arabnews.pk/middle-east/can-benjamin-netanyahu-stage-another-political-comeback-after-losing-power-to-gadi-eisenkot-3009737"
-      },
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
-    },
-    {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/in-first-comments-on-eisenkot-egypts-sissi-reaffirms-commitment-to-peace-with-israel/"
-    },
-    {
-     "outlet": "Ynetnews",
-     "url": "https://www.ynetnews.com/article/b1l4nj2xxe",
-     "title": "Eisenkot to launch October 7 state inquiry"
-    },
-    {
-     "outlet": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/new-israel-pm-says-to-establish-inquiry-on-october-7-attack-failures-monday-3016301",
-     "title": "New Israel PM says to establish inquiry on October 7 attack failures Monday"
-    },
-    {
-     "outlet": "Dawn (AFP)",
-     "url": "https://www.dawn.com/news/2050972/new-israel-fm-reaches-out-to-world-vows-to-address-palestinian-suffering",
-     "title": "New Israel FM reaches out to world, vows to address Palestinian suffering"
-    }
-   ],
-   "place": {
-    "lon": 34.78,
-    "lat": 32.08,
-    "label": "Tel Aviv",
-    "span": 6,
-    "highlight": [
-     "Israel"
-    ],
-    "secondary": [
-     "Palestine",
-     "Jordan",
-     "Lebanon"
-    ]
-   },
-   "stats": [
-    {
-     "value": "30",
-     "label": "arrested (police)"
-    },
-    {
-     "value": "5 hrs",
-     "label": "Ayalon Highway closed"
-    }
-   ],
-   "image": {
-    "file": "images/ayalon.jpg",
-    "caption": "The Ayalon Highway in Tel Aviv, blocked for five hours on Saturday",
-    "credit": "Photo: Cccc3333 / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "id": "israel-netanyahu-supporters-rise-up",
-   "published": "2026-12-13T06:47:00Z",
-   "updated": "2026-12-13T19:40:00Z",
-   "whats_new": "Jordan's foreign minister calls Lapid, the first such contact since the Gaza war; Egypt says it awaits concrete steps, while Likud denounces the new tone.",
-   "updates": [
-    {
-     "time": "2026-12-13T19:40:00Z",
-     "text": "Jordan's foreign minister calls Lapid, the first such contact since the Gaza war; Egypt says it awaits concrete steps, while Likud denounces the new tone."
-    },
-    {
-     "time": "2026-12-13T15:52:00Z",
-     "text": "Lapid called Gaza's suffering a human tragedy, saying “human suffering is not a weapon”, and vowed to stop settler violence in the West Bank, while still ruling out a Palestinian state for now."
-    },
-    {
-     "time": "2026-12-13T13:39:27Z",
-     "text": "Taking over the foreign ministry, Yair Lapid said Israel will return its ambassador to Madrid and ask Ireland to let it reopen its Dublin embassy, ending what he called the boycott policy; he said a Palestinian state will not be set up “in the coming years”. Ireland's foreign minister Helen McEntee said Dublin is ready to engage but wants early progress; outgoing minister Gideon Sa'ar told Lapid the government was “born in sin”."
-    },
-    {
-     "time": "2026-12-13T12:38:39Z",
-     "text": "Eisenkot says the cabinet will approve a state commission of inquiry into 7 October on Monday, with the Supreme Court president appointing its five members."
-    }
-   ]
-  },
-  {
-   "score": 25,
-   "kicker": "Americas · Colombia",
-   "status": "Developing",
-   "title": "ELN drone attacks kill six soldiers and wound five more",
-   "facts": [
-    "Explosive-laden drones killed six soldiers and wounded four late on Saturday in El Molino, Ábrego (Norte de Santander), during an operation in Catatumbo; the army blames the ELN's Carlos Armando Cacua Guerrero front and names its commander, alias “Guaya”, as the alleged organiser. Less than 12 hours later, drones and explosives hit the army post at Santa Rosa del Sur, Bolívar, for about three hours, wounding five soldiers; the army's First Division blames the ELN's Darío Ramírez Castro front.",
-    "On Friday a motorbike bomb in El Paujil, Caquetá, wounded 30. Four FARC-dissident suspects in Wednesday's Pasto blast near President Abelardo de la Espriella's landing site were jailed; on Sunday he called former president Gustavo Petro the “instigator” in an open letter. Petro says the account “does not add up”; no charges name him."
-   ],
-   "views": [
-    {
-     "who": "Government (President de la Espriella):",
-     "view": "says “Petro's partners” and the heirs of the FARC want to kill him.",
-     "links": [
-      {
-       "outlet": "El País (Cali)",
-       "url": "https://www.elpais.com.co/politica/me-quieren-matar-presidente-de-la-espriella-acusa-a-petro-del-atentado-0957.html",
-       "lang": "Spanish"
-      }
-     ]
-    },
-    {
-     "who": "Opposition (former president Petro):",
-     "view": "says the official version “doesn't add up”: the drone fell half a kilometre away, two hours after the landing.",
-     "links": [
-      {
-       "outlet": "Infobae",
-       "url": "https://www.infobae.com/colombia/2026/12/12/gustavo-petro-puso-en-duda-el-atentado-en-pasto-que-iba-dirigido-a-abelardo-de-la-espriella-aseguro-que-esa-version-no-cuadra/",
-       "lang": "Spanish"
-      }
-     ]
-    },
-    {
-     "who": "Liberal press (El Espectador, editorial):",
-     "view": "condemns the attack but says the state lacks anti-drone defences and needs a strategy, not just more troops.",
-     "links": [
-      {
-       "outlet": "El Espectador",
-       "url": "https://www.elespectador.com/?p=5462861",
-       "lang": "Spanish"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Infobae",
-     "lang": "Spanish",
-     "url": "https://www.infobae.com/colombia/2026/12/13/ataque-con-drones-explosivos-en-abrego-norte-de-santander-dejaron-seis-militares-muertos-y-otros-cuatro-resultaron-gravemente-heridos-autoridades-indagan-sobre-los-responsables/",
-     "title": "Explosive drone attack in Ábrego kills six soldiers and gravely wounds four"
-    },
-    {
-     "outlet": "El Heraldo",
-     "lang": "Spanish",
-     "url": "https://www.elheraldo.co/colombia/2026/12/13/seis-militares-muertos-y-cuatro-heridos-en-un-ataque-con-drones-en-abrego-norte-de-santander/",
-     "title": "Six soldiers killed and four wounded in drone attack in Ábrego"
-    },
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/12/alias-yeison-diaz-de-las-disidencias-de-calarca-seria-el-responsable-del-atentado-con-motobomba-en-el-paujil-caqueta-que-dejo-al-menos-30-heridos-ofrecen-mas-de-200-millones-de-recompensa/",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/13/ministerio-de-defensa-dio-ultimatum-a-grupos-armados-que-secuestraron-a-seis-uniformados-de-la-policia-nacional-no-habra-tregua/",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "El Colombiano",
-     "url": "https://www.elcolombiano.com/colombia/soldados-heridos-canton-santa-rosa-del-sur-bolivar-ataque-drones-eln-BB44762614",
-     "lang": "Spanish",
-     "title": "Second ELN drone attack in under 12 hours: five soldiers wounded at Bolívar army post"
-    },
-    {
-     "outlet": "El Tiempo",
-     "lang": "Spanish",
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataques-con-drones-dejan-seis-militares-muertos-y-52-heridos-en-5-departamentos-en-menos-de-48-horas-ellos-son-los-cabecillas-detras-del-terrorismo-3609025",
-     "title": "Drone attacks leave six soldiers dead and 52 wounded in five departments in under 48 hours"
-    },
-    {
-     "outlet": "El Heraldo",
-     "url": "https://www.elheraldo.co/colombia/2026/12/13/petro-le-entrego-el-pais-al-narcoterrorismo-presidente-adle-envia-carta-abierta-a-los-colombianos/",
-     "lang": "Spanish",
-     "title": "De la Espriella sends open letter accusing Petro over the Pasto attack"
-    },
-    {
-     "outlet": "Publimetro",
-     "url": "https://www.publimetro.co/noticias/2026/12/13/merece-podrirse-en-una-carcel-de-la-espriella-arremetio-contra-petro-tras-el-atentado-en-pasto/",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": -75.0,
-    "lat": 4.8,
-    "label": "Colombia",
-    "span": 12,
-    "highlight": [
-     "Colombia"
-    ],
-    "secondary": [
-     "Ecuador"
+     "France"
     ],
     "extra": [
      {
-      "lon": -73.22,
-      "lat": 8.08,
-      "label": "Ábrego"
-     },
-     {
-      "lon": -77.28,
-      "lat": 1.21,
-      "label": "Pasto"
+      "lon": 7.01,
+      "lat": 43.55,
+      "label": "Cannes"
      }
     ]
    },
-   "timeline": [
-    {
-     "date": "9 Dec",
-     "text": "Drone kills two near president's landing site"
-    },
-    {
-     "date": "11 Dec",
-     "text": "Motorbike bomb wounds 30 in El Paujil"
-    },
-    {
-     "date": "12 Dec",
-     "text": "Pasto suspects jailed; Ipiales post bombed"
-    },
-    {
-     "date": "13 Dec",
-     "text": "Ultimatum over six kidnapped police"
-    },
-    {
-     "date": "13 Dec",
-     "text": "Drones kill six soldiers in Ábrego"
-    }
-   ],
-   "id": "colombia-caqueta-bomb-pasto-drone",
-   "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T20:38:00Z",
-   "whats_new": "In an open letter on X, President De la Espriella calls Gustavo Petro the “instigator” of the Pasto attack and links Iván Cepeda's campaign to corruption; prosecutors have charged four FARC-dissident suspects and no one else.",
-   "updates": [
-    {
-     "time": "2026-12-13T20:38:00Z",
-     "text": "In an open letter on X, President De la Espriella calls Gustavo Petro the “instigator” of the Pasto attack and links Iván Cepeda's campaign to corruption; prosecutors have charged four FARC-dissident suspects and no one else."
-    },
-    {
-     "time": "2026-12-13T16:55:00Z",
-     "text": "El Tiempo tallies six soldiers killed and at least 52 people wounded, more than half of them civilians, in drone and bomb attacks across five departments since Friday; the army names an ELN commander, alias “Guaya”, as the alleged organiser of the Ábrego ambush."
-    },
-    {
-     "time": "2026-12-13T14:38:16Z",
-     "text": "The army now blames the ELN for the Ábrego drone attack and for a second one, hours later, on the Santa Rosa del Sur post in Bolívar that wounded five soldiers."
-    },
-    {
-     "time": "2026-12-13T12:38:39Z",
-     "text": "Explosive drones killed six soldiers and wounded four in Ábrego, Catatumbo, on Sunday morning; the army has not named the group responsible."
-    },
-    {
-     "time": "2026-12-13T10:40:14Z",
-     "text": "Ipiales health officials count six injured in Saturday's bomb at the Centenario police post; reports of explosions and gunfire at the San Lucas base (Montecristo) and the Santa Rosa del Sur battalion await official confirmation."
-    }
-   ],
+   "image": {
+    "file": "images/eurexpo.jpg",
+    "caption": "The main entrance of Eurexpo, Lyon's exhibition centre",
+    "credit": "Emma.guironnet / Wikimedia Commons, CC BY-SA 4.0"
+   },
    "stats": [
     {
-     "value": "6",
-     "label": "soldiers killed in Ábrego"
+     "value": "€80bn",
+     "label": "cuts promised in year one"
     },
     {
-     "value": "52+",
-     "label": "wounded in five departments since Friday"
+     "value": "400,000",
+     "label": "civil-service posts to go"
     }
    ]
   },
   {
-   "score": 22,
-   "kicker": "South Asia · Bangladesh",
-   "status": "Deadline 31 Dec",
-   "title": "Bangladesh seals border as Hasina vows to return",
+   "score": 18,
+   "kicker": "Africa · Guinea",
+   "status": "Hearing 22 March",
+   "title": "Guinea summons Bolloré and Alpha Condé over Conakry port",
    "facts": [
-    "Former prime minister Sheikh Hasina, sentenced to death in absentia and living in India since 2024, says she will return by 31 December. Border guards deployed 118 platoons in nine districts on Saturday, and arson and bomb attacks blamed on her banned Awami League have spread to at least 20 districts. Dhaka wants India to extradite her; a prime minister's aide claims, without evidence, that she has taken Indian citizenship.",
-    "Separately, the 1996 Ganges water-sharing treaty lapsed on Saturday with no successor. Dhaka hopes for a deal by 31 December, before dry-season sharing at India's Farakka barrage; New Delhi wants new terms."
+    "Guinea's economic-crimes court has summoned Vincent Bolloré, the exiled ex-president Alpha Condé and 12 others to appear on 22 March for corruption, embezzlement and money laundering. The prosecutor alleges about €170,000 of help for Condé's 2010 campaign, paid by a Bolloré unit, was linked to the untendered award of Conakry's container terminal in March 2011. Three days before the award, Condé had cancelled by decree the 25-year concession of a rival, Getma.",
+    "Bolloré is on trial in Paris over Togo's port; there, the Conakry corruption charge is time-barred. No response from his group was reported."
    ],
    "views": [
     {
-     "who": "Bangladeshi government (via bdnews24):",
-     "view": "the home minister says incitement and arson come “from across the border”; Jamaat calls Awami League activity terrorism and is rallying until 31 December.",
+     "who": "Senegalese site Dakaractu (AFP report):",
+     "view": "details the alleged payments and recalls that Condé cancelled Getma's 25-year concession by decree days before the award.",
      "links": [
       {
-       "outlet": "bdnews24",
-       "url": "https://bdnews24.com/politics/m4hz8mpdqh"
+       "outlet": "Dakaractu",
+       "url": "https://www.dakaractu.com/Concession-du-port-de-Conakry-le-Francais-Bollore-et-l-ex-president-Conde-convoques-le-22-mars-par-la-justice-guineenne_a279079.html",
+       "lang": "French"
       }
      ]
     },
     {
-     "who": "Civil society (Transparency International Bangladesh):",
-     "view": "calls a return “incredible” and warns of more violence.",
+     "who": "Chadian press (Tchadinfos, citing RFI):",
+     "view": "stresses that what has lapsed in France can still be tried in Guinea, and the timing alongside the Paris trial.",
      "links": [
       {
-       "outlet": "bdnews24",
-       "url": "https://bdnews24.com/politics/m4hz8mpdqh"
-      }
-     ]
-    },
-    {
-     "who": "India (foreign ministry, via AFP):",
-     "view": "says her voluntary return is “separate” from Dhaka's extradition request, which is under legal review.",
-     "links": [
-      {
-       "outlet": "Khaleej Times (AFP)",
-       "url": "https://www.khaleejtimes.com/world/asia/bangladesh-india-standoff-ex-pm-sheikh-hasina-return"
+       "outlet": "Tchadinfos",
+       "url": "https://tchadinfos.com/2026/12/13/guinee-bollore-et-alpha-conde-convoques-le-22-mars-2027-dans-laffaire-du-port-de-conakry/",
+       "lang": "French"
       }
      ]
     }
    ],
    "links": [
     {
-     "outlet": "bdnews24",
-     "url": "https://bdnews24.com/politics/m4hz8mpdqh"
+     "outlet": "Dakaractu",
+     "url": "https://www.dakaractu.com/Concession-du-port-de-Conakry-le-Francais-Bollore-et-l-ex-president-Conde-convoques-le-22-mars-par-la-justice-guineenne_a279079.html",
+     "lang": "French",
+     "title": "Bolloré and Condé summoned by Guinean justice on 22 March"
     },
     {
-     "outlet": "bdnews24",
-     "url": "https://bdnews24.com/bangladesh/pt0yvegdsr"
-    },
-    {
-     "outlet": "Khaleej Times (AFP)",
-     "url": "https://www.khaleejtimes.com/world/asia/bangladesh-india-standoff-ex-pm-sheikh-hasina-return"
-    },
-    {
-     "outlet": "bdnews24",
-     "url": "https://bdnews24.com/bangladesh/omm89snjp5",
-     "title": "How will the Ganges water flow now that a 30-year Bangladesh-India treaty has expired?"
-    },
-    {
-     "outlet": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665",
-     "title": "With no consensus, Ganga water treaty expires on Dec 12"
-    },
-    {
-     "outlet": "The Business Standard",
-     "url": "https://www.tbsnews.net/bangladesh/hasina-quader-obtained-indian-citizenship-delhi-planning-send-them-europe-claims-pms-aide",
-     "title": "Hasina, Quader obtained Indian citizenship, claims PM's aide Rashed"
+     "outlet": "Tchadinfos",
+     "url": "https://tchadinfos.com/2026/12/13/guinee-bollore-et-alpha-conde-convoques-le-22-mars-2027-dans-laffaire-du-port-de-conakry/",
+     "lang": "French"
     }
    ],
    "place": {
-    "lon": 90.41,
-    "lat": 23.81,
-    "label": "Dhaka",
+    "lon": -13.68,
+    "lat": 9.55,
+    "label": "Conakry",
     "span": 9,
     "highlight": [
-     "Bangladesh"
-    ],
-    "secondary": [
-     "India",
-     "Myanmar"
+     "Guinea"
+    ]
+   },
+   "image": {
+    "file": "images/conakry.jpg",
+    "caption": "Conakry from the air",
+    "credit": "Jeff Attaway / Wikimedia Commons, CC BY 2.0"
+   },
+   "stats": [
+    {
+     "value": "€170,000",
+     "label": "alleged 2010 campaign help"
+    },
+    {
+     "value": "14",
+     "label": "people and firms summoned"
+    }
+   ]
+  },
+  {
+   "score": 17,
+   "kicker": "Middle East · Egypt",
+   "status": "Trial opened Sunday",
+   "title": "Egypt puts six fact-checkers before a terrorism court",
+   "facts": [
+    "Six journalists from Matsadaash (“Don't believe it”), which checks officials' claims, went before the terrorism circuit at Badr on Sunday, three days after their referral. Arrested in September, they are accused of aiding a terrorist group and spreading false news; prosecutors cite Muslim Brotherhood links. They deny it.",
+    "More than 90 groups, including Amnesty, CPJ and RSF, demand their release; EIPR counts at least 26 journalists detained. Mada Masr's editor faces separate hearings on 17 and 30 December."
+   ],
+   "views": [
+    {
+     "who": "Egyptian prosecution (as reported by Africanews/Reuters):",
+     "view": "describes a Brotherhood network using online media to spread rumours and encourage protests.",
+     "links": [
+      {
+       "outlet": "Africanews",
+       "url": "https://africanews.com/2026/12/10/six-fact-checking-journalists-face-terrorism-trial-in-egypt",
+       "title": "Six fact-checking journalists face terrorism trial in Egypt"
+      }
+     ]
+    },
+    {
+     "who": "Press-freedom and rights groups (joint statement via MERIP):",
+     "view": "call the case a criminalisation of fact-checking and note the defence had three days to prepare.",
+     "links": [
+      {
+       "outlet": "MERIP",
+       "url": "https://www.merip.org/2026/12/merip-joins-statement-in-solidarity-with-matsadaash/"
+      }
+     ]
+    },
+    {
+     "who": "Matsadaash co-founder Abdelrahman Mansour:",
+     "view": "denies all accusations against the site and its staff.",
+     "links": [
+      {
+       "outlet": "Africanews",
+       "url": "https://africanews.com/2026/12/10/six-fact-checking-journalists-face-terrorism-trial-in-egypt"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Africanews",
+     "url": "https://africanews.com/2026/12/10/six-fact-checking-journalists-face-terrorism-trial-in-egypt"
+    },
+    {
+     "outlet": "MERIP",
+     "url": "https://www.merip.org/2026/12/merip-joins-statement-in-solidarity-with-matsadaash/"
+    }
+   ],
+   "place": {
+    "lon": 31.24,
+    "lat": 30.04,
+    "label": "Cairo",
+    "span": 10,
+    "highlight": [
+     "Egypt"
     ]
    },
    "stats": [
     {
-     "value": "118",
-     "label": "border-guard platoons deployed"
+     "value": "6",
+     "label": "Matsadaash journalists on trial"
     },
     {
-     "value": "20+",
-     "label": "districts hit by arson attacks"
+     "value": "26+",
+     "label": "journalists detained in Egypt (EIPR)"
     }
-   ],
-   "id": "bangladesh-border-hasina-return",
-   "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T11:39:30Z",
-   "updates": [
-    {
-     "time": "2026-12-13T11:39:30Z",
-     "text": "The 1996 Ganges Water Sharing Treaty expired on 12 December without renewal talks having formally begun. Bangladesh's water state minister says it hopes for a deal by 31 December, before dry-season sharing at Farakka from 1 January; India says its position is unchanged and that new terms must reflect population, energy and the needs of Bihar, West Bengal and other states. Dhaka officials say Hasina's stay in India is weighing on diplomacy."
-    }
-   ],
-   "whats_new": "The 30-year Ganges water-sharing treaty with India lapsed on Saturday with no successor; Dhaka calls 31 December the practical deadline before the dry-season sharing at Farakka begins."
+   ]
   }
  ],
  "markets": [
@@ -981,6 +703,11 @@
    "value": "$84.77",
    "change": "−6.0%",
    "asof": "Closes of Fri 11 Dec"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,727",
+   "change": "+1.2%"
   },
   {
    "name": "S&P 500",
@@ -1005,13 +732,8 @@
    ]
   },
   {
-   "name": "EUR/CHF",
-   "value": "0.9301",
-   "change": "−0.2%"
-  },
-  {
    "name": "Nikkei 225",
-   "value": "57,564",
+   "value": "57,565",
    "change": "−3.8%"
   },
   {
@@ -1027,869 +749,783 @@
  ],
  "missing": [
   {
-   "where": "Madagascar",
-   "title": "Parliament votes to send ex-president Rajoelina to trial",
-   "text": "The National Assembly voted 116 of 118 members present to send Andry Rajoelina, ousted in October 2025, before the High Court of Justice over COVID-19 funds, presidential projects and mining deals; his loyalists walked out. The anti-corruption court sought new international warrants on 8 December. Rajoelina was due to answer on a TV show on Sunday evening; his Irmar group calls the vote defamation.",
-   "why": "A first such vote in Madagascar tests whether the post-coup authorities pursue accountability or score-settling.",
-   "evidence": "Led L'Express de Madagascar and AllAfrica's francophone file; no Reuters, AP, BBC or Al Jazeera English coverage found.",
+   "where": "Gabon",
+   "title": "Gabon raises fuel prices by a third from January",
+   "text": "Petrol will rise from 595 to 795 CFA francs a litre and diesel from 575 to 775 on 1 January. The government calls it a “necessary evil”: subsidies have grown from about 7bn CFA francs a month in late 2023 to 38bn. Savings are to go to schools, hospitals and water. Support for transport is promised but not yet detailed.",
+   "why": "A one-third jump in pump prices feeds through to fares and food in a country where the state refinery cannot meet demand.",
+   "evidence": "Led Gabonreview and Gabon Media Time and ran in Chadian and Cameroonian outlets via RFI; no English wire story found.",
    "links": [
     {
-     "outlet": "L'Express de Madagascar",
-     "url": "https://www.lexpress.mg/2026/12/haute-cour-de-justice-la-mise-en.html",
+     "outlet": "Gabonreview",
+     "url": "https://www.gabonreview.com/gabon-le-litre-dessence-a-795-fcfa-et-le-gasoil-a-775-fcfa-des-janvier-2027/",
      "lang": "French"
     },
     {
-     "outlet": "AllAfrica",
-     "url": "https://fr.allafrica.com/stories/202612110252.html",
+     "outlet": "Tchadinfos",
+     "url": "https://tchadinfos.com/2026/12/13/gabon-hausse-de-200-fcfa-du-litre-dessence-et-de-gasoil-des-le-1er-janvier-2027/",
      "lang": "French"
     }
    ],
    "place": {
-    "lon": 47.52,
-    "lat": -18.91,
-    "label": "Antananarivo",
-    "span": 16,
+    "lon": 11.6,
+    "lat": -0.6,
+    "label": "Libreville",
+    "span": 8,
     "highlight": [
-     "Madagascar"
-    ],
-    "secondary": [
-     "Mozambique"
-    ]
-   }
-  },
-  {
-   "where": "Somalia",
-   "title": "Regions tell Somalia's president to quit as army helicopter crashes",
-   "text": "The presidents of Puntland and Jubaland demanded that President Hassan Sheikh step down before the end of December and arrive in Mogadishu on Monday for talks mediated by the US, Britain, Turkey and the EU. An army helicopter crashed near Baidoa on Friday, killing all 13 aboard; no cause was given, and Qatar sent condolences over the crash in the Bay region. Mogadishu blames the Baidoa fighting on al-Shabaab; a mediation committee says the president has accepted talks without preconditions.",
-   "why": "A standoff over the electoral model, on top of the Baidoa clashes, splits the federal state as it fights al-Shabaab.",
-   "evidence": "Led Dawan Africa and Somali outlets; little or no wire coverage found.",
-   "links": [
-    {
-     "outlet": "Dawan Africa",
-     "url": "https://www.dawan.africa/news/puntland-and-jubaland-leaders-confirm-mogadishu-visit-on-14-december-for-electoral-talks"
-    },
-    {
-     "outlet": "Dawan Africa",
-     "url": "https://www.dawan.africa/news/qatar-offers-condolences-to-somalia-over-deadly-helicopter-crash-in-bay-region"
-    }
-   ],
-   "place": {
-    "lon": 45.34,
-    "lat": 2.05,
-    "label": "Mogadishu",
-    "span": 14,
-    "highlight": [
-     "Somalia"
-    ],
-    "secondary": [
-     "Ethiopia",
-     "Kenya"
-    ]
-   }
-  },
-  {
-   "where": "Ghana · West Africa",
-   "title": "Ghana cuts power exports to its neighbours by 89%",
-   "text": "Peak-hour exports fell from 370 MW to 40 MW: Burkina Faso, Togo and Benin now receive none and Côte d'Ivoire less than half. Accra denies a generation shortfall, though its own outlook showed one, and hopes to restore 500–600 MW within two weeks.",
-   "why": "Sahel and coastal states that lean on Ghanaian power face cuts as regional leaders meet in Abuja.",
-   "evidence": "Reported by Ivorian and Ghanaian sites; no international wire coverage found.",
-   "links": [
-    {
-     "outlet": "Connection Ivoirienne",
-     "url": "https://connectionivoirienne.net/2026/12/11/electricite-le-ghana-reduit-de-56-ses-livraisons-a-la-cote-divoire-le-togo-le-benin-et-le-burkina-faso-egalement-touches/",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": -1.0,
-    "lat": 7.9,
-    "label": "Ghana",
-    "span": 12,
-    "highlight": [
-     "Ghana"
-    ],
-    "secondary": [
-     "Burkina Faso",
-     "Togo",
-     "Benin",
-     "Côte d'Ivoire"
+     "Gabon"
     ]
    },
    "image": {
-    "file": "images/akosombo.jpg",
-    "caption": "The Akosombo dam on the Volta, Ghana's main power source",
-    "credit": "Photo: SandisterTei / Wikimedia Commons, CC BY-SA 3.0"
+    "file": "images/libreville.jpg",
+    "caption": "Libreville seen from the International Space Station",
+    "credit": "NASA, public domain"
+   }
+  },
+  {
+   "where": "Italy · Liguria",
+   "title": "Riviera towns live on water tankers after PFAS find",
+   "text": "For nearly three months tens of thousands in Borgio Verezzi, Pietra Ligure and Finale Ligure have relied on tankers after a well showed PFOA at over 300 times the legal limit. The source is unknown; carbon filters costing about €3m are due in March.",
+   "why": "One of Europe's largest recent drinking-water losses to “forever chemicals”, weeks before stricter EU limits take effect.",
+   "evidence": "Covered by Euronews and Savona's IVG; absent from Reuters, AP and BBC English.",
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://de.euronews.com/2026/12/13/italienische-riviera-pfas-verseuchen-trinkwasser-zehntausende-auf-tanklaster-angewiesen",
+     "lang": "German"
+    },
+    {
+     "outlet": "IVG",
+     "url": "https://www.ivg.it/?p=815013",
+     "lang": "Italian",
+     "title": "Carbon filters approved for Borgio Verezzi and Pietra Ligure"
+    }
+   ],
+   "place": {
+    "lon": 8.34,
+    "lat": 44.17,
+    "label": "Finale Ligure",
+    "span": 6,
+    "highlight": [
+     "Italy"
+    ]
+   },
+   "image": {
+    "file": "images/finale.jpg",
+    "caption": "Finale Ligure on the Ligurian coast",
+    "credit": "febs / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
+   "where": "Peru",
+   "title": "Peru's Senate votes to close the informal-miner register",
+   "text": "The Senate approved on Saturday the closure of Reinfo, the register that has shielded informal miners through ten years of extensions, on 31 December. Miners get a year to formalise; mercury in small-scale gold mining is banned from 2031. Prime Minister Luis Galarreta welcomed the vote; small-scale miners, who marched on Lima's main avenues this month, have threatened strikes. Illegal mining will carry five to eight years in prison, and trafficking illegally sourced minerals six to nine.",
+   "why": "Informal gold mining drives deforestation and mercury pollution in the Amazon and finances armed groups.",
+   "evidence": "Led El Comercio's and El Búho's politics pages; no English wire coverage found.",
+   "links": [
+    {
+     "outlet": "Caretas",
+     "url": "https://caretas.pe/politica/ley-mape-senado-aprueba-cierre-del-reinfo-en-2026-y-extiende-adecuacion-hasta-diciembre-de-2027/",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "El Búho",
+     "url": "https://elbuho.pe/2026/12/adios-al-reinfo-pasa-ley-mape-con-plazo-de-adecuacion-video/",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -73.5,
+    "lat": -10.5,
+    "label": "Lima",
+    "span": 18,
+    "highlight": [
+     "Peru"
+    ]
    }
   }
  ],
  "roundup": [
   {
+   "where": "Canada",
+   "text": "Mark Carney's first intelligence strategy lets CSIS gather foreign human intelligence abroad and gives the service $6bn over ten years from 2027–28 (10 Dec).",
+   "countries": [
+    "Canada"
+   ],
+   "links": [
+    {
+     "outlet": "Prime Minister of Canada",
+     "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy"
+    }
+   ]
+  },
+  {
    "where": "United States",
-   "text": "Friday's livestreamed shooting at Milwaukee's Islamic Dawah Center killed a volunteer guard; the 19-year-old gunman died. ISD says X spread his video and racist manifesto to millions.",
+   "text": "Nithya Raman, a 45-year-old democratic socialist born in India, was sworn in as mayor of Los Angeles after unseating Karen Bass; she has pledged to replace the police chief.",
    "countries": [
     "United States of America"
    ],
    "links": [
     {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto",
-     "title": "How X amplified Milwaukee mosque shooter's video, manifesto"
+     "outlet": "AP (MyNorthwest)",
+     "url": "https://mynorthwest.com/national/democratic-socialist-nithya-raman-to-be-sworn-in-as-los-angeles-mayor/4311611"
     }
    ]
   },
   {
-   "where": "Cuba",
-   "text": "US officials say members of Cuba's leadership sought safe passage, and the NYT reports Washington suggested exile in Turkey; Havana calls the reports “fables”.",
+   "where": "Mexico",
+   "text": "Courts sentenced 28 detainees from Operación Enjambre, a crackdown on officials accused of colluding with crime groups, to a combined 1,214 years.",
    "countries": [
-    "Cuba"
+    "Mexico"
    ],
    "links": [
     {
-     "outlet": "CubaHeadlines",
-     "url": "https://www.cubaheadlines.com/articles/347925"
+     "outlet": "La Jornada",
+     "url": "https://www.jornada.com.mx/2026/12/12/estados/022n1est",
+     "lang": "Spanish"
     }
    ]
   },
   {
-   "where": "Nicaragua",
-   "text": "Exile outlets say co-president Daniel Ortega, 81, is gravely ill in Managua's military hospital; AFP and AP confirmed his admission. The government is silent.",
+   "where": "Brazil",
+   "text": "Congress passed in first round (10 Dec) a fiscal amendment that triggers spending cuts if debt keeps rising; a companion bill adds a 5% levy on big platforms and raises banks' CSLL tax to 25%.",
    "countries": [
-    "Nicaragua"
+    "Brazil"
    ],
    "links": [
     {
-     "outlet": "Der Spiegel",
-     "lang": "German",
-     "url": "https://www.spiegel.de/ausland/nicaragua-81-jaehriger-machthaber-daniel-ortega-ist-im-krankenhaus-a-5e142a57-c1c1-4122-ad35-15c6d5197bce"
-    },
-    {
-     "outlet": "Artículo 66",
-     "lang": "Spanish",
-     "url": "https://www.articulo66.com/2026/12/12/daniel-ortega-sufre-recaida-de-salud-y-esta-hospitalizado-en-nicaragua/"
+     "outlet": "O Hoje",
+     "url": "https://ohoje.com/2026/12/10/congresso-aprova-em-1a-votacao-novo-ajuste-fiscal-com-gatilhos-de-gastos-e-taxacoes/",
+     "lang": "Portuguese"
     }
    ]
   },
   {
-   "where": "France",
-   "text": "Two-thirds of Greens members, on a 75% turnout, approved a coalition with La France insoumise; leader Marine Tondelier quit the 2027 race to back Jean-Luc Mélenchon.",
+   "where": "Venezuela",
+   "text": "The central bank set a single-digit inflation target for 2027, and Colombia expelled 21 Venezuelans, El Diario reports.",
    "countries": [
-    "France"
+    "Venezuela"
    ],
    "links": [
     {
-     "outlet": "RTS",
-     "lang": "French",
-     "url": "https://www.rts.ch/info/monde/2026/article/presidentielle-francaise-les-ecologistes-se-rallient-a-jean-luc-melenchon-29446576.html"
+     "outlet": "El Diario",
+     "url": "https://eldiario.com/2026/12/12/resumen-noticias-venezuela-sabado-12-diciembre/",
+     "lang": "Spanish"
     }
    ]
   },
   {
-   "where": "Serbia",
-   "text": "Blasts at the Prva Iskra plant in Barič have killed 13 and injured about 1,800, Euronews reports, as smoke still rose over the site a day later and Serbia observed national mourning; the defence minister said sabotage could not be ruled out. Former minister Zorana Mihajlović quit the 27 December presidential race.",
+   "where": "Spain",
+   "text": "The caretaker Sánchez government promises an “exemplary” handover to Alberto Feijóo in the coming weeks but rejects the PP's 93 conditions (9 Dec).",
    "countries": [
-    "Serbia"
+    "Spain"
    ],
    "links": [
     {
-     "outlet": "Korea Times (AP)",
-     "url": "https://www.koreatimes.co.kr/world/20261213/serbian-rescuers-find-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13",
-     "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13"
-    },
-    {
-     "outlet": "CNA",
-     "url": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836"
-    },
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening",
-     "title": "Latest news bulletin, 13 December evening"
+     "outlet": "Vozpópuli",
+     "url": "https://www.vozpopuli.com/espana/politica/el-gobierno-se-hace-el-ofendido-por-las-peticiones-del-pp-para-el-traspaso-de-poderes-y-defiende-que-sera-ejemplar.html",
+     "lang": "Spanish"
     }
    ]
   },
   {
-   "where": "Moldova · Transnistria",
-   "text": "The breakaway region chose Krasnoselsky's successor, Vitaly Neagu or Vadim Kravchuk, on a 50.2% turnout (35% in 2021), its election commission says; results are due Monday morning. Chișinău will not recognise the vote.",
+   "where": "Latvia · Estonia",
+   "text": "Latvia will scan all cargo and baggage at its eastern border from Tuesday and expects 20–30% longer checks, after Estonia shut its Russian crossings until May over a foiled arson attack it blames on Moscow.",
    "countries": [
-    "Moldova"
+    "Latvia",
+    "Estonia"
    ],
    "links": [
     {
-     "outlet": "TASS (state)",
-     "url": "https://tass.com/world/2234325",
-     "title": "Voter turnout at Transnistria's presidential election exceeds 50%"
-    },
-    {
-     "outlet": "TASS (state)",
-     "url": "https://tass.ru/mezhdunarodnaya-panorama/28413073",
-     "lang": "Russian",
-     "title": "Turnout in Transnistria's presidential election reaches 47.88%"
-    },
-    {
-     "outlet": "TASS (state)",
-     "url": "https://tass.com/world/2234163",
-     "title": "Transnistria to hold presidential election"
+     "outlet": "LRT",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says"
     }
    ]
   },
   {
-   "where": "West Africa · ECOWAS",
-   "text": "At ECOWAS's summit in Abuja on Sunday, Senegal's former defence minister Birame Diop was sworn in as Commission president; leaders target 2027 for the Eco currency.",
+   "where": "Russia",
+   "text": "Authorities froze the assets of the exiled singer Monetochka and the film critic Anton Dolin, Meduza reports; students oppose a plan to hand a historic university building in central Moscow to the Bolshoi Theatre.",
    "countries": [
-    "Nigeria",
-    "Senegal"
+    "Russia"
    ],
    "links": [
     {
-     "outlet": "Madar",
-     "url": "https://fr.madar.mr/actualites/international/ecowas-70th-summit-abuja-faye-collective-surge-birame-diop-sworn-in-20261213",
-     "lang": "French"
-    },
-    {
-     "outlet": "Guinée360",
-     "url": "https://www.guinee360.com/13/12/2026/sommet-de-la-cedeao-bissau-aes-monnaie-unique-et-lutte-contre-le-terrorisme-au-menu-des-discussions/",
-     "lang": "French"
+     "outlet": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/12/russia-freezes-assets-of-exiled-pop-star-monetochka-and-film-critic-anton-dolin"
     }
    ]
   },
   {
-   "where": "DR Congo",
-   "text": "Kabila-led FRN rebels attacked Kibirizi above Sange, the army's last line before Uvira. In Ituri, MSF says fighting hit its post in the Plaine Savo camp (76,000 people) after 18 died in four days.",
+   "where": "Georgia",
+   "text": "Parliament banned surrogacy outright, 84–0, with prison terms of three to eight years, and passed a law steering TV advertising to large channels, including the UK-sanctioned Imedi (10–11 Dec).",
    "countries": [
-    "Dem. Rep. Congo"
+    "Georgia"
    ],
    "links": [
     {
-     "outlet": "Actualite.cd",
-     "url": "https://actualite.cd/2026/12/11/sud-kivu-frn-et-fardc-saffrontent-kibirizi-dans-les-hauteurs-de-sange",
-     "lang": "French"
-    },
-    {
-     "outlet": "Actualite.cd",
-     "url": "https://actualite.cd/2026/12/12/rdc-france-kinshasa-et-paris-actualisent-leur-accord-de-cooperation-militaire-de-1974",
-     "lang": "French"
-    },
-    {
-     "outlet": "Actualite.cd",
-     "lang": "French",
-     "url": "https://actualite.cd/2026/12/13/rdc-des-combats-touchent-un-poste-de-sante-de-msf-dans-un-camp-de-deplaces-en-ituri",
-     "title": "DRC: fighting hits an MSF health post in an Ituri displacement camp"
+     "outlet": "OC Media",
+     "url": "https://oc-media.org/georgia-completely-bans-surrogacy/"
     }
    ]
   },
   {
-   "where": "Sudan",
-   "text": "About 7,000 people fled a new RSF front in South Kordofan to Um Rawaba, which has no camps; the UN renewed Darfur sanctions for only two months. Shelling of Dilling killed three.",
+   "where": "Azerbaijan · Russia",
+   "text": "Moscow summoned Baku's ambassador over a conference on the “Circassian genocide”, a new feud, Eurasianet reports (10 Dec).",
    "countries": [
-    "Sudan"
+    "Azerbaijan",
+    "Russia"
    ],
    "links": [
     {
-     "outlet": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322258"
-    },
-    {
-     "outlet": "Africanews",
-     "url": "https://www.africanews.com/2026/12/12/united-nations-security-council-votes-unanimously-to-extend-sanctions-on-sudan/"
+     "outlet": "Eurasianet",
+     "url": "https://eurasianet.org/azerbaijan-sparks-new-feud-with-russia"
     }
    ]
   },
   {
-   "where": "Iran",
-   "text": "Faulty heaters have killed 98 people from carbon monoxide since September, Iran International reports, as the government held a second shutdown day to save gas.",
+   "where": "Uzbekistan",
+   "text": "President Shavkat Mirziyoyev, given the key to the city of Doral, is in the US ahead of Tuesday's Miami meeting with Donald Trump, where documents on a “Trump Route” (TRIPP) through the South Caucasus are to be signed.",
    "countries": [
-    "Iran"
+    "Uzbekistan"
    ],
    "links": [
     {
-     "outlet": "Iran International",
-     "url": "https://www.iranintl.com/en/202612126524"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts"
+     "outlet": "Kun.uz",
+     "url": "https://kun.uz/news/2026/12/13/donald-tramp-shavkat-mirziyoev-bilan-uchrashuv-otkazadi-64565",
+     "lang": "Uzbek"
     }
    ]
   },
   {
-   "where": "Strait of Hormuz",
-   "text": "Iran's Revolutionary Guards now say five tankers have hit mines since Saturday night, up from three, and claim to have downed a US MQ-9 drone over Bushehr; neither claim is confirmed.",
+   "where": "Turkey",
+   "text": "The Interior Ministry reinstated the removed Kurdish mayors Ahmet Türk (Mardin) and Sofya Alağaş (Siirt); a jailed Istanbul district mayor says every state-appointed trustee should go at once.",
    "countries": [
-    "Iran",
-    "Oman"
+    "Turkey"
    ],
    "links": [
     {
-     "outlet": "Al Arabiya",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
-    },
-    {
-     "outlet": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
-     "title": "Iran war live: Five tankers hit mines; Houthi drone downed near Riyadh"
+     "outlet": "Bianet",
+     "url": "https://bianet.org/haber/resul-emrah-sahan-kayyimlarin-hepsi-ayrimsiz-ve-ayni-anda-kaldirilmali-326315",
+     "lang": "Turkish"
     }
    ]
   },
   {
-   "where": "Afghanistan",
-   "text": "The WHO confirms that the Taliban's stricter enforcement of work bans is keeping women out of polio vaccination campaigns in several regions, El País reports.",
+   "where": "Syria",
+   "text": "An Islamic State member blew himself up during a security raid in Aleppo's al-Maysar district on Sunday, killing a special-forces officer; clashes continued in the countryside south of the city.",
    "countries": [
-    "Afghanistan"
+    "Syria"
    ],
    "links": [
     {
-     "outlet": "El País",
-     "lang": "Spanish",
-     "url": "https://elpais.com/internacional/2026-12-13/los-talibanes-prohiben-a-las-mujeres-afganas-administrar-la-vacuna-de-la-polio.html"
+     "outlet": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5352289-syrian-security-force-member-killed-operation-against-isis-aleppo"
     }
    ]
   },
   {
-   "where": "Pakistan",
-   "text": "Imran Khan's PTI formed a three-member panel to negotiate relief for more than 90 detained lawmakers and leaders and an end to governor's rule in Khyber Pakhtunkhwa.",
+   "where": "Iraq",
+   "text": "Baghdad and Erbil agreed to settle disputes “through consensus and the constitution”; army deployment and budget clauses remain open.",
    "countries": [
-    "Pakistan"
+    "Iraq"
    ],
    "links": [
     {
-     "outlet": "Dawn",
-     "url": "https://www.dawn.com/news/2050920/ptis-kp-lawmakers-form-panel-for-any-negotiations-to-secure-relief-for-held-leaders"
+     "outlet": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5352129-baghdad-erbil-agree-resolve-disputes-through-consensus-and-constitution"
     }
    ]
   },
   {
-   "where": "Sri Lanka · Maldives",
-   "text": "Cyclone Kaani has affected 90,410 people in 23 districts, killed one and damaged 1,363 homes, the disaster centre said on Sunday; it also crossed the Maldives.",
+   "where": "India",
+   "text": "Telangana's first Nipah outbreak has killed five of six confirmed patients; no new case was found on Friday, about 700 contacts are quarantined and toddy sales are suspended in two districts.",
    "countries": [
-    "Sri Lanka",
-    "Maldives"
+    "India"
    ],
    "links": [
     {
-     "outlet": "The Peninsula (Xinhua)",
-     "url": "https://thepeninsulaqatar.com/article/13/12/2026/one-killed-90000-affected-by-cyclone-kaani-sri-lanka",
-     "title": "One killed, 90,000 affected by Cyclone Kaani in Sri Lanka"
-    },
-    {
-     "outlet": "Newswire (Sri Lanka)",
-     "url": "https://www.newswire.lk/eeb9",
-     "title": "Cyclone Kaani moves away from Sri Lanka towards Maldives"
+     "outlet": "Siasat",
+     "url": "https://www.siasat.com/no-new-nipah-cases-in-telangana-20-day-vigil-advised-3598759/amp/"
     }
    ]
   },
   {
-   "where": "Indonesia",
-   "text": "A Papuan senator's attack on Jakarta's “militaristic” Papua policy drew a standing ovation in parliament. An army helicopter crashed near Bandung on Sunday, killing six of seven aboard.",
+   "where": "Cambodia · Thailand",
+   "text": "Hun Sen rebuked Thai PM Anutin over remarks on keeping the shared border closed, saying Cambodia “will not perish”.",
    "countries": [
-    "Indonesia"
+    "Cambodia",
+    "Thailand"
    ],
    "links": [
     {
-     "outlet": "Reuters (via Internazionale)",
-     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/indonesian-parliamentarian-delivers-rare-rebuke-of-jakarta-s-militaristic-papua-policy"
-    },
-    {
-     "outlet": "Dawn (AFP)",
-     "url": "https://www.dawn.com/news/2050968/indonesia-military-helicopter-crash-kills-six-injures-another",
-     "title": "Indonesia military helicopter crash kills six, injures another"
+     "outlet": "The Star (Phnom Penh Post)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/asean-news-headlines-at-10pm-on-sunday-dec-13-2026"
     }
-   ]
-  },
-  {
-   "where": "Cook Islands",
-   "text": "Cyclone Yani, the South Pacific's third named storm of the season, strengthened to Category 2 near the northern Cook Islands and Tokelau.",
-   "countries": [
-    "Cook Is."
    ]
   }
  ],
  "swiss": [
   {
-   "where": "Rail",
-   "text": "The new timetable starting today raises domestic fares by 3.6% on average; the 2nd-class GA rises to CHF 4,095, and three daily TGVs from Lausanne and Geneva to Paris return in April.",
+   "where": "Cyber · Vevey",
+   "text": "Nestlé confirmed that hackers reached employee and some consumer and partner data; a group called Emperador claims 360,000 files and demands $80m in crypto within 20 days, and a second group also claims a breach. The Vevey company says the incident is contained and operations are unaffected.",
    "links": [
     {
-     "outlet": "blue News (Keystone-ATS)",
-     "url": "https://www.bluewin.ch/en/news/here-s-what-s-changing-with-the-new-public-transit-schedule-on-december-13-li.3709503"
+     "outlet": "Khaleej Times (Reuters)",
+     "url": "https://www.khaleejtimes.com/world/nestle-cyberattack-hackers-demand-80-million-ransom"
     }
    ]
   },
   {
-   "where": "Parliament · EU",
-   "text": "SVP members, led by Magdalena Martullo-Blocher, have put 245 of 262 floor questions in the Bilaterals III debate, which centrist MPs call a filibuster; wage protection passed 99 to 91.",
+   "where": "Energy",
+   "text": "Thirty energy companies launched an Energy Cyber Security Centre with the National Cyber Security Centre, after attacks on Läderach and a cantonal IT provider."
+  },
+  {
+   "where": "Federal Council",
+   "text": "The government's four-yearly environment report finds improvements in several areas but calls climate risks a major concern."
+  },
+  {
+   "where": "Tourism",
+   "text": "UN Tourism named Simplon (VS) one of its Best Tourism Villages 2026 and admitted Romainmôtier (VD) to its network.",
    "links": [
     {
-     "outlet": "Le Temps",
-     "url": "https://www.letemps.ch/en/switzerland/magdalena-martullo-blocher-orchestrates-parliamentary-guerrilla-warfare-against-the-bilaterals-iii"
-    },
-    {
-     "outlet": "SRF",
-     "url": "https://www.srf.ch/news/schweiz/eu-debatte-zwischenfragen-laehmen-eu-debatte-nun-gibt-es-zwei-nachtschichten",
-     "lang": "German"
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/romainmotier-vd-et-simplon-vs-distingues-par-l-onu",
+     "lang": "French"
     }
    ]
   },
   {
-   "where": "Cyber",
-   "text": "Passport data of Foreign Minister Ignazio Cassis appear among records exposed in Nigeria's immigration system; the insurer Mobiliar reports unusual access affecting over 10,000 clients.",
-   "links": [
-    {
-     "outlet": "SRF",
-     "url": "https://www.srf.ch/news/schweiz/millionen-pass-und-visadaten-offenbar-passdaten-von-cassis-und-anderen-personen-geklaut",
-     "lang": "German"
-    },
-    {
-     "outlet": "finews.ch",
-     "url": "https://www.finews.ch/news/versicherungen/74973-mobiliar-cyberangriff-kundendienst",
-     "lang": "German"
-    }
-   ]
-  },
-  {
-   "where": "Valais",
-   "text": "Prosecutors issued a new arrest warrant for Jacques Moretti, investigated over the Crans-Montana bar fire that killed 41, fearing he could flee to France.",
-   "links": [
-    {
-     "outlet": "laRegione",
-     "url": "https://www.laregione.ch/svizzera/svizzera/1967957/servizi",
-     "lang": "Italian"
-    }
-   ]
+   "where": "Aviation",
+   "text": "SWISS pilots will start 2027 without a collective labour agreement."
   }
  ],
  "swiss_chart": null,
  "local": [
   {
-   "where": "Transport",
-   "text": "The Lausanne–Renens tram (line 5) enters service today, linking Flon and Renens station in about 15 minutes; 13 million passengers are expected in its first year.",
-   "links": [
-    {
-     "outlet": "Le Temps",
-     "url": "https://www.letemps.ch/en/switzerland/vaud/lausanne-renens-tram-to-enter-service-on-13-december"
-    },
-    {
-     "outlet": "lausanne.ch",
-     "url": "https://www.lausanne.ch/apps/actualites/index.php?actu_id=91050",
-     "lang": "French"
-    }
-   ]
-  },
-  {
-   "where": "Council of State",
-   "text": "The attorney general asked the Grand Conseil's bureau to let him investigate State Councillor Valérie Dittli over a CHF 22,000 support account.",
-   "links": [
-    {
-     "outlet": "vd.ch",
-     "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/compte-du-centre-vaud-le-procureur-general-demande-lautorisation-douvrir-une-instruction-penale",
-     "lang": "French"
-    },
-    {
-     "outlet": "Le Temps",
-     "url": "https://www.letemps.ch/en/switzerland/vaud/vaud-minister-valerie-dittli-targeted-by-a-third-criminal-investigation-by-the-public-prosecutor-s-office"
-    }
-   ]
-  },
-  {
-   "where": "Health",
-   "text": "Former health minister Rebecca Ruiz, once a champion of a single public insurer, joins Assura in Pully; she denies a conflict of interest.",
-   "links": [
-    {
-     "outlet": "Blick romand",
-     "url": "https://www.blick.ch/fr/suisse/romande/assurance-de-la-caisse-unique-a-assura-le-grand-ecart-de-rebecca-ruiz/2298qgq",
-     "lang": "French"
-    }
-   ]
-  },
-  {
-   "where": "Hockey",
-   "text": "Police from four cantons arrested 14 Gottéron ultras over violence at October's Lausanne–Fribourg game.",
+   "where": "Lausanne · Mobility",
+   "text": "Of about 3,600 fourteen-year-olds offered a CHF 300 voucher for a non-electric bike, 1,260 collected one and 812 bought a bike; boys took 60%. Councillor Emilie Moeschler calls it very positive.",
    "links": [
     {
      "outlet": "La Télé",
-     "url": "https://latele.ch/articles/lhc-gotteron-14-ultras-ont-ete-interpelles",
+     "url": "https://latele.ch/articles/lausanne-bel-accueil-des-jeunes-aux-bons-pour-l-achat-d-un-velo",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Jura vaudois · Tourism",
+   "text": "Romainmôtier, with about 580 residents, an 11th-century Cluniac abbey and 80,000 visitors a year, becomes the first Vaud village in UN Tourism's Best Tourism Villages network.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/romainmotier-vd-et-simplon-vs-distingues-par-l-onu",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Culture",
+   "text": "Julie Annen, chosen from over 80 applicants, will run Le Petit Théâtre de Lausanne from July 2027, succeeding Sophie Gardaz after 22 years.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/nouvelle-directrice-pour-le-petit-theatre-a-lausanne-des-2027",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Media",
+   "text": "Journalist Caroline Christinaz won the 2026 Champignac d'or, Romandy's prize for the year's most tortured prose.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/la-journaliste-caroline-christinaz-laureate-du-champignac-d-or-2026",
      "lang": "French"
     }
    ]
   }
  ],
- "local_chart": null,
- "colombia": [
-  {
-   "where": "Minimum wage",
-   "text": "Unions seek a 16% rise to COP 2.03m; employers offer 6.77%. The first deadline is Tuesday; otherwise the government decrees it by 30 December.",
-   "links": [
-    {
-     "outlet": "Portafolio",
-     "url": "https://www.portafolio.co/economia/gobierno/161-609-pesos-separan-las-propuestas-de-alza-del-salario-minimo-2027-entre-sindicatos-y-empresarios-508079",
-     "lang": "Spanish"
-    }
-   ]
-  },
-  {
-   "where": "Tax bill",
-   "text": "The “Ley de Rescate” would raise VAT on private electric and hybrid cars from 5% to 19% from 2028; Cambio counts four U-turns by the president on his own bill.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/13/carros-electricos-podrian-subir-hasta-17-millones-por-cambios-en-el-iva-que-propone-el-gobierno-empresarios-piden-revisar-la-medida/",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Cambio",
-     "url": "https://cambiocolombia.com/poder/articulo/2026/12/abelardo-vs-abelardo-los-reversazos-del-presidente-en-la-reforma-tributaria-de-su-propio-gobierno",
-     "lang": "Spanish"
-    }
-   ]
-  },
-  {
-   "where": "Corruption",
-   "text": "The liquidator of Petro's Ministry of Equality filed 38 new complaints, 55 in all, over contracts worth more than COP 4 trillion.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/13/liquidador-del-ministerio-de-la-igualdad-denuncio-38-nuevos-casos-de-presunta-corrupcion-durante-el-gobierno-petro-esto-encontro/",
-     "lang": "Spanish"
-    }
-   ]
-  }
- ],
- "colombia_chart": {
-  "title": "2027 minimum wage, COP a month",
+ "local_chart": {
+  "title": "Lausanne bike vouchers, 2026",
   "bars": [
    {
-    "label": "Current wage",
-    "value": 1750905
+    "label": "Eligible",
+    "value": 3600
    },
    {
-    "label": "Employers' offer",
-    "value": 1869441
+    "label": "Vouchers taken",
+    "value": 1260
    },
    {
-    "label": "Unions' demand",
-    "value": 2031050,
+    "label": "Bikes bought",
+    "value": 812,
     "highlight": true
    }
   ],
-  "source": "Source: Portafolio, 10 Dec"
+  "source": "Source: City of Lausanne via La Télé"
  },
+ "colombia": [
+  {
+   "where": "Energy",
+   "text": "With El Niño cutting reservoir inflows, the Mines Ministry asks towns to switch Christmas lights off three nights a week and limit them to 19:00–23:00.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/13/gobierno-propone-tres-noches-sin-luces-navidenas-por-semana-en-diciembre-de-2026-desde-cuando-aplicaria-y-en-que-ciudades-y-municipios/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Cauca",
+   "text": "Three farmers kidnapped in Cajibío on 12 October were found dead at several sites between 10 and 12 December; residents blame the Jaime Martínez front of the FARC dissidents.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/13/hallan-sin-vida-a-tres-campesinos-que-habian-sido-secuestrados-por-mas-de-60-dias-en-el-cauca-autoridades-avanzan-en-la-investigacion/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Congress",
+   "text": "The “Ley de Rescate” reaches both plenaries on Monday, with a corporate surcharge from 35% to 40% and VAT on spirits from 5% to 19%; votes are due before Wednesday's close.",
+   "links": [
+    {
+     "outlet": "Cámara de Representantes",
+     "url": "https://www.camara.gov.co/la-proxima-semana-definitiva-para-la-ley-de-rescate-economico/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Bogotá",
+   "text": "Eight localities face water cuts of up to 26 hours from Monday to Thursday, and the TransMilenio fare could rise by COP 300 to COP 3,850 in 2027, Infobae reports."
+  }
+ ],
+ "colombia_chart": null,
  "opinion": [
   {
-   "field": "Europe · The right",
+   "field": "Russia · Putin's Q&A",
    "where": "European press",
-   "title": "A rightward shift, but how lasting?",
-   "text": "Greece's Proto Thema expects a weaker, more fragmented EU; Spain's El Mundo doubts populists will deliver; Italy's Corriere urges pro-Europeans to exploit the right's three-way split; Hungary's hvg thinks the wave may pass.",
+   "title": "A president in a parallel world",
+   "text": "The Spectator (UK) sees Putin retreating into a Soviet-style bubble; Romania's Hotnews calls his Donetsk claims false; Süddeutsche Zeitung says the war's cost goes unspoken; Newsweek Polska thinks he awaits pro-Moscow wins in 2027.",
    "links": [
     {
      "outlet": "eurotopics",
-     "url": "https://www.eurotopics.net/en/368557/europe-shifts-to-the-right-will-it-last"
+     "url": "https://www.eurotopics.net/en/368633/annual-qa-putin-in-a-parallel-world"
     }
    ]
   },
   {
-   "field": "Germany · AfD",
-   "where": "European press",
-   "title": "The first AfD premier",
-   "text": "Der Spiegel says “never again” has lost credibility; Poland's Gazeta Wyborcza sees Merz weakened; Hungary's pro-Fidesz Konfront calls it a test run.",
+   "field": "Sudan · Peace talks",
+   "where": "Sudanese press",
+   "title": "“Famine must be the entry point”",
+   "text": "In Sudan Tribune, Yasir Arman argues that the Kigali process lacks clear goals, ignores famine warnings and rewards Islamists consulted in private.",
    "links": [
     {
-     "outlet": "eurotopics",
-     "url": "https://www.eurotopics.net/en/368493/afd-government-in-saxony-anhalt-where-will-it-lead"
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322291"
     }
    ]
   },
   {
-   "field": "G20 · Miami",
-   "where": "Chinese and African press",
-   "title": "Who anchors the G20?",
-   "text": "China's state Global Times casts Beijing as the voice of the Global South; South Africa's Institute for Security Studies urges Africa to take US deals while pressing for debt relief.",
+   "field": "China · Japan",
+   "where": "Chinese state press",
+   "title": "Nanjing and “digital militarism”",
+   "text": "On Nanjing memorial day, the Global Times (state) accuses Japanese right-wing accounts of “digital militarism” for swarming posts by China's embassy and UNESCO, and ties it to moves to revise Japan's pacifist constitution.",
    "links": [
     {
      "outlet": "Global Times (state)",
-     "url": "https://www.globaltimes.cn/page/202612/1376091.shtml"
-    },
-    {
-     "outlet": "ISS (via AllAfrica)",
-     "url": "https://allafrica.com/stories/202612100318.html"
+     "url": "https://www.globaltimes.cn/page/202612/1376142.shtml"
     }
    ]
   },
   {
-   "field": "Israel · Netanyahu",
-   "where": "Saudi-owned and Israeli press",
-   "title": "Can Netanyahu come back?",
-   "text": "Arab News columnist Jonathan Gornall weighs Likud's loyalty against a state inquiry and his trial; the Times of Israel's David Horovitz warned he would be tempted to escalate incitement.",
+   "field": "Taiwan · Local elections",
+   "where": "Taiwanese press",
+   "title": "Voters put pressure on the legislature",
+   "text": "The Taipei Times says the DPP's strong local results spared it resignations while the KMT is strained; it expects sharper fights over defence-budget cuts.",
    "links": [
     {
-     "outlet": "Arab News",
-     "url": "https://www.arabnews.pk/middle-east/can-benjamin-netanyahu-stage-another-political-comeback-after-losing-power-to-gadi-eisenkot-3009737"
-    },
-    {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/netanyahus-anti-arab-rally-was-a-miss-now-hell-be-tempted-to-escalate-the-incitement/"
+     "outlet": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869428"
     }
    ]
   },
   {
-   "field": "South Africa · ANC",
-   "where": "South African press",
-   "title": "“A bad year, and next year will be worse”",
-   "text": "Daily Maverick's Richard Poplak calls Ramaphosa a lame duck after November's local losses and sees early elections possible in 2027.",
+   "field": "Denmark · Public TV",
+   "where": "Danish press",
+   "title": "A hoax that broke TV2",
+   "text": "After TV2's bosses quit over a hoax show, Jyllands-Posten sees a systemic failure of controls; Berlingske says the new chief must put credibility before sensation.",
    "links": [
     {
-     "outlet": "Daily Maverick",
-     "url": "https://www.dailymaverick.co.za/article/2026-12-09-cyril-ramaphosa-has-had-a-bad-year-next-year-will-be-worse/"
+     "outlet": "eurotopics",
+     "url": "https://www.eurotopics.net/en/368634/denmark-top-executives-resign-over-tv-hoax"
     }
    ]
   }
  ],
  "business": [
   {
-   "field": "Central banks",
-   "where": "Japan",
-   "title": "Bank of Japan set to raise rates to 1.5%",
-   "text": "Kyodo reports the BoJ plans to lift its rate from 1.25% to 1.5% at this week's meeting. The Nikkei fell 3.8% on Friday on AI-financing worries.",
-   "links": [
-    {
-     "outlet": "The Standard (Kyodo)",
-     "url": "https://www.thestandard.com.hk/finance/article/350590/BOJ-has-told-Japan-government-it-plans-to-raise-rate-to-15-percent-next-week-Kyodo-reports"
-    },
-    {
-     "outlet": "Trading Economics",
-     "url": "https://tradingeconomics.com/japan/stock-market/news/584913"
-    }
-   ],
+   "field": "Energy · LNG",
+   "where": "Mozambique · Papua New Guinea",
+   "title": "Exxon set to approve $45bn of LNG plants",
+   "text": "Exxon Mobil is set to approve its $30bn Rovuma LNG plant in Mozambique within weeks and $14.5bn Papua LNG possibly next week, the FT reports.",
    "stats": [
     {
-     "value": "1.25→1.5%",
-     "label": "expected BoJ rate move"
+     "value": "$30bn",
+     "label": "Rovuma LNG"
     },
     {
-     "value": "−3.8%",
-     "label": "Nikkei on Friday"
+     "value": "$14.5bn",
+     "label": "Papua LNG"
     }
    ],
-   "image": {
-    "file": "images/boj.jpg",
-    "caption": "The Bank of Japan's head office in Tokyo",
-    "credit": "Photo: Wiiii / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "field": "Trade",
-   "where": "Mexico · United States",
-   "title": "US trade probe of Mexico rallies industry behind Sheinbaum",
-   "text": "The US trade representative is examining Mexico among 16 economies over overcapacity and subsidies, with higher tariffs possible; the industry chamber Concamin backed the president.",
    "links": [
     {
-     "outlet": "Infobae México",
-     "url": "https://www.infobae.com/mexico/2026/12/13/concamin-expresa-sorpresa-por-investigacion-comercial-de-eeuu-y-respalda-a-sheinbaum-en-defensa-de-mexico/",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Expansión",
-     "url": "https://politica.expansion.mx/voces/2026/12/11/t-mec-y-g20-negociaciones",
-     "lang": "Spanish"
+     "outlet": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/exxon-to-approve-major-lng-plants-in-mozambique-papua-new-guinea-ft-reports/"
     }
    ]
   },
   {
    "field": "Trade",
-   "where": "India · Canada",
-   "title": "Modi's Ottawa visit seals a trade pact",
-   "text": "On the first bilateral visit by an Indian prime minister since 2015, Indian press reported the trade pact sealed; Ottawa targets C$70bn of trade by 2030, from C$30.3bn.",
+   "where": "Taiwan · United States",
+   "title": "Taiwan's average US tariff falls below 13%",
+   "text": "After 2,232 exemptions and a 15% cap, the average US tariff on Taiwanese goods is 12.96%, down from 32%, says Vice Premier Cheng Li-chiun.",
    "links": [
     {
-     "outlet": "Prime Minister of Canada",
-     "url": "https://www.pm.gc.ca/en/node/54738"
+     "outlet": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869428"
     }
    ]
   },
   {
-   "field": "Emerging markets",
-   "where": "Iran",
-   "title": "Iran's exports to China fall by nearly 70%",
-   "text": "Foreign customs data cited by the opposition outlet Iran International show exports to China down nearly 70% and trade with the EU down by over a third.",
+   "field": "Mining · Swiss firms",
+   "where": "New Caledonia · Glencore",
+   "title": "Glencore walks away from New Caledonia nickel",
+   "text": "The Zug-based miner sold its 49% of the Koniambo smelter for $1, waived $16bn of claims and will pay $180m for clean-up and restart costs; Paris opposes Chinese buyers.",
    "links": [
     {
-     "outlet": "Iran International",
-     "url": "https://www.iranintl.com/en/202612123361"
+     "outlet": "swissinfo",
+     "url": "https://www.swissinfo.ch/eng/swiss-industry/glencore-exits-the-nickel-business-in-new-caledonia-walking-away-from-16-billion/92529164"
     }
    ]
   },
   {
-   "field": "Banks",
-   "where": "Switzerland",
-   "title": "UBS capital rule delayed to March",
-   "text": "Parliament postponed the bill on UBS's capital for foreign units to the spring session.",
+   "field": "Commodities",
+   "where": "Global",
+   "title": "Gold climbs back above $3,700 as oil slides",
+   "text": "Spot gold rose 1.2% to about $3,727 an ounce on Friday after Thursday's near-4% fall, as a 6% drop in crude eased inflation fears and Treasury yields dipped; most Fed officials still expect more hikes in 2027.",
    "links": [
     {
-     "outlet": "finews.ch",
-     "url": "https://www.finews.ch/news/banken/74980-ubs-eigenkapitalregel-nationalrat",
-     "lang": "German"
+     "outlet": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+    }
+   ]
+  },
+  {
+   "field": "Energy · Nuclear",
+   "where": "Ukraine",
+   "title": "Ukraine starts designing its own nuclear-fuel plant",
+   "text": "Energy Minister Denys Shmyhal says design work has begun on a fuel plant using Ukrainian uranium, with Canada's Cameco; the state uranium miner has been merged into Energoatom. Nuclear supplied over 60% of Ukraine's power in April.",
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-begins-designing-its-own-nuclear-fuel-production-plant/"
     }
    ]
   }
  ],
  "science": [
   {
-   "field": "Health · Genetics",
-   "where": "Switzerland · University of Zurich",
-   "title": "Zurich team solves the “blue nappy” mystery",
-   "text": "Researchers traced the rare syndrome, which turns nappies blue and raises kidney-stone risk, to mutations in the ACE2 gene. Evidence: peer-reviewed paper in *NEJM*, with patient genetics and supporting mouse work.",
-   "links": [
-    {
-     "outlet": "swissinfo",
-     "url": "https://www.swissinfo.ch/eng/various/research-team-solves-the-mystery-of-the-rare-blue-nappy-syndrome/92525756"
-    }
-   ]
-  },
-  {
-   "field": "Space · Planetary",
-   "where": "United States · UTSA, NASA Glenn",
-   "title": "Lab-made Venus weather hints at a watery past",
-   "text": "Six minerals kept 60 days under simulated Venus conditions formed fluorine-bearing micas and magnesite, possible markers of past water. Evidence: lab study in the *Planetary Science Journal*.",
+   "field": "Health · Medicine",
+   "where": "Germany · TUM, Harvard",
+   "title": "Tirzepatide linked to fewer infection deaths",
+   "text": "In a US insurance-claims cohort published in The BMJ, people with diabetes on tirzepatide had 36% fewer infection hospitalisations and up to 60% fewer infection deaths than those on sitagliptin. The study is observational and cannot prove cause.",
    "links": [
     {
      "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
+     "url": "https://sciencedaily.com/releases/2026/12/261210215149.htm"
     }
-   ]
-  },
-  {
-   "field": "Health · Cardiology",
-   "where": "United States · Columbia",
-   "title": "Artery surgery does not sharpen thinking, trial finds",
-   "text": "In a trial of 291 people with narrowed but symptom-free neck arteries, stenting or surgery gave no cognitive benefit over medication alone after a year. Evidence: randomised trial in *JAMA*.",
-   "links": [
+   ],
+   "stats": [
     {
-     "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm"
-    }
-   ]
-  },
-  {
-   "field": "AI · Transport",
-   "where": "United States · Swiss Re",
-   "title": "Swiss Re finds robotaxis cut injury claims by 95%",
-   "text": "A study of 220.7 million driverless Waymo miles found injury claims 95.2% lower than for human drivers. Evidence: industry white paper co-developed with Waymo, not peer-reviewed; city streets only.",
-   "links": [
-    {
-     "outlet": "Waymo",
-     "url": "https://waymo.com/blog/2026/12/swissre220milestudy/"
+     "value": "−36%",
+     "label": "infection hospitalisations"
     },
     {
-     "outlet": "Technobezz",
-     "url": "https://www.technobezz.com/news/waymo-study-fewer-bodily-injury-liability-claims"
+     "value": "up to −60%",
+     "label": "infection deaths"
     }
    ]
   },
   {
-   "field": "Digital policy",
-   "where": "Nigeria and five other countries",
-   "title": "Border systems exposed millions of passport records",
-   "text": "A researcher told Black Hat Europe that flaws in six countries' immigration platforms, including Nigeria's and Ethiopia's, exposed passport and visa data; Nigeria says the breach dates from 2025. Evidence: researcher's account.",
+   "field": "Life sciences",
+   "where": "Switzerland · University of Geneva",
+   "title": "A forgotten duct helps feed the ovary's support cells",
+   "text": "Serge Nef's team reports in PNAS, from mice and human cells, that egg-nurturing granulosa cells come from two sources, one tied to the rete ovarii, a duct described in 1870.",
    "links": [
     {
-     "outlet": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/immigration-system-security-flaws-expose-millions-records-1838012"
+     "outlet": "ScienceDaily",
+     "url": "https://sciencedaily.com/releases/2026/12/261212075347.htm"
     }
    ]
   },
   {
-   "field": "Energy · Fusion",
-   "where": "China · Energy Singularity",
-   "title": "Chinese start-up says its tokamak held plasma three hours",
-   "text": "Shanghai's Energy Singularity says its HH70 tokamak held plasma for 11,339 seconds, about eight times France's WEST record. Evidence: company claim from early this week, not independently checked.",
+   "field": "Biotechnology",
+   "where": "Denmark · University of Copenhagen",
+   "title": "Cancer drug taxol made in tobacco plants",
+   "text": "Researchers moved over 20 yew genes into a tobacco relative and rebuilt the full paclitaxel pathway, with yields comparable to yew bark (Nature Chemical Biology); plants only, no patients.",
    "links": [
     {
-     "outlet": "Interesting Engineering",
-     "url": "https://interestingengineering.com/energy/chinese-fusion-reactor-claims-plasma-record"
+     "outlet": "ScienceDaily",
+     "url": "https://sciencedaily.com/releases/2026/12/261212075349.htm"
+    }
+   ]
+  },
+  {
+   "field": "Space",
+   "where": "United States · China · NASA Chandra, Nanjing",
+   "title": "Closest early-universe black-hole pair found",
+   "text": "Two papers in ApJ, co-led with Nanjing University, report supermassive black holes 570 light-years apart, seen when the universe was about 2 billion years old.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://sciencedaily.com/releases/2026/12/261209235644.htm"
+    }
+   ]
+  },
+  {
+   "field": "Climate · Environment",
+   "where": "United Kingdom · University of Leeds",
+   "title": "Rainforest could cut flood peaks by 40%",
+   "text": "A modelling study of Cumbria's River Duddon (Ecological Solutions and Evidence) finds each 10% gain in temperate rainforest cover cuts peak flow by 4.4%, up to 40%.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://sciencedaily.com/releases/2026/12/261210215129.htm"
+    }
+   ],
+   "stats": [
+    {
+     "value": "−4.4%",
+     "label": "peak flow per 10% more rainforest"
+    },
+    {
+     "value": "~1%",
+     "label": "of England is temperate rainforest"
+    }
+   ]
+  },
+  {
+   "field": "AI · Digital policy",
+   "where": "China · UK · United States",
+   "title": "A week of new rules for AI",
+   "text": "China's Commerce Ministry vowed to counter chip and AI clauses in the US defence bill; Britain's AI Security Institute drafted voluntary practices for frontier labs; a California bill would let the state cap computing power at the largest labs; a leaked EU draft says a person, not an AI, must decide on dismissals (7–10 Dec).",
+   "links": [
+    {
+     "outlet": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-rules-this-week-5-moves-in-4-days-from-sb-27-to-the-uk/"
     }
    ]
   }
  ],
  "week": [
   {
+   "date": "Mon 14 Dec",
+   "where": "Colombia",
+   "text": "“Ley de Rescate” tax bill reaches both plenaries; Congress closes Wednesday",
+   "links": [
+    {
+     "outlet": "Cámara de Representantes",
+     "url": "https://www.camara.gov.co/la-proxima-semana-definitiva-para-la-ley-de-rescate-economico/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
    "date": "14–15 Dec",
    "where": "United States",
-   "text": "G20 in Miami: Xi arrived Sunday, Putin joins by video, Saudi crown prince cancels",
+   "text": "G20 in Miami: Trump to sign a Vietnam trade deal; Mexico expects a bilateral tariff accord"
+  },
+  {
+   "date": "14–17 Dec",
+   "where": "Bogotá",
+   "text": "Water cuts of up to 26 hours in eight localities"
+  },
+  {
+   "date": "Tue 15 Dec",
+   "where": "Rwanda · Sudan",
+   "text": "Quintet talks on Sudan open in Kigali",
    "links": [
     {
-     "outlet": "The Standard (Hong Kong)",
-     "url": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom",
-     "title": "Xi arrives in Miami for G20 summit ahead of Trump dinner"
-    }
-   ]
-  },
-  {
-   "date": "Mon 14 Dec",
-   "where": "Somalia",
-   "text": "Puntland and Jubaland leaders in Mogadishu for electoral talks"
-  },
-  {
-   "date": "Mon 14 Dec",
-   "where": "South Korea",
-   "text": "Constitutional Court's first meeting on chief-justice impeachment"
-  },
-  {
-   "date": "Mon 14 Dec",
-   "where": "Israel",
-   "text": "Cabinet votes on a state commission of inquiry into 7 October",
-   "links": [
-    {
-     "outlet": "Ynetnews",
-     "url": "https://www.ynetnews.com/article/b1l4nj2xxe"
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322291"
     }
    ]
   },
   {
    "date": "Tue 15 Dec",
-   "where": "Caucasus · Central Asia",
-   "text": "Trump meets leaders of Armenia, Azerbaijan, Kazakhstan, Uzbekistan"
+   "where": "EU · Ukraine · Moldova",
+   "text": "Irish presidency retries opening the last accession clusters",
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/eu-membership-path-for-ukraine-moldova-montenegro-delayed-by-flurry-of-bilateral-complaints/"
+    }
+   ]
   },
   {
    "date": "Tue 15 Dec",
-   "where": "Belgium · Colombia",
-   "text": "Belgian chamber votes on dissolution; Colombia's minimum-wage deadline"
-  },
-  {
-   "date": "15–16 Dec",
-   "where": "Russia · Ukraine",
-   "text": "1,702-for-1,702 prisoner exchange, per the Kremlin"
-  },
-  {
-   "date": "Wed 16 Dec",
-   "where": "Bangladesh · Argentina",
-   "text": "Victory Day in Dhaka; Argentine Senate votes on scrapping primaries"
-  },
-  {
-   "date": "16–18 Dec",
-   "where": "Colombia",
-   "text": "Plenary votes on the “Ley de Rescate” tax bill"
-  },
-  {
-   "date": "Thu 17 Dec",
-   "where": "Eurozone",
-   "text": "ECB rate decision; economists expect a rise to 2.75%",
+   "where": "Central Asia · Caucasus",
+   "text": "Trump meets Mirziyoyev and regional leaders; “TRIPP” documents to be signed",
    "links": [
     {
-     "outlet": "Global Banking & Finance (Reuters)",
-     "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/"
+     "outlet": "Kun.uz",
+     "url": "https://kun.uz/news/2026/12/13/donald-tramp-shavkat-mirziyoev-bilan-uchrashuv-otkazadi-64565",
+     "lang": "Uzbek"
     }
    ]
   },
   {
    "date": "Thu 17 Dec",
-   "where": "Philippines",
-   "text": "Senate verdict on Vice President Sara Duterte"
+   "where": "Tunisia",
+   "text": "UGTT national march against the 2027 finance bill, Place Mohamed-Ali",
+   "links": [
+    {
+     "outlet": "BusinessNews",
+     "url": "https://businessnews.com.tn/2026/12/09/lugtt-rejette-le-plf-2027-et-appelle-a-manifester-le-17-decembre/1433053",
+     "lang": "French"
+    }
+   ]
   },
   {
    "date": "Thu 17 Dec",
-   "where": "Lebanon · Israel",
-   "text": "US-hosted military talks resume"
+   "where": "Egypt",
+   "text": "Hearing in the retrial of Mada Masr editor Lina Attalah"
+  },
+  {
+   "date": "Thu 17 Dec",
+   "where": "United States",
+   "text": "Lutnick before the Senate on Nvidia chip exports to China",
+   "links": [
+    {
+     "outlet": "Devdiscourse (Reuters)",
+     "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+    }
+   ]
+  },
+  {
+   "date": "Fri 18 Dec",
+   "where": "Japan",
+   "text": "Bank of Japan decision; a 25bp rise is widely expected"
+  },
+  {
+   "date": "Fri 18 Dec",
+   "where": "Pakistan",
+   "text": "National polio campaign ends (19 Dec in Peshawar, Khyber)"
   }
  ],
  "sources": [
@@ -1897,36 +1533,28 @@
    "region": "Europe",
    "items": [
     {
-     "name": "Brussels Times (BE)",
-     "url": "https://www.brusselstimes.com/belgium/2447454/whats-next-now-that-de-wevers-government-has-resigned/"
-    },
-    {
-     "name": "BX1 (BE)",
-     "url": "https://bx1.be/categories/news/demission-du-gouvernement-de-wever-quels-scenarios-pour-la-suite/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/12/off-the-record-the-bloody-december-summit-that-never-was"
-    },
-    {
      "name": "eurotopics",
-     "url": "https://www.eurotopics.net/en/368557/europe-shifts-to-the-right-will-it-last"
+     "url": "https://www.eurotopics.net/en/368633/annual-qa-putin-in-a-parallel-world"
     },
     {
-     "name": "ERR News (EE)",
-     "url": "https://news.err.ee/1610222968/eesti-200-to-sit-out-riigikogu-elections-in-march"
+     "name": "Euronews (FR/DE)",
+     "url": "https://de.euronews.com/2026/12/13/italienische-riviera-pfas-verseuchen-trinkwasser-zehntausende-auf-tanklaster-angewiesen"
     },
     {
-     "name": "Notes from Poland",
-     "url": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/"
+     "name": "Parlons Politique (FR)",
+     "url": "https://www.parlons-politique.fr/elections/a-lyon-le-meeting-de-david-lisnard-met-a-lepreuve-ses-promesses-de-baisse-des-depenses-et-de-transformation-des-services-publics_32958/"
     },
     {
-     "name": "N1 (RS)",
-     "url": "https://n1info.rs/english/news/former-serbian-minister-withdraws-from-presidential-race/"
+     "name": "IVG (IT)",
+     "url": "https://www.ivg.it/?p=815013"
     },
     {
-     "name": "B92 (RS)",
-     "url": "https://www.b92.net/english/politics/292651/zorana-mihajlovic-withdraws-from-serbias-presidential-race/vest"
+     "name": "Vozpópuli (ES)",
+     "url": "https://www.vozpopuli.com/espana/politica/el-gobierno-se-hace-el-ofendido-por-las-peticiones-del-pp-para-el-traspaso-de-poderes-y-defiende-que-sera-ejemplar.html"
+    },
+    {
+     "name": "LRT (LT)",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says"
     }
    ]
   },
@@ -1934,28 +1562,16 @@
    "region": "Switzerland",
    "items": [
     {
-     "name": "SRF",
-     "url": "https://www.srf.ch/news/schweiz/eu-debatte-zwischenfragen-laehmen-eu-debatte-nun-gibt-es-zwei-nachtschichten"
+     "name": "swissinfo",
+     "url": "https://www.swissinfo.ch/eng/swiss-industry/glencore-exits-the-nickel-business-in-new-caledonia-walking-away-from-16-billion/92529164"
     },
     {
      "name": "Le Temps",
-     "url": "https://www.letemps.ch/en/switzerland/magdalena-martullo-blocher-orchestrates-parliamentary-guerrilla-warfare-against-the-bilaterals-iii"
+     "url": "https://www.letemps.ch/en/switzerland/after-an-initial-rejection-the-national-council-s-finance-committee-comes-round-to-the-2027-budget"
     },
     {
-     "name": "blue News (Keystone-ATS)",
-     "url": "https://www.bluewin.ch/en/news/here-s-what-s-changing-with-the-new-public-transit-schedule-on-december-13-li.3709503"
-    },
-    {
-     "name": "swissinfo",
-     "url": "https://www.swissinfo.ch/eng/various/research-team-solves-the-mystery-of-the-rare-blue-nappy-syndrome/92525756"
-    },
-    {
-     "name": "finews.ch",
-     "url": "https://www.finews.ch/news/banken/74980-ubs-eigenkapitalregel-nationalrat"
-    },
-    {
-     "name": "laRegione",
-     "url": "https://www.laregione.ch/svizzera/svizzera/1967957/servizi"
+     "name": "cash.ch (AWP)",
+     "url": "https://www.cash.ch/news/devisen-us-zinsaussichten-lassen-dollarkurs-vorubergehend-ansteigen-991772"
     }
    ]
   },
@@ -1964,23 +1580,15 @@
    "items": [
     {
      "name": "La Télé",
-     "url": "https://latele.ch/articles/lhc-gotteron-14-ultras-ont-ete-interpelles"
+     "url": "https://latele.ch/articles/lausanne-bel-accueil-des-jeunes-aux-bons-pour-l-achat-d-un-velo"
     },
     {
      "name": "Le Temps (Vaud)",
-     "url": "https://www.letemps.ch/en/switzerland/vaud/lausanne-renens-tram-to-enter-service-on-13-december"
+     "url": "https://www.letemps.ch/en/switzerland/vaud/julien-eggenberger-on-lausanne-s-rejected-budget-now-is-the-time-to-listen-not-to-rush"
     },
     {
-     "name": "lausanne.ch",
-     "url": "https://www.lausanne.ch/apps/actualites/index.php?actu_id=91050"
-    },
-    {
-     "name": "vd.ch",
-     "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/compte-du-centre-vaud-le-procureur-general-demande-lautorisation-douvrir-une-instruction-penale"
-    },
-    {
-     "name": "Blick romand",
-     "url": "https://www.blick.ch/fr/suisse/romande/assurance-de-la-caisse-unique-a-assura-le-grand-ecart-de-rebecca-ruiz/2298qgq"
+     "name": "vd.ch (cantonal police)",
+     "url": "https://www.vd.ch/djes/polcant/medias/communiques-de-presse?tx_solr%5Bpage%5D=1"
     }
    ]
   },
@@ -1989,35 +1597,39 @@
    "items": [
     {
      "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/"
+     "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/"
     },
     {
      "name": "TASS (state)",
-     "url": "https://tass.com/politics/2233967"
-    },
-    {
-     "name": "Kommersant",
-     "url": "https://www.kommersant.ru/doc/9183624"
+     "url": "https://tass.com/politics/2234221"
     },
     {
      "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/11/kherson-s-governor-urges-families-with-children-to-leave-after-russian-attacks-damage-the-city-s-main-source-of-heat"
+     "url": "https://meduza.io/en/news/2026/12/12/russia-freezes-assets-of-exiled-pop-star-monetochka-and-film-critic-anton-dolin"
     },
     {
      "name": "Novaya Gazeta Europe",
-     "url": "https://novayagazeta.eu/articles/2026/12/12/peremirie-na-prazdniki"
+     "url": "https://novayagazeta.eu/articles/2026/12/12/to-samoe-nasledie-kotoroe-nas-uchat-berech-ukhodit-s-molotka"
     },
     {
-     "name": "Kun.uz (UZ)",
+     "name": "Yevropeiska Pravda",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/11/7251885/"
+    },
+    {
+     "name": "Kun.uz",
      "url": "https://kun.uz/news/2026/12/13/donald-tramp-shavkat-mirziyoev-bilan-uchrashuv-otkazadi-64565"
     },
     {
-     "name": "Azattyq (KZ)",
-     "url": "https://www.azattyq.org/"
+     "name": "Eurasianet",
+     "url": "https://eurasianet.org/azerbaijan-sparks-new-feud-with-russia"
     },
     {
-     "name": "Eurasianet",
-     "url": "https://eurasianet.org/"
+     "name": "OC Media",
+     "url": "https://oc-media.org/georgia-completely-bans-surrogacy/"
+    },
+    {
+     "name": "JAMnews",
+     "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-6-11-december-2026/"
     }
    ]
   },
@@ -2025,64 +1637,40 @@
    "region": "Middle East & N. Africa",
    "items": [
     {
-     "name": "Saba (Houthi-run)",
-     "url": "https://www.saba.ye/en/news3856951.htm"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.pk/middle-east/can-benjamin-netanyahu-stage-another-political-comeback-after-losing-power-to-gadi-eisenkot-3009737"
-    },
-    {
-     "name": "Sabq (SA)",
-     "url": "https://sabq.org/article/4z4px9l"
-    },
-    {
      "name": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/arab-world/5352104-aoun-rallying-around-lebanese-army-national-responsibility"
+     "url": "https://english.aawsat.com/arab-world/5352289-syrian-security-force-member-killed-operation-against-isis-aleppo"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city"
+     "name": "Asharq News (Arabic)",
+     "url": "https://asharq.com/politics/205541/لبنان-الحكومة-تتمسك-بإحالة-قضية-المتفجرات-إلى-المجلس-العدلي/"
     },
     {
-     "name": "Yemen Monitor",
-     "url": "https://yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190706"
-    },
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
-    },
-    {
-     "name": "Ynetnews",
-     "url": "https://www.ynetnews.com/article/rkuuqlseqg"
-    },
-    {
-     "name": "JDN (Haredi)",
-     "url": "https://www.jdn.co.il/news/2784903/"
-    },
-    {
-     "name": "Rudaw (IQ)",
-     "url": "https://rudaw.net/english/categories/iraq/1080575"
+     "name": "Tasnim (state-aligned)",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/11/3770118/iran-shifts-schools-to-remote-learning-until-december-21/amp"
     },
     {
      "name": "Iran International",
-     "url": "https://www.iranintl.com/en/202612126524"
+     "url": "https://www.iranintl.com/en/202612121794"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-students-protest-move-online-classes-universities-shut-reports"
+    },
+    {
+     "name": "Bianet (TR)",
+     "url": "https://bianet.org/haber/resul-emrah-sahan-kayyimlarin-hepsi-ayrimsiz-ve-ayni-anda-kaldirilmali-326315"
     },
     {
      "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/erdogan-set-for-talks-with-world-leaders-at-miami-g20-summit-230469"
+     "url": "https://www.hurriyetdailynews.com/iran-closes-schools-in-more-than-half-of-provinces-to-save-energy-230440"
     },
     {
-     "name": "Cumhuriyet",
-     "url": "https://www.cumhuriyet.com.tr/siyaset/anketlerde-cakilmisti-akp-ye-gecen-cemil-tugay-dan-aciklama-geldi-saygi-duyuyorum-2564266"
+     "name": "MERIP",
+     "url": "https://www.merip.org/2026/12/merip-joins-statement-in-solidarity-with-matsadaash/"
     },
     {
-     "name": "Hespress (MA)",
-     "url": "https://fr.hespress.com/public_author/Hespress"
-    },
-    {
-     "name": "Tunisie Numérique",
-     "url": "https://www.tunisienumerique.com/trump-les-a-noyes-dans-les-eaux-dormuz-une-recession-a-2-chiffres-pour-le-qatar-le-koweit-bahrein/"
+     "name": "BusinessNews (TN)",
+     "url": "https://businessnews.com.tn/2026/12/09/lugtt-rejette-le-plf-2027-et-appelle-a-manifester-le-17-decembre/1433053"
     }
    ]
   },
@@ -2090,48 +1678,28 @@
    "region": "Sub-Saharan Africa",
    "items": [
     {
-     "name": "AllAfrica",
-     "url": "https://fr.allafrica.com/stories/202612120001.html"
-    },
-    {
-     "name": "Actualite.cd",
-     "url": "https://actualite.cd/2026/12/11/sud-kivu-frn-et-fardc-saffrontent-kibirizi-dans-les-hauteurs-de-sange"
-    },
-    {
      "name": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322258"
+     "url": "https://sudantribune.com/article/322293"
     },
     {
      "name": "Africanews",
-     "url": "https://www.africanews.com/2026/12/12/united-nations-security-council-votes-unanimously-to-extend-sanctions-on-sudan/"
+     "url": "https://www.africanews.com/2026/12/13/drone-use-drives-up-civilian-casualities-as-sudan-war-rages-on/"
     },
     {
-     "name": "Dawan Africa (SO)",
-     "url": "https://www.dawan.africa/news/puntland-and-jubaland-leaders-confirm-mogadishu-visit-on-14-december-for-electoral-talks"
+     "name": "Dakaractu (SN)",
+     "url": "https://www.dakaractu.com/Concession-du-port-de-Conakry-le-Francais-Bollore-et-l-ex-president-Conde-convoques-le-22-mars-par-la-justice-guineenne_a279079.html"
+    },
+    {
+     "name": "Tchadinfos (TD)",
+     "url": "https://tchadinfos.com/2026/12/13/guinee-bollore-et-alpha-conde-convoques-le-22-mars-2027-dans-laffaire-du-port-de-conakry/"
+    },
+    {
+     "name": "Gabonreview (GA)",
+     "url": "https://www.gabonreview.com/gabon-le-litre-dessence-a-795-fcfa-et-le-gasoil-a-775-fcfa-des-janvier-2027/"
     },
     {
      "name": "Club of Mozambique",
-     "url": "https://clubofmozambique.com/news/mozambique-terrorists-raid-nambuaram-in-nipepe-niassa-noticias/"
-    },
-    {
-     "name": "L'Express de Madagascar",
-     "url": "https://www.lexpress.mg/2026/12/haute-cour-de-justice-la-mise-en.html"
-    },
-    {
-     "name": "Joy Online (GH)",
-     "url": "https://www.myjoyonline.com/six-suits-filed-at-supreme-court-over-proposed-third-presidential-term-since-december-2025/"
-    },
-    {
-     "name": "Connection Ivoirienne",
-     "url": "https://connectionivoirienne.net/2026/12/11/electricite-le-ghana-reduit-de-56-ses-livraisons-a-la-cote-divoire-le-togo-le-benin-et-le-burkina-faso-egalement-touches/"
-    },
-    {
-     "name": "EWN (ZA)",
-     "url": "https://www.ewn.co.za/2026/12/11/sa-looks-ahead-to-2027-uk-g20-summit-after-being-snubbed-by-washington"
-    },
-    {
-     "name": "Le Soleil (SN, state)",
-     "url": "https://fr.allafrica.com/stories/202612120083.html"
+     "url": "https://clubofmozambique.com/news/exxon-to-approve-major-lng-plants-in-mozambique-papua-new-guinea-ft-reports/"
     }
    ]
   },
@@ -2139,24 +1707,20 @@
    "region": "South Asia",
    "items": [
     {
-     "name": "bdnews24 (BD)",
-     "url": "https://bdnews24.com/politics/m4hz8mpdqh"
-    },
-    {
      "name": "Dawn (PK)",
-     "url": "https://www.dawn.com/news/2050920/ptis-kp-lawmakers-form-panel-for-any-negotiations-to-secure-relief-for-held-leaders"
+     "url": "https://dawn.com/news/2050969/2-ctd-constables-martyred-by-armed-assailants-in-kps-shangla"
     },
     {
-     "name": "Kathmandu Post (NP)",
-     "url": "https://kathmandupost.com/national"
+     "name": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/pakistan/pakistan-to-vaccinate-over-45-million-children-in-years-final-polio-campaign-3009729"
     },
     {
      "name": "The Hindu (IN)",
      "url": "https://rss-parrot.net/u/www.thehindu.com"
     },
     {
-     "name": "Newswire (LK)",
-     "url": "https://www.newswire.lk/eeb9"
+     "name": "Siasat (IN)",
+     "url": "https://www.siasat.com/no-new-nipah-cases-in-telangana-20-day-vigil-advised-3598759/amp/"
     }
    ]
   },
@@ -2164,36 +1728,20 @@
    "region": "East Asia",
    "items": [
     {
-     "name": "People's Daily (state)",
-     "url": "https://en.people.cn/n3/2026/1211/c90000-20528644.html"
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869428"
     },
     {
      "name": "Global Times (state)",
-     "url": "https://www.globaltimes.cn/page/202612/1376091.shtml"
+     "url": "https://www.globaltimes.cn/page/202612/1376142.shtml"
+    },
+    {
+     "name": "cnfin / Xinhua (state)",
+     "url": "https://www.cnfin.com/gs-lb/detail/20261211/4508025_1.html"
     },
     {
      "name": "SCMP",
-     "url": "https://scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting"
-    },
-    {
-     "name": "NHK",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261211de89937"
-    },
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/korea/chief-justice-impeachment-trial-starts-friday/13018493"
-    },
-    {
-     "name": "Herald Business (KR)",
-     "url": "https://mbiz.heraldcorp.com/article/10967033"
-    },
-    {
-     "name": "Focus Taiwan (CNA)",
-     "url": "https://focustaiwan.tw/society/202612120001"
-    },
-    {
-     "name": "The Standard (HK)",
-     "url": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom"
+     "url": "https://scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs"
     }
    ]
   },
@@ -2201,24 +1749,16 @@
    "region": "Southeast Asia",
    "items": [
     {
-     "name": "The Nation (TH)",
-     "url": "https://www.nationthailand.com/news/politics/40074580"
-    },
-    {
      "name": "The Star (MY)",
-     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/11/protesters-demand-troop-withdrawal"
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/asean-news-headlines-at-10pm-on-sunday-dec-13-2026"
     },
     {
-     "name": "GMA (PH)",
-     "url": "https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/"
+     "name": "Jakarta Post (via ANN)",
+     "url": "https://asianews.network/indonesias-central-java-north-sumatra-prepare-to-resettle-displaced-residents/"
     },
     {
-     "name": "OneNews.PH",
-     "url": "https://www.onenews.ph/articles/sc-ruling-on-vp-trial-paves-way-for-dec-17-verdict"
-    },
-    {
-     "name": "Reuters (via Internazionale)",
-     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/indonesian-parliamentarian-delivers-rare-rebuke-of-jakarta-s-militaristic-papua-policy"
+     "name": "Phnom Penh Post (via The Star)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/asean-news-headlines-at-10pm-on-sunday-dec-13-2026"
     }
    ]
   },
@@ -2227,31 +1767,19 @@
    "items": [
     {
      "name": "Infobae Colombia",
-     "url": "https://www.infobae.com/colombia/2026/12/12/gustavo-petro-puso-en-duda-el-atentado-en-pasto-que-iba-dirigido-a-abelardo-de-la-espriella-aseguro-que-esa-version-no-cuadra/"
+     "url": "https://www.infobae.com/colombia/2026/12/13/gobierno-propone-tres-noches-sin-luces-navidenas-por-semana-en-diciembre-de-2026-desde-cuando-aplicaria-y-en-que-ciudades-y-municipios/"
     },
     {
-     "name": "El Espectador",
-     "url": "https://www.elespectador.com/?p=5462861"
-    },
-    {
-     "name": "Cambio",
-     "url": "https://cambiocolombia.com/poder/articulo/2026/12/abelardo-vs-abelardo-los-reversazos-del-presidente-en-la-reforma-tributaria-de-su-propio-gobierno"
-    },
-    {
-     "name": "Portafolio",
-     "url": "https://www.portafolio.co/economia/gobierno/161-609-pesos-separan-las-propuestas-de-alza-del-salario-minimo-2027-entre-sindicatos-y-empresarios-508079"
+     "name": "RTVC Noticias (public)",
+     "url": "https://www.rtvcnoticias.com/actualidad/atentado-en-el-paujil-caqueta-dejo-30-personas-heridas"
     },
     {
      "name": "Noticias RCN",
      "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-11-de-diciembre-de-2026-1090931"
     },
     {
-     "name": "El País (Cali)",
-     "url": "https://www.elpais.com.co/politica/me-quieren-matar-presidente-de-la-espriella-acusa-a-petro-del-atentado-0957.html"
-    },
-    {
-     "name": "La Silla Vacía",
-     "url": "https://www.lasillavacia.com/en-vivo/salario-minimo-2027-sindicatos-proponen-un-aumento-del-16/"
+     "name": "Cámara de Representantes",
+     "url": "https://www.camara.gov.co/la-proxima-semana-definitiva-para-la-ley-de-rescate-economico/"
     }
    ]
   },
@@ -2259,28 +1787,32 @@
    "region": "Latin America & Caribbean",
    "items": [
     {
-     "name": "Infobae México",
-     "url": "https://www.infobae.com/mexico/2026/12/13/concamin-expresa-sorpresa-por-investigacion-comercial-de-eeuu-y-respalda-a-sheinbaum-en-defensa-de-mexico/"
+     "name": "La Jornada (MX)",
+     "url": "https://www.jornada.com.mx/2026/12/12/estados/022n1est"
     },
     {
-     "name": "Expansión (MX)",
-     "url": "https://politica.expansion.mx/voces/2026/12/11/t-mec-y-g20-negociaciones"
+     "name": "Animal Político (MX)",
+     "url": "https://grupoanimal.mx/politica/acuerdo-arancelario-eu-bilateral-t-mec-sheinbaum"
     },
     {
-     "name": "Infobae (AR)",
-     "url": "https://www.infobae.com/america/america-latina/2026/12/12/temporal-en-paraguay-subio-a-13-el-numero-de-muertos-y-el-gobierno-amplio-el-estado-de-emergencia/"
+     "name": "Caretas (PE)",
+     "url": "https://caretas.pe/politica/ley-mape-senado-aprueba-cierre-del-reinfo-en-2026-y-extiende-adecuacion-hasta-diciembre-de-2027/"
     },
     {
-     "name": "Letra P (AR)",
-     "url": "https://www.letrap.com.ar/congreso/javier-milei-ordeno-el-plano-legislativo-pero-la-economia-definira-su-futuro-n5428781"
+     "name": "El Búho (PE)",
+     "url": "https://elbuho.pe/2026/12/adios-al-reinfo-pasa-ley-mape-con-plazo-de-adecuacion-video/"
     },
     {
-     "name": "Congresso em Foco (BR)",
-     "url": "https://www.congressoemfoco.com.br/informativo/23231/congresso-em-foco-n-231--ano-23"
+     "name": "El Diario (VE)",
+     "url": "https://eldiario.com/2026/12/12/resumen-noticias-venezuela-sabado-12-diciembre/"
     },
     {
-     "name": "CubaHeadlines",
-     "url": "https://www.cubaheadlines.com/articles/347925"
+     "name": "O Hoje (BR)",
+     "url": "https://ohoje.com/2026/12/10/congresso-aprova-em-1a-votacao-novo-ajuste-fiscal-com-gatilhos-de-gastos-e-taxacoes/"
+    },
+    {
+     "name": "Forbes Argentina",
+     "url": "https://www.forbesargentina.com/today/el-senado-aprobo-suspension-paso-elecciones-2027-n103397"
     }
    ]
   },
@@ -2288,16 +1820,16 @@
    "region": "North America",
    "items": [
     {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/politics/senate-blasts-through-infighting-assist-from-trump-halt-shutdown"
+     "name": "AP (via MyNorthwest)",
+     "url": "https://mynorthwest.com/national/democratic-socialist-nithya-raman-to-be-sworn-in-as-los-angeles-mayor/4311611"
     },
     {
-     "name": "AP (via WHEC)",
-     "url": "https://www.whec.com/ap-top-news/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/"
+     "name": "AP (via KPTV)",
+     "url": "https://www.kptv.com/2026/12/11/senate-vote-avoiding-government-shutdown/?outputType=amp"
     },
     {
-     "name": "Cantech Letter (CA)",
-     "url": "https://www.cantechletter.com/newswires/prime-minister-carney-to-attend-g20-leaders-summit-in-miami-to-strengthen-global-economic-partnerships/"
+     "name": "Prime Minister of Canada",
+     "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/12/sunday-december-13-2026"
     }
    ]
   },
@@ -2306,7 +1838,7 @@
    "items": [
     {
      "name": "RNZ Pacific",
-     "url": "https://www.rnz.co.nz/international/pacific-news?op=re"
+     "url": "https://www.rnz.co.nz/authors/rnz-pacific-reporters"
     }
    ]
   },
@@ -2314,24 +1846,24 @@
    "region": "Business & markets",
    "items": [
     {
-     "name": "aktiencheck (SMI)",
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+    },
+    {
+     "name": "Reuters Take Five (Devdiscourse)",
+     "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+    },
+    {
+     "name": "aktiencheck.de",
      "url": "https://aktiencheck.de/artikel/smi-analyse-des-tages-abend-2026-12-11"
     },
     {
-     "name": "Trading Economics",
-     "url": "https://tradingeconomics.com/japan/stock-market/news/584913"
+     "name": "Khaleej Times (Reuters)",
+     "url": "https://www.khaleejtimes.com/world/nestle-cyberattack-hackers-demand-80-million-ransom"
     },
     {
-     "name": "MUFG Research",
-     "url": "https://www.mufgresearch.com/macro/european-macro-11-december-2026/"
-    },
-    {
-     "name": "stl.news (US close)",
-     "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
-    },
-    {
-     "name": "wallstreet-online (FX)",
-     "url": "https://www.wallstreet-online.de/devisen/frankenkurs-euro-schweizer-franken-chf-eur-kurs"
+     "name": "RTTNews",
+     "url": "https://www.rttnews.com/3720752/japanese-market-notably-lower.aspx"
     }
    ]
   },
@@ -2340,22 +1872,18 @@
    "items": [
     {
      "name": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm"
+     "url": "https://sciencedaily.com/releases/2026/12/261210215149.htm"
     },
     {
-     "name": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/immigration-system-security-flaws-expose-millions-records-1838012"
+     "name": "FourWeekMBA (AI policy)",
+     "url": "https://fourweekmba.com/ai-rules-this-week-5-moves-in-4-days-from-sb-27-to-the-uk/"
     },
     {
-     "name": "Waymo",
-     "url": "https://waymo.com/blog/2026/12/swissre220milestudy/"
-    },
-    {
-     "name": "Interesting Engineering",
-     "url": "https://interestingengineering.com/energy/chinese-fusion-reactor-claims-plasma-record"
+     "name": "SCMP Science",
+     "url": "https://scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment"
     }
    ]
   }
  ],
- "gaps": "Thin: Oceania (RNZ Pacific headlines only), North America, Brazil and Argentina. Tasnim, IRNA, Le Soir, De Standaard, Balkan Insight and nature.com could not be read."
+ "gaps": "Late edition: stories already run today without a new turn (Lebanon, Sarmat, Yemen, Belgium, Israel) were left out. Thin: Balkans, Gulf, Central Europe, Oceania. Le Monde, NZZ, RTS, 24 heures, El Tiempo, FT unreachable; Euronews, Le Temps, La Télé, Infobae replaced them."
 }
