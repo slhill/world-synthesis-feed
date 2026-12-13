@@ -282,6 +282,11 @@
      }
     ],
     "source": "Source: BX1 seat arithmetic, 12 Dec"
+   },
+   "image": {
+    "file": "images/brussels.jpg",
+    "caption": "The Palace of the Nation, seat of Belgium's parliament, in Brussels",
+    "credit": "Photo: Trougnouf (Benoit Brummer) / Wikimedia Commons, CC BY 4.0"
    }
   },
   {
@@ -562,7 +567,12 @@
      "value": "5 hrs",
      "label": "Ayalon Highway closed"
     }
-   ]
+   ],
+   "image": {
+    "file": "images/ayalon.jpg",
+    "caption": "The Ayalon Highway in Tel Aviv, blocked for five hours on Saturday",
+    "credit": "Photo: Cccc3333 / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "score": 23,
@@ -761,82 +771,6 @@
      "label": "districts hit by arson attacks"
     }
    ]
-  },
-  {
-   "score": 22,
-   "kicker": "Africa · Sudan",
-   "status": "Developing",
-   "title": "7,000 flee new RSF front in South Kordofan",
-   "facts": [
-    "The Rapid Support Forces and their SPLM-N allies opened a new front west of Abbasiya Tagali; about 7,000 people reached Um Rawaba, which has no camps, and shelling of Dilling killed three. The UN Security Council renewed Darfur sanctions for only two months after Washington dropped a tighter embargo."
-   ],
-   "views": [
-    {
-     "who": "Independent Sudanese press (Sudan Tribune):",
-     "view": "relays displaced families' accounts of killings, looting and harassment of women.",
-     "links": [
-      {
-       "outlet": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322258"
-      }
-     ]
-    },
-    {
-     "who": "US and Russia at the UN (via Africanews):",
-     "view": "Washington says the Council is “turning a blind eye”; Moscow tells it to back Sudan's government “in deeds”.",
-     "links": [
-      {
-       "outlet": "Africanews",
-       "url": "https://www.africanews.com/2026/12/12/united-nations-security-council-votes-unanimously-to-extend-sanctions-on-sudan/"
-      }
-     ]
-    },
-    {
-     "who": "Sudan's government (UN envoy):",
-     "view": "welcomes the renewal but wanted a full year.",
-     "links": [
-      {
-       "outlet": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322261"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322258"
-    },
-    {
-     "outlet": "Africanews",
-     "url": "https://www.africanews.com/2026/12/12/united-nations-security-council-votes-unanimously-to-extend-sanctions-on-sudan/"
-    }
-   ],
-   "place": {
-    "lon": 31.21,
-    "lat": 12.9,
-    "label": "Um Rawaba",
-    "span": 9,
-    "highlight": [
-     "Sudan"
-    ],
-    "secondary": [
-     "S. Sudan"
-    ],
-    "extra": [
-     {
-      "lon": 29.65,
-      "lat": 12.05,
-      "label": "Dilling"
-     }
-    ]
-   },
-   "stats": [
-    {
-     "value": "≈7,000",
-     "label": "reach Um Rawaba"
-    }
-   ]
   }
  ],
  "markets": [
@@ -893,7 +827,7 @@
   {
    "where": "Madagascar",
    "title": "Parliament votes to send ex-president Rajoelina to trial",
-   "text": "The National Assembly voted 116 of 118 members present to send Andry Rajoelina, ousted in October 2025, before the High Court of Justice over COVID-19 funds, presidential projects and mining deals; his loyalists walked out. The anti-corruption court sought new international warrants on 8 December. Rajoelina, saying “enough is enough”, promised an address on Sunday at 20:00.",
+   "text": "The National Assembly voted 116 of 118 members present to send Andry Rajoelina, ousted in October 2025, before the High Court of Justice over COVID-19 funds, presidential projects and mining deals; his loyalists walked out. The anti-corruption court sought new international warrants on 8 December. Rajoelina, saying “enough is enough”, promised an address on Sunday at 20:00. His Irmar group calls the vote defamation. A Paris lawyer quoted by Midi Madagasikara calls the new warrants futile under Interpol rules.",
    "why": "A first such vote in Madagascar tests whether the post-coup authorities pursue accountability or score-settling.",
    "evidence": "Led L'Express de Madagascar and AllAfrica's francophone file; no Reuters, AP, BBC or Al Jazeera English coverage found.",
    "links": [
@@ -924,7 +858,7 @@
   {
    "where": "Somalia",
    "title": "Regions tell Somalia's president to quit as army helicopter crashes",
-   "text": "The presidents of Puntland and Jubaland demanded that President Hassan Sheikh step down before the end of December and will arrive in Mogadishu on Monday for talks mediated by the US, Britain, Turkey and the EU. An army helicopter crashed near Baidoa on Friday, killing all 13 aboard; no cause was given. The electoral commission certified the first four parties for direct elections.",
+   "text": "The presidents of Puntland and Jubaland demanded that President Hassan Sheikh step down before the end of December and will arrive in Mogadishu on Monday for talks mediated by the US, Britain, Turkey and the EU. An army helicopter crashed near Baidoa on Friday, killing all 13 aboard; no cause was given. The electoral commission certified the first four parties for direct elections. Mogadishu blames the fighting in Baidoa on al-Shabaab. A mediation committee says the president has accepted talks without preconditions.",
    "why": "A standoff over the electoral model, on top of the Baidoa clashes, splits the federal state as it fights al-Shabaab.",
    "evidence": "Led Dawan Africa and Somali outlets; little or no wire coverage found.",
    "links": [
@@ -978,23 +912,15 @@
      "Benin",
      "Côte d'Ivoire"
     ]
+   },
+   "image": {
+    "file": "images/akosombo.jpg",
+    "caption": "The Akosombo dam on the Volta, Ghana's main power source",
+    "credit": "Photo: SandisterTei / Wikimedia Commons, CC BY-SA 3.0"
    }
   }
  ],
  "roundup": [
-  {
-   "where": "United States",
-   "text": "Congress passed a funding bill that keeps most of the government open to 19 March, averting a shutdown; it goes to Trump to sign.",
-   "countries": [
-    "United States of America"
-   ],
-   "links": [
-    {
-     "outlet": "Times of Israel (AP)",
-     "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
-    }
-   ]
-  },
   {
    "where": "Cuba",
    "text": "US officials say members of Cuba's leadership sought safe passage, and the NYT reports Washington suggested exile in Turkey; Havana calls the reports “fables”.",
@@ -1005,47 +931,6 @@
     {
      "outlet": "CubaHeadlines",
      "url": "https://www.cubaheadlines.com/articles/347925"
-    }
-   ]
-  },
-  {
-   "where": "Paraguay",
-   "text": "The toll from the 8 December storm in Asunción rose to 13; more than 4,000 families were evacuated and the emergency was extended to two more departments.",
-   "countries": [
-    "Paraguay"
-   ],
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/america/america-latina/2026/12/12/temporal-en-paraguay-subio-a-13-el-numero-de-muertos-y-el-gobierno-amplio-el-estado-de-emergencia/",
-     "lang": "Spanish"
-    }
-   ]
-  },
-  {
-   "where": "Italy · Portugal",
-   "text": "Housing and cost-of-living protests drew crowds in both capitals; in Rome, police used water cannon near the Colosseum and made dozens of arrests.",
-   "countries": [
-    "Italy",
-    "Portugal"
-   ],
-   "links": [
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/12/lisbon-and-rome-see-mass-protests-over-housing-crisis-and-soaring-living-costs"
-    }
-   ]
-  },
-  {
-   "where": "Poland",
-   "text": "President Nawrocki signed a law banning night-time alcohol sales in shops and all alcohol advertising, from June 2027.",
-   "countries": [
-    "Poland"
-   ],
-   "links": [
-    {
-     "outlet": "Notes from Poland",
-     "url": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/"
     }
    ]
   },
@@ -1131,6 +1016,23 @@
      "outlet": "Actualite.cd",
      "url": "https://actualite.cd/2026/12/12/rdc-france-kinshasa-et-paris-actualisent-leur-accord-de-cooperation-militaire-de-1974",
      "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Sudan",
+   "text": "About 7,000 people fled a new RSF front in South Kordofan to Um Rawaba, which has no camps; the UN renewed Darfur sanctions for only two months. Shelling of Dilling killed three.",
+   "countries": [
+    "Sudan"
+   ],
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322258"
+    },
+    {
+     "outlet": "Africanews",
+     "url": "https://www.africanews.com/2026/12/12/united-nations-security-council-votes-unanimously-to-extend-sanctions-on-sudan/"
     }
    ]
   },
@@ -1265,25 +1167,11 @@
    ]
   }
  ],
- "swiss_chart": {
-  "title": "Floor questions in the EU debate",
-  "bars": [
-   {
-    "label": "From SVP members",
-    "value": 245,
-    "highlight": true
-   },
-   {
-    "label": "From all others",
-    "value": 17
-   }
-  ],
-  "source": "Source: SRF, 11 Dec"
- },
+ "swiss_chart": null,
  "local": [
   {
    "where": "Transport",
-   "text": "The Lausanne–Renens tram enters service today: line 5 links Flon and Renens station in about 15 minutes with ten stops, every 10 minutes at first and every 6 in 2027; 13 million passengers are expected in its first year.",
+   "text": "The Lausanne–Renens tram (line 5) enters service today, linking Flon and Renens station in about 15 minutes; 13 million passengers are expected in its first year.",
    "links": [
     {
      "outlet": "Le Temps",
@@ -1298,7 +1186,7 @@
   },
   {
    "where": "Council of State",
-   "text": "The attorney general asked the Grand Conseil's bureau to let him investigate State Councillor Valérie Dittli over a CHF 22,000 support account funded partly by wine-sector figures.",
+   "text": "The attorney general asked the Grand Conseil's bureau to let him investigate State Councillor Valérie Dittli over a CHF 22,000 support account.",
    "links": [
     {
      "outlet": "vd.ch",
@@ -1411,7 +1299,7 @@
    "field": "Germany · AfD",
    "where": "European press",
    "title": "The first AfD premier",
-   "text": "Der Spiegel says “never again” has lost credibility; Poland's Gazeta Wyborcza sees Merz weakened; Hungary's pro-Fidesz Konfront calls it a test run for Weidel.",
+   "text": "Der Spiegel says “never again” has lost credibility; Poland's Gazeta Wyborcza sees Merz weakened; Hungary's pro-Fidesz Konfront calls it a test run.",
    "links": [
     {
      "outlet": "eurotopics",
@@ -1423,7 +1311,7 @@
    "field": "G20 · Miami",
    "where": "Chinese and African press",
    "title": "Who anchors the G20?",
-   "text": "China's state Global Times casts Beijing as the stabiliser and voice of the Global South; South Africa's Institute for Security Studies urges Africa to take US deals without dropping debt-relief demands.",
+   "text": "China's state Global Times casts Beijing as the voice of the Global South; South Africa's Institute for Security Studies urges Africa to take US deals while pressing for debt relief.",
    "links": [
     {
      "outlet": "Global Times (state)",
@@ -1469,7 +1357,7 @@
    "field": "Central banks",
    "where": "Japan",
    "title": "Bank of Japan set to raise rates to 1.5%",
-   "text": "Kyodo reports the BoJ has told the government it plans to lift its rate from 1.25% to 1.5% at its meeting this week. The Nikkei fell 3.8% on Friday to 57,564 on AI-financing worries.",
+   "text": "Kyodo reports the BoJ plans to lift its rate from 1.25% to 1.5% at this week's meeting. The Nikkei fell 3.8% on Friday on AI-financing worries.",
    "links": [
     {
      "outlet": "The Standard (Kyodo)",
@@ -1489,13 +1377,18 @@
      "value": "−3.8%",
      "label": "Nikkei on Friday"
     }
-   ]
+   ],
+   "image": {
+    "file": "images/boj.jpg",
+    "caption": "The Bank of Japan's head office in Tokyo",
+    "credit": "Photo: Wiiii / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "field": "Trade",
    "where": "Mexico · United States",
    "title": "US trade probe of Mexico rallies industry behind Sheinbaum",
-   "text": "The US trade representative is examining Mexico among 16 economies over overcapacity and subsidies, with higher tariffs possible; the industry chamber Concamin backed the president. No US–Mexico deal is expected at the G20.",
+   "text": "The US trade representative is examining Mexico among 16 economies over overcapacity and subsidies, with higher tariffs possible; the industry chamber Concamin backed the president.",
    "links": [
     {
      "outlet": "Infobae México",
@@ -1507,32 +1400,13 @@
      "url": "https://politica.expansion.mx/voces/2026/12/11/t-mec-y-g20-negociaciones",
      "lang": "Spanish"
     }
-   ],
-   "chart": {
-    "title": "US tariff rates at stake, %",
-    "bars": [
-     {
-      "label": "Autos, Mexico's ask",
-      "value": 15
-     },
-     {
-      "label": "Autos, now",
-      "value": 25
-     },
-     {
-      "label": "Steel and aluminium",
-      "value": 50,
-      "highlight": true
-     }
-    ],
-    "source": "Source: Expansión, 11 Dec"
-   }
+   ]
   },
   {
    "field": "Trade",
    "where": "India · Canada",
    "title": "Modi's Ottawa visit seals a trade pact",
-   "text": "On the first bilateral visit by an Indian prime minister since 2015, Indian press reported the comprehensive trade agreement sealed; Ottawa targets C$70bn of two-way trade by 2030, from C$30.3bn in 2025.",
+   "text": "On the first bilateral visit by an Indian prime minister since 2015, Indian press reported the trade pact sealed; Ottawa targets C$70bn of trade by 2030, from C$30.3bn.",
    "links": [
     {
      "outlet": "Prime Minister of Canada",
@@ -1544,7 +1418,7 @@
    "field": "Emerging markets",
    "where": "Iran",
    "title": "Iran's exports to China fall by nearly 70%",
-   "text": "Foreign customs data cited by the opposition outlet Iran International show exports to China down nearly 70% and trade with the EU down by over a third, as the US blockade bites.",
+   "text": "Foreign customs data cited by the opposition outlet Iran International show exports to China down nearly 70% and trade with the EU down by over a third.",
    "links": [
     {
      "outlet": "Iran International",
@@ -1555,8 +1429,8 @@
   {
    "field": "Banks",
    "where": "Switzerland",
-   "title": "UBS capital rule put off until March",
-   "text": "The National Council will debate the bill forcing UBS to hold more capital for foreign subsidiaries only in the spring session; earlier estimates put the cost at up to $20bn.",
+   "title": "UBS capital rule delayed to March",
+   "text": "Parliament postponed the bill on UBS's capital for foreign units to the spring session.",
    "links": [
     {
      "outlet": "finews.ch",
@@ -1571,7 +1445,7 @@
    "field": "Health · Genetics",
    "where": "Switzerland · University of Zurich",
    "title": "Zurich team solves the “blue nappy” mystery",
-   "text": "Researchers found mutations in the ACE2 gene behind the rare syndrome, which disrupts tryptophan transport, turns nappies blue and raises kidney-stone risk; 1–2% of a Swiss kidney-stone cohort carried rare variants. Evidence: peer-reviewed paper in *NEJM*, with genetics in patients and supporting mouse work.",
+   "text": "Researchers traced the rare syndrome, which turns nappies blue and raises kidney-stone risk, to mutations in the ACE2 gene. Evidence: peer-reviewed paper in *NEJM*, with patient genetics and supporting mouse work.",
    "links": [
     {
      "outlet": "swissinfo",
@@ -1580,10 +1454,22 @@
    ]
   },
   {
+   "field": "Space · Planetary",
+   "where": "United States · UTSA, NASA Glenn",
+   "title": "Lab-made Venus weather hints at a watery past",
+   "text": "Six minerals kept 60 days under simulated Venus conditions formed fluorine-bearing micas and magnesite, possible markers of past water. Evidence: lab study in the *Planetary Science Journal*.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
+    }
+   ]
+  },
+  {
    "field": "Health · Cardiology",
    "where": "United States · Columbia",
    "title": "Artery surgery does not sharpen thinking, trial finds",
-   "text": "In the CREST-H trial of 291 people with narrowed but symptom-free neck arteries, stenting or surgery gave no cognitive benefit over medication alone after a year. Evidence: randomised trial in *JAMA*.",
+   "text": "In a trial of 291 people with narrowed but symptom-free neck arteries, stenting or surgery gave no cognitive benefit over medication alone after a year. Evidence: randomised trial in *JAMA*.",
    "links": [
     {
      "outlet": "ScienceDaily",
@@ -1595,7 +1481,7 @@
    "field": "AI · Transport",
    "where": "United States · Swiss Re",
    "title": "Swiss Re finds robotaxis cut injury claims by 95%",
-   "text": "A study of 220.7 million driverless Waymo miles found bodily-injury claims 95.2% lower than for human drivers. Evidence: industry white paper co-developed with Waymo, not peer-reviewed; robotaxis drove only city streets.",
+   "text": "A study of 220.7 million driverless Waymo miles found injury claims 95.2% lower than for human drivers. Evidence: industry white paper co-developed with Waymo, not peer-reviewed; city streets only.",
    "links": [
     {
      "outlet": "Waymo",
@@ -1605,23 +1491,13 @@
      "outlet": "Technobezz",
      "url": "https://www.technobezz.com/news/waymo-study-fewer-bodily-injury-liability-claims"
     }
-   ],
-   "stats": [
-    {
-     "value": "−95.2%",
-     "label": "injury claims"
-    },
-    {
-     "value": "220.7m",
-     "label": "miles studied"
-    }
    ]
   },
   {
    "field": "Digital policy",
    "where": "Nigeria and five other countries",
    "title": "Border systems exposed millions of passport records",
-   "text": "A security researcher told Black Hat Europe that flaws in immigration platforms in Nigeria, Ethiopia, Ghana, Fiji, Sri Lanka and Zambia exposed passport and visa data; Nigeria says the breach dates from 2025. Evidence: the researcher's account, partly confirmed.",
+   "text": "A researcher told Black Hat Europe that flaws in six countries' immigration platforms, including Nigeria's and Ethiopia's, exposed passport and visa data; Nigeria says the breach dates from 2025. Evidence: researcher's account.",
    "links": [
     {
      "outlet": "IBTimes UK",
@@ -1630,22 +1506,10 @@
    ]
   },
   {
-   "field": "Space · Planetary",
-   "where": "United States · UTSA, NASA Glenn",
-   "title": "Lab-made Venus weather hints at a watery past",
-   "text": "Six minerals kept 60 days under simulated Venus conditions formed fluorine-bearing micas and magnesite, possible markers of past water. Evidence: laboratory study in the *Planetary Science Journal*.",
-   "links": [
-    {
-     "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
-    }
-   ]
-  },
-  {
    "field": "Energy · Fusion",
    "where": "China · Energy Singularity",
    "title": "Chinese start-up says its tokamak held plasma three hours",
-   "text": "Shanghai's Energy Singularity says its HH70, built entirely with high-temperature superconducting magnets, sustained plasma for 11,339 seconds, about eight times France's WEST record. Evidence: company claim from early this week, not independently checked.",
+   "text": "Shanghai's Energy Singularity says its HH70 tokamak held plasma for 11,339 seconds, about eight times France's WEST record. Evidence: company claim from early this week, not independently checked.",
    "links": [
     {
      "outlet": "Interesting Engineering",
