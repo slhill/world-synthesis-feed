@@ -169,7 +169,7 @@ function topbar(root, right = '') {
 function footer(root, extra = '') {
   return `<footer class="foot">
   ${extra}
-  <p><strong>How this is made.</strong> An AI model (Claude, by Anthropic) reads newspapers and broadcasters around the world in their own languages, and writes up what they agree on and where they differ. It checks again every hour from 06:36 to 23:36 Swiss time. It names the outlets it read, and it can make mistakes.</p>
+  <p><strong>How this is made.</strong> An AI model reads newspapers and broadcasters around the world in their own languages, and writes up what they agree on and where they differ. It checks again every hour from 07:36 to 23:36 Swiss time. It names the outlets it read, and it can make mistakes.</p>
   <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20">Report an error</a> · <a href="${root}about/">How this is made</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}">Live front page</a> · <a href="${root}archive/">Earlier days</a></p>
 </footer>`;
 }
