@@ -4,7 +4,7 @@
   "tagline": "A daily reading of the world press, in its own languages",
   "ear_left": "Lausanne edition",
   "date_long": "Sunday 13 December 2026",
-  "coverage": "64 outlets · 38 countries · 9 languages",
+  "coverage": "66 outlets · 38 countries · 9 languages",
   "edition_label": "Sunday edition",
   "coverage_note": "Coverage today: 15 regions, 19 of 22 sub-regions. Thin: Europe beyond Belgium, Russia, North America, Oceania. Not reached: Balkans, Central Europe, Caucasus & Central Asia."
  },
@@ -30,7 +30,7 @@
    "story": 5
   },
   {
-   "text": "Sudan: 7,000 flee a new RSF front in South Kordofan",
+   "text": "Netanyahu urges supporters to rise up; 30 arrested in Tel Aviv",
    "story": 6
   },
   {
@@ -548,6 +548,111 @@
    ]
   },
   {
+   "score": 24,
+   "kicker": "Middle East · Israel",
+   "status": "New",
+   "title": "Netanyahu tells supporters to rise up; 30 arrested at Tel Aviv blockade",
+   "facts": [
+    "Answering ousted prime minister Benjamin Netanyahu's video call to “rise up”, thousands of his supporters rallied in Tel Aviv on Saturday night and hundreds blocked the Ayalon Highway for about five hours. Police used water cannon, stun grenades and mounted officers; 30 people were arrested and five officers hurt. Far-right leader Itamar Ben Gvir was hit by a water cannon.",
+    "Protesters surrounded a car with Arab occupants, smashed an Arab motorist's windscreen and attacked television reporters; some chanted “Death to Arabs”. Netanyahu said he was proud of the images and that “we are just getting started”. A rally backing the new government drew several thousand nearby."
+   ],
+   "views": [
+    {
+     "who": "Israeli centrist press (Ynet, Times of Israel):",
+     "view": "lead on the violence, the attacks on Arab drivers and journalists, and Netanyahu's pledge to escalate.",
+     "links": [
+      {
+       "outlet": "Ynetnews",
+       "url": "https://www.ynetnews.com/article/rkuuqlseqg"
+      },
+      {
+       "outlet": "Times of Israel",
+       "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
+      }
+     ]
+    },
+    {
+     "who": "Likud and Ben Gvir (quoted by Ynet):",
+     "view": "accuse the police of “unprecedented violence” and selective enforcement; Ben Gvir says no protest works without disrupting public order.",
+     "links": [
+      {
+       "outlet": "Ynetnews",
+       "url": "https://www.ynetnews.com/article/rkuuqlseqg"
+      }
+     ]
+    },
+    {
+     "who": "New government (Public Security Minister Golan):",
+     "view": "protest is protected, but chants such as “Death to Arabs” are a red line and police will act against incitement.",
+     "links": [
+      {
+       "outlet": "Times of Israel",
+       "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
+      }
+     ]
+    },
+    {
+     "who": "Qatari press (Al Jazeera):",
+     "view": "ties Netanyahu's campaign to his legal exposure: his corruption trial, his pardon request and the ICC warrant.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
+      }
+     ]
+    },
+    {
+     "who": "Arab, Turkish and Iranian press (via Newscord):",
+     "view": "Turkey's state TRT World calls the protesters “racist”; Egypt's Masrawy leads on arrests; Iran's Mizan frames it as “chaos”. Arrest counts range from 5 to 30.",
+     "links": [
+      {
+       "outlet": "Newscord",
+       "url": "https://newscord.org/article/protesters-block-ayalon-highway-as-police-deploy-water-cannons-and-stun-grenades--Story_20261213_ProtestsinIsraelasNe6315c5d4"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Times of Israel",
+     "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/",
+     "title": "30 arrested as right-wing protest blocks Tel Aviv highway for 5 hours"
+    },
+    {
+     "outlet": "Ynetnews",
+     "url": "https://www.ynetnews.com/article/rkuuqlseqg"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
+    }
+   ],
+   "place": {
+    "lon": 34.78,
+    "lat": 32.08,
+    "label": "Tel Aviv",
+    "span": 6,
+    "highlight": [
+     "Israel"
+    ],
+    "secondary": [
+     "Palestine",
+     "Jordan",
+     "Lebanon"
+    ]
+   },
+   "stats": [
+    {
+     "value": "30",
+     "label": "arrested (police)"
+    },
+    {
+     "value": "5 hrs",
+     "label": "Ayalon Highway closed"
+    }
+   ]
+  },
+  {
    "score": 23,
    "kicker": "Africa · Sudan",
    "status": "Developing",
@@ -635,89 +740,6 @@
     {
      "value": "29,700",
      "label": "families in El Obeid's camps"
-    }
-   ]
-  },
-  {
-   "score": 20,
-   "kicker": "Middle East · Lebanon",
-   "status": "Day 12",
-   "title": "Hezbollah supporters block Beirut for 12th day over explosives case",
-   "facts": [
-    "Hundreds of Hezbollah supporters rallied again on Saturday against the cabinet's referral of a seized explosives truck to the Judicial Council, a court without appeal; 13 people are charged in the case; on Thursday they stopped ministers reaching the Grand Serail. President Aoun says there is “no going back”; Hezbollah wants the referral reversed.",
-    "Prime Minister Salam refuses to retreat “under pressure or threat”, while Speaker Berri's Amal has joined a boycott of parliament but kept its supporters off the street. Lebanon–Israel military talks resume on Thursday."
-   ],
-   "views": [
-    {
-     "who": "Middle East Eye (UK, independent):",
-     "view": "notes Hezbollah ties the dispute to the US-brokered framework with Israel, and that Speaker Berri's Amal keeps its supporters off the street.",
-     "links": [
-      {
-       "outlet": "Middle East Eye",
-       "url": "https://www.middleeasteye.net/news/hezbollah-supporters-block-roads-beirut-ahead-12th-day-demonstrations"
-      }
-     ]
-    },
-    {
-     "who": "Saudi press (Arab News, state-aligned):",
-     "view": "keeps to the legal process: the investigating judge's appointment and Lebanon–Israel talks resuming on 17 December.",
-     "links": [
-      {
-       "outlet": "Arab News",
-       "url": "https://www.arabnews.com/middle-east/lebanon-names-judge-to-investigate-hezbollah-explosives-case-3015983"
-      }
-     ]
-    },
-    {
-     "who": "Emirati press (The National):",
-     "view": "calls the referral a threat to Hezbollah's rearmament and survival.",
-     "links": [
-      {
-       "outlet": "The National",
-       "url": "https://www.thenationalnews.com/news/mena/2026/12/04/hezbollah-calls-for-day-of-anger-as-protests-over-explosives-case-enter-fourth-day/"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/news/hezbollah-supporters-block-roads-beirut-ahead-12th-day-demonstrations"
-    },
-    {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
-    }
-   ],
-   "place": {
-    "lon": 35.5,
-    "lat": 33.89,
-    "label": "Beirut",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ],
-    "secondary": [
-     "Syria",
-     "Israel"
-    ]
-   },
-   "timeline": [
-    {
-     "date": "5 Oct",
-     "text": "Explosives truck seized at Dahr al-Baidar"
-    },
-    {
-     "date": "8 Dec",
-     "text": "President signs decree"
-    },
-    {
-     "date": "10 Dec",
-     "text": "Investigating judge named"
-    },
-    {
-     "date": "11 Dec",
-     "text": "Protesters block cabinet meeting"
     }
    ]
   }
@@ -1596,6 +1618,10 @@
    "region": "Middle East & N. Africa",
    "items": [
     {
+     "name": "Ynetnews",
+     "url": "https://www.ynetnews.com/article/rkuuqlseqg"
+    },
+    {
      "name": "Saba (Houthi-run)",
      "url": "https://www.saba.ye/en/news3856951.htm"
     },
@@ -1613,7 +1639,7 @@
     },
     {
      "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+     "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
     },
     {
      "name": "Tasnim (state)",
@@ -1638,6 +1664,10 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
+    },
+    {
+     "name": "Newscord (press comparison)",
+     "url": "https://newscord.org/article/protesters-block-ayalon-highway-as-police-deploy-water-cannons-and-stun-grenades--Story_20261213_ProtestsinIsraelasNe6315c5d4"
     }
    ]
   },
