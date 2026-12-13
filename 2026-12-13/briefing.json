@@ -7,7 +7,7 @@
   "coverage": "95 outlets · 44 countries · 14 languages",
   "edition_label": "Sunday edition",
   "coverage_note": "Coverage today: 15 regions, all 22 sub-regions. Thin: Oceania (one outlet), North America, Brazil and Argentina.",
-  "updated": "2026-12-13T15:52:00Z"
+  "updated": "2026-12-13T16:55:00Z"
  },
  "headlines": [
   {
@@ -31,7 +31,7 @@
    "story": 5
   },
   {
-   "text": "Army blames the ELN as drone attacks kill six soldiers in Catatumbo and wound five in Bolívar",
+   "text": "ELN blamed as attacks since Friday kill six soldiers and wound at least 52 in five departments",
    "story": 6
   },
   {
@@ -635,7 +635,7 @@
    "status": "Developing",
    "title": "ELN drone attacks kill six soldiers and wound five more",
    "facts": [
-    "Explosive-laden drones killed six soldiers and wounded four late on Saturday in El Molino, Ábrego (Norte de Santander), during an operation in Catatumbo; the army blames the ELN's Carlos Armando Cacua Guerrero front. Less than 12 hours later, drones and explosives hit the army post at Santa Rosa del Sur, Bolívar, for about three hours, wounding five soldiers; the army's First Division blames the ELN's Darío Ramírez Castro front.",
+    "Explosive-laden drones killed six soldiers and wounded four late on Saturday in El Molino, Ábrego (Norte de Santander), during an operation in Catatumbo; the army blames the ELN's Carlos Armando Cacua Guerrero front and names its commander, alias “Guaya”, as the alleged organiser. Less than 12 hours later, drones and explosives hit the army post at Santa Rosa del Sur, Bolívar, for about three hours, wounding five soldiers; the army's First Division blames the ELN's Darío Ramírez Castro front.",
     "On Friday a motorbike bomb in El Paujil, Caquetá, wounded 30; authorities blame the Calarcá faction of FARC dissidents. Four suspects in Wednesday's drone attack in Pasto near President Abelardo de la Espriella's landing site were jailed; former president Gustavo Petro says the official account “does not add up”."
    ],
    "views": [
@@ -701,6 +701,12 @@
      "url": "https://www.elcolombiano.com/colombia/soldados-heridos-canton-santa-rosa-del-sur-bolivar-ataque-drones-eln-BB44762614",
      "lang": "Spanish",
      "title": "Second ELN drone attack in under 12 hours: five soldiers wounded at Bolívar army post"
+    },
+    {
+     "outlet": "El Tiempo",
+     "lang": "Spanish",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataques-con-drones-dejan-seis-militares-muertos-y-52-heridos-en-5-departamentos-en-menos-de-48-horas-ellos-son-los-cabecillas-detras-del-terrorismo-3609025",
+     "title": "Drone attacks leave six soldiers dead and 52 wounded in five departments in under 48 hours"
     }
    ],
    "place": {
@@ -751,9 +757,13 @@
    ],
    "id": "colombia-caqueta-bomb-pasto-drone",
    "published": "2026-12-13T05:23:00Z",
-   "updated": "2026-12-13T14:38:16Z",
-   "whats_new": "The army now blames the ELN for the Ábrego drone attack and for a second one, hours later, on the Santa Rosa del Sur post in Bolívar that wounded five soldiers.",
+   "updated": "2026-12-13T16:55:00Z",
+   "whats_new": "El Tiempo tallies six soldiers killed and at least 52 people wounded, more than half of them civilians, in drone and bomb attacks across five departments since Friday; the army names an ELN commander, alias “Guaya”, as the alleged organiser of the Ábrego ambush.",
    "updates": [
+    {
+     "time": "2026-12-13T16:55:00Z",
+     "text": "El Tiempo tallies six soldiers killed and at least 52 people wounded, more than half of them civilians, in drone and bomb attacks across five departments since Friday; the army names an ELN commander, alias “Guaya”, as the alleged organiser of the Ábrego ambush."
+    },
     {
      "time": "2026-12-13T14:38:16Z",
      "text": "The army now blames the ELN for the Ábrego drone attack and for a second one, hours later, on the Santa Rosa del Sur post in Bolívar that wounded five soldiers."
@@ -773,8 +783,8 @@
      "label": "soldiers killed in Ábrego"
     },
     {
-     "value": "30",
-     "label": "wounded in El Paujil"
+     "value": "52+",
+     "label": "wounded in five departments since Friday"
     }
    ]
   },
@@ -1032,6 +1042,20 @@
  ],
  "roundup": [
   {
+   "where": "United States",
+   "text": "Friday's livestreamed shooting at Milwaukee's Islamic Dawah Center killed a volunteer guard; the 19-year-old gunman died. ISD says X spread his video and racist manifesto to millions.",
+   "countries": [
+    "United States of America"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto",
+     "title": "How X amplified Milwaukee mosque shooter's video, manifesto"
+    }
+   ]
+  },
+  {
    "where": "Cuba",
    "text": "US officials say members of Cuba's leadership sought safe passage, and the NYT reports Washington suggested exile in Turkey; Havana calls the reports “fables”.",
    "countries": [
@@ -1046,7 +1070,7 @@
   },
   {
    "where": "Nicaragua",
-   "text": "Exile outlets say co-president Daniel Ortega, 81, is gravely ill in Managua's military hospital; AFP and AP confirmed his admission. The government is silent; Rosario Murillo would finish his term.",
+   "text": "Exile outlets say co-president Daniel Ortega, 81, is gravely ill in Managua's military hospital; AFP and AP confirmed his admission. The government is silent.",
    "countries": [
     "Nicaragua"
    ],
@@ -1079,7 +1103,7 @@
   },
   {
    "where": "Serbia",
-   "text": "Blasts at the Prva Iskra explosives plant in Baric have killed 13 and injured more than 1,700; the defence minister would not rule out sabotage. Ex-minister Zorana Mihajlović quit the 27 December presidential race, citing arrests of opponents.",
+   "text": "Blasts at the Prva Iskra plant in Baric have killed 13 and injured over 1,700; the defence minister would not rule out sabotage. Zorana Mihajlović quit the 27 December presidential race.",
    "countries": [
     "Serbia"
    ],
@@ -1097,7 +1121,7 @@
   },
   {
    "where": "Moldova · Transnistria",
-   "text": "The breakaway region votes for a successor to Vadim Krasnoselsky: deputy premier Vitaly Neagu, seen as close to the Sheriff conglomerate, faces lawmaker Vadim Kravchuk. Turnout was 33% by noon; Chișinău will not recognise the result.",
+   "text": "The breakaway region votes for Vadim Krasnoselsky's successor: deputy premier Vitaly Neagu, close to the Sheriff conglomerate, faces Vadim Kravchuk. Chișinău will not recognise the result.",
    "countries": [
     "Moldova"
    ],
@@ -1133,7 +1157,7 @@
   },
   {
    "where": "DR Congo",
-   "text": "Kabila-led FRN rebels attacked Kibirizi above Sange, the army's last line before Uvira, while Kinshasa signed a new military pact with France.",
+   "text": "Kabila-led FRN rebels attacked Kibirizi above Sange, the army's last line before Uvira. In Ituri, MSF says fighting hit its post in the Plaine Savo camp (76,000 people) after 18 died in four days.",
    "countries": [
     "Dem. Rep. Congo"
    ],
@@ -1147,6 +1171,12 @@
      "outlet": "Actualite.cd",
      "url": "https://actualite.cd/2026/12/12/rdc-france-kinshasa-et-paris-actualisent-leur-accord-de-cooperation-militaire-de-1974",
      "lang": "French"
+    },
+    {
+     "outlet": "Actualite.cd",
+     "lang": "French",
+     "url": "https://actualite.cd/2026/12/13/rdc-des-combats-touchent-un-poste-de-sante-de-msf-dans-un-camp-de-deplaces-en-ituri",
+     "title": "DRC: fighting hits an MSF health post in an Ituri displacement camp"
     }
    ]
   },
@@ -1168,21 +1198,8 @@
    ]
   },
   {
-   "where": "Lebanon",
-   "text": "On the 12th day of Hezbollah supporters' protests over an explosives case, President Aoun called rallying around the army “a national responsibility”.",
-   "countries": [
-    "Lebanon"
-   ],
-   "links": [
-    {
-     "outlet": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/arab-world/5352104-aoun-rallying-around-lebanese-army-national-responsibility"
-    }
-   ]
-  },
-  {
    "where": "Iran",
-   "text": "Faulty heaters have killed 98 people from carbon monoxide since September, the opposition outlet Iran International reports, as the government held a second nationwide shutdown day to save gas.",
+   "text": "Faulty heaters have killed 98 people from carbon monoxide since September, Iran International reports, as the government held a second shutdown day to save gas.",
    "countries": [
     "Iran"
    ],
