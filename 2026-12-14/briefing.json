@@ -1,0 +1,2052 @@
+{
+ "edition": {
+  "title": "The World Synthesis",
+  "tagline": "A daily reading of the world press, in its own languages",
+  "ear_left": "Lausanne edition",
+  "date_long": "Monday 14 December 2026",
+  "coverage": "68 outlets · 31 countries · 11 languages",
+  "edition_label": "Morning edition",
+  "coverage_note": "Coverage today: 15 regions, 20 of 22 sub-regions. Thin: Balkans, North Africa, Oceania (one outlet)."
+ },
+ "headlines": [
+  {
+   "text": "Trump opens the G20 at his Doral resort; Putin on video, Ukraine and South Africa out",
+   "story": 1
+  },
+  {
+   "text": "UN envoy meets Sudan's wanted Islamist chief; Norway sees a peace opening",
+   "story": 2
+  },
+  {
+   "text": "Jordan and Israel's foreign ministers speak for the first time since 2023",
+   "story": 3
+  },
+  {
+   "text": "Japan's upper house votes on a food-tax cut it rejected in committee",
+   "story": 4
+  },
+  {
+   "text": "Hezbollah supporters protest for a 13th day over seized explosives",
+   "story": 5
+  },
+  {
+   "text": "Guinea summons Vincent Bolloré and ex-president Condé over Conakry port",
+   "tag": "Under-covered"
+  }
+ ],
+ "stories": [
+  {
+   "score": 31,
+   "kicker": "Americas · G20 summit",
+   "status": "Opens today",
+   "title": "Trump opens G20 at his resort as Ukraine and South Africa are shut out",
+   "dek": "A G20 held at its host's own resort tests whether the group can still agree on trade or war.",
+   "facts": [
+    "G20 leaders meet on Monday and Tuesday at Trump National Doral, the US president's golf resort near Miami. Vladimir Putin joins by video and Sergei Lavrov leads Russia's team. Ukraine was not invited — Donald Trump said Volodymyr Zelensky \"is not a member\" — and South Africa, a founding member, is shut out. Saudi Arabia's crown prince cancelled his trip as Houthi attacks continue.",
+    "Xi Jinping arrived on Sunday and dines with Trump on Tuesday, with their trade truce due to expire on 10 January; the White House expects no announcements. Zelensky said Russia fired about 1,740 drones and 80 missiles at Ukraine last week and accused the host of welcoming Moscow while it tries to black out his country."
+   ],
+   "views": [
+    {
+     "who": "Kyiv Independent (Ukraine):",
+     "view": "leads with Zelensky's charge; says Moscow still rejects a ceasefire.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/",
+       "title": "Zelensky takes aim at Trump for welcoming Russia to G20"
+      }
+     ]
+    },
+    {
+     "who": "Chinese state press (Global Times):",
+     "view": "casts China as an \"anchor\" of stability; silent on the excluded.",
+     "links": [
+      {
+       "outlet": "Global Times (state)",
+       "url": "https://www.globaltimes.cn/page/202612/1376091.shtml"
+      }
+     ]
+    },
+    {
+     "who": "South Africa (EWN):",
+     "view": "asks if a G20 without a founder is \"properly constituted\".",
+     "links": [
+      {
+       "outlet": "Eyewitness News",
+       "url": "https://www.ewn.co.za/2026/12/11/sa-looks-ahead-to-2027-uk-g20-summit-after-being-snubbed-by-washington"
+      },
+      {
+       "outlet": "AP via La Nación",
+       "url": "https://www.lanacion.com.ar/usa/south-africa-urges-g20-nations-to-challenge-its-us-summit-exclusion-nid11122026/"
+      }
+     ]
+    },
+    {
+     "who": "Belgian press (DH/AFP):",
+     "view": "AFP sees a host \"weakened\" by midterm losses and notes conflict-of-interest worries.",
+     "links": [
+      {
+       "outlet": "DH / AFP",
+       "url": "https://www.dhnet.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/",
+       "lang": "French"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": -80.36,
+    "lat": 25.81,
+    "label": "Doral",
+    "span": 9,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": [
+     "Cuba",
+     "Bahamas"
+    ],
+    "extra": [
+     {
+      "lon": -80.04,
+      "lat": 26.9,
+      "label": "Mar-a-Lago"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "4th",
+     "label": "Trump–Xi meeting this year (dinner Tuesday)"
+    },
+    {
+     "value": "10 Jan",
+     "label": "US–China trade truce expires"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Nov 2025",
+     "text": "Trump boycotts the Johannesburg G20"
+    },
+    {
+     "date": "27 Nov 2025",
+     "text": "Says South Africa will not be invited to Miami"
+    },
+    {
+     "date": "Nov 2026",
+     "text": "Trump in Shenzhen for APEC"
+    },
+    {
+     "date": "12 Dec",
+     "text": "Trump: Zelensky \"not a member\""
+    },
+    {
+     "date": "14–15 Dec",
+     "text": "Summit at Doral; Putin by video"
+    }
+   ],
+   "image": {
+    "file": "images/doral.jpg",
+    "caption": "The Doral golf resort, venue of this year's G20 summit",
+    "credit": "Cfmyers / Wikimedia Commons, CC0"
+   },
+   "links": [
+    {
+     "outlet": "Korea Times / AFP",
+     "url": "https://www.koreatimes.co.kr/world/20261214/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+    },
+    {
+     "outlet": "Malay Mail / AFP",
+     "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801"
+    }
+   ]
+  },
+  {
+   "score": 28,
+   "kicker": "East Africa · Sudan",
+   "status": "New",
+   "title": "UN envoy meets wanted Islamist chief as Norway sees Sudan peace opening",
+   "dek": "Talking to Bashir-era Islamists may widen the path to a settlement, but it splits Sudan's civilian camp over who belongs at the table.",
+   "facts": [
+    "UN envoy Pekka Haavisto has held his first publicly acknowledged talks with Ali Karti, head of Sudan's Islamic Movement and a leading figure of Omar al-Bashir's regime. Karti, whose whereabouts are undisclosed, has been wanted since 2020 over the 1989 coup. He also met army chief Abdel Fattah al-Burhan, Malik Agar and Minni Minawi.",
+    "Norway's deputy foreign minister Andreas Kravik, also in Khartoum, said he saw a \"real opportunity\" to stop the war. The UN wants army–RSF technical talks on prisoner exchanges and national exams. About 7,000 people have fled a new RSF front in South Kordofan."
+   ],
+   "views": [
+    {
+     "who": "Islamic Movement:",
+     "view": "Karti backs the army and wants a Sudanese dialogue free of \"foreign dictates\".",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322312",
+       "title": "UN envoy holds first talks with Sudan Islamic Movement chief Ali Karti"
+      }
+     ]
+    },
+    {
+     "who": "Sudanese civilian camp (Sudan Tribune):",
+     "view": "split: Minawi's bloc accepts Islamists in the process; Abdalla Hamdok's Somoud alliance rejects them.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322312"
+      }
+     ]
+    },
+    {
+     "who": "Displaced people (Sudan Tribune report from Um Rawaba):",
+     "view": "new arrivals from South Kordofan join camps in El Obeid holding 29,700 families.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322258"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 32.53,
+    "lat": 15.59,
+    "label": "Khartoum",
+    "span": 16,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "S. Sudan",
+     "Chad"
+    ],
+    "extra": [
+     {
+      "lon": 30.22,
+      "lat": 13.18,
+      "label": "El Obeid"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "29,700+",
+     "label": "families in El Obeid camps"
+    },
+    {
+     "value": "≈7,000",
+     "label": "fled new South Kordofan front"
+    }
+   ],
+   "image": {
+    "file": "images/khartoum.jpg",
+    "caption": "Khartoum and the Al-Mek Nimir bridge over the Blue Nile",
+    "credit": "Arwa51o / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322312"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322325"
+    }
+   ]
+  },
+  {
+   "score": 23,
+   "kicker": "Middle East · Jordan & Israel",
+   "status": "New",
+   "title": "Jordan's Safadi phones Israel's Lapid, first such call since 2023",
+   "facts": [
+    "Jordan's foreign minister Ayman Safadi phoned Yair Lapid on Sunday, the first such call since the Gaza war began. Safadi said change means undoing Netanyahu-era policies, rejecting displacement and committing to two states. Lapid, in his first policy speech, ruled out a Palestinian state \"in the coming years\" and promised to mend ties with France."
+   ],
+   "views": [
+    {
+     "who": "Jordanian and Saudi press (Petra via Asharq Al-Awsat):",
+     "view": "frames the call as conditional: Amman will answer \"any practical initiative\" but wants policies reversed, not just a new face.",
+     "links": [
+      {
+       "outlet": "Asharq Al-Awsat",
+       "url": "https://english.aawsat.com/arab-world/5352290-safadi-tells-lapid-positive-change-requires-addressing-netanyahu-governments"
+      }
+     ]
+    },
+    {
+     "who": "Pakistani press (Dawn, editorial):",
+     "view": "welcomes Netanyahu's exit but urges Eisenkot to address \"the larger question of Palestine\", not only healing Israeli society.",
+     "links": [
+      {
+       "outlet": "Dawn",
+       "url": "https://www.dawn.com/news/2050870/new-israeli-pm"
+      }
+     ]
+    },
+    {
+     "who": "Turkish government (Communications Directorate, state):",
+     "view": "condemns Israeli raids in Syria's Quneitra and Daraa and says the new government must respect Syria's sovereignty.",
+     "links": [
+      {
+       "outlet": "Turkish Presidency (state)",
+       "url": "https://www.iletisim.gov.tr/english/haberler/detay/head-of-communications-duran-condemns-israels-raids-and-attacks-against-civilians-in-syria-12-12-26"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 35.93,
+    "lat": 31.95,
+    "label": "Amman",
+    "span": 7,
+    "highlight": [
+     "Jordan",
+     "Israel"
+    ],
+    "secondary": [
+     "Palestine",
+     "Syria"
+    ],
+    "extra": [
+     {
+      "lon": 35.21,
+      "lat": 31.78,
+      "label": "Jerusalem"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "58/120",
+     "label": "Knesset votes that installed Eisenkot"
+    },
+    {
+     "value": "2023",
+     "label": "last Jordan–Israel ministers' call"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5352290-safadi-tells-lapid-positive-change-requires-addressing-netanyahu-governments"
+    },
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2050870/new-israeli-pm"
+    },
+    {
+     "outlet": "eurotopics",
+     "url": "https://www.eurotopics.net/en/368632/israel-eisenkot-replaces-netanyahu-as-pm"
+    }
+   ]
+  },
+  {
+   "score": 22,
+   "kicker": "East Asia · Japan",
+   "status": "Vote today",
+   "title": "Japan's upper house votes on food-tax cut rejected in committee",
+   "facts": [
+    "The House of Councillors holds a plenary vote on Monday on Prime Minister Sanae Takaichi's bill to cut the consumption tax on food from 8% to 1% for two years from April 2027. A special committee rejected the bill on 11 December by one vote, the opposition holding one more seat. The ruling side hopes to pass it in plenary with the Japan Conservative Party and independents; that would be the first time since 1979 a bill rejected in committee is approved. Komeito and the DPFP oppose it; the session runs to 23 December."
+   ],
+   "views": [
+    {
+     "who": "Japanese press (NHK, ANN; Kyodo in Kumamoto Nichinichi):",
+     "view": "report the opposition calls a plenary override unusual; Komeito spoke of a \"stain on constitutional history\".",
+     "links": [
+      {
+       "outlet": "KSB / ANN",
+       "url": "https://news.ksb.co.jp/ann/article/17126793",
+       "lang": "Japanese"
+      },
+      {
+       "outlet": "Kumamoto Nichinichi / Kyodo",
+       "url": "https://kumanichi.com/articles/2054957",
+       "lang": "Japanese"
+      }
+     ]
+    },
+    {
+     "who": "Reuters (via Devdiscourse, India):",
+     "view": "stresses a revenue gap of about ¥5 trillion and bond-market jitters.",
+     "links": [
+      {
+       "outlet": "Devdiscourse / Reuters",
+       "url": "https://www.devdiscourse.com/article/business/3959874-japans-government-approves-takaichis-costly-food-tax-cut-despite-fiscal-concerns"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 139.74,
+    "lat": 35.68,
+    "label": "Tokyo",
+    "span": 12,
+    "highlight": [
+     "Japan"
+    ]
+   },
+   "image": {
+    "file": "images/diet.jpg",
+    "caption": "The National Diet Building in Tokyo",
+    "credit": "Kakidai / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "links": [
+    {
+     "outlet": "KSB / ANN",
+     "url": "https://news.ksb.co.jp/ann/article/17126793",
+     "lang": "Japanese"
+    },
+    {
+     "outlet": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90974",
+     "lang": "Japanese"
+    },
+    {
+     "outlet": "The Nation (Thailand)",
+     "url": "https://www.nationthailand.com/news/world/40073199"
+    }
+   ]
+  },
+  {
+   "score": 21,
+   "kicker": "Middle East · Lebanon",
+   "status": "Day 13",
+   "title": "Hezbollah supporters rally for 13th day over explosives case",
+   "facts": [
+    "Supporters of Hezbollah kept up protests against the Lebanese government at the weekend: several hundred rallied in Beirut's Hamra district on Saturday, blocking roads and throwing fireworks at security forces, and car convoys toured near Tyre on Sunday. The standoff began when the cabinet sent the case of about 800 kg of explosives seized in October to the Judicial Council, the top state-security court."
+   ],
+   "views": [
+    {
+     "who": "Hezbollah (Naim Qassem):",
+     "view": "calls the case \"existential\" and accuses the government of yielding to US and Israeli demands to disarm the group; says the explosives were for fighting Israel.",
+     "links": [
+      {
+       "outlet": "Asharq Al-Awsat",
+       "url": "https://english.aawsat.com/arab-world/5352260-pro-hezbollah-protesters-rally-against-lebanese-govt-13th-day"
+      }
+     ]
+    },
+    {
+     "who": "Lebanese government (via Al-Monitor):",
+     "view": "Salam calls the riots \"unacceptable\" and stands by the cabinet's decisions.",
+     "links": [
+      {
+       "outlet": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/lebanon-hezbollah-standoff-escalates-115-security-personnel-injured"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 35.5,
+    "lat": 33.89,
+    "label": "Beirut",
+    "span": 5,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Syria",
+     "Israel"
+    ],
+    "extra": [
+     {
+      "lon": 35.2,
+      "lat": 33.27,
+      "label": "Tyre"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "≈800 kg",
+     "label": "explosives seized on 5 Oct"
+    },
+    {
+     "value": "115+",
+     "label": "security personnel hurt (to 7 Dec)"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5352260-pro-hezbollah-protesters-rally-against-lebanese-govt-13th-day"
+    },
+    {
+     "outlet": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/lebanon-hezbollah-standoff-escalates-115-security-personnel-injured"
+    }
+   ]
+  },
+  {
+   "score": 17,
+   "kicker": "Europe · The right",
+   "status": "New",
+   "title": "Europe's nationalist right splits over Ukraine at Rome festival",
+   "facts": [
+    "Giorgia Meloni closed her party's Atreju festival in Rome, where Spain's Santiago Abascal (Vox) spoke, but kept her distance from Marine Le Pen. Meloni backs military aid and sanctions for Ukraine and works with Ursula von der Leyen; Le Pen opposes further French aid and has floated a blocking minority of France, Italy, Spain and Poland in the EU Council. In Madrid, the PP and Vox (186 seats) still lack a governing deal."
+   ],
+   "views": [
+    {
+     "who": "Pan-European press (Euronews):",
+     "view": "reads Atreju as a right seeking common ground but divided on Ukraine, Russia and Brussels.",
+     "links": [
+      {
+       "outlet": "Euronews",
+       "url": "https://www.euronews.com/2026/12/13/atreju-european-right-seeks-common-ground-but-meloni-le-pen-and-abascal-remain-divided"
+      }
+     ]
+    },
+    {
+     "who": "Spanish press (Qué!):",
+     "view": "says the PP–Vox talks still stumble on Vox's demand for \"national priority\" in welfare.",
+     "links": [
+      {
+       "outlet": "Qué!",
+       "url": "https://www.que.es/2026/12/11/pacto-pp-vox-investidura-feijoo-3/",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Polish press (Newsweek Polska, via eurotopics):",
+     "view": "argues Putin is betting on 2027 elections in France, Italy and Poland to weaken Europe's support for Kyiv.",
+     "links": [
+      {
+       "outlet": "eurotopics",
+       "url": "https://www.eurotopics.net/en/368633/annual-qa-putin-in-a-parallel-world"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 12.49,
+    "lat": 41.88,
+    "label": "Rome",
+    "span": 18,
+    "highlight": [
+     "Italy",
+     "Spain",
+     "France"
+    ],
+    "extra": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "Madrid"
+     }
+    ]
+   },
+   "seats": {
+    "title": "Spain's Congress, 350 seats",
+    "total": 350,
+    "majority": 176,
+    "parties": [
+     {
+      "name": "PP",
+      "seats": 133
+     },
+     {
+      "name": "Vox",
+      "seats": 52,
+      "color": "#8a9bb0"
+     },
+     {
+      "name": "UPN",
+      "seats": 1,
+      "color": "#b9c3cf"
+     },
+     {
+      "name": "Others",
+      "seats": 164,
+      "color": "#d9d9d9"
+     }
+    ],
+    "source": "Source: Qué!"
+   },
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/13/atreju-european-right-seeks-common-ground-but-meloni-le-pen-and-abascal-remain-divided"
+    },
+    {
+     "outlet": "Qué!",
+     "url": "https://www.que.es/2026/12/11/pacto-pp-vox-investidura-feijoo-3/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "score": 17,
+   "kicker": "Caucasus · Azerbaijan & Russia",
+   "status": "Developing",
+   "title": "Moscow and Baku trade protests over deportations conference",
+   "facts": [
+    "Russia summoned Azerbaijan's ambassador on 10 December over a Baku conference, \"In Search of Historical Justice\", on the 1864 Circassian expulsions and the wartime deportations of Crimean Tatars, Chechens, Ingush and Meskhetian Turks. Moscow accused the event of promoting separatism. Baku called it an NGO event and urged Moscow to avoid \"double standards\". Iran has also barred Azerbaijani MPs over ties with Israel."
+   ],
+   "views": [
+    {
+     "who": "Eurasianet (independent, regional):",
+     "view": "calls the Kremlin's reaction \"hysterical\", a sign of waning leverage as Baku tilts west.",
+     "links": [
+      {
+       "outlet": "Eurasianet",
+       "url": "https://eurasianet.org/azerbaijan-sparks-new-feud-with-russia"
+      }
+     ]
+    },
+    {
+     "who": "Reuters (via The Star, Malaysia):",
+     "view": "reports both sides neutrally and notes Moscow cited no specifics.",
+     "links": [
+      {
+       "outlet": "The Star / Reuters",
+       "url": "https://www.thestar.com.my/news/world/2026/12/11/azerbaijan-questions-russian-protest-over-baku-conference"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 49.87,
+    "lat": 40.41,
+    "label": "Baku",
+    "span": 16,
+    "highlight": [
+     "Azerbaijan",
+     "Russia"
+    ],
+    "secondary": [
+     "Iran",
+     "Armenia",
+     "Georgia"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "Eurasianet",
+     "url": "https://eurasianet.org/azerbaijan-sparks-new-feud-with-russia"
+    },
+    {
+     "outlet": "The Star / Reuters",
+     "url": "https://www.thestar.com.my/news/world/2026/12/11/azerbaijan-questions-russian-protest-over-baku-conference"
+    }
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "name": "Brent",
+   "value": "$84.77",
+   "change": "−6%",
+   "series": [
+    89.7,
+    84.77
+   ],
+   "asof": "Closes of Fri 11 Dec"
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,066",
+   "change": "+0.3%"
+  },
+  {
+   "name": "DAX",
+   "value": "25,316",
+   "change": "−1.1%"
+  },
+  {
+   "name": "SMI",
+   "value": "14,869",
+   "change": "−0.3%",
+   "series": [
+    15129.49,
+    15129.19,
+    14918.22,
+    14868.78
+   ]
+  },
+  {
+   "name": "Nikkei",
+   "value": "57,565",
+   "change": "−3.8%",
+   "series": [
+    59814,
+    57564.61
+   ]
+  },
+  {
+   "name": "USD/COP",
+   "value": "3,489",
+   "change": "−1.1%",
+   "series": [
+    3528.8,
+    3489.1
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "where": "Guinea · Conakry",
+   "title": "Guinea court summons Bolloré and ex-president Condé",
+   "text": "Guinea's economic-crimes court has summoned Vincent Bolloré, ex-president Alpha Condé and 12 others for 22 March 2027 over the Conakry port. Prosecutors allege about €170,000 went to Condé's 2010 campaign before a Bolloré subsidiary got the terminal in 2011 without a tender.",
+   "why": "A rare African case against a European tycoon and an ex-head of state.",
+   "evidence": "Reported by Tchadinfos relaying RFI on 13 Dec; our searches found no English-language wire coverage.",
+   "place": {
+    "lon": -13.68,
+    "lat": 9.64,
+    "label": "Conakry",
+    "span": 9,
+    "highlight": [
+     "Guinea"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "Tchadinfos",
+     "url": "https://tchadinfos.com/2026/12/13/guinee-bollore-et-alpha-conde-convoques-le-22-mars-2027-dans-laffaire-du-port-de-conakry/",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Gabon · Libreville",
+   "title": "Gabon raises pump prices by a third from January",
+   "text": "Gabon will raise petrol from 595 to 795 CFA francs a litre and diesel from 575 to 775 on 1 January. The government says subsidies have grown from about 7 billion CFA francs a month in late 2023 to 38 billion, and calls the rise a \"necessary evil\".",
+   "why": "A sharp subsidy cut in a post-coup state, where fuel prices have triggered unrest across Central and West Africa.",
+   "evidence": "Led Tchadinfos and francophone regional coverage on 13 Dec; we found it in no international outlet we read.",
+   "place": {
+    "lon": 9.45,
+    "lat": 0.39,
+    "label": "Libreville",
+    "span": 9,
+    "highlight": [
+     "Gabon"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "Tchadinfos",
+     "url": "https://tchadinfos.com/2026/12/13/gabon-hausse-de-200-fcfa-du-litre-dessence-et-de-gasoil-des-le-1er-janvier-2027/",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Indonesia · Jakarta",
+   "title": "Indonesia gets a new vice-president without a vote",
+   "text": "Agriculture Minister Andi Amran Sulaiman was sworn in on 11 December as Indonesia's 15th vice-president, chosen by consensus in the People's Consultative Assembly after Foreign Minister Sugiono, the other nominee, stood aside. He replaces Gibran Rakabuming Raka, son of former president Joko Widodo, who resigned on 12 November; Gibran attended and said Amran was \"better than me\".",
+   "why": "It reshapes the succession around Prabowo in the world's third-largest democracy, with no public vote.",
+   "evidence": "Led Bisnis, RMOL and Investortrust on 11–12 Dec; we found little foreign coverage of the succession.",
+   "place": {
+    "lon": 106.85,
+    "lat": -6.21,
+    "label": "Jakarta",
+    "span": 30,
+    "highlight": [
+     "Indonesia"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "Bisnis.com",
+     "url": "https://kabar24.bisnis.com/read/20261211/15/2028844/amran-terpilih-jadi-wapres-lewat-musyawarah-mufakat",
+     "lang": "Indonesian"
+    },
+    {
+     "outlet": "Investortrust",
+     "url": "https://investortrust.id/national/125367/amran-jadi-wapres-penggantinya-gibran-beliau-lebih-baik-dari-saya",
+     "lang": "Indonesian"
+    }
+   ]
+  }
+ ],
+ "business": [
+  {
+   "field": "Central banks",
+   "where": "Europe · Japan · Colombia",
+   "title": "A week of rate rises: ECB, BoE and BoJ expected to tighten",
+   "text": "The ECB is expected to lift its deposit rate from 2.5% to 2.75% on Thursday, its third rise this year, and the Bank of England to hike again. A quarter-point rise by the Bank of Japan on Friday is seen as certain, with the yen near 161 per dollar. Colombia's central bank (12.25%) meets the same day.",
+   "chart": {
+    "title": "Policy rates, %",
+    "bars": [
+     {
+      "label": "SNB",
+      "value": 0
+     },
+     {
+      "label": "ECB deposit",
+      "value": 2.5
+     },
+     {
+      "label": "Fed (upper)",
+      "value": 4.25
+     },
+     {
+      "label": "Colombia",
+      "value": 12.25,
+      "highlight": true
+     }
+    ],
+    "source": "Source: Reuters, Banco de la República"
+   },
+   "image": {
+    "file": "images/ecb.jpg",
+    "caption": "The European Central Bank in Frankfurt",
+    "credit": "Epizentrum / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "links": [
+    {
+     "outlet": "Reuters via Euronext",
+     "url": "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"
+    },
+    {
+     "outlet": "Banco de la República",
+     "url": "https://www.banrep.gov.co/es/noticias/calendario-actividades-junta-directiva/reunion-diciembre-2026",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "field": "Trade",
+   "where": "South Africa · United States",
+   "title": "Pretoria's envoy offers minerals and LNG to save trade perks",
+   "text": "Ambassador Roelf Meyer offered the US first call on chrome, manganese and platinum-group metals and up to 3 million tonnes of US LNG a year for 20 years, seeking a six-month delay to the end of AGOA benefits on 1 January. AGOA exports were about $1.7bn in 2025.",
+   "stats": [
+    {
+     "value": "$1.7bn",
+     "label": "SA exports under AGOA, 2025"
+    },
+    {
+     "value": "1 Jan",
+     "label": "AGOA benefits end"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "BusinessTech",
+     "url": "https://businesstech.co.za/news/government/888683/south-african-ambassador-to-the-united-states-in-hot-water/"
+    },
+    {
+     "outlet": "AP via La Nación",
+     "url": "https://www.lanacion.com.ar/usa/south-africa-urges-g20-nations-to-challenge-its-us-summit-exclusion-nid11122026/"
+    }
+   ]
+  },
+  {
+   "field": "Energy",
+   "where": "Mozambique · Papua New Guinea",
+   "title": "Exxon nears $44bn of LNG approvals",
+   "text": "ExxonMobil is set to approve its $30bn Rovuma LNG project in Mozambique \"within weeks\", and the $14.5bn Papua LNG project could be approved as early as this week, according to the Financial Times as relayed by Club of Mozambique.",
+   "links": [
+    {
+     "outlet": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/exxon-to-approve-major-lng-plants-in-mozambique-papua-new-guinea-ft-reports/"
+    }
+   ]
+  },
+  {
+   "field": "Public debt",
+   "where": "Ghana",
+   "title": "Ghana misses its T-bill target again",
+   "text": "The government sought GH¢7.0bn but accepted GH¢5.38bn; the 364-day yield jumped 45 basis points to 9.86%. Eurobond repayments of $590m and $580m fall due on 2 January and 2 July.",
+   "chart": {
+    "title": "T-bill auction, GH¢bn",
+    "bars": [
+     {
+      "label": "Target",
+      "value": 7.0
+     },
+     {
+      "label": "Bids",
+      "value": 6.44
+     },
+     {
+      "label": "Accepted",
+      "value": 5.377,
+      "highlight": true
+     }
+    ],
+    "source": "Source: Joy Online"
+   },
+   "links": [
+    {
+     "outlet": "Joy Online",
+     "url": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/"
+    }
+   ]
+  },
+  {
+   "field": "Emerging markets",
+   "where": "Pakistan",
+   "title": "Remittances rise 15.6% but dollars stay scarce",
+   "why": "Remittances are Pakistan's main buffer while it leans on an IMF programme.",
+   "text": "Workers' remittances rose 15.6% year on year in November, the State Bank says, yet Dawn reports a persistent dollar shortage despite higher inflows in the first five months of the fiscal year, with experts calling the exchange rate \"artificial\".",
+   "links": [
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2050318/remittances-increase-156pc-yoy-in-nov-2026-sbp"
+    },
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2050878"
+    }
+   ]
+  },
+  {
+   "field": "Policy",
+   "where": "China",
+   "title": "Beijing promises \"moderately loose\" money for 2027",
+   "text": "China's Central Economic Work Conference (9–10 Dec) called for more proactive fiscal policy and cuts to reserve requirements and interest rates, and vowed to curb \"involution\" price wars, clear local hidden debt and push \"AI+\", state media report.",
+   "links": [
+    {
+     "outlet": "Science and Technology Daily (state)",
+     "url": "https://www.stdaily.com/web/2026-12/10/content_627809.html",
+     "lang": "Chinese"
+    }
+   ]
+  },
+  {
+   "field": "Deals",
+   "where": "Switzerland · Global",
+   "title": "Roche adds a $1.45bn biotech as deal-making stays brisk",
+   "line": {
+    "title": "SMI, daily close",
+    "points": [
+     {
+      "x": "8 Dec",
+      "y": 15129.49
+     },
+     {
+      "x": "9 Dec",
+      "y": 15129.19
+     },
+     {
+      "x": "10 Dec",
+      "y": 14918.22
+     },
+     {
+      "x": "11 Dec",
+      "y": 14868.78,
+      "label": "14,869"
+     }
+    ],
+    "source": "Source: aktiencheck"
+   },
+   "text": "Roche agreed to buy Progentos Therapeutics for up to $1.45bn on 9 December, on a day when Samsung agreed a $14.5bn purchase of data-centre cooling maker Modexus and Nexans a $4.4bn deal for Mexico's ViaKable.",
+   "links": [
+    {
+     "outlet": "Finimize",
+     "url": "https://finimize.com/content/samsungs-145-billion-deal-led-a-busy-ma-day"
+    }
+   ]
+  }
+ ],
+ "opinion": [
+  {
+   "field": "G20 · Miami",
+   "where": "US and Chinese commentary",
+   "title": "Should the G20 get back to economics?",
+   "text": "In Foreign Policy (US), Sarang Shidore says Washington rightly trimmed the agenda but overcorrected by dropping climate and excluding South Africa, and looks to South Korea's 2028 presidency to restore balance. On China's state CGTN, Tsinghua's Sun Chenghao urges a return to curbing trade barriers, with review dates for temporary restrictions and talks on how energy subsidies spill over.",
+   "links": [
+    {
+     "outlet": "Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/12/11/an-overcorrection-in-miami/"
+    },
+    {
+     "outlet": "CGTN (state)",
+     "url": "https://news.cgtn.com/news/2026-12-11/Can-the-G20-stay-true-to-its-economic-mission--1SMsoGgUr3q/p.html"
+    }
+   ]
+  },
+  {
+   "field": "Russia · Putin",
+   "where": "European press",
+   "title": "Putin in a parallel world?",
+   "text": "After Putin's annual phone-in, Britain's Spectator sees a retreat into a fantasy of victory; Romania's Hotnews calls his Donetsk claim false; Süddeutsche Zeitung (Germany) notes state TV airing shortages as military spending rises.",
+   "links": [
+    {
+     "outlet": "eurotopics",
+     "url": "https://www.eurotopics.net/en/368633/annual-qa-putin-in-a-parallel-world"
+    }
+   ]
+  },
+  {
+   "field": "Israel · New government",
+   "where": "Pakistani press",
+   "title": "\"The larger question of Palestine\"",
+   "text": "Dawn welcomes Netanyahu's exit, blames him for mass killing in Gaza and asks Eisenkot to look beyond healing Israeli society.",
+   "links": [
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2050870/new-israeli-pm"
+    }
+   ]
+  },
+  {
+   "field": "South Africa · G20",
+   "where": "South African press",
+   "title": "A G20 \"properly constituted\"?",
+   "text": "EWN carries Lamola's case that a summit without a founding member lacks legitimacy, and his plan to revive Johannesburg's agenda on minerals and AI under Britain's 2027 presidency.",
+   "links": [
+    {
+     "outlet": "Eyewitness News",
+     "url": "https://www.ewn.co.za/2026/12/11/sa-looks-ahead-to-2027-uk-g20-summit-after-being-snubbed-by-washington"
+    }
+   ]
+  },
+  {
+   "field": "Japan · Fiscal policy",
+   "where": "Japanese press",
+   "title": "A tax cut without a funding plan",
+   "text": "Opposition leaders quoted by Kyodo call the food-tax cut irresponsible, with no clear funding; the DPFP proposes a resident-tax cut instead.",
+   "links": [
+    {
+     "outlet": "Kumamoto Nichinichi / Kyodo",
+     "url": "https://kumanichi.com/articles/2054957",
+     "lang": "Japanese"
+    }
+   ]
+  }
+ ],
+ "week": [
+  {
+   "date": "Mon 14 Dec",
+   "where": "Japan",
+   "text": "Upper-house plenary vote on the food-tax cut; Diet session runs to 23 Dec",
+   "links": [
+    {
+     "outlet": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90974",
+     "lang": "Japanese"
+    }
+   ]
+  },
+  {
+   "date": "Mon–Tue 14–15",
+   "where": "United States",
+   "text": "G20 at Doral; leaders' dinner at Mar-a-Lago on Monday, Trump–Xi dinner on Tuesday; Xi stays until Wednesday",
+   "links": [
+    {
+     "outlet": "Korea Times / AFP",
+     "url": "https://www.koreatimes.co.kr/world/20261214/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom"
+    }
+   ]
+  },
+  {
+   "date": "Tue 15 Dec",
+   "where": "Colombia",
+   "text": "Deadline for the minimum-wage talks; unions seek 16%, employers 6.67%",
+   "links": [
+    {
+     "outlet": "El País (Cali)",
+     "url": "https://www.elpais.com.co/economia/empresarios-y-trabajadores-volvieron-a-reunirse-este-viernes-que-avance-se-logro-frente-al-alza-del-salario-minimo-1115.html",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "date": "Wed 16 Dec",
+   "where": "Bangladesh · Philippines",
+   "text": "Victory Day and Hasina's announced return date, with Jamaat border sit-ins running to 31 Dec; closing arguments in Sara Duterte's trial",
+   "links": [
+    {
+     "outlet": "Prothom Alo",
+     "url": "https://en.prothomalo.com/bangladesh/7q1j0zn8pq"
+    }
+   ]
+  },
+  {
+   "date": "Thu 17 Dec",
+   "where": "Eurozone · UK",
+   "text": "ECB (rise to 2.75% expected) and Bank of England (hike expected); Norway and Sweden expected to hold",
+   "links": [
+    {
+     "outlet": "Reuters via Euronext",
+     "url": "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"
+    }
+   ]
+  },
+  {
+   "date": "Thu 17 Dec",
+   "where": "Philippines",
+   "text": "Senate verdict on Vice-President Sara Duterte, 10:00 (tentative)",
+   "links": [
+    {
+     "outlet": "Manila Times via Newswav",
+     "url": "https://newswav.com/article/verdict-on-vp-set-for-dec-17-A2612_2eySBy"
+    }
+   ]
+  },
+  {
+   "date": "Thu–Fri 17–18",
+   "where": "Colombia",
+   "text": "Extra sessions of Congress on the Ley de Rescate",
+   "links": [
+    {
+     "outlet": "Portafolio",
+     "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-sigue-subiendo-al-cierre-del-ano-y-ya-se-ubica-por-arriba-de-los-3-508100",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "date": "Fri 18 Dec",
+   "where": "Japan · Colombia",
+   "text": "Bank of Japan decision (quarter-point hike seen as certain); Banco de la República decision, rate now 12.25%",
+   "links": [
+    {
+     "outlet": "Banco de la República",
+     "url": "https://www.banrep.gov.co/es/noticias/calendario-actividades-junta-directiva/reunion-diciembre-2026",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "date": "Fri 18 Dec",
+   "where": "Switzerland",
+   "text": "Federal parliament's winter session ends",
+   "links": [
+    {
+     "outlet": "Swiss Parliament",
+     "url": "https://www.parlament.ch/agenda/Pages/wintersession-2026.aspx?lang=1031",
+     "lang": "German"
+    }
+   ]
+  },
+  {
+   "date": "18–27 Dec",
+   "where": "Lausanne",
+   "text": "Henri Dès musical \"La petite Charlotte fait son cirque\": 12 performances at the Salle Métropole",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/l-univers-d-henri-des-s-invite-dans-un-spectacle-musical-a-lausanne",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "date": "Wed 23 Dec",
+   "where": "Spain",
+   "text": "New Cortes constituted and Congress board elected; the PP–Vox deal is still pending and no investiture date is set",
+   "links": [
+    {
+     "outlet": "Qué!",
+     "url": "https://www.que.es/2026/12/11/pacto-pp-vox-investidura-feijoo-3/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "date": "Fri 1 Jan",
+   "where": "Gabon · South Africa",
+   "text": "Gabon's petrol and diesel prices rise by 200 CFA francs a litre; US AGOA trade benefits for South Africa and Rwanda end, removing duty-free access",
+   "links": [
+    {
+     "outlet": "AP via La Nación",
+     "url": "https://www.lanacion.com.ar/usa/south-africa-urges-g20-nations-to-challenge-its-us-summit-exclusion-nid11122026/"
+    }
+   ]
+  }
+ ],
+ "science": [
+  {
+   "field": "AI · Computing",
+   "where": "Switzerland · EPFL",
+   "title": "EPFL tool checks which AI model really answered",
+   "text": "EPFL researchers, working with Anthropic, describe a cryptographic system that lets users verify which AI model produced a given answer, so a provider cannot quietly swap in a cheaper one. (EPFL news release, 10 Dec.)",
+   "why": "Verification becomes vital as AI models are sold and audited for regulated uses.",
+   "links": [
+    {
+     "outlet": "EPFL",
+     "url": "https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig"
+    }
+   ]
+  },
+  {
+   "field": "Health",
+   "where": "UK · LSHTM, 143 countries",
+   "title": "Dengue cases rose 34-fold since 1990",
+   "text": "Reported dengue cases climbed from about 433,000 in 1990 to 14.7 million in 2024, an average 9% a year, about 60% faster than earlier estimates, according to a peer-reviewed study in Nature (9 Dec). Growth was fastest in sub-Saharan Africa.",
+   "why": "Warming and urbanisation are spreading the mosquito that carries it into new regions, including southern Europe.",
+   "chart": {
+    "title": "Annual growth in cases, %",
+    "bars": [
+     {
+      "label": "Sub-Saharan Africa",
+      "value": 24,
+      "highlight": true
+     },
+     {
+      "label": "Europe, MENA",
+      "value": 19
+     },
+     {
+      "label": "South Asia",
+      "value": 15
+     },
+     {
+      "label": "World",
+      "value": 9
+     }
+    ],
+    "source": "Source: LSHTM, Nature"
+   },
+   "image": {
+    "file": "images/aedes.jpg",
+    "caption": "Aedes aegypti, the main dengue vector",
+    "credit": "CDC / James Gathany, public domain"
+   },
+   "links": [
+    {
+     "outlet": "LSHTM",
+     "url": "https://www.lshtm.ac.uk/newsevents/news/2026/dengue-growing-faster-and-more-intensely-previously-thought"
+    },
+    {
+     "outlet": "EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1155240"
+    }
+   ]
+  },
+  {
+   "field": "Health",
+   "where": "South Korea",
+   "title": "Flu sends Koreans to hospital at highest rate since 2020",
+   "why": "An early, heavy flu season strains hospitals across northern winter.",
+   "text": "Suspected influenza reached 54.1 cases per 1,000 outpatients in week 49, and hospital admissions are the highest since January 2020, health authorities say, as reported by Yonhap (11 Dec).",
+   "links": [
+    {
+     "outlet": "Korean Center / Yonhap",
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452904",
+     "lang": "Korean"
+    }
+   ]
+  },
+  {
+   "field": "Medicine · Robotics",
+   "where": "United States · Angola",
+   "title": "Surgeons operate across continents by robot",
+   "text": "A trial run under an FDA device exemption reports that robotic operations performed remotely between the US and Angola were safe and reproducible (Nature, 9 Dec).",
+   "why": "Remote surgery could bring specialist care to places with few surgeons.",
+   "links": [
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11441-3"
+    }
+   ]
+  },
+  {
+   "field": "Climate",
+   "where": "Europe",
+   "title": "A weaker Atlantic current is unlikely to chill most of Europe",
+   "why": "It eases one feared scenario for Europe, if not for the British Isles.",
+   "text": "A Nature study (9 Dec) finds that warming should outweigh the cooling from a weakening Atlantic overturning circulation over most of Europe; Ireland and Britain are possible exceptions.",
+   "links": [
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03617-8"
+    }
+   ]
+  },
+  {
+   "field": "AI · Society",
+   "where": "NeurIPS 2026",
+   "title": "AI researchers fear losing control of their work",
+   "why": "The worry now comes from builders of the systems, not only outside critics.",
+   "text": "At NeurIPS, the field's largest conference, researchers told Nature (10 Dec) they fear being responsible for systems they cannot control.",
+   "links": [
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-04063-2"
+    }
+   ]
+  },
+  {
+   "field": "Science policy",
+   "where": "United States · NIH",
+   "title": "Politically \"disfavoured\" grants delayed twice as often",
+   "text": "A Nature analysis (11 Dec) finds NIH grant renewals containing politically disfavoured terms were about twice as likely to be delayed, suggesting political screening.",
+   "links": [
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-04062-3"
+    }
+   ]
+  },
+  {
+   "field": "Space",
+   "where": "Japan · US · Ryugu & Bennu",
+   "title": "Asteroid samples trace Earth's volatile elements",
+   "text": "Mercury isotopes in samples returned from asteroids Ryugu (JAXA) and Bennu (NASA) help show where Earth's volatile elements came from, a Nature paper reports (9 Dec).",
+   "links": [
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11444-0"
+    }
+   ]
+  }
+ ],
+ "roundup": [
+  {
+   "where": "Canada",
+   "text": "Mark Carney is in Miami pressing growth, energy and frontier-AI risks; the White House expects no trade deal with Canada.",
+   "countries": [
+    "Canada"
+   ],
+   "links": [
+    {
+     "outlet": "Prime Minister of Canada",
+     "url": "https://www.pm.gc.ca/en/node/54745"
+    }
+   ]
+  },
+  {
+   "where": "Mexico",
+   "text": "Claudia Sheinbaum flew to the G20 on a commercial flight. La Jornada (10 Dec) reported homicides down 51% in two years, per official figures.",
+   "countries": [
+    "Mexico"
+   ],
+   "links": [
+    {
+     "outlet": "La Jornada",
+     "url": "https://www.jornada.com.mx/2026/12/10/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Guatemala",
+   "text": "Valor, Azul and Firmes proclaimed their 2027 presidential tickets on Saturday, opening the race to succeed Bernardo Arévalo.",
+   "countries": [
+    "Guatemala"
+   ],
+   "links": [
+    {
+     "outlet": "Prensa Libre",
+     "url": "https://www.prensalibre.com/guatemala/politica/partido-politico-valor-proclama-a-fausto-arimany-y-alvaro-gonzalez-ricci-como-su-binomio-presidencial/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Argentina",
+   "text": "Javier Milei said he expects re-election in 2027; the left-wing Grupo de Puebla met in La Rioja to seek an alternative.",
+   "countries": [
+    "Argentina"
+   ],
+   "links": [
+    {
+     "outlet": "Fracrán Noticias",
+     "url": "https://www.fracran.com.ar/noticias/2026-12-13-resumen-informativo-argentina-13-12",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Estonia",
+   "text": "Eesti 200, a coalition party polling 1.5%, will not run in the March 2027 election; leader Kristina Kallas will step down in spring.",
+   "countries": [
+    "Estonia"
+   ],
+   "links": [
+    {
+     "outlet": "ERR News",
+     "url": "https://news.err.ee/1610222968/eesti-200-to-sit-out-riigikogu-elections-in-march"
+    }
+   ]
+  },
+  {
+   "where": "Poland · Germany",
+   "text": "Radosław Sikorski rebuked AfD leader Alice Weidel for calling Allied bombing of German cities a crime, recalling Germany's 1939 bombing of Wieluń.",
+   "countries": [
+    "Poland",
+    "Germany"
+   ],
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/13/polands-sikorski-rebukes-afd-leader-alice-weidel-over-wwii-bombing-comments-and-ss-past"
+    }
+   ]
+  },
+  {
+   "where": "Ukraine",
+   "text": "Zelensky said Russian attacks on Kherson rose 25–30% after Moscow used October's Oleshky truce to move troops.",
+   "countries": [
+    "Ukraine"
+   ],
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/"
+    }
+   ]
+  },
+  {
+   "where": "Russia",
+   "text": "Putin claims the Sarmat heavy ICBM, seven years late, is now in active service; independent outlet Astra counts at least ten such announcements since 2021.",
+   "countries": [
+    "Russia"
+   ],
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/"
+    }
+   ]
+  },
+  {
+   "where": "Cameroon",
+   "text": "The territorial-administration minister asked the Constitutional Council to strike out Maurice Kamto's MRC list in Mfoundi before the 7 February legislative elections.",
+   "countries": [
+    "Cameroon"
+   ],
+   "links": [
+    {
+     "outlet": "Tchadinfos",
+     "url": "https://tchadinfos.com/2026/12/11/legislatives-au-cameroun-le-ministre-de-ladministration-territoriale-saisit-le-conseil-constitutionnel-contre-la-liste-de-maurice-kamto/",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Yemen",
+   "text": "The Gulf Cooperation Council called the Houthi siege of Taiz a \"humanitarian crime\" requiring decisive international action.",
+   "countries": [
+    "Yemen"
+   ],
+   "links": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/gulf/5352294-gcc-siege-yemen%E2%80%99s-taiz-humanitarian-crime-requires-decisive-int%E2%80%99l-measures"
+    }
+   ]
+  },
+  {
+   "where": "Iran",
+   "text": "Iran closed university campuses to keep factories supplied with energy; Iran International reports trade with the EU down by over a third.",
+   "countries": [
+    "Iran"
+   ],
+   "links": [
+    {
+     "outlet": "Iran International",
+     "url": "https://www.iranintl.com/en/202612123361"
+    }
+   ]
+  },
+  {
+   "where": "Pakistan",
+   "text": "Dawn reports a persistent dollar shortage despite higher inflows in the first five months of the fiscal year; experts call the exchange rate \"artificial\".",
+   "countries": [
+    "Pakistan"
+   ],
+   "links": [
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2050878"
+    }
+   ]
+  },
+  {
+   "where": "Philippines",
+   "text": "The Senate set its verdict on Vice-President Sara Duterte for 17 December after the Supreme Court upheld its power to fix the conviction threshold.",
+   "countries": [
+    "Philippines"
+   ],
+   "links": [
+    {
+     "outlet": "Manila Times via Newswav",
+     "url": "https://newswav.com/article/verdict-on-vp-set-for-dec-17-A2612_2eySBy"
+    }
+   ]
+  },
+  {
+   "where": "Fiji",
+   "text": "Former attorney-general Aiyaz Sayed-Khaiyum returns as leader of a new party, as Frank Bainimarama urges keeping chiefs out of politics.",
+   "countries": [
+    "Fiji"
+   ],
+   "links": [
+    {
+     "outlet": "RNZ",
+     "url": "https://www.rnz.co.nz/news/pacific/3193666/fiji-s-aiyaz-sayed-khaiyum-makes-political-comeback-as-leader-of-new-party"
+    }
+   ]
+  }
+ ],
+ "swiss": [
+  {
+   "where": "Federal Council",
+   "text": "Independent Zurich senator Daniel Jositsch will file an initiative this week to ban party \"tickets\" in Federal Council elections; the SP defends them as protecting minorities.",
+   "links": [
+    {
+     "outlet": "bluewin / Keystone-ATS",
+     "url": "https://www.bluewin.ch/en/news/switzerland/senate-member-jositsch-declares-war-on-the-ticket-system-for-federal-council-elections-li.3708792"
+    }
+   ]
+  },
+  {
+   "where": "Departments",
+   "text": "The government kept its department allocation: Beat Jans stays at Justice and becomes deputy at Economics under newcomer Marco Chiesa. The SP's Badran called it outrageous; Economiesuisse welcomed it.",
+   "links": [
+    {
+     "outlet": "bluewin / Keystone-ATS",
+     "url": "https://www.bluewin.ch/en/news/switzerland/the-conservative-party-sidelines-jans-badran-is-furious-li.3707642"
+    }
+   ]
+  },
+  {
+   "where": "Politics",
+   "text": "On SRF's Arena, GLP and Green leaders attacked the SVP over Chiesa's election; the Greens' Lisa Mazzone called it the most right-wing Federal Council ever.",
+   "links": [
+    {
+     "outlet": "bluewin / Keystone-ATS",
+     "url": "https://www.bluewin.ch/en/news/switzerland/a-complete-failure-party-leaders-take-on-the-svp-on-arena-li.3708499"
+    }
+   ]
+  },
+  {
+   "where": "Grisons",
+   "text": "A 28-year-old skier was killed by an avalanche in Samnaun as the avalanche danger reached level 4 of 5 in parts of the Alps; Bern IT provider Bedag reported a cyberattack."
+  },
+  {
+   "where": "Aviation",
+   "text": "SWISS pilots will start 2027 without a collective labour agreement, swissinfo reports."
+  },
+  {
+   "where": "Lucerne",
+   "text": "A carpentry workshop in Sursee burned on Saturday morning; neighbouring houses were evacuated.",
+   "links": [
+    {
+     "outlet": "bluewin / Keystone-ATS",
+     "url": "https://www.bluewin.ch/en/news/switzerland/major-fire-in-sursee-canton-of-lucerne-carpentry-shop-reportedly-ablaze-li.3708608"
+    }
+   ]
+  }
+ ],
+ "swiss_chart": null,
+ "local": [
+  {
+   "where": "Council of State",
+   "text": "The cantonal government asks the Grand Conseil for CHF 74.8m for a new vocational school in Payerne and CHF 16.4m for flood protection on rivers including the Vuachère and Paudèze.",
+   "links": [
+    {
+     "outlet": "vd.ch",
+     "url": "https://vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/seance/1033009",
+     "lang": "French"
+    },
+    {
+     "outlet": "Radio Lac",
+     "url": "https://www.radiolac.ch/actualite/suisse/vaud-plus-de-16-millions-pour-la-protection-contre-les-crues/",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Transport",
+   "text": "Morges's MBC buses and trains pass 10 million passengers in 2026, up from 8 million in 2023.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/record-de-frequentation-en-2026-pour-la-compagnie-mbc",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Lausanne",
+   "text": "Of 3,600 young people offered a CHF 300 bike voucher, 1,260 collected one and 812 bought a bike. The city's 224th wine auction sold all 10,116 bottles for CHF 147,120.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/lausanne-bel-accueil-des-jeunes-aux-bons-pour-l-achat-d-un-velo",
+     "lang": "French"
+    },
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/succes-pour-la-mise-aux-encheres-des-vins-de-la-ville-de-lausanne",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "where": "Culture",
+   "text": "Julie Annen will run Lausanne's Petit Théâtre from July 2027, succeeding Sophie Gardaz after 22 years.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/nouvelle-directrice-pour-le-petit-theatre-a-lausanne-des-2027",
+     "lang": "French"
+    }
+   ]
+  }
+ ],
+ "local_chart": {
+  "title": "MBC passengers, millions",
+  "bars": [
+   {
+    "label": "2023",
+    "value": 8
+   },
+   {
+    "label": "2024",
+    "value": 9
+   },
+   {
+    "label": "2026",
+    "value": 10,
+    "highlight": true
+   }
+  ],
+  "source": "Source: MBC via La Télé"
+ },
+ "colombia": [
+  {
+   "where": "Security",
+   "text": "The Ombudsman's office, after seven early warnings, urges action on a surge of drone attacks following weekend strikes in Ipiales and El Paujil.",
+   "links": [
+    {
+     "outlet": "La Silla Vacía",
+     "url": "https://www.lasillavacia.com/en-vivo/ante-ola-de-violencia-defensoria-pide-atender-alertas-tempranas/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Courts",
+   "text": "A stand-in judge broke a 2–2 tie at the Council of State, keeping President Abelardo de la Espriella's party, Defensores de la Patria, legal despite missing the 3% Senate threshold.",
+   "links": [
+    {
+     "outlet": "La Silla Vacía",
+     "url": "https://www.lasillavacia.com/en-vivo/exregistrador-salvo-por-ahora-al-partido-del-presidente-abelardo/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Government",
+   "text": "El Espectador counts COP 57,700m of communications contracts in 104 state bodies; the government disputes the tally.",
+   "links": [
+    {
+     "outlet": "La Silla Vacía",
+     "url": "https://lasillavacia.com/en-vivo/entidades-del-gobierno-gastan-mas-de-57-000-millones-en-estrategias-de-comunicaciones",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "where": "Economy",
+   "text": "The peso closed Friday at 3,489 per dollar; Congress holds extra sessions on the Ley de Rescate on 17–18 Dec.",
+   "links": [
+    {
+     "outlet": "Noticias RCN",
+     "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-11-de-diciembre-de-2026-1090931",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Portafolio",
+     "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-sigue-subiendo-al-cierre-del-ano-y-ya-se-ubica-por-arriba-de-los-3-508100",
+     "lang": "Spanish"
+    }
+   ]
+  }
+ ],
+ "colombia_chart": {
+  "title": "Drone attacks a year",
+  "bars": [
+   {
+    "label": "2023",
+    "value": 2
+   },
+   {
+    "label": "2024",
+    "value": 119
+   },
+   {
+    "label": "2025",
+    "value": 277
+   },
+   {
+    "label": "2026 (to 19 Nov)",
+    "value": 390,
+    "highlight": true
+   }
+  ],
+  "source": "Source: Defensoría del Pueblo via La Silla Vacía"
+ },
+ "sources": [
+  {
+   "region": "Europe",
+   "items": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/13/atreju-european-right-seeks-common-ground-but-meloni-le-pen-and-abascal-remain-divided"
+    },
+    {
+     "name": "ERR News (Estonia)",
+     "url": "https://news.err.ee/1610222968/eesti-200-to-sit-out-riigikogu-elections-in-march"
+    },
+    {
+     "name": "Qué! (Spain)",
+     "url": "https://www.que.es/2026/12/11/pacto-pp-vox-investidura-feijoo-3/"
+    },
+    {
+     "name": "eurotopics",
+     "url": "https://www.eurotopics.net/en/368633/annual-qa-putin-in-a-parallel-world"
+    },
+    {
+     "name": "DH / AFP (Belgium)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/"
+    },
+    {
+     "name": "Lyonmag (France)",
+     "url": "https://www.lyonmag.com/article/155340/presidentielle-david-lisnard-pousse-les-murs-d-eurexpo-les-inscriptions-pour-son-meeting-rouvrent"
+    }
+   ]
+  },
+  {
+   "region": "Switzerland",
+   "items": [
+    {
+     "name": "bluewin / Keystone-ATS",
+     "url": "https://www.bluewin.ch/en/news/switzerland/senate-member-jositsch-declares-war-on-the-ticket-system-for-federal-council-elections-li.3708792"
+    },
+    {
+     "name": "swissinfo",
+     "url": "https://www.swissinfo.ch/eng/latest-news/"
+    },
+    {
+     "name": "Radio Lac",
+     "url": "https://www.radiolac.ch/actualite/suisse/vaud-plus-de-16-millions-pour-la-protection-contre-les-crues/"
+    }
+   ]
+  },
+  {
+   "region": "Lausanne & Vaud",
+   "items": [
+    {
+     "name": "La Télé",
+     "url": "https://latele.ch/articles/succes-pour-la-mise-aux-encheres-des-vins-de-la-ville-de-lausanne"
+    },
+    {
+     "name": "Radio Lac",
+     "url": "https://www.radiolac.ch/actualite/suisse/fonction-publique-vaudoise-nouvelle-mobilisation/"
+    },
+    {
+     "name": "vd.ch",
+     "url": "https://vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/seance/1033009"
+    }
+   ]
+  },
+  {
+   "region": "Russia, Ukraine & C. Asia",
+   "items": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/12/russia-freezes-assets-of-exiled-pop-star-monetochka-and-film-critic-anton-dolin"
+    },
+    {
+     "name": "Eurasianet",
+     "url": "https://eurasianet.org/azerbaijan-sparks-new-feud-with-russia"
+    },
+    {
+     "name": "Kun.uz",
+     "url": "https://kun.uz/en/news/2026/12/11/president-mirziyoyev-congratulates-javokhir-sindarov-on-his-world-chess-championship-victory-64350"
+    },
+    {
+     "name": "The Star / Reuters",
+     "url": "https://www.thestar.com.my/news/world/2026/12/11/azerbaijan-questions-russian-protest-over-baku-conference"
+    }
+   ]
+  },
+  {
+   "region": "Middle East & N. Africa",
+   "items": [
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5352290-safadi-tells-lapid-positive-change-requires-addressing-netanyahu-governments"
+    },
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202612123361"
+    },
+    {
+     "name": "Shafaq News",
+     "url": "https://shafaq.com/en/Middle-East/Saudi-Arabia-downs-Houthi-drones-Yemen-reports-20-casualties"
+    },
+    {
+     "name": "Turkish Presidency (state)",
+     "url": "https://www.iletisim.gov.tr/english/haberler/detay/head-of-communications-duran-condemns-israels-raids-and-attacks-against-civilians-in-syria-12-12-26"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/lebanon-hezbollah-standoff-escalates-115-security-personnel-injured"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/world-leaders-arrive-trump-hosted-g20"
+    },
+    {
+     "name": "Hespress",
+     "url": "https://fr.hespress.com/500148-loi-66-23-les-barreaux-pressent-lexecutif-de-dialoguer.html"
+    }
+   ]
+  },
+  {
+   "region": "Sub-Saharan Africa",
+   "items": [
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322312"
+    },
+    {
+     "name": "Tchadinfos",
+     "url": "https://tchadinfos.com/2026/12/13/gabon-hausse-de-200-fcfa-du-litre-dessence-et-de-gasoil-des-le-1er-janvier-2027/"
+    },
+    {
+     "name": "Joy Online",
+     "url": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/"
+    },
+    {
+     "name": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/exxon-to-approve-major-lng-plants-in-mozambique-papua-new-guinea-ft-reports/"
+    },
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/government/888683/south-african-ambassador-to-the-united-states-in-hot-water/"
+    },
+    {
+     "name": "Eyewitness News",
+     "url": "https://www.ewn.co.za/2026/12/11/sa-looks-ahead-to-2027-uk-g20-summit-after-being-snubbed-by-washington"
+    },
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/?p=907722"
+    }
+   ]
+  },
+  {
+   "region": "South Asia",
+   "items": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2050870/new-israeli-pm"
+    },
+    {
+     "name": "Prothom Alo",
+     "url": "https://en.prothomalo.com/bangladesh/7q1j0zn8pq"
+    },
+    {
+     "name": "ThePrint / PTI",
+     "url": "https://theprint.in/world/bangladesh-deploys-border-guards-across-seven-districts-amid-political-unrest-report/3111863/"
+    }
+   ]
+  },
+  {
+   "region": "East Asia",
+   "items": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90974"
+    },
+    {
+     "name": "KSB / ANN",
+     "url": "https://news.ksb.co.jp/ann/article/17126793"
+    },
+    {
+     "name": "Kumamoto Nichinichi / Kyodo",
+     "url": "https://kumanichi.com/articles/2054957"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+    },
+    {
+     "name": "Global Times (state)",
+     "url": "https://www.globaltimes.cn/page/202612/1376091.shtml"
+    },
+    {
+     "name": "CGTN (state)",
+     "url": "https://news.cgtn.com/news/2026-12-11/Can-the-G20-stay-true-to-its-economic-mission--1SMsoGgUr3q/p.html"
+    },
+    {
+     "name": "Focus Taiwan / CNA",
+     "url": "https://focustaiwan.tw/society/202612130002"
+    },
+    {
+     "name": "Korea Times / AFP",
+     "url": "https://www.koreatimes.co.kr/world/20261214/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom"
+    }
+   ]
+  },
+  {
+   "region": "Southeast Asia",
+   "items": [
+    {
+     "name": "Bisnis.com",
+     "url": "https://kabar24.bisnis.com/read/20261211/15/2028844/amran-terpilih-jadi-wapres-lewat-musyawarah-mufakat"
+    },
+    {
+     "name": "Investortrust",
+     "url": "https://investortrust.id/national/125367/amran-jadi-wapres-penggantinya-gibran-beliau-lebih-baik-dari-saya"
+    },
+    {
+     "name": "The Star (Malaysia)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/11/asean-news-headlines-at-10pm-on-friday-dec-11-2026"
+    },
+    {
+     "name": "Manila Times via Newswav",
+     "url": "https://newswav.com/article/verdict-on-vp-set-for-dec-17-A2612_2eySBy"
+    },
+    {
+     "name": "The Nation (Thailand)",
+     "url": "https://www.nationthailand.com/news/world/40073199"
+    }
+   ]
+  },
+  {
+   "region": "Colombia",
+   "items": [
+    {
+     "name": "La Silla Vacía",
+     "url": "https://www.lasillavacia.com/en-vivo/exregistrador-salvo-por-ahora-al-partido-del-presidente-abelardo/"
+    },
+    {
+     "name": "Noticias RCN",
+     "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-11-de-diciembre-de-2026-1090931"
+    },
+    {
+     "name": "Blu Radio",
+     "url": "https://www.bluradio.com/nacion/de-la-espriella-advierte-que-perseguira-hasta-el-ultimo-rincon-a-responsables-del-ataque-en-abrego-so35"
+    },
+    {
+     "name": "Portafolio",
+     "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-sigue-subiendo-al-cierre-del-ano-y-ya-se-ubica-por-arriba-de-los-3-508100"
+    },
+    {
+     "name": "El País (Cali)",
+     "url": "https://www.elpais.com.co/economia/empresarios-y-trabajadores-volvieron-a-reunirse-este-viernes-que-avance-se-logro-frente-al-alza-del-salario-minimo-1115.html"
+    }
+   ]
+  },
+  {
+   "region": "Latin America & Caribbean",
+   "items": [
+    {
+     "name": "Prensa Libre (GT)",
+     "url": "https://www.prensalibre.com/guatemala/politica/partido-politico-valor-proclama-a-fausto-arimany-y-alvaro-gonzalez-ricci-como-su-binomio-presidencial/"
+    },
+    {
+     "name": "La Jornada (MX)",
+     "url": "https://www.jornada.com.mx/2026/12/10/"
+    },
+    {
+     "name": "UnoTV (MX)",
+     "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-11-de-diciembre-de-2026/"
+    },
+    {
+     "name": "Forbes Argentina",
+     "url": "https://www.forbesargentina.com/today/el-senado-aprobo-suspension-paso-elecciones-2027-n103397"
+    },
+    {
+     "name": "Fracrán Noticias (AR)",
+     "url": "https://www.fracran.com.ar/noticias/2026-12-13-resumen-informativo-argentina-13-12"
+    },
+    {
+     "name": "Money Times (BR)",
+     "url": "https://www.moneytimes.com.br/europa-11-12-26-lils/"
+    }
+   ]
+  },
+  {
+   "region": "North America",
+   "items": [
+    {
+     "name": "AP via La Nación",
+     "url": "https://www.lanacion.com.ar/usa/south-africa-urges-g20-nations-to-challenge-its-us-summit-exclusion-nid11122026/"
+    },
+    {
+     "name": "Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/12/11/an-overcorrection-in-miami/"
+    },
+    {
+     "name": "Prime Minister of Canada",
+     "url": "https://www.pm.gc.ca/en/node/54745"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://foxnews.com/world/china-silent-trumps-promise-extend-trade-truce-ahead-xis-touchdown-us-soil"
+    }
+   ]
+  },
+  {
+   "region": "Oceania & Pacific",
+   "items": [
+    {
+     "name": "RNZ Pacific",
+     "url": "https://www.rnz.co.nz/news/pacific/3192170/pray-that-everything-turns-out-well-tropical-cyclone-yani-enters-cook-islands-waters"
+    }
+   ]
+  },
+  {
+   "region": "Business & markets",
+   "items": [
+    {
+     "name": "Reuters via Euronext",
+     "url": "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"
+    },
+    {
+     "name": "AP via La Nación",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+     "name": "Xinhua Finance (state)",
+     "url": "https://www.cnfin.com/gs-lb/detail/20261211/4508025_1.html"
+    },
+    {
+     "name": "aktiencheck (CH/DE)",
+     "url": "https://aktiencheck.de/artikel/smi-analyse-des-tages-abend-2026-12-11"
+    },
+    {
+     "name": "Virginia Business / Reuters",
+     "url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/"
+    },
+    {
+     "name": "Finimize",
+     "url": "https://finimize.com/content/samsungs-145-billion-deal-led-a-busy-ma-day"
+    }
+   ]
+  },
+  {
+   "region": "Science & technology",
+   "items": [
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-04063-2"
+    },
+    {
+     "name": "LSHTM",
+     "url": "https://www.lshtm.ac.uk/newsevents/news/2026/dengue-growing-faster-and-more-intensely-previously-thought"
+    },
+    {
+     "name": "EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1155240"
+    },
+    {
+     "name": "EPFL",
+     "url": "https://actu.epfl.ch/news/can-cryptography-help-us-trust-artificial-intellig"
+    }
+   ]
+  }
+ ],
+ "gaps": "Major European dailies were blocked or stale (replaced by Euronews, ERR, Qué!, eurotopics, AFP); Balkan and North African outlets had nothing usable, Nigeria and the Sahel only headlines, Oceania only RNZ. No result of Japan's upper-house vote was available at press time, and Friday closes for EUR/CHF and gold could not be confirmed, so they are omitted. Science leans on Nature (9–11 Dec), as New Scientist, Heise and Rest of World could not be reached."
+}
