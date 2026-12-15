@@ -51,7 +51,8 @@ IMAGE_DAYS = 14         # photos no longer used are deleted after this many days
 
 ITEM_LISTS = ['missing', 'business', 'science', 'roundup', 'swiss', 'local', 'colombia']
 PANELS = {'swiss', 'local', 'colombia'}
-TIME_KEYS = {'published', 'updated', 'updates', 'score'}
+# Not news: changing these does not mark a story as updated (re-ranking, a new photo).
+TIME_KEYS = {'published', 'updated', 'updates', 'score', 'image'}
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 ISO_RE = re.compile(r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$')
 STOP = set('a an the of in on at to for and or but as by with from after over into is are was were be '
@@ -105,8 +106,12 @@ def slug(text, taken):
     return s
 
 
-def content(item):
-    return json.dumps({k: v for k, v in item.items() if k not in TIME_KEYS}, sort_keys=True, ensure_ascii=False)
+def content(item, ignore=TIME_KEYS):
+    return json.dumps({k: v for k, v in item.items() if k not in ignore}, sort_keys=True, ensure_ascii=False)
+
+
+# A new photo or a new ranking is not news for a story, but it is a new version of the list.
+VERSION_IGNORE = {'published', 'updated', 'updates'}
 
 
 def empty_live():
@@ -302,7 +307,7 @@ def finish(live, now=None, quiet=False):
 
 
 def content_of(doc):
-    return json.dumps({k: [content(i) for i in doc.get(k) or []] if isinstance(doc.get(k), list) else doc.get(k)
+    return json.dumps({k: [content(i, VERSION_IGNORE) for i in doc.get(k) or []] if isinstance(doc.get(k), list) else doc.get(k)
                        for k in ['stories', 'markets', 'opinion', 'week'] + ITEM_LISTS}, sort_keys=True, ensure_ascii=False)
 
 

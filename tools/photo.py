@@ -1,0 +1,191 @@
+#!/usr/bin/env python3
+"""Finds a freely licensed photo for a live story and attaches it.
+
+  python3 tools/photo.py <story-id> "<Wikipedia article>" ["<another article>" ...] [--caption "..."]
+  python3 tools/photo.py --missing      list live stories that have no photo yet
+
+For each English Wikipedia article in turn (name the place, institution or kind of thing
+the story is about, most specific first), it takes the article's lead photo and checks on
+Wikimedia Commons that it is public domain or Creative Commons. The first one that passes
+is downloaded, scaled to at most 900 px wide (JPEG), saved as live/images/<story-id>.jpg
+and set as the story's "image" in live/briefing.json, with its credit and a caption.
+
+The caption is the photo's own Commons description, with its date, unless --caption is
+given. Read what it printed: the caption must say plainly what the photo shows, so nobody
+takes an archive picture for today's news. Never use a photo whose subject is an
+identifiable person, or a graphic image: run it again with another article instead.
+
+Then run python3 tools/live.py finish as usual. Adding a photo does not mark a story as
+updated. Exits 1 with the reason when no article gives a usable photo.
+"""
+import html
+import io
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LIVE = os.path.join(ROOT, 'live')
+LIVE_JSON = os.path.join(LIVE, 'briefing.json')
+UA = 'WorldSynthesisLiveDesk/1.0 (https://github.com/slhill/world-synthesis-feed)'
+
+FREE = [
+    (re.compile(r'\{\{\s*(?:self\s*\|[^}]*?)?(cc-by-sa-[\d.]+)', re.I), lambda m: m.group(1).upper().replace('CC-BY-SA-', 'CC BY-SA ')),
+    (re.compile(r'\{\{\s*(?:self\s*\|[^}]*?)?(cc-by-[\d.]+)', re.I), lambda m: m.group(1).upper().replace('CC-BY-', 'CC BY ')),
+    (re.compile(r'\{\{\s*(?:self\s*\|[^}]*?)?(cc-zero|cc0)', re.I), lambda m: 'CC0'),
+    (re.compile(r'\{\{\s*(PD-[\w-]+)', re.I), lambda m: 'public domain'),
+    (re.compile(r'\{\{\s*(?:self\s*\|[^}]*?)?(public domain|pd-self|pd-user)', re.I), lambda m: 'public domain'),
+]
+NOT_FREE = re.compile(r'\{\{\s*(non-free|fair use|copyvio|delete|nsd|npd|no license)', re.I)
+
+
+def get(url, binary=False):
+    req = urllib.request.Request(url, headers={'User-Agent': UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        data = r.read()
+    return data if binary else data.decode('utf-8', 'replace')
+
+
+def lead_file(article):
+    """The file name of an English Wikipedia article's lead image, or None."""
+    title = urllib.parse.quote(article.strip().replace(' ', '_'), safe='')
+    try:
+        info = json.loads(get(f'https://en.wikipedia.org/api/rest_v1/page/summary/{title}'))
+    except urllib.error.HTTPError as e:
+        print(f'  {article}: no such article ({e.code})')
+        return None
+    src = (info.get('originalimage') or {}).get('source', '')
+    if not src:
+        print(f'  {article}: the article has no lead image')
+        return None
+    # https://upload.wikimedia.org/wikipedia/commons/[thumb/]a/ab/<Name>[/<w>px-<Name>]?query
+    path = urllib.parse.urlparse(src).path
+    if '/wikipedia/commons/' not in path:
+        print(f'  {article}: the lead image is not on Wikimedia Commons (usually non-free)')
+        return None
+    parts = path.split('/wikipedia/commons/', 1)[1].split('/')
+    if parts[0] == 'thumb':
+        parts = parts[1:]
+    return urllib.parse.unquote(parts[2]) if len(parts) > 2 else None
+
+
+def clean(wikitext):
+    t = re.sub(r'\{\{\s*(?:en|1)\s*\|\s*(?:1\s*=\s*)?', '', wikitext)
+    t = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', t)
+    t = re.sub(r'\[https?://\S+\s*([^\]]*)\]', r'\1', t)
+    t = re.sub(r'\{\{[^{}]*\}\}', '', t)
+    t = re.sub(r"<[^>]+>|'''?|\}\}|\{\{", '', t)
+    return html.unescape(re.sub(r'\s+', ' ', t)).strip(' .|')
+
+
+def field(text, name):
+    m = re.search(r'^\s*\|\s*' + name + r'\s*=\s*(.*?)(?=^\s*\||^\}\}|\Z)', text, re.I | re.M | re.S)
+    return m.group(1).strip() if m else ''
+
+
+def licence(name):
+    """(licence, author, description, date) from the Commons file page, or None if not free."""
+    try:
+        text = get('https://commons.wikimedia.org/w/index.php?' + urllib.parse.urlencode({'title': f'File:{name}', 'action': 'raw'}))
+    except urllib.error.HTTPError:
+        print(f'  {name}: not on Wikimedia Commons (probably a non-free file)')
+        return None
+    if NOT_FREE.search(text):
+        print(f'  {name}: not freely licensed')
+        return None
+    lic = None
+    for pattern, label in FREE:
+        m = pattern.search(text)
+        if m:
+            lic = label(m)
+            break
+    if not lic:
+        print(f'  {name}: no free licence found on its Commons page')
+        return None
+    desc = field(text, 'description')
+    en = re.search(r'\{\{\s*en\s*\|\s*(?:1\s*=\s*)?(.*?)\}\}', desc, re.S)
+    desc = clean(en.group(1) if en else desc)
+    author = clean(field(text, 'author') or field(text, 'artist') or field(text, 'photographer'))
+    author = re.sub(r'^(User:)', '', author)[:60] or 'Unknown author'
+    date = clean(field(text, 'date'))
+    year = re.search(r'(1[89]\d\d|20\d\d)', date)
+    return lic, author, desc, year.group(1) if year else ''
+
+
+def fetch_image(name, dest):
+    from PIL import Image  # noqa: imported here so --missing works without Pillow
+
+    url = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + urllib.parse.quote(name) + '?width=960'
+    data = get(url, binary=True)
+    if data[:15].lstrip().lower().startswith((b'<!doctype', b'<html')):
+        data = get(url.replace('width=960', 'width=500'), binary=True)
+    im = Image.open(io.BytesIO(data))
+    im.load()
+    w, h = im.size
+    if w < 500 or h > w * 1.1:
+        print(f'  {name}: {w}x{h} is too small or not landscape')
+        return False
+    if w > 900:
+        im = im.resize((900, round(h * 900 / w)), Image.LANCZOS)
+    im.convert('RGB').save(dest, 'JPEG', quality=78, optimize=True, progressive=True)
+    return True
+
+
+def main(argv):
+    live = json.load(open(LIVE_JSON, encoding='utf-8'))
+    if argv[:1] == ['--missing']:
+        for i, s in enumerate(live['stories']):
+            if not (s.get('image') or {}).get('file'):
+                print(f'{i + 1:2}. {s.get("id")}  |  {s.get("kicker", "")}  |  {s["title"]}')
+        return 0
+    caption = None
+    if '--caption' in argv:
+        i = argv.index('--caption')
+        caption = argv[i + 1] if i + 1 < len(argv) else None
+        argv = argv[:i] + argv[i + 2:]
+    if len(argv) < 2:
+        print(__doc__)
+        return 1
+    sid, articles = argv[0], argv[1:]
+    story = next((s for s in live['stories'] if s.get('id') == sid), None)
+    if not story:
+        print(f'no live story with id "{sid}"; run with --missing to list them')
+        return 1
+    os.makedirs(os.path.join(LIVE, 'images'), exist_ok=True)
+    dest = os.path.join(LIVE, 'images', f'{sid}.jpg')
+    for article in articles:
+        name = lead_file(article)
+        if not name or not re.search(r'\.(jpe?g|png|webp|tiff?)$', name, re.I):
+            if name:
+                print(f'  {article}: lead image {name} is a drawing or map, not a photo')
+            continue
+        lic = licence(name)
+        if not lic:
+            continue
+        lic_name, author, desc, year = lic
+        try:
+            if not fetch_image(name, dest):
+                continue
+        except Exception as e:  # network or image error: try the next article
+            print(f'  {name}: could not download ({e})')
+            continue
+        cap = caption or (desc[:140] + (f' ({year})' if year and year not in desc else '') if desc else f'{article} ({year})' if year else article)
+        story['image'] = {'file': f'images/{sid}.jpg', 'caption': cap, 'credit': f'{author} / Wikimedia Commons, {lic_name}'}
+        with open(LIVE_JSON, 'w', encoding='utf-8') as f:
+            json.dump(live, f, ensure_ascii=False, indent=1)
+            f.write('\n')
+        print(f'photo set for {sid} from "{article}": {name}')
+        print(f'  caption: {cap}')
+        print(f'  credit:  {story["image"]["credit"]}')
+        print('Check the caption says plainly what the photo shows; to change it, run again with --caption "...".')
+        return 0
+    print(f'no usable photo for {sid} from: {", ".join(articles)}. Try other articles (the place, a landmark, the institution).')
+    return 1
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

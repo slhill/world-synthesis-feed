@@ -27,6 +27,8 @@ Who writes what:
 - **The morning paper, 05:36 Zurich** (a cloud scheduled task): the full sweep of every region. It writes the day's paper (`<date>/briefing.json` and the six-page PDF), reusing the ids of live stories it continues, emails the PDF, then merges the paper into the live list with `python3 tools/live.py adopt <date>`.
 - **The wire, every 10 minutes**: the publish workflow polls the outlets in `site/wire-feeds.json` and serves `wire.json`. Nothing is committed for it.
 
+The live desk gives stories photos with `python3 tools/photo.py <story-id> "<Wikipedia article>" …`, which takes the article's lead photo only if Wikimedia Commons shows it is public domain or Creative Commons, and records the credit. A new photo does not mark a story as updated.
+
 Both tasks finish with `python3 tools/live.py finish` (run by `adopt`), which fills in ids and times by comparing with the last published version, keeps each story's history of developments, retires stories nobody has updated for 36 hours (short items after 36 hours, Swiss, Vaud and Colombia items after 72), deletes unused photos after 14 days, checks every story has sources, and points `index.json` at the new version. It refuses to publish a list with errors.
 
 Each day's folder is that day's morning paper and stays as it was published.
