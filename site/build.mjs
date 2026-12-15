@@ -44,6 +44,16 @@ for (const e of index.editions ?? []) {
 // A real edition replaces the bundled sample on the public site.
 const real = editions.filter((e) => e.date !== 'sample');
 const shown = real.length ? real : editions;
+// The live story list, kept up to date around the clock, is the front page when there is one.
+let live = null;
+if (index.live?.json && existsSync(join(FEED, index.live.json))) {
+  try {
+    live = { date: 'live', date_long: 'Live', json: index.live.json, dir: dirname(index.live.json), briefing: JSON.parse(readFileSync(join(FEED, index.live.json), 'utf8')) };
+  } catch (err) {
+    console.warn(`skip live: ${err.message}`);
+  }
+}
+const shortDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Europe/Zurich' });
 
 const write = (path, data) => {
   mkdirSync(dirname(path), { recursive: true });
@@ -51,19 +61,20 @@ const write = (path, data) => {
 };
 
 const t0 = Date.now();
-for (const ed of shown) {
+for (const ed of live ? [live, ...shown] : shown) {
   const { briefing } = ed;
   const dir = join(OUT, ed.dir);
   const short = briefing.edition.date_long.replace(/^(\w{3})\w*/, '$1').replace(/(\d+ \w{3})\w*/, '$1');
   write(join(dir, 'index.html'), editionPage({ briefing, ed, site }));
-  write(join(dir, 'card.png'), await editionCard({ briefing, date: briefing.edition.date_long, host: site.host }));
+  const cardDate = ed === live ? shortDate(briefing.edition.updated ?? Date.now()) : briefing.edition.date_long;
+  write(join(dir, 'card.png'), await editionCard({ briefing, date: cardDate, host: site.host }));
   write(join(dir, 'globe.png'), editionGlobe(briefing));
   for (const [i, story] of briefing.stories.entries()) {
     const n = i + 1;
     // Live stories live at s/<id>/, so a shared link keeps pointing at the same story as the order changes.
     const sdir = join(dir, 's', decodeURIComponent(storySlug(story, i)));
     write(join(sdir, 'index.html'), storyPage({ briefing, story, n, ed, site }));
-    const img = await storyCards({ story, date: short, host: site.host });
+    const img = await storyCards({ story, date: ed === live && story.updated ? shortDate(story.updated) : short, host: site.host });
     write(join(sdir, 'card.png'), img.card);
     write(join(sdir, 'share.png'), img.share);
     write(join(sdir, 'map.png'), img.hero);
@@ -72,7 +83,7 @@ for (const ed of shown) {
 }
 
 if (shown.length) {
-  const latest = shown[0];
+  const latest = live ?? shown[0];
   write(join(OUT, 'index.html'), editionPage({ briefing: latest.briefing, ed: latest, site, isFront: true }));
   write(join(OUT, 'archive', 'index.html'), archivePage({ editions: shown, site }));
 }

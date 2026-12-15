@@ -1,50 +1,60 @@
 {
-  "updated": "2026-12-15T05:20:00Z",
-  "editions": [
-    {
-      "date": "2026-12-15",
-      "date_long": "Tuesday 15 December 2026",
-      "headlines": [
-        "Moscow and Kyiv confirm three holiday truces; Putin hardens peace terms",
-        "Iran hits a Kuwaiti air base used by US forces; tankers burn off Hormuz",
-        "AI-driven hackers breach NASA and some 80 US government bodies"
-      ],
-      "json": "2026-12-15/briefing.json",
-      "pdf": "2026-12-15/World Synthesis 2026-12-15.pdf"
-    },
-    {
-      "date": "2026-12-14",
-      "date_long": "Monday 14 December 2026",
-      "headlines": [
-        "Trump opens the G20 at his Doral resort; Putin on video, Ukraine and South Africa out",
-        "UN envoy meets Sudan's wanted Islamist chief; Norway sees a peace opening",
-        "Jordan and Israel's foreign ministers speak for the first time since 2023"
-      ],
-      "json": "2026-12-14/briefing.json",
-      "pdf": "2026-12-14/World Synthesis 2026-12-14.pdf"
-    },
-    {
-      "date": "2026-12-13",
-      "date_long": "Sunday 13 December 2026",
-      "headlines": [
-        "Houthis say Saudi strikes killed 57 at a Saada prison and nine in a house; drones hit Aden",
-        "Belgium's government falls and the EU calls off its December budget summit, stalling Ukraine's loan",
-        "Trump presses Kyiv to “make a deal” as Kherson loses its main heating plant"
-      ],
-      "json": "2026-12-13/briefing.json",
-      "pdf": "2026-12-13/World Synthesis 2026-12-13.pdf",
-      "updated": "2026-12-13T22:55:00Z"
-    },
-    {
-      "date": "2026-12-12",
-      "date_long": "Saturday 12 December 2026",
-      "headlines": [
-        "Moscow and Kyiv back holiday truces; Kyiv says drones killed 25 on buses.",
-        "Eisenkot's minority government ends the Netanyahu era in Israel.",
-        "Kabila-led rebels push toward Uvira; Congo's Ebola cases pass 13,000."
-      ],
-      "json": "2026-12-12/briefing.json",
-      "pdf": "2026-12-12/World Synthesis 2026-12-12.pdf"
-    }
+ "updated": "2026-12-15T05:20:00Z",
+ "editions": [
+  {
+   "date": "2026-12-15",
+   "date_long": "Tuesday 15 December 2026",
+   "headlines": [
+    "Moscow and Kyiv confirm three holiday truces; Putin hardens peace terms",
+    "Iran hits a Kuwaiti air base used by US forces; tankers burn off Hormuz",
+    "AI-driven hackers breach NASA and some 80 US government bodies"
+   ],
+   "json": "2026-12-15/briefing.json",
+   "pdf": "2026-12-15/World Synthesis 2026-12-15.pdf"
+  },
+  {
+   "date": "2026-12-14",
+   "date_long": "Monday 14 December 2026",
+   "headlines": [
+    "Trump opens the G20 at his Doral resort; Putin on video, Ukraine and South Africa out",
+    "UN envoy meets Sudan's wanted Islamist chief; Norway sees a peace opening",
+    "Jordan and Israel's foreign ministers speak for the first time since 2023"
+   ],
+   "json": "2026-12-14/briefing.json",
+   "pdf": "2026-12-14/World Synthesis 2026-12-14.pdf"
+  },
+  {
+   "date": "2026-12-13",
+   "date_long": "Sunday 13 December 2026",
+   "headlines": [
+    "Houthis say Saudi strikes killed 57 at a Saada prison and nine in a house; drones hit Aden",
+    "Belgium's government falls and the EU calls off its December budget summit, stalling Ukraine's loan",
+    "Trump presses Kyiv to “make a deal” as Kherson loses its main heating plant"
+   ],
+   "json": "2026-12-13/briefing.json",
+   "pdf": "2026-12-13/World Synthesis 2026-12-13.pdf",
+   "updated": "2026-12-13T22:55:00Z"
+  },
+  {
+   "date": "2026-12-12",
+   "date_long": "Saturday 12 December 2026",
+   "headlines": [
+    "Moscow and Kyiv back holiday truces; Kyiv says drones killed 25 on buses.",
+    "Eisenkot's minority government ends the Netanyahu era in Israel.",
+    "Kabila-led rebels push toward Uvira; Congo's Ebola cases pass 13,000."
+   ],
+   "json": "2026-12-12/briefing.json",
+   "pdf": "2026-12-12/World Synthesis 2026-12-12.pdf"
+  }
+ ],
+ "live": {
+  "json": "live/briefing.json",
+  "updated": "2026-12-15T12:35:00Z",
+  "stories": 8,
+  "headlines": [
+   "Moscow and Kyiv confirm holiday truces as Putin hardens terms",
+   "Iran strikes Kuwaiti air base used by US forces as tankers burn",
+   "AI-driven hackers breach NASA and some 80 US government bodies"
   ]
+ }
 }

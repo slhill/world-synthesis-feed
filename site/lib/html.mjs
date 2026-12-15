@@ -388,7 +388,7 @@ ${topbar(root, `<a class="date" href="${root}archive/">Archive</a>`)}
 <main class="edition">
 <div class="masthead">
 <div>
-<p class="kicker">${live ? `<span class="live"><i></i>Live</span> Updated ${localTime(e.updated)} · ${esc(e.date_long)}` : esc(e.date_long)}</p>
+<p class="kicker">${live ? `<span class="live"><i></i>Live</span> Updated ${localTime(e.updated)}${e.date_long !== 'Live' ? ` · ${esc(e.date_long)}` : ''}${e.paper ? ` · <a href="${root}${esc(e.paper)}/">This morning’s paper</a>` : ''}` : esc(e.date_long)}</p>
 <h1>The world, read in its own <em>languages.</em></h1>
 ${e.coverage ? `<p class="coverage">${esc(e.coverage)}</p>` : ''}
 </div>
@@ -397,7 +397,7 @@ ${e.coverage ? `<p class="coverage">${esc(e.coverage)}</p>` : ''}
 ${brief ? `<section><h2 class="eyebrow">Today in brief</h2><ol class="brief">${brief}</ol></section>` : ''}
 ${live ? `<section id="wire" hidden><h2 class="eyebrow wire-eyebrow">Latest · from the wire</h2><h3 class="sub">Just in</h3><p class="note"></p><ul class="items wire"></ul></section>` : ''}
 ${shareBar({ url, title: `The World Synthesis · ${e.date_long}`, image: `${prefix}card.png`, text: `The world press, read in its own languages: ${e.date_long}`, what: 'edition' })}
-<section><h2 class="eyebrow">Top stories</h2><h3 class="sub">What happened</h3><div class="cards">${cards}</div></section>
+<section><h2 class="eyebrow">Top stories</h2><h3 class="sub">${e.date_long === 'Live' ? 'What is happening' : 'What happened'}</h3><div class="cards">${cards}</div></section>
 ${section('missing', 'Under the radar', 'Missing from the world’s front pages', missing)}
 ${section('world', 'Around the world', 'Elsewhere today', world)}
 ${section('opinion', 'Opinion', 'What commentators are arguing', items(briefing.opinion, 'opinion'))}

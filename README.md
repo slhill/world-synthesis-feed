@@ -10,15 +10,26 @@ Public feed for the World Synthesis reader app. A daily cloud routine writes eac
 | `<YYYY-MM-DD>/World Synthesis <YYYY-MM-DD>.pdf` | The six-page A4 PDF |
 | `history.json` | A condensed list of the stories in the last 14 editions, so the routine never repeats one |
 
-## Live news
+## Live news: stories first, the morning paper on top
 
-World Synthesis is live, not a once-a-day paper. Each day still has its own folder, but today's folder is rewritten through the day:
+World Synthesis is built from live stories, kept up to date around the clock. The daily paper is a snapshot taken from them each morning.
 
-- **05:36 Zurich, the full sweep:** the routine reads every region, writes the day's `briefing.json` from scratch (carrying continuing stories over with their `id`), renders the PDF and emails the morning digest.
-- **Hourly from 06:36 to 23:36, update passes:** the routine reads today's `briefing.json` and the wire, follows developing stories, adds significant new ones, retires stale ones, and rewrites `briefing.json`. No PDF or email.
-- **Every 10 minutes, the wire:** the publish workflow polls the outlets in `site/wire-feeds.json` and serves `wire.json`. Nothing is committed for it.
+| Path | What it is |
+| --- | --- |
+| `live/briefing.json` | The live list: every story still developing, ranked, most important first. Same shape as a day's `briefing.json`, so the app and the website show it with the same code |
+| `live/images/*.jpg` | Its photos |
+| `archive/<YYYY-MM-DD>.json` | Stories that left the live list that day (`{ "date", "stories", "missing" }`), so links to them keep working |
+| `index.json` → `live` | `{ "json": "live/briefing.json", "updated", "stories", "headlines" }`; `updated` changes whenever the live list does |
 
-Once the day ends, its folder is that day's archive.
+Who writes what:
+
+- **The live desk, hourly around the clock** (a cloud scheduled task, at :06 past each hour except 05 and 06 Zurich, when the morning paper runs): reads the wire and outlets in every region, follows developing stories, adds significant new ones, re-ranks the list and publishes it. No PDF and no email.
+- **The morning paper, 05:36 Zurich** (a cloud scheduled task): the full sweep of every region. It writes the day's paper (`<date>/briefing.json` and the six-page PDF), reusing the ids of live stories it continues, emails the PDF, then merges the paper into the live list with `python3 tools/live.py adopt <date>`.
+- **The wire, every 10 minutes**: the publish workflow polls the outlets in `site/wire-feeds.json` and serves `wire.json`. Nothing is committed for it.
+
+Both tasks finish with `python3 tools/live.py finish` (run by `adopt`), which fills in ids and times by comparing with the last published version, keeps each story's history of developments, retires stories nobody has updated for 36 hours (short items after 36 hours, Swiss, Vaud and Colombia items after 72), deletes unused photos after 14 days, checks every story has sources, and points `index.json` at the new version. It refuses to publish a list with errors.
+
+Each day's folder is that day's morning paper and stays as it was published.
 
 ### Live fields in briefing.json
 
@@ -33,7 +44,7 @@ All optional, so older days still read correctly.
 | `stories[].whats_new` | One sentence on the latest development, set when the story changed after it was published |
 | `stories[].updates` | Earlier developments, newest first, at most 8: `[{ "time": "<ISO>", "text": "…" }]` |
 
-`index.json` entries gain `updated`, copied from `edition.updated`, so the app knows when to fetch a day again.
+In the live list every item in `missing`, `business`, `science`, `roundup`, `swiss`, `local` and `colombia` also has `id`, `published` and `updated`. `edition.paper` names the morning paper the list last took in.
 
 ### wire.json
 
@@ -47,7 +58,7 @@ Newest first, the last 36 hours, at most 500 items. `time` is the outlet's publi
 
 ## How an edition gets published
 
-The routine pushes to a `claude/…` branch. The `publish` workflow checks that only feed files changed (`<date>/…`, `index.json`, `history.json`), merges the branch into `main`, deletes it and deploys Pages. A push straight to `main` just redeploys.
+The cloud tasks push to a `claude/…` branch. The `publish` workflow checks that only feed files changed (`<date>/…`, `live/…`, `archive/…`, `index.json`, `history.json`), merges the branch into `main`, deletes it and deploys Pages. A push straight to `main` just redeploys.
 
 ## history.json
 

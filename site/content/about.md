@@ -6,7 +6,7 @@ The World Synthesis is a daily briefing on world news, built from what newspaper
 
 ## Written by AI, with sources named
 
-Each morning an AI model reads more than 40 outlets across every region, compares their coverage and writes the front page in its own words. Every hour from 07:36 to 23:36 Swiss time it checks again, follows developing stories and adds significant new ones. No human edits it before it is published.
+An AI model follows the news around the clock. Every hour it reads outlets across every region, compares their coverage, follows developing stories and adds significant new ones, in its own words. Each morning at 05:36 Swiss time it reads more than 40 outlets in depth and puts together the morning paper, a six-page edition of the day's most important stories. No human edits it before it is published.
 
 The "Just in" list on the front page is different: it shows the newest headlines straight from about 50 outlets' own feeds, updated every 10 minutes, in their own languages. Those headlines are the outlets' own, not checked or compared.
 

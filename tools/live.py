@@ -1,0 +1,398 @@
+#!/usr/bin/env python3
+"""Keeps the live story list (live/briefing.json) in order.
+
+The live desk and the morning paper edit live/briefing.json, then run one of:
+
+  python3 tools/live.py finish          stamp times, keep update histories, retire stale
+                                        stories, check everything, point index.json at it
+  python3 tools/live.py adopt <date> [<published>]
+                                        merge the morning paper <date>/briefing.json into
+                                        the live list (gives its stories ids), then finish
+  python3 tools/live.py check           only check; changes nothing
+
+All commands print what they did. On any error they print it, change nothing and exit 1.
+
+live/briefing.json has the same shape as a day's briefing.json, so the app and the
+website show it with the same code. Its "stories" are ranked, most important first.
+Every story and every item in missing, business, science, roundup, swiss, local and
+colombia carries "id", "published" and "updated" (ISO 8601 UTC); stories may carry
+"whats_new" and "updates". Photos live in live/images/.
+
+Times are filled in here, by comparing with the last published version (git HEAD), so
+the desk never has to get them right by hand:
+  - an item that is new gets published = updated = now;
+  - an item whose content changed gets updated = now;
+  - when a story's whats_new changes, the old one moves into "updates" (newest first, 8 at most).
+Stories not updated for RETIRE_HOURS move to archive/<date>.json; short items are dropped
+after ITEM_HOURS (the morning papers keep them).
+"""
+import copy
+import datetime as dt
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LIVE = os.path.join(ROOT, 'live')
+LIVE_JSON = os.path.join(LIVE, 'briefing.json')
+ARCHIVE = os.path.join(ROOT, 'archive')
+INDEX = os.path.join(ROOT, 'index.json')
+
+RETIRE_HOURS = 36       # a story nobody has updated for this long leaves the live list
+ITEM_HOURS = 36         # short items (roundup, business, science…) are kept this long
+PANEL_HOURS = 72        # Swiss, Lausanne & Vaud and Colombia items move more slowly
+MAX_STORIES = 30
+MAX_UPDATES = 8
+IMAGE_DAYS = 14         # photos no longer used are deleted after this many days
+
+ITEM_LISTS = ['missing', 'business', 'science', 'roundup', 'swiss', 'local', 'colombia']
+PANELS = {'swiss', 'local', 'colombia'}
+TIME_KEYS = {'published', 'updated', 'updates', 'score'}
+ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
+ISO_RE = re.compile(r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$')
+STOP = set('a an the of in on at to for and or but as by with from after over into is are was were be '
+           'its it this that their his her says say said new more than'.split())
+
+
+def now_iso():
+    return dt.datetime.now(dt.timezone.utc).replace(second=0, microsecond=0).strftime('%Y-%m-%dT%H:%M:00Z')
+
+
+def parse(iso):
+    try:
+        return dt.datetime.strptime(iso.replace('Z', ''), '%Y-%m-%dT%H:%M:%S' if iso.count(':') == 2 else '%Y-%m-%dT%H:%M').replace(tzinfo=dt.timezone.utc)
+    except Exception:
+        return None
+
+
+def load(path, default=None):
+    if not os.path.exists(path):
+        return default
+    with open(path, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def save(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    os.replace(tmp, path)
+
+
+def published_version():
+    """live/briefing.json as last committed, or an empty list."""
+    try:
+        out = subprocess.run(['git', 'show', 'HEAD:live/briefing.json'], cwd=ROOT, capture_output=True, check=True)
+        return json.loads(out.stdout.decode('utf-8'))
+    except Exception:
+        return {}
+
+
+def slug(text, taken):
+    t = unicodedata.normalize('NFKD', text or '').encode('ascii', 'ignore').decode().lower()
+    words = [w for w in re.findall(r'[a-z0-9]+', t) if w not in STOP and (len(w) > 1 or w.isdigit())][:6] or ['story']
+    base = '-'.join(words)
+    s, n = base, 2
+    while s in taken:
+        s, n = f'{base}-{n}', n + 1
+    taken.add(s)
+    return s
+
+
+def content(item):
+    return json.dumps({k: v for k, v in item.items() if k not in TIME_KEYS}, sort_keys=True, ensure_ascii=False)
+
+
+def empty_live():
+    return {'edition': {'title': 'The World Synthesis', 'tagline': 'A live reading of the world press, in its own languages',
+                        'date_long': 'Live', 'edition_label': 'Live'},
+            'stories': [], **{k: [] for k in ITEM_LISTS}}
+
+
+# ---------- checks ----------
+
+def check(live):
+    errs = []
+    if not isinstance(live.get('stories'), list):
+        return ['"stories" must be a list']
+    ids = set()
+    for where, items in [('stories', live['stories'])] + [(k, live.get(k) or []) for k in ITEM_LISTS]:
+        for i, it in enumerate(items):
+            label = f'{where}[{i}] ({it.get("id") or it.get("title") or it.get("where") or "?"})'
+            sid = it.get('id')
+            if not sid or not ID_RE.match(sid):
+                errs.append(f'{label}: "id" must be lowercase words joined by hyphens')
+            elif sid in ids:
+                errs.append(f'{label}: id "{sid}" is used twice')
+            ids.add(sid)
+            for k in ('published', 'updated'):
+                if it.get(k) and not ISO_RE.match(it[k]):
+                    errs.append(f'{label}: "{k}" must look like 2026-12-15T09:36:00Z')
+            if where == 'stories':
+                for k in ('title', 'kicker'):
+                    if not it.get(k):
+                        errs.append(f'{label}: needs "{k}"')
+                if not it.get('facts'):
+                    errs.append(f'{label}: needs "facts"')
+                if not it.get('links'):
+                    errs.append(f'{label}: needs at least one entry in "links"')
+            elif not (it.get('text') or it.get('title')):
+                errs.append(f'{label}: needs "text"')
+            img = it.get('image')
+            if img:
+                f = img.get('file', '')
+                if not f.startswith('images/') or not os.path.exists(os.path.join(LIVE, f)):
+                    errs.append(f'{label}: photo "{f}" is not in live/images/')
+                if not img.get('credit'):
+                    errs.append(f'{label}: photo needs a "credit"')
+            for link in (it.get('links') or []) + [l for v in (it.get('views') or []) for l in (v.get('links') or [])]:
+                if not str(link.get('url', '')).startswith('http'):
+                    errs.append(f'{label}: a link has no real URL')
+    if len(live['stories']) > MAX_STORIES:
+        errs.append(f'{len(live["stories"])} stories; keep at most {MAX_STORIES} (drop or merge the weakest)')
+    return errs
+
+
+# ---------- stamping and retiring ----------
+
+def stamp(live, before, now, log):
+    """Fills ids and times by comparing with the published version."""
+    taken = {it.get('id') for k in ['stories'] + ITEM_LISTS for it in (live.get(k) or []) if it.get('id')}
+    for key in ['stories'] + ITEM_LISTS:
+        old = {it.get('id'): it for it in (before.get(key) or []) if it.get('id')}
+        for it in live.get(key) or []:
+            if not it.get('id'):
+                it['id'] = slug(it.get('title') or f"{it.get('where', '')} {it.get('text', '')}", taken)
+            prev = old.get(it['id'])
+            if prev is None:
+                it.setdefault('published', now)
+                it.setdefault('updated', it['published'])
+                if key == 'stories':
+                    log['new'].append(it['id'])
+                continue
+            it['published'] = prev.get('published') or it.get('published') or now
+            if content(it) != content(prev):
+                if not it.get('updated') or it.get('updated') == prev.get('updated'):
+                    it['updated'] = now
+                if key == 'stories':
+                    log['updated'].append(it['id'])
+            else:
+                it['updated'] = prev.get('updated') or it.get('updated') or it['published']
+            if key == 'stories':
+                updates = it.get('updates') if it.get('updates') is not None else list(prev.get('updates') or [])
+                old_new = prev.get('whats_new')
+                if old_new and old_new != it.get('whats_new') and not any(u.get('text') == old_new for u in updates):
+                    updates.insert(0, {'time': prev.get('updated') or prev.get('published'), 'text': old_new})
+                if updates:
+                    it['updates'] = updates[:MAX_UPDATES]
+
+
+def retire(live, now, log):
+    t_now = parse(now)
+    keep, gone = [], []
+    for s in live['stories']:
+        t = parse(s.get('updated') or s.get('published') or now)
+        (gone if t and (t_now - t).total_seconds() > RETIRE_HOURS * 3600 else keep).append(s)
+    live['stories'] = keep
+    retired_missing = []
+    for key in ITEM_LISTS:
+        hours = PANEL_HOURS if key in PANELS else ITEM_HOURS
+        kept = []
+        for it in live.get(key) or []:
+            t = parse(it.get('updated') or it.get('published') or now)
+            if t and (t_now - t).total_seconds() > hours * 3600:
+                if key == 'missing':
+                    retired_missing.append(it)
+                log['dropped'].append(f'{key}:{it["id"]}')
+            else:
+                kept.append(it)
+        live[key] = kept
+    if gone or retired_missing:
+        day = now[:10]
+        path = os.path.join(ARCHIVE, f'{day}.json')
+        arch = load(path, {'date': day, 'stories': [], 'missing': []})
+        for name, items in (('stories', gone), ('missing', retired_missing)):
+            have = {s['id'] for s in arch.get(name, [])}
+            for s in items:
+                s = copy.deepcopy(s)
+                if s.get('image', {}).get('file', '').startswith('images/'):
+                    s['image']['file'] = '../live/' + s['image']['file']
+                if s['id'] not in have:
+                    arch.setdefault(name, []).append(s)
+        log['archive'] = (path, arch)
+        log['retired'] = [s['id'] for s in gone]
+
+
+def prune_images(live, now):
+    """Deletes photos that neither the live list nor a recent archive day uses."""
+    folder = os.path.join(LIVE, 'images')
+    if not os.path.isdir(folder):
+        return []
+    used = set()
+
+    def collect(doc, prefix):
+        for key in ['stories'] + ITEM_LISTS:
+            for it in doc.get(key) or []:
+                f = (it.get('image') or {}).get('file', '')
+                if f.startswith(prefix):
+                    used.add(f[len(prefix):])
+    collect(live, 'images/')
+    cutoff = parse(now) - dt.timedelta(days=IMAGE_DAYS)
+    if os.path.isdir(ARCHIVE):
+        for name in os.listdir(ARCHIVE):
+            day = parse(name[:10] + 'T00:00')
+            if day and day >= cutoff:
+                collect(load(os.path.join(ARCHIVE, name), {}), '../live/images/')
+    removed = []
+    for name in os.listdir(folder):
+        p = os.path.join(folder, name)
+        age = dt.datetime.now(dt.timezone.utc).timestamp() - os.path.getmtime(p)
+        if name not in used and age > IMAGE_DAYS * 86400:
+            os.remove(p)
+            removed.append(name)
+    return removed
+
+
+def finish(live, now=None, quiet=False):
+    now = now or now_iso()
+    before = published_version()
+    log = {'new': [], 'updated': [], 'retired': [], 'dropped': []}
+    live = copy.deepcopy(live)
+    base = empty_live()
+    for k, v in base.items():
+        live.setdefault(k, v)
+    live['edition'] = {**base['edition'], **{k: v for k, v in live['edition'].items() if k not in ('date_long', 'edition_label')}}
+    stamp(live, before, now, log)
+    retire(live, now, log)
+    errs = check(live)
+    if errs:
+        print('Not published. Fix these and run it again:')
+        for e in errs:
+            print('  -', e)
+        sys.exit(1)
+    changed = content_of(live) != content_of(before)
+    if changed or not live['edition'].get('updated'):
+        live['edition']['updated'] = now
+    save(LIVE_JSON, live)
+    if 'archive' in log:
+        save(*log['archive'])
+    index = load(INDEX, {'editions': []})
+    index['live'] = {'json': 'live/briefing.json', 'updated': live['edition']['updated'],
+                     'stories': len(live['stories']),
+                     'headlines': [s['title'] for s in live['stories'][:3]]}
+    save(INDEX, index)
+    removed = prune_images(live, now)
+    if not quiet:
+        print(f'live/briefing.json: {len(live["stories"])} stories, version {live["edition"]["updated"]}'
+              + ('' if changed else ' (nothing changed)'))
+        for k in ('new', 'updated', 'retired'):
+            if log[k]:
+                print(f'  {k}: {", ".join(log[k])}')
+        if log['dropped']:
+            print(f'  short items dropped (older than {ITEM_HOURS}/{PANEL_HOURS} h): {len(log["dropped"])}')
+        if removed:
+            print(f'  unused photos deleted: {", ".join(removed)}')
+    return live
+
+
+def content_of(doc):
+    return json.dumps({k: [content(i) for i in doc.get(k) or []] if isinstance(doc.get(k), list) else doc.get(k)
+                       for k in ['stories', 'markets', 'opinion', 'week'] + ITEM_LISTS}, sort_keys=True, ensure_ascii=False)
+
+
+# ---------- adopting the morning paper ----------
+
+def adopt(date, now=None, at=None):
+    """at: when the paper came out (defaults to now); its new stories count as published then."""
+    now = now or now_iso()
+    at = at or now
+    paper_path = os.path.join(ROOT, date, 'briefing.json')
+    paper = load(paper_path)
+    if not paper:
+        print(f'Not published: {paper_path} not found')
+        sys.exit(1)
+    live = load(LIVE_JSON) or empty_live()
+    taken = {it.get('id') for k in ['stories'] + ITEM_LISTS for it in (live.get(k) or []) + (paper.get(k) or []) if it.get('id')}
+
+    def bring_image(it):
+        img = it.get('image')
+        if not img or not img.get('file', '').startswith('images/'):
+            return
+        src = os.path.join(ROOT, date, img['file'])
+        if not os.path.exists(src):
+            it.pop('image')
+            return
+        name = os.path.basename(src)
+        dst = os.path.join(LIVE, 'images', name)
+        if os.path.exists(dst) and open(dst, 'rb').read() != open(src, 'rb').read():
+            name = f'{date}-{name}'
+            dst = os.path.join(LIVE, 'images', name)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        shutil.copyfile(src, dst)
+        it['image'] = {**img, 'file': f'images/{name}'}
+
+    # The paper's stories lead, in its order; live stories it did not carry follow.
+    paper_changed = False
+    for key in ['stories'] + ITEM_LISTS:
+        for it in paper.get(key) or []:
+            if not it.get('id'):
+                it['id'] = slug(it.get('title') or f"{it.get('where', '')} {it.get('text', '')}", taken)
+                paper_changed = True
+    old = {s['id']: s for s in live.get('stories', [])}
+    stories = []
+    for s in paper.get('stories', []):
+        s = copy.deepcopy(s)
+        bring_image(s)
+        if old.pop(s['id'], None) is None:
+            s.setdefault('published', at)  # finish() keeps a continuing story's first-published time
+        stories.append(s)
+    live['stories'] = stories + [s for s in live.get('stories', []) if s['id'] in old]
+    for key in ITEM_LISTS:
+        mine = []
+        for it in paper.get(key) or []:
+            it = copy.deepcopy(it)
+            bring_image(it)
+            it.setdefault('published', at)
+            mine.append(it)
+        ids = {it['id'] for it in mine}
+        live[key] = mine + [it for it in live.get(key) or [] if it['id'] not in ids]
+    for key in ('markets', 'opinion', 'week', 'swiss_chart', 'swiss_line', 'local_chart', 'local_line',
+                'colombia_chart', 'colombia_line'):
+        if paper.get(key) is not None:
+            live[key] = paper[key]
+    live.setdefault('edition', {})['paper'] = date
+    if paper_changed:
+        save(paper_path, paper)
+        print(f'{date}/briefing.json: gave its stories and items ids')
+    finish(live, now)
+
+
+def main():
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'check':
+        live = load(LIVE_JSON)
+        errs = check(live) if live else ['live/briefing.json not found']
+        print('\n'.join(f'  - {e}' for e in errs) if errs else 'live/briefing.json is fine')
+        sys.exit(1 if errs else 0)
+    if cmd == 'finish':
+        live = load(LIVE_JSON)
+        if not live:
+            print('Not published: live/briefing.json not found')
+            sys.exit(1)
+        finish(live)
+        return
+    if cmd == 'adopt' and len(sys.argv) > 2:
+        adopt(sys.argv[2], at=sys.argv[3] if len(sys.argv) > 3 else None)
+        return
+    print(__doc__)
+    sys.exit(2)
+
+
+if __name__ == '__main__':
+    main()

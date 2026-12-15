@@ -17,7 +17,7 @@ jobs:
   merge:
     if: startsWith(github.ref, 'refs/heads/claude/')
     runs-on: ubuntu-latest
-    # Merges run one at a time (editions arrive about hourly, so none wait long enough to be replaced).
+    # Merges run one at a time (the live desk publishes about hourly, so none wait long enough to be replaced).
     concurrency:
       group: merge
       cancel-in-progress: false
@@ -27,7 +27,7 @@ jobs:
           fetch-depth: 0
       - name: Allow only feed files
         run: |
-          bad=$(git diff --name-only origin/main...HEAD | grep -v -E '^([0-9]{4}-[0-9]{2}-[0-9]{2}/|index\.json$|history\.json$)' || true)
+          bad=$(git diff --name-only origin/main...HEAD | grep -v -E '^([0-9]{4}-[0-9]{2}-[0-9]{2}/|live/|archive/|index\.json$|history\.json$)' || true)
           if [ -n "$bad" ]; then
             echo "Not publishing: these files are outside the feed:"; echo "$bad"; exit 1
           fi
