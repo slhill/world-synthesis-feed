@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-15",
-  "updated": "2026-12-15T16:02:00Z"
+  "updated": "2026-12-15T16:07:00Z"
  },
  "stories": [
   {
@@ -619,9 +619,10 @@
   {
    "score": 26,
    "kicker": "Latin America · Colombia",
-   "status": "New",
-   "title": "Gunmen kill 15 at a gathering in Colombia's Cauca",
+   "status": "Developing",
+   "title": "Attacks in Cauca: 15 killed at a gathering, 50+ hurt in Inzá blast",
    "facts": [
+    "On Tuesday an explosion in the main square of Inzá, in Cauca, during a town festival and agricultural fair, injured more than 50 civilians, according to Mayor Delio Trujillo. He says it may have been a motorbike bomb or drones; some reports say a police station was the target. No group has claimed it. President Abelardo De la Espriella blames \"narco-terrorists\" who used drones, and ordered a coordinated security response.",
     "Armed men arrived in two pick-ups and opened fire on a gathering at a house in Yarumales, in the municipality of Padilla, overnight from Sunday to Monday. The local count was 13 dead; two more died in hospital, El Espectador reported. The Ombudsman says most victims were young.",
     "Military sources blame the Dagoberto Ramos unit of FARC dissidents under \"Iván Mordisco\", in a feud with a local gang; investigators have not confirmed a motive."
    ],
@@ -696,6 +697,17 @@
    },
    "links": [
     {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
+     "title": "More than 50 injured in explosion at village festival in Colombia"
+    },
+    {
+     "outlet": "Demócrata",
+     "url": "https://www.democrata.es/en/international/at-least-50-injured-by-an-explosion-in-inza-during-festivities-in-the-colombian-municipality/",
+     "lang": "Spanish",
+     "title": "Explosion in Inzá leaves at least 50 injured in Cauca"
+    },
+    {
      "outlet": "El Espectador",
      "url": "https://www.elespectador.com/judicial/masacre-en-padilla-aumenta-a-15-el-numero-de-victimas-mortales-tras-ataque/",
      "lang": "Spanish",
@@ -706,22 +718,17 @@
      "url": "https://www.elespectador.com/judicial/masacre-en-padilla-autoridades-senalan-a-disidencias-por-asesinato-de-13-personas/",
      "lang": "Spanish",
      "title": "Authorities point to dissidents"
-    },
-    {
-     "outlet": "El Tiempo",
-     "url": "https://www.eltiempo.com/justicia/delitos/con-la-de-padilla-cauca-colombia-acumula-119-masacres-en-lo-que-va-del-2026-segun-indepaz-3609222",
-     "lang": "Spanish",
-     "title": "Colombia reaches 119 massacres in 2026, says Indepaz"
     }
    ],
    "id": "gunmen-kill-15-gathering-colombia-cauca",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T16:07:00Z",
    "image": {
     "file": "images/gunmen-kill-15-gathering-colombia-cauca.jpg",
     "caption": "Popayán, capital of Cauca department, at sunset (2020)",
     "credit": "Junior Segura fotografía / Wikimedia Commons, CC0"
-   }
+   },
+   "whats_new": "On Tuesday, an explosion at a festival in Inzá, Cauca, injured more than 50 people, a day after the Padilla massacre."
   },
   {
    "score": 25,
@@ -1377,6 +1384,21 @@
    "id": "sika-jumps-3-while-pharma-drags",
    "published": "2026-12-15T05:20:00Z",
    "updated": "2026-12-15T05:20:00Z"
+  },
+  {
+   "field": "Trade",
+   "where": "India · EU",
+   "title": "India and the EU set to sign free trade deal on Wednesday",
+   "text": "Prime Minister Narendra Modi is due in Brussels on 16 December to sign the agreement, concluded in January. Duty-free access to the EU for 93% of Indian exports is planned; it still needs European Parliament consent and is expected to take effect in early 2027.",
+   "links": [
+    {
+     "outlet": "Outlook India",
+     "url": "https://www.outlookindia.com/national/india-eu-trade-pact-likely-to-be-signed-on-december-16"
+    }
+   ],
+   "id": "india-eu-set-sign-free-trade",
+   "published": "2026-12-15T16:07:00Z",
+   "updated": "2026-12-15T16:07:00Z"
   }
  ],
  "science": [
