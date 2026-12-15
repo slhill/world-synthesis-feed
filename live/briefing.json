@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-15",
-  "updated": "2026-12-15T15:07:00Z"
+  "updated": "2026-12-15T15:59:00Z"
  },
  "stories": [
   {
@@ -1034,6 +1034,65 @@
    "whats_new": "On Saturday, a judge was named to investigate the Dahr al-Baydar case while Hezbollah vowed to protest without a time limit.",
    "published": "2026-12-15T15:07:00Z",
    "updated": "2026-12-15T15:07:00Z"
+  },
+  {
+   "kicker": "South Asia · Mine disaster",
+   "status": "Day 3",
+   "score": 24,
+   "title": "Methane blast at Chinakuri coal mine leaves dozens trapped near Asansol",
+   "whats_new": "On Sunday evening, a methane explosion hit the Chinakuri No. 3 colliery in West Bengal, trapping dozens of workers.",
+   "facts": [
+    "An explosion, suspected to be methane, hit the Chinakuri No. 3 colliery at Kulti near Asansol, West Bengal, at about 7 pm on Sunday 13 December during the second shift. An official said 82 workers were on shift, 48 were believed trapped and four were brought out to hospital; reports differ on whether one or two people died, and some Indian outlets cite 57 missing.",
+    "Eastern Coalfields Limited says a rescue team entered the mine, and mines-safety officials, fire crews and police are at the site. Rescuers need protective gear because of possible high methane levels. The cause has not been confirmed; the incident recalls the 1958 Chinakuri explosion, which killed about 180 people."
+   ],
+   "views": [
+    {
+     "who": "Eastern Coalfields Limited and state officials:",
+     "view": "stress the rescue effort and say they cannot confirm who is alive until workers are brought out; the cause is unconfirmed.",
+     "links": [
+      {
+       "outlet": "Outlook India",
+       "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue",
+       "title": "Bengal coal mine blast: over 70 workers feared trapped in Asansol, four rescued"
+      }
+     ]
+    },
+    {
+     "who": "Unions and residents (via Swiss outlet blue News):",
+     "view": "criticise safety measures and demand a thorough investigation; the outlet reports the mine passed from state-owned ECL to a private operator about six months ago.",
+     "links": [
+      {
+       "outlet": "blue News",
+       "url": "https://www.bluewin.ch/en/news/explosion-in-indian-coal-mine-dozens-missing-li.3710387",
+       "title": "Explosion in Indian coal mine: dozens missing"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Outlook India",
+     "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue",
+     "title": "Bengal coal mine blast: over 70 workers feared trapped in Asansol, four rescued"
+    },
+    {
+     "outlet": "blue News",
+     "url": "https://www.bluewin.ch/en/news/explosion-in-indian-coal-mine-dozens-missing-li.3710387",
+     "title": "Explosion in Indian coal mine: dozens missing"
+    }
+   ],
+   "place": {
+    "lon": 86.88,
+    "lat": 23.7,
+    "label": "Kulti, near Asansol",
+    "span": 9,
+    "highlight": [
+     "India"
+    ]
+   },
+   "id": "methane-blast-chinakuri-coal-mine-asansol",
+   "published": "2026-12-15T15:59:00Z",
+   "updated": "2026-12-15T15:59:00Z"
   }
  ],
  "missing": [
