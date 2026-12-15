@@ -348,9 +348,10 @@ export function editionPage({ briefing, ed, site, isFront }) {
   const cards = briefing.stories
     .map((s, i) => {
       const t = tintOf({ kicker: s.kicker, place: s.place });
-      // The lead shows its photo when the routine found a freely licensed one, as in the PDF.
-      const pic = i === 0 && s.image?.file ? `${prefix}${s.image.file}` : `${storyLink(i)}map.png`;
-      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyLink(i)}" style="--t:${t}"><img src="${esc(pic)}" width="1600" height="800" alt="${esc(i === 0 ? s.image?.caption ?? '' : '')}" loading="${i < 2 ? 'eager' : 'lazy'}"><div>${i === 0 && s.image?.credit ? `<p class="credit">${esc(s.image.credit)}</p>` : ''}<span class="chip" style="--t:${t}"><i></i>${esc(storyKicker(s))}</span><h3>${esc(plain(s.title))}</h3>${s.dek ? `<p>${rich(s.dek)}</p>` : ''}${s.whats_new ? `<p class="new"><b>Latest${s.updated ? ` · ${localTime(s.updated, 'ago')}` : ''}</b> ${rich(s.whats_new)}</p>` : ''}</div></a>`;
+      // A story shows its photo when the desk found a freely licensed one, else its map.
+      const hasPhoto = !!s.image?.file;
+      const pic = hasPhoto ? `${prefix}${s.image.file}` : `${storyLink(i)}map.png`;
+      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyLink(i)}" style="--t:${t}"><img src="${esc(pic)}" width="1600" height="800" alt="${esc(hasPhoto ? s.image.caption ?? '' : '')}" loading="${i < 2 ? 'eager' : 'lazy'}"><div>${hasPhoto && s.image.credit ? `<p class="credit">${esc(s.image.credit)}</p>` : ''}<span class="chip" style="--t:${t}"><i></i>${esc(storyKicker(s))}</span><h3>${esc(plain(s.title))}</h3>${s.dek ? `<p>${rich(s.dek)}</p>` : ''}${s.whats_new ? `<p class="new"><b>Latest${s.updated ? ` · ${localTime(s.updated, 'ago')}` : ''}</b> ${rich(s.whats_new)}</p>` : ''}</div></a>`;
     })
     .join('');
 
