@@ -18,6 +18,7 @@ World Synthesis is built from live stories, kept up to date around the clock. Th
 | --- | --- |
 | `live/briefing.json` | The live list: every story still developing, ranked, most important first. Same shape as a day's `briefing.json`, so the app and the website show it with the same code |
 | `live/images/*.jpg` | Its photos |
+| `live/i18n/<code>.json` | Its translations (Spanish, French, German), kept by the live desk; the site build turns them into `live/briefing.<code>.json`, which the app reads when the phone is set to that language |
 | `archive/<YYYY-MM-DD>.json` | Stories that left the live list that day (`{ "date", "stories", "missing" }`), so links to them keep working |
 | `index.json` → `live` | `{ "json": "live/briefing.json", "updated", "stories", "headlines" }`; `updated` changes whenever the live list does |
 
@@ -28,6 +29,8 @@ Who writes what:
 - **The wire, every 10 minutes**: the publish workflow polls the outlets in `site/wire-feeds.json` and serves `wire.json`. Nothing is committed for it.
 
 The live desk gives stories photos with `python3 tools/photo.py <story-id> "<Wikipedia article>" …`, which takes the article's lead photo only if Wikimedia Commons shows it is public domain or Creative Commons, and records the credit. A new photo does not mark a story as updated.
+
+After `finish`, the live desk translates new and changed stories and items with `python3 tools/translate.py todo` / `set` (see its header). A story whose English has changed since it was translated shows in English until it is translated again.
 
 Both tasks finish with `python3 tools/live.py finish` (run by `adopt`), which fills in ids and times by comparing with the last published version, keeps each story's history of developments, retires stories nobody has updated for 36 hours (short items after 36 hours, Swiss, Vaud and Colombia items after 72), deletes unused photos after 14 days, checks every story has sources, and points `index.json` at the new version. It refuses to publish a list with errors.
 

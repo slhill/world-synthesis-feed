@@ -65,6 +65,8 @@ jobs:
         run: |
           npm ci --prefix site
           node site/build.mjs
+      - name: Build the translated live lists
+        run: python3 tools/translate.py build _site
       - name: Build the live wire
         run: node site/wire.mjs _site/wire.json
       - uses: actions/configure-pages@v5
