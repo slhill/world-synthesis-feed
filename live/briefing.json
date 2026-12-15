@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-15",
-  "updated": "2026-12-15T17:07:00Z"
+  "updated": "2026-12-15T18:08:00Z"
  },
  "stories": [
   {
@@ -410,6 +410,110 @@
    "updated": "2026-12-15T05:20:00Z"
   },
   {
+   "id": "trump-hosts-g20-miami-putin-zoom",
+   "kicker": "World · G20 summit",
+   "status": "Day 2",
+   "title": "Trump hosts G20 at Doral as Putin joins by video and Xi attends",
+   "facts": [
+    "The two-day G20 summit opened on Monday at Trump National Doral near Miami, with a dinner at Mar-a-Lago that evening. Xi Jinping is attending in person and is due to have dinner with Trump on Tuesday, their fourth meeting this year. Vladimir Putin, who has avoided G20 meetings since the war in Ukraine began, is to join by video link at Trump's suggestion, while Foreign Minister Sergei Lavrov leads Russia's delegation.",
+    "Washington has narrowed the agenda to economic growth and deregulation, energy supply, and AI, dropping climate and development. US officials expect no announcements from the Trump–Xi dinner, though it could pave the way to extending the US–China trade truce. The White House says Trump will sign a trade deal with Vietnam, and gives a \"good chance\" of one with India; no breakthrough on Ukraine is expected.",
+    "Ukraine's Volodymyr Zelensky was not invited, South Africa was left out, and Saudi Crown Prince Mohammed bin Salman cancelled his trip. The choice of Trump's own golf resort has drawn conflict-of-interest criticism; the White House says the Trump Organization is hosting at cost."
+   ],
+   "views": [
+    {
+     "who": "US administration:",
+     "view": "says the summit is a return to economic basics and that the Trump Organization hosts at cost and breaks no emoluments rules.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit",
+       "title": "Trump sets a 'back to basics' approach for G20 summit"
+      }
+     ]
+    },
+    {
+     "who": "Russian opposition-minded press (Moscow Times, in Russian):",
+     "view": "reports that Putin first declined to take part in any form and that Peskov confirmed the video format was Trump's proposal, with technical details still being settled.",
+     "links": [
+      {
+       "outlet": "The Moscow Times",
+       "url": "https://ru.themoscowtimes.com/2026/12/13/putin-ne-reshilsya-letet-v-ssha-na-sammit-g20-i-podklyuchitsya-po-videosvyazi-a814199",
+       "lang": "Russian",
+       "title": "Putin did not dare fly to the US for the G20 and will join by video"
+      }
+     ]
+    },
+    {
+     "who": "European press (La Libre, Belgium):",
+     "view": "describes a weakened Trump hosting as lord of the manor, stresses the conflict-of-interest accusations, the exclusion of South Africa, and that little progress on Ukraine or Iran is expected.",
+     "links": [
+      {
+       "outlet": "La Libre",
+       "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/",
+       "lang": "French",
+       "title": "Weakened Trump hosts the G20 as master of the house"
+      }
+     ]
+    },
+    {
+     "who": "Hong Kong and Asian press (SCMP, Korea Times):",
+     "view": "focus on Xi's trip with Wang Yi and He Lifeng and on trade-truce and deal signings with Vietnam and India.",
+     "links": [
+      {
+       "outlet": "South China Morning Post",
+       "url": "https://scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+       "title": "Xi leaves for Miami G20 summit while Trump says Putin will join by Zoom"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Korea Times (AFP)",
+     "url": "https://www.koreatimes.co.kr/world/20261214/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
+     "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit",
+     "title": "Trump sets a 'back to basics' approach for G20 summit"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://ru.themoscowtimes.com/2026/12/13/putin-ne-reshilsya-letet-v-ssha-na-sammit-g20-i-podklyuchitsya-po-videosvyazi-a814199",
+     "lang": "Russian",
+     "title": "Putin did not dare fly to the US for the G20 and will join by video"
+    },
+    {
+     "outlet": "La Libre",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/",
+     "lang": "French",
+     "title": "Weakened Trump hosts the G20 as master of the house"
+    }
+   ],
+   "place": {
+    "lon": -80.33,
+    "lat": 25.81,
+    "label": "Doral, Miami",
+    "span": 14,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": [
+     "Mexico",
+     "Canada"
+    ]
+   },
+   "score": 28,
+   "image": {
+    "file": "images/trump-hosts-g20-miami-putin-zoom.jpg",
+    "caption": "Downtown Doral, Florida, the Miami suburb hosting the summit (archive photo)",
+    "credit": "Ven-Lib / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-15T18:08:00Z",
+   "updated": "2026-12-15T18:08:00Z"
+  },
+  {
    "score": 27,
    "kicker": "Africa · Sudan & Ethiopia",
    "status": "Developing",
@@ -617,6 +721,86 @@
    }
   },
   {
+   "id": "ebola-bundibugyo-outbreak-passes-13-000-cases-congo",
+   "kicker": "Africa · DR Congo Ebola",
+   "status": "Day 213",
+   "score": 27,
+   "title": "DR Congo Ebola outbreak passes 13,000 cases as fighting hampers response",
+   "facts": [
+    "The Health Ministry of the Democratic Republic of Congo reports 13,037 confirmed cases and 6,495 deaths since the Bundibugyo-strain outbreak was declared in mid-May, a fatality rate of almost 50%. It is the country's deadliest Ebola outbreak and has reached eight provinces, with North Kivu now producing more than half of new cases and Ituri still rising.",
+    "WHO chief Tedros Adhanom Ghebreyesus says escalating violence could make containment \"nearly impossible\" and has urged the UN Security Council to seek a six-month humanitarian truce. Fighting in Ituri cut seven health zones off from aid for about two weeks, leaving about 1,000 contacts unmonitored. No vaccine or treatment is approved for this strain; trials of experimental vaccines began in November.",
+    "Nigeria was declared Ebola-free last week and Uganda in August; Kenya's countdown ends on 23 December if no new case appears."
+   ],
+   "views": [
+    {
+     "who": "WHO (Tedros):",
+     "view": "stresses that armed violence, attacks on health workers and displacement block tracing, and asks for a truce.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+       "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
+      }
+     ]
+    },
+    {
+     "who": "Swiss and European press (Le Temps, Euronews):",
+     "view": "stress the toll, the lack of approved vaccines and that true numbers may be higher because tracing is struggling.",
+     "links": [
+      {
+       "outlet": "Le Temps",
+       "url": "https://www.letemps.ch/en/world/africa/in-the-drc-the-ebola-epidemic-passes-13-000-cases-as-armed-violence-hampers-the-health-response",
+       "title": "In the DRC, the Ebola epidemic passes 13,000 cases as armed violence hampers the health response"
+      },
+      {
+       "outlet": "Euronews",
+       "url": "https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000",
+       "title": "Ebola outbreak in Congo worsens as cases top 13,000"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+     "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
+    },
+    {
+     "outlet": "Le Temps",
+     "url": "https://www.letemps.ch/en/world/africa/in-the-drc-the-ebola-epidemic-passes-13-000-cases-as-armed-violence-hampers-the-health-response",
+     "title": "In the DRC, the Ebola epidemic passes 13,000 cases as armed violence hampers the health response"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000",
+     "title": "Ebola outbreak in Congo worsens as cases top 13,000"
+    }
+   ],
+   "place": {
+    "lon": 29.5,
+    "lat": 1.7,
+    "label": "Ituri",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda",
+     "Rwanda",
+     "S. Sudan"
+    ]
+   },
+   "whats_new": "On Friday, DR Congo's ministry reported cases above 13,000, with WHO warning that violence could make containment nearly impossible.",
+   "published": "2026-12-15T15:07:00Z",
+   "updated": "2026-12-15T15:07:00Z",
+   "image": {
+    "file": "images/ebola-bundibugyo-outbreak-passes-13-000-cases-congo.jpg",
+    "caption": "Bunia, capital of Ituri province, from the air (2006)",
+    "credit": "HokieRNB / Wikimedia Commons, public domain"
+   }
+  },
+  {
    "score": 26,
    "kicker": "Latin America · Colombia",
    "status": "Developing",
@@ -816,182 +1000,6 @@
    "updated": "2026-12-15T05:20:00Z"
   },
   {
-   "score": 23,
-   "kicker": "East Asia · China",
-   "status": "Relief phase",
-   "title": "Earthquake kills 62 in snowbound villages of Gansu",
-   "facts": [
-    "A shallow earthquake, magnitude 5.8 by China's measure and 5.4 by the US count, hit Huining county at 5:13 on Monday, killing 60 people in Gansu and two in Ningxia. More than 6,300 houses were damaged or destroyed. Searches are largely over; the concern now is cold, with lows near −15°C forecast. Landslides and snow blocked rural roads, and officials warn of further tremors of magnitude 4 to 5."
-   ],
-   "views": [
-    {
-     "who": "Chinese official briefings (Enorth, state):",
-     "view": "stress relief: 22 shelters, 1,530 tents and 8,631 sets of winter clothes and bedding.",
-     "links": [
-      {
-       "outlet": "Enorth (state)",
-       "url": "https://news.enorth.com.cn/system/2026/12/15/060099456.shtml",
-       "lang": "Chinese",
-       "title": "The first night after the Huining quake"
-      }
-     ]
-    },
-    {
-     "who": "US-based critics (Secret China):",
-     "view": "ask where rural housing funds went; a villager says nearly every home was flattened.",
-     "links": [
-      {
-       "outlet": "Secret China",
-       "url": "https://www.secretchina.com/news/gb/2026/12/15/1108816.html",
-       "lang": "Chinese",
-       "title": "Gansu quake: many earth-built homes collapse"
-      }
-     ]
-    },
-    {
-     "who": "Indian press (Open):",
-     "view": "explains the toll by shallow depth and earth-and-timber homes.",
-     "links": [
-      {
-       "outlet": "Open Magazine",
-       "url": "https://openthemagazine.com/world/china-earthquake-kills-39-how-did-a-magnitude-58-quake-cause-so-much-devastation"
-      }
-     ]
-    }
-   ],
-   "place": {
-    "lon": 105.05,
-    "lat": 35.69,
-    "label": "Huining",
-    "span": 30,
-    "highlight": [
-     "China"
-    ],
-    "secondary": [
-     "Mongolia"
-    ]
-   },
-   "stats": [
-    {
-     "value": "62",
-     "label": "dead"
-    },
-    {
-     "value": "7,525",
-     "label": "people in shelters or rehoused"
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Enorth (state)",
-     "url": "https://news.enorth.com.cn/system/2026/12/15/060099456.shtml",
-     "lang": "Chinese",
-     "title": "The first night after the Huining quake"
-    },
-    {
-     "outlet": "AP via Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/people-displaced-deadly-earthquake-northwest-042123178.html"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
-    },
-    {
-     "outlet": "Yam News",
-     "url": "https://n.yam.com/Article/20261215358454",
-     "lang": "Chinese"
-    }
-   ],
-   "id": "earthquake-kills-62-snowbound-villages-gansu",
-   "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z",
-   "image": {
-    "file": "images/earthquake-kills-62-snowbound-villages-gansu.jpg",
-    "caption": "Huining county town in Baiyin, Gansu (archive photo)",
-    "credit": "shannabian / Wikimedia Commons, CC BY 3.0"
-   }
-  },
-  {
-   "id": "ebola-bundibugyo-outbreak-passes-13-000-cases-congo",
-   "kicker": "Africa · DR Congo Ebola",
-   "status": "Day 213",
-   "score": 27,
-   "title": "DR Congo Ebola outbreak passes 13,000 cases as fighting hampers response",
-   "facts": [
-    "The Health Ministry of the Democratic Republic of Congo reports 13,037 confirmed cases and 6,495 deaths since the Bundibugyo-strain outbreak was declared in mid-May, a fatality rate of almost 50%. It is the country's deadliest Ebola outbreak and has reached eight provinces, with North Kivu now producing more than half of new cases and Ituri still rising.",
-    "WHO chief Tedros Adhanom Ghebreyesus says escalating violence could make containment \"nearly impossible\" and has urged the UN Security Council to seek a six-month humanitarian truce. Fighting in Ituri cut seven health zones off from aid for about two weeks, leaving about 1,000 contacts unmonitored. No vaccine or treatment is approved for this strain; trials of experimental vaccines began in November.",
-    "Nigeria was declared Ebola-free last week and Uganda in August; Kenya's countdown ends on 23 December if no new case appears."
-   ],
-   "views": [
-    {
-     "who": "WHO (Tedros):",
-     "view": "stresses that armed violence, attacks on health workers and displacement block tracing, and asks for a truce.",
-     "links": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
-       "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
-      }
-     ]
-    },
-    {
-     "who": "Swiss and European press (Le Temps, Euronews):",
-     "view": "stress the toll, the lack of approved vaccines and that true numbers may be higher because tracing is struggling.",
-     "links": [
-      {
-       "outlet": "Le Temps",
-       "url": "https://www.letemps.ch/en/world/africa/in-the-drc-the-ebola-epidemic-passes-13-000-cases-as-armed-violence-hampers-the-health-response",
-       "title": "In the DRC, the Ebola epidemic passes 13,000 cases as armed violence hampers the health response"
-      },
-      {
-       "outlet": "Euronews",
-       "url": "https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000",
-       "title": "Ebola outbreak in Congo worsens as cases top 13,000"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
-     "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
-    },
-    {
-     "outlet": "Le Temps",
-     "url": "https://www.letemps.ch/en/world/africa/in-the-drc-the-ebola-epidemic-passes-13-000-cases-as-armed-violence-hampers-the-health-response",
-     "title": "In the DRC, the Ebola epidemic passes 13,000 cases as armed violence hampers the health response"
-    },
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000",
-     "title": "Ebola outbreak in Congo worsens as cases top 13,000"
-    }
-   ],
-   "place": {
-    "lon": 29.5,
-    "lat": 1.7,
-    "label": "Ituri",
-    "span": 14,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ],
-    "secondary": [
-     "Uganda",
-     "Rwanda",
-     "S. Sudan"
-    ]
-   },
-   "whats_new": "On Friday, DR Congo's ministry reported cases above 13,000, with WHO warning that violence could make containment nearly impossible.",
-   "published": "2026-12-15T15:07:00Z",
-   "updated": "2026-12-15T15:07:00Z",
-   "image": {
-    "file": "images/ebola-bundibugyo-outbreak-passes-13-000-cases-congo.jpg",
-    "caption": "Bunia, capital of Ituri province, from the air (2006)",
-    "credit": "HokieRNB / Wikimedia Commons, public domain"
-   }
-  },
-  {
    "id": "hezbollah-supporters-protest-lebanon-explosives-case",
    "kicker": "Middle East · Lebanon",
    "status": "Day 15",
@@ -1134,6 +1142,102 @@
     "file": "images/methane-blast-chinakuri-coal-mine-asansol.jpg",
     "caption": "Asansol railway station, near the Chinakuri mine (2020)",
     "credit": "Jayantamitra980 / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "score": 23,
+   "kicker": "East Asia · China",
+   "status": "Relief phase",
+   "title": "Earthquake kills 62 in snowbound villages of Gansu",
+   "facts": [
+    "A shallow earthquake, magnitude 5.8 by China's measure and 5.4 by the US count, hit Huining county at 5:13 on Monday, killing 60 people in Gansu and two in Ningxia. More than 6,300 houses were damaged or destroyed. Searches are largely over; the concern now is cold, with lows near −15°C forecast. Landslides and snow blocked rural roads, and officials warn of further tremors of magnitude 4 to 5."
+   ],
+   "views": [
+    {
+     "who": "Chinese official briefings (Enorth, state):",
+     "view": "stress relief: 22 shelters, 1,530 tents and 8,631 sets of winter clothes and bedding.",
+     "links": [
+      {
+       "outlet": "Enorth (state)",
+       "url": "https://news.enorth.com.cn/system/2026/12/15/060099456.shtml",
+       "lang": "Chinese",
+       "title": "The first night after the Huining quake"
+      }
+     ]
+    },
+    {
+     "who": "US-based critics (Secret China):",
+     "view": "ask where rural housing funds went; a villager says nearly every home was flattened.",
+     "links": [
+      {
+       "outlet": "Secret China",
+       "url": "https://www.secretchina.com/news/gb/2026/12/15/1108816.html",
+       "lang": "Chinese",
+       "title": "Gansu quake: many earth-built homes collapse"
+      }
+     ]
+    },
+    {
+     "who": "Indian press (Open):",
+     "view": "explains the toll by shallow depth and earth-and-timber homes.",
+     "links": [
+      {
+       "outlet": "Open Magazine",
+       "url": "https://openthemagazine.com/world/china-earthquake-kills-39-how-did-a-magnitude-58-quake-cause-so-much-devastation"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 105.05,
+    "lat": 35.69,
+    "label": "Huining",
+    "span": 30,
+    "highlight": [
+     "China"
+    ],
+    "secondary": [
+     "Mongolia"
+    ]
+   },
+   "stats": [
+    {
+     "value": "62",
+     "label": "dead"
+    },
+    {
+     "value": "7,525",
+     "label": "people in shelters or rehoused"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Enorth (state)",
+     "url": "https://news.enorth.com.cn/system/2026/12/15/060099456.shtml",
+     "lang": "Chinese",
+     "title": "The first night after the Huining quake"
+    },
+    {
+     "outlet": "AP via Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/people-displaced-deadly-earthquake-northwest-042123178.html"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+    },
+    {
+     "outlet": "Yam News",
+     "url": "https://n.yam.com/Article/20261215358454",
+     "lang": "Chinese"
+    }
+   ],
+   "id": "earthquake-kills-62-snowbound-villages-gansu",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/earthquake-kills-62-snowbound-villages-gansu.jpg",
+    "caption": "Huining county town in Baiyin, Gansu (archive photo)",
+    "credit": "shannabian / Wikimedia Commons, CC BY 3.0"
    }
   }
  ],
