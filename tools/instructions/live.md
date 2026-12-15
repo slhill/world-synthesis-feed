@@ -13,10 +13,16 @@ The feed repository slhill/world-synthesis-feed is cloned into your working dire
 EACH RUN, IN THIS ORDER
 1. Start from the latest version: git fetch origin && git checkout -B claude/live-$(date -u +%Y%m%d-%H%M) origin/main. Read live/briefing.json (titles, ids, whats_new, updated times) and history.json (what recent morning papers carried).
 2. Read the wire: curl -sL https://slhill.github.io/world-synthesis-feed/wire.json. It lists the newest headlines from about 50 outlets across every region, in their own languages, with publication times. Look at everything from the last 2–3 hours. If it cannot be fetched, rely on searches.
-3. Search: you have at most 40 web searches this run (WebSearch, several per turn; WebFetch to read articles). Spend them on:
-   a. every live story in the top 10 that may have moved: one dated search each, in the local language where it happens;
-   b. leads from the wire that could be a significant new story;
-   c. a quick dated check of regions the wire covers thinly, rotating so that over a few runs every region gets a look: Sub-Saharan Africa, South and Southeast Asia, Latin America, Central Asia, the Pacific; and Switzerland, Lausanne & Vaud (in French) and Colombia (in Spanish) at least every few runs, more often during their daytime.
+3. Search: do ALL of a, b and c below on EVERY run, using between 20 and 40 web searches (WebSearch, several per turn; WebFetch to read articles). This step is the job: a run that stops after a handful of searches has failed, even if it finds nothing new. Never decide that nothing happened before a, b and c are done.
+   a. the top 10 live stories: one dated search each (e.g. "<place> <topic> <today's date>"), in the local language where the story happens;
+   b. every lead from the wire in the last 2–3 hours that could be a new story, a big development on a live one, or a short item: confirm it with a search and an article;
+   c. a regional sweep, chosen by the current UTC hour (date -u +%H) modulo 4, at least 3 dated local-language searches per region named:
+      0: Sub-Saharan Africa (West, Sahel, Central, East/Horn, Southern) and North Africa;
+      1: South Asia, Southeast Asia, East Asia and the Pacific islands;
+      2: Latin America and the Caribbean, with Colombia always (in Spanish);
+      3: Russia, Ukraine, the Caucasus and Central Asia, the Middle East, and Central & Eastern Europe and the Balkans.
+      Also, between 06:00 and 21:00 Swiss time, one search each for Switzerland and for Lausanne & Vaud (in French), every run.
+   Short items count: if a sweep finds real news that is not big enough for a story (a vote, a ruling, a disaster, a notable death, a business or science result), add it to the right short list. Most runs should add or change something.
    Read the articles you rely on (WebFetch), and check their dates: nothing older than about 24 hours is new.
    WebFetch opens only links that a search result gave you (or a page you fetched links to on its own site). For a wire headline, WebSearch its title or key words first and fetch the result's link, even if it is the same URL. If a page is refused or fails, move on to another outlet; never wait or ask for permission: nobody is there to answer during a run.
 4. Decide, using the same judgement as the morning paper:
@@ -29,9 +35,9 @@ EACH RUN, IN THIS ORDER
    - Updating a story: rewrite "facts" so they read as one current account with the new development first (not an appended log), update "title" and "status" if they no longer fit, add views that the new development brings, add links to the new reporting, and set "whats_new" to ONE sentence on what changed, saying when ("On Tuesday evening, …"). The tool moves the previous whats_new into the story's history.
    - A new story needs: "id" (3–6 lowercase words joined by hyphens naming the event, e.g. "gansu-earthquake-snowbound-villages"; never reuse an id for a different event), "kicker" (region or topic, e.g. "Africa · Sudan war"), "status" ("New", "Developing", "Day N" or a timing note such as "Vote Thursday"), a "title", 1–3 paragraphs of agreed "facts" (2–5 sentences), "views", 2–4 "links", a "place" and "score". Add a "dek" if it ranks in the top two.
    - A short item needs "where", "text" (one or two sentences; science and business items also "field" and "title"), 1–2 "links", and for roundup "countries".
-6. Run python3 tools/live.py finish. If it prints errors it has changed nothing: fix them and run it again. If git status shows no changes, nothing significant happened: stop there, with nothing committed.
+6. Run python3 tools/live.py finish. If it prints errors it has changed nothing: fix them and run it again. If git status shows no changes (only possible after doing all of step 3), stop there, with nothing committed.
 7. Commit only live/, archive/ and index.json, with the message "Live <HH:MM> UTC: <n> new, <m> updated", and push the branch (git push -u origin HEAD). A workflow merges it into main and publishes within about two minutes. If the push is rejected, fetch origin, check out origin/main into a new claude/live-… branch, re-apply your changes to the new live/briefing.json, run finish again and push once more.
-8. End with a short message: what you added, updated or removed, and anything you could not check.
+8. End with a short message: what you added, updated or removed, how many searches you made, which regions step 3c covered, and anything you could not check.
 
 METHOD AND VIEWS
 - Facts: what sources across regions agree on. Attribute every disputed claim to whoever makes it, in the headline too ("Kyiv says…", "Moscow claims…").
