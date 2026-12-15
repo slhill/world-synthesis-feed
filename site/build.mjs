@@ -1,6 +1,7 @@
 // Builds the public site from the feed: copies the feed files, then adds
 //   index.html                  the latest edition (the front page)
 //   archive/index.html          every edition
+//   latest/index.html           the live list in time order, newest first
 //   <edition>/index.html        one page per edition, plus card.png for link previews and globe.png
 //   <edition>/s/<id or n>/index.html  one page per story, plus card.png, share.png and map.png
 // Run by the publish workflow before each deploy; output goes to ../_site.
@@ -10,7 +11,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { editionCard, editionGlobe, storyCards } from './lib/cards.mjs';
-import { archivePage, editionPage, storyPage, storySlug, textPage } from './lib/html.mjs';
+import { archivePage, editionPage, latestPage, storyPage, storySlug, textPage } from './lib/html.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FEED = resolve(process.env.FEED_DIR ?? join(HERE, '..'));
@@ -87,6 +88,7 @@ if (shown.length) {
   write(join(OUT, 'index.html'), editionPage({ briefing: latest.briefing, ed: latest, site, isFront: true }));
   write(join(OUT, 'archive', 'index.html'), archivePage({ editions: shown, site }));
 }
+if (live) write(join(OUT, 'latest', 'index.html'), latestPage({ briefing: live.briefing, ed: live, site }));
 // Plain pages, also linked from the app.
 const cardImage = shown[0] ? `${site.base}/${shown[0].dir}/card.png` : undefined;
 for (const [slug, title, description] of [

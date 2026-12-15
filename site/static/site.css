@@ -185,3 +185,27 @@ blockquote .srcs a, .item .srcs a { font-size: 13px; padding: 5px 9px 5px 11px; 
 .wire-eyebrow { color: #ff6b70; }
 .items.wire h4 a { text-decoration: none; }
 .items.wire h4 a:hover { text-decoration: underline; }
+
+/* Top bar links */
+.toplinks { display: flex; gap: 18px; }
+
+/* Latest: the live list in time order */
+.latest-page h1 { margin-bottom: 10px; }
+.day { font: 600 13px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 34px 0 10px; }
+.tl { list-style: none; padding: 0; margin: 0; }
+.tl li[data-time] { display: grid; grid-template-columns: 92px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.tl li.is-story { background: var(--surface); border: 1px solid var(--rule); border-radius: 20px; padding: 18px; margin: 8px 0; }
+.tl .when time { display: block; white-space: nowrap; font: 700 17px/1.2 var(--display); font-variant-numeric: tabular-nums; }
+.tl .tag { display: inline-block; margin-top: 6px; padding: 2px 7px; border-radius: 6px; font: 700 11px/1.4 var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: color-mix(in srgb, var(--ink) 8%, transparent); }
+.tl li.fresh .tag { color: var(--bg); background: var(--accent); }
+.tl .where { font: 600 12px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--t); }
+.tl h3 { font: 800 22px/1.2 var(--display); letter-spacing: -0.02em; margin: 4px 0 6px; }
+.tl h3 a { text-decoration: none; }
+.tl h3 a:hover { text-decoration: underline; text-decoration-color: var(--t); text-underline-offset: 4px; }
+.tl h4 { font: 700 18px/1.3 var(--display); margin: 4px 0 4px; }
+.tl p { margin: 4px 0 0; color: color-mix(in srgb, var(--ink) 85%, var(--muted)); font-size: 16px; line-height: 1.5; }
+.tl .srcs { margin-top: 10px; }
+.tl .srcs a { font-size: 13px; padding: 5px 9px 5px 11px; }
+.tl li.divider { display: flex; align-items: center; gap: 12px; color: var(--faint); font-size: 13px; margin: 14px 0; }
+.tl li.divider::before, .tl li.divider::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+@media (max-width: 560px) { .tl li[data-time] { grid-template-columns: 76px 1fr; gap: 12px; } .tl .when time { font-size: 14px; } .tl li.is-story { padding: 14px; } }

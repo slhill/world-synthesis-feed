@@ -169,8 +169,8 @@ function topbar(root, right = '') {
 function footer(root, extra = '') {
   return `<footer class="foot">
   ${extra}
-  <p><strong>How this is made.</strong> An AI model reads newspapers and broadcasters around the world in their own languages, and writes up what they agree on and where they differ. It checks again every hour from 07:36 to 23:36 Swiss time. It names the outlets it read, and it can make mistakes.</p>
-  <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20">Report an error</a> · <a href="${root}about/">How this is made</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}">Live front page</a> · <a href="${root}archive/">Earlier days</a></p>
+  <p><strong>How this is made.</strong> An AI model reads newspapers and broadcasters around the world in their own languages, and writes up what they agree on and where they differ. It follows the news around the clock, checking every hour, and puts together a morning paper at 05:36 Swiss time. It names the outlets it read, and it can make mistakes.</p>
+  <p><a href="${REPO}/issues/new?labels=correction&amp;title=Correction%3A%20">Report an error</a> · <a href="${root}about/">How this is made</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}">Live front page</a> · <a href="${root}latest/">Latest</a> · <a href="${root}archive/">Earlier days</a></p>
 </footer>`;
 }
 
@@ -384,11 +384,11 @@ export function editionPage({ briefing, ed, site, isFront }) {
 
   return `${head({ title: `The World Synthesis · ${e.date_long}`, description, url, image: `${site.base}/${ed.dir}/card.png`, type: 'website', root })}
 <body>
-${topbar(root, `<a class="date" href="${root}archive/">Archive</a>`)}
+${topbar(root, `<nav class="toplinks">${live ? `<a class="date" href="${root}latest/">Latest</a>` : ''}<a class="date" href="${root}archive/">Archive</a></nav>`)}
 <main class="edition">
 <div class="masthead">
 <div>
-<p class="kicker">${live ? `<span class="live"><i></i>Live</span> Updated ${localTime(e.updated)}${e.date_long !== 'Live' ? ` · ${esc(e.date_long)}` : ''}${e.paper ? ` · <a href="${root}${esc(e.paper)}/">This morning’s paper</a>` : ''}` : esc(e.date_long)}</p>
+<p class="kicker">${live ? `<span class="live"><i></i>Live</span> Updated ${localTime(e.updated)}${e.date_long !== 'Live' ? ` · ${esc(e.date_long)}` : ''}${isFront ? ` · <a href="${root}latest/">Latest</a>` : ''}${e.paper ? ` · <a href="${root}${esc(e.paper)}/">This morning’s paper</a>` : ''}` : esc(e.date_long)}</p>
 <h1>The world, read in its own <em>languages.</em></h1>
 ${e.coverage ? `<p class="coverage">${esc(e.coverage)}</p>` : ''}
 </div>
@@ -425,6 +425,101 @@ ${topbar(root)}
     .join('')}</ul>
 </main>
 ${footer(root)}
+</body></html>`;
+}
+
+/** Short items of the live list, with the label each gets on the Latest page. */
+const SHORT_LISTS = [
+  ['missing', 'Under the radar'],
+  ['roundup', 'Around the world'],
+  ['business', 'Business'],
+  ['science', 'Science'],
+  ['opinion', 'Opinion'],
+  ['swiss', 'Switzerland'],
+  ['local', 'Lausanne & Vaud'],
+  ['colombia', 'Colombia'],
+];
+
+/** Every story and short item of the live list at the time it last changed, newest first. */
+export function latestEntries(briefing) {
+  const out = [];
+  briefing.stories.forEach((s, i) => {
+    const time = s.updated ?? s.published;
+    if (!time) return;
+    const updated = !!(s.published && s.updated && s.updated !== s.published);
+    out.push({ time, updated, story: s, i, label: storyKicker(s), title: s.title, text: updated && s.whats_new ? s.whats_new : s.dek, tint: tintOf({ kicker: s.kicker, place: s.place }) });
+  });
+  for (const [key, label] of SHORT_LISTS) {
+    for (const x of briefing[key] ?? []) {
+      const time = x.updated ?? x.published;
+      if (!time || !x.text) continue;
+      const where = [x.field, x.where].filter(Boolean).join(' · ');
+      out.push({ time, updated: !!(x.published && x.updated && x.updated !== x.published), label: where ? `${label} · ${where}` : label, title: x.title, text: x.text, links: x.links, tint: tintOf({ kicker: x.field ?? x.where, place: x.place }) });
+    }
+  }
+  return out.sort((a, b) => Date.parse(b.time) - Date.parse(a.time) || Number(!!b.story) - Number(!!a.story));
+}
+
+/** Marks what changed since the reader's last visit (kept in this browser only), and relabels days. */
+const LATEST_JS = (updated) => `<script>
+(function () {
+  var KEY = 'ws-latest-seen', seen = null;
+  try { seen = localStorage.getItem(KEY); } catch (e) {}
+  var since = seen ? Date.parse(seen) : NaN, fresh = 0, divided = false;
+  document.querySelectorAll('.tl li[data-time]').forEach(function (li) {
+    var t = Date.parse(li.dataset.time);
+    if (since && t > since) { li.classList.add('fresh'); fresh++; }
+    else if (since && fresh && !divided) { var d = document.createElement('li'); d.className = 'divider'; d.textContent = 'Before your last visit'; li.parentNode.insertBefore(d, li); divided = true; }
+  });
+  if (fresh) { var c = document.getElementById('fresh'); c.textContent = fresh + ' new or updated since your last visit.'; c.hidden = false; }
+  var today = new Date(), y = new Date(Date.now() - 864e5);
+  document.querySelectorAll('h2[data-day]').forEach(function (h) {
+    var d = new Date(h.dataset.day);
+    if (d.toDateString() === today.toDateString()) h.textContent = 'Today';
+    else if (d.toDateString() === y.toDateString()) h.textContent = 'Yesterday';
+  });
+  try { localStorage.setItem(KEY, ${JSON.stringify(updated ?? '')} || new Date().toISOString()); } catch (e) {}
+})();
+</script>`;
+
+export function latestPage({ briefing, ed, site }) {
+  const root = '../';
+  const e = briefing.edition;
+  const entries = latestEntries(briefing);
+  const dayOf = (iso) => new Date(iso).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Zurich' });
+  const days = [];
+  for (const x of entries) {
+    const d = dayOf(x.time);
+    if (days.at(-1)?.label !== d) days.push({ label: d, iso: x.time, items: [] });
+    days.at(-1).items.push(x);
+  }
+  const row = (x) => {
+    const tag = `<span class="tag">${x.updated ? 'Updated' : 'New'}</span>`;
+    const head = x.story
+      ? `<h3><a href="${root}${ed.dir}/s/${storySlug(x.story, x.i)}/">${esc(plain(x.title))}</a></h3>`
+      : x.title
+        ? `<h4>${rich(x.title)}</h4>`
+        : '';
+    const body = x.text ? `<p>${rich(x.text)}</p>` : '';
+    const src = x.story ? '' : sourceLinks(x.links, x.tint, 'latest');
+    return `<li class="${x.story ? 'is-story' : ''}" data-time="${esc(x.time)}" style="--t:${x.tint}"><div class="when">${localTime(x.time)}${tag}</div><div><span class="where">${esc(x.label)}</span>${head}${body}${src}</div></li>`;
+  };
+  const list = days.map((d) => `<h2 class="day" data-day="${esc(d.iso)}">${esc(d.label)}</h2><ol class="tl">${d.items.map(row).join('')}</ol>`).join('');
+  const description = 'Everything in The World Synthesis live news, newest first.';
+  return `${head({ title: 'Latest · The World Synthesis', description, url: `${site.base}/latest/`, image: `${site.base}/${ed.dir}/card.png`, type: 'website', root })}
+<body>
+${topbar(root, `<a class="date" href="${root}">Front page</a>`)}
+<main class="edition latest-page">
+<div class="masthead"><div>
+<p class="kicker"><span class="live"><i></i>Live</span> Updated ${localTime(e.updated)} · ${localTime(e.updated, 'ago')}</p>
+<h1>Latest</h1>
+<p class="coverage">Everything in the live news, newest first: each story and short item at the time it appeared or last changed. <span id="fresh" hidden></span></p>
+</div></div>
+${list || '<p class="note">Nothing in the live news yet.</p>'}
+</main>
+${footer(root)}
+${LOCAL_TIME_JS}
+${LATEST_JS(e.updated)}
 </body></html>`;
 }
 
