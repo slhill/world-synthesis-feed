@@ -31,6 +31,8 @@ Both tasks finish with `python3 tools/live.py finish` (run by `adopt`), which fi
 
 Each day's folder is that day's morning paper and stays as it was published.
 
+The two cloud tasks' instructions are in `tools/instructions/` (`morning.md`, `live.md`); each task's own prompt only points at its file and adds the private delivery address. Change the instructions here, by commit; the tasks read them fresh on every run. The publish workflow never lets a run change them.
+
 ### Live fields in briefing.json
 
 All optional, so older days still read correctly.
