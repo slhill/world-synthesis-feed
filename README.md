@@ -87,10 +87,11 @@ The cloud tasks push to a `claude/…` branch. The `publish` workflow checks tha
 
 ## Public site
 
-On every deploy, `site/build.mjs` turns each edition in `index.json` into public web pages:
+On every deploy, `site/build.mjs` writes the translated live lists (`tools/translate.py build`) and turns the live list and each edition in `index.json` into public web pages:
 
-- `<edition>/s/<n>/` — one page per story, with `card.png` (link preview), `share.png` (portrait image to post) and `map.png`
-- `<edition>/` — the edition, with `card.png` and `globe.png`
-- `/` — the latest edition, and `/archive/` — every edition
+- `/` — the front page: the day's news as one feed, like the app, with **Top** (ranked stories, the wire, short items) and **Latest** (everything newest first, `/#latest`) tabs. `/es/`, `/fr/`, `/de/` are the same in Spanish, French and German; an English page sends a browser set to one of those languages there, unless the reader picked a language in the footer. The site's own words are in `site/lib/i18n.mjs`
+- `live/s/<id>/` — one page per live story, with `card.png` (link preview), `share.png` (portrait image to post) and `map.png`; `live/s/<id>/<lang>/` in each language
+- `<edition>/` and `<edition>/s/<n>/` — each earlier morning paper and its stories, as published (English); `/archive/` lists them
+- `/latest/` and `/live/` point to the front page, for older links
 
 The bundled `sample` edition is left out once a real edition exists. Run `npm ci --prefix site && node site/build.mjs` to build into `_site/` locally.
