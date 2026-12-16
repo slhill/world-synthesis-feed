@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T05:20:00Z",
+ "updated": "2026-12-16T05:27:24Z",
  "editions": [
+  {
+   "date": "2026-12-16",
+   "date_long": "Wednesday 16 December 2026",
+   "headlines": [
+    "Russian missiles kill seven in Kyiv, four at a bus stop, as the biggest prisoner swap of the war begins",
+    "Iran says its forces have orders to break the US blockade; it claims eight tankers burned in Hormuz",
+    "UN counts 297 dead in Haiti's Carrefour offensive; three Salvadoran soldiers killed"
+   ],
+   "json": "2026-12-16/briefing.json",
+   "pdf": "2026-12-16/World Synthesis 2026-12-16.pdf"
+  },
   {
    "date": "2026-12-15",
    "date_long": "Tuesday 15 December 2026",
@@ -49,12 +60,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-16T03:07:00Z",
-  "stories": 14,
+  "updated": "2026-12-16T05:27:00Z",
+  "stories": 19,
   "headlines": [
-   "Russia and Ukraine begin biggest prisoner swap; holiday truces confirmed",
-   "Iran strikes Kuwaiti air base used by US forces as tankers burn",
-   "AI-driven hackers breach NASA and some 80 US government bodies"
+   "Russian missiles kill seven in Kyiv as the war's biggest prisoner swap begins",
+   "Iran orders its forces to break the US naval blockade in the Gulf",
+   "Three Salvadoran soldiers die in Haiti as UN counts 297 dead in Carrefour"
   ]
  }
 }
