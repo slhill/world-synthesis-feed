@@ -83,8 +83,8 @@ const STRINGS = {
     'Money and markets': 'Dinero y mercados',
     Science: 'Ciencia',
     'Discoveries and research': 'Descubrimientos e investigación',
-    'Everything, newest first: each story and short item at the time it appeared or last changed.':
-      'Todo, lo más reciente primero: cada noticia y cada breve en el momento en que apareció o cambió por última vez.',
+    'Every story, newest first, at the time it appeared or last changed.':
+      'Todas las noticias, las más recientes primero, en el momento en que aparecieron o cambiaron por última vez.',
     'Nothing yet.': 'Todavía nada.',
     Opinion: 'Opinión',
     Switzerland: 'Suiza',
@@ -153,8 +153,8 @@ const STRINGS = {
     'Money and markets': 'Argent et marchés',
     Science: 'Sciences',
     'Discoveries and research': 'Découvertes et recherche',
-    'Everything, newest first: each story and short item at the time it appeared or last changed.':
-      'Tout, du plus récent au plus ancien : chaque sujet et chaque brève au moment où il est paru ou a changé pour la dernière fois.',
+    'Every story, newest first, at the time it appeared or last changed.':
+      'Tous les sujets, du plus récent au plus ancien, au moment où ils sont parus ou ont changé pour la dernière fois.',
     'Nothing yet.': 'Rien pour l’instant.',
     Opinion: 'Opinions',
     Switzerland: 'Suisse',
@@ -223,8 +223,8 @@ const STRINGS = {
     'Money and markets': 'Geld und Märkte',
     Science: 'Wissenschaft',
     'Discoveries and research': 'Entdeckungen und Forschung',
-    'Everything, newest first: each story and short item at the time it appeared or last changed.':
-      'Alles, das Neueste zuerst: jede Meldung und jede Kurzmeldung zu dem Zeitpunkt, an dem sie erschien oder zuletzt geändert wurde.',
+    'Every story, newest first, at the time it appeared or last changed.':
+      'Alle Meldungen, die neuesten zuerst, zu dem Zeitpunkt, an dem sie erschienen oder zuletzt geändert wurden.',
     'Nothing yet.': 'Noch nichts.',
     Opinion: 'Meinung',
     Switzerland: 'Schweiz',

@@ -4,6 +4,7 @@
 // desk translates into (see i18n.mjs). Plain static HTML with a little JavaScript.
 import { clip, plain } from './cards.mjs';
 import { L, LANG_NAMES, LOCALE, t, WIRE_LANG } from './i18n.mjs';
+import { newestFirst } from './onelist.mjs';
 import { PALETTE, REGION_LABEL, regionOf } from './regions.mjs';
 
 import { readFileSync } from 'node:fs';
@@ -63,6 +64,8 @@ const tintOf = (opts) => pal.region[regionOf(opts)];
 /** A field's English original on a translated item (region colours match English words), else the field. */
 const en = (x, k) => x?._en?.[k] ?? x?.[k];
 /** A story's label: its kicker, else its region. */
+/** A story's region: set on live items (lib/onelist.mjs), else from its English kicker and place. */
+const regionOfStory = (s) => s.region ?? regionOf({ kicker: en(s, 'kicker'), place: s.place });
 const kickerOf = (s) => s.kicker || t(REGION_LABEL[regionOf({ place: s.place })]);
 
 function head({ title, description, url, image, imageW = 1200, imageH = 630, type = 'article', root, alternates, extra = '' }) {
@@ -315,7 +318,7 @@ export function storyPage({ briefing, story, n, ed, site, live = false, links })
   const root = `${up}../../../`;
   const slug = storySlug(story, n - 1);
   const url = `${site.base}/${ed.dir}/s/${slug}/${sub}`;
-  const region = regionOf({ kicker: en(story, 'kicker'), place: story.place });
+  const region = regionOfStory(story);
   const tint = pal.region[region];
   const description = plain(story.dek || story.facts?.[0] || '');
   const stories = briefing.stories;
@@ -345,7 +348,7 @@ export function storyPage({ briefing, story, n, ed, site, live = false, links })
 <body>
 ${topbar(live ? `${root}${sub}` : root, `<a class="date" href="${home}">${live ? t('All the news') : esc(briefing.edition.date_long)}</a>`)}
 <main>
-<div class="hero"><img src="${up}map.png" width="1600" height="800" alt="${esc(t('Map: {place}', { place: story.place?.label ?? kickerOf(story) }))}"></div>
+${story.place ? `<div class="hero"><img src="${up}map.png" width="1600" height="800" alt="${esc(t('Map: {place}', { place: story.place?.label ?? kickerOf(story) }))}"></div>` : '<div class="hero bare"></div>'}
 <article class="story">
 <div class="chips">${chip(kickerOf(story), tint)}${story.status ? `<span class="status">${esc(story.status)}</span>` : ''}</div>
 <h1>${esc(plain(story.title))}</h1>
@@ -375,51 +378,25 @@ function lineItem({ title, text, where, why, tint, image, base = '', links, kind
 const section = (id, eyebrow, title, body) => (body ? `<section id="${id}"><h2 class="eyebrow">${eyebrow}</h2><h3 class="sub">${title}</h3>${body}</section>` : '');
 const list = (items) => (items?.length ? `<ul class="items">${items.join('')}</ul>` : '');
 
-/** Story cards, linking to `storyHref(i)`, photos and maps under `dir` (the live or edition folder). */
-function storyCards(stories, dir, storyHref, from = 0) {
-  return stories
-    .map((s, j) => {
-      const i = from + j;
-      const tc = tintOf({ kicker: en(s, 'kicker'), place: s.place });
-      // A story shows its photo when the desk found a freely licensed one, else its map.
+/**
+ * One card per story, the same for every story: [story, index] pairs, linking
+ * to `storyHref(i)`, photos and maps under `dir` (the live or edition folder).
+ */
+function storyCards(entries, dir, storyHref, { lead = false } = {}) {
+  return entries
+    .map(([s, i], j) => {
+      const tc = pal.region[regionOfStory(s)];
+      // A photo when the desk found a freely licensed one, else the story's map; items with neither have no picture.
       const hasPhoto = !!s.image?.file;
-      const pic = hasPhoto ? `${dir}${s.image.file}` : `${dir}s/${storySlug(s, i)}/map.png`;
+      const pic = hasPhoto ? `${dir}${s.image.file}` : s.place ? `${dir}s/${storySlug(s, i)}/map.png` : '';
       const credit = hasPhoto && s.image.credit ? s.image.credit.replace(/^Photo:\s*/, '') : '';
-      return `<a class="card${i === 0 ? ' lead' : ''}" href="${storyHref(i)}" style="--t:${tc}"><img src="${esc(pic)}" width="1600" height="800" alt="${esc(hasPhoto ? s.image.caption ?? '' : '')}" loading="${i < 2 ? 'eager' : 'lazy'}"><div>${credit ? `<p class="credit">${esc(credit)}</p>` : ''}<span class="chip" style="--t:${tc}"><i></i>${esc(kickerOf(s))}</span><h3>${esc(plain(s.title))}</h3>${s.whats_new ? `<p class="new"><b>${t('Update')}${s.updated ? ` · ${localTime(s.updated, 'ago')}` : ''}</b> ${rich(s.whats_new)}</p>` : ''}${s.dek ? `<p>${rich(s.dek)}</p>` : ''}</div></a>`;
+      // Stories without a summary line or views show their opening paragraph.
+      const dek = s.dek ?? (s.views?.length ? '' : s.facts?.[0]);
+      const img = pic ? `<img src="${esc(pic)}" width="1600" height="800" alt="${esc(hasPhoto ? s.image.caption ?? '' : '')}" loading="${j < 2 ? 'eager' : 'lazy'}">` : '';
+      const time = s.updated ?? s.published;
+      return `<a class="card${lead && j === 0 ? ' lead' : ''}${pic ? '' : ' bare'}" href="${storyHref(i)}" style="--t:${tc}"${time ? ` data-time="${esc(time)}"` : ''}>${img}<div>${credit ? `<p class="credit">${esc(credit)}</p>` : ''}<span class="chip" style="--t:${tc}"><i></i>${esc(kickerOf(s))}</span><h3>${esc(plain(s.title))}</h3>${s.whats_new ? `<p class="new"><b>${t('Update')}${s.updated ? ` · ${localTime(s.updated, 'ago')}` : ''}</b> ${rich(s.whats_new)}</p>` : ''}${dek ? `<p>${rich(clip(plain(dek), 320))}</p>` : ''}</div></a>`;
     })
     .join('');
-}
-
-/** Short items of the live list, with the label each gets on the Latest tab. */
-const SHORT_LISTS = [
-  ['missing', 'Under the radar'],
-  ['roundup', 'Around the world'],
-  ['business', 'Business'],
-  ['science', 'Science'],
-  ['opinion', 'Opinion'],
-  ['swiss', 'Switzerland'],
-  ['local', 'Lausanne & Vaud'],
-  ['colombia', 'Colombia'],
-];
-
-/** Every story and short item of the live list at the time it last changed, newest first. */
-export function latestEntries(briefing) {
-  const out = [];
-  briefing.stories.forEach((s, i) => {
-    const time = s.updated ?? s.published;
-    if (!time) return;
-    const updated = !!(s.published && s.updated && s.updated !== s.published);
-    out.push({ time, updated, story: s, i, label: kickerOf(s), title: s.title, text: updated && s.whats_new ? s.whats_new : s.dek, tint: tintOf({ kicker: en(s, 'kicker'), place: s.place }) });
-  });
-  for (const [key, label] of SHORT_LISTS) {
-    for (const x of briefing[key] ?? []) {
-      const time = x.updated ?? x.published;
-      if (!time || !x.text) continue;
-      const where = [x.field, x.where].filter(Boolean).join(' · ');
-      out.push({ time, updated: !!(x.published && x.updated && x.updated !== x.published), label: where ? `${t(label)} · ${where}` : t(label), title: x.title, text: x.text, links: x.links, tint: key === 'swiss' || key === 'local' ? pal.region.home : tintOf({ kicker: en(x, 'field') ?? en(x, 'where'), place: x.place }) });
-    }
-  }
-  return out.sort((a, b) => Date.parse(b.time) - Date.parse(a.time) || Number(!!b.story) - Number(!!a.story));
 }
 
 /** The tabs, and on the Latest tab what changed since the reader's last visit (kept in this browser only). */
@@ -438,11 +415,9 @@ const FRONT_JS = (updated) => `<script>
   if (location.hash === '#latest') window.scrollTo(0, 0);
   var KEY = 'ws-latest-seen', seen = null;
   try { seen = localStorage.getItem(KEY); } catch (e) {}
-  var since = seen ? Date.parse(seen) : NaN, fresh = 0, divided = false;
-  document.querySelectorAll('.tl li[data-time]').forEach(function (li) {
-    var t = Date.parse(li.dataset.time);
-    if (since && t > since) { li.classList.add('fresh'); fresh++; }
-    else if (since && fresh && !divided) { var d = document.createElement('li'); d.className = 'divider'; d.textContent = ${JSON.stringify(t('Before your last visit'))}; li.parentNode.insertBefore(d, li); divided = true; }
+  var since = seen ? Date.parse(seen) : NaN, fresh = 0;
+  document.querySelectorAll('#latest .card[data-time]').forEach(function (a) {
+    if (since && Date.parse(a.dataset.time) > since) { a.classList.add('fresh'); fresh++; }
   });
   if (fresh) { var c = document.getElementById('fresh'); c.textContent = ${JSON.stringify(t('{n} new or updated since your last visit.'))}.replace('{n}', fresh); c.hidden = false; }
   var today = new Date(), y = new Date(Date.now() - 864e5);
@@ -469,40 +444,22 @@ export function frontPage({ briefing, ed, site, links }) {
   const description = (briefing.headlines ?? []).slice(0, 3).map((h) => plain(h.text)).join(' ') || e.tagline || '';
   const storyHref = (i) => `${dir}s/${storySlug(briefing.stories[i] ?? {}, i)}/${home}`;
 
-  const lead = storyCards(briefing.stories.slice(0, 3), dir, storyHref, 0);
-  const rest = storyCards(briefing.stories.slice(3), dir, storyHref, 3);
+  const all = briefing.stories.map((st, i) => [st, i]);
+  const lead = storyCards(all.slice(0, 3), dir, storyHref, { lead: true });
+  const rest = storyCards(all.slice(3), dir, storyHref);
   const wire = `<section id="wire" hidden><h2 class="eyebrow wire-eyebrow">${t('From the wire')}</h2><h3 class="sub">${t('Just in')}</h3><p class="note"></p><ul class="items wire"></ul></section>`;
 
-  const missing = list(
-    (briefing.missing ?? []).map((m) => lineItem({ where: m.where, title: m.title, text: m.text, why: m.evidence ?? m.why, tint: tintOf({ kicker: en(m, 'where'), place: m.place }), image: m.image, base: dir, links: m.links, kind: 'missing' })),
-  );
-  const byRegion = new Map();
-  for (const r of briefing.roundup ?? []) {
-    const reg = regionOf({ kicker: en(r, 'where') });
-    if (!byRegion.has(reg)) byRegion.set(reg, []);
-    byRegion.get(reg).push(r);
-  }
-  const world = [...byRegion]
-    .map(([reg, rs]) => `<h4 class="region">${chip(t(REGION_LABEL[reg]), pal.region[reg])}</h4><ul class="items">${rs.map((r) => lineItem({ title: r.where, text: r.text, tint: pal.region[reg], links: r.links, kind: 'world' })).join('')}</ul>`)
-    .join('');
-  const items = (arr, kind) => list((arr ?? []).map((x) => lineItem({ where: [x.field, x.where].filter(Boolean).join(' · '), title: x.title, text: x.text, tint: tintOf({ kicker: en(x, 'field') ?? en(x, 'where') }), image: x.image, base: dir, links: x.links, kind })));
-
-  // Latest: everything newest first, by day.
+  // Latest: the same cards, newest first, by day.
   const dayOf = (iso) => new Date(iso).toLocaleDateString(LOCALE[L], { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Zurich' });
   const days = [];
-  for (const x of latestEntries(briefing)) {
-    const d = dayOf(x.time);
-    if (days.at(-1)?.label !== d) days.push({ label: d, iso: x.time, items: [] });
-    days.at(-1).items.push(x);
+  for (const [st, i] of newestFirst(briefing.stories)) {
+    const time = st.updated ?? st.published;
+    if (!time) continue;
+    const d = dayOf(time);
+    if (days.at(-1)?.label !== d) days.push({ label: d, iso: time, items: [] });
+    days.at(-1).items.push([st, i]);
   }
-  const row = (x) => {
-    const tag = `<span class="tag">${x.updated ? t('Updated') : t('New')}</span>`;
-    const h = x.story ? `<h3><a href="${storyHref(x.i)}">${esc(plain(x.title))}</a></h3>` : x.title ? `<h4>${rich(x.title)}</h4>` : '';
-    const body = x.text ? `<p>${rich(x.text)}</p>` : '';
-    const src = x.story ? '' : sourceLinks(x.links, x.tint, 'latest');
-    return `<li class="${x.story ? 'is-story' : ''}" data-time="${esc(x.time)}" style="--t:${x.tint}"><div class="when">${localTime(x.time)}${tag}</div><div><span class="where">${esc(x.label)}</span>${h}${body}${src}</div></li>`;
-  };
-  const timeline = days.map((d) => `<h2 class="day" data-day="${esc(d.iso)}">${esc(d.label)}</h2><ol class="tl">${d.items.map(row).join('')}</ol>`).join('');
+  const timeline = days.map((d) => `<h2 class="day" data-day="${esc(d.iso)}">${esc(d.label)}</h2><div class="cards">${storyCards(d.items, dir, storyHref)}</div>`).join('');
 
   const tabs = `<nav class="tabs" role="tablist"><a href="#" data-tab="top" role="tab" aria-selected="true">${t('Top')}</a><a href="#latest" data-tab="latest" role="tab" aria-selected="false">${t('Latest')}</a></nav>`;
   const end = `<section class="end"><h3 class="sub">${t('You are all caught up')}</h3><p class="note">${t('New stories are added every hour.')} <a href="${root}archive/">${t('Earlier days')}</a></p></section>`;
@@ -519,14 +476,10 @@ ${topbar('./', tabs)}
 <section class="first"><div class="cards">${lead}</div></section>
 ${wire}
 ${rest ? `<section><div class="cards">${rest}</div></section>` : ''}
-${section('missing', t('Under the radar'), t('Missing from the world’s front pages'), missing)}
-${section('world', t('Around the world'), t('Elsewhere today'), world)}
-${section('business', t('Business'), t('Money and markets'), items(briefing.business, 'business'))}
-${section('science', t('Science'), t('Discoveries and research'), items(briefing.science, 'science'))}
 ${end}
 </div>
 <div id="latest" class="latest-page" hidden>
-<p class="note">${t('Everything, newest first: each story and short item at the time it appeared or last changed.')} <span id="fresh" hidden></span></p>
+<p class="note">${t('Every story, newest first, at the time it appeared or last changed.')} <span id="fresh" hidden></span></p>
 ${timeline || `<p class="note">${t('Nothing yet.')}</p>`}
 ${end}
 </div>
@@ -554,7 +507,7 @@ export function editionPage({ briefing, ed, site }) {
       return `<li style="--t:${tb}"><b>${String(i + 1).padStart(2, '0')}</b>${h.story ? `<a href="${storyLink(h.story - 1)}">${body}</a>` : `<span>${body}</span>`}</li>`;
     })
     .join('');
-  const cards = storyCards(briefing.stories, '', storyLink);
+  const cards = storyCards(briefing.stories.map((st, i) => [st, i]), '', storyLink, { lead: true });
   const missing = list((briefing.missing ?? []).map((m) => lineItem({ where: m.where, title: m.title, text: m.text, why: m.evidence ?? m.why, tint: tintOf({ kicker: m.where, place: m.place }), image: m.image, links: m.links, kind: 'missing' })));
   const byRegion = new Map();
   for (const r of briefing.roundup ?? []) {

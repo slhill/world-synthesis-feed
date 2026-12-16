@@ -96,7 +96,7 @@ function viewDots(views, size) {
 }
 
 export async function storyCards({ story, date, host }) {
-  const region = regionOf({ kicker: story.kicker, place: story.place });
+  const region = story.region ?? regionOf({ kicker: story.kicker, place: story.place });
   const tint = pal.region[region];
   const title = clip(story.title, 110);
   const kicker = clip(storyKicker(story), 40);
@@ -207,7 +207,7 @@ export function editionGlobe(briefing) {
 function litCountries(briefing) {
   const lit = {};
   for (const st of briefing.stories) {
-    const t = pal.region[regionOf({ kicker: st.kicker, place: st.place })];
+    const t = pal.region[st.region ?? regionOf({ kicker: st.kicker, place: st.place })];
     for (const n of st.place?.highlight ?? []) lit[n] ??= t;
   }
   const lead = briefing.stories[0]?.place ?? { lon: 15, lat: 25 };

@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 import { editionCard, editionGlobe, storyCards } from './lib/cards.mjs';
 import { archivePage, editionPage, frontPage, redirectPage, storyPage, storySlug, textPage } from './lib/html.mjs';
 import { LANGS, missing, setLang } from './lib/i18n.mjs';
+import { oneList } from './lib/onelist.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FEED = resolve(process.env.FEED_DIR ?? join(HERE, '..'));
@@ -60,12 +61,17 @@ const shown = real.length ? real : editions;
 let live = null;
 if (index.live?.json && existsSync(join(FEED, index.live.json))) {
   try {
-    live = { date: 'live', date_long: 'Live', json: index.live.json, dir: dirname(index.live.json), briefing: JSON.parse(readFileSync(join(FEED, index.live.json), 'utf8')) };
+    // Every item of the live list is a story on the site (lib/onelist.mjs), labelled in each language.
+    setLang('en');
+    live = { date: 'live', date_long: 'Live', json: index.live.json, dir: dirname(index.live.json), briefing: oneList(JSON.parse(readFileSync(join(FEED, index.live.json), 'utf8'))) };
     live.translations = {};
     for (const code of LANGS) {
       const file = join(OUT, live.dir, `briefing.${code}.json`);
-      if (existsSync(file)) live.translations[code] = JSON.parse(readFileSync(file, 'utf8'));
+      if (!existsSync(file)) continue;
+      setLang(code);
+      live.translations[code] = oneList(JSON.parse(readFileSync(file, 'utf8')));
     }
+    setLang('en');
   } catch (err) {
     console.warn(`skip live: ${err.message}`);
   }

@@ -226,3 +226,8 @@ blockquote .srcs a, .item .srcs a { font-size: 13px; padding: 5px 9px 5px 11px; 
 .langs b { color: var(--ink); font-weight: 600; }
 @media (max-width: 560px) { .top:has(.tabs) { flex-wrap: wrap; row-gap: 10px; padding-bottom: 10px; } .top .tabs { flex: 1 1 100%; } .tabs a { flex: 1; text-align: center; } }
 .card .new { margin-bottom: 8px; }
+/* Stories with neither photo nor map: words only, the region colour along the top. */
+.card.bare { border-top: 4px solid var(--t); }
+.card.bare h3 { margin-top: 14px; }
+.card.fresh { border-color: color-mix(in srgb, var(--t) 60%, var(--rule)); box-shadow: 0 0 0 1px color-mix(in srgb, var(--t) 40%, transparent); }
+.hero.bare { height: 24px; }
