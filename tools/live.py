@@ -122,7 +122,7 @@ def empty_live():
 
 # ---------- checks ----------
 
-def check(live):
+def check(live, strict=True):
     errs = []
     if not isinstance(live.get('stories'), list):
         return ['"stories" must be a list']
@@ -147,8 +147,12 @@ def check(live):
                     errs.append(f'{label}: needs "facts"')
                 if not it.get('links'):
                     errs.append(f'{label}: needs at least one entry in "links"')
-            elif not (it.get('text') or it.get('title')):
-                errs.append(f'{label}: needs "text"')
+            else:
+                if not it.get('text'):
+                    errs.append(f'{label}: needs "text"')
+                # The app and the website show every item as a story, under its headline.
+                if strict and not it.get('title'):
+                    errs.append(f'{label}: needs a "title" (a headline)')
             img = it.get('image')
             if img:
                 f = img.get('file', '')
@@ -264,7 +268,7 @@ def prune_images(live, now):
     return removed
 
 
-def finish(live, now=None, quiet=False):
+def finish(live, now=None, quiet=False, strict=True):
     now = now or now_iso()
     before = published_version()
     log = {'new': [], 'updated': [], 'retired': [], 'dropped': []}
@@ -275,7 +279,7 @@ def finish(live, now=None, quiet=False):
     live['edition'] = {**base['edition'], **{k: v for k, v in live['edition'].items() if k not in ('date_long', 'edition_label')}}
     stamp(live, before, now, log)
     retire(live, now, log)
-    errs = check(live)
+    errs = check(live, strict)
     if errs:
         print('Not published. Fix these and run it again:')
         for e in errs:
@@ -360,9 +364,13 @@ def adopt(date, now=None, at=None):
     live['stories'] = stories + [s for s in live.get('stories', []) if s['id'] in old]
     for key in ITEM_LISTS:
         mine = []
+        had = {it.get('id'): it for it in live.get(key) or []}
         for it in paper.get(key) or []:
             it = copy.deepcopy(it)
             bring_image(it)
+            # The paper's short items may have no headline; keep the one the live list gave it.
+            if not it.get('title') and had.get(it['id'], {}).get('title'):
+                it['title'] = had[it['id']]['title']
             it.setdefault('published', at)
             mine.append(it)
         ids = {it['id'] for it in mine}
@@ -375,7 +383,8 @@ def adopt(date, now=None, at=None):
     if paper_changed:
         save(paper_path, paper)
         print(f'{date}/briefing.json: gave its stories and items ids')
-    finish(live, now)
+    # Items still without a headline get one in the next hourly run, whose check requires it.
+    finish(live, now, strict=False)
 
 
 def main():
