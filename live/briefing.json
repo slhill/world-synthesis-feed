@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-16",
-  "updated": "2026-12-16T20:07:00Z"
+  "updated": "2026-12-16T23:07:00Z"
  },
  "stories": [
   {
@@ -1033,13 +1033,68 @@
    "dek": "The text leaves out climate and Ukraine; Brazil is the only member not to sign."
   },
   {
+   "id": "un-security-council-eleventh-poll-no-secretary-general",
+   "score": 24,
+   "kicker": "World · United Nations",
+   "status": "Deadline Dec 31",
+   "title": "UN Security Council fails again to pick a secretary-general as Guterres's term nears its end",
+   "facts": [
+    "El País reports that an 11th informal vote in the Security Council failed on Wednesday to produce a successor to António Guterres, whose term ends on 31 December, and that the UN is heading towards interim leadership. The poll was a record: since July the council has held a series of inconclusive straw polls, and no candidate has the required backing from all five permanent members.",
+    "Before the latest vote, Costa Rica's Rebeca Grynspan had the most support overall but faced opposition from the United States. The UAE's Lana Nusseibeh gained ground and, according to Al Jazeera, appears to have US and Russian support but is opposed by the UK. Diplomats have floated an under-secretary-general as a caretaker if no one is chosen, which would be only the second time in the UN's history that the post is left without an elected holder."
+   ],
+   "views": [
+    {
+     "who": "Spanish press (El País):",
+     "view": "Frames the failed vote as pushing the UN towards an interim leadership and a possible vacuum at the top of the organisation."
+    },
+    {
+     "who": "US and Western diplomats (via Al Jazeera, AP):",
+     "view": "US ambassador Mike Waltz says all 15 members want a decision this year but that contingency plans may be needed; Washington is reported to oppose Grynspan."
+    },
+    {
+     "who": "Human rights groups:",
+     "view": "Criticise Nusseibeh over alleged UAE support for Sudan's RSF, which the UAE denies; some US Republicans want Grynspan vetoed."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief",
+     "title": "UN Security Council plans record 11th poll to agree on new UN chief"
+    },
+    {
+     "outlet": "AP via WSB-TV",
+     "url": "https://www.wsbtv.com/news/politics/un-still-hasnt/IYRR3QPXJI5F3IRQVKV4Q7NXIQ/?outputType=amp",
+     "title": "UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears"
+    }
+   ],
+   "whats_new": "On Wednesday, the 11th informal vote failed again, with Spanish press reporting the UN is moving towards interim leadership.",
+   "place": {
+    "lon": -73.97,
+    "lat": 40.75,
+    "label": "New York",
+    "span": 12,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": []
+   },
+   "image": {
+    "file": "images/un-security-council-eleventh-poll-no-secretary-general.jpg",
+    "caption": "The Midtown Manhattan skyline, home of the UN headquarters (archive photo)",
+    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-16T23:07:00Z",
+   "updated": "2026-12-16T23:07:00Z"
+  },
+  {
    "id": "israeli-shell-kills-two-nepalese-un-peacekeepers-golan",
    "kicker": "Middle East · Syria",
    "status": "New",
    "score": 27,
-   "title": "Israeli shell kills three Nepalese UN peacekeepers and wounds at least 12 in Syria's Golan",
+   "title": "Israeli shell kills four UN peacekeepers and wounds at least 12 in Syria's Golan",
    "facts": [
-    "On Wednesday an Israeli artillery shell fired during operations in southern Syria hit a facility of the UN Disengagement Observer Force (UNDOF) in the Golan Heights. The toll has risen to three Nepalese peacekeepers killed, according to the Kathmandu Post, with at least 12 wounded; the paper counts 15 injured, and the wounded were taken to Israel for treatment.",
+    "On Wednesday an Israeli artillery shell fired during operations in southern Syria hit a facility of the UN Disengagement Observer Force (UNDOF) in the Golan Heights. Russia's Kommersant reports late Wednesday that the UN now puts the number of peacekeepers killed at four, up from three counted earlier by the Kathmandu Post; at least 12 were wounded (the paper counts 15), and the Israeli military has finished evacuating the wounded from Mount Hermon, with some taken to Israel for treatment.",
     "The Israeli military said the shell struck the site inadvertently, expressed regret and announced an investigation ordered by Chief of Staff Eyal Zamir. UN Secretary-General António Guterres voiced profound sorrow, and Syria condemned the strike as a violation of international law. Nepal's foreign minister called the attack \"unacceptable\" and asked the UN and Israel for a thorough investigation."
    ],
    "views": [
@@ -1131,7 +1186,7 @@
      "title": "Israeli military strike kills two UN peacekeepers at a UN facility in Syria"
     }
    ],
-   "whats_new": "On Wednesday evening, the death toll rose to three Nepalese peacekeepers, and Nepal's foreign minister demanded a thorough investigation.",
+   "whats_new": "On Wednesday night, the UN was reported to have raised the toll to four peacekeepers killed, while Israel expressed condolences to Nepal.",
    "place": {
     "lon": 35.95,
     "lat": 33.1,
@@ -1152,8 +1207,12 @@
     "credit": "Almog / Wikimedia Commons, public domain"
    },
    "published": "2026-12-16T17:08:00Z",
-   "updated": "2026-12-16T19:07:00Z",
+   "updated": "2026-12-16T23:07:00Z",
    "updates": [
+    {
+     "time": "2026-12-16T19:07:00Z",
+     "text": "On Wednesday evening, the death toll rose to three Nepalese peacekeepers, and Nepal's foreign minister demanded a thorough investigation."
+    },
     {
      "time": "2026-12-16T17:08:00Z",
      "text": "On Wednesday afternoon, an Israeli shell hit a UN observer-force facility in the Golan, killing two Nepalese peacekeepers and wounding 12."
