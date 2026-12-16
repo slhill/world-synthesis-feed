@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-16",
-  "updated": "2026-12-16T12:12:00Z"
+  "updated": "2026-12-16T14:12:00Z"
  },
  "stories": [
   {
@@ -2052,7 +2052,12 @@
     ]
    },
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/darfur-jebel-marra-aid-suspended.jpg",
+    "caption": "The Deriba Caldera in Jebel Marra, seen from space (archive image)",
+    "credit": "Planet Labs, Inc / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "where": "Melanesia · Papua New Guinea, Fiji",
@@ -2085,7 +2090,12 @@
    ],
    "id": "drought-puts-million-pacific-islanders-risk",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/drought-puts-million-pacific-islanders-risk.jpg",
+    "caption": "Port Moresby, Papua New Guinea (archive photo)",
+    "credit": "MSchlauch / Wikimedia Commons, public domain"
+   }
   },
   {
    "where": "DR Congo · Bukavu",
@@ -2162,7 +2172,12 @@
    ],
    "id": "river-flood-drives-30-000-homes",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/river-flood-drives-30-000-homes.jpg",
+    "caption": "The Palacio de los López in Asunción (archive photo)",
+    "credit": "MosheA / Wikimedia Commons, CC0"
+   }
   }
  ],
  "business": [
@@ -2179,7 +2194,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/fed-williams-hawkish-wall-street-selloff.jpg",
+    "caption": "The New York Stock Exchange on Wall Street (archive photo)",
+    "credit": "Ajay Suresh / Wikimedia Commons, CC BY 4.0"
+   },
+   "place": {
+    "lon": -74.011,
+    "lat": 40.706,
+    "label": "Wall Street",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "swiss-shares-partners-group-short-seller",
@@ -2200,7 +2229,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/swiss-shares-partners-group-short-seller.jpg",
+    "caption": "Paradeplatz, Zurich (archive photo)",
+    "credit": "Photo: Andreas Praefcke / Wikimedia Commons, CC BY 3.0"
+   },
+   "place": {
+    "lon": 8.539,
+    "lat": 47.369,
+    "label": "Zurich",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "brent-falls-peace-hopes-hormuz",
@@ -2219,7 +2262,27 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/brent-falls-peace-hopes-hormuz.jpg",
+    "caption": "An oil tanker (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, public domain"
+   },
+   "place": {
+    "lon": 56.4,
+    "lat": 26.6,
+    "label": "Strait of Hormuz",
+    "span": 16,
+    "highlight": [
+     "Iran",
+     "Oman"
+    ],
+    "secondary": [
+     "United Arab Emirates",
+     "Saudi Arabia",
+     "Qatar"
+    ]
+   }
   },
   {
    "id": "black-sea-deadlier-than-hormuz-shipping",
@@ -2234,7 +2297,28 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/black-sea-deadlier-than-hormuz-shipping.jpg",
+    "caption": "The Black Sea seen from space (archive image)",
+    "credit": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC / Wikimedia Commons, public domain"
+   },
+   "place": {
+    "lon": 34.0,
+    "lat": 43.5,
+    "label": "Black Sea",
+    "span": 18,
+    "highlight": [
+     "Turkey"
+    ],
+    "secondary": [
+     "Ukraine",
+     "Russia",
+     "Romania",
+     "Bulgaria",
+     "Georgia"
+    ]
+   }
   },
   {
    "field": "Currency",
@@ -2254,7 +2338,16 @@
    ],
    "id": "birds-replace-bridges-next-euro-notes",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "place": {
+    "lon": 8.682,
+    "lat": 50.11,
+    "label": "Frankfurt",
+    "span": 30,
+    "highlight": [
+     "Germany"
+    ]
+   }
   },
   {
    "field": "Economy",
@@ -2285,7 +2378,21 @@
    ],
    "id": "japan-cuts-consumption-tax-first-time",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/japan-cuts-consumption-tax-first-time.jpg",
+    "caption": "Ginza, Tokyo (archive photo)",
+    "credit": "Kakidai / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 139.692,
+    "lat": 35.69,
+    "label": "Tokyo",
+    "span": 16,
+    "highlight": [
+     "Japan"
+    ]
+   }
   },
   {
    "field": "Economy",
@@ -2324,7 +2431,21 @@
    ],
    "id": "chinese-factories-slow-investment-shrinks",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/chinese-factories-slow-investment-shrinks.jpg",
+    "caption": "Shenzhen (archive photo)",
+    "credit": "Charlie fong / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 114.058,
+    "lat": 22.543,
+    "label": "Shenzhen",
+    "span": 35,
+    "highlight": [
+     "China"
+    ]
+   }
   },
   {
    "field": "Energy",
@@ -2343,7 +2464,28 @@
    ],
    "id": "opec-cuts-demand-forecast-seventh-time",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/opec-cuts-demand-forecast-seventh-time.jpg",
+    "caption": "Vienna, home of OPEC's headquarters (archive photo)",
+    "credit": "Kasa Fue / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 16.373,
+    "lat": 48.208,
+    "label": "Vienna",
+    "span": 40,
+    "highlight": [
+     "Saudi Arabia"
+    ],
+    "secondary": [
+     "Austria",
+     "Iraq",
+     "Kuwait",
+     "United Arab Emirates",
+     "Iran"
+    ]
+   }
   },
   {
    "field": "Markets",
@@ -2369,7 +2511,21 @@
    ],
    "id": "sika-jumps-3-while-pharma-drags",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/sika-jumps-3-while-pharma-drags.jpg",
+    "caption": "Paradeplatz, Zurich (archive photo)",
+    "credit": "Photo: Andreas Praefcke / Wikimedia Commons, CC BY 3.0"
+   },
+   "place": {
+    "lon": 8.539,
+    "lat": 47.369,
+    "label": "Zurich",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "field": "Trade",
@@ -2384,7 +2540,21 @@
    ],
    "id": "india-eu-set-sign-free-trade",
    "published": "2026-12-15T16:07:00Z",
-   "updated": "2026-12-15T16:07:00Z"
+   "updated": "2026-12-15T16:07:00Z",
+   "image": {
+    "file": "images/india-eu-set-sign-free-trade.jpg",
+    "caption": "The Berlaymont, the European Commission's headquarters in Brussels (archive photo)",
+    "credit": "EmDee / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 77.209,
+    "lat": 28.614,
+    "label": "New Delhi",
+    "span": 40,
+    "highlight": [
+     "India"
+    ]
+   }
   }
  ],
  "science": [
@@ -2408,7 +2578,21 @@
     }
    ],
    "published": "2026-12-16T07:07:00Z",
-   "updated": "2026-12-16T07:07:00Z"
+   "updated": "2026-12-16T07:07:00Z",
+   "image": {
+    "file": "images/fda-approves-grail-galleri-multi-cancer-test.jpg",
+    "caption": "Laboratory pipettes (archive photo)",
+    "credit": "Squidonius, myself, and User:Beliason (assumed) / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": -76.983,
+    "lat": 39.035,
+    "label": "Silver Spring",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "epfl-perovskite-solar-cell-stability",
@@ -2424,7 +2608,28 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/epfl-perovskite-solar-cell-stability.jpg",
+    "caption": "A perovskite solar cell (archive photo)",
+    "credit": "Dennis Schroeder / National Renewable Energy Laboratory / Wikimedia Commons, public domain"
+   },
+   "place": {
+    "lon": 6.566,
+    "lat": 46.519,
+    "label": "EPFL, Lausanne",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ],
+    "extra": [
+     {
+      "lon": 6.931,
+      "lat": 46.992,
+      "label": "CSEM, Neuchâtel"
+     }
+    ]
+   }
   },
   {
    "id": "empagliflozin-inflammation-pilot-women",
@@ -2439,7 +2644,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/empagliflozin-inflammation-pilot-women.jpg",
+    "caption": "Nashville, Tennessee (archive photo)",
+    "credit": "King of Hearts / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": -86.802,
+    "lat": 36.142,
+    "label": "Nashville",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "eu-black-mass-export-ban-recycling",
@@ -2454,7 +2673,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/eu-black-mass-export-ban-recycling.jpg",
+    "caption": "A lithium-ion battery (archive photo)",
+    "credit": "Kristoferb / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": 118.089,
+    "lat": 24.479,
+    "label": "Xiamen",
+    "span": 40,
+    "highlight": [
+     "China"
+    ]
+   }
   },
   {
    "id": "ice-age-australians-broad-diet",
@@ -2469,7 +2702,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/ice-age-australians-broad-diet.jpg",
+    "caption": "Brisbane, home of the University of Queensland (archive photo)",
+    "credit": "Chris Olszewski / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 153.013,
+    "lat": -27.497,
+    "label": "Brisbane",
+    "span": 40,
+    "highlight": [
+     "Australia"
+    ]
+   }
   },
   {
    "id": "niobium-phosphide-wires-conduct-better",
@@ -2484,7 +2731,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/niobium-phosphide-wires-conduct-better.jpg",
+    "caption": "The Main Quad of Stanford University (archive photo)",
+    "credit": "Steve Jurvetson from Menlo Park, USA / Wikimedia Commons, CC BY 2.0"
+   },
+   "place": {
+    "lon": -122.17,
+    "lat": 37.427,
+    "label": "Stanford",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "rocket-lab-102nd-electron-launch",
@@ -2499,7 +2760,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/rocket-lab-102nd-electron-launch.jpg",
+    "caption": "Rocket Lab's launch site on the Mahia Peninsula (archive photo)",
+    "credit": "Rodney Allen / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "place": {
+    "lon": 177.865,
+    "lat": -39.26,
+    "label": "Mahia Peninsula",
+    "span": 12,
+    "highlight": [
+     "New Zealand"
+    ]
+   }
   },
   {
    "field": "AI · Genetics",
@@ -2515,7 +2790,21 @@
    ],
    "id": "ai-turns-78-000-heart-scans",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/ai-turns-78-000-heart-scans.jpg",
+    "caption": "Hammersmith Hospital, London (archive photo)",
+    "credit": "Chmee2 / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": -0.236,
+    "lat": 51.517,
+    "label": "London",
+    "span": 10,
+    "highlight": [
+     "United Kingdom"
+    ]
+   }
   },
   {
    "field": "Medicine",
@@ -2534,7 +2823,21 @@
    ],
    "id": "common-drugs-linked-irregular-heartbeat",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/common-drugs-linked-irregular-heartbeat.jpg",
+    "caption": "Taipei (archive photo)",
+    "credit": "毛貓大少爺 / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "place": {
+    "lon": 121.565,
+    "lat": 25.033,
+    "label": "Taipei",
+    "span": 12,
+    "highlight": [
+     "Taiwan"
+    ]
+   }
   },
   {
    "field": "Ecology",
@@ -2552,7 +2855,21 @@
    "why": "Protecting key individuals could do more than managing whole populations, the authors say.",
    "id": "one-bird-character-can-shape-whole",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/one-bird-character-can-shape-whole.jpg",
+    "caption": "Lake Sempach from the air (archive photo)",
+    "credit": "Carsten Steger / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 8.193,
+    "lat": 47.153,
+    "label": "Sempach",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "field": "Materials",
@@ -2567,7 +2884,21 @@
    ],
    "id": "epfl-rewires-3d-printed-structures-printing",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/epfl-rewires-3d-printed-structures-printing.jpg",
+    "caption": "The EPFL campus in Lausanne (archive photo)",
+    "credit": "Mediacom EPFL / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 6.566,
+    "lat": 46.519,
+    "label": "EPFL, Lausanne",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "field": "Climate",
@@ -2582,7 +2913,21 @@
    ],
    "id": "el-nino-not-warming-drying-fiji",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/el-nino-not-warming-drying-fiji.jpg",
+    "caption": "Nadi, Fiji (archive photo)",
+    "credit": "Henning Blatt / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": 178.0,
+    "lat": -17.8,
+    "label": "Viti Levu",
+    "span": 8,
+    "highlight": [
+     "Fiji"
+    ]
+   }
   },
   {
    "field": "Epidemics",
@@ -2597,7 +2942,21 @@
    ],
    "id": "third-ebola-vaccine-joins-congo-trial",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/third-ebola-vaccine-joins-congo-trial.jpg",
+    "caption": "Ebola virus under the microscope (archive image)",
+    "credit": "BernbaumJG / Wikimedia Commons, CC BY 4.0"
+   },
+   "place": {
+    "lon": 15.266,
+    "lat": -4.441,
+    "label": "Kinshasa",
+    "span": 30,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ]
+   }
   }
  ],
  "roundup": [
@@ -2623,7 +2982,24 @@
    ],
    "id": "rwanda-eu-eu-froze-assets-imposed",
    "published": "2026-12-16T12:12:00Z",
-   "updated": "2026-12-16T12:12:00Z"
+   "updated": "2026-12-16T12:12:00Z",
+   "image": {
+    "file": "images/rwanda-eu-eu-froze-assets-imposed.jpg",
+    "caption": "Kigali (archive photo)",
+    "credit": "Emmanuelkwizera / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 30.06,
+    "lat": -1.944,
+    "label": "Kigali",
+    "span": 9,
+    "highlight": [
+     "Rwanda"
+    ],
+    "secondary": [
+     "Dem. Rep. Congo"
+    ]
+   }
   },
   {
    "where": "Serbia",
@@ -2647,7 +3023,21 @@
    ],
    "id": "serbia-two-sources-cited-financial-times",
    "published": "2026-12-16T09:07:00Z",
-   "updated": "2026-12-16T09:07:00Z"
+   "updated": "2026-12-16T09:07:00Z",
+   "image": {
+    "file": "images/serbia-two-sources-cited-financial-times.jpg",
+    "caption": "Belgrade (archive photo)",
+    "credit": "ZlatanJovanovic / Wikimedia Commons, CC BY 3.0"
+   },
+   "place": {
+    "lon": 20.457,
+    "lat": 44.787,
+    "label": "Belgrade",
+    "span": 8,
+    "highlight": [
+     "Serbia"
+    ]
+   }
   },
   {
    "id": "saudi-arabia-named-g20-host-2030",
@@ -2670,7 +3060,21 @@
     }
    ],
    "published": "2026-12-16T07:07:00Z",
-   "updated": "2026-12-16T07:07:00Z"
+   "updated": "2026-12-16T07:07:00Z",
+   "image": {
+    "file": "images/saudi-arabia-named-g20-host-2030.jpg",
+    "caption": "Riyadh (archive photo)",
+    "credit": "B.alotaby / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 46.675,
+    "lat": 24.713,
+    "label": "Riyadh",
+    "span": 20,
+    "highlight": [
+     "Saudi Arabia"
+    ]
+   }
   },
   {
    "id": "us-immigration-agents-shootings",
@@ -2688,7 +3092,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/us-immigration-agents-shootings.jpg",
+    "caption": "The Nebraska Avenue Complex, Department of Homeland Security, Washington (archive photo)",
+    "credit": "Antony-22 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": -77.037,
+    "lat": 38.907,
+    "label": "Washington",
+    "span": 40,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "us-mexico-trade-talks-stall",
@@ -2705,7 +3123,24 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/us-mexico-trade-talks-stall.jpg",
+    "caption": "The World Trade Bridge between Laredo and Mexico (archive photo)",
+    "credit": "Wbaron / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": -99.133,
+    "lat": 19.433,
+    "label": "Mexico City",
+    "span": 35,
+    "highlight": [
+     "Mexico"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "cuba-pardons-709-prisoners",
@@ -2723,7 +3158,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/cuba-pardons-709-prisoners.jpg",
+    "caption": "Havana (archive photo)",
+    "credit": "RenaatPeeters / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": -82.366,
+    "lat": 23.113,
+    "label": "Havana",
+    "span": 12,
+    "highlight": [
+     "Cuba"
+    ]
+   }
   },
   {
    "id": "lula-rebukes-trump-g20-bolsonaro",
@@ -2741,7 +3190,24 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/lula-rebukes-trump-g20-bolsonaro.jpg",
+    "caption": "Palácio do Planalto, Brasília (archive photo)",
+    "credit": "Senado Federal / Wikimedia Commons, CC BY 2.0"
+   },
+   "place": {
+    "lon": -47.883,
+    "lat": -15.794,
+    "label": "Brasília",
+    "span": 40,
+    "highlight": [
+     "Brazil"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "venezuela-perkins-rocha-freed-talks",
@@ -2759,7 +3225,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/venezuela-perkins-rocha-freed-talks.jpg",
+    "caption": "Caracas (archive photo)",
+    "credit": "Olga Berrios / Wikimedia Commons, CC BY 2.0"
+   },
+   "place": {
+    "lon": -66.904,
+    "lat": 10.481,
+    "label": "Caracas",
+    "span": 14,
+    "highlight": [
+     "Venezuela"
+    ]
+   }
   },
   {
    "id": "romania-pensions-rise-inflation",
@@ -2776,7 +3256,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/romania-pensions-rise-inflation.jpg",
+    "caption": "Bucharest (archive photo)",
+    "credit": "Madalin Pentelie / Wikimedia Commons, CC0"
+   },
+   "place": {
+    "lon": 26.103,
+    "lat": 44.427,
+    "label": "Bucharest",
+    "span": 10,
+    "highlight": [
+     "Romania"
+    ]
+   }
   },
   {
    "id": "turkey-armenia-first-rail-cement",
@@ -2795,7 +3289,29 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/turkey-armenia-first-rail-cement.jpg",
+    "caption": "Gyumri railway station, Armenia (archive photo)",
+    "credit": "Arman musikyan / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": 43.847,
+    "lat": 40.789,
+    "label": "Gyumri",
+    "span": 9,
+    "highlight": [
+     "Armenia",
+     "Turkey"
+    ],
+    "extra": [
+     {
+      "lon": 43.095,
+      "lat": 40.608,
+      "label": "Kars"
+     }
+    ]
+   }
   },
   {
    "id": "icc-ends-saif-gaddafi-case",
@@ -2812,7 +3328,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/icc-ends-saif-gaddafi-case.jpg",
+    "caption": "The Hague, seat of the International Criminal Court (archive photo)",
+    "credit": "Zairon / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 13.18,
+    "lat": 32.887,
+    "label": "Tripoli",
+    "span": 20,
+    "highlight": [
+     "Libya"
+    ]
+   }
   },
   {
    "id": "mali-menaka-traders-killed",
@@ -2830,7 +3360,25 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/mali-menaka-traders-killed.jpg",
+    "caption": "Ménaka, Mali (archive photo)",
+    "credit": "Animali / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": 2.4,
+    "lat": 15.92,
+    "label": "Ménaka",
+    "span": 16,
+    "highlight": [
+     "Mali"
+    ],
+    "secondary": [
+     "Niger",
+     "Burkina Faso"
+    ]
+   }
   },
   {
    "id": "beirut-port-blast-bitar-summons-30",
@@ -2847,7 +3395,25 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/beirut-port-blast-bitar-summons-30.jpg",
+    "caption": "The port of Beirut (archive photo)",
+    "credit": "Ismail Küpeli / Wikimedia Commons, CC BY 2.0"
+   },
+   "place": {
+    "lon": 35.516,
+    "lat": 33.901,
+    "label": "Port of Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Syria",
+     "Israel"
+    ]
+   }
   },
   {
    "id": "pakistan-court-recriminalises-attempted-suicide",
@@ -2864,7 +3430,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/pakistan-court-recriminalises-attempted-suicide.jpg",
+    "caption": "Lahore Fort (archive photo)",
+    "credit": "Rohaan Bhatti / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": 74.344,
+    "lat": 31.549,
+    "label": "Lahore",
+    "span": 14,
+    "highlight": [
+     "Pakistan"
+    ]
+   }
   },
   {
    "id": "nepal-opposition-special-session",
@@ -2881,7 +3461,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/nepal-opposition-special-session.jpg",
+    "caption": "Singha Durbar, seat of Nepal's government, Kathmandu (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": 85.324,
+    "lat": 27.717,
+    "label": "Kathmandu",
+    "span": 9,
+    "highlight": [
+     "Nepal"
+    ]
+   }
   },
   {
    "id": "taiwan-24-detained-china-religion",
@@ -2898,7 +3492,24 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/taiwan-24-detained-china-religion.jpg",
+    "caption": "Taipei (archive photo)",
+    "credit": "毛貓大少爺 / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "place": {
+    "lon": 121.565,
+    "lat": 25.033,
+    "label": "Taipei",
+    "span": 12,
+    "highlight": [
+     "Taiwan"
+    ],
+    "secondary": [
+     "China"
+    ]
+   }
   },
   {
    "id": "philippines-senate-duterte-closing-arguments",
@@ -2915,7 +3526,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/philippines-senate-duterte-closing-arguments.jpg",
+    "caption": "Pasay, home of the Philippine Senate (archive photo)",
+    "credit": "patrickroque01 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 120.984,
+    "lat": 14.599,
+    "label": "Manila",
+    "span": 14,
+    "highlight": [
+     "Philippines"
+    ]
+   }
   },
   {
    "where": "Russia · Ukraine",
@@ -2940,7 +3565,24 @@
    ],
    "id": "russia-ukraine-death-toll-ukraine-strike",
    "published": "2026-12-16T01:07:00Z",
-   "updated": "2026-12-16T01:07:00Z"
+   "updated": "2026-12-16T01:07:00Z",
+   "image": {
+    "file": "images/russia-ukraine-death-toll-ukraine-strike.jpg",
+    "caption": "The port of Taganrog (archive photo)",
+    "credit": "*Dimon2007 *uploaded and derivative work: MrPanyGoff / Wikimedia Commons, CC0"
+   },
+   "place": {
+    "lon": 38.897,
+    "lat": 47.236,
+    "label": "Taganrog",
+    "span": 12,
+    "highlight": [
+     "Russia"
+    ],
+    "secondary": [
+     "Ukraine"
+    ]
+   }
   },
   {
    "where": "Spain",
@@ -2959,7 +3601,21 @@
    ],
    "id": "spain-audiencia-nacional-sentenced-former-interior",
    "published": "2026-12-15T14:12:00Z",
-   "updated": "2026-12-15T14:12:00Z"
+   "updated": "2026-12-15T14:12:00Z",
+   "image": {
+    "file": "images/spain-audiencia-nacional-sentenced-former-interior.jpg",
+    "caption": "Madrid (archive photo)",
+    "credit": "Zarateman / Wikimedia Commons, CC0"
+   },
+   "place": {
+    "lon": -3.704,
+    "lat": 40.417,
+    "label": "Madrid",
+    "span": 10,
+    "highlight": [
+     "Spain"
+    ]
+   }
   },
   {
    "where": "Brazil",
@@ -2984,7 +3640,21 @@
    ],
    "id": "brazil-raoni-metuktire-kayapo-chief-dies",
    "published": "2026-12-15T13:12:00Z",
-   "updated": "2026-12-15T13:12:00Z"
+   "updated": "2026-12-15T13:12:00Z",
+   "image": {
+    "file": "images/brazil-raoni-metuktire-kayapo-chief-dies.jpg",
+    "caption": "The edge of the Xingu Indigenous Park (archive photo)",
+    "credit": "JialiangGao / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": -53.0,
+    "lat": -10.5,
+    "label": "Xingu",
+    "span": 30,
+    "highlight": [
+     "Brazil"
+    ]
+   }
   },
   {
    "where": "Haiti",
@@ -3002,7 +3672,24 @@
    ],
    "id": "haiti-security-forces-backed-salvadoran-troops",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/haiti-security-forces-backed-salvadoran-troops.jpg",
+    "caption": "The port of Port-au-Prince from the air (archive photo)",
+    "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class M / Wikimedia Commons, public domain"
+   },
+   "place": {
+    "lon": -72.335,
+    "lat": 18.594,
+    "label": "Port-au-Prince",
+    "span": 7,
+    "highlight": [
+     "Haiti"
+    ],
+    "secondary": [
+     "Dominican Rep."
+    ]
+   }
   },
   {
    "where": "Venezuela",
@@ -3020,7 +3707,21 @@
    ],
    "id": "venezuela-acting-president-delcy-rodriguez-announced",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/venezuela-acting-president-delcy-rodriguez-announced.jpg",
+    "caption": "Caracas (archive photo)",
+    "credit": "Olga Berrios / Wikimedia Commons, CC BY 2.0"
+   },
+   "place": {
+    "lon": -66.904,
+    "lat": 10.481,
+    "label": "Caracas",
+    "span": 14,
+    "highlight": [
+     "Venezuela"
+    ]
+   }
   },
   {
    "where": "France",
@@ -3038,7 +3739,21 @@
    ],
    "id": "france-government-forcing-2027-budget-through",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/france-government-forcing-2027-budget-through.jpg",
+    "caption": "Palais Bourbon, seat of France's National Assembly (archive photo)",
+    "credit": "ZeusUpsistos / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 2.352,
+    "lat": 48.857,
+    "label": "Paris",
+    "span": 10,
+    "highlight": [
+     "France"
+    ]
+   }
   },
   {
    "where": "Lithuania",
@@ -3055,7 +3770,32 @@
    ],
    "id": "lithuania-vilnius-may-limit-russians-transit",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/lithuania-vilnius-may-limit-russians-transit.jpg",
+    "caption": "Vilnius (archive photo)",
+    "credit": "BigHead / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 25.279,
+    "lat": 54.687,
+    "label": "Vilnius",
+    "span": 10,
+    "highlight": [
+     "Lithuania"
+    ],
+    "secondary": [
+     "Russia",
+     "Belarus"
+    ],
+    "extra": [
+     {
+      "lon": 20.452,
+      "lat": 54.71,
+      "label": "Kaliningrad"
+     }
+    ]
+   }
   },
   {
    "where": "Morocco · Israel",
@@ -3072,7 +3812,24 @@
    ],
    "id": "morocco-israel-mohammed-vi-named-zineb",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/morocco-israel-mohammed-vi-named-zineb.jpg",
+    "caption": "Rabat (archive photo)",
+    "credit": "Holger Uwe Schmitt / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": -6.841,
+    "lat": 34.02,
+    "label": "Rabat",
+    "span": 40,
+    "highlight": [
+     "Morocco"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   }
   },
   {
    "where": "Niger · Sahel",
@@ -3091,7 +3848,25 @@
    ],
    "id": "niger-sahel-iran-foreign-minister-abbas",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/niger-sahel-iran-foreign-minister-abbas.jpg",
+    "caption": "Niamey (archive photo)",
+    "credit": "Roland Huziaker / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "place": {
+    "lon": 2.112,
+    "lat": 13.512,
+    "label": "Niamey",
+    "span": 20,
+    "highlight": [
+     "Niger"
+    ],
+    "secondary": [
+     "Mali",
+     "Burkina Faso"
+    ]
+   }
   },
   {
    "where": "Zimbabwe",
@@ -3108,7 +3883,21 @@
    ],
    "id": "zimbabwe-parliament-passed-2027-budget-growth",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/zimbabwe-parliament-passed-2027-budget-growth.jpg",
+    "caption": "Harare (archive photo)",
+    "credit": "Baynham Goredema from Johannesburg, South Africa / Wikimedia Commons, CC BY 2.0"
+   },
+   "place": {
+    "lon": 31.053,
+    "lat": -17.829,
+    "label": "Harare",
+    "span": 10,
+    "highlight": [
+     "Zimbabwe"
+    ]
+   }
   },
   {
    "where": "Turkey",
@@ -3127,7 +3916,21 @@
    ],
    "id": "turkey-oguz-kaan-salc-entered-race",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/turkey-oguz-kaan-salc-entered-race.jpg",
+    "caption": "Ankara (archive photo)",
+    "credit": "Boubacar Amadou Cisse / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 32.854,
+    "lat": 39.92,
+    "label": "Ankara",
+    "span": 14,
+    "highlight": [
+     "Turkey"
+    ]
+   }
   },
   {
    "where": "South Caucasus · Central Asia",
@@ -3151,7 +3954,24 @@
    ],
    "id": "south-caucasus-central-asia-miami-azerbaijan",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/south-caucasus-central-asia-miami-azerbaijan.jpg",
+    "caption": "Baku at night (archive photo)",
+    "credit": "Presidential Press and Information Office / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 49.867,
+    "lat": 40.409,
+    "label": "Baku",
+    "span": 40,
+    "highlight": [
+     "Azerbaijan"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   }
   },
   {
    "where": "Pakistan",
@@ -3168,7 +3988,24 @@
    ],
    "id": "pakistan-gunmen-killed-two-polio-vaccinators",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/pakistan-gunmen-killed-two-polio-vaccinators.jpg",
+    "caption": "Bajaur, Pakistan (archive photo)",
+    "credit": "Saud Khan 302 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 71.5,
+    "lat": 34.78,
+    "label": "Bajaur",
+    "span": 10,
+    "highlight": [
+     "Pakistan"
+    ],
+    "secondary": [
+     "Afghanistan"
+    ]
+   }
   },
   {
    "where": "India",
@@ -3189,7 +4026,21 @@
    ],
    "id": "india-rescuers-fighting-toxic-gas-reach",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/india-rescuers-fighting-toxic-gas-reach.jpg",
+    "caption": "Asansol railway station, West Bengal (archive photo)",
+    "credit": "Jayantamitra980 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 86.983,
+    "lat": 23.683,
+    "label": "Asansol",
+    "span": 10,
+    "highlight": [
+     "India"
+    ]
+   }
   },
   {
    "where": "Taiwan",
@@ -3206,7 +4057,24 @@
    ],
    "id": "taiwan-defence-ministry-will-spend-nt",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/taiwan-defence-ministry-will-spend-nt.jpg",
+    "caption": "Taipei (archive photo)",
+    "credit": "毛貓大少爺 / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "place": {
+    "lon": 121.565,
+    "lat": 25.033,
+    "label": "Taipei",
+    "span": 12,
+    "highlight": [
+     "Taiwan"
+    ],
+    "secondary": [
+     "China"
+    ]
+   }
   },
   {
    "where": "Indonesia",
@@ -3228,7 +4096,21 @@
    ],
    "id": "indonesia-army-helicopter-crashed-near-bandung",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/indonesia-army-helicopter-crashed-near-bandung.jpg",
+    "caption": "Bandung (archive photo)",
+    "credit": "F1fans / Wikimedia Commons, CC0"
+   },
+   "place": {
+    "lon": 107.619,
+    "lat": -6.917,
+    "label": "Bandung",
+    "span": 12,
+    "highlight": [
+     "Indonesia"
+    ]
+   }
   },
   {
    "where": "Fiji",
@@ -3245,7 +4127,21 @@
    ],
    "id": "fiji-bill-would-bar-no-confidence",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/fiji-bill-would-bar-no-confidence.jpg",
+    "caption": "Suva (archive photo)",
+    "credit": "Maksym Kozlenko / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 178.441,
+    "lat": -18.142,
+    "label": "Suva",
+    "span": 8,
+    "highlight": [
+     "Fiji"
+    ]
+   }
   },
   {
    "where": "Armenia, Azerbaijan, Kazakhstan, Uzbekistan",
@@ -3271,7 +4167,24 @@
    ],
    "id": "armenia-azerbaijan-kazakhstan-uzbekistan-g20-summit",
    "published": "2026-12-15T17:07:00Z",
-   "updated": "2026-12-15T17:07:00Z"
+   "updated": "2026-12-15T17:07:00Z",
+   "image": {
+    "file": "images/armenia-azerbaijan-kazakhstan-uzbekistan-g20-summit.jpg",
+    "caption": "Meghri, in southern Armenia (archive photo)",
+    "credit": "Well-read MountainMan / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 46.25,
+    "lat": 38.9,
+    "label": "Meghri",
+    "span": 25,
+    "highlight": [
+     "Armenia",
+     "Azerbaijan",
+     "Kazakhstan",
+     "Uzbekistan"
+    ]
+   }
   },
   {
    "where": "Philippines",
@@ -3289,7 +4202,21 @@
    ],
    "id": "philippines-senate-impeachment-court-hears-closing",
    "published": "2026-12-15T21:07:00Z",
-   "updated": "2026-12-15T21:07:00Z"
+   "updated": "2026-12-15T21:07:00Z",
+   "image": {
+    "file": "images/philippines-senate-impeachment-court-hears-closing.jpg",
+    "caption": "Manila (archive photo)",
+    "credit": "Bahnfrend / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 120.984,
+    "lat": 14.599,
+    "label": "Manila",
+    "span": 14,
+    "highlight": [
+     "Philippines"
+    ]
+   }
   },
   {
    "where": "Bangladesh",
@@ -3307,7 +4234,24 @@
    ],
    "id": "bangladesh-dhaka-stepping-up-security-ousted",
    "published": "2026-12-16T03:07:00Z",
-   "updated": "2026-12-16T03:07:00Z"
+   "updated": "2026-12-16T03:07:00Z",
+   "image": {
+    "file": "images/bangladesh-dhaka-stepping-up-security-ousted.jpg",
+    "caption": "Dhaka (archive photo)",
+    "credit": "Sifat777 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 90.413,
+    "lat": 23.811,
+    "label": "Dhaka",
+    "span": 9,
+    "highlight": [
+     "Bangladesh"
+    ],
+    "secondary": [
+     "India"
+    ]
+   }
   },
   {
    "where": "Spain · Catalonia",
@@ -3330,7 +4274,21 @@
    ],
    "id": "spain-catalonia-pasqual-maragall-mayor-barcelona",
    "published": "2026-12-16T10:07:00Z",
-   "updated": "2026-12-16T10:07:00Z"
+   "updated": "2026-12-16T10:07:00Z",
+   "image": {
+    "file": "images/spain-catalonia-pasqual-maragall-mayor-barcelona.jpg",
+    "caption": "Barcelona's Olympic Stadium (archive photo)",
+    "credit": "Amadalvarez / Wikimedia Commons, CC BY 3.0"
+   },
+   "place": {
+    "lon": 2.173,
+    "lat": 41.385,
+    "label": "Barcelona",
+    "span": 9,
+    "highlight": [
+     "Spain"
+    ]
+   }
   },
   {
    "where": "Lebanon · UN",
@@ -3348,7 +4306,25 @@
    ],
    "id": "lebanon-un-french-drafted-security-council",
    "published": "2026-12-16T10:07:00Z",
-   "updated": "2026-12-16T10:07:00Z"
+   "updated": "2026-12-16T10:07:00Z",
+   "image": {
+    "file": "images/lebanon-un-french-drafted-security-council.jpg",
+    "caption": "Tyre, south Lebanon (archive photo)",
+    "credit": "RomanDeckert / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 35.098,
+    "lat": 33.118,
+    "label": "Naqoura",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Israel",
+     "Syria"
+    ]
+   }
   }
  ],
  "swiss": [
@@ -3365,7 +4341,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/council-states-loosens-home-office-rules.jpg",
+    "caption": "The Federal Palace in Bern (archive photo)",
+    "credit": "Mike Lehmann, Mike Switzerland (talk) 05:54, 14 July 2010 (U / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": 7.444,
+    "lat": 46.947,
+    "label": "Bern",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "switzerland-mpox-cases-double",
@@ -3380,7 +4370,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/switzerland-mpox-cases-double.jpg",
+    "caption": "Mpox virus under the microscope (archive image)",
+    "credit": "NIAID / Wikimedia Commons, CC BY 2.0"
+   },
+   "place": {
+    "lon": 7.444,
+    "lat": 46.947,
+    "label": "Bern",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "sandoz-insulin-biosimilar-novartis-approval",
@@ -3395,7 +4399,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/sandoz-insulin-biosimilar-novartis-approval.jpg",
+    "caption": "Insulin pens (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, public domain"
+   },
+   "place": {
+    "lon": 7.588,
+    "lat": 47.56,
+    "label": "Basel",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "where": "Federal budget",
@@ -3416,7 +4434,21 @@
    ],
    "id": "federal-budget-national-council-passed-2027",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/federal-budget-national-council-passed-2027.jpg",
+    "caption": "The Federal Palace in Bern (archive photo)",
+    "credit": "Mike Lehmann, Mike Switzerland (talk) 05:54, 14 July 2010 (U / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": 7.444,
+    "lat": 46.947,
+    "label": "Bern",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "where": "Erasmus+",
@@ -3431,7 +4463,27 @@
    ],
    "id": "erasmus-switzerland-can-rejoin-eu-exchange",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/erasmus-switzerland-can-rejoin-eu-exchange.jpg",
+    "caption": "The University of Geneva (archive photo)",
+    "credit": "Dmitry A. Mottl / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 7.444,
+    "lat": 46.947,
+    "label": "Bern",
+    "span": 8,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": [
+     "France",
+     "Germany",
+     "Italy",
+     "Austria"
+    ]
+   }
   },
   {
    "where": "Nuclear power",
@@ -3446,7 +4498,28 @@
    ],
    "id": "nuclear-power-council-states-voted-2912",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/nuclear-power-council-states-voted-2912.jpg",
+    "caption": "The Gösgen nuclear power plant (archive photo)",
+    "credit": "Christian David / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 8.183,
+    "lat": 47.601,
+    "label": "Leibstadt",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ],
+    "extra": [
+     {
+      "lon": 7.966,
+      "lat": 47.366,
+      "label": "Gösgen"
+     }
+    ]
+   }
   },
   {
    "where": "Business · Cyber",
@@ -3461,7 +4534,21 @@
    ],
    "id": "business-cyber-nestle-confirmed-10-december",
    "published": "2026-12-16T02:07:00Z",
-   "updated": "2026-12-16T02:07:00Z"
+   "updated": "2026-12-16T02:07:00Z",
+   "image": {
+    "file": "images/business-cyber-nestle-confirmed-10-december.jpg",
+    "caption": "Vevey and Lake Geneva (archive photo)",
+    "credit": "Foto-Falk / Wikimedia Commons, CC BY 3.0"
+   },
+   "place": {
+    "lon": 6.843,
+    "lat": 46.461,
+    "label": "Vevey",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   }
  ],
  "local": [
@@ -3484,7 +4571,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/vaud-budget-first-debate-ends.jpg",
+    "caption": "Château Saint-Maire, Lausanne (archive photo)",
+    "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 6.633,
+    "lat": 46.523,
+    "label": "Lausanne",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vidy-sludge-incinerator-permit",
@@ -3499,7 +4600,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/vidy-sludge-incinerator-permit.jpg",
+    "caption": "Vidy, on the lake shore in Lausanne (archive photo)",
+    "credit": "Olivier Bruchez from Lausanne, Switzerland / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "place": {
+    "lon": 6.598,
+    "lat": 46.517,
+    "label": "Vidy",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vaud-efas-care-financing-consultation",
@@ -3508,7 +4623,21 @@
    "text": "The cantonal health department under Roger Nordmann put its draft law on uniform financing of care, Vaud's version of the federal EFAS reform, out for consultation on Monday.",
    "links": [],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/vaud-efas-care-financing-consultation.jpg",
+    "caption": "Château d'Ouchy, Lausanne (archive photo)",
+    "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 6.633,
+    "lat": 46.523,
+    "label": "Lausanne",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "where": "Olympics",
@@ -3523,7 +4652,24 @@
    ],
    "id": "olympics-about-30-people-protested-outside",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/olympics-about-30-people-protested-outside.jpg",
+    "caption": "The Olympic Museum in Lausanne (archive photo)",
+    "credit": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 6.588,
+    "lat": 46.519,
+    "label": "Olympic House, Lausanne",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   }
   },
   {
    "where": "Tram",
@@ -3538,7 +4684,21 @@
    ],
    "id": "tram-two-days-line-5-opened",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/tram-two-days-line-5-opened.jpg",
+    "caption": "A Lausanne tram (archive photo)",
+    "credit": "Smiley.toerist / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": 6.588,
+    "lat": 46.539,
+    "label": "Renens",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "where": "Romainmôtier",
@@ -3553,7 +4713,21 @@
    ],
    "id": "romainmotier-abbey-village-580-people-first",
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-15T05:20:00Z"
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "images/romainmotier-abbey-village-580-people-first.jpg",
+    "caption": "Lac de Joux, in the Vaud Jura near Romainmôtier (archive photo)",
+    "credit": "Ricardo Hurtubia / Wikimedia Commons, CC BY 2.0"
+   },
+   "place": {
+    "lon": 6.461,
+    "lat": 46.693,
+    "label": "Romainmôtier",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   }
  ],
  "colombia": [
@@ -3576,7 +4750,21 @@
     }
    ],
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/minimum-wage-monday-talks-failed-employers.jpg",
+    "caption": "Bogotá (archive photo)",
+    "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "place": {
+    "lon": -74.072,
+    "lat": 4.711,
+    "label": "Bogotá",
+    "span": 12,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "diplomacy-president-abelardo-de-la-espriella",
@@ -3597,7 +4785,25 @@
     }
    ],
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/diplomacy-president-abelardo-de-la-espriella.jpg",
+    "caption": "Palacio de San Carlos, Colombia's foreign ministry, Bogotá (archive photo)",
+    "credit": "Felipe Restrepo Acosta / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "place": {
+    "lon": -74.072,
+    "lat": 4.711,
+    "label": "Bogotá",
+    "span": 30,
+    "highlight": [
+     "Colombia"
+    ],
+    "secondary": [
+     "Nicaragua",
+     "Cuba"
+    ]
+   }
   },
   {
    "id": "colombia-ley-de-rescate-final-debate",
@@ -3617,7 +4823,21 @@
     }
    ],
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/colombia-ley-de-rescate-final-debate.jpg",
+    "caption": "The Capitolio Nacional, Colombia's Congress, Bogotá (archive photo)",
+    "credit": "Jilgam569 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "place": {
+    "lon": -74.072,
+    "lat": 4.711,
+    "label": "Bogotá",
+    "span": 12,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   }
  ],
  "markets": [

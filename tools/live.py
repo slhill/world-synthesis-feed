@@ -51,8 +51,8 @@ IMAGE_DAYS = 14         # photos no longer used are deleted after this many days
 
 ITEM_LISTS = ['missing', 'business', 'science', 'roundup', 'swiss', 'local', 'colombia']
 PANELS = {'swiss', 'local', 'colombia'}
-# Not news: changing these does not mark a story as updated (re-ranking, a new photo).
-TIME_KEYS = {'published', 'updated', 'updates', 'score', 'image'}
+# Not news: changing these does not mark a story as updated (re-ranking, a new photo or map).
+TIME_KEYS = {'published', 'updated', 'updates', 'score', 'image', 'place'}
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 ISO_RE = re.compile(r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$')
 STOP = set('a an the of in on at to for and or but as by with from after over into is are was were be '
@@ -153,6 +153,8 @@ def check(live, strict=True):
                 # The app and the website show every item as a story, under its headline.
                 if strict and not it.get('title'):
                     errs.append(f'{label}: needs a "title" (a headline)')
+                if strict and not it.get('place'):
+                    errs.append(f'{label}: needs a "place" (the map on its page)')
             img = it.get('image')
             if img:
                 f = img.get('file', '')
@@ -368,9 +370,10 @@ def adopt(date, now=None, at=None):
         for it in paper.get(key) or []:
             it = copy.deepcopy(it)
             bring_image(it)
-            # The paper's short items may have no headline; keep the one the live list gave it.
-            if not it.get('title') and had.get(it['id'], {}).get('title'):
-                it['title'] = had[it['id']]['title']
+            # The paper's short items may have no headline, map or photo; keep the live list's.
+            for k in ('title', 'place', 'image'):
+                if not it.get(k) and had.get(it['id'], {}).get(k):
+                    it[k] = had[it['id']][k]
             it.setdefault('published', at)
             mine.append(it)
         ids = {it['id'] for it in mine}
@@ -383,7 +386,7 @@ def adopt(date, now=None, at=None):
     if paper_changed:
         save(paper_path, paper)
         print(f'{date}/briefing.json: gave its stories and items ids')
-    # Items still without a headline get one in the next hourly run, whose check requires it.
+    # Items still without a headline or map get them in the next hourly run, whose check requires them.
     finish(live, now, strict=False)
 
 

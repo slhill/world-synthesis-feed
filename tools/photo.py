@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Finds a freely licensed photo for a live story and attaches it.
+"""Finds a freely licensed photo for a live story (or short item) and attaches it.
 
   python3 tools/photo.py <story-id> "<Wikipedia article>" ["<another article>" ...] [--caption "..."]
-  python3 tools/photo.py --missing      list live stories that have no photo yet
+  python3 tools/photo.py --missing      list live stories and items that have no photo yet
+
+Every story the readers see has a photo: the ranked stories and the short items alike
+(under the radar, Switzerland, Vaud, Colombia, the round-up, business, science), since
+the app and the website show them all the same way.
 
 For each English Wikipedia article in turn (name the place, institution or kind of thing
 the story is about, most specific first), it takes the article's lead photo and checks on
@@ -11,7 +15,8 @@ is downloaded, scaled to at most 900 px wide (JPEG), saved as live/images/<story
 and set as the story's "image" in live/briefing.json, with its credit and a caption.
 
 The caption is the photo's own Commons description, with its date, unless --caption is
-given. Read what it printed: the caption must say plainly what the photo shows, so nobody
+given. In --caption, {article} stands for the article the photo came from, e.g.
+--caption "{article} (archive photo)". Read what it printed: the caption must say plainly what the photo shows, so nobody
 takes an archive picture for today's news. Never use a photo whose subject is an
 identifiable person, or a graphic image: run it again with another article instead.
 
@@ -40,6 +45,8 @@ FREE = [
     (re.compile(r'\{\{\s*(PD-[\w-]+)', re.I), lambda m: 'public domain'),
     (re.compile(r'\{\{\s*(?:self\s*\|[^}]*?)?(public domain|pd-self|pd-user)', re.I), lambda m: 'public domain'),
 ]
+# File names of maps, logos and emblems, which are not photos even as JPEG or PNG.
+NOT_PHOTO = re.compile(r'map|logo|emblem|seal|siegel|flag|coat_of_arms|wappen|locator|location|topo|deployment|diagram|chart', re.I)
 NOT_FREE = re.compile(r'\{\{\s*(non-free|fair use|copyvio|delete|nsd|npd|no license)', re.I)
 
 
@@ -135,12 +142,22 @@ def fetch_image(name, dest):
     return True
 
 
+ITEM_LISTS = ['missing', 'swiss', 'local', 'colombia', 'roundup', 'business', 'science']
+
+
+def everything(live):
+    """(list name, story or item) for everything the readers see as a story, in reading order."""
+    return [('stories', s) for s in live.get('stories') or []] + [(k, it) for k in ITEM_LISTS for it in live.get(k) or []]
+
+
 def main(argv):
     live = json.load(open(LIVE_JSON, encoding='utf-8'))
     if argv[:1] == ['--missing']:
-        for i, s in enumerate(live['stories']):
+        n = 0
+        for where, s in everything(live):
             if not (s.get('image') or {}).get('file'):
-                print(f'{i + 1:2}. {s.get("id")}  |  {s.get("kicker", "")}  |  {s["title"]}')
+                n += 1
+                print(f'{n:2}. {s.get("id")}  |  {where}  |  {s.get("kicker") or s.get("where", "")}  |  {s.get("title", "")}')
         return 0
     caption = None
     if '--caption' in argv:
@@ -151,7 +168,7 @@ def main(argv):
         print(__doc__)
         return 1
     sid, articles = argv[0], argv[1:]
-    story = next((s for s in live['stories'] if s.get('id') == sid), None)
+    story = next((s for _, s in everything(live) if s.get('id') == sid), None)
     if not story:
         print(f'no live story with id "{sid}"; run with --missing to list them')
         return 1
@@ -159,6 +176,9 @@ def main(argv):
     dest = os.path.join(LIVE, 'images', f'{sid}.jpg')
     for article in articles:
         name = lead_file(article)
+        if name and NOT_PHOTO.search(name):
+            print(f'  {article}: lead image {name} looks like a map, logo, seal or flag, not a photo')
+            continue
         if not name or not re.search(r'\.(jpe?g|png|webp|tiff?)$', name, re.I):
             if name:
                 print(f'  {article}: lead image {name} is a drawing or map, not a photo')
@@ -173,7 +193,8 @@ def main(argv):
         except Exception as e:  # network or image error: try the next article
             print(f'  {name}: could not download ({e})')
             continue
-        cap = caption or (desc[:140] + (f' ({year})' if year and year not in desc else '') if desc else f'{article} ({year})' if year else article)
+        name_only = re.sub(r'\s*\([^)]*\)$', '', article)
+        cap = caption.replace('{article}', name_only) if caption else (desc[:140] + (f' ({year})' if year and year not in desc else '') if desc else f'{article} ({year})' if year else article)
         story['image'] = {'file': f'images/{sid}.jpg', 'caption': cap, 'credit': f'{author} / Wikimedia Commons, {lic_name}'}
         with open(LIVE_JSON, 'w', encoding='utf-8') as f:
             json.dump(live, f, ensure_ascii=False, indent=1)

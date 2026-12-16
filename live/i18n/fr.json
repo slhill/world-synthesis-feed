@@ -292,14 +292,15 @@
   }
  },
  "drought-puts-million-pacific-islanders-risk": {
-  "src": "4a7b05a4aaca6621",
+  "src": "03bc26397e9ede4a",
   "text": {
    "where": "Mélanésie · Papouasie-Nouvelle-Guinée, Fidji",
    "title": "La sécheresse menace un million d'habitants des îles du Pacifique",
    "text": "L'UNICEF indique qu'environ un million de personnes, dont près de 400 000 enfants, sont exposées à des risques de sécheresse dans le Pacifique. La Papouasie-Nouvelle-Guinée s'attend à ce que 680 000 personnes aient besoin d'aide ; les Fidji sont en état de catastrophe depuis le 18 novembre et ont enregistré certains de leurs relevés de novembre les plus secs.",
    "why": "La plupart des habitants de la Papouasie-Nouvelle-Guinée vivent de ce qu'ils cultivent, et les prévisionnistes s'attendent à ce qu'El Niño dure jusqu'en 2027.",
    "evidence": "En tête dans PINA et Islands Business le 14 déc. ; absent des unes européennes, américaines et asiatiques que nous lisons.",
-   "place.label": "Papouasie-Nouvelle-Guinée"
+   "place.label": "Papouasie-Nouvelle-Guinée",
+   "image.caption": "Port Moresby, Papouasie-Nouvelle-Guinée (photo d'archives)"
   }
  },
  "building-collapse-rebel-held-bukavu-kills": {
@@ -316,7 +317,7 @@
   }
  },
  "river-flood-drives-30-000-homes": {
-  "src": "5b0a66c9cd136778",
+  "src": "4bed1416823c7e1d",
   "text": {
    "where": "Paraguay · Asunción",
    "title": "La crue du fleuve chasse 30 000 personnes de leurs maisons à Asunción",
@@ -324,21 +325,23 @@
    "why": "De nouvelles pluies sont prévues, et le gouvernement s'attend à ce qu'El Niño dure jusqu'en mars.",
    "evidence": "En tête dans ABC Color et Revista Plus ; hors d'Amérique latine, nous ne l'avons trouvé que dans l'agenda de l'EFE.",
    "place.label": "Asunción",
-   "links.0.title": "Asunción compte près de 30 000 évacués"
+   "links.0.title": "Asunción compte près de 30 000 évacués",
+   "image.caption": "Le palais de los López à Asunción (photo d'archives)"
   }
  },
  "birds-replace-bridges-next-euro-notes": {
-  "src": "193745c5eba79928",
+  "src": "ffe0392dfaad4e62",
   "text": {
    "field": "Monnaie",
    "where": "Zone euro",
    "title": "Des oiseaux remplacent les ponts sur les prochains billets en euros",
    "text": "La Banque centrale européenne a retenu des motifs avec des oiseaux au recto et des bâtiments européens au verso, créés par les designers allemands Gisela Goppel et Florian Toperngpong. Ils ne circuleront pas avant 2030.",
-   "image.caption": "La Banque centrale européenne à Francfort"
+   "image.caption": "La Banque centrale européenne à Francfort",
+   "place.label": "Francfort"
   }
  },
  "japan-cuts-consumption-tax-first-time": {
-  "src": "95e68ea488d21036",
+  "src": "0925330b170d842c",
   "text": {
    "field": "Économie",
    "where": "Japon",
@@ -346,11 +349,13 @@
    "text": "Le Parlement a voté lundi une baisse de la taxe sur l'alimentation de 8 % à 1 % pendant deux ans à partir d'avril, après que la chambre haute a passé outre à l'avis de sa propre commission. Cela coûtera environ 4 000 milliards de yens par an. Le même jour, l'enquête Tankan de la Banque du Japon a porté le moral des grands industriels à +27, en hausse de trois points et pour la septième hausse consécutive.",
    "stats.0.label": "taxe sur l'alimentation à partir d'avril",
    "stats.1.label": "Tankan, grands industriels",
-   "links.1.title": "Tankan : les grands industriels s'améliorent pour le septième trimestre consécutif"
+   "links.1.title": "Tankan : les grands industriels s'améliorent pour le septième trimestre consécutif",
+   "image.caption": "Ginza, Tokyo (photo d'archives)",
+   "place.label": "Tokyo"
   }
  },
  "chinese-factories-slow-investment-shrinks": {
-  "src": "a878d88503d4b83f",
+  "src": "89f3a35661cfe076",
   "text": {
    "field": "Économie",
    "where": "Chine",
@@ -360,291 +365,361 @@
    "chart.bars.0.label": "Production, prévision",
    "chart.bars.1.label": "Production, réel",
    "chart.bars.2.label": "Ventes au détail, prévision",
-   "chart.bars.3.label": "Ventes au détail, réel"
+   "chart.bars.3.label": "Ventes au détail, réel",
+   "image.caption": "Shenzhen (photo d'archives)",
+   "place.label": "Shenzhen"
   }
  },
  "opec-cuts-demand-forecast-seventh-time": {
-  "src": "7687905422e6e15e",
+  "src": "32791ddd79241770",
   "text": {
    "field": "Énergie",
    "where": "OPEP · Arabie saoudite",
    "title": "L'OPEP abaisse pour la septième fois cette année sa prévision de demande",
-   "text": "Le cartel s'attend désormais à une croissance de la demande de pétrole de seulement 0,12 million de barils par jour en 2026, contre 1,38 million prévu en janvier. La production saoudienne a reculé de 12 % en novembre, à 9,30 millions. Le Brent a terminé quasiment stable à 84,78 dollars."
+   "text": "Le cartel s'attend désormais à une croissance de la demande de pétrole de seulement 0,12 million de barils par jour en 2026, contre 1,38 million prévu en janvier. La production saoudienne a reculé de 12 % en novembre, à 9,30 millions. Le Brent a terminé quasiment stable à 84,78 dollars.",
+   "image.caption": "Vienne, siège de l'OPEP (photo d'archives)",
+   "place.label": "Vienne"
   }
  },
  "sika-jumps-3-while-pharma-drags": {
-  "src": "0b6f01686c985325",
+  "src": "e8ed45312868eab6",
   "text": {
    "field": "Marchés",
    "where": "Suisse",
    "title": "Sika bondit de 3 % tandis que la pharma tire le SMI vers le bas",
    "text": "Sika a gagné 3,1 % après que la Deutsche Bank l'a relevée à « acheter » ; Novartis a perdu 1,6 % et Roche 1,4 %. Le S&P 500 a reculé de 1,15 % sur de nouveaux doutes quant au financement de l'IA.",
-   "links.0.title": "Le SMI termine en baisse en début de semaine"
+   "links.0.title": "Le SMI termine en baisse en début de semaine",
+   "image.caption": "La Paradeplatz, Zurich (photo d'archives)",
+   "place.label": "Zurich"
   }
  },
  "india-eu-set-sign-free-trade": {
-  "src": "e092f58bdea94fca",
+  "src": "7276b183db591acc",
   "text": {
    "field": "Commerce",
    "where": "Inde · UE",
    "title": "L'Inde et l'UE doivent signer mercredi un accord de libre-échange",
-   "text": "Le Premier ministre Narendra Modi est attendu à Bruxelles le 16 décembre pour signer l'accord, conclu en janvier. Un accès sans droits de douane à l'UE pour 93 % des exportations indiennes est prévu ; l'accord doit encore obtenir l'approbation du Parlement européen et devrait entrer en vigueur début 2027."
+   "text": "Le Premier ministre Narendra Modi est attendu à Bruxelles le 16 décembre pour signer l'accord, conclu en janvier. Un accès sans droits de douane à l'UE pour 93 % des exportations indiennes est prévu ; l'accord doit encore obtenir l'approbation du Parlement européen et devrait entrer en vigueur début 2027.",
+   "image.caption": "Le Berlaymont, siège de la Commission européenne à Bruxelles (photo d'archives)",
+   "place.label": "New Delhi"
   }
  },
  "ai-turns-78-000-heart-scans": {
-  "src": "bd7221c5f2023e0a",
+  "src": "f3a6f65d75ea6ba3",
   "text": {
    "field": "IA · Génétique",
    "where": "Royaume-Uni · MRC Laboratory of Medical Sciences",
    "title": "L'IA transforme 78 000 examens du cœur en films 3D",
    "text": "En suivant 1 200 points sur chaque cœur au cours d'un battement, un modèle d'IA a relié 39 nouvelles régions de l'ADN au mouvement cardiaque chez 78 113 volontaires de l'UK Biobank. Environ les deux tiers auraient échappé aux mesures standard. (Évalué par les pairs, Nature Communications, 14 déc.)",
-   "why": "Elle pourrait signaler plus tôt un risque cardiaque, mais n'est pas encore un test clinique."
+   "why": "Elle pourrait signaler plus tôt un risque cardiaque, mais n'est pas encore un test clinique.",
+   "image.caption": "L'hôpital Hammersmith, Londres (photo d'archives)",
+   "place.label": "Londres"
   }
  },
  "common-drugs-linked-irregular-heartbeat": {
-  "src": "e8e366219f92baf2",
+  "src": "6ee29bb689b1cc2b",
   "text": {
    "field": "Médecine",
    "where": "Taïwan",
    "title": "Des médicaments courants associés à des troubles du rythme cardiaque",
-   "text": "Dans les dossiers de plus de 10 millions d'adultes, les plus gros consommateurs de médicaments anticholinergiques présentaient un risque de nouvelle fibrillation auriculaire supérieur de 65 % à celui des plus faibles, contre 23 % pour une consommation élevée et 6 % pour une consommation moyenne. Il s'agit d'une association, et non d'une preuve de causalité, et les patients ne doivent pas arrêter leur traitement sans consulter un médecin. (Évalué par les pairs, CMAJ, 14 déc.)"
+   "text": "Dans les dossiers de plus de 10 millions d'adultes, les plus gros consommateurs de médicaments anticholinergiques présentaient un risque de nouvelle fibrillation auriculaire supérieur de 65 % à celui des plus faibles, contre 23 % pour une consommation élevée et 6 % pour une consommation moyenne. Il s'agit d'une association, et non d'une preuve de causalité, et les patients ne doivent pas arrêter leur traitement sans consulter un médecin. (Évalué par les pairs, CMAJ, 14 déc.)",
+   "image.caption": "Taipei (photo d'archives)",
+   "place.label": "Taipei"
   }
  },
  "one-bird-character-can-shape-whole": {
-  "src": "78bf02210ab4d7d1",
+  "src": "05fb67701967d51b",
   "text": {
    "field": "Écologie",
    "where": "Suisse · Sempach",
    "title": "Le caractère d'un oiseau peut façonner toute une forêt",
    "text": "Certains cassenoix enfouissent des graines de pin cembro en altitude, là où les jeunes arolles survivent le mieux, si bien que quelques individus assurent le renouvellement de la forêt. L'équipe a suivi les oiseaux par GPS et modélisé l'effet. (Trends in Ecology & Evolution, avec la Station ornithologique suisse de Sempach.)",
    "links.0.title": "La personnalité animale influence des écosystèmes entiers",
-   "why": "Protéger des individus clés pourrait avoir plus d'effet que la gestion de populations entières, selon les auteurs."
+   "why": "Protéger des individus clés pourrait avoir plus d'effet que la gestion de populations entières, selon les auteurs.",
+   "image.caption": "Le lac de Sempach vu du ciel (photo d'archives)",
+   "place.label": "Sempach"
   }
  },
  "epfl-rewires-3d-printed-structures-printing": {
-  "src": "ed3338aa0590dc84",
+  "src": "45a2f27ea142edff",
   "text": {
    "field": "Matériaux",
    "where": "Suisse · EPFL",
    "title": "L'EPFL reconfigure des structures imprimées en 3D après l'impression",
-   "text": "Presser l'une contre l'autre les extrémités coupées d'un réseau de polymère auto-cicatrisant les fusionne en quelques minutes, ce qui fait passer une pièce imprimée en 3D de souple à rigide, et inversement. (Évalué par les pairs, Advanced Materials, 3 déc.)"
+   "text": "Presser l'une contre l'autre les extrémités coupées d'un réseau de polymère auto-cicatrisant les fusionne en quelques minutes, ce qui fait passer une pièce imprimée en 3D de souple à rigide, et inversement. (Évalué par les pairs, Advanced Materials, 3 déc.)",
+   "image.caption": "Le campus de l'EPFL à Lausanne (photo d'archives)",
+   "place.label": "EPFL, Lausanne"
   }
  },
  "el-nino-not-warming-drying-fiji": {
-  "src": "9d68a8d05cc29e8e",
+  "src": "a7ba096a70751978",
   "text": {
    "field": "Climat",
    "where": "World Weather Attribution",
    "title": "C'est El Niño, et non le réchauffement, qui assèche les Fidji",
-   "text": "Une analyse rapide, non évaluée par les pairs, conclut qu'El Niño a réduit les pluies de septembre à novembre d'environ 25 % aux Fidji et de plus de 30 % en Nouvelle-Guinée, sans tendance au réchauffement observée aux Fidji. Pour la Nouvelle-Guinée, les observations et les modèles divergent."
+   "text": "Une analyse rapide, non évaluée par les pairs, conclut qu'El Niño a réduit les pluies de septembre à novembre d'environ 25 % aux Fidji et de plus de 30 % en Nouvelle-Guinée, sans tendance au réchauffement observée aux Fidji. Pour la Nouvelle-Guinée, les observations et les modèles divergent.",
+   "image.caption": "Nadi, Fidji (photo d'archives)",
+   "place.label": "Viti Levu"
   }
  },
  "third-ebola-vaccine-joins-congo-trial": {
-  "src": "220d29c9a4b1d7ad",
+  "src": "8211833045232b9b",
   "text": {
    "field": "Épidémies",
    "where": "RD Congo",
    "title": "Un troisième vaccin contre Ebola rejoint l'essai au Congo",
-   "text": "Le vaccin expérimental de Moderna contre la souche Bundibugyo a été ajouté à l'essai Tumaini, aux côtés de ceux d'Oxford et de Merck, pour vacciner les contacts de patients. L'épidémie comptait 13 068 cas confirmés et 6 499 décès au 9 décembre. (Phase 2/3 ; pas encore de résultats.)"
+   "text": "Le vaccin expérimental de Moderna contre la souche Bundibugyo a été ajouté à l'essai Tumaini, aux côtés de ceux d'Oxford et de Merck, pour vacciner les contacts de patients. L'épidémie comptait 13 068 cas confirmés et 6 499 décès au 9 décembre. (Phase 2/3 ; pas encore de résultats.)",
+   "image.caption": "Le virus Ebola au microscope (image d'archives)",
+   "place.label": "Kinshasa"
   }
  },
  "spain-audiencia-nacional-sentenced-former-interior": {
-  "src": "a39815063d93b2c7",
+  "src": "eace8246b3821538",
   "text": {
    "where": "Espagne",
+   "title": "L'ancien ministre espagnol de l'Intérieur condamné à 12 ans dans l'affaire « Kitchen »",
    "text": "L'Audiencia Nacional a condamné l'ancien ministre de l'Intérieur Jorge Fernández Díaz et l'ex-secrétaire d'État à la Sécurité Francisco Martínez à 12 ans et 3 mois chacun dans l'affaire « Kitchen », au sujet d'une opération visant à obtenir des documents détenus par le trésorier du PP Luis Bárcenas. Le tribunal a acquitté tous les prévenus des accusations d'organisation criminelle et de plusieurs autres chefs.",
    "links.0.title": "L'Audiencia Nacional condamne Fernández Díaz à 12 ans de prison dans l'affaire Kitchen",
-   "title": "L'ancien ministre espagnol de l'Intérieur condamné à 12 ans dans l'affaire « Kitchen »"
+   "image.caption": "Madrid (photo d'archives)",
+   "place.label": "Madrid"
   }
  },
  "brazil-raoni-metuktire-kayapo-chief-dies": {
-  "src": "92dad32cb24c0146",
+  "src": "1c3566ad3e525621",
   "text": {
    "where": "Brésil",
+   "title": "Raoni Metuktire, chef kayapo et défenseur de l'Amazonie, meurt à 94 ans",
    "text": "Raoni Metuktire, chef kayapó (mebengokre) et défenseur de longue date de l'Amazonie, est mort lundi à 94 ans, a annoncé son institut ; le président Lula a décrété trois jours de deuil officiel. Sa dépouille a été exposée à Peixoto de Azevedo avant les rites funéraires dans le village de Piaraçu, dans le Xingu, mardi.",
    "links.0.title": "La veillée funèbre du chef Raoni a lieu mardi au village de Piaraçu",
    "links.1.title": "Raoni sera exposé au Mato Grosso et enterré au son des chants kayapó dans le Xingu",
-   "title": "Raoni Metuktire, chef kayapo et défenseur de l'Amazonie, meurt à 94 ans"
+   "image.caption": "La lisière du parc indigène du Xingu (photo d'archives)",
+   "place.label": "Xingu"
   }
  },
  "haiti-security-forces-backed-salvadoran-troops": {
-  "src": "5e75aa340e5da97d",
+  "src": "f96f1888d25779bd",
   "text": {
    "where": "Haïti",
+   "title": "Les forces haïtiennes reprennent le terminal pétrolier de Thor avec des troupes salvadoriennes",
    "text": "Les forces de sécurité, appuyées par des troupes salvadoriennes, ont repris dimanche le terminal pétrolier de Thor, ce qui facilite l'approvisionnement de l'aéroport. Des lynchages de membres présumés de gangs sont signalés à Petit-Goâve.",
-   "title": "Les forces haïtiennes reprennent le terminal pétrolier de Thor avec des troupes salvadoriennes"
+   "image.caption": "Le port de Port-au-Prince vu du ciel (photo d'archives)",
+   "place.label": "Port-au-Prince"
   }
  },
  "venezuela-acting-president-delcy-rodriguez-announced": {
-  "src": "223cee1212695118",
+  "src": "91cca8635c7c316b",
   "text": {
    "where": "Venezuela",
+   "title": "Le Venezuela gracie environ 1 200 personnes, dont plus de 300 prisonniers politiques",
    "text": "La présidente par intérim Delcy Rodríguez a annoncé des grâces pour environ 1 200 personnes, dont plus de 300 prisonniers politiques, selon Infobae. L'organisation de défense des droits Foro Penal veut que la liste soit publiée.",
-   "title": "Le Venezuela gracie environ 1 200 personnes, dont plus de 300 prisonniers politiques"
+   "image.caption": "Caracas (photo d'archives)",
+   "place.label": "Caracas"
   }
  },
  "france-government-forcing-2027-budget-through": {
-  "src": "1d3788f690b8a3bb",
+  "src": "6ab90edc51e11277",
   "text": {
    "where": "France",
+   "title": "Le gouvernement fait passer le budget 2027 au 49.3",
    "text": "Le gouvernement fait passer en force le budget 2027 par l'article 49.3 et rétablit un effort de 5,4 milliards d'euros des collectivités locales que le Sénat avait ramené à 1,7 milliard. Les lectures définitives sont attendues d'ici vendredi.",
-   "title": "Le gouvernement fait passer le budget 2027 au 49.3"
+   "image.caption": "Le palais Bourbon, siège de l'Assemblée nationale (photo d'archives)",
+   "place.label": "Paris"
   }
  },
  "lithuania-vilnius-may-limit-russians-transit": {
-  "src": "24e2aa4b06d8520c",
+  "src": "018a91705954893b",
   "text": {
    "where": "Lituanie",
+   "title": "La Lituanie pourrait limiter le transit russe vers Kaliningrad à deux itinéraires",
    "text": "Vilnius pourrait limiter les Russes en transit vers Kaliningrad à deux itinéraires et à 24 heures, quelques semaines après que l'Estonie a fermé ses points de passage frontaliers avec la Russie.",
-   "title": "La Lituanie pourrait limiter le transit russe vers Kaliningrad à deux itinéraires"
+   "image.caption": "Vilnius (photo d'archives)",
+   "place.label": "Vilnius",
+   "place.extra.0.label": "Kaliningrad"
   }
  },
  "morocco-israel-mohammed-vi-named-zineb": {
-  "src": "476e61d5974d4eef",
+  "src": "594305de00267db2",
   "text": {
    "where": "Maroc · Israël",
+   "title": "Le Maroc nomme sa première ambassadrice en Israël",
    "text": "Mohammed VI a nommé Zineb Bentahila première ambassadrice du Maroc en Israël, six ans après la normalisation des relations entre les deux pays.",
-   "title": "Le Maroc nomme sa première ambassadrice en Israël"
+   "image.caption": "Rabat (photo d'archives)",
+   "place.label": "Rabat"
   }
  },
  "niger-sahel-iran-foreign-minister-abbas": {
-  "src": "970e87e7671a85d4",
+  "src": "51ca853747a1e871",
   "text": {
    "where": "Niger · Sahel",
+   "title": "Le chef de la diplomatie iranienne cherche des routes commerciales avec le Sahel à Niamey",
    "text": "Le ministre iranien des Affaires étrangères Abbas Araghchi a rencontré à Niamey des ministres du Mali, du Niger et du Burkina Faso, en quête de routes commerciales contournant le blocus américain.",
-   "title": "Le chef de la diplomatie iranienne cherche des routes commerciales avec le Sahel à Niamey"
+   "image.caption": "Niamey (photo d'archives)",
+   "place.label": "Niamey"
   }
  },
  "zimbabwe-parliament-passed-2027-budget-growth": {
-  "src": "350d37803e477177",
+  "src": "3c4888499e3b9a81",
   "text": {
    "where": "Zimbabwe",
+   "title": "Le Zimbabwe adopte son budget 2027, la sécheresse freinant la croissance",
    "text": "Le Parlement a adopté le budget 2027. La croissance devrait ralentir de 5 % à 3,5 % alors que la sécheresse liée à El Niño frappe les exploitations agricoles et l'hydroélectricité.",
-   "title": "Le Zimbabwe adopte son budget 2027, la sécheresse freinant la croissance"
+   "image.caption": "Harare (photo d'archives)",
+   "place.label": "Harare"
   }
  },
  "turkey-oguz-kaan-salc-entered-race": {
-  "src": "abdaac44ab7f2568",
+  "src": "e56ec38c3af3c4bf",
   "text": {
    "where": "Turquie",
+   "title": "Oğuz Kaan Salıcı se lance dans la course à la tête du CHP, l'opposition turque",
    "text": "Oğuz Kaan Salıcı est entré dans la course à la tête du CHP, parti d'opposition, et a exhorté Kemal Kılıçdaroğlu à ne pas se présenter. Erdoğan doit aborder avec Trump la question des S-400 russes et des F-35.",
    "links.0.title": "14 décembre 2026 : l'essentiel de l'actualité du jour",
-   "title": "Oğuz Kaan Salıcı se lance dans la course à la tête du CHP, l'opposition turque"
+   "image.caption": "Ankara (photo d'archives)",
+   "place.label": "Ankara"
   }
  },
  "south-caucasus-central-asia-miami-azerbaijan": {
-  "src": "cd9d3a3379840d4a",
+  "src": "e78db281cdb87b50",
   "text": {
    "where": "Caucase du Sud · Asie centrale",
+   "title": "L'azerbaïdjanais SOCAR rachète des actifs gaziers américains pour 1,65 milliard de dollars",
    "text": "À Miami, la SOCAR azerbaïdjanaise a accepté d'acheter des actifs gaziers américains pour 1,65 milliard de dollars. Quatre dirigeants de la région devaient soutenir mardi avec Trump la route de transit TRIPP.",
-   "title": "L'azerbaïdjanais SOCAR rachète des actifs gaziers américains pour 1,65 milliard de dollars"
+   "image.caption": "Bakou la nuit (photo d'archives)",
+   "place.label": "Baku"
   }
  },
  "pakistan-gunmen-killed-two-polio-vaccinators": {
-  "src": "6d084237075c69d6",
+  "src": "5163f22898597694",
   "text": {
    "where": "Pakistan",
+   "title": "Des hommes armés tuent deux vaccinateurs contre la polio à Bajaur, au Pakistan",
    "text": "Des hommes armés ont tué lundi deux vaccinateurs contre la polio à Bajaur, deuxième attaque dans la zone en trois jours, lors d'une campagne visant à atteindre 45 millions d'enfants.",
-   "title": "Des hommes armés tuent deux vaccinateurs contre la polio à Bajaur, au Pakistan"
+   "image.caption": "Bajaur, Pakistan (photo d'archives)",
+   "place.label": "Bajaur"
   }
  },
  "india-rescuers-fighting-toxic-gas-reach": {
-  "src": "2a4e653980eab6ef",
+  "src": "bcb2967366894277",
   "text": {
    "where": "Inde",
+   "title": "Des gaz toxiques entravent le sauvetage de mineurs piégés au Bengale-Occidental",
    "text": "Les sauveteurs luttent contre des gaz toxiques pour atteindre des dizaines de mineurs piégés depuis l'explosion de dimanche à la mine de charbon de Chinakuri, au Bengale-Occidental. Deux personnes, dont un directeur, ont été arrêtées.",
-   "title": "Des gaz toxiques entravent le sauvetage de mineurs piégés au Bengale-Occidental"
+   "image.caption": "La gare d'Asansol, Bengale-Occidental (photo d'archives)",
+   "place.label": "Asansol"
   }
  },
  "taiwan-defence-ministry-will-spend-nt": {
-  "src": "2392a1180aabf8c1",
+  "src": "cbeb438a867f8af3",
   "text": {
    "where": "Taïwan",
+   "title": "Taïwan va consacrer environ 970 millions de dollars aux drones, sans fournisseurs chinois",
    "text": "Le ministère de la Défense dépensera 32,2 milliards de dollars taïwanais (environ 970 millions de dollars) pour cinq types de drones, dont quatre d'attaque. Les fournisseurs chinois sont exclus.",
-   "title": "Taïwan va consacrer environ 970 millions de dollars aux drones, sans fournisseurs chinois"
+   "image.caption": "Taipei (photo d'archives)",
+   "place.label": "Taipei"
   }
  },
  "indonesia-army-helicopter-crashed-near-bandung": {
-  "src": "301fee438b13ee15",
+  "src": "caf47c7adc8e6cdc",
   "text": {
    "where": "Indonésie",
+   "title": "Six soldats indonésiens tués dans l'écrasement d'un hélicoptère près de Bandung",
    "text": "Un hélicoptère de l'armée s'est écrasé dimanche près de Bandung, tuant six soldats. Le mont Semeru est entré quatre fois en éruption lundi, projetant des cendres à 1,3 km d'altitude.",
-   "title": "Six soldats indonésiens tués dans l'écrasement d'un hélicoptère près de Bandung"
+   "image.caption": "Bandung (photo d'archives)",
+   "place.label": "Bandung"
   }
  },
  "fiji-bill-would-bar-no-confidence": {
-  "src": "1177438d9ca040ff",
+  "src": "39dffe54211a8e03",
   "text": {
    "where": "Fidji",
+   "title": "Aux Fidji, un projet interdirait les motions de censure en début et en fin de législature",
    "text": "Un projet de loi interdirait les motions de censure durant les 18 premiers mois et les six derniers mois de chaque législature. Le Parti de la Fédération nationale s'oppose à cet amendement constitutionnel.",
-   "title": "Aux Fidji, un projet interdirait les motions de censure en début et en fin de législature"
+   "image.caption": "Suva (photo d'archives)",
+   "place.label": "Suva"
   }
  },
  "federal-budget-national-council-passed-2027": {
-  "src": "3747e8623611610a",
+  "src": "575c96ec7d1146ce",
   "text": {
    "where": "Budget fédéral",
+   "title": "Le Conseil national adopte le budget fédéral 2027 au deuxième essai",
    "text": "Le Conseil national a adopté lundi le budget 2027 en deuxième tentative, évitant un régime de crédits provisoires. Il ajoute environ 110 millions de francs pour l'agriculture et 101 millions pour l'armement ; le Conseil des États doit encore régler les divergences.",
    "links.0.title": "Finalement pas de budget d'urgence",
-   "title": "Le Conseil national adopte le budget fédéral 2027 au deuxième essai"
+   "image.caption": "Le Palais fédéral à Berne (photo d'archives)",
+   "place.label": "Berne"
   }
  },
  "erasmus-switzerland-can-rejoin-eu-exchange": {
-  "src": "7ed1e5deb4d9d289",
+  "src": "3ff3e1c9105204c8",
   "text": {
    "where": "Erasmus+",
+   "title": "La Suisse pourra réintégrer Erasmus+ en 2027",
    "text": "La Suisse peut réintégrer le programme d'échanges de l'UE en 2027 : le Conseil national a approuvé 192,6 millions de francs par 122 voix contre 71, contre l'avis de l'UDC.",
-   "title": "La Suisse pourra réintégrer Erasmus+ en 2027"
+   "image.caption": "L'Université de Genève (photo d'archives)",
+   "place.label": "Berne"
   }
  },
  "nuclear-power-council-states-voted-2912": {
-  "src": "e97490b55f439d0a",
+  "src": "913304b5f714e1b0",
   "text": {
    "where": "Énergie nucléaire",
+   "title": "Le Conseil des États soutient une éventuelle aide publique pour faire tourner Leibstadt et Gösgen 80 ans",
    "text": "Le Conseil des États a voté par 29 voix contre 12 en faveur d'un éventuel soutien temporaire de l'État afin que Leibstadt et Gösgen puissent fonctionner 80 ans, contre l'avis du ministre de l'Énergie Albert Rösti.",
-   "title": "Le Conseil des États soutient une éventuelle aide publique pour faire tourner Leibstadt et Gösgen 80 ans"
+   "image.caption": "La centrale nucléaire de Gösgen (photo d'archives)",
+   "place.label": "Leibstadt",
+   "place.extra.0.label": "Gösgen"
   }
  },
  "olympics-about-30-people-protested-outside": {
-  "src": "6cd38cd2fa061046",
+  "src": "74143f36f2ba3aae",
   "text": {
    "where": "Jeux olympiques",
+   "title": "Des manifestants devant le CIO à Lausanne demandent de tenir l'ICE à l'écart des JO 2028",
    "text": "Une trentaine de personnes ont manifesté lundi devant le siège du CIO pour demander que les agents américains de l'immigration (ICE) soient tenus à l'écart des Jeux de Los Angeles 2028.",
-   "title": "Des manifestants devant le CIO à Lausanne demandent de tenir l'ICE à l'écart des JO 2028"
+   "image.caption": "Le Musée olympique à Lausanne (photo d'archives)",
+   "place.label": "Maison olympique, Lausanne"
   }
  },
  "tram-two-days-line-5-opened": {
-  "src": "22655007251b898e",
+  "src": "b9b6a650a386510f",
   "text": {
    "where": "Tram",
+   "title": "Un recours met en doute le prolongement de la nouvelle ligne de tram lausannoise",
    "text": "Deux jours après l'ouverture de la ligne 5, son prolongement est incertain : un recours devant le Tribunal administratif fédéral vise les 3,1 km entre Renens et Villars-Sainte-Croix, où les travaux pourraient débuter en 2027.",
-   "title": "Un recours met en doute le prolongement de la nouvelle ligne de tram lausannoise"
+   "image.caption": "Un tram de Lausanne (photo d'archives)",
+   "place.label": "Renens"
   }
  },
  "romainmotier-abbey-village-580-people-first": {
-  "src": "17dd99d2c99fbc02",
+  "src": "4a4fecbbf18b0595",
   "text": {
    "where": "Romainmôtier",
+   "title": "Romainmôtier devient le premier « Meilleur village touristique » vaudois",
    "text": "Le village abbatial de 580 habitants est le premier du canton de Vaud à rejoindre les « Best Tourism Villages » d'ONU Tourisme. Il attire environ 80 000 visiteurs par an.",
-   "title": "Romainmôtier devient le premier « Meilleur village touristique » vaudois"
+   "image.caption": "Le lac de Joux, dans le Jura vaudois, près de Romainmôtier (photo d'archives)",
+   "place.label": "Romainmôtier"
   }
  },
  "diplomacy-president-abelardo-de-la-espriella": {
-  "src": "967a5a55ecc3684c",
+  "src": "9d94823deafa5afb",
   "text": {
    "where": "Diplomatie",
+   "title": "Le Nicaragua et Cuba répliquent à la rupture des relations par la Colombie",
    "whats_new": "Le Nicaragua a déclaré que la rupture ne libère pas la Colombie des arrêts de la CIJ sur San Andrés ; l'ambassadeur de Cuba est parti pour Caracas.",
    "text": "Le Nicaragua a répondu que la rupture ne libère pas la Colombie des arrêts de la Cour mondiale sur San Andrés ; Cuba l'a jugée « hostile » et son ambassadeur est parti pour Caracas. Washington a applaudi.",
-   "title": "Le Nicaragua et Cuba répliquent à la rupture des relations par la Colombie"
+   "image.caption": "Le palais San Carlos, ministère colombien des Affaires étrangères, Bogota (photo d'archives)",
+   "place.label": "Bogota"
   }
  },
  "minimum-wage-monday-talks-failed-employers": {
-  "src": "37b7b0afcc136dc0",
+  "src": "77820ad15504eaee",
   "text": {
    "where": "Salaire minimum",
+   "title": "La Colombie augmente le salaire minimum de 10,1 % par un accord négocié",
    "whats_new": "Mardi, le gouvernement, le patronat et deux fédérations syndicales ont convenu d'une hausse de 10,1 % ; la CUT a refusé de signer.",
    "text": "Le salaire minimum 2027 augmente de 10,1 % pour atteindre 1 927 746 pesos, premier accord négocié en trois ans. Le patronat, le gouvernement et les syndicats CTC et CGT ont signé ; la CUT et la confédération des retraités CPC, qui réclamaient 16 %, ont refusé. Le président De la Espriella : « Colombie, nous l'avons fait ! »",
-   "title": "La Colombie augmente le salaire minimum de 10,1 % par un accord négocié"
+   "image.caption": "Bogota (photo d'archives)",
+   "place.label": "Bogota"
   }
  },
  "opinion.0": {
@@ -798,13 +873,15 @@
   }
  },
  "armenia-azerbaijan-kazakhstan-uzbekistan-g20-summit": {
-  "src": "e343e4d8cc61d421",
+  "src": "58ffe115be183fdf",
   "text": {
    "where": "Arménie, Azerbaïdjan, Kazakhstan, Ouzbékistan",
+   "title": "Quatre dirigeants de la région soutiennent au G20 la route de transit TRIPP de Trump",
    "text": "Lors du sommet du G20 à Miami, les dirigeants de l'Arménie, de l'Azerbaïdjan, du Kazakhstan et de l'Ouzbékistan devaient signer mardi, avec Donald Trump, une déclaration en faveur de la Route Trump (TRIPP), le corridor de transit promu par les États-Unis, et d'une « paix et d'une prospérité durables » en Asie centrale et dans le Caucase du Sud, selon la Maison-Blanche. Arab News rapporte que trois autres pays se sont joints à l'initiative ; le texte final n'était pas encore connu.",
    "links.0.title": "Les États-Unis accueillent une session du G20 avec des dirigeants d'Asie centrale et du Caucase du Sud",
    "links.1.title": "Trump participera avec des dirigeants d'Arménie, d'Azerbaïdjan et d'Asie centrale à la signature d'une déclaration au G20",
-   "title": "Quatre dirigeants de la région soutiennent au G20 la route de transit TRIPP de Trump"
+   "image.caption": "Meghri, dans le sud de l'Arménie (photo d'archives)",
+   "place.label": "Meghri"
   }
  },
  "trump-hosts-g20-miami-putin-zoom": {
@@ -866,22 +943,26 @@
   }
  },
  "philippines-senate-impeachment-court-hears-closing": {
-  "src": "a76ca688531e58ca",
+  "src": "a067b012dbed588d",
   "text": {
    "where": "Philippines",
+   "title": "Le Sénat rendra jeudi son verdict sur la destitution de Sara Duterte",
    "text": "La cour de destitution du Sénat entend mercredi les plaidoiries finales et rendra jeudi son verdict dans l'affaire visant la vice-présidente Sara Duterte, désormais réduite à un seul chef, l'enrichissement inexpliqué. Avec 20 sénateurs-juges attendus, 14 voix suffiraient à condamner, après que la Cour suprême a validé le 9 décembre la règle de calcul de la cour. Une condamnation la ferait quitter ses fonctions et pourrait lui interdire toute fonction future ; elle n'entraîne aucune peine de prison.",
    "links.0.title": "Comment les Philippines trancheront la destitution de Sara Duterte",
-   "title": "Le Sénat rendra jeudi son verdict sur la destitution de Sara Duterte"
+   "image.caption": "Manille (photo d'archives)",
+   "place.label": "Manila"
   }
  },
  "russia-ukraine-death-toll-ukraine-strike": {
-  "src": "671bfec025254e73",
+  "src": "67c9311fc1d48603",
   "text": {
    "where": "Russie · Ukraine",
+   "title": "Le bilan de la frappe ukrainienne sur Taganrog s'alourdit à 17 morts",
    "text": "Le bilan de la frappe ukrainienne du 9 décembre sur Taganrog est monté à 17 morts, a indiqué le gouverneur de Rostov, Iouri Sliousar, et plus de 100 personnes ont été blessées. L'état-major ukrainien affirme avoir touché l'usine de drones Atlant Aero ; les autorités russes n'ont publié que des statistiques de dégâts, et Meduza la range parmi les frappes ukrainiennes les plus meurtrières sur le sol russe.",
    "links.0.title": "La région de Rostov décrète un jour de deuil après la frappe sur Taganrog",
    "links.1.title": "Le bilan de la frappe ukrainienne sur Taganrog passe à 16 morts",
-   "title": "Le bilan de la frappe ukrainienne sur Taganrog s'alourdit à 17 morts"
+   "image.caption": "Le port de Taganrog (photo d'archives)",
+   "place.label": "Taganrog"
   }
  },
  "colombia-breaks-relations-cuba-nicaragua": {
@@ -906,21 +987,25 @@
   }
  },
  "business-cyber-nestle-confirmed-10-december": {
-  "src": "3c19987403e5d1e5",
+  "src": "99fad97a1a007aa3",
   "text": {
    "where": "Économie · Cyber",
+   "title": "Nestlé confirme qu'une cyberattaque a exposé des données d'employés et de clients",
    "text": "Nestlé a confirmé le 10 décembre qu'une cyberattaque avait exposé des données d'employés, de clients et de partenaires commerciaux, affirmant que les opérations ne sont pas touchées. Un groupe se faisant appeler Emperador affirme détenir 51 Go de fichiers et exige 80 millions de dollars ; Nestlé n'a nommé aucun groupe.",
    "links.0.title": "Nestlé confirme une cyberattaque qui a exposé des données sensibles d'employés, de clients et de partenaires",
-   "title": "Nestlé confirme qu'une cyberattaque a exposé des données d'employés et de clients"
+   "image.caption": "Vevey et le Léman (photo d'archives)",
+   "place.label": "Vevey"
   }
  },
  "bangladesh-dhaka-stepping-up-security-ousted": {
-  "src": "9993e7c20ee76ed7",
+  "src": "581043e9a07c33cb",
   "text": {
    "where": "Bangladesh",
+   "title": "Le Bangladesh renforce la sécurité à l'approche du retour de Sheikh Hasina",
    "text": "Dacca renforce la sécurité à l'approche du retour annoncé de l'ex-Première ministre déchue Sheikh Hasina. Elle a renoncé à la date initiale du 16 décembre et affirme désormais qu'elle rentrera d'ici le 31 décembre, tandis qu'un de ses collaborateurs dit qu'elle pourrait voyager n'importe quel jour. Le gouvernement soutient qu'elle ne peut revenir que par extradition depuis l'Inde, où elle vit depuis 2024 et qui y voit une affaire entre elle et Dacca.",
    "links.0.title": "Sheikh Hasina dit que son retour au Bangladesh pourrait être retardé",
-   "title": "Le Bangladesh renforce la sécurité à l'approche du retour de Sheikh Hasina"
+   "image.caption": "Dacca (photo d'archives)",
+   "place.label": "Dhaka"
   }
  },
  "haiti-carrefour-salvadoran-soldiers-killed": {
@@ -1083,141 +1168,171 @@
   }
  },
  "darfur-jebel-marra-aid-suspended": {
-  "src": "9bec227a798798d2",
+  "src": "ff73c81e3b2ff59f",
   "text": {
    "where": "Soudan · Darfour central",
    "title": "Des affrontements à Jebel Marra interrompent l'aide à 25 000 personnes",
    "text": "Des hommes armés liés aux Forces de soutien rapide ont tué au moins dix civils dans l'ouest de Jebel Marra au cours du dernier mois, ont déclaré des sources locales à Sudan Tribune, bloquant des convois et détruisant des exploitations agricoles. Le 10 décembre, une attaque contre un poste de la faction neutre SLM d'Abdel Wahid près de Nertiti a tué six de ses combattants ; les représailles du SLM ont tué un civil. L'ONU indique que les agences d'aide ont suspendu leurs missions de terrain, privant environ 25 000 personnes de services de santé et de nutrition. « Les civils et les infrastructures civiles doivent être protégés », a déclaré le porte-parole de l'ONU Stéphane Dujarric. Une réunion d'un comité de paix à Khor Ramla n'a pas apaisé la situation : les deux camps installent des points de contrôle sur la route Nertiti–Zalingei, et un ancien commissaire du Darfour central met en garde contre des attaques à Nertiti, Tour et Garni. Plus à l'est, des frappes de drones de l'armée ont tué huit civils sur un marché et devant l'hôpital d'Al Nuhud, au Kordofan occidental, le 10 décembre, selon le groupe Emergency Lawyers.",
    "why": "Jebel Marra et la proche Tawila abritent beaucoup de personnes ayant fui El Fasher ; des combats y toucheraient les derniers refuges relatifs du Darfour.",
    "evidence": "Rapporté par Sudan Tribune et lors d'un point de presse de l'ONU ; absent des médias internationaux que nous lisons.",
-   "place.label": "Nertiti"
+   "place.label": "Nertiti",
+   "image.caption": "La caldeira de Deriba dans le Djebel Marra, vue de l'espace (image d'archives)"
   }
  },
  "fed-williams-hawkish-wall-street-selloff": {
-  "src": "a4e26324e3379c63",
+  "src": "206f3e693b3052c7",
   "text": {
    "field": "Marchés",
    "where": "États-Unis",
    "title": "Les propos de la Fed sur de nouvelles hausses de taux font chuter Wall Street",
-   "text": "John Williams, de la Fed de New York, a jugé l'inflation « beaucoup trop élevée » et dit qu'un nouveau durcissement est probable l'an prochain, une semaine après le relèvement des taux de la Fed à 4,00–4,25 %. Les 11 secteurs du S&P ont reculé et le Dow est passé en territoire négatif pour 2026 ; Nvidia a perdu 3,6 % après des informations selon lesquelles elle aurait suspendu certaines livraisons de puces vers la Chine."
+   "text": "John Williams, de la Fed de New York, a jugé l'inflation « beaucoup trop élevée » et dit qu'un nouveau durcissement est probable l'an prochain, une semaine après le relèvement des taux de la Fed à 4,00–4,25 %. Les 11 secteurs du S&P ont reculé et le Dow est passé en territoire négatif pour 2026 ; Nvidia a perdu 3,6 % après des informations selon lesquelles elle aurait suspendu certaines livraisons de puces vers la Chine.",
+   "image.caption": "La Bourse de New York à Wall Street (photo d'archives)",
+   "place.label": "Wall Street"
   }
  },
  "swiss-shares-partners-group-short-seller": {
-  "src": "5510aa7de2c61f8d",
+  "src": "17f0a3a67b0fb40e",
   "text": {
    "field": "Marchés suisses",
    "where": "Suisse",
    "title": "Partners Group et Holcim tirent le SMI vers le bas",
-   "text": "Le SMI a reculé de 0,55 % à 14 753 points, sa cinquième baisse consécutive. Partners Group a perdu 4,2 % après que le vendeur à découvert Grizzly Research a mis en doute la valorisation de ses actifs ; le groupe invoque une erreur de State Street. Holcim a cédé 4,6 %. L'euro a atteint un plus haut de quatre semaines à 0,934 franc."
+   "text": "Le SMI a reculé de 0,55 % à 14 753 points, sa cinquième baisse consécutive. Partners Group a perdu 4,2 % après que le vendeur à découvert Grizzly Research a mis en doute la valorisation de ses actifs ; le groupe invoque une erreur de State Street. Holcim a cédé 4,6 %. L'euro a atteint un plus haut de quatre semaines à 0,934 franc.",
+   "image.caption": "La Paradeplatz, Zurich (photo d'archives)",
+   "place.label": "Zurich"
   }
  },
  "brent-falls-peace-hopes-hormuz": {
-  "src": "5eb320394a3c30e4",
+  "src": "6cc9bd586ba476f0",
   "text": {
    "field": "Matières premières",
    "where": "Monde",
    "title": "Le pétrole passe sous 84 dollars malgré les alertes sur Ormuz",
-   "text": "Le Brent a clôturé à 83,17 dollars, en baisse de 1,9 %, les opérateurs misant sur des pourparlers de paix et une demande plus faible malgré les affirmations de l'Iran sur des pétroliers en flammes. L'or a gagné environ 1 % à quelque 3 700 dollars l'once."
+   "text": "Le Brent a clôturé à 83,17 dollars, en baisse de 1,9 %, les opérateurs misant sur des pourparlers de paix et une demande plus faible malgré les affirmations de l'Iran sur des pétroliers en flammes. L'or a gagné environ 1 % à quelque 3 700 dollars l'once.",
+   "image.caption": "Un pétrolier (photo d'archives)",
+   "place.label": "Détroit d'Ormuz"
   }
  },
  "black-sea-deadlier-than-hormuz-shipping": {
-  "src": "ebf8d6927fd6521a",
+  "src": "8ac2fd30ef4050ed",
   "text": {
    "field": "Transport maritime",
    "where": "Turquie · mer Noire",
    "title": "La mer Noire est désormais plus meurtrière pour les marins qu'Ormuz",
-   "text": "Le ministre turc des Transports, citant l'OMI, affirme que plus de 170 navires marchands ont été attaqués en mer Noire depuis juillet, faisant au moins 53 morts parmi les gens de mer, contre 150 attaques et 26 morts dans le Golfe cette année."
+   "text": "Le ministre turc des Transports, citant l'OMI, affirme que plus de 170 navires marchands ont été attaqués en mer Noire depuis juillet, faisant au moins 53 morts parmi les gens de mer, contre 150 attaques et 26 morts dans le Golfe cette année.",
+   "image.caption": "La mer Noire vue de l'espace (image d'archives)",
+   "place.label": "mer Noire"
   }
  },
  "epfl-perovskite-solar-cell-stability": {
-  "src": "f15a2c82f645604a",
+  "src": "5e76144c42424950",
   "text": {
    "field": "Énergie",
    "where": "Suisse · EPFL et CSEM",
    "title": "Des cellules en pérovskite de l'EPFL gardent 98 % de leur rendement après huit mois en extérieur",
    "text": "Le PV-lab de l'EPFL à Neuchâtel a réalisé des cellules en pérovskite de plus de 25 % de rendement, qui ont conservé 97 % de leur puissance maximale pendant trois mois à 85 °C ; des cellules posées sur un toit à Berlin ont fourni 98 % de la puissance attendue pendant huit mois. Évalué par les pairs, dans *Science*.",
-   "why": "La durabilité est le principal obstacle à la pose de pérovskites sur les toits, souvent par-dessus du silicium."
+   "why": "La durabilité est le principal obstacle à la pose de pérovskites sur les toits, souvent par-dessus du silicium.",
+   "image.caption": "Une cellule solaire en pérovskite (photo d'archives)",
+   "place.label": "EPFL, Lausanne",
+   "place.extra.0.label": "CSEM, Neuchâtel"
   }
  },
  "empagliflozin-inflammation-pilot-women": {
-  "src": "da081f424d3517a3",
+  "src": "beed566512dd0043",
   "text": {
    "field": "Santé",
    "where": "États-Unis · Vanderbilt",
    "title": "Un médicament antidiabétique apaise une inflammation liée aux lésions cardiaques",
-   "text": "Chez 16 femmes obèses et prédiabétiques, l'empagliflozine, un inhibiteur du SGLT2, a réduit en deux semaines les amas de cellules sanguines inflammatoires ; le régime seul n'y est pas parvenu. Petite étude pilote non randomisée parue dans *Circulation* ; un essai de 74 personnes recrute."
+   "text": "Chez 16 femmes obèses et prédiabétiques, l'empagliflozine, un inhibiteur du SGLT2, a réduit en deux semaines les amas de cellules sanguines inflammatoires ; le régime seul n'y est pas parvenu. Petite étude pilote non randomisée parue dans *Circulation* ; un essai de 74 personnes recrute.",
+   "image.caption": "Nashville, Tennessee (photo d'archives)",
+   "place.label": "Nashville"
   }
  },
  "eu-black-mass-export-ban-recycling": {
-  "src": "0cf87ab75a53424b",
+  "src": "f6a48760a2fcc85d",
   "text": {
    "field": "Environnement · Politique",
    "where": "Chine · Institut d'environnement urbain de l'Académie chinoise des sciences",
    "title": "L'interdiction d'exporter les déchets de batteries de l'UE crée un déficit de recyclage, selon des chercheurs chinois",
-   "text": "Depuis le 9 décembre, l'UE interdit l'exportation de « masse noire », matière broyée issue de batteries usagées, hors de l'OCDE. Un commentaire paru dans *Joule*, signé de chercheurs de l'Académie chinoise des sciences, prévoit un déficit de recyclage dans l'UE pouvant atteindre 131 000 tonnes d'ici 2031. Analyse politique, sans données nouvelles."
+   "text": "Depuis le 9 décembre, l'UE interdit l'exportation de « masse noire », matière broyée issue de batteries usagées, hors de l'OCDE. Un commentaire paru dans *Joule*, signé de chercheurs de l'Académie chinoise des sciences, prévoit un déficit de recyclage dans l'UE pouvant atteindre 131 000 tonnes d'ici 2031. Analyse politique, sans données nouvelles.",
+   "image.caption": "Une batterie lithium-ion (photo d'archives)",
+   "place.label": "Xiamen"
   }
  },
  "ice-age-australians-broad-diet": {
-  "src": "caee12f90f29b81a",
+  "src": "28818a08072cdaa5",
   "text": {
    "field": "Archéologie",
    "where": "Australie · Université du Queensland",
    "title": "Les Australiens de l'âge glaciaire mangeaient de façon variée par choix",
-   "text": "Des restes alimentaires de deux sites d'Australie-Occidentale montrent qu'il y a 45 000 ans, on mangeait des wallabies, des échidnés, des opossums, des lézards, des tortues et des poissons de récif : un régime large par choix plutôt que par nécessité. Évalué par les pairs, dans *PNAS*."
+   "text": "Des restes alimentaires de deux sites d'Australie-Occidentale montrent qu'il y a 45 000 ans, on mangeait des wallabies, des échidnés, des opossums, des lézards, des tortues et des poissons de récif : un régime large par choix plutôt que par nécessité. Évalué par les pairs, dans *PNAS*.",
+   "image.caption": "Brisbane, siège de l'Université du Queensland (photo d'archives)",
+   "place.label": "Brisbane"
   }
  },
  "niobium-phosphide-wires-conduct-better": {
-  "src": "487bdb564bd1d13a",
+  "src": "3a16711146ec9d75",
   "text": {
    "field": "Informatique · Matériaux",
    "where": "États-Unis · Stanford, avec TSMC",
    "title": "Des fils qui conduisent mieux à mesure qu'ils rétrécissent",
-   "text": "Des rubans de phosphure de niobium larges de 5 à 6 nm ont mieux conduit que des rubans plus épais, contrairement au cuivre, ce qui pourrait aider à mesure que le câblage des puces rétrécit. L'équipe comptait des chercheurs de TSMC et de l'Institut Weizmann d'Israël. Évalué par les pairs, dans *Nature* ; le communiqué de Stanford date de novembre."
+   "text": "Des rubans de phosphure de niobium larges de 5 à 6 nm ont mieux conduit que des rubans plus épais, contrairement au cuivre, ce qui pourrait aider à mesure que le câblage des puces rétrécit. L'équipe comptait des chercheurs de TSMC et de l'Institut Weizmann d'Israël. Évalué par les pairs, dans *Nature* ; le communiqué de Stanford date de novembre.",
+   "image.caption": "Le Main Quad de l'université Stanford (photo d'archives)",
+   "place.label": "Stanford"
   }
  },
  "rocket-lab-102nd-electron-launch": {
-  "src": "06beb9721c1d9a4b",
+  "src": "b4fdf4bdc584f890",
   "text": {
    "field": "Espace",
    "where": "Nouvelle-Zélande · Rocket Lab",
    "title": "Rocket Lab réalise son 23e lancement de l'année",
-   "text": "Une fusée Electron a décollé de Mahia mardi avec un satellite d'observation de la Terre confidentiel : le 23e lancement de Rocket Lab en 2026, tous réussis, selon l'entreprise."
+   "text": "Une fusée Electron a décollé de Mahia mardi avec un satellite d'observation de la Terre confidentiel : le 23e lancement de Rocket Lab en 2026, tous réussis, selon l'entreprise.",
+   "image.caption": "Le site de lancement de Rocket Lab sur la péninsule de Mahia (photo d'archives)",
+   "place.label": "Péninsule de Mahia"
   }
  },
  "us-immigration-agents-shootings": {
-  "src": "f564e417f3b7b62f",
+  "src": "e7dd73ecb319a724",
   "text": {
    "where": "États-Unis",
+   "title": "Plus de 30 tirs d'agents de l'immigration américains depuis le retour de Trump",
    "text": "Un Hondurien touché dans le dos par un agent de l'ICE à San Antonio le 4 décembre est toujours en détention migratoire ; ses avocats ont déposé deux recours fédéraux mardi. Un décompte de CBS recense plus de 30 tirs d'agents de l'immigration depuis le retour de Trump, avec neuf morts.",
-   "title": "Plus de 30 tirs d'agents de l'immigration américains depuis le retour de Trump"
+   "image.caption": "Le Nebraska Avenue Complex, département de la Sécurité intérieure, Washington (photo d'archives)",
+   "place.label": "Washington"
   }
  },
  "us-mexico-trade-talks-stall": {
-  "src": "2d613fbca6c50a00",
+  "src": "b8ef2ff17d37214e",
   "text": {
    "where": "Mexique",
+   "title": "Le Mexique et les États-Unis échouent à conclure un accord commercial provisoire avant le G20",
    "text": "Le Mexique et les États-Unis n'ont pas conclu d'accord commercial provisoire avant le G20 ; les pourparlers reprennent la semaine prochaine. Le Mexique veut que la taxe américaine sur ses voitures passe de 25 % à 15 %, tandis que Washington veut relever de 75 % à 80 % les règles de contenu régional pour les véhicules.",
-   "title": "Le Mexique et les États-Unis échouent à conclure un accord commercial provisoire avant le G20"
+   "image.caption": "Le World Trade Bridge entre Laredo et le Mexique (photo d'archives)",
+   "place.label": "Mexico"
   }
  },
  "cuba-pardons-709-prisoners": {
-  "src": "7c00bdbbeaefb3eb",
+  "src": "2be14108b2c54aa8",
   "text": {
    "where": "Cuba",
+   "title": "Cuba va libérer 709 prisonniers avant Noël",
    "text": "La Havane libérera 709 prisonniers avant Noël, sa troisième libération de l'année, après en avoir informé le Vatican. Les organisations de défense des droits n'ont pu confirmer que deux ou trois prisonniers politiques parmi eux. Le déficit de production électrique a atteint 1 705 MW au pic de mardi.",
-   "title": "Cuba va libérer 709 prisonniers avant Noël"
+   "image.caption": "La Havane (photo d'archives)",
+   "place.label": "La Havane"
   }
  },
  "lula-rebukes-trump-g20-bolsonaro": {
-  "src": "403dd1d9d6e3e007",
+  "src": "3af4827c19968db4",
   "text": {
    "where": "Brésil",
+   "title": "Lula accuse Trump de protéger Flávio Bolsonaro à la clôture du G20",
    "text": "À la clôture du G20, Luiz Inácio Lula da Silva a accusé Donald Trump d'abriter Flávio Bolsonaro et de refuser toujours de reconnaître sa réélection : « Je veux qu'il me respecte comme je le respecte. » Le Brésil est le seul pays à ne pas avoir signé la déclaration du sommet.",
-   "title": "Lula accuse Trump de protéger Flávio Bolsonaro à la clôture du G20"
+   "image.caption": "Le palais du Planalto, Brasilia (photo d'archives)",
+   "place.label": "Brasilia"
   }
  },
  "fda-approves-grail-galleri-multi-cancer-test": {
-  "src": "f3934e74025049f6",
+  "src": "1686730362e7d945",
   "text": {
    "field": "Santé",
    "where": "États-Unis · FDA",
@@ -1225,164 +1340,205 @@
    "text": "L'Agence américaine des médicaments (FDA) a approuvé mardi Galleri, de Grail, le premier test autorisé destiné à dépister plusieurs cancers à partir d'un seul prélèvement sanguin. Dans la principale étude de Grail, le test a détecté environ un tiers des cancers diagnostiqués dans l'année, avec peu de fausses alertes ; les critiques soulignent une moins bonne détection des tumeurs précoces, et Grail recommande de poursuivre les dépistages habituels.",
    "why": "La détection précoce de plusieurs types de cancer pourrait transformer le dépistage, mais l'équilibre entre bénéfices et faux positifs reste débattu.",
    "links.0.title": "La FDA accorde une large autorisation au test sanguin de détection du cancer de Grail",
-   "links.1.title": "Un test sanguin soutenu par la FDA peut repérer les premiers signes de plus de 50 types de cancer"
+   "links.1.title": "Un test sanguin soutenu par la FDA peut repérer les premiers signes de plus de 50 types de cancer",
+   "image.caption": "Des pipettes de laboratoire (photo d'archives)",
+   "place.label": "Silver Spring"
   }
  },
  "saudi-arabia-named-g20-host-2030": {
-  "src": "a4cb09091eda03f5",
+  "src": "ed626e0076c046af",
   "text": {
    "where": "Arabie saoudite",
+   "title": "L'Arabie saoudite accueillera le sommet du G20 en 2030",
    "text": "Le ministère saoudien des Affaires étrangères a annoncé mardi que l'Arabie saoudite accueillera le sommet des dirigeants du G20 en 2030, après que la Déclaration de Doral a confirmé le calendrier des présidences. Le prince héritier s'est adressé au sommet de Miami par vidéo ; Reuters rapporte qu'il a renoncé à se déplacer alors que s'intensifient les attaques houthistes contre des infrastructures saoudiennes.",
    "links.0.title": "L'Arabie saoudite annonce qu'elle accueillera le G20 en 2030",
    "links.1.title": "L'Arabie saoudite devrait accueillir le sommet du G20 en 2030",
-   "title": "L'Arabie saoudite accueillera le sommet du G20 en 2030"
+   "image.caption": "Riyad (photo d'archives)",
+   "place.label": "Riyad"
   }
  },
  "venezuela-perkins-rocha-freed-talks": {
-  "src": "d903a9e002d69855",
+  "src": "86aa6e6136b490d5",
   "text": {
    "where": "Venezuela",
+   "title": "Le conseiller juridique de Machado libéré alors que le Venezuela ouvre de nouvelles négociations",
    "text": "Perkins Rocha, conseiller juridique de l'opposante María Corina Machado, a quitté l'assignation à résidence en vertu de la grâce collective, et le gouvernement et l'opposition ouvrent aujourd'hui un cinquième cycle de pourparlers, selon l'EFE.",
-   "title": "Le conseiller juridique de Machado libéré alors que le Venezuela ouvre de nouvelles négociations"
+   "image.caption": "Caracas (photo d'archives)",
+   "place.label": "Caracas"
   }
  },
  "romania-pensions-rise-inflation": {
-  "src": "6e893fbde2602641",
+  "src": "32cc518b0ebf9f4b",
   "text": {
    "where": "Roumanie",
+   "title": "La Roumanie augmente les retraites de 7,3 % avec une inflation à 6,7 %",
    "text": "Le gouvernement augmentera les pensions de 7,3 % dès janvier, pour un coût d'environ 2,6 milliards d'euros, alors que l'inflation de novembre atteint 6,7 %. Les loyers ont progressé de 38 % en un an.",
-   "title": "La Roumanie augmente les retraites de 7,3 % avec une inflation à 6,7 %"
+   "image.caption": "Bucarest (photo d'archives)",
+   "place.label": "Bucarest"
   }
  },
  "turkey-armenia-first-rail-cement": {
-  "src": "23953e118a288658",
+  "src": "0cd0ab2034674859",
   "text": {
    "where": "Turquie · Arménie",
+   "title": "Premier fret ferroviaire turc vers l'Arménie, par une frontière fermée depuis 1993",
    "text": "Environ 1 000 tonnes de ciment turc sont arrivées en Arménie par le rail via la Géorgie, une première à travers une frontière fermée depuis 1993. L'Arménie a importé l'an dernier 366 millions de dollars de produits turcs et en a vendu pour 6 millions.",
-   "title": "Premier fret ferroviaire turc vers l'Arménie, par une frontière fermée depuis 1993"
+   "image.caption": "La gare de Gyumri, Arménie (photo d'archives)",
+   "place.label": "Gyumri",
+   "place.extra.0.label": "Kars"
   }
  },
  "icc-ends-saif-gaddafi-case": {
-  "src": "393c2cf0a65fab81",
+  "src": "131901be5feb023d",
   "text": {
    "where": "Libye",
+   "title": "La CPI clôt le dossier de Saïf al-Islam Kadhafi après avoir confirmé sa mort",
    "text": "La Cour pénale internationale a retiré son mandat d'arrêt contre Saïf al-Islam Kadhafi et clos son dossier après examen de documents libyens confirmant sa mort.",
-   "title": "La CPI clôt le dossier de Saïf al-Islam Kadhafi après avoir confirmé sa mort"
+   "image.caption": "La Haye, siège de la Cour pénale internationale (photo d'archives)",
+   "place.label": "Tripoli"
   }
  },
  "mali-menaka-traders-killed": {
-  "src": "1460fb618ae65f99",
+  "src": "5120c4eab22632b4",
   "text": {
    "where": "Mali",
+   "title": "Des combattants de l'État islamique tuent des commerçants près de Ménaka, au Mali",
    "text": "Des combattants attribués à l'État islamique au Sahel ont tué dimanche plusieurs commerçants qui rentraient du marché, à une trentaine de kilomètres de Ménaka, selon RFI ; le groupe contrôle presque toute la région.",
-   "title": "Des combattants de l'État islamique tuent des commerçants près de Ménaka, au Mali"
+   "image.caption": "Ménaka, Mali (photo d'archives)",
+   "place.label": "Ménaka"
   }
  },
  "beirut-port-blast-bitar-summons-30": {
-  "src": "f51ae98f13944ed4",
+  "src": "ac26bac02a1d6a98",
   "text": {
    "where": "Liban",
+   "title": "Le juge de l'explosion du port de Beyrouth convoque 30 personnes, dont un ancien Premier ministre",
    "text": "Le juge Tarek Bitar a convoqué 30 personnes, dont l'ancien premier ministre Hassan Diab, à comparaître d'ici la fin de la semaine dans l'affaire de l'explosion du port en 2020, qui a fait plus de 220 morts. Des mandats d'arrêt sont possibles ; un acte d'accusation est attendu dans les semaines à venir.",
-   "title": "Le juge de l'explosion du port de Beyrouth convoque 30 personnes, dont un ancien Premier ministre"
+   "image.caption": "Le port de Beyrouth (photo d'archives)",
+   "place.label": "Port de Beyrouth"
   }
  },
  "pakistan-court-recriminalises-attempted-suicide": {
-  "src": "39717093eaa9d973",
+  "src": "d451fad15d47acb3",
   "text": {
    "where": "Pakistan",
+   "title": "Un tribunal pakistanais rétablit le délit de tentative de suicide",
    "text": "La Cour fédérale de la charia a annulé la loi de 2022 qui dépénalisait la tentative de suicide, rétablissant l'infraction avec effet immédiat ; des psychiatres contestent la décision.",
-   "title": "Un tribunal pakistanais rétablit le délit de tentative de suicide"
+   "image.caption": "Le fort de Lahore (photo d'archives)",
+   "place.label": "Lahore"
   }
  },
  "nepal-opposition-special-session": {
-  "src": "3b90a148564fdc2f",
+  "src": "a1bac23efe10ee52",
   "text": {
    "where": "Népal",
+   "title": "L'opposition népalaise réclame une session extraordinaire du Parlement",
    "text": "Soixante-seize députés de l'opposition ont demandé au président une session extraordinaire du Parlement, accusant le gouvernement de gouverner par ordonnance ; 69 signatures étaient requises.",
-   "title": "L'opposition népalaise réclame une session extraordinaire du Parlement"
+   "image.caption": "Singha Durbar, siège du gouvernement népalais, Katmandou (photo d'archives)",
+   "place.label": "Katmandou"
   }
  },
  "taiwan-24-detained-china-religion": {
-  "src": "ca2bde870c0211a0",
+  "src": "4755c6f978771d55",
   "text": {
    "where": "Taïwan",
+   "title": "Taïwan affirme que la Chine a détenu 24 Taïwanais pour des motifs religieux",
    "text": "Le président Lai Ching-te affirme que la Chine a détenu au moins 24 Taïwanais pour des motifs religieux depuis 2024 et a exhorté les groupes religieux à réduire leurs voyages là-bas.",
-   "title": "Taïwan affirme que la Chine a détenu 24 Taïwanais pour des motifs religieux"
+   "image.caption": "Taipei (photo d'archives)",
+   "place.label": "Taipei"
   }
  },
  "philippines-senate-duterte-closing-arguments": {
-  "src": "4d4af2bc372f24ab",
+  "src": "a175b7e791dd7a2c",
   "text": {
    "where": "Philippines",
+   "title": "Plaidoiries finales au procès en destitution de Sara Duterte",
    "text": "La Cour de destitution du Sénat entend aujourd'hui les plaidoiries finales sur l'enrichissement inexpliqué de la vice-présidente Sara Duterte ; jeudi, 14 des quelque 20 sénateurs-juges devront voter la condamnation.",
-   "title": "Plaidoiries finales au procès en destitution de Sara Duterte"
+   "image.caption": "Pasay, siège du Sénat philippin (photo d'archives)",
+   "place.label": "Manila"
   }
  },
  "council-states-loosens-home-office-rules": {
-  "src": "f4f06894a3a86d92",
+  "src": "b32a175594ea8860",
   "text": {
    "where": "Parlement",
+   "title": "Le Conseil des États assouplit les règles sur le temps de travail en télétravail",
    "text": "Le Conseil des États a voté mardi un assouplissement des règles sur le temps de travail à domicile : l'amplitude journalière pourrait passer de 14 à 17 heures et le repos minimal de 11 à 9 heures. Il a biffé le travail dominical sans autorisation ; le projet retourne au Conseil national.",
-   "title": "Le Conseil des États assouplit les règles sur le temps de travail en télétravail"
+   "image.caption": "Le Palais fédéral à Berne (photo d'archives)",
+   "place.label": "Berne"
   }
  },
  "switzerland-mpox-cases-double": {
-  "src": "a71dd2620cac50b0",
+  "src": "d45c37c2ddee74f1",
   "text": {
    "where": "Santé",
+   "title": "Les cas de mpox ont plus que doublé en Suisse cette année",
    "text": "Les infections à mpox ont plus que doublé : l'Office fédéral de la santé publique a recensé 144 cas depuis le début de l'année, contre 68 sur toute l'année 2025, avec des chiffres mensuels supérieurs à ceux des années précédentes depuis avril.",
-   "title": "Les cas de mpox ont plus que doublé en Suisse cette année"
+   "image.caption": "Le virus mpox au microscope (image d'archives)",
+   "place.label": "Berne"
   }
  },
  "sandoz-insulin-biosimilar-novartis-approval": {
-  "src": "635cb184da9fc212",
+  "src": "be88eeee856cbd57",
   "text": {
    "where": "Pharma",
+   "title": "Sandoz lance en Europe son premier biosimilaire d'insuline",
    "text": "Sandoz a lancé Ondibta, son premier biosimilaire de l'insuline en Europe, et Novartis a obtenu l'approbation américaine de Khondaya, un traitement du syndrome de Sjögren. Lonza rachète une plateforme de conjugués anticorps-médicament.",
-   "title": "Sandoz lance en Europe son premier biosimilaire d'insuline"
+   "image.caption": "Stylos à insuline (photo d'archives)",
+   "place.label": "Bâle"
   }
  },
  "vaud-budget-first-debate-ends": {
-  "src": "516c452f238f4704",
+  "src": "32f89b54d83e2266",
   "text": {
    "where": "Grand Conseil",
+   "title": "Le Grand Conseil vaudois achève la première lecture du budget 2027",
    "text": "Après quelque 33 heures de débat, la première lecture du budget cantonal 2027 s'est achevée mardi. La majorité de droite a rejeté tous les projets de recettes de la gauche, dont un impôt de 50 millions de francs sur les grandes fortunes, et réduit de 66 millions de francs le prélèvement prévu de 549 millions sur les réserves. Une deuxième lecture suivra.",
    "links.0.title": "Budget vaudois : le premier débat se termine",
-   "title": "Le Grand Conseil vaudois achève la première lecture du budget 2027"
+   "image.caption": "Le château Saint-Maire, Lausanne (photo d'archives)",
+   "place.label": "Lausanne"
   }
  },
  "vidy-sludge-incinerator-permit": {
-  "src": "0d7a3fb07e338a73",
+  "src": "aa90f99e99dec80a",
   "text": {
    "where": "Environnement",
+   "title": "La STEP de Vidy obtient son permis pour un four d'incinération des boues",
    "text": "La station d'épuration de Vidy a obtenu le permis pour une ligne d'incinération des boues de 93 millions de francs, garantie par la Ville. Elle brûlera 48 000 tonnes par an provenant de Lausanne et d'une centaine d'autres stations vaudoises, alimentera le chauffage à distance et consommera 2,5 fois moins de gaz. Les travaux débutent en 2027 ; mise en service en 2031.",
-   "title": "La STEP de Vidy obtient son permis pour un four d'incinération des boues"
+   "image.caption": "Vidy, au bord du lac à Lausanne (photo d'archives)",
+   "place.label": "Vidy"
   }
  },
  "vaud-efas-care-financing-consultation": {
-  "src": "f3be4d044fbda353",
+  "src": "d160a32eac742e9b",
   "text": {
    "where": "Santé",
+   "title": "Vaud met en consultation sa loi sur le financement uniforme des soins",
    "text": "Le département cantonal de la santé, dirigé par Roger Nordmann, a mis en consultation lundi son projet de loi sur le financement uniforme des soins, la version vaudoise de la réforme fédérale EFAS.",
-   "title": "Vaud met en consultation sa loi sur le financement uniforme des soins"
+   "image.caption": "Le château d'Ouchy, Lausanne (photo d'archives)",
+   "place.label": "Lausanne"
   }
  },
  "colombia-ley-de-rescate-final-debate": {
-  "src": "c6ee23cbdf835700",
+  "src": "636511a92d07c888",
   "text": {
    "where": "Congrès",
+   "title": "La « loi de sauvetage » colombienne bloquée lors de son dernier débat",
    "text": "La « loi de sauvetage » fiscale s'est enlisée dans son débat final, les sénateurs votant un par un sur 25 récusations. Elle doit être adoptée aujourd'hui ; des sessions supplémentaires sont possibles les 17 et 18 décembre.",
-   "title": "La « loi de sauvetage » colombienne bloquée lors de son dernier débat"
+   "image.caption": "Le Capitole national, siège du Congrès colombien, Bogota (photo d'archives)",
+   "place.label": "Bogota"
   }
  },
  "serbia-two-sources-cited-financial-times": {
-  "src": "bf21d7cde6b42613",
+  "src": "a21a0a89ebaea3b2",
   "text": {
    "where": "Serbie",
+   "title": "L'usine d'explosifs serbe en stockait plus que le seuil de sécurité, selon des sources du FT",
    "text": "Deux sources citées par le Financial Times affirment que l'usine Prva Iskra de Barič stockait plus d'explosifs que la sécurité ne le permettait et que les syndicats s'en étaient plaints ; les autorités disent ne pas écarter le sabotage. Au moins 14 personnes sont mortes et plus de 1 700 ont consulté un médecin après les explosions de samedi ; le ministre de l'Intérieur, Ivica Dačić, indique que l'on vérifie si d'autres décès hors de la localité sont liés au drame.",
    "links.0.title": "Explosion de l'usine d'explosifs Prva Iskra : ce qui fait tourner le commerce d'armes de la Serbie",
    "links.1.title": "Dačić sur Barič : d'autres victimes possibles, deux décès hors de la localité à l'examen",
-   "title": "L'usine d'explosifs serbe en stockait plus que le seuil de sécurité, selon des sources du FT"
+   "image.caption": "Belgrade (photo d'archives)",
+   "place.label": "Belgrade"
   }
  },
  "week.11": {
@@ -1393,32 +1549,38 @@
   }
  },
  "spain-catalonia-pasqual-maragall-mayor-barcelona": {
-  "src": "c5ea81e782e2c7ec",
+  "src": "68a8653cc0b3fdd1",
   "text": {
    "where": "Espagne · Catalogne",
+   "title": "Pasqual Maragall, le maire olympique de Barcelone, meurt à 85 ans",
    "text": "Pasqual Maragall, maire de Barcelone lors des Jeux olympiques de 1992 et président de la Catalogne de 2003 à 2006, est mort dimanche à 85 ans, dix-neuf ans après avoir annoncé qu'il était atteint de la maladie d'Alzheimer. Le gouvernement catalan a décrété quatre jours de deuil et la chapelle ardente est ouverte au public mercredi au Palau de la Generalitat.",
    "links.0.title": "L'ancien président catalan Pasqual Maragall est mort à 85 ans",
    "links.1.title": "La Catalogne s'en remet à l'héritage de Maragall",
-   "title": "Pasqual Maragall, le maire olympique de Barcelone, meurt à 85 ans"
+   "image.caption": "Le stade olympique de Barcelone (photo d'archives)",
+   "place.label": "Barcelona"
   }
  },
  "lebanon-un-french-drafted-security-council": {
-  "src": "d11bf00486d4c0fb",
+  "src": "056c90ad7b13bc28",
   "text": {
    "where": "Liban · ONU",
+   "title": "Un projet de l'ONU confirmerait la fin de la mission de la FINUL au Liban",
    "text": "Un projet de résolution du Conseil de sécurité rédigé par la France confirmerait que la mission de paix de la FINUL prend fin le 31 décembre, entamerait le retrait de ses 7 500 hommes d'ici la fin de l'année et reporterait au 31 mars 2027 toute décision sur un futur soutien international. Selon des diplomates du Conseil, un vote est attendu le 17 décembre ; le texte appelle aussi au désarmement du Hezbollah.",
    "links.0.title": "Un projet de l'ONU confirme le départ des Casques bleus du Liban et reporte la décision sur un soutien futur",
-   "title": "Un projet de l'ONU confirmerait la fin de la mission de la FINUL au Liban"
+   "image.caption": "Tyr, Sud-Liban (photo d'archives)",
+   "place.label": "Naqoura"
   }
  },
  "rwanda-eu-eu-froze-assets-imposed": {
-  "src": "d64597ed169ed862",
+  "src": "7799008dc3fcc64a",
   "text": {
    "where": "Rwanda · UE",
+   "title": "L'UE sanctionne la responsable des mines du Rwanda pour des minerais passés en fraude depuis le Congo",
    "text": "L'UE a gelé les avoirs et imposé une interdiction de voyager à Alice Uwase, directrice de l'office rwandais des mines, du pétrole et du gaz, en invoquant sa supervision de la traçabilité des minerais et le commerce de minerais passés en contrebande depuis les zones de l'est de la RD Congo tenues par les rebelles. Le Rwanda et les groupes armés affirment se défendre face à des menaces pour leur sécurité ; des médias rwandais rapportent que le président Paul Kagame a critiqué la position de l'UE.",
    "links.0.title": "L'UE sanctionne la responsable minière rwandaise pour le commerce de minerais congolais",
    "links.1.title": "Les sanctions de l'UE contre la patronne des mines rwandaises révèlent la dynamique d'attraction et de répulsion entre Bruxelles et Kigali",
-   "title": "L'UE sanctionne la responsable des mines du Rwanda pour des minerais passés en fraude depuis le Congo"
+   "image.caption": "Kigali (photo d'archives)",
+   "place.label": "Kigali"
   }
  }
 }
