@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-16",
-  "updated": "2026-12-16T05:27:00Z"
+  "updated": "2026-12-16T06:09:00Z"
  },
  "stories": [
   {
@@ -761,7 +761,12 @@
     "source": "Source: Joyn newstime; Hungarian Conservative"
    },
    "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z"
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "images/afd-siegmund-saxony-anhalt-remigration.jpg",
+    "caption": "Magdeburg (archive photo)",
+    "credit": "Olivier Cleynen / Wikimedia Commons, CC BY 4.0"
+   }
   },
   {
    "score": 29,
@@ -884,6 +889,87 @@
    "id": "ai-driven-hackers-breach-nasa-some",
    "published": "2026-12-15T05:20:00Z",
    "updated": "2026-12-15T05:20:00Z"
+  },
+  {
+   "id": "sara-duterte-impeachment-verdict-senate-thursday",
+   "score": 24,
+   "kicker": "Southeast Asia · Philippines",
+   "status": "Verdict Thursday",
+   "title": "Philippine Senate hears closing arguments before Thursday verdict on Vice President Sara Duterte",
+   "facts": [
+    "The Senate sitting as an impeachment court heard closing arguments on Wednesday 16 December and is due to vote on Thursday 17 December at 1 pm local time on whether to convict Vice President Sara Duterte. One article remains: culpable violation of the Constitution and betrayal of public trust over at least P817 million (about $13m) in alleged unexplained wealth, which prosecutors say she did not declare. She says her declarations were truthful and that bank accounts in her name are not necessarily hers.",
+    "The court ruled in September that the two-thirds threshold counts only senators able to take part; with 20 senator-judges expected that is 14 votes rather than 16, and the Supreme Court rejected challenges to the ruling on 9 December. Conviction would remove her from office and could bar her from the 2028 presidential race, in which she is the frontrunner. Police are preparing for rival rallies in Quezon City."
+   ],
+   "views": [
+    {
+     "who": "House prosecution:",
+     "view": "says it has \"fulfilled\" its mandate and has high confidence in its evidence of undeclared wealth.",
+     "links": [
+      {
+       "outlet": "GMA News",
+       "url": "https://gmanetwork.com/news/topstories/nation/1012413/prosecution-leaves-sara-duterte-s-fate-to-senator-judges-as-verdict-nears/story",
+       "title": "Prosecution leaves Sara Duterte's fate to senator-judges as verdict nears"
+      }
+     ]
+    },
+    {
+     "who": "Sara Duterte and allies:",
+     "view": "she calls the trial a political ploy against her presidential bid and says allies are persecuted; she denies holding the assets.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial",
+       "title": "Philippine VP Duterte blasts persecution at impeachment trial"
+      }
+     ]
+    },
+    {
+     "who": "Gulf press (Gulf News):",
+     "view": "focuses on the vote arithmetic and the 14-vote threshold, noting the final base is announced on verdict day.",
+     "links": [
+      {
+       "outlet": "Gulf News",
+       "url": "https://gulfnews.com/world/asia/philippines/how-the-philippines-will-decide-sara-dutertes-impeachment-1.500781196",
+       "title": "How the Philippines will decide Sara Duterte's impeachment"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "GMA News",
+     "url": "https://gmanetwork.com/news/topstories/nation/1012413/prosecution-leaves-sara-duterte-s-fate-to-senator-judges-as-verdict-nears/story",
+     "title": "Prosecution leaves Sara Duterte's fate to senator-judges as verdict nears"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial",
+     "title": "Philippine VP Duterte blasts persecution at impeachment trial"
+    },
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/world/asia/philippines/how-the-philippines-will-decide-sara-dutertes-impeachment-1.500781196",
+     "title": "How the Philippines will decide Sara Duterte's impeachment"
+    }
+   ],
+   "place": {
+    "lon": 120.99,
+    "lat": 14.55,
+    "label": "Manila",
+    "span": 14,
+    "highlight": [
+     "Philippines"
+    ],
+    "secondary": []
+   },
+   "whats_new": "On Wednesday, closing arguments were heard, a day before the Senate's verdict vote.",
+   "published": "2026-12-16T06:07:00Z",
+   "updated": "2026-12-16T06:07:00Z",
+   "image": {
+    "file": "images/sara-duterte-impeachment-verdict-senate-thursday.jpg",
+    "caption": "Manila skyline (archive photo)",
+    "credit": "Bahnfrend / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "trump-hosts-g20-miami-putin-zoom",
@@ -1581,13 +1667,13 @@
   },
   {
    "kicker": "South Asia · Mine disaster",
-   "status": "Day 3",
+   "status": "Day 4",
    "score": 24,
-   "title": "Methane blast at Chinakuri coal mine leaves dozens trapped near Asansol",
-   "whats_new": "On Sunday evening, a methane explosion hit the Chinakuri No. 3 colliery in West Bengal, trapping dozens of workers.",
+   "title": "Death toll reaches 18 at Chinakuri coal mine as Army joins rescue near Asansol",
+   "whats_new": "On Wednesday, the toll rose to 18 after 10 more bodies were located, and the Army was deployed to the rescue.",
    "facts": [
-    "An explosion, suspected to be methane, hit the Chinakuri No. 3 colliery at Kulti near Asansol, West Bengal, at about 7 pm on Sunday 13 December during the second shift. An official said 82 workers were on shift, 48 were believed trapped and four were brought out to hospital; reports differ on whether one or two people died, and some Indian outlets cite 57 missing.",
-    "Eastern Coalfields Limited says a rescue team entered the mine, and mines-safety officials, fire crews and police are at the site. Rescuers need protective gear because of possible high methane levels. The cause has not been confirmed; the incident recalls the 1958 Chinakuri explosion, which killed about 180 people."
+    "Rescuers had located 18 bodies by Wednesday 16 December, 10 of them newly found, in the Chinakuri No. 3 colliery at Kulti near Asansol, West Bengal, about 63 hours after the blast on Sunday evening. Eight have been brought out; none had been identified. Reports differ on how many remain trapped, from about 40 to at least 57.",
+    "The mine's main ventilation fan was damaged, letting toxic and potentially explosive gases build up, and debris has slowed the teams, which had advanced about 1.2 km from the incline mouth by Tuesday. Union coal minister G Kishan Reddy said 85 Army personnel, including a special-forces team, were being sent; West Bengal chief minister Suvendu Adhikari said five rescuers briefly lost consciousness and an Australian expert was due at the site. The cause has not been confirmed; the 1958 Chinakuri explosion killed about 180."
    ],
    "views": [
     {
@@ -1615,6 +1701,11 @@
    ],
    "links": [
     {
+     "outlet": "Business Standard",
+     "url": "https://business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-army-joins-rescue-operation-126121600198_1.html",
+     "title": "Bengal coal mine blast: Death toll rises to 18, Army joins rescue operation"
+    },
+    {
      "outlet": "Outlook India",
      "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue",
      "title": "Bengal coal mine blast: over 70 workers feared trapped in Asansol, four rescued"
@@ -1636,12 +1727,18 @@
    },
    "id": "methane-blast-chinakuri-coal-mine-asansol",
    "published": "2026-12-15T15:59:00Z",
-   "updated": "2026-12-15T15:59:00Z",
+   "updated": "2026-12-16T06:07:00Z",
    "image": {
     "file": "images/methane-blast-chinakuri-coal-mine-asansol.jpg",
     "caption": "Asansol railway station, near the Chinakuri mine (2020)",
     "credit": "Jayantamitra980 / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "updates": [
+    {
+     "time": "2026-12-15T15:59:00Z",
+     "text": "On Sunday evening, a methane explosion hit the Chinakuri No. 3 colliery in West Bengal, trapping dozens of workers."
+    }
+   ]
   },
   {
    "score": 23,
