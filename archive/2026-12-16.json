@@ -1,0 +1,637 @@
+{
+ "date": "2026-12-16",
+ "stories": [
+  {
+   "score": 29,
+   "kicker": "World · Cybersecurity and AI",
+   "status": "New",
+   "title": "AI-driven hackers breach NASA and some 80 US government bodies",
+   "facts": [
+    "Hackers using an AI tool called Artex broke into at least 80 federal, state and local systems in the US, including NASA, the Energy Department and the Patent Office, security firms and Reuters reported on Monday. They exploited a flaw in Microsoft web servers patched on 8 December; attacks began the next day. Separate attacks on unemployment systems took at least seven states' portals offline, and Maryland declared an emergency.",
+    "Australia is under similar pressure: supermarket chain Woolworths, down for nearly a week, puts lost sales at about A$180m."
+   ],
+   "views": [
+    {
+     "who": "US security firms (TechCrunch):",
+     "view": "say the operators' notes were in Chinese, but not who they work for.",
+     "links": [
+      {
+       "outlet": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+      },
+      {
+       "outlet": "Quartz",
+       "url": "https://qz.com/chinese-speaking-hackers-ai-tool-80-government-sites-121426"
+      }
+     ]
+    },
+    {
+     "who": "China (Washington embassy, 4 Dec):",
+     "view": "rejects earlier accusations as politically motivated disinformation and wants global rules.",
+     "links": [
+      {
+       "outlet": "Interesting Engineering",
+       "url": "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks"
+      }
+     ]
+    },
+    {
+     "who": "Australia (Albanese):",
+     "view": "told AI company chiefs that \"humans must remain in control\"; the opposition sees a \"cyber siege\".",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
+      }
+     ]
+    },
+    {
+     "who": "Ukrainian press (Kyiv Independent):",
+     "view": "itself hit by an AI-run attack on 118 targets; Swedish researchers blame a small group in Russia, not the state.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": -77.02,
+    "lat": 38.88,
+    "label": "Washington",
+    "span": 9,
+    "highlight": [
+     "United States of America"
+    ],
+    "extra": [
+     {
+      "lon": -76.49,
+      "lat": 38.0,
+      "label": "Maryland"
+     }
+    ]
+   },
+   "chart": {
+    "title": "US victims counted by one firm",
+    "bars": [
+     {
+      "label": "Municipal bodies",
+      "value": 45,
+      "highlight": true
+     },
+     {
+      "label": "State agencies",
+      "value": 10
+     },
+     {
+      "label": "Federal agencies",
+      "value": 7
+     },
+     {
+      "label": "Federal courts",
+      "value": 3
+     }
+    ],
+    "source": "Source: Infrawatch, via Quartz"
+   },
+   "image": {
+    "file": "../live/images/nasahq.jpg",
+    "caption": "NASA's headquarters in Washington",
+    "credit": "NASA, public domain"
+   },
+   "links": [
+    {
+     "outlet": "Reuters via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/exclusive-us-space-energy-patent-110625895.html",
+     "title": "US space, energy and patent agencies hit by new AI hacking wave"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+    },
+    {
+     "outlet": "Quartz",
+     "url": "https://qz.com/chinese-speaking-hackers-ai-tool-80-government-sites-121426"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
+    }
+   ],
+   "id": "ai-driven-hackers-breach-nasa-some",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T05:20:00Z"
+  },
+  {
+   "score": 27,
+   "kicker": "Africa · Sudan & Ethiopia",
+   "status": "Developing",
+   "title": "Sudan says drones that hit Khartoum came from Ethiopia",
+   "facts": [
+    "Sudan's army says it shot down attack drones launched at dawn on Monday from Ethiopian territory by the paramilitary Rapid Support Forces (RSF). They caused damage and injuries in Khartoum, and local sources say the airport was the target. Ed Damazin and Singah were attacked at the same time.",
+    "The foreign ministry also voiced \"grave concern\" at an RSF build-up across the border from Gedaref state and asked the UN and African Union to press Addis Ababa. Neither Ethiopia nor the RSF had responded."
+   ],
+   "views": [
+    {
+     "who": "Sudan's army-led government:",
+     "view": "accuses Addis Ababa of backing the RSF and letting UAE supplies through its airports; reserves the right to defend itself.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322370",
+       "title": "Sudan voices concern over RSF buildup on Ethiopian border"
+      }
+     ]
+    },
+    {
+     "who": "Ethiopia (earlier statements):",
+     "view": "denies arming the RSF and accuses Khartoum of backing Tigray's TPLF; Abiy says he plans no attack.",
+     "links": [
+      {
+       "outlet": "The Rio Times",
+       "url": "https://www.riotimesonline.com/sudan-tells-un-rights-chief-ethiopia-border-build-up"
+      }
+     ]
+    },
+    {
+     "who": "Amhara rebels (Fano):",
+     "view": "say the government set up RSF camps in their region.",
+     "links": [
+      {
+       "outlet": "The Eastleigh Voice",
+       "url": "https://eastleighvoice.co.ke/regional/433921/sudan-takes-rsf-buildup-allegations-in-ethiopia-to-un-warns-of-wider-regional-conflict"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 32.53,
+    "lat": 15.59,
+    "label": "Khartoum",
+    "span": 12,
+    "highlight": [
+     "Sudan",
+     "Ethiopia"
+    ],
+    "secondary": [
+     "Eritrea",
+     "S. Sudan"
+    ],
+    "extra": [
+     {
+      "lon": 35.4,
+      "lat": 14.03,
+      "label": "Gedaref"
+     },
+     {
+      "lon": 34.36,
+      "lat": 11.79,
+      "label": "Ed Damazin"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "187",
+     "label": "drones Sudan says came from Ethiopia, Feb–Oct"
+    },
+    {
+     "value": "70",
+     "label": "attacks alleged; not independently verified"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322336",
+     "title": "Sudan army says it downed drones launched from Ethiopia"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322370",
+     "title": "Sudan voices concern over RSF buildup on Ethiopian border"
+    },
+    {
+     "outlet": "The Eastleigh Voice",
+     "url": "https://eastleighvoice.co.ke/regional/433921/sudan-takes-rsf-buildup-allegations-in-ethiopia-to-un-warns-of-wider-regional-conflict"
+    }
+   ],
+   "id": "sudan-drones-hit-khartoum-came-ethiopia",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "../live/images/sudan-drones-hit-khartoum-came-ethiopia.jpg",
+    "caption": "The Nile at Khartoum, with Tuti Island (archive photo)",
+    "credit": "Evon2023 / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "score": 27,
+   "kicker": "South Asia · Trade",
+   "status": "New",
+   "title": "US and India sign interim trade deal with a 17% tariff",
+   "facts": [
+    "Narendra Modi and Donald Trump signed an interim trade agreement in Miami on Monday, 22 months after promising to double trade. India says it intends to buy $500bn of US energy, aircraft, technology and coal over five years, subject to commercial terms. Most eligible Indian goods would face a 17% extra US tariff, and goods worth about $16bn of exports none. It takes effect only once a final text is signed. Vietnam signed a similar deal the same day, ending tariffs on almost all US exports."
+   ],
+   "views": [
+    {
+     "who": "Indian government:",
+     "view": "says it shielded dairy, poultry, cereals and GM foods and won better access for textiles and gems.",
+     "links": [
+      {
+       "outlet": "NewsDrum",
+       "url": "https://www.newsdrum.in/business/india-us-interim-trade-deal-signed-in-miami-what-india-gets-what-it-protects-12909844"
+      },
+      {
+       "outlet": "Scroll.in",
+       "url": "https://scroll.in/latest/1097751/trade-deal-opaque-in-content-heavily-in-favour-of-us-says-congress"
+      }
+     ]
+    },
+    {
+     "who": "Indian opposition (Congress):",
+     "view": "calls the deal opaque and tilted to Washington; asks what was conceded on farm goods.",
+     "links": [
+      {
+       "outlet": "Scroll.in",
+       "url": "https://scroll.in/latest/1097751/trade-deal-opaque-in-content-heavily-in-favour-of-us-says-congress"
+      }
+     ]
+    },
+    {
+     "who": "Economists (via Al Jazeera, Qatar):",
+     "view": "doubt the $500bn, which would absorb most of India's annual budget.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 77.2,
+    "lat": 28.6,
+    "label": "New Delhi",
+    "span": 32,
+    "highlight": [
+     "India"
+    ]
+   },
+   "chart": {
+    "title": "Extra US tariff on Indian goods, %",
+    "bars": [
+     {
+      "label": "Aug 2025",
+      "value": 50
+     },
+     {
+      "label": "Feb 2026 (plan)",
+      "value": 18
+     },
+     {
+      "label": "Jul 2026",
+      "value": 10
+     },
+     {
+      "label": "Dec 2026 deal",
+      "value": 17,
+      "highlight": true
+     }
+    ],
+    "source": "Source: NewsDrum, Al Jazeera"
+   },
+   "links": [
+    {
+     "outlet": "NewsDrum",
+     "url": "https://www.newsdrum.in/business/india-us-interim-trade-deal-signed-in-miami-what-india-gets-what-it-protects-12909844"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+    },
+    {
+     "outlet": "Scroll.in",
+     "url": "https://scroll.in/latest/1097751/trade-deal-opaque-in-content-heavily-in-favour-of-us-says-congress"
+    },
+    {
+     "outlet": "Reuters via Yahoo",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-vietnamese-president-lam-sign-205829807.html",
+     "title": "Trump, Vietnamese president Lam sign trade agreement"
+    }
+   ],
+   "id": "us-india-sign-interim-trade-deal",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "../live/images/us-india-sign-interim-trade-deal.jpg",
+    "caption": "Jawaharlal Nehru Port near Mumbai, India's busiest container port (2017)",
+    "credit": "Event Horizon 299792 / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "score": 25,
+   "kicker": "Middle East · Israel",
+   "status": "Decided Monday",
+   "title": "Israel's cabinet orders state inquiry into October 7 failures",
+   "facts": [
+    "Gadi Eisenkot's cabinet voted unanimously on Monday for a state commission of inquiry into the Hamas-led attack of 7 October 2023, which Benjamin Netanyahu had refused for three years. Supreme Court president Isaac Amit will name its five members. It will cover events from August 2014 to January 2026."
+   ],
+   "views": [
+    {
+     "who": "Bereaved families (Times of Israel):",
+     "view": "many welcome it; Sharon Eshel says it \"will fix things\" even if it cannot bring children back.",
+     "links": [
+      {
+       "outlet": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/netanyahu-rejects-oct-7-state-inquiry-as-a-political-whitewash-bereaved-families-welcome-probe/"
+      }
+     ]
+    },
+    {
+     "who": "Netanyahu and Likud:",
+     "view": "call it a \"political whitewash\"; Likud MP Talik Gvili, a bereaved mother, distrusts the courts.",
+     "links": [
+      {
+       "outlet": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/netanyahu-rejects-oct-7-state-inquiry-as-a-political-whitewash-bereaved-families-welcome-probe/"
+      }
+     ]
+    },
+    {
+     "who": "Qatari press (Al Jazeera):",
+     "view": "stresses the scrutiny of funds let into Gaza, and that Israeli attacks there continue.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 35.21,
+    "lat": 31.78,
+    "label": "Jerusalem",
+    "span": 5,
+    "highlight": [
+     "Israel"
+    ],
+    "secondary": [
+     "Palestine"
+    ]
+   },
+   "stats": [
+    {
+     "value": "1 year",
+     "label": "to interim findings"
+    },
+    {
+     "value": "2 years",
+     "label": "to the full report"
+    },
+    {
+     "value": ">70%",
+     "label": "of Israelis back it in polls"
+    }
+   ],
+   "image": {
+    "file": "../live/images/court.jpg",
+    "caption": "Israel's Supreme Court, whose president will pick the panel",
+    "credit": "Moshe Milner / GPO, CC BY-SA 3.0"
+   },
+   "links": [
+    {
+     "outlet": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+    }
+   ],
+   "id": "israel-cabinet-orders-state-inquiry-october",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T05:20:00Z"
+  },
+  {
+   "score": 23,
+   "kicker": "East Asia · China",
+   "status": "Relief phase",
+   "title": "Earthquake kills 62 in snowbound villages of Gansu",
+   "facts": [
+    "A shallow earthquake, magnitude 5.8 by China's measure and 5.4 by the US count, hit Huining county at 5:13 on Monday, killing 60 people in Gansu and two in Ningxia. More than 6,300 houses were damaged or destroyed. Searches are largely over; the concern now is cold, with lows near −15°C forecast. Landslides and snow blocked rural roads, and officials warn of further tremors of magnitude 4 to 5."
+   ],
+   "views": [
+    {
+     "who": "Chinese official briefings (Enorth, state):",
+     "view": "stress relief: 22 shelters, 1,530 tents and 8,631 sets of winter clothes and bedding.",
+     "links": [
+      {
+       "outlet": "Enorth (state)",
+       "url": "https://news.enorth.com.cn/system/2026/12/15/060099456.shtml",
+       "lang": "Chinese",
+       "title": "The first night after the Huining quake"
+      }
+     ]
+    },
+    {
+     "who": "US-based critics (Secret China):",
+     "view": "ask where rural housing funds went; a villager says nearly every home was flattened.",
+     "links": [
+      {
+       "outlet": "Secret China",
+       "url": "https://www.secretchina.com/news/gb/2026/12/15/1108816.html",
+       "lang": "Chinese",
+       "title": "Gansu quake: many earth-built homes collapse"
+      }
+     ]
+    },
+    {
+     "who": "Indian press (Open):",
+     "view": "explains the toll by shallow depth and earth-and-timber homes.",
+     "links": [
+      {
+       "outlet": "Open Magazine",
+       "url": "https://openthemagazine.com/world/china-earthquake-kills-39-how-did-a-magnitude-58-quake-cause-so-much-devastation"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 105.05,
+    "lat": 35.69,
+    "label": "Huining",
+    "span": 30,
+    "highlight": [
+     "China"
+    ],
+    "secondary": [
+     "Mongolia"
+    ]
+   },
+   "stats": [
+    {
+     "value": "62",
+     "label": "dead"
+    },
+    {
+     "value": "7,525",
+     "label": "people in shelters or rehoused"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Enorth (state)",
+     "url": "https://news.enorth.com.cn/system/2026/12/15/060099456.shtml",
+     "lang": "Chinese",
+     "title": "The first night after the Huining quake"
+    },
+    {
+     "outlet": "AP via Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/people-displaced-deadly-earthquake-northwest-042123178.html"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+    },
+    {
+     "outlet": "Yam News",
+     "url": "https://n.yam.com/Article/20261215358454",
+     "lang": "Chinese"
+    }
+   ],
+   "id": "earthquake-kills-62-snowbound-villages-gansu",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "../live/images/earthquake-kills-62-snowbound-villages-gansu.jpg",
+    "caption": "Huining county town in Baiyin, Gansu (archive photo)",
+    "credit": "shannabian / Wikimedia Commons, CC BY 3.0"
+   }
+  }
+ ],
+ "missing": [
+  {
+   "where": "Melanesia · Papua New Guinea, Fiji",
+   "title": "Drought puts a million Pacific islanders at risk",
+   "text": "UNICEF says about a million people, nearly 400,000 of them children, face drought risks across the Pacific. Papua New Guinea expects 680,000 people to need support; Fiji has been under a state of disaster since 18 November and recorded some of its driest November readings.",
+   "why": "Most people in Papua New Guinea live off what they grow, and forecasters expect El Niño to last into 2027.",
+   "evidence": "Led PINA and Islands Business on 14 Dec; absent from the European, US and Asian front pages we read.",
+   "place": {
+    "lon": 147.2,
+    "lat": -6.5,
+    "label": "Papua New Guinea",
+    "span": 16,
+    "highlight": [
+     "Papua New Guinea"
+    ],
+    "secondary": [
+     "Indonesia",
+     "Solomon Is."
+    ]
+   },
+   "links": [
+    {
+     "outlet": "PINA",
+     "url": "https://pina.com.fj/2026/12/14/more-than-a-million-people-now-affected-by-pacific-drought-scientists-say-driven-by-el-nino-un/"
+    },
+    {
+     "outlet": "World Weather Attribution",
+     "url": "https://www.worldweatherattribution.org/el-nino-not-climate-change-driving-melanesia-drought/"
+    }
+   ],
+   "id": "drought-puts-million-pacific-islanders-risk",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "../live/images/drought-puts-million-pacific-islanders-risk.jpg",
+    "caption": "Port Moresby, Papua New Guinea (archive photo)",
+    "credit": "MSchlauch / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "where": "DR Congo · Bukavu",
+   "title": "Building collapse in rebel-held Bukavu kills 22",
+   "text": "A five-storey building fell on Sunday as about 50 workers poured concrete for another level. The toll rose from seven to 22 in a day, with 12 pulled out alive; the owner's five children are among the dead. Child-rights groups fear minors were on site.",
+   "why": "The city has been run by an armed group for almost two years, leaving building controls and rescue in rebel hands.",
+   "evidence": "Led Actualite.cd and RFI Afrique; elsewhere we found only a short video and brief wire items.",
+   "image": {
+    "file": "../live/images/bukavu2.jpg",
+    "caption": "The Labotte district of Bukavu on Lake Kivu (2023)",
+    "credit": "ErnestKM / Wikimedia Commons, CC0"
+   },
+   "place": {
+    "lon": 28.86,
+    "lat": -2.5,
+    "label": "Bukavu",
+    "span": 9,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Rwanda",
+     "Burundi"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/sud-kivu-le-bilan-de-leffondrement-dun-immeuble-bukavu-passe-22-morts-et-12-blesses",
+     "lang": "French",
+     "title": "Bukavu collapse toll rises to 22"
+    },
+    {
+     "outlet": "RFI via allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612140701.html",
+     "lang": "French"
+    }
+   ],
+   "id": "building-collapse-rebel-held-bukavu-kills",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T05:20:00Z"
+  },
+  {
+   "where": "Paraguay · Asunción",
+   "title": "River flood drives 30,000 from their homes in Asunción",
+   "text": "The Paraguay river reached 6.63 metres on Sunday, over a metre above alert level, and 29,740 people have left riverside districts. A storm last week killed 14 and left areas without power for days. The city is preparing to empty the low-lying Bañados, home to about 20,000 families.",
+   "why": "More rain is forecast, and the government expects El Niño to last until March.",
+   "evidence": "Led ABC Color and Revista Plus; outside Latin America we found it only in EFE's agenda.",
+   "place": {
+    "lon": -57.6,
+    "lat": -25.28,
+    "label": "Asunción",
+    "span": 12,
+    "highlight": [
+     "Paraguay"
+    ],
+    "secondary": [
+     "Argentina",
+     "Brazil"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "Revista Plus",
+     "url": "https://revistaplus.com.py/2026/12/14/asuncion-suma-casi-30-000-evacuados-por-la-crecida-del-rio-tras-el-temporal/",
+     "lang": "Spanish",
+     "title": "Asunción counts almost 30,000 evacuees"
+    },
+    {
+     "outlet": "ABC Color",
+     "url": "https://www.abc.com.py/nacionales/2026/12/12/crecida-del-rio-paraguay-suman-4356-familias-evacuadas-en-asuncion/",
+     "lang": "Spanish"
+    }
+   ],
+   "id": "river-flood-drives-30-000-homes",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T05:20:00Z",
+   "image": {
+    "file": "../live/images/river-flood-drives-30-000-homes.jpg",
+    "caption": "The Palacio de los López in Asunción (archive photo)",
+    "credit": "MosheA / Wikimedia Commons, CC0"
+   }
+  }
+ ]
+}
