@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T22:07:00Z"
+  "updated": "2026-12-17T23:08:00Z"
  },
  "stories": [
   {
@@ -2645,6 +2645,11 @@
      "Finland"
     ],
     "secondary": []
+   },
+   "image": {
+    "file": "images/finland-intelligence-powers-vote.jpg",
+    "caption": "Suomenlinna fortress, Helsinki (archive photo)",
+    "credit": "Michal Pise, Michal.Pise / Wikimedia Commons, CC BY 2.0"
    }
   },
   {
@@ -2742,6 +2747,11 @@
      "Russia"
     ],
     "secondary": []
+   },
+   "image": {
+    "file": "images/russia-vtsiom-nuclear-poll-cadets.jpg",
+    "caption": "Moscow (archive photo)",
+    "credit": "U.S. Department of State / Wikimedia Commons, public domain"
    }
   },
   {
@@ -2769,6 +2779,11 @@
      "Georgia"
     ],
     "secondary": []
+   },
+   "image": {
+    "file": "images/georgia-party-ban-case-closing-statements.jpg",
+    "caption": "Tbilisi (archive photo)",
+    "credit": "Alexey Komarov / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -3078,79 +3093,6 @@
     ],
     "secondary": [
      "Dem. Rep. Congo"
-    ]
-   }
-  },
-  {
-   "where": "Spain · Catalonia",
-   "title": "Pasqual Maragall, Barcelona's Olympic mayor, dies at 85",
-   "text": "Pasqual Maragall, mayor of Barcelona during the 1992 Olympics and president of Catalonia from 2003 to 2006, died on Sunday aged 85, 19 years after announcing he had Alzheimer's disease. The Catalan government declared four days of mourning, and a public wake is open at the Palau de la Generalitat on Wednesday.",
-   "countries": [
-    "Spain"
-   ],
-   "links": [
-    {
-     "outlet": "Catalan News",
-     "url": "https://www.catalannews.com/politics/item/former-catalan-president-pasqual-maragall-passes-away-aged-85",
-     "title": "Former Catalan president Pasqual Maragall passes away aged 85"
-    },
-    {
-     "outlet": "Ara",
-     "url": "https://en.ara.cat/politics/catalonia-entrusts-itself-to-the-legacy-of-maragall_1_5942992.html",
-     "title": "Catalonia entrusts itself to the legacy of Maragall"
-    }
-   ],
-   "id": "spain-catalonia-pasqual-maragall-mayor-barcelona",
-   "published": "2026-12-16T10:07:00Z",
-   "updated": "2026-12-16T10:07:00Z",
-   "image": {
-    "file": "images/spain-catalonia-pasqual-maragall-mayor-barcelona.jpg",
-    "caption": "Barcelona's Olympic Stadium (archive photo)",
-    "credit": "Amadalvarez / Wikimedia Commons, CC BY 3.0"
-   },
-   "place": {
-    "lon": 2.173,
-    "lat": 41.385,
-    "label": "Barcelona",
-    "span": 9,
-    "highlight": [
-     "Spain"
-    ]
-   }
-  },
-  {
-   "where": "Lebanon · UN",
-   "title": "UN draft would confirm the end of UNIFIL's mission in Lebanon",
-   "text": "A French-drafted Security Council resolution would confirm that the UNIFIL peacekeeping mission ends on 31 December, begin withdrawing its 7,500 troops by year's end and postpone any decision on future international support to 31 March 2027. Council diplomats expect a vote on 17 December; the draft also calls for Hezbollah's disarmament.",
-   "countries": [
-    "Lebanon"
-   ],
-   "links": [
-    {
-     "outlet": "AP (via WSB-TV)",
-     "url": "https://www.wsbtv.com/news/world/un-proposal-confirms/4BJGLAVJVI2BNNSX2FSBDH2FCQ/",
-     "title": "UN proposal confirms exit of Lebanon peacekeepers, puts off decision on future support"
-    }
-   ],
-   "id": "lebanon-un-french-drafted-security-council",
-   "published": "2026-12-16T10:07:00Z",
-   "updated": "2026-12-16T10:07:00Z",
-   "image": {
-    "file": "images/lebanon-un-french-drafted-security-council.jpg",
-    "caption": "Tyre, south Lebanon (archive photo)",
-    "credit": "RomanDeckert / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "place": {
-    "lon": 35.098,
-    "lat": 33.118,
-    "label": "Naqoura",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ],
-    "secondary": [
-     "Israel",
-     "Syria"
     ]
    }
   },
@@ -3783,6 +3725,43 @@
   }
  ],
  "local": [
+  {
+   "id": "dittli-third-criminal-inquiry-authorised",
+   "where": "Vaud",
+   "region": "home",
+   "title": "Vaud parliament's bureau authorises a third criminal inquiry into minister Dittli",
+   "text": "The bureau of Vaud's Grand Council has cleared prosecutors to open a new criminal investigation into State Councillor Valérie Dittli, RTS reported on Thursday evening. Prosecutors suspect she accepted an advantage and may have misused funds linked to a sub-account of Le Centre Vaud; she is presumed innocent.",
+   "links": [
+    {
+     "outlet": "Le Temps",
+     "url": "https://www.letemps.ch/en/switzerland/vaud/vaud-minister-valerie-dittli-targeted-by-a-third-criminal-investigation-by-the-public-prosecutor-s-office",
+     "title": "Vaud minister Valérie Dittli targeted by a third criminal investigation by the public prosecutor's office"
+    },
+    {
+     "outlet": "Canton de Vaud (press release)",
+     "url": "https://vd.ch/fileadmin/PDFs/tx_vdpressreleases_domain_model_pressrelease-31677/compte-du-centre-vaud-le-procureur-general-demande-lautorisation-douvrir-une-instruction-penale-2026-12-10.pdf",
+     "title": "Centre Vaud account: the attorney general asks leave to open a criminal investigation",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": 6.635,
+    "lat": 46.522,
+    "label": "Lausanne",
+    "span": 7,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   },
+   "image": {
+    "file": "images/dittli-third-criminal-inquiry-authorised.jpg",
+    "caption": "Château Saint-Maire, seat of Vaud's government, Lausanne (archive photo)",
+    "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-17T23:07:00Z",
+   "updated": "2026-12-17T23:07:00Z"
+  },
   {
    "id": "vaud-budget-second-reading",
    "where": "Grand Conseil",
