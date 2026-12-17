@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T11:08:00Z"
+  "updated": "2026-12-17T13:08:00Z"
  },
  "stories": [
   {
@@ -160,8 +160,9 @@
    "status": "Developing",
    "title": "Zelensky offers to step aside for peace as envoys meet on Belarus border",
    "dek": "Kyiv's leader puts his own job on the table while Washington presses him to deal and Moscow stays silent.",
-   "whats_new": "Zelensky said he would step down if that ended the war; US, Ukrainian and Russian officials met at Novaya Huta on the Belarusian border as the second swap stage brought 1,002 Ukrainians home.",
+   "whats_new": "On Thursday, Peskov said the holiday truce does not extend to the Black Sea, while EU leaders called for safe shipping there and backed opening Ukraine's last two accession clusters by year-end.",
    "facts": [
+    "On Thursday Kremlin spokesman Dmitry Peskov said the Christmas and New Year truce Moscow announced on 14 December does not cover the Black Sea, because the Defence Ministry's statement does not mention it, and that Russia is holding no specific talks with the US or EU on safe shipping there. EU leaders' conclusions, published the same day, back opening Ukraine's and Moldova's last two accession clusters by year-end and call for safe Black Sea shipping.",
     "Volodymyr Zelensky told Reuters he would step down and not run again if that ended the war, after a 60–90-day ceasefire. He refuses to cede the rest of Donbas, would freeze the front line, and declined Donald Trump's request to meet Vladimir Putin in Moscow.",
     "On Wednesday US envoys Steve Witkoff and Jared Kushner joined unannounced talks at Novaya Huta on the Belarusian border with Kyiv's chief of staff Kyrylo Budanov and Russia's ambassador to Minsk, as a second swap stage brought 1,002 Ukrainians home. Russian strikes killed at least three in Kharkiv; Ukraine hit a gunpowder plant in Perm."
    ],
@@ -225,6 +226,17 @@
        "url": "https://kyivindependent.com/polish-pm-tusk-pledges-to-get-slovakia-hungary-to-drop-eu-membership-veto-for-ukraine-moldova/"
       }
      ]
+    },
+    {
+     "who": "Kremlin (Peskov, via Kyiv Independent):",
+     "view": "says the truce dates in the Defence Ministry's statement leave out the Black Sea and that no specific shipping talks are under way with Washington or Brussels.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/",
+       "title": "Black Sea excluded from proposed Christmas, New Year ceasefire, Kremlin claims"
+      }
+     ]
     }
    ],
    "links": [
@@ -243,6 +255,11 @@
     {
      "outlet": "Meduza",
      "url": "https://meduza.io/en/news/2026/12/16/ukrainian-missile-strike-hits-russia-s-perm-injuring-five"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
+     "title": "European leaders agree to open Ukraine's final accession clusters by end of year, EU Council says"
     }
    ],
    "place": {
@@ -303,8 +320,12 @@
     }
    ],
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-17T05:35:00Z",
+   "updated": "2026-12-17T13:07:00Z",
    "updates": [
+    {
+     "time": "2026-12-17T05:35:00Z",
+     "text": "Zelensky said he would step down if that ended the war; US, Ukrainian and Russian officials met at Novaya Huta on the Belarusian border as the second swap stage brought 1,002 Ukrainians home."
+    },
     {
      "time": "2026-12-16T15:07:00Z",
      "text": "On Wednesday, Russia and Ukraine each freed 502 prisoners at the Belarusian border in the second stage, with US envoys Witkoff and Kushner present."
@@ -4221,48 +4242,6 @@
     "span": 14,
     "highlight": [
      "Philippines"
-    ]
-   }
-  },
-  {
-   "where": "Russia · Ukraine",
-   "title": "Death toll from Ukraine's strike on Taganrog rises to 17",
-   "text": "The death toll from Ukraine's strike on Taganrog on 9 December has risen to 17, Rostov governor Yury Slyusar said, with more than 100 injured. Ukraine's General Staff says it hit the Atlant Aero drone plant; Russian officials have released only damage statistics, and Meduza counts it among the deadliest Ukrainian strikes on Russian soil.",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "links": [
-    {
-     "outlet": "Meduza",
-     "url": "https://meduza.io/en/feature/2026/12/11/russia-s-rostov-region-declares-a-day-of-mourning-for-14-people-killed-in-taganrog-it-was-one-of-ukraine-s-deadliest-attacks-of-the-war-yet-almost-nothing-is-known-about-the-aftermath",
-     "title": "Rostov region declares a day of mourning after the Taganrog strike"
-    },
-    {
-     "outlet": "Zona Media",
-     "url": "https://zona.media/news/2026/12/11/tgnrg-11",
-     "lang": "Russian",
-     "title": "Death toll from the Ukrainian strike on Taganrog rises to 16"
-    }
-   ],
-   "id": "russia-ukraine-death-toll-ukraine-strike",
-   "published": "2026-12-16T01:07:00Z",
-   "updated": "2026-12-16T01:07:00Z",
-   "image": {
-    "file": "images/russia-ukraine-death-toll-ukraine-strike.jpg",
-    "caption": "The port of Taganrog (archive photo)",
-    "credit": "*Dimon2007 *uploaded and derivative work: MrPanyGoff / Wikimedia Commons, CC0"
-   },
-   "place": {
-    "lon": 38.897,
-    "lat": 47.236,
-    "label": "Taganrog",
-    "span": 12,
-    "highlight": [
-     "Russia"
-    ],
-    "secondary": [
-     "Ukraine"
     ]
    }
   },
