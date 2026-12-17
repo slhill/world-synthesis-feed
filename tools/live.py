@@ -51,8 +51,10 @@ IMAGE_DAYS = 14         # photos no longer used are deleted after this many days
 
 ITEM_LISTS = ['missing', 'business', 'science', 'roundup', 'swiss', 'local', 'colombia']
 PANELS = {'swiss', 'local', 'colombia'}
-# Not news: changing these does not mark a story as updated (re-ranking, a new photo or map).
-TIME_KEYS = {'published', 'updated', 'updates', 'score', 'image', 'place'}
+# Not news: changing these does not mark a story as updated (re-ranking, a new photo or map, its region).
+TIME_KEYS = {'published', 'updated', 'updates', 'corrected', 'score', 'image', 'place', 'region'}
+# The world regions the app balances the big stories across and colours stories by.
+REGIONS = {'europe', 'mena', 'africa', 'asia', 'americas', 'oceania', 'home', 'world'}
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 ISO_RE = re.compile(r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$')
 STOP = set('a an the of in on at to for and or but as by with from after over into is are was were be '
@@ -136,6 +138,8 @@ def check(live, strict=True):
             elif sid in ids:
                 errs.append(f'{label}: id "{sid}" is used twice')
             ids.add(sid)
+            if it.get('region') and it['region'] not in REGIONS:
+                errs.append(f'{label}: "region" must be one of {", ".join(sorted(REGIONS))}')
             for k in ('published', 'updated'):
                 if it.get(k) and not ISO_RE.match(it[k]):
                     errs.append(f'{label}: "{k}" must look like 2026-12-15T09:36:00Z')
@@ -181,6 +185,14 @@ def stamp(live, before, now, log):
             if not it.get('id'):
                 it['id'] = slug(it.get('title') or f"{it.get('where', '')} {it.get('text', '')}", taken)
             prev = old.get(it['id'])
+            # A new or changed correction is stamped, so readers see "Corrected" with its time.
+            if it.get('correction'):
+                if it['correction'] != (prev or {}).get('correction'):
+                    it['corrected'] = now
+                else:
+                    it['corrected'] = (prev or {}).get('corrected') or it.get('corrected') or now
+            else:
+                it.pop('corrected', None)
             if prev is None:
                 it.setdefault('published', now)
                 it.setdefault('updated', it['published'])
