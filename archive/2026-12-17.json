@@ -543,7 +543,457 @@
     "caption": "Bogotá, Colombia's capital (archive photo)",
     "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
    }
+  },
+  {
+   "id": "haiti-carrefour-salvadoran-soldiers-killed",
+   "score": 26,
+   "kicker": "Caribbean · Haiti",
+   "status": "Developing",
+   "title": "Three Salvadoran soldiers die in Haiti as UN counts 297 dead in Carrefour",
+   "facts": [
+    "El Salvador's army said on Tuesday that three of its soldiers were killed and two wounded in a raid on gangs in Haiti, bringing its dead to six; four more have been missing since October. More than 2,000 Salvadoran troops are deployed.",
+    "The UN counted at least 297 people killed and 150 injured in Carrefour, a gang-held town of about 500,000 next to Port-au-Prince, between 2 and 10 December; more than 16,000 have fled. It does not say how many were civilians."
+   ],
+   "views": [
+    {
+     "who": "Salvadoran press (El Diario de Hoy):",
+     "view": "stresses the cost to the contingent and the four still missing.",
+     "links": [
+      {
+       "outlet": "El Diario de Hoy",
+       "url": "https://www.elsalvador.com/noticias/internacional/contingente-salvadoreno-fallecidos-operativo-haiti/1309047/2026/",
+       "lang": "Spanish",
+       "title": "Three members of the Salvadoran contingent die in operation in Haiti"
+      }
+     ]
+    },
+    {
+     "who": "United Nations (Volker Türk):",
+     "view": "the rights chief wants an independent inquiry into possible abuses.",
+     "links": [
+      {
+       "outlet": "El Diario de Hoy",
+       "url": "https://www.elsalvador.com/noticias/internacional/haiti-muertos-ofensiva-pandillas-onu/1308777/2026/",
+       "lang": "Spanish",
+       "title": "UN: 297 dead in offensive against gangs in Haiti"
+      }
+     ]
+    },
+    {
+     "who": "Haitian government (via EFE):",
+     "view": "Port-au-Prince voiced \"outrage and mourning\" at the deaths.",
+     "links": [
+      {
+       "outlet": "Infobae/EFE",
+       "url": "https://www.infobae.com/america/agencias/2026/12/16/miercoles-16-de-diciembre-de-2026-0200-gmt/",
+       "lang": "Spanish"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "El Diario de Hoy",
+     "url": "https://www.elsalvador.com/noticias/internacional/haiti-muertos-ofensiva-pandillas-onu/1308777/2026/",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/el-salvador/2026/12/15/tres-integrantes-del-contingente-salvadoreno-murieron-en-un-operativo-contra-pandilleros-en-haiti/",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -72.4,
+    "lat": 18.53,
+    "label": "Carrefour",
+    "span": 7,
+    "highlight": [
+     "Haiti"
+    ],
+    "secondary": [
+     "Dominican Rep."
+    ]
+   },
+   "stats": [
+    {
+     "value": "297",
+     "label": "killed in Carrefour, 2–10 Dec (UN)"
+    },
+    {
+     "value": "16,000+",
+     "label": "people displaced"
+    },
+    {
+     "value": "6",
+     "label": "Salvadoran soldiers dead since November"
+    }
+   ],
+   "image": {
+    "file": "../live/images/carrefour.jpg",
+    "caption": "Carrefour, on the bay west of Port-au-Prince",
+    "credit": "Photo: oaurelien / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-16T05:27:00Z",
+   "updated": "2026-12-16T05:27:00Z"
+  },
+  {
+   "id": "somalia-baidoa-standoff-uganda-turkey",
+   "score": 25,
+   "kicker": "Africa · Somalia",
+   "status": "Developing",
+   "title": "AU warns of new battle for Baidoa as Uganda turns on Turkey",
+   "facts": [
+    "An African Union memo says 1,500 to 2,000 federal soldiers with drones have massed beside the AU base in Baidoa, ready to attack forces loyal to ex-regional leader Abdiaziz Laftagareen, who hold the city. Mogadishu's regional president is sheltering in the AU compound.",
+    "Uganda's army chief, Gen. Muhoozi Kainerugaba, accused Turkey of \"massacring women and children\" in Baidoa and told it to leave Somalia; Uganda has pulled its staff from Somalia's air force."
+   ],
+   "views": [
+    {
+     "who": "Somali independent press (Somali Guardian):",
+     "view": "relies on the AU memo; sees a ground push coming from Leego.",
+     "links": [
+      {
+       "outlet": "Somali Guardian",
+       "url": "https://www.somaliguardian.com/news/somalia-news/au-warns-somali-forces-baidoa-preparing-combat-rivals-control-city/",
+       "title": "AU warns Somali forces in Baidoa preparing to combat rivals"
+      }
+     ]
+    },
+    {
+     "who": "Uganda (Gen. Muhoozi, on X):",
+     "view": "the first foreign official to accuse Ankara.",
+     "links": [
+      {
+       "outlet": "Somali Guardian",
+       "url": "https://www.somaliguardian.com/news/somalia-news/uganda-army-chief-accuses-turkey-massacre-baidoa-demands-exit-somalia/",
+       "title": "Uganda army chief accuses Turkey of massacre in Baidoa"
+      }
+     ]
+    },
+    {
+     "who": "Turkey (Centre for Combating Disinformation):",
+     "view": "denies any strike; its jets flew at Mogadishu's request.",
+     "links": [
+      {
+       "outlet": "Somali Guardian",
+       "url": "https://www.somaliguardian.com/news/somalia-news/uganda-army-chief-accuses-turkey-massacre-baidoa-demands-exit-somalia/"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Somali Guardian",
+     "url": "https://www.somaliguardian.com/news/somalia-news/au-warns-somali-forces-baidoa-preparing-combat-rivals-control-city/"
+    },
+    {
+     "outlet": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/08/rival-forces-seize-somalia-baidoa/",
+     "title": "Rival forces seize Somalia's Baidoa"
+    }
+   ],
+   "place": {
+    "lon": 43.65,
+    "lat": 3.11,
+    "label": "Baidoa",
+    "span": 9,
+    "highlight": [
+     "Somalia"
+    ],
+    "secondary": [
+     "Ethiopia",
+     "Kenya"
+    ],
+    "extra": [
+     {
+      "lon": 45.34,
+      "lat": 2.04,
+      "label": "Mogadishu"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "1,500–2,000",
+     "label": "federal troops massed near AU base"
+    }
+   ],
+   "image": {
+    "file": "../live/images/baidoa.jpg",
+    "caption": "A market street in Baidoa",
+    "credit": "Photo: Zahra Qorane / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "timeline": [
+    {
+     "date": "Mar",
+     "text": "Federal forces take Baidoa"
+    },
+    {
+     "date": "6 Dec",
+     "text": "Laftagareen's forces retake the city"
+    },
+    {
+     "date": "12 Dec",
+     "text": "Uganda pulls staff from Somali air force"
+    },
+    {
+     "date": "13 Dec",
+     "text": "Muhoozi accuses Turkey of a massacre"
+    },
+    {
+     "date": "15 Dec",
+     "text": "AU memo warns of renewed clash"
+    }
+   ],
+   "published": "2026-12-16T05:27:00Z",
+   "updated": "2026-12-16T05:27:00Z"
+  },
+  {
+   "id": "yemen-houthi-siege-taiz",
+   "score": 24,
+   "kicker": "Middle East · Yemen",
+   "status": "Siege day 70+",
+   "title": "Houthi siege leaves 800,000 in Taiz cut off from aid",
+   "facts": [
+    "The Houthis have encircled Taiz, Yemen's third city, for over 70 days. The UN says more than 800,000 people are cut off from regular aid and 350,000 children have missed vaccinations. The government says the Houthis have closed the last access route and shelled Al-Thawra hospital on Sunday; no Houthi response was reported."
+   ],
+   "views": [
+    {
+     "who": "Yemeni government (army spokesman Majed Al-Nuzaili):",
+     "view": "calls the hospital shelling a war crime.",
+     "links": [
+      {
+       "outlet": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/the-houthi-siege-of-taiz-in-yemen-could-be-a-war-crime-in-the-making-3016414",
+       "title": "The Houthi siege of Taiz in Yemen could be a war crime in the making"
+      }
+     ]
+    },
+    {
+     "who": "Saudi press (Arab News):",
+     "view": "calls the siege a war crime in the making.",
+     "links": [
+      {
+       "outlet": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/the-houthi-siege-of-taiz-in-yemen-could-be-a-war-crime-in-the-making-3016414"
+      }
+     ]
+    },
+    {
+     "who": "Pro-government Yemeni media (Yemen Monitor):",
+     "view": "claim a 15-hour assault repelled, with 130 Houthi casualties (unverified).",
+     "links": [
+      {
+       "outlet": "Yemen Monitor",
+       "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190925"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/the-houthi-siege-of-taiz-in-yemen-could-be-a-war-crime-in-the-making-3016414"
+    },
+    {
+     "outlet": "Yemen Monitor",
+     "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190925"
+    }
+   ],
+   "place": {
+    "lon": 44.02,
+    "lat": 13.58,
+    "label": "Taiz",
+    "span": 7,
+    "highlight": [
+     "Yemen"
+    ],
+    "secondary": [
+     "Saudi Arabia",
+     "Oman"
+    ],
+    "extra": [
+     {
+      "lon": 45.03,
+      "lat": 12.79,
+      "label": "Aden"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "−80%",
+     "label": "aid trucks into Taiz since October"
+    },
+    {
+     "value": "73",
+     "label": "UN staff held by the Houthis"
+    }
+   ],
+   "image": {
+    "file": "../live/images/taiz.jpg",
+    "caption": "The walls of Al-Qahira castle above Taiz",
+    "credit": "Photo: Rod Waddington / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "published": "2026-12-16T05:27:00Z",
+   "updated": "2026-12-16T05:27:00Z"
+  },
+  {
+   "kicker": "South Asia · Mine disaster",
+   "status": "Day 4",
+   "score": 24,
+   "title": "Death toll reaches 18 at Chinakuri coal mine as Army joins rescue near Asansol",
+   "whats_new": "On Wednesday, the toll rose to 18 after 10 more bodies were located, and the Army was deployed to the rescue.",
+   "facts": [
+    "Rescuers had located 18 bodies by Wednesday 16 December, 10 of them newly found, in the Chinakuri No. 3 colliery at Kulti near Asansol, West Bengal, about 63 hours after the blast on Sunday evening. Eight have been brought out; none had been identified. Reports differ on how many remain trapped, from about 40 to at least 57.",
+    "The mine's main ventilation fan was damaged, letting toxic and potentially explosive gases build up, and debris has slowed the teams, which had advanced about 1.2 km from the incline mouth by Tuesday. Union coal minister G Kishan Reddy said 85 Army personnel, including a special-forces team, were being sent; West Bengal chief minister Suvendu Adhikari said five rescuers briefly lost consciousness and an Australian expert was due at the site. The cause has not been confirmed; the 1958 Chinakuri explosion killed about 180."
+   ],
+   "views": [
+    {
+     "who": "Eastern Coalfields Limited and state officials:",
+     "view": "stress the rescue effort and say they cannot confirm who is alive until workers are brought out; the cause is unconfirmed.",
+     "links": [
+      {
+       "outlet": "Outlook India",
+       "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue",
+       "title": "Bengal coal mine blast: over 70 workers feared trapped in Asansol, four rescued"
+      }
+     ]
+    },
+    {
+     "who": "Unions and residents (via Swiss outlet blue News):",
+     "view": "criticise safety measures and demand a thorough investigation; the outlet reports the mine passed from state-owned ECL to a private operator about six months ago.",
+     "links": [
+      {
+       "outlet": "blue News",
+       "url": "https://www.bluewin.ch/en/news/explosion-in-indian-coal-mine-dozens-missing-li.3710387",
+       "title": "Explosion in Indian coal mine: dozens missing"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Business Standard",
+     "url": "https://business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-army-joins-rescue-operation-126121600198_1.html",
+     "title": "Bengal coal mine blast: Death toll rises to 18, Army joins rescue operation"
+    },
+    {
+     "outlet": "Outlook India",
+     "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue",
+     "title": "Bengal coal mine blast: over 70 workers feared trapped in Asansol, four rescued"
+    },
+    {
+     "outlet": "blue News",
+     "url": "https://www.bluewin.ch/en/news/explosion-in-indian-coal-mine-dozens-missing-li.3710387",
+     "title": "Explosion in Indian coal mine: dozens missing"
+    }
+   ],
+   "place": {
+    "lon": 86.88,
+    "lat": 23.7,
+    "label": "Kulti, near Asansol",
+    "span": 9,
+    "highlight": [
+     "India"
+    ]
+   },
+   "id": "methane-blast-chinakuri-coal-mine-asansol",
+   "published": "2026-12-15T15:59:00Z",
+   "updated": "2026-12-16T06:07:00Z",
+   "image": {
+    "file": "../live/images/methane-blast-chinakuri-coal-mine-asansol.jpg",
+    "caption": "Asansol railway station, near the Chinakuri mine (2020)",
+    "credit": "Jayantamitra980 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "updates": [
+    {
+     "time": "2026-12-15T15:59:00Z",
+     "text": "On Sunday evening, a methane explosion hit the Chinakuri No. 3 colliery in West Bengal, trapping dozens of workers."
+    }
+   ]
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "cyclone-yani-pukapuka-nassau-damage",
+   "where": "Cook Islands · Pukapuka, Nassau",
+   "title": "Cyclone Yani tears roofs off homes on two remote Cook Islands atolls",
+   "text": "Severe Tropical Cyclone Yani reached category 3, with gusts recorded at 155 km/h, as it crawled past the northern atolls of Pukapuka and Nassau on Monday and Tuesday. Officials report widespread damage to buildings and homes but no injuries. A state of emergency is in force; Pukapuka's residents sheltered in its cyclone centre, while Nassau, which has none, used two safe houses. The storm was downgraded to category 2 early on Wednesday, New Zealand time.",
+   "why": "The atolls are among the most isolated places on Earth, reachable only by rare boats and flights, so relief will be slow.",
+   "evidence": "Led Pacific outlets (PMN, 1News, RNZ Pacific, Cook Islands News); we found it in none of the global wire round-ups we read.",
+   "links": [
+    {
+     "outlet": "1News",
+     "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/"
+    },
+    {
+     "outlet": "PMN News",
+     "url": "https://pmn.co.nz/read/environment/cyclone-yani-moves-on-as-pukapuka-emerges-from-worst-of-storm"
+    }
+   ],
+   "place": {
+    "lon": -165.85,
+    "lat": -10.9,
+    "label": "Pukapuka",
+    "span": 14,
+    "highlight": [
+     "Cook Is."
+    ],
+    "extra": [
+     {
+      "lon": -165.42,
+      "lat": -11.56,
+      "label": "Nassau"
+     }
+    ]
+   },
+   "image": {
+    "file": "../live/images/pukapuka.jpg",
+    "caption": "Pukapuka atoll from the air",
+    "credit": "Photo: Ewan Smith / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-16T05:27:00Z",
+   "updated": "2026-12-16T05:27:00Z"
+  },
+  {
+   "id": "darfur-jebel-marra-aid-suspended",
+   "where": "Sudan · Central Darfur",
+   "title": "Clashes in Jebel Marra halt aid for 25,000 people",
+   "text": "Gunmen linked to the Rapid Support Forces have killed at least ten civilians in West Jebel Marra over the past month, local sources told Sudan Tribune, blocking convoys and destroying farms. On 10 December an attack on an outpost of Abdel Wahid's neutral SLM faction near Nertiti killed six of its fighters; the SLM's reprisal killed a civilian. The UN says aid agencies have suspended field missions, cutting health and nutrition services for about 25,000 people. \"Civilians and civilian infrastructure must be protected,\" UN spokesman Stéphane Dujarric said. A peace committee meeting in Khor Ramla has not calmed things: both sides are setting up checkpoints on the Nertiti–Zalingei road, and a former Central Darfur commissioner warns of attacks on Nertiti, Tour and Garni. Further east, army drone strikes killed eight civilians at a market and outside the hospital in Al Nuhud, West Kordofan, on 10 December, the Emergency Lawyers group said.",
+   "why": "Jebel Marra and nearby Tawila shelter many of those who fled El Fasher; fighting there would hit Darfur's last relative refuges.",
+   "evidence": "Reported by Sudan Tribune and in a UN briefing; absent from the international outlets we read.",
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322419"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322359"
+    }
+   ],
+   "place": {
+    "lon": 24.9,
+    "lat": 12.95,
+    "label": "Nertiti",
+    "span": 14,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "Chad",
+     "Central African Rep.",
+     "S. Sudan"
+    ]
+   },
+   "published": "2026-12-16T05:27:00Z",
+   "updated": "2026-12-16T05:27:00Z",
+   "image": {
+    "file": "../live/images/darfur-jebel-marra-aid-suspended.jpg",
+    "caption": "The Deriba Caldera in Jebel Marra, seen from space (archive image)",
+    "credit": "Planet Labs, Inc / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  }
+ ]
 }
