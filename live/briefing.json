@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T20:08:00Z"
+  "updated": "2026-12-17T21:08:00Z"
  },
  "stories": [
   {
@@ -818,11 +818,12 @@
    "id": "trump-vetoes-epstein-files-transparency-act-ii",
    "score": 22,
    "kicker": "United States · Epstein files",
-   "status": "House overrides veto",
-   "title": "House votes to override Trump veto of Epstein files bill; Senate to follow",
+   "status": "Now law",
+   "title": "Congress overrides Trump veto and Epstein files bill becomes law",
    "facts": [
-    "The US House of Representatives voted on Thursday 17 December to override President Donald Trump's veto of the Epstein Files Transparency Act II, with a large bipartisan majority, according to NBC News, The Hill and Le Monde. Overriding needs two-thirds of both chambers, so the bill becomes law only if the Senate also votes to override; Republican Sen. Tom Cotton had urged the House to act immediately so the Senate could follow.",
-    "Trump vetoed the bill late on Wednesday 16 December. The bill had passed the House 419-4 and the Senate by unanimous consent on 2 December, and would give survivors and state attorneys general ways to challenge the Justice Department over records they say were unlawfully withheld. Trump argued it would not protect victims' and witnesses' sensitive information and would interfere unconstitutionally with the executive branch; Senate Minority Leader Chuck Schumer called the veto \"one of the most pathetic presidential vetoes of all time\"."
+    "The US Senate voted 98-1 on Thursday 17 December to override President Donald Trump's veto of the Epstein Files Transparency Act II, a few hours after the House did so by 415-5, according to ABC News and Forbes. The bill becomes law immediately. Sen. Tommy Tuberville cast the only Senate no vote and Sen. Chris Murphy was absent.",
+    "The law gives survivors and state attorneys general ways to sue the Justice Department in federal court to compel release of Epstein and Maxwell records they say were unlawfully withheld; it sets no fixed release deadline, ABC reports. Attorney General Todd Blanche said the department will comply with the parts it judges constitutional and is prepared to challenge other parts in court, according to CNBC's headline.",
+    "Trump vetoed the bill late on Wednesday 16 December. It had passed the House 419-4 and the Senate by unanimous consent on 2 December. Trump had argued it would not protect victims' and witnesses' sensitive information and would interfere unconstitutionally with the executive branch; Senate Minority Leader Chuck Schumer called the veto \"one of the most pathetic presidential vetoes of all time\"."
    ],
    "views": [
     {
@@ -858,9 +859,23 @@
        "title": "Trump vetoes second Epstein files bill"
       }
      ]
+    },
+    {
+     "who": "Indian and Russian press (The Hindu, TASS (state)):",
+     "view": "report the override as a defeat for Trump delivered by a united Congress."
     }
    ],
    "links": [
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+     "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act"
+    },
+    {
+     "outlet": "Forbes",
+     "url": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/",
+     "title": "Epstein files bill will become law as Senate overrides Trump's veto"
+    },
     {
      "outlet": "The Hill",
      "url": "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/",
@@ -899,13 +914,20 @@
     "secondary": []
    },
    "published": "2026-12-17T06:08:00Z",
-   "updated": "2026-12-17T17:07:00Z",
+   "updated": "2026-12-17T21:07:00Z",
    "image": {
     "file": "images/trump-vetoes-epstein-files-transparency-act-ii.jpg",
     "caption": "The US Capitol in Washington (archive photo)",
     "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
    },
-   "whats_new": "On Thursday, the House voted by a wide margin to override Trump's veto, sending the bill to the Senate."
+   "whats_new": "On Thursday afternoon, the Senate voted 98-1 to override Trump's veto, hours after the House, making the Epstein files bill law.",
+   "region": "americas",
+   "updates": [
+    {
+     "time": "2026-12-17T17:07:00Z",
+     "text": "On Thursday, the House voted by a wide margin to override Trump's veto, sending the bill to the Senate."
+    }
+   ]
   },
   {
    "id": "india-eu-sign-free-trade-brussels",
@@ -2562,6 +2584,11 @@
     "secondary": [
      "United States of America"
     ]
+   },
+   "image": {
+    "file": "images/cuba-guantanamo-troop-buildup.jpg",
+    "caption": "Guantánamo Bay naval base (archive photo)",
+    "credit": "U.S. Navy photo by Chief Mass Communication Specialist Bill  / Wikimedia Commons, public domain"
    }
   },
   {
@@ -3460,6 +3487,11 @@
      "Switzerland"
     ],
     "secondary": []
+   },
+   "image": {
+    "file": "images/axpo-cyberattack.jpg",
+    "caption": "Swiss power plant (archive photo)",
+    "credit": "* Source file: Le Grand Portage * Derivative work: Rehman / Wikimedia Commons, CC BY 2.0"
    }
   },
   {
