@@ -1114,18 +1114,6 @@
    "place.label": "Bogota"
   }
  },
- "serbia-two-sources-cited-financial-times": {
-  "src": "a21a0a89ebaea3b2",
-  "text": {
-   "where": "Serbie",
-   "title": "L'usine d'explosifs serbe en stockait plus que le seuil de sécurité, selon des sources du FT",
-   "text": "Deux sources citées par le Financial Times affirment que l'usine Prva Iskra de Barič stockait plus d'explosifs que la sécurité ne le permettait et que les syndicats s'en étaient plaints ; les autorités disent ne pas écarter le sabotage. Au moins 14 personnes sont mortes et plus de 1 700 ont consulté un médecin après les explosions de samedi ; le ministre de l'Intérieur, Ivica Dačić, indique que l'on vérifie si d'autres décès hors de la localité sont liés au drame.",
-   "links.0.title": "Explosion de l'usine d'explosifs Prva Iskra : ce qui fait tourner le commerce d'armes de la Serbie",
-   "links.1.title": "Dačić sur Barič : d'autres victimes possibles, deux décès hors de la localité à l'examen",
-   "image.caption": "Belgrade (photo d'archives)",
-   "place.label": "Belgrade"
-  }
- },
  "week.11": {
   "src": "29deb7353c45a02d",
   "text": {
@@ -1268,6 +1256,36 @@
    "whats_new": "Mercredi, le 11e vote indicatif a de nouveau échoué ; la presse espagnole rapporte que l'ONU s'achemine vers une direction par intérim.",
    "place.label": "New York",
    "image.caption": "La ligne d'horizon de Midtown Manhattan, où se trouve le siège de l'ONU (photo d'archives)"
+  }
+ },
+ "serbia-baric-prva-iskra-explosives-blasts": {
+  "src": "e4e67d25bf479607",
+  "text": {
+   "kicker": "Europe · Explosions en Serbie",
+   "status": "Jour 5",
+   "title": "La Serbie pleure 14 morts et 1 700 blessés tandis que l'enquête sur l'usine d'explosifs de Barič envisage un sabotage",
+   "whats_new": "Mercredi, les explosions de Barič sont passées de l'actualité urgente à une enquête contestée, entre sécurité du stockage et sabotage possible.",
+   "facts.0": "Une série d'explosions a détruit l'usine d'explosifs publique Prva Iskra à Barič, à environ 30 km au sud-ouest de Belgrade, tôt dans la matinée du samedi 12 décembre. Quatorze morts sont confirmés et plus de 1 700 personnes ont été soignées, dont environ 240 étaient encore hospitalisées lundi. Trois jours de deuil national ont été décrétés, des milliers d'habitants ont été évacués et la Serbie a demandé l'aide de l'UE via son mécanisme de protection civile.",
+   "facts.1": "La cause est inconnue. Le ministre de la Défense, Bratislav Gašić, affirme que le sabotage n'est pas exclu et que des procureurs spécialisés dans le crime organisé enquêtent ; des analystes relèvent qu'aucune preuve ne lie la Russie aux explosions et que des accidents industriels restent possibles. Le directeur de l'usine, Stanoje Biočanin, dit avoir averti pendant des années que le site manquait de place pour stocker les explosifs en sécurité, alors que le ministère de la Défense assure avoir fourni des capacités de stockage pour toute la production annuelle et que 41 % d'entre elles sont restées inutilisées. Les autorités sanitaires ont signalé un taux élevé de formaldéhyde près d'Obrenovac et demandé à certains habitants de ne pas boire l'eau du robinet.",
+   "facts.2": "L'usine fournit explosifs et munitions à des clients européens ; Al Jazeera et EUobserver rapportent que sa perte devrait perturber les chaînes d'approvisionnement de défense de l'Europe et de l'Ukraine et faire monter les coûts.",
+   "views.0.who": "Autorités serbes et presse progouvernementale (Novosti) :",
+   "views.0.view": "disent que le sabotage ne peut être exclu, renforcent la sécurité des sites de défense et appellent à ne pas spéculer avant les conclusions de l'enquête.",
+   "views.0.links.0.title": "Gašić : moins d'employés étaient de service, nous n'excluons pas un sabotage",
+   "views.1.who": "Direction de l'usine (via Novosti et N1) :",
+   "views.1.view": "le directeur affirme que l'exploitation était sûre depuis des décennies, mais que des centaines de tonnes d'explosifs destinés à l'exportation étaient gardées sur place faute d'espace de stockage, ce qu'il dit avoir signalé à l'État ; le ministère de la Défense le conteste.",
+   "views.1.links.0.title": "Le directeur de Prva Iskra : pendant des années, j'ai alerté sur le manque d'espace de stockage",
+   "views.2.who": "Le média serbe indépendant N1 :",
+   "views.2.view": "signale une alerte à la pollution pour les villages voisins, relaie la mise en garde d'un analyste militaire contre l'exclusion d'un sabotage et rapporte les questions d'ouvriers et de syndicats sur les stocks.",
+   "views.2.links.0.title": "Barič : le bilan monte à 14 morts, alerte à la pollution de l'air",
+   "views.3.who": "Commentaires européens et ukrainiens plus larges (Al Jazeera, EUobserver, Radio Svoboda) :",
+   "views.3.view": "rapprochent l'explosion d'incendies sur des sites d'armement en Bulgarie, en Italie, en Estonie, en Pologne et en Slovaquie, certains attribués officiellement à un sabotage russe, tout en soulignant qu'aucun lien n'a été démontré en Serbie.",
+   "views.3.links.0.title": "L'explosion en Serbie, dernière en date dans une usine d'armement européenne : que se passe-t-il ?",
+   "links.0.title": "La Serbie en deuil alors que le bilan des explosions à l'usine s'alourdit",
+   "links.1.title": "Barič : le bilan monte à 14 morts, alerte à la pollution de l'air",
+   "links.2.title": "Le directeur de Prva Iskra en larmes : prêt à répondre",
+   "links.3.title": "L'explosion d'une usine serbe perturbe l'industrie de défense européenne et ukrainienne",
+   "place.label": "Barič",
+   "image.caption": "L'usine d'explosifs Prva Iskra à Barič (photo d'archives de 2015)"
   }
  }
 }
