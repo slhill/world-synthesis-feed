@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T05:35:00Z"
+  "updated": "2026-12-17T06:11:00Z"
  },
  "stories": [
   {
@@ -541,7 +541,12 @@
     "source": "Source: Basra Oil Co, via Asharq Al-Awsat"
    },
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "image": {
+    "file": "images/iraq-disbands-kataib-hezbollah-brigades.jpg",
+    "caption": "Baghdad (archive photo)",
+    "credit": "USACE HQ , JIM GORDAN, CIV, USACE / Wikimedia Commons, public domain"
+   }
   },
   {
    "id": "south-africa-concourt-rape-consent-ruling",
@@ -706,7 +711,12 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "image": {
+    "file": "images/myanmar-sagaing-villages-burned-wetlet.jpg",
+    "caption": "Landscape in Sagaing Region (archive photo)",
+    "credit": "YashiWong / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "id": "eu-parliament-relaxes-2035-car-ban",
@@ -776,7 +786,94 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "image": {
+    "file": "images/eu-parliament-relaxes-2035-car-ban.jpg",
+    "caption": "Strasbourg, seat of the European Parliament (archive photo)",
+    "credit": "Jonathan Martz / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "trump-vetoes-epstein-files-transparency-act-ii",
+   "score": 22,
+   "kicker": "United States · Epstein files",
+   "status": "Veto vote Thursday",
+   "title": "Trump vetoes Epstein files bill passed 419-4 as House weighs override",
+   "facts": [
+    "President Donald Trump vetoed the Epstein Files Transparency Act II late on Wednesday 16 December, shortly before it would have become law without his signature. The bill passed the House 419-4 and the Senate by unanimous consent on 2 December. It would give survivors and state attorneys general ways to challenge the Justice Department over records they say were unlawfully withheld.",
+    "Trump argued the bill would not protect the sensitive information of victims and witnesses well enough and would unconstitutionally interfere with the executive branch's handling of records. Republican Rep. Thomas Massie, who championed the bill, accuses the department of withholding documents. Lawmakers said the House could vote on an override on Thursday; that needs two-thirds in both chambers, and the Senate could follow."
+   ],
+   "views": [
+    {
+     "who": "US press (NPR, Al Jazeera):",
+     "view": "report the veto as a break with near-unanimous votes in Congress and note that overriding it requires fresh votes in both chambers.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill",
+       "title": "Trump hedges on signing new Epstein files bill"
+      }
+     ]
+    },
+    {
+     "who": "Swiss and French press (SRF, Le Monde):",
+     "view": "stress that the veto came at the last moment and blocks a transparency law backed across party lines.",
+     "links": [
+      {
+       "outlet": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+       "lang": "French",
+       "title": "Epstein case: Trump vetoes at the last moment a transparency law"
+      }
+     ]
+    },
+    {
+     "who": "The White House:",
+     "view": "says it reviews the bill like any other law, and Trump has called the Epstein issue a distraction from more important matters.",
+     "links": [
+      {
+       "outlet": "IBTimes UK",
+       "url": "https://www.ibtimes.co.uk/trump-vetoes-second-epstein-files-bill-1839280",
+       "title": "Trump vetoes second Epstein files bill"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/trump-vetoes-second-epstein-files-bill-1839280",
+     "title": "Trump vetoes second Epstein files bill"
+    },
+    {
+     "outlet": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+     "lang": "French",
+     "title": "Epstein case: Trump vetoes at the last moment a transparency law"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill",
+     "title": "Trump hedges on signing new Epstein files bill"
+    }
+   ],
+   "place": {
+    "lon": -77.01,
+    "lat": 38.89,
+    "label": "Washington, DC",
+    "span": 10,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": []
+   },
+   "published": "2026-12-17T06:08:00Z",
+   "updated": "2026-12-17T06:08:00Z",
+   "image": {
+    "file": "images/trump-vetoes-epstein-files-transparency-act-ii.jpg",
+    "caption": "The US Capitol in Washington (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "id": "haiti-carrefour-salvadoran-soldiers-killed",
@@ -2276,7 +2373,19 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": 8.68,
+    "lat": 50.11,
+    "label": "Frankfurt",
+    "span": 14,
+    "highlight": [
+     "Germany"
+    ],
+    "secondary": [
+     "United Kingdom"
+    ]
+   }
   },
   {
    "id": "smi-fifth-straight-fall",
@@ -2297,7 +2406,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": 8.54,
+    "lat": 47.37,
+    "label": "Zurich",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "eclac-cuts-latin-america-forecast",
@@ -2313,7 +2432,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": -70.65,
+    "lat": -33.45,
+    "label": "Santiago",
+    "span": 50,
+    "highlight": [
+     "Chile"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "egypt-inflation-central-bank",
@@ -2328,7 +2457,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": 31.24,
+    "lat": 30.04,
+    "label": "Cairo",
+    "span": 8,
+    "highlight": [
+     "Egypt"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "chad-savannah-arbitration-award",
@@ -2344,7 +2483,19 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": 15.05,
+    "lat": 12.13,
+    "label": "N'Djamena",
+    "span": 10,
+    "highlight": [
+     "Chad"
+    ],
+    "secondary": [
+     "Cameroon"
+    ]
+   }
   },
   {
    "id": "fed-williams-hawkish-wall-street-selloff",
@@ -2510,7 +2661,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": 8.55,
+    "lat": 47.38,
+    "label": "Zurich",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "kenya-maize-pest-losses",
@@ -2525,7 +2686,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": 36.82,
+    "lat": -1.29,
+    "label": "Nairobi",
+    "span": 10,
+    "highlight": [
+     "Kenya"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "roman-coronagraph-starlight",
@@ -2540,7 +2711,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": -118.17,
+    "lat": 34.2,
+    "label": "JPL, Pasadena",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "covid-vaccines-return-plos",
@@ -2555,7 +2736,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": -0.13,
+    "lat": 51.5,
+    "label": "London",
+    "span": 10,
+    "highlight": [
+     "United Kingdom"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "nagoya-glioma-calcium-neuron",
@@ -2570,7 +2761,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": 136.9,
+    "lat": 35.18,
+    "label": "Nagoya",
+    "span": 8,
+    "highlight": [
+     "Japan"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "us-battery-storage-record-q3",
@@ -2589,7 +2790,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": -98.0,
+    "lat": 39.0,
+    "label": "United States",
+    "span": 35,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "herculaneum-lead-ink-scrolls",
@@ -2604,7 +2815,17 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "place": {
+    "lon": 14.35,
+    "lat": 40.8,
+    "label": "Herculaneum",
+    "span": 6,
+    "highlight": [
+     "Italy"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "fda-approves-grail-galleri-multi-cancer-test",
@@ -2827,6 +3048,71 @@
  ],
  "roundup": [
   {
+   "id": "argentina-diputados-ley-malvinas-half-approval",
+   "where": "Argentina",
+   "title": "Argentina's lower house passes Falklands sovereignty bill 138-110",
+   "text": "On Thursday Argentina's Chamber of Deputies gave first approval to the 'Ley Malvinas', which raises penalties on firms exploiting oil and other resources on the continental shelf around the Falklands; the opposition calls its fine-and-regularise regime a 'whitewash'. It now goes to the Senate, and London has reportedly drawn up retaliation plans.",
+   "countries": [
+    "Argentina"
+   ],
+   "links": [
+    {
+     "outlet": "Los Andes",
+     "url": "https://losandes.com.ar/politica/el-oficialismo-logro-aprobar-la-ley-malvinas-diputados-138-votos-favor-n6018223",
+     "lang": "Spanish",
+     "title": "Ruling bloc passes Ley Malvinas in Deputies with 138 votes"
+    }
+   ],
+   "place": {
+    "lon": -59.5,
+    "lat": -51.7,
+    "label": "Falkland Islands",
+    "span": 14,
+    "highlight": [
+     "Falkland Is."
+    ],
+    "secondary": [
+     "Argentina"
+    ]
+   },
+   "published": "2026-12-17T06:08:00Z",
+   "updated": "2026-12-17T06:08:00Z"
+  },
+  {
+   "id": "argentina-congress-ends-paso-primaries-2027",
+   "where": "Argentina",
+   "title": "Argentina's Congress suspends 2027 primaries, in a win for Milei",
+   "text": "On Wednesday Argentina's Chamber of Deputies gave final approval, 139-103, to an electoral reform that suspends the PASO primaries for 2027, adds a 'Ficha Limpia' bar on candidates with convictions and raises limits on private campaign donations. Kirchnerists link the clean-record rule to the barring of Cristina Kirchner.",
+   "countries": [
+    "Argentina"
+   ],
+   "links": [
+    {
+     "outlet": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/472389-diputados-aprobo-la-suspension-de-las-paso-que-gana-milei-y-cuanto-pierde-el-kirchnerismo",
+     "lang": "Spanish",
+     "title": "Deputies approve suspension of the PASO: what Milei gains"
+    }
+   ],
+   "place": {
+    "lon": -58.38,
+    "lat": -34.6,
+    "label": "Buenos Aires",
+    "span": 9,
+    "highlight": [
+     "Argentina"
+    ],
+    "secondary": []
+   },
+   "published": "2026-12-17T06:08:00Z",
+   "updated": "2026-12-17T06:08:00Z",
+   "image": {
+    "file": "images/argentina-congress-ends-paso-primaries-2027.jpg",
+    "caption": "Buenos Aires (archive photo)",
+    "credit": "Deensel / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
    "id": "us-agent-charged-pretti-shooting",
    "where": "United States",
    "text": "Minnesota prosecutors charged Border Patrol agent Jesus Ochoa with second-degree murder over the January shooting of nurse Alex Pretti in Minneapolis; the Justice Department says its own inquiry continues.",
@@ -2841,7 +3127,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Minnesota charges Border Patrol agent with murder over nurse Alex Pretti's shooting",
+   "place": {
+    "lon": -93.27,
+    "lat": 44.98,
+    "label": "Minneapolis",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "cuba-guantanamo-troop-buildup",
@@ -2863,7 +3160,20 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "US to send hundreds more troops to Guantánamo as UN feeds 900,000 Cubans",
+   "place": {
+    "lon": -75.1,
+    "lat": 19.9,
+    "label": "Guantánamo Bay",
+    "span": 8,
+    "highlight": [
+     "Cuba"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "brazil-raoni-buried",
@@ -2881,7 +3191,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Kayapó chief Raoni, 94, is buried in Mato Grosso after his death on Monday",
+   "place": {
+    "lon": -54.5,
+    "lat": -13.0,
+    "label": "Capoto-Jarina",
+    "span": 12,
+    "highlight": [
+     "Brazil"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "finland-intelligence-powers-vote",
@@ -2897,7 +3218,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Finland's parliament backs intelligence access to private communications, 172 votes to 28",
+   "place": {
+    "lon": 24.94,
+    "lat": 60.17,
+    "label": "Helsinki",
+    "span": 12,
+    "highlight": [
+     "Finland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "hungary-article-7-ep-vote",
@@ -2917,7 +3249,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "European Parliament votes 293-178 to end Article 7 procedure against Hungary",
+   "place": {
+    "lon": 19.04,
+    "lat": 47.5,
+    "label": "Budapest",
+    "span": 9,
+    "highlight": [
+     "Hungary"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "republika-srpska-igor-dodik-premier",
@@ -2934,7 +3277,20 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Igor Dodik elected Republika Srpska prime minister by 54 votes to 13",
+   "place": {
+    "lon": 17.19,
+    "lat": 44.77,
+    "label": "Banja Luka",
+    "span": 6,
+    "highlight": [
+     "Bosnia and Herz."
+    ],
+    "secondary": [
+     "Serbia"
+    ]
+   }
   },
   {
    "id": "russia-vtsiom-nuclear-poll-cadets",
@@ -2954,7 +3310,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Russian state pollster asks about nuclear strike on Ukraine as cadet classes proposed",
+   "place": {
+    "lon": 37.62,
+    "lat": 55.75,
+    "label": "Moscow",
+    "span": 14,
+    "highlight": [
+     "Russia"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "georgia-party-ban-case-closing-statements",
@@ -2970,7 +3337,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Georgian court ends hearings on bid to ban five opposition parties",
+   "place": {
+    "lon": 44.79,
+    "lat": 41.72,
+    "label": "Tbilisi",
+    "span": 7,
+    "highlight": [
+     "Georgia"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "nigeria-plateau-massacre-arrests",
@@ -2986,7 +3364,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Nigeria's DSS arrests seven suspects over Plateau State attacks that killed 134",
+   "place": {
+    "lon": 9.0,
+    "lat": 9.2,
+    "label": "Plateau State",
+    "span": 9,
+    "highlight": [
+     "Nigeria"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "uganda-army-arrests-mugisha-muntu",
@@ -3002,7 +3391,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Uganda's army arrests opposition leader Mugisha Muntu for court-martial",
+   "place": {
+    "lon": 32.58,
+    "lat": 0.35,
+    "label": "Kampala",
+    "span": 8,
+    "highlight": [
+     "Uganda"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "golan-peacekeepers-toll-disputed",
@@ -3022,7 +3422,20 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Toll from Israeli shell on UN post in Golan reported as two to four",
+   "place": {
+    "lon": 35.85,
+    "lat": 33.0,
+    "label": "Golan Heights",
+    "span": 5,
+    "highlight": [
+     "Syria"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   }
   },
   {
    "id": "israel-knesset-repeals-ag-law",
@@ -3038,7 +3451,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Knesset repeals law that stripped Israel's attorney-general of authority, 59-40",
+   "place": {
+    "lon": 35.2,
+    "lat": 31.78,
+    "label": "Jerusalem",
+    "span": 6,
+    "highlight": [
+     "Israel"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "yemen-taiz-counteroffensive-strike",
@@ -3054,7 +3478,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Yemeni forces fight to break Houthi siege of villages near Taiz",
+   "place": {
+    "lon": 44.0,
+    "lat": 13.58,
+    "label": "Taiz",
+    "span": 6,
+    "highlight": [
+     "Yemen"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "north-korea-missiles-yellow-sea",
@@ -3075,7 +3510,20 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "North Korea fires ballistic missiles towards Yellow Sea, its third launch this month",
+   "place": {
+    "lon": 125.0,
+    "lat": 38.0,
+    "label": "Yellow Sea",
+    "span": 14,
+    "highlight": [
+     "North Korea"
+    ],
+    "secondary": [
+     "South Korea"
+    ]
+   }
   },
   {
    "id": "kashmir-nominated-mlas-row",
@@ -3091,7 +3539,20 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Jammu and Kashmir governor's five nominated MLAs draw Congress objections",
+   "place": {
+    "lon": 74.8,
+    "lat": 34.08,
+    "label": "Srinagar",
+    "span": 7,
+    "highlight": [
+     "India"
+    ],
+    "secondary": [
+     "Pakistan"
+    ]
+   }
   },
   {
    "id": "new-zealand-cyber-stockpile-advice",
@@ -3108,7 +3569,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "New Zealand tells households to keep three days of essentials against cyberattacks",
+   "place": {
+    "lon": 174.78,
+    "lat": -41.29,
+    "label": "Wellington",
+    "span": 14,
+    "highlight": [
+     "New Zealand"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "ghana-parliament-passes-anti-lgbtq-bill-again",
@@ -3923,7 +4395,23 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "National Council backs optional referendum for Swiss-EU package, 104 votes to 93",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   },
+   "image": {
+    "file": "images/national-council-eu-package-referendum.jpg",
+    "caption": "The Federal Palace in Bern (archive photo)",
+    "credit": "Mike Lehmann, Mike Switzerland (talk) 05:54, 14 July 2010 (U / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "id": "switzerland-eu-cohesion-contribution",
@@ -3937,7 +4425,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Parliament approves CHF 3.3bn for EU cohesion, with SVP opposed",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "axpo-cyberattack",
@@ -3951,7 +4450,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Axpo, Switzerland's largest energy firm, hit by multi-country cyberattack",
+   "place": {
+    "lon": 8.04,
+    "lat": 47.48,
+    "label": "Baden",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "federal-court-affair-judges-parliament-delays",
@@ -4219,7 +4729,23 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Vaud parliament halves CHUV cut in second reading of 2027 budget",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   },
+   "image": {
+    "file": "images/vaud-budget-second-reading.jpg",
+    "caption": "Lausanne, seat of Vaud's government (archive photo)",
+    "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "lausanne-cites-last-issue",
@@ -4233,7 +4759,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Free weekly Lausanne Cités publishes its last issue after 46 years",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "tl-lausanne-cyberattack",
@@ -4247,7 +4784,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Cyberattack knocks out Lausanne transport firm tl's passenger information",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "vaud-budget-first-debate-ends",
@@ -4476,7 +5024,18 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Colombia's Pacto Histórico files rival 'Rescue Law' taxing high incomes and banks",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 9,
+    "highlight": [
+     "Colombia"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "colombia-china-gifts-row",
@@ -4490,7 +5049,25 @@
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "title": "Colombia protests to China's ambassador over Petro's 600 Christmas gifts",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 9,
+    "highlight": [
+     "Colombia"
+    ],
+    "secondary": [
+     "China"
+    ]
+   },
+   "image": {
+    "file": "images/colombia-china-gifts-row.jpg",
+    "caption": "Bogotá (archive photo)",
+    "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
+   }
   },
   {
    "id": "minimum-wage-monday-talks-failed-employers",
