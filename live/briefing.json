@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T14:08:00Z"
+  "updated": "2026-12-17T15:12:00Z"
  },
  "stories": [
   {
@@ -2005,78 +2005,6 @@
      "text": "On Sunday evening, a methane explosion hit the Chinakuri No. 3 colliery in West Bengal, trapping dozens of workers."
     }
    ]
-  },
-  {
-   "id": "colombia-breaks-relations-cuba-nicaragua",
-   "kicker": "Latin America · Colombia",
-   "status": "New",
-   "title": "Colombia breaks relations with Cuba and Nicaragua, expels diplomats within 24 hours",
-   "score": 22,
-   "facts": [
-    "In a televised address on Monday evening, President Abelardo de la Espriella announced that Colombia formally breaks diplomatic relations with Cuba and Nicaragua. Diplomats of both countries accredited in Bogotá have 24 hours from official notification to leave, with the foreign ministry coordinating their departure.",
-    "He said both governments are authoritarian and shelter criminals, citing reports by the Inter-American Commission on Human Rights and UN bodies on detentions, persecution of opponents and, for Nicaragua, disappearances and stripping of nationality. He said the measure targets the governments, not the peoples. He had announced the plan after winning the election, together with a wider closure of 14 embassies and 15 consulates. Colombia later said it will keep consular services in both countries."
-   ],
-   "views": [
-    {
-     "who": "Colombian government (De la Espriella):",
-     "view": "presents the break as a stand against \"tyrants\" and for democratic principles.",
-     "links": [
-      {
-       "outlet": "El Tiempo",
-       "url": "https://www.eltiempo.com/politica/gobierno/colombia-rompe-relaciones-diplomaticas-con-cuba-y-nicaragua-y-da-24-horas-a-sus-equipos-para-salir-del-pais-esta-decision-va-contra-los-tiranos-3609364",
-       "lang": "Spanish",
-       "title": "Colombia breaks diplomatic relations with Cuba and Nicaragua and gives their staff 24 hours to leave"
-      }
-     ]
-    },
-    {
-     "who": "Cuba (government, in July):",
-     "view": "called the plan an act of \"subordination\" to the United States; no new reply found in the reports read.",
-     "links": [
-      {
-       "outlet": "El Espectador",
-       "url": "https://www.elespectador.com/mundo/america/cuba-responde-a-de-la-espriella-cerrar-la-embajada-es-un-acto-de-subordinacion-a-ee-uu/",
-       "lang": "Spanish",
-       "title": "Cuba responds: closing the embassy is an act of subordination to the US"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "El Tiempo",
-     "url": "https://www.eltiempo.com/politica/gobierno/colombia-rompe-relaciones-diplomaticas-con-cuba-y-nicaragua-y-da-24-horas-a-sus-equipos-para-salir-del-pais-esta-decision-va-contra-los-tiranos-3609364",
-     "lang": "Spanish",
-     "title": "Colombia breaks diplomatic relations with Cuba and Nicaragua"
-    },
-    {
-     "outlet": "MDZ / EFE",
-     "url": "https://www.mdzol.com/mundo/2026/12/15/colombia-rompio-relaciones-con-cuba-y-nicaragua-y-expulso-a-sus-diplomaticos-2002325.html",
-     "lang": "Spanish",
-     "title": "Colombia broke relations with Cuba and Nicaragua and expelled their diplomats"
-    }
-   ],
-   "place": {
-    "lon": -74.07,
-    "lat": 4.71,
-    "label": "Bogotá",
-    "span": 20,
-    "highlight": [
-     "Colombia"
-    ],
-    "secondary": [
-     "Cuba",
-     "Nicaragua"
-    ]
-   },
-   "whats_new": "On Monday evening Colombia formally broke relations and gave Cuban and Nicaraguan diplomats 24 hours to leave.",
-   "published": "2026-12-16T02:08:00Z",
-   "updated": "2026-12-16T02:08:00Z",
-   "image": {
-    "file": "images/colombia-breaks-relations-cuba-nicaragua.jpg",
-    "caption": "Bogotá, Colombia's capital (archive photo)",
-    "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
-   }
   }
  ],
  "missing": [
@@ -2961,6 +2889,43 @@
   }
  ],
  "roundup": [
+  {
+   "id": "icc-unseals-venezuela-commander-warrants",
+   "where": "Venezuela",
+   "region": "americas",
+   "title": "ICC unseals arrest warrants for two Venezuelan military commanders",
+   "text": "Judges of the International Criminal Court made public warrants for two senior Venezuelan military officers, Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala, in the court's crimes-against-humanity investigation of Venezuela. The ICC prosecutor's office called the warrants a first step towards ending impunity.",
+   "countries": [
+    "Venezuela"
+   ],
+   "links": [
+    {
+     "outlet": "ICC",
+     "url": "https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko",
+     "title": "Situation in Venezuela I: ICC judges unseal arrest warrants against Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala"
+    },
+    {
+     "outlet": "La Nación",
+     "url": "https://www.lanacion.com.ar/el-mundo/la-corte-penal-internacional-revelo-ordenes-de-captura-contra-dos-altos-mandos-militares-de-maduro-nid17122026/",
+     "lang": "Spanish",
+     "title": "ICC reveals arrest warrants against two senior Maduro military commanders"
+    }
+   ],
+   "place": {
+    "lon": -66.9,
+    "lat": 10.48,
+    "label": "Caracas",
+    "span": 14,
+    "highlight": [
+     "Venezuela"
+    ],
+    "secondary": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-17T15:12:00Z",
+   "updated": "2026-12-17T15:12:00Z"
+  },
   {
    "id": "eu-adopts-22nd-russia-sanctions-package",
    "where": "European Union",
@@ -4186,41 +4151,6 @@
     "span": 14,
     "highlight": [
      "Philippines"
-    ]
-   }
-  },
-  {
-   "where": "Bangladesh",
-   "title": "Bangladesh tightens security as Sheikh Hasina's return nears",
-   "countries": [
-    "Bangladesh"
-   ],
-   "text": "Dhaka is stepping up security as ousted ex-PM Sheikh Hasina's promised return nears. She dropped her original 16 December date and now says she will come back by 31 December, while her aide says she may travel any day. The government says she can return only through extradition from India, where she has lived since 2024 and which calls it a matter between her and Dhaka.",
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed",
-     "title": "Sheikh Hasina says return to Bangladesh could be delayed"
-    }
-   ],
-   "id": "bangladesh-dhaka-stepping-up-security-ousted",
-   "published": "2026-12-16T03:07:00Z",
-   "updated": "2026-12-16T03:07:00Z",
-   "image": {
-    "file": "images/bangladesh-dhaka-stepping-up-security-ousted.jpg",
-    "caption": "Dhaka (archive photo)",
-    "credit": "Sifat777 / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "place": {
-    "lon": 90.413,
-    "lat": 23.811,
-    "label": "Dhaka",
-    "span": 9,
-    "highlight": [
-     "Bangladesh"
-    ],
-    "secondary": [
-     "India"
     ]
    }
   },
