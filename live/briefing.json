@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T07:10:00Z"
+  "updated": "2026-12-17T08:08:00Z"
  },
  "stories": [
   {
@@ -1521,7 +1521,7 @@
    "status": "Voting under way",
    "title": "Philippine Senate votes on convicting Vice President Sara Duterte, with several senators already voting guilty",
    "facts": [
-    "The Senate sitting as an impeachment court began voting on Thursday 17 December at about 1 pm local time on the remaining article against Vice President Sara Duterte: culpable violation of the Constitution and betrayal of public trust over at least P817 million (about $13m) in alleged unexplained wealth. Each senator-judge explains the vote before casting it. By mid-afternoon, GMA News reported guilty votes from presiding officer Francis Escudero, Bam Aquino and Pia Cayetano; her brother Alan Peter Cayetano called the trial a mistrial and was counted as abstaining. We could not confirm a final tally from a reliable outlet at the time of writing.",
+    "The Senate sitting as an impeachment court began voting on Thursday 17 December at about 1 pm local time on the remaining article against Vice President Sara Duterte: culpable violation of the Constitution and betrayal of public trust over at least P817 million (about $13m) in alleged unexplained wealth. Each senator-judge explains the vote before casting it. By mid-afternoon, GMA News reported guilty votes from presiding officer Francis Escudero, Bam Aquino, JV Ejercito, Risa Hontiveros and Pia Cayetano; her brother Alan Peter Cayetano called the trial a mistrial and was counted as abstaining. We could not confirm a final tally from a reliable outlet at the time of writing.",
     "The court ruled that the two-thirds threshold counts only senators able to take part: with 20 senator-judges that is 14 votes rather than 16, and the Supreme Court rejected challenges on 9 December. Conviction would remove her from office and could bar her from the 2028 presidential race, in which she is the frontrunner. She says her declarations were truthful and calls the trial a political ploy; prosecutors say the evidence is strong."
    ],
    "views": [
@@ -1598,7 +1598,7 @@
    },
    "whats_new": "On Thursday afternoon in Manila, senator-judges began voting, with Escudero, Aquino and Pia Cayetano voting to convict; the final result had not been confirmed.",
    "published": "2026-12-16T06:07:00Z",
-   "updated": "2026-12-17T07:08:00Z",
+   "updated": "2026-12-17T08:08:00Z",
    "image": {
     "file": "images/sara-duterte-impeachment-verdict-senate-thursday.jpg",
     "caption": "Manila skyline (archive photo)",
@@ -4360,6 +4360,79 @@
    },
    "published": "2026-12-17T03:07:00Z",
    "updated": "2026-12-17T03:07:00Z"
+  },
+  {
+   "id": "tunisia-ugtt-march-finance-bill",
+   "where": "Tunisia",
+   "title": "Tunisia's UGTT union leads a Tunis march against the 2027 budget",
+   "text": "On Thursday, the 16th anniversary of the 2010 revolution, the UGTT labour union and allied rights, bar and journalist groups planned a march in Tunis against the 2027 finance bill and for the release of jailed critics. Unrest has risen: a monitoring group counted 2,882 protests in the third quarter, against 1,316 a year earlier, and the authorities have not publicly responded to the call.",
+   "countries": [
+    "Tunisia"
+   ],
+   "links": [
+    {
+     "outlet": "Maghreb Emergent",
+     "url": "https://maghrebemergent.news/fr/tunisie-ugtt-marche-17-decembre-budget-2027/",
+     "lang": "French",
+     "title": "On 17 December, sixteen years after the revolution, the UGTT and eight organisations return to the streets against the 2027 budget"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue",
+     "title": "Tunisians rally in four regions for jobs, freedom and dialogue"
+    }
+   ],
+   "place": {
+    "lon": 10.18,
+    "lat": 36.8,
+    "label": "Tunis",
+    "span": 7,
+    "highlight": [
+     "Tunisia"
+    ],
+    "secondary": [
+     "Algeria",
+     "Libya"
+    ]
+   },
+   "image": {
+    "file": "images/tunisia-ugtt-march-finance-bill.jpg",
+    "caption": "Avenue Habib Bourguiba in Tunis (archive photo)",
+    "credit": "Dacoslett / Wikimedia Commons, CC0"
+   },
+   "published": "2026-12-17T08:08:00Z",
+   "updated": "2026-12-17T08:08:00Z"
+  },
+  {
+   "id": "sudan-army-bombs-rsf-nyala-150",
+   "where": "Sudan · Darfur",
+   "title": "Sudan's army says it killed at least 150 RSF fighters in strike on Nyala",
+   "text": "A senior army source told Al Jazeera that late on Monday the army bombed a Rapid Support Forces headquarters and training site in Nyala, Darfur, killing at least 150 fighters; the RSF has not commented. Qatar and seven other Arab and Islamic states have voiced concern at the escalation, notably in Blue Nile, where about 100,000 people have fled recently.",
+   "countries": [
+    "Sudan"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+     "title": "Sudan's army bombs RSF military headquarters in Nyala"
+    }
+   ],
+   "place": {
+    "lon": 24.88,
+    "lat": 12.05,
+    "label": "Nyala",
+    "span": 12,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "Chad",
+     "S. Sudan"
+    ]
+   },
+   "published": "2026-12-17T08:08:00Z",
+   "updated": "2026-12-17T08:08:00Z"
   }
  ],
  "swiss": [
