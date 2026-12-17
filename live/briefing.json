@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T15:12:00Z"
+  "updated": "2026-12-17T16:13:00Z"
  },
  "stories": [
   {
@@ -2192,12 +2192,13 @@
    "id": "ecb-boe-decide-de-cos-named",
    "field": "Central banks",
    "where": "Eurozone · UK",
-   "title": "ECB set to raise rates as De Cos is named its next head",
-   "text": "All 73 economists polled by Reuters expect the ECB to raise its deposit rate to 2.75% today, with eurozone inflation at 3.7%; the Bank of England's call is closer. EU leaders named BIS chief Pablo Hernández de Cos to succeed Christine Lagarde in February.",
+   "title": "ECB raises its deposit rate to 2.75% in a third hike this year",
+   "text": "The European Central Bank lifted its deposit rate by a quarter point to 2.75% on Thursday, as expected, and raised its 2027 inflation projection to 3.1% from 2.5%. It said it is not pre-committing to a rate path; the next decision is due on 4 February. EU leaders have named Pablo Hernández de Cos to succeed Christine Lagarde.",
    "links": [
     {
-     "outlet": "Malay Mail (AFP)",
-     "url": "https://www.malaymail.com/news/money/2026/12/14/ecb-set-to-close-tumultuous-year-with-third-rate-hike/247044"
+     "outlet": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+     "title": "ECB raises rates by 0.25% to 2.75%, staff lift inflation forecasts"
     },
     {
      "outlet": "Business Recorder (Reuters)",
@@ -2207,15 +2208,15 @@
    "stats": [
     {
      "value": "2.75%",
-     "label": "ECB deposit rate expected today"
+     "label": "ECB deposit rate, from 2.50%"
     },
     {
-     "value": "3.7%",
-     "label": "eurozone inflation"
+     "value": "3.1%",
+     "label": "2027 inflation projection"
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z",
+   "updated": "2026-12-17T16:12:00Z",
    "place": {
     "lon": 8.68,
     "lat": 50.11,
@@ -2227,7 +2228,9 @@
     "secondary": [
      "United Kingdom"
     ]
-   }
+   },
+   "region": "europe",
+   "whats_new": "On Thursday the ECB raised its deposit rate to 2.75%."
   },
   {
    "id": "smi-fifth-straight-fall",
@@ -2924,7 +2927,12 @@
     ]
    },
    "published": "2026-12-17T15:12:00Z",
-   "updated": "2026-12-17T15:12:00Z"
+   "updated": "2026-12-17T15:12:00Z",
+   "image": {
+    "file": "images/icc-unseals-venezuela-commander-warrants.jpg",
+    "caption": "The International Criminal Court, The Hague (archive photo)",
+    "credit": "Olga Berrios / Wikimedia Commons, CC BY 2.0"
+   }
   },
   {
    "id": "eu-adopts-22nd-russia-sanctions-package",
@@ -3030,7 +3038,12 @@
     ]
    },
    "published": "2026-12-17T06:08:00Z",
-   "updated": "2026-12-17T06:08:00Z"
+   "updated": "2026-12-17T06:08:00Z",
+   "image": {
+    "file": "images/argentina-diputados-ley-malvinas-half-approval.jpg",
+    "caption": "Argentine National Congress, Buenos Aires (archive photo)",
+    "credit": "Deensel / Wikimedia Commons, CC BY 2.0"
+   }
   },
   {
    "id": "netherlands-legoland-sabotage-network-russia",
@@ -4730,6 +4743,11 @@
      "Switzerland"
     ],
     "secondary": []
+   },
+   "image": {
+    "file": "images/lausanne-cites-last-issue.jpg",
+    "caption": "Lausanne (archive photo)",
+    "credit": "references = / Wikimedia Commons, public domain"
    }
   },
   {
