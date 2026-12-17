@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T05:27:24Z",
+ "updated": "2026-12-17T05:35:16Z",
  "editions": [
+  {
+   "date": "2026-12-17",
+   "date_long": "Thursday 17 December 2026",
+   "headlines": [
+    "Iran's Guards say four tankers burn; a ship sinks off Djibouti",
+    "Zelensky offers to step down to end the war",
+    "Ebola protests paralyse Beni, Congo"
+   ],
+   "json": "2026-12-17/briefing.json",
+   "pdf": "2026-12-17/World Synthesis 2026-12-17.pdf"
+  },
   {
    "date": "2026-12-16",
    "date_long": "Wednesday 16 December 2026",
@@ -60,12 +71,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-17T03:08:00Z",
-  "stories": 17,
+  "updated": "2026-12-17T05:35:00Z",
+  "stories": 21,
   "headlines": [
-   "Russia and Ukraine swap 502 prisoners each on day two of the war's biggest exchange",
-   "Iran orders its forces to break the US naval blockade in the Gulf",
-   "Three Salvadoran soldiers die in Haiti as UN counts 297 dead in Carrefour"
+   "Iran's Guards say four tankers burn as attacks reach Djibouti",
+   "Zelensky offers to step aside for peace as envoys meet on Belarus border",
+   "Ebola protests paralyse Beni as Congo's toll nears 6,700"
   ]
  }
 }

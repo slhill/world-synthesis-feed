@@ -161,6 +161,120 @@
     "caption": "Beirut's seafront and Zaitunay Bay marina (2018)",
     "credit": "Richardsaad75 / Wikimedia Commons, CC BY-SA 4.0"
    }
+  },
+  {
+   "score": 26,
+   "kicker": "Latin America · Colombia",
+   "status": "Developing",
+   "title": "Attacks in Cauca: 15 killed at a gathering, 50+ hurt in Inzá blast",
+   "facts": [
+    "On Tuesday an explosion in the main square of Inzá, in Cauca, during a town festival and agricultural fair, injured more than 50 civilians, according to Mayor Delio Trujillo. He says it may have been a motorbike bomb or drones; some reports say a police station was the target. No group has claimed it. President Abelardo De la Espriella blames \"narco-terrorists\" who used drones, and ordered a coordinated security response.",
+    "Armed men arrived in two pick-ups and opened fire on a gathering at a house in Yarumales, in the municipality of Padilla, overnight from Sunday to Monday. The local count was 13 dead; two more died in hospital, El Espectador reported. The Ombudsman says most victims were young.",
+    "Military sources blame the Dagoberto Ramos unit of FARC dissidents under \"Iván Mordisco\", in a feud with a local gang; investigators have not confirmed a motive."
+   ],
+   "views": [
+    {
+     "who": "Government (De la Espriella):",
+     "view": "rules out talks with armed groups: \"We are at war\" and \"winning it\".",
+     "links": [
+      {
+       "outlet": "El Espectador",
+       "url": "https://www.elespectador.com/politica/crece-rechazo-a-la-masacre-en-padilla-cauca-asi-reacciono-el-pais-politico/",
+       "lang": "Spanish",
+       "title": "How politicians reacted to the Padilla massacre"
+      }
+     ]
+    },
+    {
+     "who": "Left opposition (Carolina Corcho):",
+     "view": "says this is the 38th massacre under this government, which ignored the Ombudsman's warnings.",
+     "links": [
+      {
+       "outlet": "El Espectador",
+       "url": "https://www.elespectador.com/politica/crece-rechazo-a-la-masacre-en-padilla-cauca-asi-reacciono-el-pais-politico/",
+       "lang": "Spanish",
+       "title": "How politicians reacted to the Padilla massacre"
+      }
+     ]
+    },
+    {
+     "who": "Indigenous deputy Aida Quilcué:",
+     "view": "asks for concrete protection in Cauca.",
+     "links": [
+      {
+       "outlet": "El Espectador",
+       "url": "https://www.elespectador.com/politica/crece-rechazo-a-la-masacre-en-padilla-cauca-asi-reacciono-el-pais-politico/",
+       "lang": "Spanish",
+       "title": "How politicians reacted to the Padilla massacre"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": -76.31,
+    "lat": 3.23,
+    "label": "Padilla",
+    "span": 10,
+    "highlight": [
+     "Colombia"
+    ],
+    "extra": [
+     {
+      "lon": -74.07,
+      "lat": 4.71,
+      "label": "Bogotá"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Massacres in Colombia",
+    "bars": [
+     {
+      "label": "2025, full year",
+      "value": 78
+     },
+     {
+      "label": "2026, to 14 Dec",
+      "value": 119,
+      "highlight": true
+     }
+    ],
+    "source": "Source: Indepaz, via El Tiempo"
+   },
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
+     "title": "More than 50 injured in explosion at village festival in Colombia"
+    },
+    {
+     "outlet": "Demócrata",
+     "url": "https://www.democrata.es/en/international/at-least-50-injured-by-an-explosion-in-inza-during-festivities-in-the-colombian-municipality/",
+     "lang": "Spanish",
+     "title": "Explosion in Inzá leaves at least 50 injured in Cauca"
+    },
+    {
+     "outlet": "El Espectador",
+     "url": "https://www.elespectador.com/judicial/masacre-en-padilla-aumenta-a-15-el-numero-de-victimas-mortales-tras-ataque/",
+     "lang": "Spanish",
+     "title": "Padilla massacre: death toll rises to 15"
+    },
+    {
+     "outlet": "El Espectador",
+     "url": "https://www.elespectador.com/judicial/masacre-en-padilla-autoridades-senalan-a-disidencias-por-asesinato-de-13-personas/",
+     "lang": "Spanish",
+     "title": "Authorities point to dissidents"
+    }
+   ],
+   "id": "gunmen-kill-15-gathering-colombia-cauca",
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-15T16:07:00Z",
+   "image": {
+    "file": "../live/images/gunmen-kill-15-gathering-colombia-cauca.jpg",
+    "caption": "Popayán, capital of Cauca department, at sunset (2020)",
+    "credit": "Junior Segura fotografía / Wikimedia Commons, CC0"
+   },
+   "whats_new": "On Tuesday, an explosion at a festival in Inzá, Cauca, injured more than 50 people, a day after the Padilla massacre."
   }
  ],
  "missing": []
