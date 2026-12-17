@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T18:08:00Z"
+  "updated": "2026-12-17T19:10:00Z"
  },
  "stories": [
   {
@@ -1576,6 +1576,94 @@
    ]
   },
   {
+   "id": "abidjan-court-annuls-thiam-pdci-presidency",
+   "score": 19,
+   "kicker": "Africa · Côte d'Ivoire",
+   "status": "New",
+   "title": "Abidjan court annuls Tidjane Thiam's re-election as PDCI-RDA president",
+   "facts": [
+    "The Abidjan court of first instance ruled on Thursday that Tidjane Thiam's re-election as president of the opposition PDCI-RDA, at an extraordinary congress on 14 May 2025, is void, and ordered an interim president to be designated. Two party members, Charles Abié Tchétché and Antoine Siaba, brought the case, arguing that party statutes were not respected: that Thiam still held French nationality when he stood and that he lacked ten years of continuous service on the political bureau.",
+    "Thiam's lawyers say they will appeal. Under party rules the senior vice-president, Jules Ahouzy, would take over as interim head, but a leaked letter suggests someone else may be named; Thiam's rival inside the party, Valérie Yapo, has reportedly promised a new legal fight if that happens."
+   ],
+   "views": [
+    {
+     "who": "Plaintiffs (Tchétché and Siaba, PDCI-RDA members):",
+     "view": "say the May 2025 congress broke the party's own statutes on nationality and political-bureau service, and want an interim president.",
+     "links": [
+      {
+       "outlet": "Nord-Sud",
+       "url": "https://www.nordsud.info/pdci-thiam-destitue-de-la-presidence/",
+       "lang": "French",
+       "title": "PDCI: Thiam removed from the presidency"
+      }
+     ]
+    },
+    {
+     "who": "Thiam's camp (lawyers; PDCI spokesperson Bredoumy Soumaïla):",
+     "view": "the lawyers will appeal; before the ruling the spokesperson said that \"people want to behead the PDCI\".",
+     "links": [
+      {
+       "outlet": "Tchadinfos",
+       "url": "https://tchadinfos.com/2026/12/17/cote-divoire-la-justice-annule-la-reelection-de-tidjane-thiam-a-la-tete-du-pdci-rda/",
+       "lang": "French",
+       "title": "Côte d'Ivoire: court annuls Tidjane Thiam's re-election at the head of the PDCI-RDA"
+      }
+     ]
+    },
+    {
+     "who": "Ivorian and West African press (Afriksoir, Senego):",
+     "view": "report the ruling as the court bringing down Thiam's re-election; he was struck off the electoral roll in 2025 over his nationality, and the party now faces a fight over who leads it.",
+     "links": [
+      {
+       "outlet": "Afrik Soir",
+       "url": "https://afriksoir.net/pdci-la-justice-fait-tomber-la-reelection-de-tidjane-thiam/",
+       "lang": "French",
+       "title": "PDCI: the court brings down Tidjane Thiam's re-election"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Tchadinfos",
+     "url": "https://tchadinfos.com/2026/12/17/cote-divoire-la-justice-annule-la-reelection-de-tidjane-thiam-a-la-tete-du-pdci-rda/",
+     "lang": "French",
+     "title": "Court annuls Thiam's re-election at the head of the PDCI-RDA"
+    },
+    {
+     "outlet": "Nord-Sud",
+     "url": "https://www.nordsud.info/pdci-thiam-destitue-de-la-presidence/",
+     "lang": "French",
+     "title": "PDCI: Thiam removed from the presidency"
+    },
+    {
+     "outlet": "AllAfrica (French)",
+     "url": "https://fr.allafrica.com/stories/202612170723.html",
+     "lang": "French",
+     "title": "Justice annuls Tidjane Thiam's re-election at the head of the PDCI-RDA"
+    }
+   ],
+   "place": {
+    "lon": -4.02,
+    "lat": 5.35,
+    "label": "Abidjan",
+    "span": 9,
+    "highlight": [
+     "Côte d'Ivoire"
+    ],
+    "secondary": []
+   },
+   "region": "africa",
+   "whats_new": "On Thursday an Abidjan court voided Tidjane Thiam's re-election as PDCI-RDA president and ordered an interim leader.",
+   "published": "2026-12-17T19:08:00Z",
+   "updated": "2026-12-17T19:08:00Z",
+   "image": {
+    "file": "images/abidjan-court-annuls-thiam-pdci-presidency.jpg",
+    "caption": "Abidjan, Côte d'Ivoire's economic capital (archive photo)",
+    "credit": "Abiba Pauline / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
    "id": "eisenkot-vows-crackdown-anti-arab-riots-jerusalem",
    "kicker": "Middle East · Israel",
    "status": "New",
@@ -1716,6 +1804,48 @@
   }
  ],
  "business": [
+  {
+   "id": "eu-fines-tiktok-1-9-billion-addictive-design",
+   "field": "Technology regulation",
+   "where": "EU",
+   "region": "europe",
+   "title": "EU fines TikTok a record €1.9 billion over addictive design",
+   "text": "The European Commission fined TikTok about €1.9bn for failing to assess the risks of its addictive design to its 189 million EU users, and told it to drop infinite scroll and autoplay and add screen-time breaks. TikTok says it strongly disagrees and will appeal; its plan is due by the end of May.",
+   "links": [
+    {
+     "outlet": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+     "title": "EU fines TikTok $2 billion as regulators target features that keep users scrolling"
+    }
+   ],
+   "stats": [
+    {
+     "value": "€1.9bn",
+     "label": "record fine under EU digital rules"
+    },
+    {
+     "value": "189m",
+     "label": "TikTok users in the EU"
+    }
+   ],
+   "place": {
+    "lon": 4.37,
+    "lat": 50.84,
+    "label": "Brussels",
+    "span": 6,
+    "highlight": [
+     "Belgium"
+    ],
+    "secondary": []
+   },
+   "published": "2026-12-17T19:08:00Z",
+   "updated": "2026-12-17T19:08:00Z",
+   "image": {
+    "file": "images/eu-fines-tiktok-1-9-billion-addictive-design.jpg",
+    "caption": "Brussels, seat of the European Commission (archive photo)",
+    "credit": "Francisco Conde Sánchez / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
   {
    "id": "lutnick-senate-banking-nvidia-hearing",
    "field": "Technology policy",
@@ -2093,42 +2223,6 @@
      "Italy"
     ],
     "secondary": []
-   }
-  },
-  {
-   "id": "fda-approves-grail-galleri-multi-cancer-test",
-   "field": "Health",
-   "where": "United States · FDA",
-   "title": "FDA approves first blood test that screens for many cancers at once",
-   "text": "The US Food and Drug Administration approved Grail's Galleri on Tuesday, the first cleared test meant to screen for multiple cancers from one blood sample. In Grail's main study the test caught roughly a third of cancers found within a year, with few false alarms; critics point to weaker detection of early-stage tumours, and Grail says users should keep up recommended screenings.",
-   "why": "Early detection across cancer types could change screening, but benefit versus false positives remains debated.",
-   "links": [
-    {
-     "outlet": "STAT",
-     "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
-     "title": "FDA grants broad approval to Grail's cancer detection blood test"
-    },
-    {
-     "outlet": "Fox",
-     "url": "https://www.fox10phoenix.com/news/fda-endorsed-blood-test-can-spot-early-signs-more-than-50-types-cancer-drugmaker-says",
-     "title": "FDA-endorsed blood test can spot early signs of more than 50 types of cancer"
-    }
-   ],
-   "published": "2026-12-16T07:07:00Z",
-   "updated": "2026-12-16T07:07:00Z",
-   "image": {
-    "file": "images/fda-approves-grail-galleri-multi-cancer-test.jpg",
-    "caption": "Laboratory pipettes (archive photo)",
-    "credit": "Squidonius, myself, and User:Beliason (assumed) / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "place": {
-    "lon": -76.983,
-    "lat": 39.035,
-    "label": "Silver Spring",
-    "span": 30,
-    "highlight": [
-     "United States of America"
-    ]
    }
   }
  ],
@@ -2951,43 +3045,6 @@
    }
   },
   {
-   "id": "saudi-arabia-named-g20-host-2030",
-   "where": "Saudi Arabia",
-   "title": "Saudi Arabia will host the G20 summit in 2030",
-   "text": "Riyadh's foreign ministry said on Tuesday that Saudi Arabia will host the G20 leaders' summit in 2030, after the Doral Declaration confirmed the presidency schedule. The crown prince addressed the Miami summit by video; Reuters reported he skipped travelling as Houthi attacks on Saudi infrastructure escalated.",
-   "countries": [
-    "Saudi Arabia"
-   ],
-   "links": [
-    {
-     "outlet": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/gulf/5353221-saudi-arabia-says-it-will-host-g20-2030",
-     "title": "Saudi Arabia Says It Will Host G20 in 2030"
-    },
-    {
-     "outlet": "Devdiscourse (Reuters)",
-     "url": "https://www.devdiscourse.com/article/international/4021082-saudi-arabia-expected-to-host-g20-summit-in-2030-sources-say",
-     "title": "Saudi Arabia expected to host G20 summit in 2030"
-    }
-   ],
-   "published": "2026-12-16T07:07:00Z",
-   "updated": "2026-12-16T07:07:00Z",
-   "image": {
-    "file": "images/saudi-arabia-named-g20-host-2030.jpg",
-    "caption": "Riyadh (archive photo)",
-    "credit": "B.alotaby / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "place": {
-    "lon": 46.675,
-    "lat": 24.713,
-    "label": "Riyadh",
-    "span": 20,
-    "highlight": [
-     "Saudi Arabia"
-    ]
-   }
-  },
-  {
    "where": "Spain · Catalonia",
    "title": "Pasqual Maragall, Barcelona's Olympic mayor, dies at 85",
    "text": "Pasqual Maragall, mayor of Barcelona during the 1992 Olympics and president of Catalonia from 2003 to 2006, died on Sunday aged 85, 19 years after announcing he had Alzheimer's disease. The Catalan government declared four days of mourning, and a public wake is open at the Palau de la Generalitat on Wednesday.",
@@ -3168,6 +3225,75 @@
    },
    "published": "2026-12-17T08:08:00Z",
    "updated": "2026-12-17T08:08:00Z"
+  },
+  {
+   "id": "nigeria-grid-collapse-december-17",
+   "where": "Nigeria",
+   "region": "africa",
+   "title": "Nigeria's national grid collapses, plunging the country into blackout",
+   "text": "Four transmission lines tripped at once on Wednesday afternoon, removing more than 838 MW of generation and causing a nationwide blackout; the system operator NISO said it was working to restore supply, and Arab News reported a second collapse within 24 hours. Several collapses have hit the grid this year.",
+   "countries": [
+    "Nigeria"
+   ],
+   "links": [
+    {
+     "outlet": "MyJoyOnline",
+     "url": "https://www.myjoyonline.com/nigeria-hit-by-nationwide-blackout-after-power-grid-collapse/",
+     "title": "Nigeria hit by nationwide blackout after power grid collapse"
+    }
+   ],
+   "place": {
+    "lon": 7.49,
+    "lat": 9.06,
+    "label": "Abuja",
+    "span": 12,
+    "highlight": [
+     "Nigeria"
+    ],
+    "secondary": []
+   },
+   "published": "2026-12-17T19:08:00Z",
+   "updated": "2026-12-17T19:08:00Z",
+   "image": {
+    "file": "images/nigeria-grid-collapse-december-17.jpg",
+    "caption": "Abuja, Nigeria's capital (archive photo)",
+    "credit": "MediaMOF / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "scheuer-convicted-perjury-toll-committee",
+   "where": "Germany",
+   "region": "europe",
+   "title": "Former German minister Scheuer gets suspended sentence for perjury over toll scheme",
+   "text": "The Berlin Regional Court gave ex-transport minister Andreas Scheuer and former state secretary Gerhard Schulz six months, suspended, for lying to a Bundestag inquiry about the failed car toll. Scheuer denies it and the defence says it will appeal.",
+   "countries": [
+    "Germany"
+   ],
+   "links": [
+    {
+     "outlet": "SRF",
+     "url": "https://www.srf.ch/news/international/maut-untersuchungsausschuss-bewaehrungsstrafe-fuer-deutschen-ex-verkehrsminister-scheuer",
+     "lang": "German",
+     "title": "Former German transport minister convicted of toll perjury"
+    }
+   ],
+   "place": {
+    "lon": 13.4,
+    "lat": 52.52,
+    "label": "Berlin",
+    "span": 8,
+    "highlight": [
+     "Germany"
+    ],
+    "secondary": []
+   },
+   "published": "2026-12-17T19:08:00Z",
+   "updated": "2026-12-17T19:08:00Z",
+   "image": {
+    "file": "images/scheuer-convicted-perjury-toll-committee.jpg",
+    "caption": "Museum Island in central Berlin (archive photo)",
+    "credit": "* File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg: Kasa F / Wikimedia Commons, CC BY-SA 4.0"
+   }
   }
  ],
  "swiss": [
