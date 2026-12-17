@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T19:10:00Z"
+  "updated": "2026-12-17T20:08:00Z"
  },
  "stories": [
   {
@@ -1771,7 +1771,12 @@
     ]
    },
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T05:35:00Z"
+   "updated": "2026-12-17T05:35:00Z",
+   "image": {
+    "file": "images/ethiopia-sudan-border-buildup-warning.jpg",
+    "caption": "Blue Nile region (archive photo)",
+    "credit": "Mustafa Barrin / Wikimedia Commons, CC0"
+   }
   },
   {
    "id": "mozambique-mondlane-trial-closing",
@@ -2517,6 +2522,11 @@
      "United States of America"
     ],
     "secondary": []
+   },
+   "image": {
+    "file": "images/us-agent-charged-pretti-shooting.jpg",
+    "caption": "Minneapolis (archive photo)",
+    "credit": "BpA9543 / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -3294,6 +3304,76 @@
     "caption": "Museum Island in central Berlin (archive photo)",
     "credit": "* File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg: Kasa F / Wikimedia Commons, CC BY-SA 4.0"
    }
+  },
+  {
+   "id": "israel-approves-3028-west-bank-settlement-homes",
+   "where": "Israel · West Bank",
+   "region": "mena",
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "title": "Israel advances 3,028 West Bank settlement homes in first move under Eisenkot",
+   "text": "The Civil Administration's planning council cleared 3,028 units, 2,090 for public review and 938 for final approval, at its first meeting since the new government was sworn in on 10 December; Defence Minister Liberman welcomed it. Peace Now, which counts 3,104 units, calls it a \"conscious choice\" to continue earlier annexation policy, and the EU's Kaja Kallas has urged a halt.",
+   "links": [
+    {
+     "outlet": "Türkiye Today",
+     "title": "Israel's new government advances 3,000+ West Bank illegal settlement units",
+     "url": "https://www.turkiyetoday.com/region/israels-new-government-advances-3000-west-bank-illegal-settlement-units-3234726"
+    }
+   ],
+   "place": {
+    "lon": 35.1,
+    "lat": 32.0,
+    "label": "West Bank",
+    "span": 4,
+    "highlight": [
+     "Palestine"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   },
+   "image": {
+    "file": "images/israel-approves-3028-west-bank-settlement-homes.jpg",
+    "caption": "An Israeli settlement in the West Bank (archive photo)",
+    "credit": "יעקב / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-17T20:08:00Z",
+   "updated": "2026-12-17T20:08:00Z"
+  },
+  {
+   "id": "trump-dismisses-tammy-bruce-deputy-un-ambassador",
+   "where": "United States · UN",
+   "region": "americas",
+   "countries": [
+    "United States"
+   ],
+   "title": "Trump dismisses deputy UN ambassador Tammy Bruce after turmoil at US mission",
+   "text": "An administration official says Trump fired Bruce on Wednesday, effective immediately; she wrote that it was her last day and that she would \"tell my story\". With Mike Waltz due to leave to become White House press secretary next month, the mission's top two posts are open or about to be.",
+   "links": [
+    {
+     "outlet": "KSAT (AP)",
+     "title": "Trump dismisses Tammy Bruce as deputy US ambassador at the UN after turmoil, official says",
+     "url": "https://www.ksat.com/news/politics/2026/12/17/trump-dismisses-tammy-bruce-as-deputy-us-ambassador-at-the-un-after-turmoil-official-says/"
+    }
+   ],
+   "place": {
+    "lon": -73.97,
+    "lat": 40.75,
+    "label": "United Nations, New York",
+    "span": 6,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "image": {
+    "file": "images/trump-dismisses-tammy-bruce-deputy-un-ambassador.jpg",
+    "caption": "United Nations headquarters, New York (archive photo)",
+    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-17T20:08:00Z",
+   "updated": "2026-12-17T20:08:00Z"
   }
  ],
  "swiss": [
