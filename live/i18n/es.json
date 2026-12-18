@@ -370,17 +370,6 @@
    "image.caption": "Lausana (foto de archivo)"
   }
  },
- "south-korea-chief-justice-impeachment-trial": {
-  "src": "9658fded260ba1df",
-  "text": {
-   "where": "Corea del Sur",
-   "title": "El Tribunal Constitucional de Corea del Sur abre el juicio por la destitución del presidente del Tribunal Supremo Jo",
-   "text": "El tribunal, con sus nueve magistrados, inició esta semana las deliberaciones en pleno sobre la acusación constitucional aprobada el 10 de diciembre por la Asamblea Nacional contra el presidente del Tribunal Supremo, Jo Hee-de, suspendido de sus funciones. Los legisladores del Partido Democrático, en el poder, le acusan de no proteger la autoridad judicial durante el intento de ley marcial de Yoon Suk Yeol en 2024; el plazo de Jo para responder vence el 21 de diciembre.",
-   "links.0.title": "El Tribunal Constitucional celebra su primera reunión formal sobre la destitución del presidente del Tribunal Supremo",
-   "place.label": "Seúl",
-   "image.caption": "Salón Junghwajeon, palacio de Deoksugung, Seúl (foto de archivo)"
-  }
- },
  "drc-ebola-beni-protests": {
   "src": "367188edb13985cf",
   "text": {
@@ -1552,14 +1541,15 @@
   }
  },
  "brazil-congress-overrides-lula-vetoes": {
-  "src": "566c1f403c10c46f",
+  "src": "bc3beaabc9cb59ce",
   "text": {
    "where": "Brasil",
-   "text": "El Congreso anuló los vetos de Lula para conceder al personal del poder judicial y de los tribunales de cuentas dos aumentos del 8 %, con un coste de unos 3.500 millones de reales, y una comisión aprobó el presupuesto de 2027 con un récord de 68.700 millones de reales para las enmiendas de los propios legisladores. El presupuesto eleva la Bolsa Família un 15 %.",
+   "text": "El Congreso anuló los vetos de Lula para conceder al personal judicial y de los tribunales de cuentas dos aumentos del 8 %, con un coste de unos 3.500 millones de reales, y una comisión aprobó el presupuesto de 2027 con un récord de 68.700 millones de reales para las enmiendas de los propios legisladores. El presupuesto sube la Bolsa Família un 15 %.",
+   "title": "El Congreso de Brasil anula vetos de Lula sobre aumentos salariales en el sector público",
    "links.0.title": "El Congreso anula los vetos de Lula",
    "links.1.title": "Una comisión aprueba el presupuesto de 2027",
-   "title": "El Congreso de Brasil anula los vetos de Lula a los aumentos salariales del sector público",
-   "place.label": "Brasilia"
+   "place.label": "Brasilia",
+   "image.caption": "Centro de Brasilia (foto de archivo)"
   }
  },
  "argentina-suspends-paso-primaries": {
@@ -1715,13 +1705,14 @@
   }
  },
  "swiss-exports-fall-november": {
-  "src": "2ca05354891769dc",
+  "src": "821c2c08c90550e7",
   "text": {
    "where": "Comercio",
-   "text": "Las exportaciones cayeron un 1,6 % en noviembre, hasta 24.300 millones de francos, con un superávit comercial de 3.100 millones; las exportaciones de relojes subieron un 16 % desde una base débil.",
-   "links.0.title": "El SMI pone fin a su racha de pérdidas",
-   "title": "Las exportaciones suizas caen un 1,6 % en noviembre, hasta 24.300 millones de francos",
-   "place.label": "Suiza"
+   "text": "Las exportaciones cayeron un 1,6 % en noviembre hasta 24.300 millones de francos, lo que deja un superávit comercial de 3.100 millones; las de relojes subieron un 16 % desde una base débil.",
+   "title": "Las exportaciones suizas caen un 1,6 % en noviembre hasta 24.300 millones de francos",
+   "links.0.title": "El SMI corta su racha de pérdidas",
+   "place.label": "Suiza",
+   "image.caption": "Ciudad suiza (foto de archivo)"
   }
  },
  "swiss-producer-prices-november": {
@@ -1767,13 +1758,14 @@
   }
  },
  "lausanne-2027-budget-rejected": {
-  "src": "e9855f8d42773f30",
+  "src": "7a0a37cb47b9e7bd",
   "text": {
-   "where": "Consejo municipal",
-   "text": "Lausana entra en 2027 sin presupuesto tras ser rechazado por el consejo por 46 a 45 el 9 de diciembre, lo que congela 200 nuevas plazas de guardería y las subvenciones a Vidy y a la Ópera; presentaba un déficit de 77 millones de francos.",
-   "links.0.title": "Lausanne : le Conseil communal refuse le budget 2027",
-   "title": "Lausana empieza 2027 sin presupuesto tras el rechazo del consejo por 46 a 45",
-   "place.label": "Lausana"
+   "where": "Concejo municipal",
+   "text": "Lausana entra en 2027 sin presupuesto después de que el concejo lo rechazara por 46 votos a 45 el 9 de diciembre, lo que congela 200 nuevas plazas de guardería y las subvenciones a Vidy y a la Ópera; el déficit previsto era de 77 millones de francos.",
+   "title": "Lausana empieza 2027 sin presupuesto tras el rechazo del concejo por 46 votos a 45",
+   "links.0.title": "Lausana: el concejo municipal rechaza el presupuesto de 2027",
+   "place.label": "Lausana",
+   "image.caption": "Lausana (foto de archivo)"
   }
  },
  "japan-cabinet-approves-security-overhaul-nuclear-submarine": {
@@ -1823,13 +1815,14 @@
   }
  },
  "colombia-drone-attacks-cauca-valle": {
-  "src": "d69b25af357b53b7",
+  "src": "f7a10c33fe4500f2",
   "text": {
    "where": "Ataques",
    "text": "Drones lanzaron explosivos contra una estación de policía en Mercaderes, Cauca, horas después de que un ataque en Yumbo, Valle, matara a un soldado.",
+   "title": "Drones atacan la estación de policía de Mercaderes horas después de que un atentado en Yumbo mate a un soldado",
    "links.0.title": "Otro ataque con drones en el Cauca",
-   "title": "Drones atacan la estación de policía de Mercaderes horas después de que un ataque en Yumbo matara a un soldado",
-   "place.label": "Mercaderes, Cauca"
+   "place.label": "Mercaderes, Cauca",
+   "image.caption": "Ciudad del suroeste de Colombia (foto de archivo)"
   }
  },
  "opinion-g20-what-europe-gained": {
@@ -1918,14 +1911,15 @@
   }
  },
  "germany-bundesrat-afd-ban-review-working-group": {
-  "src": "f0aaa8fab770df2f",
+  "src": "1f283bd2d155d236",
   "text": {
    "where": "Alemania",
-   "title": "Estados alemanes impulsan un grupo de trabajo federal para examinar la prohibición de la AfD",
-   "text": "Diez de los 16 estados de Alemania, con Hamburgo a la cabeza, presentaron el viernes en el Bundesrat una moción para crear un grupo de trabajo federal-estatal de constitucionalistas y funcionarios de inteligencia interior que examine si una solicitud de prohibición de la AfD prosperaría, con un informe previsto para noviembre de 2027. La ZDF subraya que aún no se trata de una solicitud de prohibición, sobre la que solo podría decidir el Tribunal Constitucional Federal; la BBC informa de que los estados respaldaron la comisión, mientras que el canciller Merz se ha mostrado frío ante la idea.",
-   "links.0.title": "Revisión de la AfD: varios estados exigen un grupo de trabajo",
-   "links.1.title": "Estados alemanes impulsan la revisión de la prohibición de la AfD mientras el partido lidera las encuestas nacionales",
-   "place.label": "Berlín"
+   "title": "Estados federados alemanes piden un grupo de trabajo federal para examinar la prohibición de AfD",
+   "text": "Diez de los 16 estados alemanes, con Hamburgo al frente, presentaron el viernes una moción en el Bundesrat para que un grupo de trabajo federal-estatal de juristas constitucionales y responsables de los servicios de inteligencia interior examine si un proceso de prohibición contra AfD prosperaría, con un informe previsto para noviembre de 2027. ZDF subraya que aún no se trata de una solicitud de prohibición, sobre la que solo podría decidir el Tribunal Constitucional Federal; la BBC informa de que los estados respaldaron la comisión, mientras que el canciller Merz se ha mostrado frío ante la idea.",
+   "links.0.title": "Revisión de AfD: varios estados exigen un grupo de trabajo",
+   "links.1.title": "Estados alemanes impulsan revisar la prohibición de AfD mientras el partido lidera los sondeos nacionales",
+   "place.label": "Berlín",
+   "image.caption": "Isla de los Museos en Berlín (foto de archivo)"
   }
  }
 }
