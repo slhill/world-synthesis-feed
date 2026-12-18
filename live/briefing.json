@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-18",
-  "updated": "2026-12-18T12:09:00Z"
+  "updated": "2026-12-18T13:08:00Z"
  },
  "stories": [
   {
@@ -4176,23 +4176,29 @@
   {
    "id": "golan-peacekeepers-toll-disputed",
    "where": "Syria · Golan",
-   "text": "Reported tolls from Wednesday's Israeli shell on a UN post range from two to four Nepalese peacekeepers killed; Israel says the round strayed, and Damascus demands a withdrawal.",
+   "text": "The UN says four Nepalese peacekeepers died and about a dozen were wounded when an Israeli artillery shell hit a UNDOF post in southern Syria on Wednesday; Israel calls it inadvertent and promises an investigation, while Damascus demands a withdrawal to the 1974 line and Nepal's foreign minister called it a grave violation.",
    "countries": [
     "Syria"
    ],
    "links": [
     {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog_entry/syria-condemns-errant-israeli-shell-strike-on-un-post-calls-on-idf-to-withdraw/"
-    },
-    {
      "outlet": "Enab Baladi",
      "url": "https://english.enabbaladi.net/archives/2026/12/israeli-violations-continue-in-southern-syria-despite-new-government/"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+     "title": "Israeli military inadvertently fires on UN facility in southern Syria"
+    },
+    {
+     "outlet": "Kathmandu Post",
+     "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria",
+     "title": "Nepali peacekeepers killed in Israeli strike on UN post in Syria"
     }
    ],
    "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T06:08:00Z",
-   "title": "Toll from Israeli shell on UN post in Golan reported as two to four",
+   "updated": "2026-12-18T13:08:00Z",
+   "title": "Four Nepalese peacekeepers killed by Israeli shell on UN post in Syria",
    "place": {
     "lon": 35.85,
     "lat": 33.0,
@@ -5484,6 +5490,11 @@
     "highlight": [
      "Colombia"
     ]
+   },
+   "image": {
+    "file": "images/colombia-ley-de-rescate-plenaries.jpg",
+    "caption": "Capitolio Nacional on Plaza de Bolívar, Bogotá (archive photo)",
+    "credit": "Jilgam569 / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
