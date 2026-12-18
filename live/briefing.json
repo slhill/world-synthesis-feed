@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-18",
-  "updated": "2026-12-18T07:07:00Z"
+  "updated": "2026-12-18T08:09:00Z"
  },
  "stories": [
   {
@@ -3067,6 +3067,48 @@
  ],
  "roundup": [
   {
+   "id": "somalia-closed-list-election-laws",
+   "where": "Somalia",
+   "region": "africa",
+   "title": "Somalia's parliament passes closed-list election laws as 102 opposition members boycott",
+   "text": "A joint sitting in Mogadishu on Wednesday passed amendments to the election and party laws, moving to party-list voting; the party law passed 169 to 2 and the election law 167 to 3. More than 100 opposition lawmakers stayed away, saying procedure was broken and mandates have expired; the leaders of both houses say joint sittings are allowed, and Puntland and Jubaland reject the process.",
+   "countries": [
+    "Somalia"
+   ],
+   "links": [
+    {
+     "outlet": "Dawan Africa",
+     "url": "https://www.dawan.africa/news/102-opposition-lawmakers-boycott-parliament-as-election-laws-passed",
+     "title": "102 opposition lawmakers boycott parliament as election laws passed"
+    },
+    {
+     "outlet": "Rio Times",
+     "url": "https://www.riotimesonline.com/somalia-parliament-backs-party-list-voting-law/",
+     "title": "Somalia parliament backs party list voting law"
+    }
+   ],
+   "place": {
+    "lon": 45.34,
+    "lat": 2.05,
+    "label": "Mogadishu",
+    "span": 12,
+    "highlight": [
+     "Somalia"
+    ],
+    "secondary": [
+     "Ethiopia",
+     "Kenya"
+    ]
+   },
+   "published": "2026-12-18T08:07:00Z",
+   "updated": "2026-12-18T08:07:00Z",
+   "image": {
+    "file": "images/somalia-closed-list-election-laws.jpg",
+    "caption": "Mogadishu (archive photo)",
+    "credit": "Abdi maxamed / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
    "id": "us-doj-defies-epstein-files-law",
    "where": "United States",
    "text": "After the House (415–5) and Senate (98–1) overrode Trump's veto, Attorney-General Todd Blanche said parts of the Epstein files law are unconstitutional and the Justice Department will not comply with them; the law lets survivors and state attorneys-general sue over withheld files. It is the first override of Trump's second term.",
@@ -4399,43 +4441,6 @@
     "file": "images/new-zealand-cyber-stockpile-advice.jpg",
     "caption": "Statue in the Parliament grounds, Wellington (archive photo)",
     "credit": "russellstreet / Wikimedia Commons, CC BY-SA 2.0"
-   }
-  },
-  {
-   "id": "ghana-parliament-passes-anti-lgbtq-bill-again",
-   "where": "Ghana",
-   "title": "Ghana's parliament passes anti-LGBTQ bill again; President Mahama has said he will sign",
-   "text": "On Monday, MPs passed the revised Human Sexual Rights and Family Values Bill by voice vote, PinkNews reports; it provides two to three years in prison for LGBTQ+ people and three to five for 'promotion', and needs the president's assent. Rights groups say it criminalises speech and support, and the UN human rights office has criticised it.",
-   "countries": [
-    "Ghana"
-   ],
-   "links": [
-    {
-     "outlet": "PinkNews",
-     "url": "https://www.thepinknews.com/2026/12/14/ghana-anti-lgbtq-bill-2026-2/",
-     "title": "Ghana passes anti-LGBTQ+ bill that would jail queer people for up to three years"
-    }
-   ],
-   "place": {
-    "lon": -1.02,
-    "lat": 7.95,
-    "label": "Ghana",
-    "span": 8,
-    "highlight": [
-     "Ghana"
-    ],
-    "secondary": [
-     "Togo",
-     "Côte d'Ivoire",
-     "Burkina Faso"
-    ]
-   },
-   "published": "2026-12-16T20:07:00Z",
-   "updated": "2026-12-16T20:07:00Z",
-   "image": {
-    "file": "images/ghana-parliament-passes-anti-lgbtq-bill-again.jpg",
-    "caption": "Accra, Ghana (archive photo)",
-    "credit": "Amoat7 / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
