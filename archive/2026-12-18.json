@@ -73,6 +73,138 @@
    },
    "published": "2026-12-16T15:07:00Z",
    "updated": "2026-12-16T15:07:00Z"
+  },
+  {
+   "id": "afd-siegmund-saxony-anhalt-remigration",
+   "score": 22,
+   "kicker": "Europe · Germany",
+   "status": "Developing",
+   "title": "Saxony-Anhalt's AfD wins vote to end public-broadcasting treaties with BSW support",
+   "facts": [
+    "On Wednesday Saxony-Anhalt's parliament voted to give notice on the state treaties that underpin public broadcasting, Swiss outlets Le Temps and RTS report. The AfD holds 39 of 83 seats, short of a majority, and the small BSW (5 seats) announced on Monday that it would back the motion, which gives it 44 votes. The notice runs to 31 December 2029; seven treaties are listed, including those on MDR, ARD, ZDF and the licence fee.",
+    "The notice alone does not end the €18.36 monthly household fee, and the MDR treaty needs a second state to terminate before the broadcaster is dissolved in its present form; Germany's constitutional court requires public-service broadcasting to be maintained, though its structure may be reformed. The other parties, which apply a 'firewall' against the AfD, back reform but oppose ending the treaties.",
+    "The vote follows premier Ulrich Siegmund's first government statement on Tuesday, which also announced a 'remigration' office, an end to church asylum and compulsory work for asylum seekers. His minority government faces a gap of almost €2bn in this year's budget; the state's AfD is classed by its domestic intelligence service as confirmed right-wing extremist."
+   ],
+   "views": [
+    {
+     "who": "Siegmund (AfD):",
+     "view": "offered every group cooperation: \"My hand is outstretched.\"",
+     "links": [
+      {
+       "outlet": "blue News (Keystone-SDA)",
+       "url": "https://www.bluewin.ch/de/news/international/remigration-genderverbot-rundfunk-aus-jetzt-macht-ulrich-siegmund-ernst-li.3712693",
+       "lang": "German",
+       "title": "Remigration, gender ban, broadcasting out: Siegmund gets serious"
+      }
+     ]
+    },
+    {
+     "who": "BSW (Saxony-Anhalt):",
+     "view": "says it backs public broadcasting 'without reservation' but not in its current form; wants a round table of citizens, media experts and MDR to design a new model, and rejects the 'firewall' as undemocratic.",
+     "links": [
+      {
+       "outlet": "The Star (Reuters)",
+       "url": "https://www.thestar.com.my/news/world/2026/12/15/far-right-afd-poised-for-first-major-policy-win-in-german-state-on-regional-broadcasting",
+       "title": "Far-right AfD poised for first major policy win in German state on regional broadcasting"
+      }
+     ]
+    },
+    {
+     "who": "CDU and other parties:",
+     "view": "favour reform of public broadcasting but oppose cancelling the treaties; the CDU offered the BSW talks on reform before the vote.",
+     "links": [
+      {
+       "outlet": "Tichys Einblick",
+       "url": "https://www.tichyseinblick.de/daili-es-sentials/bsw-sachsen-anhalt-afd-antrag-rundfunkstaatsvertraege/",
+       "lang": "German",
+       "title": "Saxony-Anhalt: BSW backs AfD motion to terminate the broadcasting treaties"
+      }
+     ]
+    },
+    {
+     "who": "Teachers' union GEW:",
+     "view": "says special classes for migrant children would breach the constitution.",
+     "links": [
+      {
+       "outlet": "blue News (Keystone-SDA)",
+       "url": "https://www.bluewin.ch/de/news/international/remigration-genderverbot-rundfunk-aus-jetzt-macht-ulrich-siegmund-ernst-li.3712693",
+       "lang": "German"
+      }
+     ]
+    },
+    {
+     "who": "German right-wing online press (Apollo News):",
+     "view": "relays the plan without rebuttal.",
+     "links": [
+      {
+       "outlet": "Apollo News",
+       "url": "https://apollo-news.net/siegmund-kuendigt-ende-der-ngo-foerderung-mehr-abschiebungen-und-neue-lehrplaene-an/",
+       "lang": "German"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "blue News (Keystone-SDA)",
+     "url": "https://www.bluewin.ch/de/news/international/remigration-genderverbot-rundfunk-aus-jetzt-macht-ulrich-siegmund-ernst-li.3712693",
+     "lang": "German"
+    },
+    {
+     "outlet": "Joyn newstime",
+     "url": "https://newstime.joyn.de/themen/afd/erster-afd-ministerpraesident-siegmund-kuendigt-erste-veraenderungen-an-229350",
+     "lang": "German"
+    },
+    {
+     "outlet": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/15/far-right-afd-poised-for-first-major-policy-win-in-german-state-on-regional-broadcasting",
+     "title": "Far-right AfD poised for first major policy win in German state on regional broadcasting"
+    },
+    {
+     "outlet": "Tichys Einblick",
+     "url": "https://www.tichyseinblick.de/daili-es-sentials/bsw-sachsen-anhalt-afd-antrag-rundfunkstaatsvertraege/",
+     "lang": "German",
+     "title": "Saxony-Anhalt: BSW backs AfD motion to terminate the broadcasting treaties"
+    }
+   ],
+   "place": {
+    "lon": 11.63,
+    "lat": 52.13,
+    "label": "Magdeburg",
+    "span": 7,
+    "highlight": [
+     "Germany"
+    ],
+    "secondary": [
+     "Poland",
+     "Czechia"
+    ]
+   },
+   "chart": {
+    "title": "Electing the premier, 2nd ballot",
+    "bars": [
+     {
+      "label": "Votes for Siegmund",
+      "value": 44,
+      "highlight": true
+     },
+     {
+      "label": "AfD seats",
+      "value": 39
+     }
+    ],
+    "mark": 42,
+    "mark_label": "majority",
+    "source": "Source: Joyn newstime; Hungarian Conservative"
+   },
+   "published": "2026-12-16T05:27:00Z",
+   "updated": "2026-12-16T18:07:00Z",
+   "image": {
+    "file": "../live/images/afd-siegmund-saxony-anhalt-remigration.jpg",
+    "caption": "Magdeburg (archive photo)",
+    "credit": "Olivier Cleynen / Wikimedia Commons, CC BY 4.0"
+   },
+   "whats_new": "On Wednesday, Saxony-Anhalt's parliament voted, with the BSW's five votes, to give notice on the public-broadcasting treaties, according to Swiss reports."
   }
  ],
  "missing": []

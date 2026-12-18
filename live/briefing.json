@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-18",
-  "updated": "2026-12-18T05:22:00Z"
+  "updated": "2026-12-18T06:08:00Z"
  },
  "stories": [
   {
@@ -794,7 +794,12 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "image": {
+    "file": "images/maduro-immunity-hearing-venezuela-releases.jpg",
+    "caption": "Caracas, Venezuela (archive photo)",
+    "credit": "Olga Berrios / Wikimedia Commons, CC BY 2.0"
+   }
   },
   {
    "id": "spain-eppo-search-vox-headquarters",
@@ -1788,138 +1793,6 @@
    "updated": "2026-12-17T01:08:00Z"
   },
   {
-   "id": "afd-siegmund-saxony-anhalt-remigration",
-   "score": 22,
-   "kicker": "Europe · Germany",
-   "status": "Developing",
-   "title": "Saxony-Anhalt's AfD wins vote to end public-broadcasting treaties with BSW support",
-   "facts": [
-    "On Wednesday Saxony-Anhalt's parliament voted to give notice on the state treaties that underpin public broadcasting, Swiss outlets Le Temps and RTS report. The AfD holds 39 of 83 seats, short of a majority, and the small BSW (5 seats) announced on Monday that it would back the motion, which gives it 44 votes. The notice runs to 31 December 2029; seven treaties are listed, including those on MDR, ARD, ZDF and the licence fee.",
-    "The notice alone does not end the €18.36 monthly household fee, and the MDR treaty needs a second state to terminate before the broadcaster is dissolved in its present form; Germany's constitutional court requires public-service broadcasting to be maintained, though its structure may be reformed. The other parties, which apply a 'firewall' against the AfD, back reform but oppose ending the treaties.",
-    "The vote follows premier Ulrich Siegmund's first government statement on Tuesday, which also announced a 'remigration' office, an end to church asylum and compulsory work for asylum seekers. His minority government faces a gap of almost €2bn in this year's budget; the state's AfD is classed by its domestic intelligence service as confirmed right-wing extremist."
-   ],
-   "views": [
-    {
-     "who": "Siegmund (AfD):",
-     "view": "offered every group cooperation: \"My hand is outstretched.\"",
-     "links": [
-      {
-       "outlet": "blue News (Keystone-SDA)",
-       "url": "https://www.bluewin.ch/de/news/international/remigration-genderverbot-rundfunk-aus-jetzt-macht-ulrich-siegmund-ernst-li.3712693",
-       "lang": "German",
-       "title": "Remigration, gender ban, broadcasting out: Siegmund gets serious"
-      }
-     ]
-    },
-    {
-     "who": "BSW (Saxony-Anhalt):",
-     "view": "says it backs public broadcasting 'without reservation' but not in its current form; wants a round table of citizens, media experts and MDR to design a new model, and rejects the 'firewall' as undemocratic.",
-     "links": [
-      {
-       "outlet": "The Star (Reuters)",
-       "url": "https://www.thestar.com.my/news/world/2026/12/15/far-right-afd-poised-for-first-major-policy-win-in-german-state-on-regional-broadcasting",
-       "title": "Far-right AfD poised for first major policy win in German state on regional broadcasting"
-      }
-     ]
-    },
-    {
-     "who": "CDU and other parties:",
-     "view": "favour reform of public broadcasting but oppose cancelling the treaties; the CDU offered the BSW talks on reform before the vote.",
-     "links": [
-      {
-       "outlet": "Tichys Einblick",
-       "url": "https://www.tichyseinblick.de/daili-es-sentials/bsw-sachsen-anhalt-afd-antrag-rundfunkstaatsvertraege/",
-       "lang": "German",
-       "title": "Saxony-Anhalt: BSW backs AfD motion to terminate the broadcasting treaties"
-      }
-     ]
-    },
-    {
-     "who": "Teachers' union GEW:",
-     "view": "says special classes for migrant children would breach the constitution.",
-     "links": [
-      {
-       "outlet": "blue News (Keystone-SDA)",
-       "url": "https://www.bluewin.ch/de/news/international/remigration-genderverbot-rundfunk-aus-jetzt-macht-ulrich-siegmund-ernst-li.3712693",
-       "lang": "German"
-      }
-     ]
-    },
-    {
-     "who": "German right-wing online press (Apollo News):",
-     "view": "relays the plan without rebuttal.",
-     "links": [
-      {
-       "outlet": "Apollo News",
-       "url": "https://apollo-news.net/siegmund-kuendigt-ende-der-ngo-foerderung-mehr-abschiebungen-und-neue-lehrplaene-an/",
-       "lang": "German"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "blue News (Keystone-SDA)",
-     "url": "https://www.bluewin.ch/de/news/international/remigration-genderverbot-rundfunk-aus-jetzt-macht-ulrich-siegmund-ernst-li.3712693",
-     "lang": "German"
-    },
-    {
-     "outlet": "Joyn newstime",
-     "url": "https://newstime.joyn.de/themen/afd/erster-afd-ministerpraesident-siegmund-kuendigt-erste-veraenderungen-an-229350",
-     "lang": "German"
-    },
-    {
-     "outlet": "The Star (Reuters)",
-     "url": "https://www.thestar.com.my/news/world/2026/12/15/far-right-afd-poised-for-first-major-policy-win-in-german-state-on-regional-broadcasting",
-     "title": "Far-right AfD poised for first major policy win in German state on regional broadcasting"
-    },
-    {
-     "outlet": "Tichys Einblick",
-     "url": "https://www.tichyseinblick.de/daili-es-sentials/bsw-sachsen-anhalt-afd-antrag-rundfunkstaatsvertraege/",
-     "lang": "German",
-     "title": "Saxony-Anhalt: BSW backs AfD motion to terminate the broadcasting treaties"
-    }
-   ],
-   "place": {
-    "lon": 11.63,
-    "lat": 52.13,
-    "label": "Magdeburg",
-    "span": 7,
-    "highlight": [
-     "Germany"
-    ],
-    "secondary": [
-     "Poland",
-     "Czechia"
-    ]
-   },
-   "chart": {
-    "title": "Electing the premier, 2nd ballot",
-    "bars": [
-     {
-      "label": "Votes for Siegmund",
-      "value": 44,
-      "highlight": true
-     },
-     {
-      "label": "AfD seats",
-      "value": 39
-     }
-    ],
-    "mark": 42,
-    "mark_label": "majority",
-    "source": "Source: Joyn newstime; Hungarian Conservative"
-   },
-   "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T18:07:00Z",
-   "image": {
-    "file": "images/afd-siegmund-saxony-anhalt-remigration.jpg",
-    "caption": "Magdeburg (archive photo)",
-    "credit": "Olivier Cleynen / Wikimedia Commons, CC BY 4.0"
-   },
-   "whats_new": "On Wednesday, Saxony-Anhalt's parliament voted, with the BSW's five votes, to give notice on the public-broadcasting treaties, according to Swiss reports."
-  },
-  {
    "id": "un-security-council-eleventh-poll-no-secretary-general",
    "score": 24,
    "kicker": "World · United Nations",
@@ -2267,7 +2140,12 @@
     ]
    },
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "image": {
+    "file": "images/pakistan-kp-missing-leaders-proof-of-life.jpg",
+    "caption": "Peshawar (archive photo)",
+    "credit": "Zafarmaini / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "croatia-blocks-montenegro-eu-chapters",
@@ -2389,7 +2267,19 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": 8.67,
+    "lat": 50.11,
+    "label": "Frankfurt",
+    "span": 12,
+    "highlight": [
+     "Germany"
+    ],
+    "secondary": [
+     "United Kingdom"
+    ]
+   }
   },
   {
    "id": "boj-raises-rate-to-1-5",
@@ -2404,7 +2294,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": 139.7,
+    "lat": 35.7,
+    "label": "Tokyo",
+    "span": 10,
+    "highlight": [
+     "Japan"
+    ]
+   }
   },
   {
    "id": "wall-street-chip-rally-december-17",
@@ -2419,7 +2318,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": -74.0,
+    "lat": 40.7,
+    "label": "New York",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "smi-ends-losing-streak-swiss-exports",
@@ -2436,7 +2344,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": 8.54,
+    "lat": 47.37,
+    "label": "Zurich",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "egypt-central-bank-holds-20",
@@ -2451,7 +2368,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": 31.2,
+    "lat": 30.04,
+    "label": "Cairo",
+    "span": 8,
+    "highlight": [
+     "Egypt"
+    ]
+   }
   },
   {
    "id": "eu-fines-tiktok-1-9-billion-addictive-design",
@@ -2698,7 +2624,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": -77.0,
+    "lat": 38.9,
+    "label": "Washington",
+    "span": 9,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "epfl-boric-acid-wood-pulping",
@@ -2713,7 +2648,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": 6.57,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 1.2,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "land-use-halves-overshoot-1-5c",
@@ -2734,7 +2678,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": 13.07,
+    "lat": 52.4,
+    "label": "Potsdam",
+    "span": 12,
+    "highlight": [
+     "Germany"
+    ]
+   }
   },
   {
    "id": "lingjing-tools-146000-years",
@@ -2749,7 +2702,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": 114.0,
+    "lat": 34.1,
+    "label": "Lingjing, Henan",
+    "span": 10,
+    "highlight": [
+     "China"
+    ]
+   }
   },
   {
    "id": "pristine-galaxy-ump-dla-1-gemini",
@@ -2769,7 +2731,16 @@
     "credit": "Photo: Denys / Wikimedia Commons, CC BY 3.0"
    },
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": -70.7,
+    "lat": -30.2,
+    "label": "Cerro Pachón",
+    "span": 12,
+    "highlight": [
+     "Chile"
+    ]
+   }
   },
   {
    "id": "nih-mouse-brain-wiring-map",
@@ -2784,7 +2755,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": -77.1,
+    "lat": 39.0,
+    "label": "Bethesda",
+    "span": 9,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "ncsc-warns-ai-agents-cyber",
@@ -2799,7 +2779,16 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "kof-ai-swiss-unemployment",
@@ -3010,7 +2999,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Justice Department says it will not comply with parts of Epstein files law",
+   "place": {
+    "lon": -77.0,
+    "lat": 38.9,
+    "label": "Washington",
+    "span": 9,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "mexico-samuel-garcia-asf-clash",
@@ -3034,7 +3033,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Nuevo León governor accused of shutting offices to dodge federal auditor",
+   "place": {
+    "lon": -100.3,
+    "lat": 25.7,
+    "label": "Monterrey",
+    "span": 8,
+    "highlight": [
+     "Mexico"
+    ]
+   }
   },
   {
    "id": "brazil-congress-overrides-lula-vetoes",
@@ -3058,7 +3067,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Brazil's Congress overrides Lula vetoes on public-sector pay raises",
+   "place": {
+    "lon": -47.9,
+    "lat": -15.8,
+    "label": "Brasília",
+    "span": 14,
+    "highlight": [
+     "Brazil"
+    ]
+   }
   },
   {
    "id": "argentina-suspends-paso-primaries",
@@ -3078,7 +3097,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Argentine deputies vote 139-113 to suspend 2027 primaries as GDP falls 1.6%",
+   "place": {
+    "lon": -58.4,
+    "lat": -34.6,
+    "label": "Buenos Aires",
+    "span": 8,
+    "highlight": [
+     "Argentina"
+    ]
+   }
   },
   {
    "id": "uk-burnham-plan-abolish-lords",
@@ -3098,7 +3127,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Burnham plans to replace the House of Lords with an elected senate",
+   "place": {
+    "lon": -0.13,
+    "lat": 51.5,
+    "label": "London",
+    "span": 6,
+    "highlight": [
+     "United Kingdom"
+    ]
+   }
   },
   {
    "id": "belgium-de-wever-snap-election",
@@ -3114,7 +3153,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "De Wever says snap election is the only option if coalition talks fail",
+   "place": {
+    "lon": 4.35,
+    "lat": 50.85,
+    "label": "Brussels",
+    "span": 4,
+    "highlight": [
+     "Belgium"
+    ]
+   }
   },
   {
    "id": "latvia-revokes-exiled-russian-journalists",
@@ -3130,7 +3179,20 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Latvia refuses residence renewals to exiled Russian journalists",
+   "place": {
+    "lon": 24.1,
+    "lat": 56.95,
+    "label": "Riga",
+    "span": 6,
+    "highlight": [
+     "Latvia"
+    ],
+    "secondary": [
+     "Russia"
+    ]
+   }
   },
   {
    "id": "romania-foils-russian-sabotage-plots",
@@ -3146,7 +3208,20 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Romania says it foiled Russian-coordinated sabotage plots",
+   "place": {
+    "lon": 26.1,
+    "lat": 44.43,
+    "label": "Bucharest",
+    "span": 8,
+    "highlight": [
+     "Romania"
+    ],
+    "secondary": [
+     "Russia"
+    ]
+   }
   },
   {
    "id": "armenia-opposition-blocks-referendum",
@@ -3163,7 +3238,20 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Armenian opposition MPs vow to block referendum Baku demands for peace treaty",
+   "place": {
+    "lon": 44.5,
+    "lat": 40.18,
+    "label": "Yerevan",
+    "span": 6,
+    "highlight": [
+     "Armenia"
+    ],
+    "secondary": [
+     "Azerbaijan"
+    ]
+   }
   },
   {
    "id": "senegal-bargny-boat-survivors",
@@ -3180,7 +3268,20 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Survivors say 219 of 395 died on migrant boat from Senegal",
+   "place": {
+    "lon": -17.2,
+    "lat": 14.7,
+    "label": "Bargny",
+    "span": 12,
+    "highlight": [
+     "Senegal"
+    ],
+    "secondary": [
+     "Mauritania"
+    ]
+   }
   },
   {
    "id": "sudan-army-bombs-rsf-nyala",
@@ -3196,7 +3297,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Sudan's army says it killed at least 150 RSF fighters in Nyala strike",
+   "place": {
+    "lon": 24.9,
+    "lat": 12.05,
+    "label": "Nyala",
+    "span": 10,
+    "highlight": [
+     "Sudan"
+    ]
+   }
   },
   {
    "id": "south-africa-lamola-g20-rebuke",
@@ -3214,7 +3325,21 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "South Africa's Lamola rebukes Nigeria and Kenya over G20 exclusion",
+   "place": {
+    "lon": 28.2,
+    "lat": -25.7,
+    "label": "Pretoria",
+    "span": 10,
+    "highlight": [
+     "South Africa"
+    ],
+    "secondary": [
+     "Nigeria",
+     "Kenya"
+    ]
+   }
   },
   {
    "id": "tunisia-december-17-march-ep",
@@ -3232,7 +3357,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Thousands march in Tunis as European Parliament demands journalists' release",
+   "place": {
+    "lon": 10.18,
+    "lat": 36.8,
+    "label": "Tunis",
+    "span": 6,
+    "highlight": [
+     "Tunisia"
+    ]
+   }
   },
   {
    "id": "israel-settlement-units-eisenkot",
@@ -3253,7 +3388,20 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Israel advances 3,104 settlement homes in the West Bank",
+   "place": {
+    "lon": 35.2,
+    "lat": 31.9,
+    "label": "West Bank",
+    "span": 5,
+    "highlight": [
+     "Palestine"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   }
   },
   {
    "id": "taiwan-porcupine-act-rate-rise",
@@ -3273,7 +3421,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "US bill on third-country arms for Taiwan goes to Trump as Taiwan raises rates",
+   "place": {
+    "lon": 121.0,
+    "lat": 23.7,
+    "label": "Taiwan",
+    "span": 8,
+    "highlight": [
+     "Taiwan"
+    ]
+   }
   },
   {
    "id": "png-papua-lng-final-investment",
@@ -3289,7 +3447,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Papua New Guinea hails $14bn Papua LNG investment decision",
+   "place": {
+    "lon": 145.0,
+    "lat": -6.3,
+    "label": "Papua New Guinea",
+    "span": 14,
+    "highlight": [
+     "Papua New Guinea"
+    ]
+   }
   },
   {
    "id": "spain-eppo-searches-vox-headquarters",
@@ -3336,8 +3504,8 @@
    "countries": [
     "Peru"
    ],
-   "title": "Landslide kills 13 in Peru's Huancavelica region and four are missing",
-   "text": "A landslide from the Aparinacu hill struck Ascensión district on Wednesday evening, burying homes; regional emergency officials count 13 dead, mostly from one family, four missing and about ten injured. Rescuers pulled a girl out alive from the mud.",
+   "title": "Landslide kills 19 in Peru's Huancavelica region as search for missing resumes",
+   "text": "A landslide from the Aparinacu hill buried more than 50 homes in Ascensión district on Wednesday evening; Peru's national emergency centre now counts 19 dead, including two children, and nine injured. Searches for the missing resume on Friday, and displaced residents are sheltered in tents.",
    "links": [
     {
      "outlet": "La República",
@@ -3350,6 +3518,11 @@
      "lang": "Spanish",
      "title": "Huancavelica tragedy: landslide destroys 23 homes, 13 dead",
      "url": "https://caretas.pe/nacional/tragedia-en-huancavelica-deslizamiento-en-el-cerro-aparinacu-destruye-23-viviendas-y-deja-13-muertos-video"
+    },
+    {
+     "outlet": "UPI",
+     "title": "Landslide kills at least 13, leaves four missing in Peru",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/latam-peru-huancavelica-landslide-rescue/4611797519853"
     }
    ],
    "place": {
@@ -3362,7 +3535,7 @@
     ]
    },
    "published": "2026-12-17T18:07:00Z",
-   "updated": "2026-12-17T18:07:00Z",
+   "updated": "2026-12-18T06:08:00Z",
    "image": {
     "file": "images/peru-huancavelica-landslide-13-dead.jpg",
     "caption": "Huancavelica area (archive photo)",
@@ -4462,6 +4635,46 @@
    },
    "published": "2026-12-17T22:07:00Z",
    "updated": "2026-12-17T22:07:00Z"
+  },
+  {
+   "id": "argentina-senate-passes-2027-budget-super-rigi",
+   "where": "Argentina",
+   "region": "americas",
+   "countries": [
+    "Argentina"
+   ],
+   "title": "Argentine Senate passes 2027 budget 44-27, plus Súper RIGI and deregulation law",
+   "text": "Overnight the Senate approved President Milei's 2027 budget by 44 votes to 27 after an agreement with universities set their funding at 9.3 trillion pesos, below the 11 trillion deputies had voted. It also passed the Súper RIGI investment regime 42-28 and the Hojarasca deregulation law 40-27; the budget and Súper RIGI return to the lower house, which the government wants to convene on 22 December.",
+   "links": [
+    {
+     "outlet": "Yahoo Noticias",
+     "lang": "Spanish",
+     "title": "Senate approves 2027 budget with 44 votes and it returns to Deputies",
+     "url": "https://es-us.noticias.yahoo.com/senado-aprob%C3%B3-presupuesto-2027-44-003000399.html"
+    },
+    {
+     "outlet": "La Nación",
+     "lang": "Spanish",
+     "title": "Ruling party wins approval of Súper RIGI and advances on Hojarasca law",
+     "url": "https://www.lanacion.com.ar/politica/el-oficialismo-consiguio-la-aprobacion-del-super-rigi-y-avanza-en-el-tratamiento-de-la-ley-de-nid18122026/"
+    }
+   ],
+   "place": {
+    "lon": -58.4,
+    "lat": -34.6,
+    "label": "Buenos Aires",
+    "span": 8,
+    "highlight": [
+     "Argentina"
+    ]
+   },
+   "image": {
+    "file": "images/argentina-senate-passes-2027-budget-super-rigi.jpg",
+    "caption": "Buenos Aires (archive photo)",
+    "credit": "Deensel / Wikimedia Commons, CC BY 2.0"
+   },
+   "published": "2026-12-18T06:08:00Z",
+   "updated": "2026-12-18T06:08:00Z"
   }
  ],
  "swiss": [
@@ -4478,7 +4691,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Parliament starts smaller army fund in 2027 without waiting for VAT vote",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "switzerland-2026-warmest-year",
@@ -4493,7 +4716,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "MeteoSwiss makes 2026 Switzerland's warmest year on record",
+   "place": {
+    "lon": 8.2,
+    "lat": 46.8,
+    "label": "Switzerland",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "swiss-exports-fall-november",
@@ -4508,7 +4741,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Swiss exports fall 1.6% in November to CHF 24.3bn",
+   "place": {
+    "lon": 8.2,
+    "lat": 46.8,
+    "label": "Switzerland",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "swiss-producer-prices-november",
@@ -4521,7 +4764,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Swiss producer and import prices rise 0.4% in November",
+   "place": {
+    "lon": 8.2,
+    "lat": 46.8,
+    "label": "Switzerland",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "national-council-eu-package-referendum",
@@ -4774,7 +5027,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Vaud committee finds 'diluted responsibilities' in tax-shield error costing CHF 203m",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 1.2,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vaud-dittli-prosecution-authorised",
@@ -4789,7 +5052,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Vaud parliament authorises criminal inquiry into minister Dittli over party account",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 1.2,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vaud-police-noisy-cars-2026",
@@ -4804,7 +5077,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Vaud police report 212 noisy or modified cars this year",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Vaud",
+    "span": 1.5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "lausanne-2027-budget-rejected",
@@ -4819,7 +5102,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Lausanne starts 2027 without a budget after council rejects it 46-45",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 0.5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "dittli-third-criminal-inquiry-authorised",
@@ -5056,7 +5349,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Colombian House gives De la Espriella six months of powers to merge state bodies",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 8,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "colombia-drone-explosives-factory-bolivar",
@@ -5071,7 +5374,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Troops dismantle drone-explosives factory in Morales, Bolívar",
+   "place": {
+    "lon": -73.9,
+    "lat": 8.3,
+    "label": "Morales, Bolívar",
+    "span": 7,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "colombia-drone-attacks-cauca-valle",
@@ -5086,7 +5399,17 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T06:08:00Z",
+   "title": "Drones hit Mercaderes police station hours after Yumbo attack kills soldier",
+   "place": {
+    "lon": -76.9,
+    "lat": 1.8,
+    "label": "Mercaderes, Cauca",
+    "span": 8,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "yumbo-army-patrol-blast-soldier-killed",
