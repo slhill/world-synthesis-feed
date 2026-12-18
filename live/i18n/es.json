@@ -1008,13 +1008,14 @@
   }
  },
  "brazil-raoni-buried": {
-  "src": "3ff0c9249a532c99",
+  "src": "3e256f520818fbb1",
   "text": {
    "where": "Brasil",
-   "text": "Raoni Metuktire, el cacique kayapó que llevó la causa de la Amazonia al mundo y colocó a Lula la banda presidencial en 2023, fue enterrado el miércoles en Capoto-Jarina. Murió el lunes a los 94 años.",
-   "links.0.title": "Muere el cacique Raoni, voz del Xingu",
-   "title": "El cacique kayapó Raoni, de 94 años, es enterrado en Mato Grosso tras su muerte el lunes",
-   "place.label": "Capoto-Jarina"
+   "text": "Raoni Metuktire, el cacique kayapó que llevó la causa de la Amazonía al mundo y entregó a Lula la banda presidencial en 2023, fue enterrado el miércoles en Capoto-Jarina. Murió el lunes a los 94 años.",
+   "links.0.title": "Muere el cacique Raoni, voz del Xingú",
+   "title": "El cacique kayapó Raoni, de 94 años, es enterrado en Mato Grosso tras morir el lunes",
+   "place.label": "Capoto-Jarina",
+   "image.caption": "Paisaje de Mato Grosso (foto de archivo)"
   }
  },
  "finland-intelligence-powers-vote": {
@@ -1038,12 +1039,13 @@
   }
  },
  "republika-srpska-igor-dodik-premier": {
-  "src": "746b5bc3a34916fb",
+  "src": "5a3a0339a583331c",
   "text": {
    "where": "Bosnia y Herzegovina",
-   "text": "Igor Dodik, hijo del inhabilitado líder nacionalista serbio Milorad Dodik, fue elegido primer ministro de la República Srpska por 54 votos a 13 y prometió expulsar al Alto Representante internacional; los opositores lo calificaron de «privatización» de la entidad.",
-   "title": "Igor Dodik elegido primer ministro de la República Srpska por 54 votos a 13",
-   "place.label": "Banja Luka"
+   "text": "Igor Dodik, hijo del líder nacionalista serbio inhabilitado Milorad Dodik, fue elegido primer ministro de la República Srpska por 54 votos contra 13, con la promesa de expulsar al Alto Representante internacional; sus detractores hablaron de «privatización» de la entidad.",
+   "title": "Igor Dodik es elegido primer ministro de la República Srpska por 54 votos a 13",
+   "place.label": "Banja Luka",
+   "image.caption": "Banja Luka (foto de archivo)"
   }
  },
  "russia-vtsiom-nuclear-poll-cadets": {
@@ -1067,30 +1069,33 @@
   }
  },
  "nigeria-plateau-massacre-arrests": {
-  "src": "e99ba38ac1975243",
+  "src": "a5a09188b7d3e114",
   "text": {
    "where": "Nigeria",
-   "text": "El DSS afirma haber detenido a siete sospechosos, entre ellos un presunto líder, por los ataques del 2 al 5 de diciembre contra aldeas mayoritariamente cristianas del estado de Plateau, que causaron al menos 134 muertos; cientos de atacantes siguen en libertad.",
+   "text": "El DSS afirma haber detenido a siete sospechosos, entre ellos un presunto líder, por los ataques del 2 al 5 de diciembre contra aldeas mayoritariamente cristianas del estado de Plateau, que dejaron al menos 134 muertos; cientos de atacantes siguen en libertad.",
    "title": "El DSS de Nigeria detiene a siete sospechosos por los ataques en Plateau que mataron a 134 personas",
-   "place.label": "Estado de Plateau"
+   "place.label": "Estado de Plateau",
+   "image.caption": "Estado de Plateau, Nigeria (foto de archivo)"
   }
  },
  "uganda-army-arrests-mugisha-muntu": {
-  "src": "340911cd970c9531",
+  "src": "7b74e0ec02d1dc5f",
   "text": {
    "where": "Uganda",
-   "text": "El ejército detuvo al líder opositor y exjefe del ejército Mugisha Muntu para someterlo a un consejo de guerra; el jefe de las fuerzas de defensa, Muhoozi Kainerugaba, dijo que habría más detenciones.",
-   "title": "El ejército de Uganda detiene al líder opositor Mugisha Muntu para un consejo de guerra",
-   "place.label": "Kampala"
+   "text": "El ejército detuvo al líder opositor y exjefe del ejército Mugisha Muntu para someterlo a un consejo de guerra; el jefe de Defensa, Muhoozi Kainerugaba, dijo que habrá más detenciones.",
+   "title": "El ejército de Uganda detiene al líder opositor Mugisha Muntu para juzgarlo en consejo de guerra",
+   "place.label": "Kampala",
+   "image.caption": "Kampala (foto de archivo)"
   }
  },
  "golan-peacekeepers-toll-disputed": {
-  "src": "91825c04919ce09d",
+  "src": "0d0eef38fab955a2",
   "text": {
    "where": "Siria · Golán",
-   "text": "Las cifras comunicadas tras el obús israelí del miércoles contra un puesto de la ONU van de dos a cuatro cascos azules nepalíes muertos; Israel dice que el proyectil se desvió y Damasco exige una retirada.",
-   "title": "Se informa de entre dos y cuatro muertos por el obús israelí contra un puesto de la ONU en el Golán",
-   "place.label": "Altos del Golán"
+   "text": "Las cifras del proyectil israelí del miércoles contra un puesto de la ONU oscilan entre dos y cuatro cascos azules nepalíes muertos; Israel dice que el disparo se desvió y Damasco exige una retirada.",
+   "title": "El balance del proyectil israelí contra un puesto de la ONU en el Golán oscila entre dos y cuatro muertos",
+   "place.label": "Altos del Golán",
+   "image.caption": "Zona del Golán (foto de archivo)"
   }
  },
  "israel-knesset-repeals-ag-law": {
@@ -1427,6 +1432,18 @@
    "links.1.title": "Cuenta de Le Centre Vaud: el fiscal general pide autorización para abrir una instrucción penal",
    "place.label": "Lausana",
    "image.caption": "Castillo de Saint-Maire, sede del gobierno de Vaud, Lausana (foto de archivo)"
+  }
+ },
+ "spain-eppo-searches-vox-headquarters": {
+  "src": "6e3e398f4e0a4237",
+  "text": {
+   "where": "España",
+   "title": "Fiscales de la UE registran la sede de Vox en Madrid por una presunta estafa de fondos europeos",
+   "text": "La policía española, en apoyo de la Fiscalía Europea, registró el jueves la sede madrileña del partido de extrema derecha Vox en una investigación por presunto fraude al presupuesto de la UE, malversación y falsificación de documentos; los fiscales pidieron además al Parlamento Europeo que levante la inmunidad del eurodiputado Jorge Buxadé. Vox tilda la investigación de política y asegura que los contratos de su personal en el Parlamento Europeo son legales.",
+   "links.0.title": "La policía española registra la sede del partido de extrema derecha Vox por una presunta estafa de fondos de la UE",
+   "links.1.title": "La policía registra la sede madrileña del partido español de extrema derecha Vox",
+   "place.label": "Madrid",
+   "image.caption": "Madrid (foto de archivo)"
   }
  }
 }

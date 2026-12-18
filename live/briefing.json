@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-17",
-  "updated": "2026-12-17T23:08:00Z"
+  "updated": "2026-12-18T00:07:00Z"
  },
  "stories": [
   {
@@ -2255,6 +2255,44 @@
  ],
  "roundup": [
   {
+   "id": "spain-eppo-searches-vox-headquarters",
+   "where": "Spain",
+   "region": "europe",
+   "countries": [
+    "Spain"
+   ],
+   "title": "EU prosecutors search Vox headquarters in Madrid over suspected EU-funds fraud",
+   "text": "Spanish police, supporting the European Public Prosecutor's Office, searched the Madrid headquarters of the far-right Vox party on Thursday in an inquiry into suspected fraud against the EU budget, embezzlement and document falsification; prosecutors also asked Parliament to lift the immunity of MEP Jorge Buxadé. Vox calls the probe politically motivated and says its European Parliament staff contracts are legal.",
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/spanish-police-search-headquarters-of-far-right-vox-party-over-suspected-eu-funds-fraud",
+     "title": "Spanish police search headquarters of far-right Vox party over suspected EU funds fraud"
+    },
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.pk/world/police-search-madrid-office-of-spanish-far-right-party-vox-3010333",
+     "title": "Police search Madrid office of Spanish far-right party Vox"
+    }
+   ],
+   "place": {
+    "lon": -3.7,
+    "lat": 40.42,
+    "label": "Madrid",
+    "span": 7,
+    "highlight": [
+     "Spain"
+    ]
+   },
+   "image": {
+    "file": "images/spain-eppo-searches-vox-headquarters.jpg",
+    "caption": "Madrid (archive photo)",
+    "credit": "Zarateman / Wikimedia Commons, CC0"
+   },
+   "published": "2026-12-18T00:07:00Z",
+   "updated": "2026-12-18T00:07:00Z"
+  },
+  {
    "id": "peru-huancavelica-landslide-13-dead",
    "where": "Peru",
    "region": "americas",
@@ -2618,6 +2656,11 @@
      "Brazil"
     ],
     "secondary": []
+   },
+   "image": {
+    "file": "images/brazil-raoni-buried.jpg",
+    "caption": "Mato Grosso landscape (archive photo)",
+    "credit": "JialiangGao / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -2716,6 +2759,11 @@
     "secondary": [
      "Serbia"
     ]
+   },
+   "image": {
+    "file": "images/republika-srpska-igor-dodik-premier.jpg",
+    "caption": "Banja Luka (archive photo)",
+    "credit": "Tomas Damjanovic Banjaluka / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -2811,6 +2859,11 @@
      "Nigeria"
     ],
     "secondary": []
+   },
+   "image": {
+    "file": "images/nigeria-plateau-massacre-arrests.jpg",
+    "caption": "Plateau State, Nigeria (archive photo)",
+    "credit": "Daudajos / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -2838,6 +2891,11 @@
      "Uganda"
     ],
     "secondary": []
+   },
+   "image": {
+    "file": "images/uganda-army-arrests-mugisha-muntu.jpg",
+    "caption": "Kampala (archive photo)",
+    "credit": "Chapelle musa / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -2871,6 +2929,11 @@
     "secondary": [
      "Israel"
     ]
+   },
+   "image": {
+    "file": "images/golan-peacekeepers-toll-disputed.jpg",
+    "caption": "Golan area (archive photo)",
+    "credit": "Almog / Wikimedia Commons, public domain"
    }
   },
   {

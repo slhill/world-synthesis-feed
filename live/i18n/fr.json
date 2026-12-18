@@ -1008,13 +1008,14 @@
   }
  },
  "brazil-raoni-buried": {
-  "src": "3ff0c9249a532c99",
+  "src": "3e256f520818fbb1",
   "text": {
    "where": "Brésil",
-   "text": "Raoni Metuktire, le chef kayapo qui a porté la cause de l'Amazonie dans le monde et remis à Lula l'écharpe présidentielle en 2023, a été inhumé mercredi à Capoto-Jarina. Il est mort lundi à 94 ans.",
+   "text": "Raoni Metuktire, le chef kayapo qui a porté la cause de l'Amazonie dans le monde et remis l'écharpe présidentielle à Lula en 2023, a été enterré mercredi à Capoto-Jarina. Il est mort lundi à 94 ans.",
    "links.0.title": "Mort du chef Raoni, voix du Xingu",
    "title": "Le chef kayapo Raoni, 94 ans, est inhumé au Mato Grosso après sa mort lundi",
-   "place.label": "Capoto-Jarina"
+   "place.label": "Capoto-Jarina",
+   "image.caption": "Paysage du Mato Grosso (photo d'archives)"
   }
  },
  "finland-intelligence-powers-vote": {
@@ -1038,12 +1039,13 @@
   }
  },
  "republika-srpska-igor-dodik-premier": {
-  "src": "746b5bc3a34916fb",
+  "src": "5a3a0339a583331c",
   "text": {
    "where": "Bosnie-Herzégovine",
-   "text": "Igor Dodik, fils du dirigeant nationaliste serbe frappé d'inéligibilité Milorad Dodik, a été élu Premier ministre de la République serbe de Bosnie par 54 voix contre 13 et a promis d'évincer le haut représentant international ; ses opposants ont dénoncé une « privatisation » de l'entité.",
-   "title": "Igor Dodik élu Premier ministre de la République serbe de Bosnie par 54 voix contre 13",
-   "place.label": "Banja Luka"
+   "text": "Igor Dodik, fils du dirigeant nationaliste serbe frappé d'inéligibilité Milorad Dodik, a été élu Premier ministre de la Republika Srpska par 54 voix contre 13, promettant d'évincer le Haut Représentant international ; ses opposants dénoncent une « privatisation » de l'entité.",
+   "title": "Igor Dodik élu Premier ministre de la Republika Srpska par 54 voix contre 13",
+   "place.label": "Banja Luka",
+   "image.caption": "Banja Luka (photo d'archives)"
   }
  },
  "russia-vtsiom-nuclear-poll-cadets": {
@@ -1067,30 +1069,33 @@
   }
  },
  "nigeria-plateau-massacre-arrests": {
-  "src": "e99ba38ac1975243",
+  "src": "a5a09188b7d3e114",
   "text": {
    "where": "Nigeria",
-   "text": "Le DSS affirme avoir arrêté sept suspects, dont un chef présumé, après les attaques des 2 au 5 décembre contre des villages majoritairement chrétiens de l'État du Plateau, qui ont fait au moins 134 morts ; des centaines d'assaillants sont toujours en fuite.",
-   "title": "Le DSS nigérian arrête sept suspects après les attaques de l'État du Plateau qui ont fait 134 morts",
-   "place.label": "État du Plateau"
+   "text": "Le DSS affirme avoir arrêté sept suspects, dont un chef présumé, après les attaques du 2 au 5 décembre contre des villages majoritairement chrétiens de l'État du Plateau, qui ont fait au moins 134 morts ; des centaines d'assaillants sont toujours en fuite.",
+   "title": "Le DSS nigérian arrête sept suspects après les attaques dans l'État du Plateau qui ont fait 134 morts",
+   "place.label": "État du Plateau",
+   "image.caption": "État du Plateau, Nigeria (photo d'archives)"
   }
  },
  "uganda-army-arrests-mugisha-muntu": {
-  "src": "340911cd970c9531",
+  "src": "7b74e0ec02d1dc5f",
   "text": {
    "where": "Ouganda",
-   "text": "L'armée a arrêté l'opposant et ancien chef d'état-major Mugisha Muntu pour le traduire en cour martiale ; le chef des forces de défense, Muhoozi Kainerugaba, a annoncé d'autres arrestations.",
-   "title": "L'armée ougandaise arrête l'opposant Mugisha Muntu en vue d'une cour martiale",
-   "place.label": "Kampala"
+   "text": "L'armée a arrêté l'opposant et ancien chef d'état-major Mugisha Muntu pour le déférer devant un tribunal militaire ; le chef des armées, Muhoozi Kainerugaba, annonce d'autres arrestations.",
+   "title": "L'armée ougandaise arrête l'opposant Mugisha Muntu pour le juger en cour martiale",
+   "place.label": "Kampala",
+   "image.caption": "Kampala (photo d'archives)"
   }
  },
  "golan-peacekeepers-toll-disputed": {
-  "src": "91825c04919ce09d",
+  "src": "0d0eef38fab955a2",
   "text": {
    "where": "Syrie · Golan",
-   "text": "Les bilans rapportés après le tir d'obus israélien de mercredi sur un poste de l'ONU vont de deux à quatre Casques bleus népalais tués ; Israël affirme que l'obus s'est égaré, et Damas exige un retrait.",
-   "title": "Le bilan du tir d'obus israélien sur un poste de l'ONU au Golan est donné entre deux et quatre morts",
-   "place.label": "Plateau du Golan"
+   "text": "Le bilan de l'obus israélien tiré mercredi sur un poste de l'ONU varie de deux à quatre Casques bleus népalais tués ; Israël affirme que le tir a dévié, et Damas exige un retrait.",
+   "title": "Le bilan de l'obus israélien sur un poste de l'ONU au Golan varie de deux à quatre morts",
+   "place.label": "Plateau du Golan",
+   "image.caption": "Région du Golan (photo d'archives)"
   }
  },
  "israel-knesset-repeals-ag-law": {
@@ -1427,6 +1432,18 @@
    "links.1.title": "Compte du Centre Vaud : le procureur général demande l'autorisation d'ouvrir une instruction pénale",
    "place.label": "Lausanne",
    "image.caption": "Château Saint-Maire, siège du gouvernement vaudois, Lausanne (photo d'archives)"
+  }
+ },
+ "spain-eppo-searches-vox-headquarters": {
+  "src": "6e3e398f4e0a4237",
+  "text": {
+   "where": "Espagne",
+   "title": "Le Parquet européen perquisitionne le siège de Vox à Madrid pour une fraude présumée aux fonds européens",
+   "text": "La police espagnole, en appui du Parquet européen, a perquisitionné jeudi le siège madrilène du parti d'extrême droite Vox dans une enquête pour fraude présumée au budget de l'UE, détournement de fonds publics et falsification de documents ; les procureurs ont aussi demandé au Parlement européen de lever l'immunité de l'eurodéputé Jorge Buxadé. Vox dénonce une enquête politique et affirme que les contrats de son personnel au Parlement européen sont légaux.",
+   "links.0.title": "La police espagnole perquisitionne le siège du parti d'extrême droite Vox pour une fraude présumée aux fonds de l'UE",
+   "links.1.title": "La police perquisitionne le siège madrilène du parti espagnol d'extrême droite Vox",
+   "place.label": "Madrid",
+   "image.caption": "Madrid (photo d'archives)"
   }
  }
 }
