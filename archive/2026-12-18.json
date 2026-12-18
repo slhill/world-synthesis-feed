@@ -492,7 +492,447 @@
    },
    "published": "2026-12-17T01:08:00Z",
    "updated": "2026-12-17T01:08:00Z"
+  },
+  {
+   "id": "drc-ebola-beni-protests",
+   "score": 31,
+   "kicker": "Africa · DR Congo",
+   "status": "New",
+   "title": "Ebola protests paralyse Beni as Congo's toll nears 6,700",
+   "facts": [
+    "Police fired warning shots on Wednesday to break up protests in Beni, North Kivu, after civil-society groups called a \"dead city\" day over the handling of the Ebola epidemic; protesters blocked roads and burned market stalls. Beni is now the outbreak's hotspot, with 1,392 cases, 907 deaths and 10–30 new cases a day, and response workers there struck on Monday over unpaid bonuses. Elsewhere, a treatment centre at Bafwasende in Tshopo province was set on fire on 11 December, the UN reported. Nationally 13,346 cases and 6,678 deaths have been recorded since mid-May, according to AFP.",
+    "More than 60% of deaths happen outside treatment centres. The WHO says fighting in Ituri is pushing cases back up, and its chief Tedros has asked the Security Council for a six-month humanitarian truce."
+   ],
+   "views": [
+    {
+     "who": "Beni residents (protest spokesman, via AFP):",
+     "view": "say people obeyed the rules for six months while deaths kept rising, and demand that schools, churches and bars close.",
+     "links": [
+      {
+       "outlet": "Africa Radio (AFP)",
+       "url": "https://www.africaradio.com/actualite-117881-rdc-a-beni-la-police-disperse-des-manifestations-contre-la-gestion-d-ebola",
+       "title": "In Beni, police disperse protests over Ebola handling",
+       "lang": "French"
+      }
+     ]
+    },
+    {
+     "who": "Congolese state agency (ACP):",
+     "view": "puts the stress on community vigilance and on fighting rumours after attacks on health centres in Beni.",
+     "links": [
+      {
+       "outlet": "ACP (state)",
+       "url": "https://acp.cd/province/ebola-a-beni-appel-contre-les-fausses-informations-apres-lattaque-dun-hopital/",
+       "title": "Ebola in Beni: appeal against false information after hospital attack",
+       "lang": "French"
+      }
+     ]
+    },
+    {
+     "who": "WHO (via Al Jazeera, Qatar):",
+     "view": "says armed conflict makes containment \"nearly impossible\" and that supplies were cut on a key Ituri road for two weeks.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+       "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns"
+      }
+     ]
+    },
+    {
+     "who": "Pan-African press (AFREEQUE):",
+     "view": "focuses on the fatality rate, now about one in two, and on deaths at home.",
+     "links": [
+      {
+       "outlet": "AFREEQUE",
+       "url": "https://afreeque.com/en/news/ebola-death-rate-in-dr-congo-reaches-50",
+       "title": "Ebola death rate in DR Congo reaches 50%"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Africa Radio (AFP)",
+     "url": "https://www.africaradio.com/actualite-117881-rdc-a-beni-la-police-disperse-des-manifestations-contre-la-gestion-d-ebola",
+     "lang": "French"
+    },
+    {
+     "outlet": "AFREEQUE",
+     "url": "https://afreeque.com/en/news/ebola-death-rate-in-dr-congo-reaches-50"
+    },
+    {
+     "outlet": "Chattanooga Times Free Press (AP)",
+     "url": "https://www.timesfreepress.com/news/2026/dec/11/ebola-outbreak-in-congo-tops-13000-confirmed-cases/",
+     "title": "Ebola outbreak in Congo tops 13,000 confirmed cases"
+    }
+   ],
+   "place": {
+    "lon": 29.47,
+    "lat": 0.49,
+    "label": "Beni",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda",
+     "Rwanda"
+    ],
+    "extra": [
+     {
+      "lon": 30.25,
+      "lat": 1.56,
+      "label": "Bunia"
+     }
+    ]
+   },
+   "line": {
+    "title": "Ebola deaths in DR Congo, cumulative",
+    "points": [
+     {
+      "x": "2 Dec",
+      "y": 6209
+     },
+     {
+      "x": "11 Dec",
+      "y": 6495
+     },
+     {
+      "x": "13 Dec",
+      "y": 6635
+     },
+     {
+      "x": "16 Dec",
+      "y": 6678,
+      "label": "6,678"
+     }
+    ],
+    "source": "Source: WHO via Al Jazeera; AFP; health ministry via AFREEQUE"
+   },
+   "image": {
+    "file": "../live/images/beni.jpg",
+    "caption": "The main road through Beni, North Kivu, now the centre of Congo's Ebola epidemic",
+    "credit": "Photo: Razdagger / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-17T05:35:00Z",
+   "updated": "2026-12-17T05:35:00Z"
+  },
+  {
+   "id": "south-africa-concourt-rape-consent-ruling",
+   "score": 23,
+   "kicker": "Africa · South Africa",
+   "status": "New",
+   "title": "South Africa's top court rules that freezing is not consent",
+   "facts": [
+    "The Constitutional Court on Tuesday struck down parts of the 2007 Sexual Offences Act that let an accused escape conviction by saying he believed the woman had consented; freezing or failing to resist, it held, is not consent. The case was brought by a woman whose attacker was acquitted after she froze, with the Embrace Project. Justice Leona Theron wrote the judgment; Parliament has two years to amend the law.",
+    "Police figures for July–September alone record almost 10,000 rapes, more than 4,300 of them against children."
+   ],
+   "views": [
+    {
+     "who": "Survivors' groups (Embrace Project):",
+     "view": "welcome a judgment summed up as \"consent is not silence\"; no government reaction was found.",
+     "links": [
+      {
+       "outlet": "Club of Mozambique",
+       "url": "https://clubofmozambique.com/news/south-africas-top-court-strikes-down-rape-law-in-landmark-ruling-on-consent/",
+       "title": "South Africa's top court strikes down rape law in landmark ruling on consent"
+      }
+     ]
+    },
+    {
+     "who": "South African press (EWN):",
+     "view": "framed it beforehand as a landmark test of how courts judge consent.",
+     "links": [
+      {
+       "outlet": "EWN",
+       "url": "https://www.ewn.co.za/2026/12/14/constitutional-court-set-to-deliver-landmark-ruling-on-consent-test-in-south-african-rape-cases",
+       "title": "Constitutional Court set to deliver landmark ruling on consent test"
+      }
+     ]
+    },
+    {
+     "who": "Legal camp (The Citizen, hearing report):",
+     "view": "recalls that rights lawyers at CALS had asked the court to drop consent altogether for a test based on coercion.",
+     "links": [
+      {
+       "outlet": "The Citizen",
+       "url": "https://www.citizen.co.za/news/south-africa/courts/concourt-sexual-offences-act-consent-invalid"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Club of Mozambique (Lusa)",
+     "url": "https://clubofmozambique.com/news/south-africas-top-court-strikes-down-rape-law-in-landmark-ruling-on-consent/"
+    },
+    {
+     "outlet": "AllAfrica",
+     "url": "https://allafrica.com/stories/202612160166.html"
+    },
+    {
+     "outlet": "EWN",
+     "url": "https://www.ewn.co.za/2026/12/14/constitutional-court-set-to-deliver-landmark-ruling-on-consent-test-in-south-african-rape-cases"
+    }
+   ],
+   "place": {
+    "lon": 28.04,
+    "lat": -26.2,
+    "label": "Johannesburg",
+    "span": 18,
+    "highlight": [
+     "South Africa"
+    ],
+    "secondary": [
+     "Lesotho",
+     "eSwatini"
+    ]
+   },
+   "stats": [
+    {
+     "value": "~10,000",
+     "label": "rapes reported, Jul–Sep 2026"
+    },
+    {
+     "value": "4,300+",
+     "label": "of the victims were under 18"
+    },
+    {
+     "value": "2 years",
+     "label": "for Parliament to amend the law"
+    }
+   ],
+   "image": {
+    "file": "../live/images/concourt.jpg",
+    "caption": "The courtroom of the Constitutional Court on Constitution Hill, Johannesburg",
+    "credit": "Photo: Stefan Schäfer, Lich / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-17T05:35:00Z",
+   "updated": "2026-12-17T05:35:00Z"
+  },
+  {
+   "id": "myanmar-sagaing-villages-burned-wetlet",
+   "score": 21,
+   "kicker": "Asia · Myanmar",
+   "status": "New",
+   "title": "Myanmar army burns villages to open a Sagaing road",
+   "facts": [
+    "About 800 soldiers of the 33rd Light Infantry Division and Central Command are advancing in two columns through eastern Wetlet township to secure the Sagaing–Shwebo road, The Irrawaddy reports. Troops raided four villages in a single day and seized about a dozen villagers; people from at least 15 villages have fled.",
+    "Four airstrikes backed the advance in a single day."
+   ],
+   "views": [
+    {
+     "who": "Exile press (The Irrawaddy):",
+     "view": "describes a scorched-earth push to reopen a supply road through resistance-held country.",
+     "links": [
+      {
+       "outlet": "The Irrawaddy",
+       "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html",
+       "title": "Thousands flee as Myanmar regime burns villages in push for key Sagaing road"
+      }
+     ]
+    },
+    {
+     "who": "Local resistance sources (via The Irrawaddy):",
+     "view": "supply the troop numbers and air sorties; we found no junta account of the operation.",
+     "links": [
+      {
+       "outlet": "The Irrawaddy",
+       "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html"
+    }
+   ],
+   "place": {
+    "lon": 95.85,
+    "lat": 22.35,
+    "label": "Wetlet",
+    "span": 9,
+    "highlight": [
+     "Myanmar"
+    ],
+    "extra": [
+     {
+      "lon": 95.98,
+      "lat": 21.88,
+      "label": "Sagaing"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "~800",
+     "label": "troops in the offensive"
+    },
+    {
+     "value": "15+",
+     "label": "villages emptied"
+    },
+    {
+     "value": "4",
+     "label": "airstrikes in one day"
+    }
+   ],
+   "published": "2026-12-17T05:35:00Z",
+   "updated": "2026-12-17T05:35:00Z",
+   "image": {
+    "file": "../live/images/myanmar-sagaing-villages-burned-wetlet.jpg",
+    "caption": "Landscape in Sagaing Region (archive photo)",
+    "credit": "YashiWong / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "eu-parliament-relaxes-2035-car-ban",
+   "score": 19,
+   "kicker": "Europe · Climate & industry",
+   "status": "Council next",
+   "title": "European Parliament votes to soften the 2035 combustion-engine ban",
+   "facts": [
+    "MEPs voted 363–189, with 102 abstentions, to cut the 2035 CO2 target for new cars from 100% to 87.5%, or 95% with credits for EU-made green steel. The EPP, Socialists and Renew backed it; Greens, the Left and the Patriots opposed it. Member states must still agree."
+   ],
+   "views": [
+    {
+     "who": "Centre-right (EPP, Massimiliano Salini):",
+     "view": "says the group kept its promise to reverse the ban.",
+     "links": [
+      {
+       "outlet": "Brussels Signal",
+       "url": "https://brusselssignal.eu/2026/12/european-parliament-votes-to-drop-eus-flagship-2035-combustion-engine-ban/",
+       "title": "European Parliament votes to drop EU's flagship 2035 combustion-engine ban"
+      }
+     ]
+    },
+    {
+     "who": "Right-leaning press (Brussels Signal):",
+     "view": "calls it the ban being dropped; the Patriots wanted more.",
+     "links": [
+      {
+       "outlet": "Brussels Signal",
+       "url": "https://brusselssignal.eu/2026/12/european-parliament-votes-to-drop-eus-flagship-2035-combustion-engine-ban/"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Brussels Signal",
+     "url": "https://brusselssignal.eu/2026/12/european-parliament-votes-to-drop-eus-flagship-2035-combustion-engine-ban/"
+    },
+    {
+     "outlet": "BusinessNow",
+     "url": "https://businessnow.mt/european-parliament-backs-relaxation-of-2035-petrol-and-diesel-car-ban/"
+    }
+   ],
+   "place": {
+    "lon": 7.75,
+    "lat": 48.58,
+    "label": "Strasbourg",
+    "span": 16,
+    "highlight": [
+     "France",
+     "Germany"
+    ],
+    "secondary": [
+     "Belgium",
+     "Italy",
+     "Spain"
+    ]
+   },
+   "stats": [
+    {
+     "value": "363–189",
+     "label": "MEPs' vote, 102 abstentions"
+    },
+    {
+     "value": "87.5%",
+     "label": "new 2035 CO2 cut for cars, was 100%"
+    }
+   ],
+   "published": "2026-12-17T05:35:00Z",
+   "updated": "2026-12-17T05:35:00Z",
+   "image": {
+    "file": "../live/images/eu-parliament-relaxes-2035-car-ban.jpg",
+    "caption": "Strasbourg, seat of the European Parliament (archive photo)",
+    "credit": "Jonathan Martz / Wikimedia Commons, CC BY-SA 3.0"
+   }
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "ethiopia-sudan-border-buildup-warning",
+   "where": "Ethiopia · Sudan border",
+   "title": "Western and Arab states warn of fighters massing on the Ethiopia–Sudan border",
+   "text": "The G7 ambassadors, joined by Sweden and the EU, warned on Wednesday of fighters and heavy weapons gathering along the Ethiopia–Sudan border, a day after eight states including Egypt, Saudi Arabia, Qatar and Türkiye raised alarm over Sudan's Blue Nile State, where about 100,000 people were recently displaced. Egypt, Sudan and Eritrea met in Cairo to condemn drone attacks by an unnamed neighbour. No Ethiopian reply was reported.",
+   "why": "Sudan already accuses Ethiopia of launching drones at Khartoum; a border war would join two of Africa's worst crises.",
+   "evidence": "Led Ethiopia's The Reporter and regional briefings; we found no wire report of the joint warning in our reading.",
+   "links": [
+    {
+     "outlet": "The Reporter (Ethiopia)",
+     "url": "https://www.thereporterethiopia.com/54076"
+    },
+    {
+     "outlet": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-wednesday-december-16-2026/",
+     "title": "Morning brief, 16 December"
+    }
+   ],
+   "place": {
+    "lon": 34.8,
+    "lat": 11.3,
+    "label": "Blue Nile",
+    "span": 16,
+    "highlight": [
+     "Ethiopia",
+     "Sudan"
+    ],
+    "secondary": [
+     "Eritrea",
+     "S. Sudan"
+    ]
+   },
+   "published": "2026-12-17T05:35:00Z",
+   "updated": "2026-12-17T05:35:00Z",
+   "image": {
+    "file": "../live/images/ethiopia-sudan-border-buildup-warning.jpg",
+    "caption": "Blue Nile region (archive photo)",
+    "credit": "Mustafa Barrin / Wikimedia Commons, CC0"
+   }
+  },
+  {
+   "id": "mozambique-mondlane-trial-closing",
+   "where": "Mozambique · Maputo",
+   "title": "Mondlane's terrorism trial nears its verdict in Maputo",
+   "text": "The Supreme Court closed witness hearings in the trial of opposition leader Venâncio Mondlane, who faces five charges including terrorism over the protests after the October 2024 election, in which more than 400 people died. A former interior minister testified for some ten hours, called Mondlane the \"intellectual author\" of the violence and said 22 police were killed. Closing arguments are set for Monday.",
+   "why": "The verdict will shape whether Mozambique's main opposition figure can stay in politics.",
+   "evidence": "Followed closely by Lusa and Mozambican outlets; barely reported by international media.",
+   "links": [
+    {
+     "outlet": "Club of Mozambique (Lusa)",
+     "url": "https://clubofmozambique.com/news/mondlane-trial-supreme-court-concludes-witness-hearings-schedules-closing-arguments-for-monday/"
+    }
+   ],
+   "place": {
+    "lon": 32.57,
+    "lat": -25.97,
+    "label": "Maputo",
+    "span": 16,
+    "highlight": [
+     "Mozambique"
+    ],
+    "secondary": [
+     "South Africa",
+     "eSwatini"
+    ]
+   },
+   "published": "2026-12-17T05:35:00Z",
+   "updated": "2026-12-17T05:35:00Z"
+  }
+ ]
 }
