@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-18",
-  "updated": "2026-12-18T20:14:00Z"
+  "updated": "2026-12-18T21:08:00Z"
  },
  "stories": [
   {
@@ -347,6 +347,98 @@
      "text": "On Tuesday afternoon, the largest prisoner exchange of the war began in Belarus, with more than 3,000 prisoners due to be freed over two days."
     }
    ]
+  },
+  {
+   "id": "congo-ebola-bundibugyo-13000-cases-worst-outbreak",
+   "score": 28,
+   "region": "africa",
+   "kicker": "Africa · Congo Ebola outbreak",
+   "status": "Month 7",
+   "title": "Congo's Ebola outbreak passes 13,000 cases and 6,500 deaths as fighting hampers response",
+   "dek": "The Bundibugyo-strain outbreak, declared in May in Ituri, is the country's deadliest of 17 and has reached 8 of 26 provinces; no approved vaccine or treatment exists.",
+   "facts": [
+    "Congo's health ministry reported 13,037 confirmed cases and 6,495 deaths in data released on 11 December, seven months after the outbreak was declared in Ituri province in mid-May, according to Al Jazeera. Swiss broadcaster SRF said on Friday that the toll was close to 7,000 dead. It is the country's deadliest Ebola outbreak and, on current trends, could pass the 2014–2016 West African epidemic, which killed about 11,000 people.",
+    "The strain is Bundibugyo, for which no approved vaccine or treatment exists, though several clinical trials are under way. The virus has reached 8 of Congo's 26 provinces. North Kivu now accounts for more than half of new cases, infections are still rising in Ituri, and four provinces have reported no cases for 42 days.",
+    "The WHO says fighting in Ituri cut seven health zones off from aid for about two weeks, stopping teams from tracing 1,000 contacts, testing and carrying out safe burials. Director-General Tedros Adhanom Ghebreyesus warned that violence could make containment \"nearly impossible\" and the WHO urged the UN to press for a truce in eastern Congo. The true toll may be higher because patients in conflict zones are hard to track."
+   ],
+   "views": [
+    {
+     "who": "WHO:",
+     "view": "says relentless fighting in eastern Congo is actively derailing the Ebola response and calls for a truce so health workers can reach affected areas.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+       "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
+      }
+     ]
+    },
+    {
+     "who": "Congolese and French-language press (allAfrica, Euronews French):",
+     "view": "stress the 6,000-death threshold crossed at the end of November and how rising violence slows the response.",
+     "links": [
+      {
+       "outlet": "Euronews (French)",
+       "url": "https://fr.euronews.com/2026/11/30/plus-de-6-000-morts-debola-en-rdc-une-violence-accrue-freine-la-riposte",
+       "lang": "French",
+       "title": "More than 6,000 Ebola deaths in DRC: rising violence slows the response"
+      }
+     ]
+    },
+    {
+     "who": "Swiss press (SRF):",
+     "view": "counts nearly 7,000 deaths seven months after the outbreak began, framing it as one of the largest epidemics on record."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+     "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
+    },
+    {
+     "outlet": "Daily Maverick",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-11-congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response.md",
+     "title": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response"
+    },
+    {
+     "outlet": "Euronews (French)",
+     "url": "https://fr.euronews.com/2026/11/30/plus-de-6-000-morts-debola-en-rdc-une-violence-accrue-freine-la-riposte",
+     "lang": "French",
+     "title": "More than 6,000 Ebola deaths in DRC: rising violence slows the response"
+    }
+   ],
+   "place": {
+    "lon": 29.5,
+    "lat": 1.5,
+    "label": "Ituri and North Kivu",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda",
+     "Rwanda",
+     "S. Sudan"
+    ]
+   },
+   "stats": [
+    {
+     "value": "13,037",
+     "label": "confirmed cases (11 Dec)"
+    },
+    {
+     "value": "6,495",
+     "label": "deaths (11 Dec)"
+    },
+    {
+     "value": "8 of 26",
+     "label": "provinces affected"
+    }
+   ],
+   "whats_new": "On Friday 18 December Swiss broadcaster SRF put the death toll near 7,000, seven months after the outbreak began.",
+   "published": "2026-12-18T21:07:00Z",
+   "updated": "2026-12-18T21:07:00Z"
   },
   {
    "id": "lebanon-unifil-end-hezbollah-us-plan",
