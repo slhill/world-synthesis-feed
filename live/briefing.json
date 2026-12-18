@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-18",
-  "updated": "2026-12-18T19:07:00Z"
+  "updated": "2026-12-18T20:14:00Z"
  },
  "stories": [
   {
@@ -352,13 +352,35 @@
    "id": "lebanon-unifil-end-hezbollah-us-plan",
    "score": 26,
    "kicker": "Middle East · Lebanon",
-   "status": "UN meets Friday",
-   "title": "Hezbollah rejects US plan as UNIFIL's end nears",
+   "status": "Day 1 of drawdown",
+   "title": "UN Council backs UNIFIL's phased exit by 2027; Hezbollah calls it dangerous",
    "facts": [
-    "The UN Security Council meets on Friday on a French draft for life after UNIFIL, whose mandate ends on 31 December. It confirms the 7,500-strong force's exit and defers any future UN role to March 2027.",
-    "Hezbollah called any force outside Resolution 1701 \"an occupation force\" and rejected the US \"Lebanon Sovereignty Initiative\" to disarm it, expected to be signed within two weeks. Its protests are in their fourth week as rubbish piles up in Beirut."
+    "On Friday the UN Security Council adopted a French-drafted resolution on UNIFIL's exit by 13 votes to none, with Russia and China abstaining. The mandate ends on 31 December, but the roughly 7,500 peacekeepers stay for a drawdown to be completed by the end of 2027, keeping limited tasks such as demining, supporting Lebanon's navy and liaising with the Lebanese and Israeli armies. No successor force is created, and the Council must decide by 31 March 2027 what international support Lebanon gets afterwards.",
+    "Lebanon's president Joseph Aoun and prime minister Nawaf Salam welcomed the text; Salam said it avoids a \"security vacuum\" though it falls short of Lebanon's hopes, and Aoun asked for a multinational force to cover areas UNIFIL leaves. Hezbollah called it an \"extremely dangerous turning point\" because it does not demand an Israeli withdrawal or an end to Israeli attacks, and said it would treat any foreign force deployed without national consent as an occupier. It also rejects the US \"Lebanon Sovereignty Initiative\" to disarm it, whose signing is expected within two weeks."
    ],
    "views": [
+    {
+     "who": "Lebanese government (Aoun, Salam):",
+     "view": "welcome the resolution as avoiding a security vacuum; Aoun wants it turned into Israeli withdrawal, prisoner releases and a multinational force.",
+     "links": [
+      {
+       "outlet": "Arab News Pakistan",
+       "url": "https://www.arabnews.pk/middle-east/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council-3010382",
+       "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council"
+      }
+     ]
+    },
+    {
+     "who": "Hezbollah:",
+     "view": "says the text ignores Israel's occupation of southern Lebanon and endorses government decisions it rejects; reserves the right to resist.",
+     "links": [
+      {
+       "outlet": "Yahoo News",
+       "url": "https://www.yahoo.com/news/world/articles/hezbollah-rejects-un-resolution-unifil-190322840.html",
+       "title": "Hezbollah rejects UN resolution on UNIFIL withdrawal, Aoun welcomes it"
+      }
+     ]
+    },
     {
      "who": "Al Jadeed (Lebanese TV, critical of Hezbollah):",
      "view": "calls the street crisis \"manufactured\"; says Lebanon's army rejects a direct channel to Israel's.",
@@ -399,6 +421,11 @@
     }
    ],
    "links": [
+    {
+     "outlet": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/middle-east/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council-3010382",
+     "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council"
+    },
     {
      "outlet": "AP (via WSB-TV)",
      "url": "https://www.wsbtv.com/news/world/un-proposal-confirms/4BJGLAVJVI2BNNSX2FSBDH2FCQ/",
@@ -441,25 +468,31 @@
      "text": "UNIFIL created"
     },
     {
-     "date": "26 Jun",
-     "text": "US–Israel–Lebanon framework signed"
+     "date": "16 Dec",
+     "text": "Hezbollah rejects US plan"
     },
     {
-     "date": "16 Dec",
-     "text": "Hezbollah rejects it"
+     "date": "18 Dec",
+     "text": "Council votes 13-0 on drawdown"
     },
     {
      "date": "31 Dec",
      "text": "UNIFIL mandate ends"
+    },
+    {
+     "date": "31 Mar",
+     "text": "Council to decide on later support"
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
+   "updated": "2026-12-18T20:13:00Z",
    "image": {
     "file": "images/lebanon-unifil-end-hezbollah-us-plan.jpg",
     "caption": "Tyre, southern Lebanon (archive photo)",
     "credit": "RomanDeckert / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "whats_new": "On Friday evening the Security Council adopted the French resolution 13-0 with Russia and China abstaining, confirming UNIFIL's drawdown through 2027.",
+   "region": "mena"
   },
   {
    "id": "india-chinakuri-coal-mine-blast",
@@ -2273,15 +2306,130 @@
  ],
  "roundup": [
   {
+   "id": "mauritius-uk-chagos-roadmap-two-months",
+   "where": "Mauritius",
+   "region": "africa",
+   "title": "Mauritius says it agreed a roadmap with the UK to settle the Chagos dispute",
+   "text": "Prime minister Navin Ramgoolam told parliament on Friday that a roadmap gives a credible path to a settlement within about two months; its details are not public and a Mauritian delegation is due in London around the turn of the year to finalise it. The UK suspended the 2025 treaty in April after Washington objected, and UK and US officials are to meet in January.",
+   "countries": [
+    "Mauritius",
+    "United Kingdom"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm",
+     "title": "Mauritius agrees 'roadmap' with UK over Chagos islands: PM"
+    }
+   ],
+   "place": {
+    "lon": 72.4,
+    "lat": -7.3,
+    "label": "Diego Garcia",
+    "span": 20,
+    "highlight": [
+     "Mauritius"
+    ],
+    "secondary": [
+     "United Kingdom"
+    ]
+   },
+   "published": "2026-12-18T20:13:00Z",
+   "updated": "2026-12-18T20:13:00Z"
+  },
+  {
+   "id": "zaluzhnyi-submits-resignation-uk-ambassador",
+   "where": "Ukraine",
+   "region": "europe",
+   "title": "Zaluzhnyi submits resignation as Ukraine's ambassador to Britain",
+   "text": "A spokesperson for the former army chief told Ukrainian media he has resigned and will not comment until the president decides. Zelensky's office says it has not received the resignation and had not spoken to him; no reason has been given.",
+   "countries": [
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "links": [
+    {
+     "outlet": "LB.ua",
+     "url": "https://en.lb.ua/news/2026/12/18/55228_zaluzhny_submits_resignation_uk.html",
+     "title": "Zaluzhny submits resignation as UK ambassador; presidential office denies receiving it"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
+     "title": "Ukraine's ambassador to UK Valerii Zaluzhnyi resigns"
+    }
+   ],
+   "place": {
+    "lon": -0.13,
+    "lat": 51.5,
+    "label": "London",
+    "span": 9,
+    "highlight": [
+     "United Kingdom"
+    ],
+    "secondary": [
+     "Ukraine"
+    ]
+   },
+   "published": "2026-12-18T20:13:00Z",
+   "updated": "2026-12-18T20:13:00Z",
+   "image": {
+    "file": "images/zaluzhnyi-submits-resignation-uk-ambassador.jpg",
+    "caption": "London (archive photo)",
+    "credit": "Ilya Grigorik / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "oris-sofi-tanker-drone-sulina-captain-missing",
+   "where": "Romania",
+   "region": "europe",
+   "title": "Drone sets tanker ablaze in Romanian waters; Turkish captain missing",
+   "text": "The Panama-flagged Oris Sofi, empty and bound for the Ukrainian Danube port of Izmail, was hit about six nautical miles south of the Sulina Canal; 13 of 14 crew are accounted for. Romania's deputy transport minister said the drone type is unknown, and Bucharest scrambled six jets. No one is blamed in the reporting; Russia has denied targeting Ukraine's neighbours.",
+   "countries": [
+    "Romania"
+   ],
+   "links": [
+    {
+     "outlet": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/romania-searching-missing-captain-cargo-ship-struck-drone-black-sea",
+     "title": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea"
+    }
+   ],
+   "place": {
+    "lon": 29.7,
+    "lat": 45.1,
+    "label": "Sulina",
+    "span": 8,
+    "highlight": [
+     "Romania"
+    ],
+    "secondary": [
+     "Ukraine"
+    ]
+   },
+   "published": "2026-12-18T20:13:00Z",
+   "updated": "2026-12-18T20:13:00Z",
+   "image": {
+    "file": "images/oris-sofi-tanker-drone-sulina-captain-missing.jpg",
+    "caption": "The Danube Delta, Romania (archive photo)",
+    "credit": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC / Wikimedia Commons, public domain"
+   }
+  },
+  {
    "id": "germany-bundesrat-afd-ban-review-working-group",
    "where": "Germany",
    "region": "europe",
-   "title": "German states press for a federal working group to examine banning the AfD",
-   "text": "Ten of Germany's 16 states, led by Hamburg, brought a motion to the Bundesrat on Friday asking for a federal–state working group of constitutional lawyers and domestic-intelligence officials to examine whether a ban case against the AfD would succeed, with a report due by November 2027. ZDF stresses this is not yet a ban application, which only the Federal Constitutional Court could rule on; BBC reports that the states backed the commission, while Chancellor Merz has been cool on the idea.",
+   "title": "German Bundesrat votes 12 of 16 states for a working group on banning the AfD",
+   "text": "The Bundesrat backed the ten-state motion on Friday, with Bavaria and Saxony-Anhalt, now governed by the AfD, against and Hesse and Saxony abstaining. It asks the federal government to set up a group of interior ministers, intelligence officials and legal experts to report by November 2027; Berlin has not yet agreed, and Interior Minister Dobrindt (CSU) prefers a panel of independent judges. This is a review, not a ban application, which only the Constitutional Court could decide.",
    "countries": [
     "Germany"
    ],
    "links": [
+    {
+     "outlet": "The Local Germany",
+     "url": "https://www.thelocal.de/20261218/twelve-of-16-germany-states-vote-to-look-at-banning-the-afd",
+     "title": "Twelve of 16 Germany states vote to look at banning the AfD"
+    },
     {
      "outlet": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-vorstoss-bundesrat-100.html",
@@ -2304,7 +2452,7 @@
     ]
    },
    "published": "2026-12-18T14:08:00Z",
-   "updated": "2026-12-18T14:08:00Z",
+   "updated": "2026-12-18T20:13:00Z",
    "image": {
     "file": "images/germany-bundesrat-afd-ban-review-working-group.jpg",
     "caption": "Museum Island in Berlin (archive photo)",
@@ -3039,39 +3187,6 @@
    "updated": "2026-12-17T11:08:00Z"
   },
   {
-   "id": "us-house-ndaa-rule-fails-again",
-   "where": "United States",
-   "title": "US House blocks defence bill rule 212-216 for a second week",
-   "text": "On Tuesday four Republicans joined Democrats to defeat the procedural rule for the $1.15 trillion National Defense Authorization Act, leaving the annual bill, law every year for six decades, in doubt as Congress nears its holiday recess.",
-   "countries": [
-    "United States of America"
-   ],
-   "links": [
-    {
-     "outlet": "Stars and Stripes",
-     "url": "https://www.stripes.com/theaters/us/2026-12-15/house-procedural-vote-defense-bill-fails-23770812.html",
-     "title": "House procedural vote on defense bill fails"
-    }
-   ],
-   "place": {
-    "lon": -77.01,
-    "lat": 38.89,
-    "label": "Washington, DC",
-    "span": 8,
-    "highlight": [
-     "United States of America"
-    ],
-    "secondary": []
-   },
-   "published": "2026-12-17T07:08:00Z",
-   "updated": "2026-12-17T07:08:00Z",
-   "image": {
-    "file": "images/us-house-ndaa-rule-fails-again.jpg",
-    "caption": "The US Capitol (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
    "id": "netherlands-legoland-sabotage-network-russia",
    "where": "Netherlands",
    "region": "europe",
@@ -3151,79 +3266,6 @@
     "caption": "Golan area (archive photo)",
     "credit": "Almog / Wikimedia Commons, public domain"
    }
-  },
-  {
-   "id": "tunisia-ugtt-march-finance-bill",
-   "where": "Tunisia",
-   "title": "Tunisia's UGTT union leads a Tunis march against the 2027 budget",
-   "text": "On Thursday, the 16th anniversary of the 2010 revolution, the UGTT labour union and allied rights, bar and journalist groups planned a march in Tunis against the 2027 finance bill and for the release of jailed critics. Unrest has risen: a monitoring group counted 2,882 protests in the third quarter, against 1,316 a year earlier, and the authorities have not publicly responded to the call.",
-   "countries": [
-    "Tunisia"
-   ],
-   "links": [
-    {
-     "outlet": "Maghreb Emergent",
-     "url": "https://maghrebemergent.news/fr/tunisie-ugtt-marche-17-decembre-budget-2027/",
-     "lang": "French",
-     "title": "On 17 December, sixteen years after the revolution, the UGTT and eight organisations return to the streets against the 2027 budget"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue",
-     "title": "Tunisians rally in four regions for jobs, freedom and dialogue"
-    }
-   ],
-   "place": {
-    "lon": 10.18,
-    "lat": 36.8,
-    "label": "Tunis",
-    "span": 7,
-    "highlight": [
-     "Tunisia"
-    ],
-    "secondary": [
-     "Algeria",
-     "Libya"
-    ]
-   },
-   "image": {
-    "file": "images/tunisia-ugtt-march-finance-bill.jpg",
-    "caption": "Avenue Habib Bourguiba in Tunis (archive photo)",
-    "credit": "Dacoslett / Wikimedia Commons, CC0"
-   },
-   "published": "2026-12-17T08:08:00Z",
-   "updated": "2026-12-17T08:08:00Z"
-  },
-  {
-   "id": "sudan-army-bombs-rsf-nyala-150",
-   "where": "Sudan · Darfur",
-   "title": "Sudan's army says it killed at least 150 RSF fighters in strike on Nyala",
-   "text": "A senior army source told Al Jazeera that late on Monday the army bombed a Rapid Support Forces headquarters and training site in Nyala, Darfur, killing at least 150 fighters; the RSF has not commented. Qatar and seven other Arab and Islamic states have voiced concern at the escalation, notably in Blue Nile, where about 100,000 people have fled recently.",
-   "countries": [
-    "Sudan"
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/amp/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
-     "title": "Sudan's army bombs RSF military headquarters in Nyala"
-    }
-   ],
-   "place": {
-    "lon": 24.88,
-    "lat": 12.05,
-    "label": "Nyala",
-    "span": 12,
-    "highlight": [
-     "Sudan"
-    ],
-    "secondary": [
-     "Chad",
-     "S. Sudan"
-    ]
-   },
-   "published": "2026-12-17T08:08:00Z",
-   "updated": "2026-12-17T08:08:00Z"
   },
   {
    "id": "nigeria-grid-collapse-december-17",
