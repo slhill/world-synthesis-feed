@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-18",
-  "updated": "2026-12-18T22:12:00Z"
+  "updated": "2026-12-18T23:09:00Z"
  },
  "stories": [
   {
@@ -955,6 +955,72 @@
     "file": "images/maduro-immunity-hearing-venezuela-releases.jpg",
     "caption": "Caracas, Venezuela (archive photo)",
     "credit": "Olga Berrios / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
+   "id": "mangione-sentenced-35-years-unitedhealthcare-ceo",
+   "score": 21,
+   "kicker": "United States · Thompson killing",
+   "status": "New",
+   "region": "americas",
+   "title": "Mangione gets 35 years and four months for killing UnitedHealthcare CEO",
+   "whats_new": "On Friday a federal judge in New York sentenced Luigi Mangione to 35 years and four months, above the guideline range.",
+   "facts": [
+    "A federal judge in New York sentenced Luigi Mangione, 28, on Friday to 35 years and four months in prison for stalking and fatally shooting UnitedHealthcare chief executive Brian Thompson on 4 December 2024. The term is above the 24-to-30-year guideline range. Mangione pleaded guilty to the federal stalking charges in August; prosecutors had sought life, his lawyers no more than 25 years.",
+    "At the hearing Mangione apologised to the Thompson family, citing despair over chronic pain and anger at the health insurance industry, and said the idea of himself as a hero was a grave injustice. Thompson's widow told the court the killer had murdered a man, not a symbol. A separate New York state murder case continues: a judge rejected his double-jeopardy bid on 10 December, a trial is set for 9 February and his lawyers plan to appeal."
+   ],
+   "views": [
+    {
+     "who": "US public broadcasters (PBS NewsHour, OPB):",
+     "view": "lead on the sentence exceeding the guidelines and on the family's statements that Thompson was a person rather than a symbol of corporate greed.",
+     "links": [
+      {
+       "outlet": "PBS NewsHour",
+       "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+       "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO"
+      }
+     ]
+    },
+    {
+     "who": "Prosecution:",
+     "view": "argued for life in prison and compared the crime to terrorism, a framing the defence rejected in asking for 25 years.",
+     "links": [
+      {
+       "outlet": "OPB",
+       "url": "https://www.opb.org/article/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-s-brian-thompson/",
+       "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "OPB",
+     "url": "https://www.opb.org/article/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-s-brian-thompson/",
+     "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+     "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO"
+    }
+   ],
+   "place": {
+    "lon": -74.0,
+    "lat": 40.71,
+    "label": "New York",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": []
+   },
+   "published": "2026-12-18T23:07:00Z",
+   "updated": "2026-12-18T23:07:00Z",
+   "image": {
+    "file": "images/mangione-sentenced-35-years-unitedhealthcare-ceo.jpg",
+    "caption": "Lower Manhattan (archive photo)",
+    "credit": "Daniele Pieroni / Wikimedia Commons, CC BY-SA 2.0"
    }
   },
   {
@@ -2398,6 +2464,39 @@
  ],
  "roundup": [
   {
+   "id": "trump-lee-mar-a-lago-kim-meeting-troops",
+   "where": "South Korea",
+   "region": "asia",
+   "title": "Trump says he may meet Kim Jong Un next year while hosting South Korea's Lee",
+   "text": "Speaking at Mar-a-Lago on Friday, Trump said a meeting with North Korea's leader would be scheduled sometime next year, their first in over seven years, and Yonhap and Arab News report he also called trade with South Korea unfair and threatened to pull US troops without a deal on trade and military costs. Lee said Seoul is raising defence spending.",
+   "countries": [
+    "South Korea",
+    "North Korea",
+    "United States of America"
+   ],
+   "links": [
+    {
+     "outlet": "WSLS (AP)",
+     "url": "https://www.wsls.com/news/politics/2026/12/18/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un/",
+     "title": "Trump threatens to pull US troops from South Korea unless the two countries reach a deal on trade"
+    }
+   ],
+   "place": {
+    "lon": 127.0,
+    "lat": 37.5,
+    "label": "Seoul",
+    "span": 9,
+    "highlight": [
+     "South Korea"
+    ],
+    "secondary": [
+     "North Korea"
+    ]
+   },
+   "published": "2026-12-18T23:07:00Z",
+   "updated": "2026-12-18T23:07:00Z"
+  },
+  {
    "id": "mauritius-uk-chagos-roadmap-two-months",
    "where": "Mauritius",
    "region": "africa",
@@ -3235,48 +3334,6 @@
     "caption": "The International Criminal Court, The Hague (archive photo)",
     "credit": "Olga Berrios / Wikimedia Commons, CC BY 2.0"
    }
-  },
-  {
-   "id": "eu-adopts-22nd-russia-sanctions-package",
-   "where": "European Union",
-   "region": "europe",
-   "title": "EU adopts 22nd Russia sanctions package with visa bans on combatants",
-   "text": "The EU Council adopted its 22nd package of sanctions on Russia on Thursday, TASS reports, after ministers endorsed it on 14 December. It bars visas for Russians who fought in Ukraine, restricts Russian sport, and targets crypto firms and banks accused of evading sanctions. Denmark said it was disappointed that a wider tourist-visa limit was watered down.",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "links": [
-    {
-     "outlet": "TASS (state)",
-     "url": "https://tass.com/world/2236795",
-     "title": "EU adopts its 22nd package of sanctions against Russia"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "url": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/",
-     "title": "EU ministers endorse 22nd package of Russia sanctions but Denmark disappointed"
-    }
-   ],
-   "place": {
-    "lon": 4.38,
-    "lat": 50.84,
-    "label": "Brussels",
-    "span": 14,
-    "highlight": [
-     "Belgium"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   },
-   "image": {
-    "file": "images/eu-adopts-22nd-russia-sanctions-package.jpg",
-    "caption": "Brussels, seat of the EU institutions (archive photo)",
-    "credit": "EmDee / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-17T11:08:00Z",
-   "updated": "2026-12-17T11:08:00Z"
   },
   {
    "id": "netherlands-legoland-sabotage-network-russia",
