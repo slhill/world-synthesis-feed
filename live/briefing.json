@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-18",
-  "updated": "2026-12-18T08:09:00Z"
+  "updated": "2026-12-18T09:11:00Z"
  },
  "stories": [
   {
@@ -174,10 +174,11 @@
    "score": 30,
    "kicker": "Europe · Russia–Ukraine war",
    "status": "Day 1,759",
-   "title": "Moscow calls peace this year unlikely as Russian strikes kill 12 Ukrainians",
+   "title": "Russia says Ukraine struck the Crimean Bridge again as Moscow calls peace this year unlikely",
    "dek": "Days after the war's biggest prisoner exchange, the Kremlin hardens its line and the EU tightens sanctions.",
-   "whats_new": "On Thursday Russia's OSCE envoy called peace by year-end \"extremely doubtful\", the EU adopted its 22nd sanctions package and strikes killed 12 people in Ukraine.",
+   "whats_new": "On Friday morning Crimea's Russian-installed head said Ukraine had struck the Crimean Bridge again, halting road traffic and commuter trains.",
    "facts": [
+    "Crimea's Russian-installed head Sergei Aksyonov said on Friday that Ukrainian forces struck the Crimean Bridge again, suspending road traffic; a commuter rail service between Kerch and Taman stopped and Crimea-bound trains ran up to 4.5 hours late. No damage or casualty figures were given, and Kyiv had not commented in the reports seen. Earlier strikes on the bridge came in mid-November.",
     "Russian attacks killed 12 people and injured 73 across Ukraine in a day, the Kyiv Independent reported on Thursday; 152 drones were launched overnight and power was cut in seven regions. Zelensky says Russian troops are about 23 km from Zaporizhzhia city.",
     "Russia's OSCE envoy Dmitry Polyansky called peace by year-end \"extremely doubtful\" and said Moscow would not let Kyiv's current government stay. The EU's 22nd sanctions package bans visas for Russian ex-soldiers and bars dealings with Kyrgyzstan's largest private bank, MBANK. About 700 more prisoners are due to be exchanged this month."
    ],
@@ -232,6 +233,16 @@
    ],
    "links": [
     {
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/emergencies/2237543",
+     "title": "What is known about Ukrainian attack on Crimean Bridge, with traffic halted"
+    },
+    {
+     "outlet": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/russian-war/crimean-bridge-attacked-by-missiles-aksyonov-confirms-new-strike-and-closure-50669168.html",
+     "title": "Crimean Bridge attacked by missiles, Aksyonov confirms new strike and closure"
+    },
+    {
      "outlet": "Kyiv Independent",
      "url": "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/",
      "title": "Russian attacks kill 12, injure 73 across Ukraine over past day"
@@ -240,10 +251,6 @@
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions"
-    },
-    {
-     "outlet": "TASS (state)",
-     "url": "https://tass.com/politics/2236813"
     }
    ],
    "place": {
@@ -309,8 +316,12 @@
     "credit": "Photo: Anatoliy Volkov / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-18T05:22:00Z",
+   "updated": "2026-12-18T09:07:00Z",
    "updates": [
+    {
+     "time": "2026-12-18T05:22:00Z",
+     "text": "On Thursday Russia's OSCE envoy called peace by year-end \"extremely doubtful\", the EU adopted its 22nd sanctions package and strikes killed 12 people in Ukraine."
+    },
     {
      "time": "2026-12-17T13:07:00Z",
      "text": "On Thursday, Peskov said the holiday truce does not extend to the Black Sea, while EU leaders called for safe shipping there and backed opening Ukraine's last two accession clusters by year-end."
@@ -443,16 +454,21 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "image": {
+    "file": "images/lebanon-unifil-end-hezbollah-us-plan.jpg",
+    "caption": "Tyre, southern Lebanon (archive photo)",
+    "credit": "RomanDeckert / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "india-chinakuri-coal-mine-blast",
    "score": 23,
    "kicker": "South Asia · India",
-   "status": "Day 5",
-   "title": "Rescuers recover 36 bodies from India's Chinakuri mine",
+   "status": "Day 6",
+   "title": "Rescuers recover 42 bodies from India's Chinakuri mine; about 16 still trapped",
    "facts": [
-    "Rescuers have recovered 36 bodies from the Chinakuri No 3 coal mine at Asansol, West Bengal, after Sunday's methane blast; more than 20 of the 58 trapped workers are still missing, AFP reported on Friday. The state-owned mine is run by a private operator; survivors say gas warnings were ignored.",
+    "Rescuers have brought the death toll at the Chinakuri No 3 coal mine in Asansol, West Bengal, to 42 after the 13 December methane blast, with about 16 of the roughly 58 trapped workers still unaccounted for, Business Standard reported on Friday. Teams advanced overnight to Pillar 74, about 2,990 metres from the incline mouth, and Prime Minister Narendra Modi reviewed the operation. The state-owned mine is run by a private operator; survivors say gas warnings were ignored.",
     "Chief Minister Suvendu Adhikari promised 9.7 million rupees (about $105,000) to each family; relatives gave DNA samples to identify the dead."
    ],
    "views": [
@@ -491,6 +507,11 @@
     }
    ],
    "links": [
+    {
+     "outlet": "Business Standard",
+     "url": "https://www.business-standard.com/amp/india-news/pm-reviews-bengal-chinakuri-mine-rescue-five-bodies-brought-to-surface-126121800199_1.html",
+     "title": "PM reviews Bengal mine rescue; five more bodies brought to surface"
+    },
     {
      "outlet": "Dawn (AFP)",
      "url": "https://www.dawn.com/news/2052060/toll-rises-to-36-as-18-more-bodies-found-after-mine-blast-in-india",
@@ -547,11 +568,11 @@
      },
      {
       "label": "Chinakuri 2026",
-      "value": 36,
+      "value": 42,
       "highlight": true
      }
     ],
-    "source": "Source: Al Jazeera; AFP via Dawn (2026 toll so far)"
+    "source": "Source: Al Jazeera; Business Standard (2026 toll so far)"
    },
    "image": {
     "file": "images/coal.jpg",
@@ -559,7 +580,7 @@
     "credit": "Flickr user 94088966@N00 / Wikimedia Commons, CC BY 2.0"
    },
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T09:07:00Z"
   },
   {
    "id": "sara-duterte-impeachment-verdict-senate-thursday",
@@ -567,9 +588,10 @@
    "kicker": "Southeast Asia · Philippines",
    "status": "Developing",
    "title": "Marcos to pick new vice-president after Duterte's removal",
-   "whats_new": "Marcos says he will nominate a new vice-president from Congress in the coming days; the final Senate tally was 15–4 with one abstention.",
+   "whats_new": "On Friday Sara Duterte said she accepts the Senate verdict, calling herself a \"private citizen fighting politicians\", and has not decided on a legal challenge.",
    "facts": [
-    "Sara Duterte was removed and barred for life from office, ending her 2028 bid, after the Senate convicted her 15–4, with one abstention, over unexplained wealth of ₱817m. Ferdinand Marcos Jr will nominate a successor from Congress \"in the coming days\". Her lawyers say the case rested on assumptions; about 5,000 police watched rival rallies."
+    "Sara Duterte said on Friday she accepts her removal, though she has not decided whether to challenge it in court and says there are \"many valid legal questions\", Philstar reported. The Senate convicted her 15–4, with one abstention, over unexplained wealth of ₱817m, removing her and barring her for life from office, which ends her 2028 bid.",
+    "Ferdinand Marcos Jr will nominate a successor from Congress \"in the coming days\"; the nominee needs a majority of each chamber and would serve until 30 June 2028. About 5,000 police watched rival rallies."
    ],
    "views": [
     {
@@ -605,6 +627,11 @@
     }
    ],
    "links": [
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/headlines/2026/12/18/2577680/sara-convicted-unexplained-wealth-now-private-citizen-fighting-politicians",
+     "title": "Sara, convicted of unexplained wealth, now 'private citizen fighting politicians'"
+    },
     {
      "outlet": "GMA News",
      "url": "https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/",
@@ -662,8 +689,12 @@
     "credit": "Photo: Bagoto / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-16T06:07:00Z",
-   "updated": "2026-12-18T05:22:00Z",
+   "updated": "2026-12-18T09:07:00Z",
    "updates": [
+    {
+     "time": "2026-12-18T05:22:00Z",
+     "text": "Marcos says he will nominate a new vice-president from Congress in the coming days; the final Senate tally was 15–4 with one abstention."
+    },
     {
      "time": "2026-12-17T10:07:00Z",
      "text": "On Thursday afternoon in Manila, the Senate convicted Sara Duterte by 15 votes to 5, clearing the 14 needed, according to Sunday Punch."
@@ -2151,6 +2182,90 @@
     "caption": "Abidjan, Côte d'Ivoire's economic capital (archive photo)",
     "credit": "Abiba Pauline / Wikimedia Commons, CC BY-SA 4.0"
    }
+  },
+  {
+   "id": "japan-cabinet-approves-security-overhaul-nuclear-submarine",
+   "score": 18,
+   "region": "asia",
+   "kicker": "East Asia · Japan",
+   "status": "New",
+   "title": "Japan's cabinet approves security overhaul and sets 2027 deadline on nuclear submarines",
+   "facts": [
+    "Prime Minister Sanae Takaichi's cabinet on Friday approved revised versions of Japan's three national security documents: the National Security Strategy, the National Defense Strategy and the Defense Buildup Program. Japan Times and other outlets describe it as a sweeping overhaul.",
+    "Tokyo keeps its three non-nuclear principles but drops an emergency exception that would have allowed nuclear weapons to be brought in, and stresses the US nuclear umbrella. Whether to acquire nuclear-powered submarines is to be decided in fiscal 2027, a deadline added at the request of coalition partner the Japan Innovation Party. Defence Post reports the buildup plan at about ¥66.3tn ($409bn) over fiscal 2027–2031, and China has called the spending plan \"neo-militarism\"."
+   ],
+   "views": [
+    {
+     "who": "Japanese press (Japan Times):",
+     "view": "presents the package as a major shift towards deterrence and a more proactive posture.",
+     "links": [
+      {
+       "outlet": "The Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+       "title": "Japan approves sweeping overhaul of its security policy"
+      }
+     ]
+    },
+    {
+     "who": "Chinese government (via Defence Post):",
+     "view": "condemns the spending plan as \"neo-militarism\" and has warned about Japanese nuclear ambitions.",
+     "links": [
+      {
+       "outlet": "The Defense Post",
+       "url": "https://thedefensepost.com/2026/12/17/japan-security-overhaul/",
+       "title": "Japan's ruling parties back security overhaul with 2027 nuclear sub deadline"
+      }
+     ]
+    },
+    {
+     "who": "Korean press (Seoul Economic Daily):",
+     "view": "follows Tokyo's reaffirmation of the non-nuclear principles.",
+     "links": [
+      {
+       "outlet": "Seoul Economic Daily",
+       "url": "https://en.sedaily.com/world/2026/12/16/japan-to-reaffirm-non-nuclear-principles-in-security",
+       "title": "Japan to reaffirm non-nuclear principles in security documents"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+     "title": "Japan approves sweeping overhaul of its security policy"
+    },
+    {
+     "outlet": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/17/japan-security-overhaul/",
+     "title": "Japan's ruling parties back security overhaul with 2027 nuclear sub deadline"
+    },
+    {
+     "outlet": "Dim Sum Daily",
+     "url": "https://www.dimsumdaily.hk/sanae-takaichi-cabinet-approves-updated-three-national-security-documents/",
+     "title": "Takaichi cabinet approves updated three national security documents"
+    }
+   ],
+   "place": {
+    "lon": 139.69,
+    "lat": 35.68,
+    "label": "Tokyo",
+    "span": 14,
+    "highlight": [
+     "Japan"
+    ],
+    "secondary": [
+     "China",
+     "South Korea"
+    ]
+   },
+   "published": "2026-12-18T09:07:00Z",
+   "updated": "2026-12-18T09:07:00Z",
+   "image": {
+    "file": "images/japan-cabinet-approves-security-overhaul-nuclear-submarine.jpg",
+    "caption": "The prime minister's official residence in Tokyo (archive photo)",
+    "credit": "Morio / Wikimedia Commons, CC BY-SA 3.0"
+   }
   }
  ],
  "missing": [
@@ -2196,7 +2311,12 @@
     ]
    },
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z"
+   "updated": "2026-12-18T05:22:00Z",
+   "image": {
+    "file": "images/drc-rwanda-troops-ruzizi-plain.jpg",
+    "caption": "The Ruzizi plain in the Great Lakes region (archive photo)",
+    "credit": "EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "pakistan-kp-missing-leaders-proof-of-life",
@@ -4791,6 +4911,11 @@
     "highlight": [
      "Switzerland"
     ]
+   },
+   "image": {
+    "file": "images/swiss-army-fund-vat-2028.jpg",
+    "caption": "The Federal Palace in Bern (archive photo)",
+    "credit": "Mike Lehmann, Mike Switzerland (talk) 05:54, 14 July 2010 (U / Wikimedia Commons, CC BY-SA 3.0"
    }
   },
   {
@@ -4816,6 +4941,11 @@
     "highlight": [
      "Switzerland"
     ]
+   },
+   "image": {
+    "file": "images/switzerland-2026-warmest-year.jpg",
+    "caption": "The Aletsch Glacier in the Swiss Alps (archive photo)",
+    "credit": "Robert J Heath / Wikimedia Commons, CC BY 2.0"
    }
   },
   {
