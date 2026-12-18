@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-18",
-  "updated": "2026-12-18T15:08:00Z"
+  "updated": "2026-12-18T16:12:00Z"
  },
  "stories": [
   {
@@ -4689,6 +4689,48 @@
    },
    "published": "2026-12-18T12:08:00Z",
    "updated": "2026-12-18T12:08:00Z"
+  },
+  {
+   "id": "kurils-shikotan-magnitude-7-1-quake",
+   "where": "Russia / Japan",
+   "region": "europe",
+   "title": "Magnitude 7.1 quake strikes off Russia's southern Kuril Islands; no damage reported",
+   "text": "The USGS put the quake about 75 km east-northeast of Shikotan on Friday, at 12:54 UTC, at a depth of 80 km; Japan's weather agency first gave 7.2 and recorded strong shaking in eastern Hokkaido. Japan reported no tsunami danger, a US warning for the Kurils was withdrawn, and no damage or injuries had been reported by either country when this was written.",
+   "countries": [
+    "Russia",
+    "Japan"
+   ],
+   "links": [
+    {
+     "outlet": "Yahoo News (USGS report)",
+     "url": "https://www.yahoo.com/news/world/articles/magnitude-7-1-earthquake-felt-135354970.html",
+     "title": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued"
+    },
+    {
+     "outlet": "Political.org",
+     "url": "https://political.org/2026/12/18/magnitude-7-1-earthquake-strikes-near-russias-shikotan-island-in-the-kurils-japan-reports-no-tsunami-danger/",
+     "title": "Magnitude 7.1 earthquake strikes near Russia's Shikotan Island; Japan reports no tsunami danger"
+    }
+   ],
+   "place": {
+    "lon": 147.5,
+    "lat": 43.8,
+    "label": "Shikotan",
+    "span": 14,
+    "highlight": [
+     "Russia"
+    ],
+    "secondary": [
+     "Japan"
+    ]
+   },
+   "published": "2026-12-18T16:12:00Z",
+   "updated": "2026-12-18T16:12:00Z",
+   "image": {
+    "file": "images/kurils-shikotan-magnitude-7-1-quake.jpg",
+    "caption": "Hokkaido coast (archive photo)",
+    "credit": "663highland / Wikimedia Commons, CC BY-SA 3.0"
+   }
   }
  ],
  "swiss": [
