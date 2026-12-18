@@ -175,17 +175,17 @@
   }
  },
  "week.9": {
-  "src": "979ad94341ae68c6",
+  "src": "b9202b11cbddaa8e",
   "text": {
-   "where": "Serbia",
-   "text": "Elección presidencial"
+   "where": "Líbano",
+   "text": "Expira el mandato de la FPNUL"
   }
  },
  "week.10": {
-  "src": "a16685ff28ea6aca",
+  "src": "67e6f7846efb509b",
   "text": {
-   "where": "Naciones Unidas",
-   "text": "Termina el mandato de Guterres sin sucesor"
+   "where": "Suiza",
+   "text": "Marco Chiesa entra en el Consejo Federal"
   }
  },
  "swiss_line": {
@@ -1068,7 +1068,7 @@
   }
  },
  "colombia_line": {
-  "src": "9245d9a9a75f0e51",
+  "src": "01210abaf1322212",
   "text": {
    "title": "Pesos por dólar estadounidense",
    "points.0.x": "10 dic",
@@ -1076,7 +1076,8 @@
    "points.2.x": "14 dic",
    "points.3.x": "15 dic",
    "points.4.x": "16 dic",
-   "points.4.label": "3.476"
+   "points.5.x": "17 dic",
+   "points.5.label": "3459"
   }
  },
  "eu-adopts-22nd-russia-sanctions-package": {
@@ -1468,15 +1469,16 @@
   }
  },
  "croatia-blocks-montenegro-eu-chapters": {
-  "src": "e01a5f7167493844",
+  "src": "d485cbb3c615f4f6",
   "text": {
    "where": "Montenegro · Croacia",
    "title": "Croacia bloquea los últimos pasos de la adhesión de Montenegro a la UE",
    "text": "Croacia se niega a cerrar cuatro de los seis capítulos de negociación que le quedan a Montenegro, sobre energía, medio ambiente, política exterior y presupuesto, por la frontera marítima de la bahía de Kotor y ocho exigencias vinculadas a las guerras de los años noventa, entre ellas el asedio de Dubrovnik. Zagreb rechazó la mediación de la Comisión; una conferencia de cierre el 21 de diciembre solo es posible si cede.",
-   "why": "Montenegro, favorito para entrar en la UE, necesita concluir las negociaciones en enero para firmar un tratado en junio, antes de sus elecciones.",
-   "evidence": "Abrió en medios balcánicos; en nuestra lectura, solo cobertura especializada en otros lugares.",
+   "why": "Montenegro, el favorito para entrar en la UE, necesita terminar las negociaciones en enero para firmar un tratado en junio, antes de sus elecciones.",
+   "evidence": "Lideró la prensa de los Balcanes; en el resto, solo cobertura especializada según nuestra lectura.",
    "links.0.title": "Croacia bloquea cuatro capítulos",
-   "place.label": "Bahía de Kotor"
+   "place.label": "Bahía de Kotor",
+   "image.caption": "Croacia (foto de archivo)"
   }
  },
  "ecb-hikes-boe-holds": {
@@ -1808,32 +1810,35 @@
   }
  },
  "swiss-producer-prices-november": {
-  "src": "b552459741452b57",
+  "src": "5130c7dc45dfdc34",
   "text": {
    "where": "Precios",
    "text": "Los precios de producción e importación subieron un 0,4 % en noviembre, informó la Oficina Federal de Estadística.",
    "title": "Los precios suizos de producción e importación suben un 0,4 % en noviembre",
-   "place.label": "Suiza"
+   "place.label": "Suiza",
+   "image.caption": "Zúrich (foto de archivo)"
   }
  },
  "vaud-tax-shield-coges-report": {
-  "src": "7867f9bc99d58158",
+  "src": "38e451f92d7c1318",
   "text": {
    "where": "Gran Consejo",
-   "text": "Un informe de comisión sobre el escudo fiscal mal aplicado concluye que hubo «responsabilidades diluidas» pero no engaño deliberado; la ley, mal redactada, costó hasta unos 203 millones de francos entre 2009 y 2021.",
-   "links.0.title": "Bouclier fiscal mal appliqué : une dilution des responsabilités",
+   "text": "Un informe de comisión sobre el escudo fiscal mal aplicado detecta «responsabilidades diluidas», pero no un engaño deliberado; la ley, mal redactada, costó hasta unos 203 millones de francos entre 2009 y 2021.",
+   "links.0.title": "Escudo fiscal mal aplicado: una dilución de responsabilidades",
    "title": "Una comisión de Vaud halla «responsabilidades diluidas» en el error del escudo fiscal que costó 203 millones de francos",
-   "place.label": "Lausana"
+   "place.label": "Lausana",
+   "image.caption": "Lausana (foto de archivo)"
   }
  },
  "vaud-dittli-prosecution-authorised": {
-  "src": "11aac8358740634c",
+  "src": "8b947f2f3f7da6bd",
   "text": {
    "where": "Política",
-   "text": "La mesa del Gran Consejo autorizó una investigación penal contra la consejera de Estado Valérie Dittli por una cuenta de partido de 22.000 francos alimentada por donantes del sector del vino; ella no se opone.",
-   "links.0.title": "El buró del Gran Consejo autoriza una investigación contra Valérie Dittli",
+   "text": "La mesa del Gran Consejo autorizó una investigación penal contra la consejera de Estado Valérie Dittli por una cuenta de partido de 22 000 francos alimentada por donantes del sector vinícola; ella no se opone.",
+   "links.0.title": "La mesa del Gran Consejo autoriza una investigación contra Valérie Dittli",
    "title": "El Parlamento de Vaud autoriza una investigación penal contra la ministra Dittli por una cuenta de partido",
-   "place.label": "Lausana"
+   "place.label": "Lausana",
+   "image.caption": "Lausana (foto de archivo)"
   }
  },
  "vaud-police-noisy-cars-2026": {
@@ -1956,6 +1961,22 @@
    "where": "Prensa pakistaní",
    "title": "Provincias por improvisación",
    "text": "El editorial de Dawn critica los planes contradictorios de los ministros para crear nuevas provincias, mientras el PPP advierte contra cualquier división forzada de Sindh."
+  }
+ },
+ "week.11": {
+  "src": "902f675876ea4b90",
+  "text": {
+   "where": "Kirguistán",
+   "text": "Plazo para que las empresas de la UE cierren su actividad con MBANK"
+  }
+ },
+ "swiss_chart": {
+  "src": "90d6e0019168704a",
+  "text": {
+   "title": "Noches tropicales en 2026",
+   "bars.0.label": "Locarno",
+   "bars.1.label": "Lugano",
+   "bars.2.label": "Pully (VD)"
   }
  }
 }

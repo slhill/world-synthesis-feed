@@ -175,17 +175,17 @@
   }
  },
  "week.9": {
-  "src": "979ad94341ae68c6",
+  "src": "b9202b11cbddaa8e",
   "text": {
-   "where": "Serbie",
-   "text": "Élection présidentielle"
+   "where": "Liban",
+   "text": "Le mandat de la FINUL expire"
   }
  },
  "week.10": {
-  "src": "a16685ff28ea6aca",
+  "src": "67e6f7846efb509b",
   "text": {
-   "where": "Nations unies",
-   "text": "Le mandat de Guterres s'achève sans successeur"
+   "where": "Suisse",
+   "text": "Marco Chiesa entre au Conseil fédéral"
   }
  },
  "swiss_line": {
@@ -1068,7 +1068,7 @@
   }
  },
  "colombia_line": {
-  "src": "9245d9a9a75f0e51",
+  "src": "01210abaf1322212",
   "text": {
    "title": "Pesos par dollar américain",
    "points.0.x": "10 déc.",
@@ -1076,7 +1076,8 @@
    "points.2.x": "14 déc.",
    "points.3.x": "15 déc.",
    "points.4.x": "16 déc.",
-   "points.4.label": "3 476"
+   "points.5.x": "17 déc.",
+   "points.5.label": "3 459"
   }
  },
  "eu-adopts-22nd-russia-sanctions-package": {
@@ -1468,15 +1469,16 @@
   }
  },
  "croatia-blocks-montenegro-eu-chapters": {
-  "src": "e01a5f7167493844",
+  "src": "d485cbb3c615f4f6",
   "text": {
    "where": "Monténégro · Croatie",
    "title": "La Croatie bloque les dernières étapes de l'adhésion du Monténégro à l'UE",
    "text": "La Croatie refuse de clore quatre des six chapitres de négociation restants du Monténégro, sur l'énergie, l'environnement, la politique étrangère et le budget, en raison de la frontière maritime dans la baie de Kotor et de huit exigences liées aux guerres des années 1990, dont le siège de Dubrovnik. Zagreb a rejeté la médiation de la Commission ; une conférence de clôture le 21 décembre n'est possible que si elle cède.",
-   "why": "Le Monténégro, favori pour l'adhésion à l'UE, doit terminer les négociations d'ici janvier pour signer un traité d'ici juin, avant ses élections.",
-   "evidence": "À la une de médias des Balkans ; seule une couverture spécialisée ailleurs dans nos lectures.",
+   "why": "Le Monténégro, favori pour l'adhésion à l'UE, doit terminer les négociations en janvier pour signer un traité en juin, avant ses élections.",
+   "evidence": "A fait la une de la presse des Balkans ; ailleurs, seulement une couverture spécialisée selon nos lectures.",
    "links.0.title": "La Croatie bloque quatre chapitres",
-   "place.label": "Baie de Kotor"
+   "place.label": "Baie de Kotor",
+   "image.caption": "Croatie (photo d'archive)"
   }
  },
  "ecb-hikes-boe-holds": {
@@ -1808,32 +1810,35 @@
   }
  },
  "swiss-producer-prices-november": {
-  "src": "b552459741452b57",
+  "src": "5130c7dc45dfdc34",
   "text": {
    "where": "Prix",
    "text": "Les prix à la production et à l'importation ont augmenté de 0,4 % en novembre, a indiqué l'Office fédéral de la statistique.",
-   "title": "Les prix suisses à la production et à l'importation augmentent de 0,4 % en novembre",
-   "place.label": "Suisse"
+   "title": "Les prix suisses à la production et à l'importation progressent de 0,4 % en novembre",
+   "place.label": "Suisse",
+   "image.caption": "Zurich (photo d'archive)"
   }
  },
  "vaud-tax-shield-coges-report": {
-  "src": "7867f9bc99d58158",
+  "src": "38e451f92d7c1318",
   "text": {
    "where": "Grand Conseil",
-   "text": "Un rapport de commission sur le bouclier fiscal mal appliqué conclut à des « responsabilités diluées » mais pas à une tromperie délibérée ; la loi, mal rédigée, a coûté jusqu'à quelque 203 millions de francs en 2009-2021.",
+   "text": "Un rapport de commission sur le bouclier fiscal mal appliqué constate des « responsabilités diluées » mais pas de tromperie délibérée ; la loi, mal rédigée, a coûté jusqu'à 203 millions de francs environ entre 2009 et 2021.",
    "links.0.title": "Bouclier fiscal mal appliqué : une dilution des responsabilités",
-   "title": "Une commission vaudoise constate des « responsabilités diluées » dans l'erreur du bouclier fiscal, qui a coûté 203 millions de francs",
-   "place.label": "Lausanne"
+   "title": "Une commission vaudoise relève des « responsabilités diluées » dans l'erreur du bouclier fiscal, qui coûte 203 millions de francs",
+   "place.label": "Lausanne",
+   "image.caption": "Lausanne (photo d'archive)"
   }
  },
  "vaud-dittli-prosecution-authorised": {
-  "src": "11aac8358740634c",
+  "src": "8b947f2f3f7da6bd",
   "text": {
    "where": "Politique",
-   "text": "Le bureau du Grand Conseil a autorisé une enquête pénale contre la conseillère d'État Valérie Dittli au sujet d'un compte de parti de 22 000 francs alimenté par des donateurs du secteur viticole ; elle ne s'y oppose pas.",
-   "links.0.title": "Le Bureau du Grand Conseil autorise l'ouverture d'une enquête contre Valérie Dittli",
+   "text": "Le bureau du Grand Conseil a autorisé une enquête pénale visant la conseillère d'État Valérie Dittli au sujet d'un compte de parti de 22 000 francs alimenté par des donateurs du secteur viticole ; elle ne s'y oppose pas.",
+   "links.0.title": "Le bureau du Grand Conseil autorise une enquête contre Valérie Dittli",
    "title": "Le Parlement vaudois autorise une enquête pénale contre la ministre Dittli au sujet d'un compte de parti",
-   "place.label": "Lausanne"
+   "place.label": "Lausanne",
+   "image.caption": "Lausanne (photo d'archive)"
   }
  },
  "vaud-police-noisy-cars-2026": {
@@ -1956,6 +1961,22 @@
    "where": "Presse pakistanaise",
    "title": "Des provinces à l'improvisation",
    "text": "L'éditorial de Dawn critique les plans contradictoires des ministres pour de nouvelles provinces, tandis que le PPP met en garde contre toute division forcée du Sind."
+  }
+ },
+ "week.11": {
+  "src": "902f675876ea4b90",
+  "text": {
+   "where": "Kirghizistan",
+   "text": "Délai pour les entreprises de l'UE pour cesser leurs activités avec MBANK"
+  }
+ },
+ "swiss_chart": {
+  "src": "90d6e0019168704a",
+  "text": {
+   "title": "Nuits tropicales en 2026",
+   "bars.0.label": "Locarno",
+   "bars.1.label": "Lugano",
+   "bars.2.label": "Pully (VD)"
   }
  }
 }
