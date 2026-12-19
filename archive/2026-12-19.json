@@ -558,6 +558,306 @@
      "text": "On Tuesday Iran's security chief said the armed forces had received a 'first order' to break the US blockade; Iran now says eight tankers have burned since Monday."
     }
    ]
+  },
+  {
+   "id": "moscow-kyiv-confirm-holiday-truces-putin",
+   "score": 30,
+   "kicker": "Europe · Russia–Ukraine war",
+   "status": "Day 1,759",
+   "title": "Russia says Ukraine struck the Crimean Bridge again as Moscow calls peace this year unlikely",
+   "dek": "Days after the war's biggest prisoner exchange, the Kremlin hardens its line and the EU tightens sanctions.",
+   "whats_new": "On Friday morning Crimea's Russian-installed head said Ukraine had struck the Crimean Bridge again, halting road traffic and commuter trains.",
+   "facts": [
+    "Crimea's Russian-installed head Sergei Aksyonov said on Friday that Ukrainian forces struck the Crimean Bridge again, suspending road traffic; a commuter rail service between Kerch and Taman stopped and Crimea-bound trains ran up to 4.5 hours late. No damage or casualty figures were given, and Kyiv had not commented in the reports seen. Earlier strikes on the bridge came in mid-November.",
+    "Russian attacks killed 12 people and injured 73 across Ukraine in a day, the Kyiv Independent reported on Thursday; 152 drones were launched overnight and power was cut in seven regions. Zelensky says Russian troops are about 23 km from Zaporizhzhia city.",
+    "Russia's OSCE envoy Dmitry Polyansky called peace by year-end \"extremely doubtful\" and said Moscow would not let Kyiv's current government stay. The EU's 22nd sanctions package bans visas for Russian ex-soldiers and bars dealings with Kyrgyzstan's largest private bank, MBANK. About 700 more prisoners are due to be exchanged this month."
+   ],
+   "views": [
+    {
+     "who": "Ukrainian press (Kyiv Independent, LB.ua):",
+     "view": "pairs the gains of the Belarus-border talks with the daily toll on energy.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/",
+       "title": "Russian attacks kill 12, injure 73 across Ukraine over past day"
+      },
+      {
+       "outlet": "LB.ua",
+       "url": "https://en.lb.ua/news/2026/12/16/54922_budanov_summarises.html",
+       "title": "Budanov summarises the talks"
+      }
+     ]
+    },
+    {
+     "who": "Russian state media (TASS):",
+     "view": "carries Peskov's complaint of \"hostile activity\" around Kaliningrad; says Ukraine first endangered ships.",
+     "links": [
+      {
+       "outlet": "TASS (state)",
+       "url": "https://tass.com/politics/2236831"
+      },
+      {
+       "outlet": "TASS (state)",
+       "url": "https://tass.com/politics/2236813"
+      }
+     ]
+    },
+    {
+     "who": "Russian exile press (Novaya Gazeta Europe, Meduza):",
+     "view": "relay a Bloomberg report that the Kremlin may drop its cap on Ukraine's army.",
+     "links": [
+      {
+       "outlet": "Novaya Gazeta Europe",
+       "url": "https://novayagazeta.eu/en/articles/2026/12/16/bloomberg-kremlin-willing-to-drop-demand-for-cap-on-ukraine-s-military-en-news",
+       "title": "Bloomberg: Kremlin willing to drop demand for cap on Ukraine's military"
+      },
+      {
+       "outlet": "Meduza",
+       "url": "https://meduza.io/feature/2026/12/17/voyna",
+       "title": "War, day 1,758",
+       "lang": "Russian"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/emergencies/2237543",
+     "title": "What is known about Ukrainian attack on Crimean Bridge, with traffic halted"
+    },
+    {
+     "outlet": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/russian-war/crimean-bridge-attacked-by-missiles-aksyonov-confirms-new-strike-and-closure-50669168.html",
+     "title": "Crimean Bridge attacked by missiles, Aksyonov confirms new strike and closure"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/",
+     "title": "Russian attacks kill 12, injure 73 across Ukraine over past day"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+     "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions"
+    }
+   ],
+   "place": {
+    "lon": 35.6,
+    "lat": 48.6,
+    "label": "Zaporizhzhia",
+    "span": 12,
+    "highlight": [
+     "Ukraine"
+    ],
+    "secondary": [
+     "Russia"
+    ],
+    "extra": [
+     {
+      "lon": 36.23,
+      "lat": 49.99,
+      "label": "Kharkiv"
+     },
+     {
+      "lon": 34.55,
+      "lat": 49.59,
+      "label": "Poltava"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Killed in a day, by region",
+    "bars": [
+     {
+      "label": "Zaporizhzhia",
+      "value": 4,
+      "highlight": true
+     },
+     {
+      "label": "Kharkiv",
+      "value": 4
+     },
+     {
+      "label": "Poltava",
+      "value": 2
+     },
+     {
+      "label": "Donetsk",
+      "value": 1
+     },
+     {
+      "label": "Kherson",
+      "value": 1
+     }
+    ],
+    "source": "Source: Kyiv Independent, regional authorities, 17 Dec"
+   },
+   "stats": [
+    {
+     "value": "152",
+     "label": "Russian drones launched overnight; 105 downed"
+    }
+   ],
+   "image": {
+    "file": "../live/images/zap.jpg",
+    "caption": "The Preobrazhensky Bridge over the Dnipro in Zaporizhzhia, a city Russian forces are approaching",
+    "credit": "Photo: Anatoliy Volkov / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-15T05:20:00Z",
+   "updated": "2026-12-18T09:07:00Z",
+   "updates": [
+    {
+     "time": "2026-12-18T05:22:00Z",
+     "text": "On Thursday Russia's OSCE envoy called peace by year-end \"extremely doubtful\", the EU adopted its 22nd sanctions package and strikes killed 12 people in Ukraine."
+    },
+    {
+     "time": "2026-12-17T13:07:00Z",
+     "text": "On Thursday, Peskov said the holiday truce does not extend to the Black Sea, while EU leaders called for safe shipping there and backed opening Ukraine's last two accession clusters by year-end."
+    },
+    {
+     "time": "2026-12-17T05:35:00Z",
+     "text": "Zelensky said he would step down if that ended the war; US, Ukrainian and Russian officials met at Novaya Huta on the Belarusian border as the second swap stage brought 1,002 Ukrainians home."
+    },
+    {
+     "time": "2026-12-16T15:07:00Z",
+     "text": "On Wednesday, Russia and Ukraine each freed 502 prisoners at the Belarusian border in the second stage, with US envoys Witkoff and Kushner present."
+    },
+    {
+     "time": "2026-12-16T05:27:00Z",
+     "text": "On Tuesday evening a Russian missile strike killed seven people in Kyiv, hours after the first 500-for-500 stage of the swap; the second stage is due on Wednesday."
+    },
+    {
+     "time": "2026-12-15T21:07:00Z",
+     "text": "On Tuesday evening, the first stage of the exchange brought home about 500 Ukrainian prisoners of war, with the rest due on Wednesday."
+    },
+    {
+     "time": "2026-12-15T14:12:00Z",
+     "text": "On Tuesday afternoon, the largest prisoner exchange of the war began in Belarus, with more than 3,000 prisoners due to be freed over two days."
+    }
+   ]
+  },
+  {
+   "id": "india-chinakuri-coal-mine-blast",
+   "score": 23,
+   "kicker": "South Asia · India",
+   "status": "Day 6",
+   "title": "Rescuers recover 42 bodies from India's Chinakuri mine; about 16 still trapped",
+   "facts": [
+    "Rescuers have brought the death toll at the Chinakuri No 3 coal mine in Asansol, West Bengal, to 42 after the 13 December methane blast, with about 16 of the roughly 58 trapped workers still unaccounted for, Business Standard reported on Friday. Teams advanced overnight to Pillar 74, about 2,990 metres from the incline mouth, and Prime Minister Narendra Modi reviewed the operation. The state-owned mine is run by a private operator; survivors say gas warnings were ignored.",
+    "Chief Minister Suvendu Adhikari promised 9.7 million rupees (about $105,000) to each family; relatives gave DNA samples to identify the dead."
+   ],
+   "views": [
+    {
+     "who": "Indian press (The Week):",
+     "view": "recalls the colliery's 1958 disaster and questions safety at privately run mines.",
+     "links": [
+      {
+       "outlet": "The Week (India)",
+       "url": "https://www.theweek.in/news/india/2026/12/14/chinakuri-mine-explosion-west-bengal-1958.amp.html",
+       "title": "Chinakuri mine blast echoes 1958 tragedy"
+      }
+     ]
+    },
+    {
+     "who": "Al Jazeera (Qatar):",
+     "view": "calls such disasters largely preventable; contract workers are over half of coal deaths.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped",
+       "title": "India's latest coal tragedy: why do its miners keep getting trapped?"
+      }
+     ]
+    },
+    {
+     "who": "Trade unions:",
+     "view": "say privatisation diluted safety: \"This is not reform.\"",
+     "links": [
+      {
+       "outlet": "Dawn (AFP)",
+       "url": "https://www.dawn.com/news/2052060/toll-rises-to-36-as-18-more-bodies-found-after-mine-blast-in-india",
+       "title": "Toll rises to 36 as 18 more bodies found after mine blast in India"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Business Standard",
+     "url": "https://www.business-standard.com/amp/india-news/pm-reviews-bengal-chinakuri-mine-rescue-five-bodies-brought-to-surface-126121800199_1.html",
+     "title": "PM reviews Bengal mine rescue; five more bodies brought to surface"
+    },
+    {
+     "outlet": "Dawn (AFP)",
+     "url": "https://www.dawn.com/news/2052060/toll-rises-to-36-as-18-more-bodies-found-after-mine-blast-in-india",
+     "title": "Toll rises to 36 as 18 more bodies found after mine blast in India"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped",
+     "title": "India's latest coal tragedy: why do its miners keep getting trapped?"
+    },
+    {
+     "outlet": "The Week (India)",
+     "url": "https://www.theweek.in/news/india/2026/12/14/chinakuri-mine-explosion-west-bengal-1958.amp.html",
+     "title": "Chinakuri mine blast echoes 1958 tragedy"
+    }
+   ],
+   "place": {
+    "lon": 86.98,
+    "lat": 23.68,
+    "label": "Asansol",
+    "span": 14,
+    "highlight": [
+     "India"
+    ],
+    "secondary": [
+     "Bangladesh"
+    ],
+    "extra": [
+     {
+      "lon": 88.36,
+      "lat": 22.57,
+      "label": "Kolkata"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Deaths in India's worst coal disasters",
+    "bars": [
+     {
+      "label": "Chasnala 1975",
+      "value": 375
+     },
+     {
+      "label": "Dhori 1965",
+      "value": 270
+     },
+     {
+      "label": "Chinakuri 1958",
+      "value": 176
+     },
+     {
+      "label": "Bhatdih 2006",
+      "value": 50
+     },
+     {
+      "label": "Chinakuri 2026",
+      "value": 42,
+      "highlight": true
+     }
+    ],
+    "source": "Source: Al Jazeera; Business Standard (2026 toll so far)"
+   },
+   "image": {
+    "file": "../live/images/coal.jpg",
+    "caption": "An open coal mine near Dhanbad, in the same eastern coal belt as Chinakuri",
+    "credit": "Flickr user 94088966@N00 / Wikimedia Commons, CC BY 2.0"
+   },
+   "published": "2026-12-18T05:22:00Z",
+   "updated": "2026-12-18T09:07:00Z"
   }
  ],
  "missing": [
