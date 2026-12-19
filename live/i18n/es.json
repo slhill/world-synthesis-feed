@@ -423,18 +423,6 @@
    "image.caption": "Castillo de Saint-Maire, sede del gobierno de Vaud, Lausana (foto de archivo)"
   }
  },
- "spain-eppo-searches-vox-headquarters": {
-  "src": "6e3e398f4e0a4237",
-  "text": {
-   "where": "España",
-   "title": "Fiscales de la UE registran la sede de Vox en Madrid por una presunta estafa de fondos europeos",
-   "text": "La policía española, en apoyo de la Fiscalía Europea, registró el jueves la sede madrileña del partido de extrema derecha Vox en una investigación por presunto fraude al presupuesto de la UE, malversación y falsificación de documentos; los fiscales pidieron además al Parlamento Europeo que levante la inmunidad del eurodiputado Jorge Buxadé. Vox tilda la investigación de política y asegura que los contratos de su personal en el Parlamento Europeo son legales.",
-   "links.0.title": "La policía española registra la sede del partido de extrema derecha Vox por una presunta estafa de fondos de la UE",
-   "links.1.title": "La policía registra la sede madrileña del partido español de extrema derecha Vox",
-   "place.label": "Madrid",
-   "image.caption": "Madrid (foto de archivo)"
-  }
- },
  "bondi-royal-commission-final-report-74-recommendations": {
   "src": "5b55af2f97ce0ba1",
   "text": {
@@ -1857,21 +1845,23 @@
   }
  },
  "banrep-raises-rate-12-50": {
-  "src": "c824d28a2012d0d5",
+  "src": "b2f25f2aabb5b9f7",
   "text": {
    "where": "Banco central",
    "title": "El Banco de la República sube su tasa al 12,50 %",
-   "text": "La junta subió el viernes la tasa de interés de referencia un cuarto de punto, hasta el 12,50 %, por mayoría; es su cuarta subida este año.",
-   "place.label": "Bogotá"
+   "text": "La junta elevó la tasa de política monetaria un cuarto de punto, hasta el 12,50 %, el viernes y por mayoría; es su cuarta subida este año.",
+   "place.label": "Bogotá",
+   "image.caption": "Bogotá, Colombia (foto de archivo)"
   }
  },
  "moodys-colombia-outlook-negative": {
-  "src": "7079bc47d111f7f3",
+  "src": "236a7bd801103cee",
   "text": {
    "where": "Calificación crediticia",
-   "title": "Moody's rebaja a negativa la perspectiva de Colombia",
-   "text": "Moody's mantuvo a Colombia en Baa3, el último peldaño de grado de inversión, pero rebajó la perspectiva a negativa el jueves.",
-   "place.label": "Bogotá"
+   "title": "Moody's rebaja la perspectiva de Colombia a negativa",
+   "text": "Moody's mantuvo a Colombia en Baa3, el último escalón del grado de inversión, pero rebajó la perspectiva a negativa el jueves.",
+   "place.label": "Bogotá",
+   "image.caption": "Casa de Nariño, Bogotá (foto de archivo)"
   }
  },
  "opinion.0": {
@@ -1967,27 +1957,28 @@
   }
  },
  "ethiopia-tigray-war-sudan-rsf-border-tensions": {
-  "src": "316876b1f370472f",
+  "src": "8c850ab34f52ab27",
   "text": {
    "kicker": "África · Cuerno de África",
    "status": "En desarrollo",
-   "title": "La guerra de Tigray se extiende en Etiopía y Sudán acusa a Adís Abeba de acoger a combatientes de las FAR",
-   "facts.0": "Los combates reanudados en Tigray el 23 de septiembre, cuando fuerzas del TPLF tomaron al asalto tres aeropuertos, se han extendido a Afar y Amhara, según Chatham House y el proyecto estadounidense Critical Threats. Critical Threats registró enfrentamientos entre tropas federales etíopes y combatientes del TPLF en Inda Mikael, al noreste de Mekele, el 12 de diciembre, y entre fuerzas federales y la milicia Fano en Amhara del 9 al 13 de diciembre. La mayoría de los relatos de combates proceden de cuentas partidistas en redes sociales y no están verificados.",
-   "facts.1": "El 14 de diciembre, el Ministerio de Exteriores de Sudán afirmó que una concentración de las FAR cerca de Gedaref, en la frontera con Etiopía, entraña el riesgo de graves acontecimientos militares, y pidió a la ONU y a la Unión Africana que intervinieran. Sudán acusa a Etiopía de respaldar a las FAR; Etiopía lo niega y, por boca de Getachew Reda, asesor del primer ministro Abiy Ahmed, culpó a Egipto de avivar la tensión. El 16 de diciembre, ocho países, entre ellos Egipto, Arabia Saudí, Somalia y Turquía, pidieron contención sin nombrar a Etiopía. Etiopía, a su vez, acusa a Egipto, Eritrea y Sudán de apoyar a los rebeldes tigrayos; los tres lo niegan.",
+   "title": "La guerra de Tigray se extiende mientras Sudán acusa a Adís Abeba de acoger a combatientes de las RSF",
+   "facts.0": "Los combates, reanudados en Tigray el 23 de septiembre, cuando fuerzas del TPLF tomaron tres aeropuertos, se han extendido a Afar y Amhara, según Chatham House y el proyecto estadounidense Critical Threats. Critical Threats registró enfrentamientos entre tropas federales etíopes y combatientes del TPLF en Inda Mikael, al noreste de Mekelle, el 12 de diciembre, y entre fuerzas federales y la milicia Fano en Amhara del 9 al 13 de diciembre. La mayoría de las afirmaciones sobre los combates proceden de cuentas partidistas en redes sociales y no están verificadas.",
+   "facts.1": "El 14 de diciembre el Ministerio de Exteriores de Sudán dijo que una concentración de las RSF cerca de Gedaref, en la frontera con Etiopía, entrañaba riesgos militares graves, y pidió la intervención de la ONU y de la Unión Africana. Sudán acusa a Etiopía de respaldar a las RSF; Etiopía lo niega y, por boca de Getachew Reda, asesor del primer ministro Abiy Ahmed, culpó a Egipto de avivar la tensión. El 16 de diciembre ocho países, entre ellos Egipto, Arabia Saudí, Somalia y Turquía, pidieron contención sin nombrar a Etiopía. Etiopía, a su vez, acusa a Egipto, Eritrea y Sudán de apoyar a los rebeldes tigrayanos; los tres lo niegan.",
    "views.0.who": "Gobierno sudanés (afín al ejército):",
-   "views.0.view": "afirma que Etiopía deja pasar por su territorio a combatientes de las FAR y equipo suministrado por Emiratos, y permite lanzar drones desde él; pide a la ONU y a la Unión Africana que actúen.",
-   "views.0.links.0.title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+   "views.0.view": "afirma que Etiopía permite el paso por su territorio de combatientes de las RSF y de material suministrado por Emiratos Árabes Unidos, y el lanzamiento de drones; pide a la ONU y a la Unión Africana que actúen.",
+   "views.0.links.0.title": "¿Podría la guerra de Sudán desembocar en un conflicto más amplio en el Cuerno de África?",
    "views.1.who": "Gobierno etíope:",
-   "views.1.view": "niega acoger a las FAR y dice que la escalada va contra sus intereses; señala a Egipto, Eritrea y Sudán como apoyos de los rebeldes tigrayos.",
-   "views.1.links.0.title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+   "views.1.view": "niega acoger a las RSF y dice que la escalada va contra sus intereses; señala a Egipto, Eritrea y Sudán por apoyar a los rebeldes tigrayanos.",
+   "views.1.links.0.title": "¿Podría la guerra de Sudán desembocar en un conflicto más amplio en el Cuerno de África?",
    "views.2.who": "Analistas (Chatham House, Critical Threats):",
    "views.2.view": "advierten de que la guerra podría no quedarse dentro de Etiopía, y citan los supuestos vínculos de Eritrea con el TPLF, las ambiciones etíopes en el mar Rojo y el nuevo alineamiento Egipto–Sudán–Eritrea.",
-   "views.2.links.0.title": "War has returned to Tigray. This time it may not stay in Ethiopia",
-   "views.2.links.1.title": "Ethiopia War Security Review, December 15, 2026",
-   "links.0.title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
-   "links.1.title": "War has returned to Tigray. This time it may not stay in Ethiopia",
-   "links.2.title": "Ethiopia War Security Review, December 15, 2026",
-   "place.label": "Tigray"
+   "views.2.links.0.title": "La guerra ha vuelto a Tigray. Esta vez puede no quedarse en Etiopía",
+   "views.2.links.1.title": "Revisión de seguridad de la guerra de Etiopía, 15 de diciembre de 2026",
+   "links.0.title": "¿Podría la guerra de Sudán desembocar en un conflicto más amplio en el Cuerno de África?",
+   "links.1.title": "La guerra ha vuelto a Tigray. Esta vez puede no quedarse en Etiopía",
+   "links.2.title": "Revisión de seguridad de la guerra de Etiopía, 15 de diciembre de 2026",
+   "place.label": "Tigray",
+   "image.caption": "Foto de archivo de Etiopía"
   }
  }
 }

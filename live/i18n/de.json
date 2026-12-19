@@ -423,18 +423,6 @@
    "image.caption": "Schloss Saint-Maire, Sitz der Waadtländer Regierung, Lausanne (Archivfoto)"
   }
  },
- "spain-eppo-searches-vox-headquarters": {
-  "src": "6e3e398f4e0a4237",
-  "text": {
-   "where": "Spanien",
-   "title": "EU-Staatsanwälte durchsuchen Vox-Zentrale in Madrid wegen mutmaßlichen Betrugs mit EU-Geldern",
-   "text": "Die spanische Polizei hat am Donnerstag in Unterstützung der Europäischen Staatsanwaltschaft die Madrider Zentrale der rechtsextremen Partei Vox durchsucht, in einem Verfahren wegen mutmaßlichen Betrugs zulasten des EU-Haushalts, Veruntreuung und Urkundenfälschung; die Ankläger beantragten zudem, die Immunität des EU-Abgeordneten Jorge Buxadé aufzuheben. Vox nennt die Ermittlungen politisch motiviert und erklärt, die Verträge seiner Mitarbeiter im Europäischen Parlament seien rechtmäßig.",
-   "links.0.title": "Spanische Polizei durchsucht Zentrale der rechtsextremen Partei Vox wegen mutmaßlichen Betrugs mit EU-Geldern",
-   "links.1.title": "Polizei durchsucht Madrider Büro der spanischen rechtsextremen Partei Vox",
-   "place.label": "Madrid",
-   "image.caption": "Madrid (Archivfoto)"
-  }
- },
  "bondi-royal-commission-final-report-74-recommendations": {
   "src": "5b55af2f97ce0ba1",
   "text": {
@@ -1857,21 +1845,23 @@
   }
  },
  "banrep-raises-rate-12-50": {
-  "src": "c824d28a2012d0d5",
+  "src": "b2f25f2aabb5b9f7",
   "text": {
    "where": "Zentralbank",
    "title": "Banco de la República erhöht Leitzins auf 12,50 %",
-   "text": "Der Vorstand hob den Leitzins am Freitag mit Mehrheit um einen Viertelpunkt auf 12,50 % an, die vierte Erhöhung in diesem Jahr.",
-   "place.label": "Bogotá"
+   "text": "Der Vorstand hob den Leitzins am Freitag mehrheitlich um einen Viertelpunkt auf 12,50 % an, die vierte Erhöhung in diesem Jahr.",
+   "place.label": "Bogotá",
+   "image.caption": "Bogotá, Kolumbien (Archivfoto)"
   }
  },
  "moodys-colombia-outlook-negative": {
-  "src": "7079bc47d111f7f3",
+  "src": "236a7bd801103cee",
   "text": {
    "where": "Bonitätsnote",
    "title": "Moody's senkt Ausblick für Kolumbien auf negativ",
-   "text": "Moody's beließ Kolumbien bei Baa3, der untersten Stufe der Anlagequalität, senkte den Ausblick am Donnerstag aber auf negativ.",
-   "place.label": "Bogotá"
+   "text": "Moody's beließ Kolumbien bei Baa3, der letzten Stufe der Anlagequalität, senkte den Ausblick aber am Donnerstag auf negativ.",
+   "place.label": "Bogotá",
+   "image.caption": "Casa de Nariño, Bogotá (Archivfoto)"
   }
  },
  "opinion.0": {
@@ -1967,27 +1957,28 @@
   }
  },
  "ethiopia-tigray-war-sudan-rsf-border-tensions": {
-  "src": "316876b1f370472f",
+  "src": "8c850ab34f52ab27",
   "text": {
    "kicker": "Afrika · Horn von Afrika",
    "status": "Entwicklung",
-   "title": "Äthiopiens Tigray-Krieg weitet sich aus, Sudan wirft Addis Abeba vor, RSF-Kämpfer zu beherbergen",
-   "facts.0": "Die Kämpfe, die am 23. September in Tigray wieder aufflammten, als TPLF-Truppen drei Flughäfen stürmten, haben sich nach Angaben von Chatham House und des US-Projekts Critical Threats auf Afar und Amhara ausgeweitet. Critical Threats verzeichnete Gefechte zwischen äthiopischen Bundestruppen und TPLF-Kämpfern bei Inda Mikael nordöstlich von Mekelle am 12. Dezember sowie zwischen Bundestruppen und der Fano-Miliz in Amhara vom 9. bis 13. Dezember. Die meisten Berichte über Kämpfe stammen von parteiischen Social-Media-Konten und sind nicht überprüft.",
-   "facts.1": "Am 14. Dezember erklärte das sudanesische Außenministerium, ein RSF-Aufmarsch nahe Gedaref an der äthiopischen Grenze berge die Gefahr schwerer militärischer Entwicklungen, und bat die UNO und die Afrikanische Union um ein Eingreifen. Der Sudan wirft Äthiopien vor, die RSF zu unterstützen; Äthiopien bestreitet das und machte durch Getachew Reda, einen Berater von Ministerpräsident Abiy Ahmed, Ägypten für die Spannungen verantwortlich. Am 16. Dezember riefen acht Staaten, darunter Ägypten, Saudi-Arabien, Somalia und die Türkei, zur Zurückhaltung auf, ohne Äthiopien zu nennen. Äthiopien wiederum wirft Ägypten, Eritrea und dem Sudan vor, tigrayische Rebellen zu unterstützen; alle drei bestreiten das.",
+   "title": "Tigray-Krieg weitet sich aus, Sudan wirft Addis Abeba vor, RSF-Kämpfer zu beherbergen",
+   "facts.0": "Die Kämpfe, die am 23. September in Tigray wieder aufflammten, als TPLF-Kräfte drei Flughäfen stürmten, haben sich laut Chatham House und dem US-Projekt Critical Threats auf Afar und Amhara ausgeweitet. Critical Threats verzeichnete Gefechte zwischen äthiopischen Bundestruppen und TPLF-Kämpfern bei Inda Mikael, nordöstlich von Mekelle, am 12. Dezember sowie zwischen Bundestruppen und der Fano-Miliz in Amhara vom 9. bis 13. Dezember. Die meisten Berichte über Kampfhandlungen stammen von parteiischen Social-Media-Konten und sind nicht überprüft.",
+   "facts.1": "Am 14. Dezember erklärte das sudanesische Außenministerium, ein Aufmarsch der RSF nahe Gedaref an der äthiopischen Grenze berge die Gefahr schwerer militärischer Entwicklungen, und bat UN und Afrikanische Union einzugreifen. Sudan beschuldigt Äthiopien, die RSF zu unterstützen; Äthiopien bestreitet das und machte durch Getachew Reda, Berater von Ministerpräsident Abiy Ahmed, Ägypten für die Spannungen verantwortlich. Am 16. Dezember riefen acht Länder, darunter Ägypten, Saudi-Arabien, Somalia und die Türkei, zur Zurückhaltung auf, ohne Äthiopien zu nennen. Äthiopien wiederum wirft Ägypten, Eritrea und Sudan vor, tigrayische Rebellen zu unterstützen; alle drei bestreiten das.",
    "views.0.who": "Sudanesische Regierung (armeenah):",
-   "views.0.view": "sagt, Äthiopien lasse RSF-Kämpfer und von den Emiraten gelieferte Ausrüstung über sein Gebiet ziehen und von dort Drohnen starten; bittet die UNO und die Afrikanische Union zu handeln.",
-   "views.0.links.0.title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+   "views.0.view": "sagt, Äthiopien lasse RSF-Kämpfer und aus den Vereinigten Arabischen Emiraten gelieferte Ausrüstung über sein Gebiet passieren und Drohnen starten; bittet UN und Afrikanische Union zu handeln.",
+   "views.0.links.0.title": "Könnte der Krieg im Sudan zu einem größeren Konflikt am Horn von Afrika führen?",
    "views.1.who": "Äthiopische Regierung:",
-   "views.1.view": "bestreitet, die RSF zu beherbergen, und sagt, eine Eskalation liege nicht in ihrem Interesse; verweist auf Ägypten, Eritrea und den Sudan als Unterstützer tigrayischer Rebellen.",
-   "views.1.links.0.title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+   "views.1.view": "bestreitet, die RSF zu beherbergen, und sagt, eine Eskalation liege nicht in ihrem Interesse; verweist auf Ägypten, Eritrea und Sudan als Unterstützer tigrayischer Rebellen.",
+   "views.1.links.0.title": "Könnte der Krieg im Sudan zu einem größeren Konflikt am Horn von Afrika führen?",
    "views.2.who": "Analysten (Chatham House, Critical Threats):",
-   "views.2.view": "warnen, der Krieg könnte sich über Äthiopien hinaus ausbreiten, und verweisen auf Eritreas mutmaßliche Verbindungen zur TPLF, Äthiopiens Ambitionen am Roten Meer und die neue Achse Ägypten–Sudan–Eritrea.",
-   "views.2.links.0.title": "War has returned to Tigray. This time it may not stay in Ethiopia",
-   "views.2.links.1.title": "Ethiopia War Security Review, December 15, 2026",
-   "links.0.title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
-   "links.1.title": "War has returned to Tigray. This time it may not stay in Ethiopia",
-   "links.2.title": "Ethiopia War Security Review, December 15, 2026",
-   "place.label": "Tigray"
+   "views.2.view": "warnen, der Krieg könnte nicht auf Äthiopien beschränkt bleiben, und verweisen auf Eritreas mutmaßliche Verbindungen zur TPLF, Äthiopiens Ambitionen am Roten Meer und die neue Achse Ägypten–Sudan–Eritrea.",
+   "views.2.links.0.title": "Der Krieg ist nach Tigray zurückgekehrt. Diesmal bleibt er womöglich nicht in Äthiopien",
+   "views.2.links.1.title": "Sicherheitsüberblick zum Krieg in Äthiopien, 15. Dezember 2026",
+   "links.0.title": "Könnte der Krieg im Sudan zu einem größeren Konflikt am Horn von Afrika führen?",
+   "links.1.title": "Der Krieg ist nach Tigray zurückgekehrt. Diesmal bleibt er womöglich nicht in Äthiopien",
+   "links.2.title": "Sicherheitsüberblick zum Krieg in Äthiopien, 15. Dezember 2026",
+   "place.label": "Tigray",
+   "image.caption": "Archivfoto von Äthiopien"
   }
  }
 }
