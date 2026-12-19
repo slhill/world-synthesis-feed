@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-19",
-  "updated": "2026-12-19T17:07:00Z"
+  "updated": "2026-12-19T18:07:00Z"
  },
  "stories": [
   {
@@ -846,167 +846,6 @@
    }
   },
   {
-   "id": "iran-strikes-kuwaiti-air-base-used",
-   "score": 33,
-   "kicker": "Middle East · Iran war",
-   "status": "Day 292",
-   "title": "Record tanker attacks and Houthi strikes on Saudi Arabia push oil up 4%",
-   "dek": "The war at sea now reaches Emirati, Saudi, Iraqi and Djiboutian waters, while Riyadh's front with Yemen heats up.",
-   "whats_new": "At least eight tankers were hit in 24 hours, a Houthi projectile struck a Saudi power plant in Jazan, and Brent settled at $89.66, up 4%.",
-   "facts": [
-    "At least eight tankers were hit in 24 hours on Wednesday and Thursday, the war's record, Al Jazeera reports: three off Fujairah, two at Basra and one off Saudi Arabia's Ras al-Khafji, where three sailors are missing. The *Lilac* sank off Djibouti; Arab News says the Houthis likely hit it.",
-    "A Houthi projectile struck a power plant in Saudi Arabia's Jazan; Saudi defences downed two missiles fired at the east, and Houthi media reported strikes on Sanaa and the Ras Isa port. Brent settled at $89.66, up 4%."
-   ],
-   "views": [
-    {
-     "who": "Gulf press (The National, UAE; Asharq Al-Awsat, Saudi):",
-     "view": "call the Houthis \"Iran-backed\"; Asharq Al-Awsat stresses dissent in Houthi ranks over the siege of Taiz.",
-     "links": [
-      {
-       "outlet": "The National (UAE)",
-       "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
-       "title": "Houthi attack disrupts power supplies in Saudi Arabia's Jazan region"
-      },
-      {
-       "outlet": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/arab-world/5353927-opposition-taiz-siege-mounts-within-houthi-ranks",
-       "title": "Opposition to Taiz siege mounts within Houthi ranks"
-      }
-     ]
-    },
-    {
-     "who": "Iranian state media (Tehran Times):",
-     "view": "says ships \"hit mines\" on unauthorised routes.",
-     "links": [
-      {
-       "outlet": "Tehran Times (state)",
-       "url": "https://www.tehrantimes.com/news/533246/Iran-signals-new-phase-in-effort-to-break-US-naval-blockade",
-       "title": "Iran signals new phase in effort to break US naval blockade"
-      }
-     ]
-    },
-    {
-     "who": "Iran International (London, opposition-leaning):",
-     "view": "attributes every claim to the Guards; notes Mojtaba Khamenei has still not appeared in public.",
-     "links": [
-      {
-       "outlet": "Iran International",
-       "url": "https://www.iranintl.com/en/202612174919"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-     "title": "Iran attacks most tankers in single day since start of war"
-    },
-    {
-     "outlet": "The National (UAE)",
-     "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
-     "title": "Houthi attack disrupts power supplies in Saudi Arabia's Jazan region"
-    },
-    {
-     "outlet": "Arab News",
-     "url": "https://www.arabnews.pk/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3010209",
-     "title": "Tanker sinks off Djibouti, allegedly in Houthi attack"
-    },
-    {
-     "outlet": "Rudaw",
-     "url": "https://rudaw.net/english/categories/iraq/1080623"
-    }
-   ],
-   "place": {
-    "lon": 50.5,
-    "lat": 22.0,
-    "label": "Gulf",
-    "span": 30,
-    "highlight": [
-     "Saudi Arabia",
-     "Yemen",
-     "Iran"
-    ],
-    "secondary": [
-     "United Arab Emirates",
-     "Iraq",
-     "Djibouti",
-     "Kuwait"
-    ],
-    "extra": [
-     {
-      "lon": 56.3,
-      "lat": 25.1,
-      "label": "Fujairah"
-     },
-     {
-      "lon": 47.8,
-      "lat": 30.5,
-      "label": "Basra"
-     },
-     {
-      "lon": 42.6,
-      "lat": 16.9,
-      "label": "Jazan"
-     },
-     {
-      "lon": 43.1,
-      "lat": 11.6,
-      "label": "Djibouti"
-     }
-    ]
-   },
-   "stats": [
-    {
-     "value": "8+",
-     "label": "tankers hit in 24 hours, a record for the war (Al Jazeera)"
-    },
-    {
-     "value": "$89.66",
-     "label": "Brent settle on Thursday, +4.0%"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "Feb 2026",
-     "text": "US–Israeli war with Iran begins"
-    },
-    {
-     "date": "14 Dec",
-     "text": "Qatari LNG carrier Al Kharsaah hit"
-    },
-    {
-     "date": "16 Dec",
-     "text": "Houthi projectile hits Jazan power plant"
-    },
-    {
-     "date": "16–17 Dec",
-     "text": "At least eight tankers hit in a day; Lilac sinks"
-    }
-   ],
-   "image": {
-    "file": "images/tanker.jpg",
-    "caption": "A very large crude carrier, the class of tanker targeted in the Gulf this week",
-    "credit": "US Navy, public domain"
-   },
-   "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "updates": [
-    {
-     "time": "2026-12-18T01:07:00Z",
-     "text": "On Wednesday and early Thursday maritime sources told Reuters that Iran hit at least eight tankers, the most in a single day of the war, with a ninth struck in Hormuz on Thursday."
-    },
-    {
-     "time": "2026-12-17T05:35:00Z",
-     "text": "On Wednesday Iran's Revolutionary Guards said four tankers had exploded near Hormuz, while other tankers were hit off Djibouti, Saudi Arabia and Basra; one sank."
-    },
-    {
-     "time": "2026-12-16T05:27:00Z",
-     "text": "On Tuesday Iran's security chief said the armed forces had received a 'first order' to break the US blockade; Iran now says eight tankers have burned since Monday."
-    }
-   ]
-  },
-  {
    "id": "bangladesh-hasina-supporters-clashes-gopalganj",
    "region": "asia",
    "score": 24,
@@ -1068,6 +907,103 @@
     "caption": "A temple in Madaripur district, Bangladesh (archive photo)",
     "credit": "Kazi Rashed Abdallah / Wikimedia Commons, CC BY-SA 4.0"
    }
+  },
+  {
+   "id": "haiti-carrefour-offensive-un-297-dead",
+   "region": "americas",
+   "score": 24,
+   "kicker": "Americas · Haiti · Gang offensive",
+   "status": "Developing",
+   "title": "UN counts 297 dead in Haiti's Carrefour offensive as Salvadoran troops take losses",
+   "facts": [
+    "The UN human rights office says at least 297 people were killed and 150 injured in Carrefour, near Port-au-Prince, between 2 and 10 December, during an operation by Haitian police and several hundred Salvadoran soldiers against gangs that had held the area for nearly three years. It says the true toll is probably higher because some areas could not be reached.",
+    "UN rights chief Volker Türk questioned how the operations were conducted and called for a swift, independent investigation. About 16,000 people have fled Carrefour; residents describe shortages of food, water and medical care, and the government has begun evacuating some by boat.",
+    "El Salvador's military said on 15–16 December that three of its soldiers died in clashes with gangs in Haiti. Haiti's government said it was outraged and that violence would not stop the state restoring order. Police say dozens of gang members have been killed, a figure not independently confirmed."
+   ],
+   "views": [
+    {
+     "who": "Haitian government and police:",
+     "view": "present the offensive as a reclaiming of territory long lost to gangs, and condemn the killing of the Salvadoran soldiers; police declined to comment on the UN figures.",
+     "links": [
+      {
+       "outlet": "Africanews",
+       "url": "https://www.africanews.com/2026/12/16/haiti-crackdown-leaves-hundreds-dead-un-urges-investigation/",
+       "title": "Haiti crackdown leaves hundreds dead, UN urges investigation"
+      }
+     ]
+    },
+    {
+     "who": "UN human rights office:",
+     "view": "stresses the civilian cost and the possibility of rights violations, and wants an independent investigation and protection for civilians caught between gangs and security forces.",
+     "links": [
+      {
+       "outlet": "Latin Times",
+       "url": "https://www.latintimes.com/un-says-nearly-300-killed-haiti-gang-operation-602811",
+       "title": "UN says nearly 300 killed in Haiti gang operation"
+      }
+     ]
+    },
+    {
+     "who": "Salvadoran and Latin American press (Noticias RCN):",
+     "view": "focus on President Bukele's deployment of more than 2,500 soldiers, the gains reported near the capital, and concern among rights defenders about his hardline security model.",
+     "links": [
+      {
+       "outlet": "Noticias RCN",
+       "url": "https://www.noticiasrcn.com/internacional/asi-esta-la-situacion-en-haiti-en-medio-de-la-ofensiva-contra-las-pandillas-con-apoyo-de-el-salvador-1089930",
+       "lang": "Spanish",
+       "title": "The situation in Haiti amid the offensive against gangs backed by El Salvador"
+      }
+     ]
+    },
+    {
+     "who": "Residents of Carrefour:",
+     "view": "report being trapped between gang extortion and the fighting, with little food, water or care.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
+       "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
+     "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive"
+    },
+    {
+     "outlet": "Africanews",
+     "url": "https://www.africanews.com/2026/12/16/haiti-crackdown-leaves-hundreds-dead-un-urges-investigation/",
+     "title": "Haiti crackdown leaves hundreds dead, UN urges investigation"
+    },
+    {
+     "outlet": "Noticias RCN",
+     "url": "https://www.noticiasrcn.com/internacional/asi-esta-la-situacion-en-haiti-en-medio-de-la-ofensiva-contra-las-pandillas-con-apoyo-de-el-salvador-1089930",
+     "lang": "Spanish",
+     "title": "The situation in Haiti amid the offensive against gangs backed by El Salvador"
+    },
+    {
+     "outlet": "Latin Times",
+     "url": "https://www.latintimes.com/un-says-nearly-300-killed-haiti-gang-operation-602811",
+     "title": "UN says nearly 300 killed in Haiti gang operation"
+    }
+   ],
+   "place": {
+    "lon": -72.4,
+    "lat": 18.53,
+    "label": "Carrefour",
+    "span": 6,
+    "highlight": [
+     "Haiti"
+    ],
+    "secondary": [
+     "Dominican Rep."
+    ]
+   },
+   "published": "2026-12-19T18:07:00Z",
+   "updated": "2026-12-19T18:07:00Z"
   },
   {
    "id": "moscow-kyiv-confirm-holiday-truces-putin",
@@ -2631,126 +2567,6 @@
     "caption": "Tripoli's central business district (archive photo)",
     "credit": "Abdul-Jawad Elhusuni (عبدالجواد الحسوني) / Wikimedia Commons, CC BY-SA 3.0"
    }
-  },
-  {
-   "id": "drc-rwanda-troops-ruzizi-plain",
-   "where": "DR Congo · South Kivu",
-   "title": "Kinshasa says Rwanda has sent 3,000 more troops into South Kivu",
-   "text": "Congo's army said on Thursday that Rwanda had moved an extra brigade of about 3,000 soldiers, with tanks and drones, from Bugarama into the Ruzizi plain via Kamanyola, after losses near Mutarule. The claim, not independently verified, came the same day a deputy prime minister hailed the M23's pullout from Uvira as a first fruit of Congo's economic accord with Washington.",
-   "why": "If confirmed, it would undercut the US-backed de-escalation just as Kinshasa presents the Uvira withdrawal as a success.",
-   "evidence": "Led MediaCongo and Kinshasa outlets; we found no wire report in our reading.",
-   "links": [
-    {
-     "outlet": "MediaCongo",
-     "url": "https://www.mediacongo.net/article-actualite-170762_sud_kivu_le_rwanda_renforce_ses_troupes_dans_la_plaine_de_la_ruzizi_fardc.html",
-     "title": "South Kivu: Rwanda reinforces its troops in the Ruzizi plain (FARDC)",
-     "lang": "French"
-    },
-    {
-     "outlet": "MediaCongo",
-     "url": "https://www.mediacongo.net/article-actualite-170764_rdc_etats_unis_mukoko_samba_presente_le_retrait_du_m23_d_uvira_comme_un_premier_effet_de_l_accord_economique_avec_les_usa.html",
-     "title": "Mukoko Samba presents the M23 withdrawal from Uvira as a first effect of the US accord",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": 29.1,
-    "lat": -2.9,
-    "label": "Ruzizi plain",
-    "span": 7,
-    "highlight": [
-     "Dem. Rep. Congo",
-     "Rwanda"
-    ],
-    "secondary": [
-     "Burundi"
-    ],
-    "extra": [
-     {
-      "lon": 29.14,
-      "lat": -3.4,
-      "label": "Uvira"
-     }
-    ]
-   },
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "image": {
-    "file": "images/drc-rwanda-troops-ruzizi-plain.jpg",
-    "caption": "The Ruzizi plain in the Great Lakes region (archive photo)",
-    "credit": "EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "pakistan-kp-missing-leaders-proof-of-life",
-   "where": "Pakistan · Khyber Pakhtunkhwa",
-   "title": "Pakistan's opposition demands proof that a missing provincial premier is alive",
-   "text": "Imran Khan's PTI moved an adjournment motion demanding \"proof of life\" for Khyber Pakhtunkhwa's chief minister Sohail Afridi and assembly speaker Babar Saleem Swati, unaccounted for since 11 October.",
-   "why": "The elected head of a province of 40 million has been out of sight for two months, with no official explanation.",
-   "evidence": "Led Dawn on Friday; we found it in no Western or Gulf outlet.",
-   "links": [
-    {
-     "outlet": "Dawn",
-     "url": "https://www.dawn.com/news/2052064/pti-seeks-proof-of-life-for-missing-kp-leaders",
-     "title": "PTI seeks proof of life for missing KP leaders"
-    }
-   ],
-   "place": {
-    "lon": 71.5,
-    "lat": 34.0,
-    "label": "Peshawar",
-    "span": 10,
-    "highlight": [
-     "Pakistan"
-    ],
-    "secondary": [
-     "Afghanistan"
-    ]
-   },
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "image": {
-    "file": "images/pakistan-kp-missing-leaders-proof-of-life.jpg",
-    "caption": "Peshawar (archive photo)",
-    "credit": "Zafarmaini / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "croatia-blocks-montenegro-eu-chapters",
-   "where": "Montenegro · Croatia",
-   "title": "Croatia blocks the last steps of Montenegro's EU entry",
-   "text": "Croatia refuses to close four of Montenegro's six remaining negotiating chapters, on energy, environment, foreign policy and budget, over the Bay of Kotor sea border and eight demands tied to the 1990s wars, including the siege of Dubrovnik. Zagreb rejected Commission mediation; a closing conference on 21 December is possible only if it relents.",
-   "why": "Montenegro, the front-runner for EU entry, needs to finish talks by January to sign a treaty by June, before its election.",
-   "evidence": "Led Balkan outlets; only specialist coverage elsewhere in our reading.",
-   "links": [
-    {
-     "outlet": "Mezha",
-     "url": "https://mezha.net/eng/news/mezha-7801a5500607efdd215a45d5_croatia_blocks_four",
-     "title": "Croatia blocks four chapters"
-    }
-   ],
-   "place": {
-    "lon": 18.7,
-    "lat": 42.6,
-    "label": "Bay of Kotor",
-    "span": 6,
-    "highlight": [
-     "Montenegro",
-     "Croatia"
-    ],
-    "secondary": [
-     "Bosnia and Herz.",
-     "Serbia",
-     "Albania"
-    ]
-   },
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "image": {
-    "file": "images/croatia-blocks-montenegro-eu-chapters.jpg",
-    "caption": "Croatia (archive photo)",
-    "credit": "Zysko serhii / Wikimedia Commons, CC BY-SA 4.0"
-   }
   }
  ],
  "business": [
@@ -2893,135 +2709,6 @@
     "span": 30,
     "highlight": [
      "Argentina"
-    ]
-   }
-  },
-  {
-   "id": "ecb-hikes-boe-holds",
-   "field": "Central banks",
-   "where": "Eurozone · UK",
-   "title": "ECB raises rates to 2.75%; Bank of England holds by one vote",
-   "text": "The ECB lifted its deposit rate to 2.75%, its third rise of 2026, at Lagarde's last meeting; it sees inflation, 3.7% in November, back at target only in 2029. The Bank of England held at 4.00% by 5–4.",
-   "links": [
-    {
-     "outlet": "Yahoo Finance (Euronews)",
-     "url": "https://finance.yahoo.com/economy/policy/articles/ecb-raises-interest-rates-third-133049037.html"
-    },
-    {
-     "outlet": "MoneyWeek",
-     "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": 8.67,
-    "lat": 50.11,
-    "label": "Frankfurt",
-    "span": 12,
-    "highlight": [
-     "Germany"
-    ],
-    "secondary": [
-     "United Kingdom"
-    ]
-   }
-  },
-  {
-   "id": "boj-raises-rate-to-1-5",
-   "field": "Central banks",
-   "where": "Japan",
-   "title": "Bank of Japan lifts rates to a 31-year high",
-   "text": "The Bank of Japan raised its rate to 1.5%, the highest since 1995, on Friday by 7–2, its third rise this year; Toichiro Asada and Ayano Sato wanted to hold. Analysts read its line that conditions stay accommodative as a sign of more rises in 2027.",
-   "links": [
-    {
-     "outlet": "WTVB (Reuters)",
-     "url": "https://wtvbam.com/2026/12/17/investors-react-to-bojs-decision-to-raise-rates/"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": 139.7,
-    "lat": 35.7,
-    "label": "Tokyo",
-    "span": 10,
-    "highlight": [
-     "Japan"
-    ]
-   }
-  },
-  {
-   "id": "wall-street-chip-rally-december-17",
-   "field": "Markets",
-   "where": "United States",
-   "title": "Chipmakers lift Wall Street to its best day in months",
-   "text": "The S&P 500 jumped 3.2% and the Nasdaq 4.1% on Thursday as Nvidia rose 11.8% on signs US chip exports to China could widen.",
-   "links": [
-    {
-     "outlet": "Yahoo Finance (Zacks)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-17-125700962.html"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": -74.0,
-    "lat": 40.7,
-    "label": "New York",
-    "span": 8,
-    "highlight": [
-     "United States of America"
-    ]
-   }
-  },
-  {
-   "id": "smi-ends-losing-streak-swiss-exports",
-   "field": "Switzerland",
-   "where": "Switzerland",
-   "title": "SMI ends five-day slide as UBS gains",
-   "text": "The SMI rose 0.17% to 14,668, ending five days of falls; UBS gained 2.9% on a Scottish Widows contract, Nestlé fell 2.1%.",
-   "links": [
-    {
-     "outlet": "finanzen.ch (AWP)",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-schluss-smi-beendet-verlustserie-mit-endspurt-1036846286",
-     "title": "SMI ends losing streak with a final spurt",
-     "lang": "German"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": 8.54,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
-  },
-  {
-   "id": "egypt-central-bank-holds-20",
-   "field": "Emerging markets",
-   "where": "Egypt",
-   "title": "Egypt holds rates at 20% as fuel lifts prices",
-   "text": "Egypt's central bank held its deposit rate at 20% with November inflation at 14.3%; it targets 7% by late 2027.",
-   "links": [
-    {
-     "outlet": "Ahram Online",
-     "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586140"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": 31.2,
-    "lat": 30.04,
-    "label": "Cairo",
-    "span": 8,
-    "highlight": [
-     "Egypt"
     ]
    }
   }
@@ -3197,185 +2884,6 @@
     "span": 30,
     "highlight": [
      "Canada"
-    ]
-   }
-  },
-  {
-   "id": "science-breakthrough-ai-mathematics",
-   "field": "AI · Research",
-   "where": "United States · Science journal",
-   "title": "Science names AI's impact on mathematics its breakthrough of 2026",
-   "text": "The journal Science chose AI's growing role in mathematical discovery as its Breakthrough of the Year; runners-up include Chinese evidence for glueballs and the first nuclear clocks. An editorial choice, not a new result.",
-   "links": [
-    {
-     "outlet": "Xinhua (state)",
-     "url": "https://english.news.cn/northamerica/20261218/6228a320fe48400598aca3bcd9895e09/c.html"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": -77.0,
-    "lat": 38.9,
-    "label": "Washington",
-    "span": 9,
-    "highlight": [
-     "United States of America"
-    ]
-   }
-  },
-  {
-   "id": "epfl-boric-acid-wood-pulping",
-   "field": "Chemistry · Materials",
-   "where": "Switzerland · EPFL",
-   "title": "EPFL gets more from wood by shielding lignin during pulping",
-   "text": "Adding boric acid during pulping protects lignin, yielding two to three times more phenolic compounds and very pure xylan, with pulp as strong as kraft. Peer-reviewed, Nature (16 Dec), with UBC, Wageningen and Empa.",
-   "links": [
-    {
-     "outlet": "EPFL",
-     "url": "https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood/"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": 6.57,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 1.2,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
-  },
-  {
-   "id": "land-use-halves-overshoot-1-5c",
-   "field": "Climate",
-   "where": "Global · Conservation International, PIK",
-   "title": "Better land use could halve time spent above 1.5°C",
-   "text": "Halting land emissions and restoring nature could cut the years above 1.5°C from 68 to 32, modelling by Conservation International and the Potsdam Institute finds. Peer-reviewed, Nature Communications (16 Dec).",
-   "links": [
-    {
-     "outlet": "EurekAlert",
-     "url": "https://www.eurekalert.org/news-releases/1156176"
-    }
-   ],
-   "stats": [
-    {
-     "value": "68 → 32",
-     "label": "years above 1.5°C, current path vs land action"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": 13.07,
-    "lat": 52.4,
-    "label": "Potsdam",
-    "span": 12,
-    "highlight": [
-     "Germany"
-    ]
-   }
-  },
-  {
-   "id": "lingjing-tools-146000-years",
-   "field": "Human evolution",
-   "where": "China · Shandong University",
-   "title": "Chinese tools redated to 146,000 years show early planning",
-   "text": "Uranium–thorium dating puts stone tools from Lingjing, Henan, at about 146,000 years, older than thought, showing planned toolmaking in a glacial period. Peer-reviewed, Journal of Human Evolution.",
-   "links": [
-    {
-     "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": 114.0,
-    "lat": 34.1,
-    "label": "Lingjing, Henan",
-    "span": 10,
-    "highlight": [
-     "China"
-    ]
-   }
-  },
-  {
-   "id": "pristine-galaxy-ump-dla-1-gemini",
-   "field": "Space",
-   "where": "Chile · Gemini South; India · IIT Indore, TIFR",
-   "title": "Astronomers find the most chemically pristine galaxy yet",
-   "text": "With Gemini South in Chile, a team including India's IIT Indore and TIFR found a galaxy, seen 1.1 billion years after the Big Bang, with 11,000 times less carbon than the Solar System. Nature (17 Dec).",
-   "links": [
-    {
-     "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
-    }
-   ],
-   "image": {
-    "file": "images/gemini.jpg",
-    "caption": "The Gemini South telescope on Cerro Pachón, Chile",
-    "credit": "Photo: Denys / Wikimedia Commons, CC BY 3.0"
-   },
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": -70.7,
-    "lat": -30.2,
-    "label": "Cerro Pachón",
-    "span": 12,
-    "highlight": [
-     "Chile"
-    ]
-   }
-  },
-  {
-   "id": "nih-mouse-brain-wiring-map",
-   "field": "Neuroscience",
-   "where": "United States · NIH BRAIN Initiative",
-   "title": "Map of 25,000 neurons charts the mouse brain's wiring",
-   "text": "NIH-funded teams traced more than 25,000 neurons across about 100 regions of the mouse brain, revealing rules of long-range wiring; the data are open. Peer-reviewed, Nature (16 Dec); in mice.",
-   "links": [
-    {
-     "outlet": "NIH",
-     "url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": -77.1,
-    "lat": 39.0,
-    "label": "Bethesda",
-    "span": 9,
-    "highlight": [
-     "United States of America"
-    ]
-   }
-  },
-  {
-   "id": "ncsc-warns-ai-agents-cyber",
-   "field": "Digital policy",
-   "where": "Switzerland · NCSC",
-   "title": "Swiss cyber office warns AI agents change the threat",
-   "text": "The National Cyber Security Centre says autonomous AI agents are reshaping cyber threats and urges companies to act quickly on their security. An official warning, not a study.",
-   "links": [
-    {
-     "outlet": "admin.ch",
-     "url": "https://www.admin.ch/en/newnsb/e49tO-t4z6Nk"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T05:22:00Z",
-   "place": {
-    "lon": 7.44,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
     ]
    }
   }
