@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-18",
-  "updated": "2026-12-19T00:09:00Z"
+  "updated": "2026-12-19T01:08:00Z"
  },
  "stories": [
   {
@@ -438,7 +438,12 @@
    ],
    "whats_new": "On Friday 18 December Swiss broadcaster SRF put the death toll near 7,000, seven months after the outbreak began.",
    "published": "2026-12-18T21:07:00Z",
-   "updated": "2026-12-18T21:07:00Z"
+   "updated": "2026-12-18T21:07:00Z",
+   "image": {
+    "file": "images/congo-ebola-bundibugyo-13000-cases-worst-outbreak.jpg",
+    "caption": "Archive photo, not from the current outbreak response",
+    "credit": "Rafał Kozubek / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "lebanon-unifil-end-hezbollah-us-plan",
@@ -2988,6 +2993,11 @@
     "secondary": [
      "Russia"
     ]
+   },
+   "image": {
+    "file": "images/latvia-revokes-exiled-russian-journalists.jpg",
+    "caption": "Riga (archive photo)",
+    "credit": "Jorge Franganillo from Barcelona, Spain / Wikimedia Commons, CC BY 2.0"
    }
   },
   {
@@ -3087,6 +3097,11 @@
     "secondary": [
      "Mauritania"
     ]
+   },
+   "image": {
+    "file": "images/senegal-bargny-boat-survivors.jpg",
+    "caption": "Coast near Dakar, Senegal (archive photo)",
+    "credit": "mostroneddo / Wikimedia Commons, CC BY 2.0"
    }
   },
   {
@@ -3918,6 +3933,77 @@
     "caption": "Valparaíso hillside (archive photo)",
     "credit": "Julia Sumangil / Wikimedia Commons, CC BY-SA 4.0"
    }
+  },
+  {
+   "id": "first-circuit-dismisses-harvard-student-ban-appeal",
+   "where": "United States",
+   "region": "americas",
+   "title": "Appeals court dismisses Trump's appeal over Harvard foreign-student ban as moot",
+   "text": "A three-judge First Circuit panel on Friday dismissed the administration's appeal because the June 2025 proclamation suspending entry of Harvard's international students expired on 4 December 2025. It did not rule on the merits and sent the government's request to vacate the district court's injunction back to that court; Harvard and the Department of Homeland Security had not commented.",
+   "countries": [
+    "United States of America"
+   ],
+   "links": [
+    {
+     "outlet": "The Harvard Crimson",
+     "url": "https://www.thecrimson.com/article/2026/12/19/first-circuit-dismissal-international-students/",
+     "title": "First Circuit Dismisses Appeal of Order Blocking International Student Ban"
+    }
+   ],
+   "place": {
+    "lon": -71.12,
+    "lat": 42.37,
+    "label": "Cambridge, Massachusetts",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": []
+   },
+   "image": {
+    "file": "images/first-circuit-dismisses-harvard-student-ban-appeal.jpg",
+    "caption": "Harvard Yard (archive photo)",
+    "credit": "Nina R from Africa / Wikimedia Commons, CC BY 2.0"
+   },
+   "published": "2026-12-19T01:08:00Z",
+   "updated": "2026-12-19T01:08:00Z"
+  },
+  {
+   "id": "van-dyke-convicted-wire-fraud-maduro-polymarket-bets",
+   "where": "United States",
+   "region": "americas",
+   "title": "US soldier convicted of wire fraud over bets on Maduro's capture",
+   "text": "A Manhattan federal jury on Friday found Army special forces soldier Gannon Van Dyke guilty of wire fraud and acquitted him on four other counts, including misuse of government secrets. Prosecutors said he won more than $400,000 on Polymarket bets placed before the raid that seized Venezuela's Nicolás Maduro; the wire-fraud count carries up to 20 years.",
+   "countries": [
+    "United States of America",
+    "Venezuela"
+   ],
+   "links": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+     "title": "U.S. soldier who won over $400K betting on Maduro's capture found guilty of wire fraud"
+    }
+   ],
+   "place": {
+    "lon": -74.0,
+    "lat": 40.71,
+    "label": "New York",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": [
+     "Venezuela"
+    ]
+   },
+   "image": {
+    "file": "images/van-dyke-convicted-wire-fraud-maduro-polymarket-bets.jpg",
+    "caption": "Lower Manhattan (archive photo)",
+    "credit": "Daniele Pieroni / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "published": "2026-12-19T01:08:00Z",
+   "updated": "2026-12-19T01:08:00Z"
   }
  ],
  "swiss": [
