@@ -1117,12 +1117,13 @@
   }
  },
  "haiti-election-security-cep": {
-  "src": "fef1cfbff6ca3d09",
+  "src": "ef5fd421f1b1b567",
   "text": {
    "where": "Haïti",
-   "text": "Le Premier ministre Alix Didier Fils-Aimé a promis la sécurité pour les élections de 2027 et le conseil électoral a nommé un nouveau directeur exécutif, tandis que Le Nouvelliste a indiqué que ses locaux historiques avaient été pillés ; des juges demandent de reporter les nouveaux codes pénaux prévus le 1er janvier.",
-   "title": "Le Premier ministre haïtien promet la sécurité pour les élections de 2027",
-   "place.label": "Port-au-Prince"
+   "text": "Le premier ministre Alix Didier Fils-Aimé a promis la sécurité pour les élections de 2027 et le conseil électoral a nommé un nouveau directeur exécutif, tandis que Le Nouvelliste signalait le pillage de ses locaux historiques ; des juges demandent le report des nouveaux codes pénaux prévus le 1er janvier.",
+   "title": "Le premier ministre haïtien promet la sécurité pour les élections de 2027",
+   "place.label": "Port-au-Prince",
+   "image.caption": "Port-au-Prince (photo d'archive)"
   }
  },
  "canada-carney-us-auto-tariff-threat": {
@@ -1135,12 +1136,13 @@
   }
  },
  "mangione-federal-sentence-425-months": {
-  "src": "1a771ddd5a9a813a",
+  "src": "8e0d8875fae0a545",
   "text": {
    "where": "États-Unis",
    "text": "Un juge fédéral a condamné Luigi Mangione à 425 mois de prison pour harcèlement lié au meurtre, en 2024, du directeur général d'UnitedHealthcare ; son procès pour meurtre devant la justice de l'État s'ouvre le 9 février.",
    "title": "Mangione condamné à 425 mois de prison fédérale pour harcèlement",
-   "place.label": "New York"
+   "place.label": "New York",
+   "image.caption": "Les gratte-ciel de Manhattan (photo d'archive)"
   }
  },
  "france-cost-of-living-protests-december-19": {
@@ -1320,12 +1322,13 @@
   }
  },
  "vaud-cybersecurity-strategy": {
-  "src": "c2c604bc5364f223",
+  "src": "7f1184f82097d199",
   "text": {
    "where": "Cybersécurité",
-   "title": "Vaud adopte une stratégie de cybersécurité après des attaques contre des communes",
-   "text": "Le canton a adopté une stratégie de cybersécurité dotée d'une force d'intervention pour les communes ; les cyberescroqueries ont coûté 28,6 millions de francs en 2025.",
-   "place.label": "Lausanne"
+   "title": "Vaud adopte une stratégie de cybersécurité après les attaques contre des communes",
+   "text": "Le canton a adopté une stratégie de cybersécurité dotée d'une force d'intervention pour les communes ; les cyber-escroqueries ont coûté 28,6 millions de francs en 2025.",
+   "place.label": "Lausanne",
+   "image.caption": "Carte du canton de Vaud"
   }
  },
  "vaud-conseil-etat-election-27-candidates": {
@@ -1638,6 +1641,18 @@
    "links.0.title": "Lausanne : une manifestation de jeunes dégénère, la police tire des balles en caoutchouc",
    "links.1.title": "Lausanne : une manifestation « Gen Z » dégénère en émeute",
    "place.label": "Lausanne"
+  }
+ },
+ "wawrinka-farewell-geneva-palexpo": {
+  "src": "8091e9609ff018ac",
+  "text": {
+   "where": "Genève",
+   "title": "Wawrinka fait ses adieux à Palexpo, à Genève, avec Federer, Murray et Monfils",
+   "text": "Stan Wawrinka a mis fin à sa carrière samedi soir lors d'une soirée d'exhibition intitulée « One Last Backhand » à Palexpo, à Genève, en compagnie de Roger Federer, Andy Murray et Gaël Monfils, avec des matches en simple et en double. Les recettes vont à la Fondation Leman Hope et à la Fondation Roger Federer, et la SSR l'a diffusée en direct.",
+   "links.0.title": "Wawrinka tirera sa révérence le 19 décembre avec Federer",
+   "links.1.title": "One Last Backhand – la soirée d'adieux de Stan Wawrinka",
+   "place.label": "Palexpo, Genève",
+   "image.caption": "Le centre d'expositions Palexpo à Genève (photo d'archive)"
   }
  }
 }

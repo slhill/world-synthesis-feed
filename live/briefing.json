@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-19",
-  "updated": "2026-12-19T22:08:00Z"
+  "updated": "2026-12-19T23:07:00Z"
  },
  "stories": [
   {
@@ -2896,6 +2896,11 @@
     "highlight": [
      "Haiti"
     ]
+   },
+   "image": {
+    "file": "images/haiti-election-security-cep.jpg",
+    "caption": "Port-au-Prince (archive photo)",
+    "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class M / Wikimedia Commons, public domain"
    }
   },
   {
@@ -2951,6 +2956,11 @@
     "highlight": [
      "United States of America"
     ]
+   },
+   "image": {
+    "file": "images/mangione-federal-sentence-425-months.jpg",
+    "caption": "Manhattan skyline (archive photo)",
+    "credit": "Dllu / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -3974,6 +3984,43 @@
  ],
  "swiss": [
   {
+   "id": "wawrinka-farewell-geneva-palexpo",
+   "where": "Geneva",
+   "region": "home",
+   "title": "Wawrinka bids farewell at Geneva's Palexpo with Federer, Murray and Monfils",
+   "text": "Stan Wawrinka ended his career on Saturday evening with an exhibition night called \"One Last Backhand\" at Palexpo in Geneva, joined by Roger Federer, Andy Murray and Gaël Monfils for singles and doubles matches. Proceeds go to the Fondation Leman Hope and the Roger Federer Foundation, and the Swiss public broadcaster SSR carried it live.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/wawrinka-tirera-sa-reverence-le-19-decembre-avec-federer",
+     "lang": "French",
+     "title": "Wawrinka to bow out on 19 December with Federer"
+    },
+    {
+     "outlet": "Palexpo",
+     "url": "https://www.palexpo.ch/?p=65188",
+     "title": "One Last Backhand – Stan Wawrinka's farewell night"
+    }
+   ],
+   "place": {
+    "lon": 6.115,
+    "lat": 46.235,
+    "label": "Palexpo, Geneva",
+    "span": 8,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   },
+   "image": {
+    "file": "images/wawrinka-farewell-geneva-palexpo.jpg",
+    "caption": "Palexpo exhibition centre in Geneva (archive photo)",
+    "credit": ":fr:Utilisateur:Stéphane_Pecorini / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "published": "2026-12-19T23:07:00Z",
+   "updated": "2026-12-19T23:07:00Z"
+  },
+  {
    "id": "swiss-parliament-2027-budget-94bn",
    "where": "Federal budget",
    "title": "Parliament approves CHF 94bn federal budget for 2027",
@@ -4323,6 +4370,11 @@
     "highlight": [
      "Switzerland"
     ]
+   },
+   "image": {
+    "file": "images/vaud-cybersecurity-strategy.jpg",
+    "caption": "Map of the canton of Vaud",
+    "credit": "Tschubby / Wikimedia Commons, CC BY-SA 3.0"
    }
   },
   {

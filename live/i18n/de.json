@@ -1117,12 +1117,13 @@
   }
  },
  "haiti-election-security-cep": {
-  "src": "fef1cfbff6ca3d09",
+  "src": "ef5fd421f1b1b567",
   "text": {
    "where": "Haiti",
-   "text": "Premierminister Alix Didier Fils-Aimé versprach Sicherheit für die Wahlen 2027 und der Wahlrat ernannte einen neuen Exekutivdirektor, während Le Nouvelliste meldete, seine historischen Redaktionsräume seien geplündert worden; Richter wollen die für den 1. Januar vorgesehenen neuen Strafgesetzbücher verschieben.",
+   "text": "Premierminister Alix Didier Fils-Aimé versprach Sicherheit für die Wahlen 2027, und der Wahlrat ernannte einen neuen Exekutivdirektor, während Le Nouvelliste von der Plünderung seiner historischen Büros berichtete; Richter fordern, die zum 1. Januar geplanten neuen Strafgesetzbücher zu verschieben.",
    "title": "Haitis Premierminister verspricht Sicherheit für die Wahlen 2027",
-   "place.label": "Port-au-Prince"
+   "place.label": "Port-au-Prince",
+   "image.caption": "Port-au-Prince (Archivfoto)"
   }
  },
  "canada-carney-us-auto-tariff-threat": {
@@ -1135,12 +1136,13 @@
   }
  },
  "mangione-federal-sentence-425-months": {
-  "src": "1a771ddd5a9a813a",
+  "src": "8e0d8875fae0a545",
   "text": {
-   "where": "Vereinigte Staaten",
-   "text": "Ein Bundesrichter verurteilte Luigi Mangione wegen Stalkings im Zusammenhang mit der Tötung des UnitedHealthcare-Chefs 2024 zu 425 Monaten Haft; sein Mordprozess vor einem Staatsgericht beginnt am 9. Februar.",
-   "title": "Mangione erhält 425 Monate Bundeshaft wegen Stalkings",
-   "place.label": "New York"
+   "where": "USA",
+   "text": "Ein Bundesrichter verurteilte Luigi Mangione zu 425 Monaten wegen Stalkings im Zusammenhang mit der Tötung des UnitedHealthcare-Chefs 2024; sein Mordprozess vor einem Staatsgericht beginnt am 9. Februar.",
+   "title": "Mangione erhält 425 Monate Bundesgefängnis wegen Stalkings",
+   "place.label": "New York",
+   "image.caption": "Skyline von Manhattan (Archivfoto)"
   }
  },
  "france-cost-of-living-protests-december-19": {
@@ -1320,12 +1322,13 @@
   }
  },
  "vaud-cybersecurity-strategy": {
-  "src": "c2c604bc5364f223",
+  "src": "7f1184f82097d199",
   "text": {
    "where": "Cybersicherheit",
-   "title": "Waadt beschließt nach Angriffen auf Gemeinden eine Cybersicherheitsstrategie",
-   "text": "Der Kanton verabschiedete eine Cybersicherheitsstrategie mit einer Eingreiftruppe für Gemeinden; Cyberbetrug kostete 2025 28,6 Millionen Franken.",
-   "place.label": "Lausanne"
+   "title": "Waadt beschliesst nach Angriffen auf Gemeinden eine Cybersicherheitsstrategie",
+   "text": "Der Kanton verabschiedete eine Cybersicherheitsstrategie mit einer Interventionstruppe für die Gemeinden; Cyberbetrug kostete 2025 28,6 Millionen Franken.",
+   "place.label": "Lausanne",
+   "image.caption": "Karte des Kantons Waadt"
   }
  },
  "vaud-conseil-etat-election-27-candidates": {
@@ -1638,6 +1641,18 @@
    "links.0.title": "Lausanne: Jugenddemonstration artet aus, Polizei schiesst Gummigeschosse",
    "links.1.title": "Lausanne: „Gen-Z“-Demonstration artet in Krawalle aus",
    "place.label": "Lausanne"
+  }
+ },
+ "wawrinka-farewell-geneva-palexpo": {
+  "src": "8091e9609ff018ac",
+  "text": {
+   "where": "Genf",
+   "title": "Wawrinka verabschiedet sich im Genfer Palexpo mit Federer, Murray und Monfils",
+   "text": "Stan Wawrinka beendete seine Karriere am Samstagabend mit einem Show-Abend namens «One Last Backhand» im Palexpo in Genf, gemeinsam mit Roger Federer, Andy Murray und Gaël Monfils, mit Einzeln und Doppeln. Der Erlös geht an die Fondation Leman Hope und die Roger Federer Foundation; die SRG übertrug live.",
+   "links.0.title": "Wawrinka verabschiedet sich am 19. Dezember mit Federer",
+   "links.1.title": "One Last Backhand – Stan Wawrinkas Abschiedsabend",
+   "place.label": "Palexpo, Genf",
+   "image.caption": "Das Messezentrum Palexpo in Genf (Archivfoto)"
   }
  }
 }
