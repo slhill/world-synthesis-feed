@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-19",
-  "updated": "2026-12-19T19:07:00Z"
+  "updated": "2026-12-19T20:17:00Z"
  },
  "stories": [
   {
@@ -3012,6 +3012,45 @@
  ],
  "roundup": [
   {
+   "id": "australia-bondi-royal-commission-74-recommendations",
+   "where": "Australia",
+   "region": "oceania",
+   "title": "Australian inquiry finds Bondi attack was not clearly preventable, makes 74 recommendations",
+   "text": "Commissioner Virginia Bell's final report, delivered on Friday, found no reasonable basis to conclude the December 2025 Hanukkah attack that killed 16 could have been prevented beyond some intelligence failings, while calling the four-officer police deployment inadequate and the gunman's firearms licensing flawed. It urges armed rapid-response units for every force and more protection for Jewish sites; Prime Minister Albanese backs the recommendations in principle, while Jewish groups split over how far they should go.",
+   "countries": [
+    "Australia"
+   ],
+   "links": [
+    {
+     "outlet": "The Star (Malaysia)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/18/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report",
+     "title": "Australian inquiry into Bondi Beach mass shooting submits final report"
+    },
+    {
+     "outlet": "The New Daily",
+     "url": "https://www.thenewdaily.com.au/news/national/2026/12/18/bondi-royal-commission-findings",
+     "title": "Bondi royal commission findings"
+    }
+   ],
+   "place": {
+    "lon": 151.27,
+    "lat": -33.89,
+    "label": "Bondi Beach, Sydney",
+    "span": 8,
+    "highlight": [
+     "Australia"
+    ],
+    "secondary": []
+   },
+   "image": {
+    "file": "images/australia-bondi-royal-commission-74-recommendations.jpg",
+    "caption": "Bondi Beach, Sydney (archive photo)",
+    "credit": "Nick Ang / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-19T20:17:00Z",
+   "updated": "2026-12-19T20:17:00Z"
+  },
+  {
    "id": "israel-shell-undof-nepalese-peacekeepers-syria",
    "where": "Syria",
    "region": "mena",
@@ -3642,48 +3681,6 @@
     "file": "images/germany-bundesrat-afd-ban-review-working-group.jpg",
     "caption": "Museum Island in Berlin (archive photo)",
     "credit": "* File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg: Kasa F / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "somalia-closed-list-election-laws",
-   "where": "Somalia",
-   "region": "africa",
-   "title": "Somalia's parliament passes closed-list election laws as 102 opposition members boycott",
-   "text": "A joint sitting in Mogadishu on Wednesday passed amendments to the election and party laws, moving to party-list voting; the party law passed 169 to 2 and the election law 167 to 3. More than 100 opposition lawmakers stayed away, saying procedure was broken and mandates have expired; the leaders of both houses say joint sittings are allowed, and Puntland and Jubaland reject the process.",
-   "countries": [
-    "Somalia"
-   ],
-   "links": [
-    {
-     "outlet": "Dawan Africa",
-     "url": "https://www.dawan.africa/news/102-opposition-lawmakers-boycott-parliament-as-election-laws-passed",
-     "title": "102 opposition lawmakers boycott parliament as election laws passed"
-    },
-    {
-     "outlet": "Rio Times",
-     "url": "https://www.riotimesonline.com/somalia-parliament-backs-party-list-voting-law/",
-     "title": "Somalia parliament backs party list voting law"
-    }
-   ],
-   "place": {
-    "lon": 45.34,
-    "lat": 2.05,
-    "label": "Mogadishu",
-    "span": 12,
-    "highlight": [
-     "Somalia"
-    ],
-    "secondary": [
-     "Ethiopia",
-     "Kenya"
-    ]
-   },
-   "published": "2026-12-18T08:07:00Z",
-   "updated": "2026-12-18T08:07:00Z",
-   "image": {
-    "file": "images/somalia-closed-list-election-laws.jpg",
-    "caption": "Mogadishu (archive photo)",
-    "credit": "Abdi maxamed / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
