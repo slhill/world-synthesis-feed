@@ -553,18 +553,6 @@
    "points.5.label": "3459"
   }
  },
- "eu-adopts-22nd-russia-sanctions-package": {
-  "src": "37606481314edefe",
-  "text": {
-   "where": "Europäische Union",
-   "title": "EU beschließt 22. Russland-Sanktionspaket mit Visaverbot für Kombattanten",
-   "text": "Der Rat der EU hat am Donnerstag sein 22. Sanktionspaket gegen Russland angenommen, berichtet TASS, nachdem die Minister es am 14. Dezember gebilligt hatten. Es untersagt Visa für Russen, die in der Ukraine gekämpft haben, schränkt den russischen Sport ein und zielt auf Krypto-Firmen und Banken, denen die Umgehung von Sanktionen vorgeworfen wird. Dänemark zeigte sich enttäuscht, dass eine weiterreichende Beschränkung von Touristenvisa abgeschwächt wurde.",
-   "links.0.title": "EU nimmt ihr 22. Sanktionspaket gegen Russland an",
-   "links.1.title": "EU-Minister billigen 22. Russland-Sanktionspaket, Dänemark enttäuscht",
-   "place.label": "Brüssel",
-   "image.caption": "Brüssel, Sitz der EU-Institutionen (Archivfoto)"
-  }
- },
  "lutnick-senate-banking-nvidia-hearing": {
   "src": "893d8726d1158c38",
   "text": {
@@ -1201,12 +1189,13 @@
   }
  },
  "sudan-army-bombs-rsf-nyala": {
-  "src": "63f61c30e99e5ff6",
+  "src": "538a62427343595f",
   "text": {
    "where": "Sudan",
-   "text": "Die Armee erklärte am Dienstag, sie habe ein Hauptquartier der RSF in Nyala bombardiert und dabei mindestens 150 Kämpfer getötet, die nach Kordofan und Blauer Nil unterwegs gewesen seien; die RSF äußerten sich nicht.",
-   "title": "Sudans Armee sagt, sie habe bei einem Angriff auf Nyala mindestens 150 RSF-Kämpfer getötet",
-   "place.label": "Nyala"
+   "text": "Die Armee erklärte am Dienstag, sie habe ein RSF-Hauptquartier in Nyala bombardiert und mindestens 150 Kämpfer getötet, die nach Kordofan und Blauer Nil unterwegs gewesen seien; die RSF äußerte sich nicht.",
+   "title": "Sudans Armee sagt, sie habe bei einem Angriff in Nyala mindestens 150 RSF-Kämpfer getötet",
+   "place.label": "Nyala",
+   "image.caption": "Nyala, Süd-Darfur (Archivfoto)"
   }
  },
  "south-africa-lamola-g20-rebuke": {
@@ -1627,6 +1616,64 @@
    "links.0.title": "Palestine Weekly: Eisenkot tritt sein Amt an, doch vor Ort ändert sich wenig",
    "links.1.title": "Keine Lockerung der Gaza-Hilfsbeschränkungen unter neuer israelischer Regierung, sagen Hilfsorganisationen",
    "place.label": "Gaza"
+  }
+ },
+ "trump-ties-us-troops-in-korea-to-trade-lee-summit": {
+  "src": "a6d3f7d62280d868",
+  "text": {
+   "kicker": "Ostasien · Südkorea · USA",
+   "status": "Neu",
+   "title": "Trump droht beim Gipfel mit Lee mit Abzug der US-Truppen aus Korea, falls Seoul nicht mehr zahlt",
+   "facts.0": "Bei einem Gipfel in Mar-a-Lago am Freitag mit Südkoreas Präsident Lee Jae Myung nannte US-Präsident Donald Trump den Handel mit Südkorea „unfair“ und knüpfte die rund 28.500 dort stationierten US-Soldaten an das Handelsdefizit. „Wenn wir keine Lösung finden, müssen wir gehen“, sagte er, fügte aber hinzu, an einer Vereinbarung zum Verbleib der US-Truppen werde gearbeitet. Die Korea Times meldet keine neue Einigung.",
+   "facts.1": "Lee sagte, jedes Land müsse für seine eigene Verteidigung verantwortlich sein, und bekräftigte den Plan, die koreanischen Verteidigungsausgaben schrittweise auf 3,5 % des BIP zu erhöhen. Trump erklärte zudem, er erwarte im nächsten Jahr ein Treffen mit Nordkoreas Machthaber Kim Jong Un, und sagte Lee, kein Dialog mit Pjöngjang sei „immer gefährlich“. Außenminister Marco Rubio sagte, der Zeitplan für die Übergabe des Kriegsführungskommandos werde noch verhandelt.",
+   "views.0.who": "Koreanische Presse (The Korea Herald):",
+   "views.0.view": "betont, Trump habe die Truppen ausdrücklich an das Handelsdefizit geknüpft und nicht gesagt, ob er alle abziehen würde.",
+   "views.0.links.0.title": "„Wir müssen gehen“: Trump knüpft die Zukunft der US-Truppen in Korea an das Handelsdefizit",
+   "views.1.who": "Koreanische Presse (The Korea Times):",
+   "views.1.view": "merkt an, Trump habe die Truppenstärke mit 45.000 überzeichnet und Seoul habe bereits eine bis 2030 laufende Kostenteilungsvereinbarung.",
+   "views.1.links.0.title": "Trump drängt Südkorea, mehr für die US-Truppenpräsenz zu zahlen",
+   "views.2.who": "Südkoreanische Regierung (Lee Jae Myung):",
+   "views.2.view": "stellt höhere Verteidigungsausgaben als Übernahme von Verantwortung für die eigene Verteidigung dar, so beide koreanischen Medien.",
+   "views.2.links.0.title": "Trump drängt Südkorea, mehr für die US-Truppenpräsenz zu zahlen",
+   "links.0.title": "„Wir müssen gehen“: Trump knüpft die Zukunft der US-Truppen in Korea an das Handelsdefizit",
+   "links.1.title": "Trump drängt Südkorea, mehr für die US-Truppenpräsenz zu zahlen",
+   "place.label": "Seoul",
+   "image.caption": "US-Armeestützpunkt Camp Humphreys, Südkorea (Archivfoto)"
+  }
+ },
+ "mangione-sentenced-35-years-federal-stalking": {
+  "src": "f6b642dfd8906ea7",
+  "text": {
+   "kicker": "USA · Justiz",
+   "status": "Neu",
+   "title": "Mangione erhält 425 Monate Bundeshaft für Stalking des UnitedHealthcare-Chefs",
+   "facts.0": "Richterin Margaret Garnett verurteilte Luigi Mangione am Freitag zu 425 Monaten, mehr als 35 Jahren, Bundeshaft wegen Stalkings im Zusammenhang mit der Tötung des UnitedHealthcare-Chefs Brian Thompson im Dezember 2024. Staatsanwaltschaft und Thompsons Familie hatten lebenslang gefordert; Mangione hatte höchstens 25 Jahre beantragt. Berichten zufolge sagte die Richterin im Saal: „Zwei Familien sind zerstört.“",
+   "facts.1": "Mangione soll sich im Saal bei beiden Familien entschuldigt haben. Vor der Staatsjustiz muss er sich weiter wegen Mordes und Waffendelikten verantworten und hat auf nicht schuldig plädiert; Richter Gregory Carro wies vergangene Woche sein Argument des Doppelbestrafungsverbots zurück, der Prozess ist für den 9. Februar angesetzt. New York kennt keine Todesstrafe.",
+   "views.0.who": "US-Staatsanwaltschaft (Bundesstaatsanwalt Jamie McDonald):",
+   "views.0.view": "sagt, das Urteil zeige, dass niemand seine Überzeugungen mit Gewalt durchsetzen könne.",
+   "views.0.links.0.title": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+   "views.1.who": "Unterstützer vor dem Gericht:",
+   "views.1.view": "riefen Parolen gegen große Gesundheitskonzerne und spiegeln die Sympathie wider, die der Fall wegen verweigerter Leistungen der Versicherer ausgelöst hat.",
+   "views.1.links.0.title": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+   "views.2.who": "Mangiones Verteidigung:",
+   "views.2.view": "plädierte auf höchstens 25 Jahre; Mangione schrieb, er sei „ganz sicher kein Held“.",
+   "views.2.links.0.title": "Luigi Mangione sagt, er sei „kein Held“, und beantragt 25 Jahre Haft",
+   "links.0.title": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+   "links.1.title": "Luigi Mangione sagt, er sei „kein Held“, und beantragt 25 Jahre Haft",
+   "place.label": "New York",
+   "image.caption": "Bundesgericht in Lower Manhattan (Archivfoto)"
+  }
+ },
+ "chile-valparaiso-megafire-sentences": {
+  "src": "f7dd7806ffecece2",
+  "text": {
+   "where": "Chile",
+   "title": "Chile verurteilt sieben Personen für die Brände von Valparaíso 2024 mit 138 Toten zu bis zu 38 Jahren",
+   "text": "Ein Gericht in Valparaíso verurteilte sieben Personen, darunter frühere Feuerwehrleute und ein früheres Mitglied einer Brigade der Forstbehörde, zu 15 bis 38 Jahren Haft für die Brände vom Februar 2024; zwei wurden freigesprochen. Angehörige, die lebenslang erwartet hatten, nannten das Urteil respektlos.",
+   "links.0.title": "Großbrand von Valparaíso: Sieben Verantwortliche zu bis zu 38 Jahren verurteilt",
+   "links.1.title": "Großbrand von Valparaíso: Verurteilte erhalten bis zu 38 Jahre, Opfer nennen Urteil respektlos",
+   "place.label": "Valparaíso",
+   "image.caption": "Hügel von Valparaíso (Archivfoto)"
   }
  }
 }
