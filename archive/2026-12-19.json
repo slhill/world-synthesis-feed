@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-19",
+ "stories": [
+  {
+   "id": "india-eu-sign-free-trade-brussels",
+   "score": 26,
+   "kicker": "Asia · Europe · Trade",
+   "status": "Developing",
+   "title": "India and the EU sign their free trade deal in Brussels",
+   "facts": [
+    "Narendra Modi signs the free trade agreement with António Costa and Ursula von der Leyen in Brussels today. India will cut or scrap tariffs on 96.6% of EU imports by value; over 99% of Indian exports gain preferential access, and EU firms should save about €4bn a year in duties.",
+    "Rice, dairy, sugar and poultry are excluded, and Indian exporters get no exemption from the EU's carbon border tax. The European Parliament must still consent."
+   ],
+   "views": [
+    {
+     "who": "Indian business press (Business Today, The Hawk/IANS):",
+     "view": "call it historic, stressing EU governments' approval on 9 December.",
+     "links": [
+      {
+       "outlet": "Business Today",
+       "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
+       "title": "Brussels greenlights historic EU-India trade pact"
+      },
+      {
+       "outlet": "The Hawk (IANS)",
+       "url": "https://www.thehawk.in/news/economy-and-business/india-eu-to-sign-trade-pact-on-december-16-as-council-clears-fta"
+      }
+     ]
+    },
+    {
+     "who": "European Commission:",
+     "view": "von der Leyen calls it \"fantastic\".",
+     "links": [
+      {
+       "outlet": "Gulf News",
+       "url": "https://gulfnews.com/world/asia/india/india-eu-set-to-sign-landmark-mother-of-all-deals-1.500784512"
+      }
+     ]
+    },
+    {
+     "who": "Gulf press (Gulf News):",
+     "view": "dubs it the \"mother of all deals\" but notes no carbon-tax exemption.",
+     "links": [
+      {
+       "outlet": "Gulf News",
+       "url": "https://gulfnews.com/world/asia/india/india-eu-set-to-sign-landmark-mother-of-all-deals-1.500784512",
+       "title": "India, EU set to sign landmark 'mother of all deals'"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/world/asia/india/india-eu-set-to-sign-landmark-mother-of-all-deals-1.500784512"
+    },
+    {
+     "outlet": "Business Today",
+     "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
+    }
+   ],
+   "place": {
+    "lon": 4.35,
+    "lat": 50.85,
+    "label": "Brussels",
+    "span": 22,
+    "highlight": [
+     "Belgium"
+    ],
+    "secondary": [
+     "France",
+     "Germany",
+     "Netherlands",
+     "Italy",
+     "Spain",
+     "Poland"
+    ]
+   },
+   "chart": {
+    "title": "Indian tariffs on EU goods, %",
+    "bars": [
+     {
+      "label": "Cars, today",
+      "value": 110
+     },
+     {
+      "label": "Cars, final",
+      "value": 10,
+      "highlight": true
+     },
+     {
+      "label": "Wine, today",
+      "value": 150
+     },
+     {
+      "label": "Wine, new (max)",
+      "value": 30,
+      "highlight": true
+     }
+    ],
+    "source": "Source: Gulf News, Reuters"
+   },
+   "stats": [
+    {
+     "value": "€4bn",
+     "label": "yearly duty savings for EU exporters"
+    }
+   ],
+   "image": {
+    "file": "../live/images/berlaymont.jpg",
+    "caption": "The Berlaymont, seat of the European Commission in Brussels",
+    "credit": "Photo: EmDee / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-16T05:27:00Z",
+   "updated": "2026-12-17T17:07:00Z"
+  }
+ ],
+ "missing": []
+}

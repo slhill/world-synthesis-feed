@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T05:21:59Z",
+ "updated": "2026-12-19T05:48:08Z",
  "editions": [
+  {
+   "date": "2026-12-19",
+   "date_long": "Saturday 19 December 2026",
+   "headlines": [
+    "Russia's top general accuses NATO of a build-up; Kyiv seeks longer truces",
+    "Sudanese groups in Kigali back a humanitarian truce",
+    "UN to name a caretaker chief after failing to pick Guterres's successor"
+   ],
+   "json": "2026-12-19/briefing.json",
+   "pdf": "2026-12-19/World Synthesis 2026-12-19.pdf"
+  },
   {
    "date": "2026-12-18",
    "date_long": "Friday 18 December 2026",
@@ -82,12 +93,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-19T03:08:00Z",
-  "stories": 19,
+  "updated": "2026-12-19T05:48:00Z",
+  "stories": 22,
   "headlines": [
-   "Record tanker attacks and Houthi strikes on Saudi Arabia push oil up 4%",
-   "Russia says Ukraine struck the Crimean Bridge again as Moscow calls peace this year unlikely",
-   "Congo's Ebola outbreak passes 13,000 cases and 6,500 deaths as fighting hampers response"
+   "Russia's top general accuses NATO of a build-up as Kyiv seeks longer truces",
+   "Sudanese parties in Kigali back a humanitarian truce as army drones kill civilians",
+   "UN prepares a caretaker chief after 11 failed polls for Guterres's successor"
   ]
  }
 }

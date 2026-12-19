@@ -4,10 +4,746 @@
   "tagline": "A live reading of the world press, in its own languages",
   "date_long": "Live",
   "edition_label": "Live",
-  "paper": "2026-12-18",
-  "updated": "2026-12-19T03:08:00Z"
+  "paper": "2026-12-19",
+  "updated": "2026-12-19T05:48:00Z"
  },
  "stories": [
+  {
+   "id": "russia-gerasimov-nato-truce-extension",
+   "region": "europe",
+   "score": 31,
+   "kicker": "Russia–Ukraine war · NATO",
+   "status": "Truce from 24 Dec",
+   "title": "Russia's top general accuses NATO of a build-up as Kyiv seeks longer truces",
+   "dek": "Moscow's warnings to the Baltic flank and a disputed holiday ceasefire frame the war's fifth winter as Europe weighs the risk of a wider clash.",
+   "facts": [
+    "Russia's chief of staff Valery Gerasimov told foreign attachés on Friday that NATO is building a \"Baltic defensive line\" and adapting €100bn of roads and bridges for armour; Meduza reports he also claimed NATO could mass 300,000 troops near Russia within a month, without evidence.",
+    "Zelensky asked for the holiday truces from 24 December to be extended past 8 January; Moscow has not replied."
+   ],
+   "views": [
+    {
+     "who": "Russian state media (TASS):",
+     "view": "calls NATO's border works unjustified and a source of incidents.",
+     "links": [
+      {
+       "outlet": "TASS (state)",
+       "url": "https://tass.com/defense/2238021",
+       "title": "Gerasimov: NATO building 'Baltic defensive line'"
+      }
+     ]
+    },
+    {
+     "who": "Independent Russian press (Meduza, in exile):",
+     "view": "notes the lack of evidence and that 300,131 Russian dead are now named.",
+     "links": [
+      {
+       "outlet": "Meduza",
+       "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
+      },
+      {
+       "outlet": "Meduza",
+       "url": "https://meduza.io/en/news/2026/12/18/journalists-identify-more-than-300-000-russian-soldiers-killed-in-the-war-in-ukraine"
+      }
+     ]
+    },
+    {
+     "who": "Ukrainian press (Kyiv Independent; Ukrinform, state):",
+     "view": "says Moscow is stalling until spring.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+      },
+      {
+       "outlet": "Ukrinform (state)",
+       "url": "https://www.ukrinform.net/rubric-polytics/4196824-new-round-of-talks-between-us-ukraine-russia-may-take-place-after-new-year-holidays-zelensky.html"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+     "title": "Ukraine proposes extending holiday ceasefires with Russia"
+    },
+    {
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/defense/2238021"
+    },
+    {
+     "outlet": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
+    },
+    {
+     "outlet": "Ukrinform (state)",
+     "url": "https://www.ukrinform.net/rubric-polytics/4196824-new-round-of-talks-between-us-ukraine-russia-may-take-place-after-new-year-holidays-zelensky.html"
+    }
+   ],
+   "place": {
+    "lon": 21.5,
+    "lat": 54.8,
+    "label": "Kaliningrad",
+    "span": 16,
+    "highlight": [
+     "Russia"
+    ],
+    "secondary": [
+     "Lithuania",
+     "Poland",
+     "Latvia",
+     "Estonia",
+     "Belarus"
+    ],
+    "extra": [
+     {
+      "lon": 24.1,
+      "lat": 56.9,
+      "label": "Riga"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "300,131",
+     "label": "Russian soldiers killed, identified by name"
+    },
+    {
+     "value": "€100bn+",
+     "label": "NATO transport projects Gerasimov cites"
+    },
+    {
+     "value": "73.5%",
+     "label": "of Donetsk oblast held by Russia (DeepState)"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "18 Dec",
+     "text": "Gerasimov briefs attachés on 'Baltic line'"
+    },
+    {
+     "date": "24–25 Dec",
+     "text": "First holiday truce"
+    },
+    {
+     "date": "5–7 Jan",
+     "text": "Last agreed truce; Kyiv wants it extended"
+    }
+   ],
+   "image": {
+    "file": "images/lead.jpg",
+    "caption": "The point where Poland, Lithuania and Russia's Kaliningrad region meet, near the Suwałki gap",
+    "credit": "Photo: Nostrix / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "sudan-kigali-truce-drone-strikes",
+   "region": "africa",
+   "score": 28,
+   "kicker": "Africa · Sudan",
+   "status": "Day 980",
+   "title": "Sudanese parties in Kigali back a humanitarian truce as army drones kill civilians",
+   "dek": "Civilian groups agree a first step toward dialogue, but neither warring side signed up and drone strikes keep killing civilians in Kordofan.",
+   "facts": [
+    "Sudanese civilian and political groups ended UN-, AU- and EU-backed consultations in Kigali on Wednesday by agreeing that a humanitarian truce should precede an inclusive dialogue, to be prepared by a committee of up to 40 members. The RSF-aligned Tasees alliance and two other groups stayed away, a JEM delegate walked out and the Democratic Bloc later rejected the outcome.",
+    "Radio Dabanga reports army drone strikes killed at least 16 civilians in West Kordofan on 15 December; UN figures attribute 1,630 of 2,230 verified civilian deaths this year to drones. UNHCR puts the displaced at 11.4 million."
+   ],
+   "views": [
+    {
+     "who": "Sudanese independent press (Radio Dabanga):",
+     "view": "reports the communiqué in full but stresses the walkouts.",
+     "links": [
+      {
+       "outlet": "Radio Dabanga",
+       "url": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue"
+      }
+     ]
+    },
+    {
+     "who": "Sudan Tribune:",
+     "view": "leads on consensus that a truce is \"key\", but notes absentees and that no warring party has endorsed it.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322454"
+      }
+     ]
+    },
+    {
+     "who": "Civilians in Kordofan and Blue Nile (via Dabanga):",
+     "view": "describe drone strikes on roads and villages far from front lines.",
+     "links": [
+      {
+       "outlet": "Radio Dabanga",
+       "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+      },
+      {
+       "outlet": "allAfrica (Dabanga)",
+       "url": "https://allafrica.com/stories/202612160060.html"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Radio Dabanga",
+     "url": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue",
+     "title": "Kigali meeting agrees on humanitarian truce before Sudan political dialogue"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322454"
+    },
+    {
+     "outlet": "Radio Dabanga",
+     "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+    }
+   ],
+   "place": {
+    "lon": 30.2,
+    "lat": 12.5,
+    "label": "Sudan",
+    "span": 22,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "Rwanda",
+     "S. Sudan",
+     "Chad"
+    ],
+    "extra": [
+     {
+      "lon": 30.06,
+      "lat": -1.95,
+      "label": "Kigali"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Verified civilian deaths, Jan–Oct 2026",
+    "bars": [
+     {
+      "label": "Drone strikes",
+      "value": 1630,
+      "highlight": true
+     },
+     {
+      "label": "Other causes",
+      "value": 600
+     }
+    ],
+    "source": "Source: UN figures cited by Radio Dabanga"
+   },
+   "stats": [
+    {
+     "value": "11.4m",
+     "label": "Sudanese displaced (UNHCR)"
+    },
+    {
+     "value": "≤40",
+     "label": "members of proposed dialogue committee"
+    }
+   ],
+   "image": {
+    "file": "images/kigali.jpg",
+    "caption": "The Kigali Convention Centre in Rwanda's capital",
+    "credit": "Photo: IGANZE / Wikimedia Commons, CC0"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "un-security-council-caretaker-guterres-successor",
+   "region": "world",
+   "score": 28,
+   "kicker": "World · United Nations",
+   "status": "Council meets Monday",
+   "title": "UN prepares a caretaker chief after 11 failed polls for Guterres's successor",
+   "whats_new": "Diplomats say Catherine Pollard is the likely caretaker, with the Security Council due to meet on Monday.",
+   "facts": [
+    "After 11 secret straw polls since July, the Security Council has no agreed successor to António Guterres, whose term ends on 31 December. Diplomats quoted by AP and Reuters say no candidate has the backing of all five veto holders; Costa Rica's Rebeca Grynspan has led with 10 favourable votes. Members are consulting capitals this weekend and are due to meet on Monday on naming a senior UN official, reportedly Guyana's Catherine Pollard, as caretaker for about two months, which the General Assembly would then have to approve. The Charter does not provide for an interim chief."
+   ],
+   "views": [
+    {
+     "who": "Latin American and Caribbean states (Panama's ambassador):",
+     "view": "say it is the region's turn and that failing to choose will \"weaken the image of the organization\".",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say"
+      }
+     ]
+    },
+    {
+     "who": "Wire reports on the veto holders (Reuters, AP):",
+     "view": "say Russia and the US are believed to oppose Grynspan.",
+     "links": [
+      {
+       "outlet": "Al-Monitor (Reuters)",
+       "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief"
+      },
+      {
+       "outlet": "Arab News (AP)",
+       "url": "https://www.arabnews.pk/world/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time-3010229"
+      }
+     ]
+    },
+    {
+     "who": "Indian business press (Business Standard):",
+     "view": "reports Pollard as the likely pick, stressing continuity.",
+     "links": [
+      {
+       "outlet": "Business Standard",
+       "url": "https://business-standard.com/amp/world-news/catherine-pollard-likely-to-lead-un-as-caretaker-after-guterres-term-ends-126121900053_1.html"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say"
+    },
+    {
+     "outlet": "Business Standard",
+     "url": "https://business-standard.com/amp/world-news/catherine-pollard-likely-to-lead-un-as-caretaker-after-guterres-term-ends-126121900053_1.html"
+    },
+    {
+     "outlet": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief"
+    }
+   ],
+   "place": {
+    "lon": -73.97,
+    "lat": 40.75,
+    "label": "UN headquarters, New York",
+    "span": 14,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": [
+     "Canada"
+    ]
+   },
+   "stats": [
+    {
+     "value": "11",
+     "label": "straw polls without a winner"
+    },
+    {
+     "value": "31 Dec",
+     "label": "Guterres's term ends"
+    }
+   ],
+   "image": {
+    "file": "images/un-security-council-caretaker-guterres-successor.jpg",
+    "caption": "Midtown Manhattan with the UN headquarters (archive photo)",
+    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-19T03:08:00Z",
+   "updated": "2026-12-19T05:48:00Z",
+   "updates": [
+    {
+     "time": "2026-12-19T03:08:00Z",
+     "text": "On Friday, diplomats said the Security Council would appoint a senior UN official as caretaker, with Catherine Pollard reported as the likely choice, to be settled at a meeting on Monday."
+    }
+   ]
+  },
+  {
+   "id": "lebanon-unifil-end-hezbollah-us-plan",
+   "region": "mena",
+   "score": 27,
+   "kicker": "Middle East · Lebanon",
+   "status": "Mandate ends 31 Dec",
+   "title": "Security Council votes 13–0 for UNIFIL's phased exit from Lebanon",
+   "whats_new": "The Council adopted the French resolution on Friday evening; Hezbollah called it an \"extremely dangerous turning point\".",
+   "facts": [
+    "The Security Council on Friday adopted a French resolution 13–0, with Russia and China abstaining: UNIFIL's mandate ends on 31 December but its roughly 7,500 peacekeepers will draw down through 2027, keeping tasks such as demining. President Aoun and Prime Minister Salam welcomed it; Hezbollah said it ignores Israel's presence in the south and that any foreign force without consent would be treated as an occupier."
+   ],
+   "views": [
+    {
+     "who": "Lebanese government (Aoun, Salam):",
+     "view": "say the text avoids a security vacuum though it falls short; Aoun wants a multinational force for areas UNIFIL leaves.",
+     "links": [
+      {
+       "outlet": "Arab News Pakistan",
+       "url": "https://www.arabnews.pk/middle-east/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council-3010382"
+      }
+     ]
+    },
+    {
+     "who": "Hezbollah:",
+     "view": "calls the vote dangerous and also rejects the US \"Lebanon Sovereignty Initiative\" to disarm it.",
+     "links": [
+      {
+       "outlet": "Yahoo News",
+       "url": "https://www.yahoo.com/news/world/articles/hezbollah-rejects-un-resolution-unifil-190322840.html"
+      },
+      {
+       "outlet": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/hezbollah-rejects-us-led-lebanon-initiative-warns-it-would-be-considered-an-occupation-3016757"
+      }
+     ]
+    },
+    {
+     "who": "Al Jadeed (Lebanese TV, critical of Hezbollah):",
+     "view": "calls the street confrontation with the state \"manufactured\".",
+     "links": [
+      {
+       "outlet": "Al Jadeed",
+       "url": "https://www.aljadeed.tv/news/news-reports/599752/introduction-of-the-evening-news-17-12-2026/en"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/middle-east/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council-3010382"
+    },
+    {
+     "outlet": "Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/hezbollah-rejects-un-resolution-unifil-190322840.html"
+    },
+    {
+     "outlet": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/france-seeks-un-vote-week-reduced-lebanon-peacekeeper-role-diplomats-say"
+    }
+   ],
+   "place": {
+    "lon": 35.6,
+    "lat": 33.5,
+    "label": "Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Israel",
+     "Syria"
+    ],
+    "extra": [
+     {
+      "lon": 35.14,
+      "lat": 33.12,
+      "label": "Naqoura"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "13–0",
+     "label": "Council vote; Russia, China abstain"
+    },
+    {
+     "value": "~7,500",
+     "label": "peacekeepers to leave by end-2027"
+    }
+   ],
+   "published": "2026-12-18T05:22:00Z",
+   "updated": "2026-12-19T05:48:00Z",
+   "updates": [
+    {
+     "time": "2026-12-18T20:13:00Z",
+     "text": "On Friday evening the Security Council adopted the French resolution 13-0 with Russia and China abstaining, confirming UNIFIL's drawdown through 2027."
+    }
+   ]
+  },
+  {
+   "id": "niger-expels-mahamid-arabs-nigeria",
+   "region": "africa",
+   "score": 25,
+   "kicker": "Africa · Niger · Nigeria",
+   "status": "Deadline 31 Dec",
+   "title": "Nearly 13,000 Mahamid Arabs expelled by Niger reach Nigeria",
+   "facts": [
+    "Niger's military government has ordered its Mahamid Arab minority out of parts of Diffa and Zinder by 31 December, accusing members of supplying jihadists and trafficking arms, and has ordered their identity papers seized. Yobe State in Nigeria counts 12,998 arrivals from 1,878 households; hundreds more have gone to Chad. Diffa's governor says only individuals are targeted, while Human Rights Watch says the expulsion breaches Niger's obligations."
+   ],
+   "views": [
+    {
+     "who": "Niger's authorities (Diffa governor, via Sahara Reporters):",
+     "view": "present the order as a security measure against criminals and jihadist suppliers, not an ethnic expulsion.",
+     "links": [
+      {
+       "outlet": "Sahara Reporters",
+       "url": "https://saharareporters.com/2026/12/15/niger-republic-confirms-expelling-arabs-alleged-terrorism-arms-trafficking-nearly-13000"
+      }
+     ]
+    },
+    {
+     "who": "Nigerian press and analysts (Daily Trust):",
+     "view": "call it Nigeria's dilemma: analyst Bulama Bukarti calls it collective punishment.",
+     "links": [
+      {
+       "outlet": "Daily Trust",
+       "url": "https://dailytrust.com/nigers-expelled-nigerias-dilemma",
+       "title": "Niger's expelled, Nigeria's dilemma"
+      }
+     ]
+    },
+    {
+     "who": "The expelled (AP, AFP):",
+     "view": "say they lost homes across Diffa region and will not go back; a Geidam resident says he feels pity, not fear.",
+     "links": [
+      {
+       "outlet": "AP (via WSOC-TV)",
+       "url": "https://www.wsoctv.com/news/world/thousands-arab/P5MWOTWILQ7EPL6VG25Z4DQ6AQ/"
+      },
+      {
+       "outlet": "AFP (via Malay Mail)",
+       "url": "https://malaymail.com/news/world/2026/12/16/niger-expels-mahamid-arabs-nearly-13000-arrive-in-nigeria-with-little-more-than-the-clothes-on-their-backs/247393"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Sahara Reporters",
+     "url": "https://saharareporters.com/2026/12/15/niger-republic-confirms-expelling-arabs-alleged-terrorism-arms-trafficking-nearly-13000"
+    },
+    {
+     "outlet": "AFP (via Malay Mail)",
+     "url": "https://malaymail.com/news/world/2026/12/16/niger-expels-mahamid-arabs-nearly-13000-arrive-in-nigeria-with-little-more-than-the-clothes-on-their-backs/247393"
+    },
+    {
+     "outlet": "AP (via WSOC-TV)",
+     "url": "https://www.wsoctv.com/news/world/thousands-arab/P5MWOTWILQ7EPL6VG25Z4DQ6AQ/"
+    }
+   ],
+   "place": {
+    "lon": 12.6,
+    "lat": 13.3,
+    "label": "Diffa",
+    "span": 9,
+    "highlight": [
+     "Niger",
+     "Nigeria"
+    ],
+    "secondary": [
+     "Chad"
+    ],
+    "extra": [
+     {
+      "lon": 11.93,
+      "lat": 12.9,
+      "label": "Geidam"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Arrivals in Yobe, by area",
+    "bars": [
+     {
+      "label": "Machina",
+      "value": 4815,
+      "highlight": true
+     },
+     {
+      "label": "Geidam",
+      "value": 4784
+     },
+     {
+      "label": "Yunusari",
+      "value": 2407
+     },
+     {
+      "label": "Karasuwa",
+      "value": 456
+     },
+     {
+      "label": "Nguru",
+      "value": 380
+     },
+     {
+      "label": "Yusufari",
+      "value": 156
+     }
+    ],
+    "source": "Source: Yobe State government, via Sahara Reporters"
+   },
+   "image": {
+    "file": "images/diffa.jpg",
+    "caption": "The main market in Diffa, south-eastern Niger",
+    "credit": "Photo: Moutari Abdou / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "trump-ties-us-troops-in-korea-to-trade-lee-summit",
+   "region": "asia",
+   "score": 24,
+   "kicker": "East Asia · South Korea · United States",
+   "status": "New",
+   "title": "Trump ties US troops in Korea to trade at Lee summit",
+   "facts": [
+    "At Mar-a-Lago on Friday Donald Trump told South Korea's President Lee Jae Myung that trade with Seoul is \"unfair\" and linked the roughly 28,500 US troops there to the deficit: \"If we can't [work something out], we'll have to leave\", he said, while adding that a deal was being worked on. Lee repeated plans to lift defence spending towards 3.5% of GDP. Trump said he expects to meet Kim Jong Un next year; no new agreement was announced."
+   ],
+   "views": [
+    {
+     "who": "Korean press (The Korea Herald):",
+     "view": "stresses that Trump tied the troops explicitly to trade.",
+     "links": [
+      {
+       "outlet": "The Korea Herald",
+       "url": "https://www.koreaherald.com/article/10974551"
+      }
+     ]
+    },
+    {
+     "who": "Korean press (The Korea Times):",
+     "view": "notes Trump overstated the force at 45,000.",
+     "links": [
+      {
+       "outlet": "The Korea Times",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence"
+      }
+     ]
+    },
+    {
+     "who": "South Korean government (Lee Jae Myung):",
+     "view": "says Seoul is taking responsibility for its own defence.",
+     "links": [
+      {
+       "outlet": "The Korea Times",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10974551"
+    },
+    {
+     "outlet": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence"
+    }
+   ],
+   "place": {
+    "lon": 127.0,
+    "lat": 37.5,
+    "label": "Seoul",
+    "span": 9,
+    "highlight": [
+     "South Korea"
+    ],
+    "secondary": [
+     "North Korea"
+    ]
+   },
+   "stats": [
+    {
+     "value": "28,500",
+     "label": "US troops in South Korea"
+    },
+    {
+     "value": "3.5%",
+     "label": "of GDP: Lee's defence target"
+    }
+   ],
+   "published": "2026-12-19T00:08:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "israel-anti-arab-riots-netanyahu-rally",
+   "region": "mena",
+   "score": 23,
+   "kicker": "Middle East · Israel",
+   "status": "Rally tonight",
+   "title": "Eisenkot warns of bloodshed as anti-Arab riots spread",
+   "facts": [
+    "Prime Minister Gadi Eisenkot on Friday condemned a \"violent witch hunt\" against Arab citizens at protests by his predecessor's supporters, warning it could lead to bloodshed. A riot at Jerusalem's entrance on Thursday involved arson and assaults; police detained 11, seven of them minors. Benjamin Netanyahu, who calls the government illegitimate because it relies on Arab votes, speaks at a Tel Aviv rally tonight, where police expect 20,000 people."
+   ],
+   "views": [
+    {
+     "who": "Israeli centrist press (Times of Israel):",
+     "view": "treats the violence as racist incitement and stresses equal rights.",
+     "links": [
+      {
+       "outlet": "Times of Israel",
+       "url": "https://www.timesofisrael.com/eisenkot-condemns-violent-witch-hunt-against-arabs-warns-efforts-to-set-streets-ablaze-could-lead-to-bloodshed/"
+      }
+     ]
+    },
+    {
+     "who": "Israeli right-leaning press (Jerusalem Post):",
+     "view": "reports the attacks but gives prominence to an Arab-list MK's \"Judeo-Nazi\" remark.",
+     "links": [
+      {
+       "outlet": "Jerusalem Post",
+       "url": "https://jpost.com/israel-news/politics-and-diplomacy/article-918054"
+      }
+     ]
+    },
+    {
+     "who": "Palestinian press (Al-Quds, opinion):",
+     "view": "sees a shift \"from rhetorical incitement to field-level racism\".",
+     "links": [
+      {
+       "outlet": "Al-Quds",
+       "url": "https://alquds.com/en/posts/527583-netanyahu-ignites-the-street-eisenkot-faces-a-governance-test-and-arabs-are-in"
+      }
+     ]
+    },
+    {
+     "who": "AFP (via Al-Monitor):",
+     "view": "quotes Foreign Minister Lapid saying he is \"ashamed\".",
+     "links": [
+      {
+       "outlet": "Al-Monitor (AFP)",
+       "url": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-crackdown-after-racist-anti-arab-riot"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkot-condemns-violent-witch-hunt-against-arabs-warns-efforts-to-set-streets-ablaze-could-lead-to-bloodshed/"
+    },
+    {
+     "outlet": "Al-Monitor (AFP)",
+     "url": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-crackdown-after-racist-anti-arab-riot"
+    }
+   ],
+   "place": {
+    "lon": 34.9,
+    "lat": 31.9,
+    "label": "Tel Aviv",
+    "span": 6,
+    "highlight": [
+     "Israel"
+    ],
+    "secondary": [
+     "Palestine"
+    ],
+    "extra": [
+     {
+      "lon": 35.21,
+      "lat": 31.77,
+      "label": "Jerusalem"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "11",
+     "label": "detained after Jerusalem riot, 7 minors"
+    },
+    {
+     "value": "~20,000",
+     "label": "expected at tonight's rally"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
   {
    "id": "iran-strikes-kuwaiti-air-base-used",
    "score": 33,
@@ -444,258 +1180,6 @@
     "caption": "Archive photo, not from the current outbreak response",
     "credit": "Rafał Kozubek / Wikimedia Commons, CC BY-SA 4.0"
    }
-  },
-  {
-   "id": "un-security-council-caretaker-guterres-successor",
-   "kicker": "World · United Nations",
-   "status": "Caretaker vote Monday",
-   "region": "world",
-   "score": 28,
-   "title": "UN Security Council turns to a caretaker after failing to pick Guterres's successor",
-   "facts": [
-    "After 11 secret straw polls since July, the Security Council has not agreed on a successor to Secretary-General António Guterres, whose term ends on 31 December. According to diplomats quoted by AP and Reuters, no candidate has won the backing of all five veto-holding members; Costa Rica's Rebeca Grynspan led with 10 favourable votes, and the UAE's Lana Nusseibeh drew at least one veto-power vote against her.",
-    "Diplomats now say the council will name a senior UN official as caretaker, with Catherine Pollard, a Guyanese UN under-secretary-general, reported as the likely choice. Council members were due to consult capitals over the weekend and meet on Monday, and the 193-member General Assembly would then have to approve. Panama's ambassador said the caretaker could serve about two months, with an extension possible. The UN Charter has no provision for an interim chief, and the name has not been confirmed."
-   ],
-   "dek": "It would be the first time since 1961 that the UN reaches the end of a term without a permanent successor.",
-   "views": [
-    {
-     "who": "Latin American and Caribbean states (Panama's ambassador):",
-     "view": "insist the post is the region's turn and say the failure to choose will \"weaken the image of the organization\"; the group has pressed for a woman from the region.",
-     "links": [
-      {
-       "outlet": "Kyiv Independent",
-       "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say",
-       "title": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say"
-      }
-     ]
-    },
-    {
-     "who": "Diplomats on the veto-holders (as reported by Reuters and AP):",
-     "view": "say Russia and the US are believed to oppose Grynspan, while Britain withholds support for Nusseibeh over alleged UAE backing of forces in Sudan's war; the UAE denies this. All votes are secret, so none of this is confirmed officially.",
-     "links": [
-      {
-       "outlet": "Al-Monitor (Reuters)",
-       "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief",
-       "title": "UN Security Council fails to break deadlock over UN chief"
-      },
-      {
-       "outlet": "Arab News (AP)",
-       "url": "https://www.arabnews.pk/world/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time-3010229",
-       "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time"
-      }
-     ]
-    },
-    {
-     "who": "Analysts (International Peace Institute, International Crisis Group):",
-     "view": "say the process is moving backwards as members dig into their positions and that Britain has dug in so deeply that backing down is hard.",
-     "links": [
-      {
-       "outlet": "Al-Monitor (Reuters)",
-       "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief",
-       "title": "UN Security Council fails to break deadlock over UN chief"
-      }
-     ]
-    },
-    {
-     "who": "Armenian press (Armenpress, citing Bloomberg):",
-     "view": "reported earlier in the week that Armenia's Movses Abelian was also floated as a caretaker, noting that a vacancy could stall reforms and senior appointments at the UN.",
-     "links": [
-      {
-       "outlet": "Armenpress (Bloomberg)",
-       "url": "https://armenpress.am/en/article/1268509",
-       "title": "Armenia's Movses Abelian floated as possible caretaker UN chief amid succession deadlock"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Kyiv Independent",
-     "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say",
-     "title": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say"
-    },
-    {
-     "outlet": "Business Standard",
-     "url": "https://business-standard.com/amp/world-news/catherine-pollard-likely-to-lead-un-as-caretaker-after-guterres-term-ends-126121900053_1.html",
-     "title": "Catherine Pollard likely to lead UN as caretaker after Guterres' term ends"
-    },
-    {
-     "outlet": "Al-Monitor (Reuters)",
-     "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief",
-     "title": "UN Security Council fails to break deadlock over UN chief"
-    },
-    {
-     "outlet": "Arab News (AP)",
-     "url": "https://www.arabnews.pk/world/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time-3010229",
-     "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time"
-    }
-   ],
-   "place": {
-    "lon": -73.97,
-    "lat": 40.75,
-    "label": "UN headquarters, New York",
-    "span": 14,
-    "highlight": [
-     "United States of America"
-    ],
-    "secondary": [
-     "Canada"
-    ]
-   },
-   "whats_new": "On Friday, diplomats said the Security Council would appoint a senior UN official as caretaker, with Catherine Pollard reported as the likely choice, to be settled at a meeting on Monday.",
-   "published": "2026-12-19T03:08:00Z",
-   "updated": "2026-12-19T03:08:00Z",
-   "image": {
-    "file": "images/un-security-council-caretaker-guterres-successor.jpg",
-    "caption": "Midtown Manhattan skyline with the UN Headquarters, New York (archive photo)",
-    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "lebanon-unifil-end-hezbollah-us-plan",
-   "score": 26,
-   "kicker": "Middle East · Lebanon",
-   "status": "Day 1 of drawdown",
-   "title": "UN Council backs UNIFIL's phased exit by 2027; Hezbollah calls it dangerous",
-   "facts": [
-    "On Friday the UN Security Council adopted a French-drafted resolution on UNIFIL's exit by 13 votes to none, with Russia and China abstaining. The mandate ends on 31 December, but the roughly 7,500 peacekeepers stay for a drawdown to be completed by the end of 2027, keeping limited tasks such as demining, supporting Lebanon's navy and liaising with the Lebanese and Israeli armies. No successor force is created, and the Council must decide by 31 March 2027 what international support Lebanon gets afterwards.",
-    "Lebanon's president Joseph Aoun and prime minister Nawaf Salam welcomed the text; Salam said it avoids a \"security vacuum\" though it falls short of Lebanon's hopes, and Aoun asked for a multinational force to cover areas UNIFIL leaves. Hezbollah called it an \"extremely dangerous turning point\" because it does not demand an Israeli withdrawal or an end to Israeli attacks, and said it would treat any foreign force deployed without national consent as an occupier. It also rejects the US \"Lebanon Sovereignty Initiative\" to disarm it, whose signing is expected within two weeks."
-   ],
-   "views": [
-    {
-     "who": "Lebanese government (Aoun, Salam):",
-     "view": "welcome the resolution as avoiding a security vacuum; Aoun wants it turned into Israeli withdrawal, prisoner releases and a multinational force.",
-     "links": [
-      {
-       "outlet": "Arab News Pakistan",
-       "url": "https://www.arabnews.pk/middle-east/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council-3010382",
-       "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council"
-      }
-     ]
-    },
-    {
-     "who": "Hezbollah:",
-     "view": "says the text ignores Israel's occupation of southern Lebanon and endorses government decisions it rejects; reserves the right to resist.",
-     "links": [
-      {
-       "outlet": "Yahoo News",
-       "url": "https://www.yahoo.com/news/world/articles/hezbollah-rejects-un-resolution-unifil-190322840.html",
-       "title": "Hezbollah rejects UN resolution on UNIFIL withdrawal, Aoun welcomes it"
-      }
-     ]
-    },
-    {
-     "who": "Al Jadeed (Lebanese TV, critical of Hezbollah):",
-     "view": "calls the street crisis \"manufactured\"; says Lebanon's army rejects a direct channel to Israel's.",
-     "links": [
-      {
-       "outlet": "Al Jadeed",
-       "url": "https://www.aljadeed.tv/news/news-reports/599752/introduction-of-the-evening-news-17-12-2026/en",
-       "title": "Introduction of the evening news, 17 December"
-      }
-     ]
-    },
-    {
-     "who": "Arab News (Saudi):",
-     "view": "quotes Hezbollah accusing the government of \"submitting to Israel's will\".",
-     "links": [
-      {
-       "outlet": "Arab News",
-       "url": "https://www.arabnews.com/middle-east/hezbollah-rejects-us-led-lebanon-initiative-warns-it-would-be-considered-an-occupation-3016757",
-       "title": "Hezbollah rejects US-led Lebanon initiative"
-      }
-     ]
-    },
-    {
-     "who": "Western wires (AP; Reuters via Al-Monitor):",
-     "view": "note Israel calls UNIFIL a failure and France softened its draft for Washington.",
-     "links": [
-      {
-       "outlet": "AP (via WSB-TV)",
-       "url": "https://www.wsbtv.com/news/world/un-proposal-confirms/4BJGLAVJVI2BNNSX2FSBDH2FCQ/",
-       "title": "UN proposal confirms exit of Lebanon peacekeepers"
-      },
-      {
-       "outlet": "Al-Monitor (Reuters)",
-       "url": "https://www.al-monitor.com/originals/2026/12/france-seeks-un-vote-week-reduced-lebanon-peacekeeper-role-diplomats-say",
-       "title": "France seeks UN vote on reduced Lebanon peacekeeper role"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Arab News Pakistan",
-     "url": "https://www.arabnews.pk/middle-east/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council-3010382",
-     "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council"
-    },
-    {
-     "outlet": "AP (via WSB-TV)",
-     "url": "https://www.wsbtv.com/news/world/un-proposal-confirms/4BJGLAVJVI2BNNSX2FSBDH2FCQ/",
-     "title": "UN proposal confirms exit of Lebanon peacekeepers"
-    },
-    {
-     "outlet": "Al-Monitor (Reuters)",
-     "url": "https://www.al-monitor.com/originals/2026/12/france-seeks-un-vote-week-reduced-lebanon-peacekeeper-role-diplomats-say",
-     "title": "France seeks UN vote on reduced Lebanon peacekeeper role"
-    },
-    {
-     "outlet": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/hezbollah-rejects-us-led-lebanon-initiative-warns-it-would-be-considered-an-occupation-3016757",
-     "title": "Hezbollah rejects US-led Lebanon initiative"
-    }
-   ],
-   "place": {
-    "lon": 35.6,
-    "lat": 33.5,
-    "label": "Beirut",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ],
-    "secondary": [
-     "Israel",
-     "Syria"
-    ],
-    "extra": [
-     {
-      "lon": 35.14,
-      "lat": 33.12,
-      "label": "Naqoura"
-     }
-    ]
-   },
-   "timeline": [
-    {
-     "date": "1978",
-     "text": "UNIFIL created"
-    },
-    {
-     "date": "16 Dec",
-     "text": "Hezbollah rejects US plan"
-    },
-    {
-     "date": "18 Dec",
-     "text": "Council votes 13-0 on drawdown"
-    },
-    {
-     "date": "31 Dec",
-     "text": "UNIFIL mandate ends"
-    },
-    {
-     "date": "31 Mar",
-     "text": "Council to decide on later support"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T20:13:00Z",
-   "image": {
-    "file": "images/lebanon-unifil-end-hezbollah-us-plan.jpg",
-    "caption": "Tyre, southern Lebanon (archive photo)",
-    "credit": "RomanDeckert / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "whats_new": "On Friday evening the Security Council adopted the French resolution 13-0 with Russia and China abstaining, confirming UNIFIL's drawdown through 2027.",
-   "region": "mena"
   },
   {
    "id": "india-chinakuri-coal-mine-blast",
@@ -1586,119 +2070,6 @@
    }
   },
   {
-   "id": "india-eu-sign-free-trade-brussels",
-   "score": 26,
-   "kicker": "Asia · Europe · Trade",
-   "status": "Developing",
-   "title": "India and the EU sign their free trade deal in Brussels",
-   "facts": [
-    "Narendra Modi signs the free trade agreement with António Costa and Ursula von der Leyen in Brussels today. India will cut or scrap tariffs on 96.6% of EU imports by value; over 99% of Indian exports gain preferential access, and EU firms should save about €4bn a year in duties.",
-    "Rice, dairy, sugar and poultry are excluded, and Indian exporters get no exemption from the EU's carbon border tax. The European Parliament must still consent."
-   ],
-   "views": [
-    {
-     "who": "Indian business press (Business Today, The Hawk/IANS):",
-     "view": "call it historic, stressing EU governments' approval on 9 December.",
-     "links": [
-      {
-       "outlet": "Business Today",
-       "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
-       "title": "Brussels greenlights historic EU-India trade pact"
-      },
-      {
-       "outlet": "The Hawk (IANS)",
-       "url": "https://www.thehawk.in/news/economy-and-business/india-eu-to-sign-trade-pact-on-december-16-as-council-clears-fta"
-      }
-     ]
-    },
-    {
-     "who": "European Commission:",
-     "view": "von der Leyen calls it \"fantastic\".",
-     "links": [
-      {
-       "outlet": "Gulf News",
-       "url": "https://gulfnews.com/world/asia/india/india-eu-set-to-sign-landmark-mother-of-all-deals-1.500784512"
-      }
-     ]
-    },
-    {
-     "who": "Gulf press (Gulf News):",
-     "view": "dubs it the \"mother of all deals\" but notes no carbon-tax exemption.",
-     "links": [
-      {
-       "outlet": "Gulf News",
-       "url": "https://gulfnews.com/world/asia/india/india-eu-set-to-sign-landmark-mother-of-all-deals-1.500784512",
-       "title": "India, EU set to sign landmark 'mother of all deals'"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Gulf News",
-     "url": "https://gulfnews.com/world/asia/india/india-eu-set-to-sign-landmark-mother-of-all-deals-1.500784512"
-    },
-    {
-     "outlet": "Business Today",
-     "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
-    }
-   ],
-   "place": {
-    "lon": 4.35,
-    "lat": 50.85,
-    "label": "Brussels",
-    "span": 22,
-    "highlight": [
-     "Belgium"
-    ],
-    "secondary": [
-     "France",
-     "Germany",
-     "Netherlands",
-     "Italy",
-     "Spain",
-     "Poland"
-    ]
-   },
-   "chart": {
-    "title": "Indian tariffs on EU goods, %",
-    "bars": [
-     {
-      "label": "Cars, today",
-      "value": 110
-     },
-     {
-      "label": "Cars, final",
-      "value": 10,
-      "highlight": true
-     },
-     {
-      "label": "Wine, today",
-      "value": 150
-     },
-     {
-      "label": "Wine, new (max)",
-      "value": 30,
-      "highlight": true
-     }
-    ],
-    "source": "Source: Gulf News, Reuters"
-   },
-   "stats": [
-    {
-     "value": "€4bn",
-     "label": "yearly duty savings for EU exporters"
-    }
-   ],
-   "image": {
-    "file": "images/berlaymont.jpg",
-    "caption": "The Berlaymont, seat of the European Commission in Brussels",
-    "credit": "Photo: EmDee / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-17T17:07:00Z"
-  },
-  {
    "id": "abidjan-court-annuls-thiam-pdci-presidency",
    "score": 19,
    "kicker": "Africa · Côte d'Ivoire",
@@ -1784,84 +2155,6 @@
     "file": "images/abidjan-court-annuls-thiam-pdci-presidency.jpg",
     "caption": "Abidjan, Côte d'Ivoire's economic capital (archive photo)",
     "credit": "Abiba Pauline / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "trump-ties-us-troops-in-korea-to-trade-lee-summit",
-   "score": 20,
-   "region": "asia",
-   "kicker": "East Asia · South Korea · United States",
-   "status": "New",
-   "title": "Trump says US troops may leave Korea unless Seoul pays more, at Lee summit",
-   "facts": [
-    "At a Mar-a-Lago summit on Friday with South Korean President Lee Jae Myung, President Donald Trump called trade with South Korea \"unfair\" and tied the roughly 28,500 US troops there to the trade deficit. \"If we can't [work something out], we'll have to leave,\" he said, while adding that a deal to keep US forces in place was being worked on. The Korea Times reports no new agreement.",
-    "Lee said every country should be responsible for its own defence and repeated plans to raise Korean defence spending gradually toward 3.5% of GDP. Trump also said he expects to meet North Korea's Kim Jong Un next year, and told Lee that having no dialogue with Pyongyang was \"always dangerous\". Secretary of State Marco Rubio said the timetable for transferring wartime command is still under negotiation."
-   ],
-   "views": [
-    {
-     "who": "Korean press (The Korea Herald):",
-     "view": "stresses that Trump linked the troops explicitly to the trade deficit, and that he did not say whether he would withdraw all of them.",
-     "links": [
-      {
-       "outlet": "The Korea Herald",
-       "url": "https://www.koreaherald.com/article/10974551",
-       "title": "'We'll have to leave': Trump ties future of US troops in Korea to trade deficit"
-      }
-     ]
-    },
-    {
-     "who": "Korean press (The Korea Times):",
-     "view": "notes Trump overstated the troop count at 45,000 and that Seoul already has a cost-sharing deal running through 2030.",
-     "links": [
-      {
-       "outlet": "The Korea Times",
-       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence",
-       "title": "Trump presses South Korea to pay more for US troop presence"
-      }
-     ]
-    },
-    {
-     "who": "South Korean government (Lee Jae Myung):",
-     "view": "presents rising defence spending as Seoul taking responsibility for its own defence, as reported by both Korean outlets.",
-     "links": [
-      {
-       "outlet": "The Korea Times",
-       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence",
-       "title": "Trump presses South Korea to pay more for US troop presence"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10974551",
-     "title": "'We'll have to leave': Trump ties future of US troops in Korea to trade deficit"
-    },
-    {
-     "outlet": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence",
-     "title": "Trump presses South Korea to pay more for US troop presence"
-    }
-   ],
-   "place": {
-    "lon": 127.0,
-    "lat": 37.5,
-    "label": "Seoul",
-    "span": 9,
-    "highlight": [
-     "South Korea"
-    ],
-    "secondary": [
-     "North Korea"
-    ]
-   },
-   "published": "2026-12-19T00:08:00Z",
-   "updated": "2026-12-19T00:08:00Z",
-   "image": {
-    "file": "images/trump-ties-us-troops-in-korea-to-trade-lee-summit.jpg",
-    "caption": "US Army base Camp Humphreys, South Korea (archive photo)",
-    "credit": "Camp Humphreys / Wikimedia Commons, public domain"
    }
   },
   {
@@ -2109,6 +2402,100 @@
  ],
  "missing": [
   {
+   "id": "el-nino-drought-mozambique-pacific",
+   "where": "Southern Africa · Pacific",
+   "title": "El Niño drought threatens millions from Mozambique to Tonga",
+   "text": "Mozambique's disaster agency says more than 5 million people in six provinces may be hit by drought, yet early response is funded in only 15 of 39 targeted districts. Zimbabwe has launched food relief as over 2 million face hunger, Tonga has extended its drought emergency and New Zealand's El Niño aid to Pacific islands has passed NZ$26m.",
+   "why": "One climate pattern is straining food and water on two continents in the lean season.",
+   "evidence": "Led Club of Mozambique (Lusa) and RNZ Pacific; no Reuters, AP, AFP, BBC or Al Jazeera English report found.",
+   "links": [
+    {
+     "outlet": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/mozambique-24-districts-still-lack-early-drought-response-funding/",
+     "title": "24 districts still lack early drought response funding"
+    }
+   ],
+   "place": {
+    "lon": 35.5,
+    "lat": -19.0,
+    "label": "Mozambique",
+    "span": 28,
+    "highlight": [
+     "Mozambique",
+     "Zimbabwe"
+    ],
+    "secondary": [
+     "Malawi"
+    ]
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "mozambique-ronda-testimony-mondlane-trial",
+   "where": "Mozambique · Maputo",
+   "title": "Ex-minister tells Mondlane trial police used only tear gas",
+   "text": "Former interior minister Pascoal Ronda told the Supreme Court he was never told protesters died from police fire and that police used only tear gas in the 2024–25 unrest, contradicting earlier statements. The NGO Decide counts more than 400 shot dead. Closing arguments in Venâncio Mondlane's trial are due on Monday.",
+   "why": "The trial will shape accountability for Mozambique's deadliest crackdown in decades.",
+   "evidence": "Led Club of Mozambique; no coverage found from Reuters, AP, BBC, Le Monde or Al Jazeera English this week.",
+   "links": [
+    {
+     "outlet": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/mozambique-ronda-claims-to-be-unaware-of-live-ammunition-used-by-police-against-demonstrators/",
+     "title": "Ronda claims to be unaware of live ammunition used by police"
+    }
+   ],
+   "place": {
+    "lon": 32.57,
+    "lat": -25.97,
+    "label": "Maputo",
+    "span": 14,
+    "highlight": [
+     "Mozambique"
+    ],
+    "secondary": [
+     "South Africa",
+     "Eswatini"
+    ]
+   },
+   "image": {
+    "file": "images/maputo.jpg",
+    "caption": "Avenida Samora Machel towards Maputo City Hall",
+    "credit": "Photo: F Mira / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "libya-un-briefing-fuel-smuggling",
+   "where": "Libya",
+   "title": "UN says up to half of Libya's fuel imports are smuggled out",
+   "text": "UN officials told the Security Council on Tuesday that 30–50% of Libya's fuel imports, worth $2.4–4.4bn, were smuggled out in January–September, while inflation passed 20% in October. 2.8 million voters are registered for elections due within two years under an August deal.",
+   "why": "Fuel smuggling funds armed groups and drains the budget of a divided state ahead of elections.",
+   "evidence": "Reported through the UN and allAfrica; no Reuters, AP, BBC or Al Jazeera English report found this week.",
+   "links": [
+    {
+     "outlet": "allAfrica (UN)",
+     "url": "https://allafrica.com/stories/202612160062.html"
+    }
+   ],
+   "place": {
+    "lon": 17.0,
+    "lat": 27.0,
+    "label": "Libya",
+    "span": 20,
+    "highlight": [
+     "Libya"
+    ],
+    "secondary": [
+     "Tunisia",
+     "Egypt"
+    ]
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
    "id": "drc-rwanda-troops-ruzizi-plain",
    "where": "DR Congo · South Kivu",
    "title": "Kinshasa says Rwanda has sent 3,000 more troops into South Kivu",
@@ -2230,6 +2617,102 @@
   }
  ],
  "business": [
+  {
+   "id": "bank-of-russia-holds-14",
+   "field": "Central banks",
+   "where": "Russia · Europe · Mexico",
+   "title": "Bank of Russia holds at 14% and warns of a hike",
+   "text": "Russia's central bank kept its key rate at 14% on Friday and said a rise is possible. The Bank of England held at 4% by 5–4, Norges Bank at 4.5% and Banxico at 6.25%, after the ECB and Bank of Japan raised rates.",
+   "links": [
+    {
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/economy/2237657"
+    },
+    {
+     "outlet": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/daily-asia-pac-opening-news---18th-december-2026"
+    }
+   ],
+   "chart": {
+    "title": "Policy rates set this week, %",
+    "bars": [
+     {
+      "label": "Russia",
+      "value": 14.0,
+      "highlight": true
+     },
+     {
+      "label": "Mexico",
+      "value": 6.25
+     },
+     {
+      "label": "Norway",
+      "value": 4.5
+     },
+     {
+      "label": "UK",
+      "value": 4.0
+     },
+     {
+      "label": "Eurozone (dep.)",
+      "value": 2.75
+     },
+     {
+      "label": "Japan",
+      "value": 1.5
+     }
+    ],
+    "source": "Source: TASS, Newsquawk"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "brent-pares-rally-chinese-refiners-contracts",
+   "field": "Commodities",
+   "where": "Global",
+   "title": "Oil gives back a little of its 4% jump",
+   "text": "Brent eased to about $88.5 on Friday morning after settling at $89.66 on Thursday, up 4% on tanker attacks in Hormuz; several Chinese refiners have yet to sign 2027 crude contracts with Middle East producers. Gold slipped to about $3,651.",
+   "links": [
+    {
+     "outlet": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/market-analysis-crude-pares-a-little-of-thursdays-surge-as-the-usd-firms-gold-slips-beneath-thursdays-low-ttf-contained-on-mixed-weather-models"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "novo-cagrisema-fda-sanofi-cheplapharm",
+   "field": "Pharma",
+   "where": "Denmark · France",
+   "title": "Novo wins US approval for CagriSema",
+   "text": "Novo Nordisk rose 1% on Friday after the FDA approved its CagriSema obesity drug, while Sanofi agreed to sell medicines and industrial sites to Cheplapharm; Stellantis fell 5.2% on a JPMorgan downgrade.",
+   "links": [
+    {
+     "outlet": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/market-analysis-european-bourses-marginally-extend-thursdays-rally-into-quad-witching-with-energy-and-telecoms-leading-nq-lags-as-microns-slump-weighs-on-chip-names"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "argentina-technical-recession-q3",
+   "field": "Emerging markets",
+   "where": "Argentina",
+   "title": "Argentina falls into technical recession",
+   "text": "Official data show GDP fell 1.6% in the third quarter after 1.0% in the second; investment dropped 4.1% while mining and hydrocarbons grew 10.4%. Poverty rose to 32.3% in the first half.",
+   "links": [
+    {
+     "outlet": "C5N",
+     "url": "https://www.c5n.com/economia/el-indec-confirmo-la-recesion-que-niega-el-gobierno-el-pbi-cayo-16-el-tercer-trimestre-n257253",
+     "lang": "Spanish"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
   {
    "id": "ecb-hikes-boe-holds",
    "field": "Central banks",
@@ -2400,53 +2883,120 @@
     "caption": "Brussels, seat of the European Commission (archive photo)",
     "credit": "Francisco Conde Sánchez / Wikimedia Commons, CC BY-SA 3.0"
    }
-  },
-  {
-   "id": "ecb-boe-decide-de-cos-named",
-   "field": "Central banks",
-   "where": "Eurozone · UK",
-   "title": "ECB raises its deposit rate to 2.75% in a third hike this year",
-   "text": "The European Central Bank lifted its deposit rate by a quarter point to 2.75% on Thursday, as expected, and raised its 2027 inflation projection to 3.1% from 2.5%. It said it is not pre-committing to a rate path; the next decision is due on 4 February. EU leaders have named Pablo Hernández de Cos to succeed Christine Lagarde.",
-   "links": [
-    {
-     "outlet": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
-     "title": "ECB raises rates by 0.25% to 2.75%, staff lift inflation forecasts"
-    },
-    {
-     "outlet": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40454052/eu-leaders-appoint-de-cos-as-next-ecb-head"
-    }
-   ],
-   "stats": [
-    {
-     "value": "2.75%",
-     "label": "ECB deposit rate, from 2.50%"
-    },
-    {
-     "value": "3.1%",
-     "label": "2027 inflation projection"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T16:12:00Z",
-   "place": {
-    "lon": 8.68,
-    "lat": 50.11,
-    "label": "Frankfurt",
-    "span": 14,
-    "highlight": [
-     "Germany"
-    ],
-    "secondary": [
-     "United Kingdom"
-    ]
-   },
-   "region": "europe",
-   "whats_new": "On Thursday the ECB raised its deposit rate to 2.75%."
   }
  ],
  "science": [
+  {
+   "id": "childhood-antibiotics-ibs-sweden",
+   "field": "Health",
+   "where": "Sweden · BAMSE cohort",
+   "title": "More childhood antibiotics linked to IBS at 24",
+   "text": "In 2,853 Swedes followed from birth, antibiotic prescriptions from age 9–11 were associated with higher odds of irritable bowel syndrome by 24, rising with the number of courses. A conference presentation, not yet a journal paper; an association that does not show cause.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm"
+    }
+   ],
+   "chart": {
+    "title": "Odds of IBS by age 24, by prescriptions",
+    "bars": [
+     {
+      "label": "1–2 courses",
+      "value": 1.3
+     },
+     {
+      "label": "3–5 courses",
+      "value": 1.6
+     },
+     {
+      "label": "6 or more",
+      "value": 1.7,
+      "highlight": true
+     }
+    ],
+    "mark": 1,
+    "mark_label": "no antibiotics",
+    "source": "Source: BAMSE cohort, UEG Week 2026"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "tardigrades-mars-surface-survival",
+   "field": "Space",
+   "where": "US · Germany · Italy · UK",
+   "title": "Tardigrades survive Mars-like conditions if shielded from UV",
+   "text": "About 6,000 dormant tardigrades were exposed for 28 days to UV, a Mars-like CO2 atmosphere and simulated soil; the atmosphere alone did little, UV plus soil did most harm, and a few survived 6,000 grays. Peer-reviewed lab study in *Astrobiology*. The authors estimate shielded animals could last more than 1,000 years.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "north-sea-wind-farms-mud-carbon",
+   "field": "Climate · Energy",
+   "where": "Germany · Hereon",
+   "title": "North Sea wind farms may stir up 1.5m tonnes of mud a year",
+   "text": "A Helmholtz-Zentrum Hereon model suggests existing offshore wind farms move up to 1.5 million tonnes of sediment and its carbon a year, 52% in the German Bight, as the EU plans a tenfold expansion by 2050. Peer-reviewed modelling, *Communications Earth & Environment*.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "ancient-human-dna-cave-walls",
+   "field": "Archaeology",
+   "where": "Germany · Spain · Portugal",
+   "title": "Ancient human DNA found on painted cave walls",
+   "text": "Max Planck researchers recovered ancient human mitochondrial DNA from 5 of 54 samples taken at rock-art caves in Iberia, including a calcite crust over pigment at Escoural; the DNA cannot yet be tied to the artists. Peer-reviewed in *Nature Communications*. Three of the five samples were mostly from women.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "speech-clock-dementia-latin-america",
+   "field": "Health · AI",
+   "where": "Ireland · Latin America",
+   "title": "AI 'speech clock' reads brain age from Spanish speech",
+   "text": "Trinity College Dublin researchers trained a model on speech from 2,928 Spanish speakers in five Latin American countries to estimate biological age and signs of dementia. Peer-reviewed in *Science Advances*; no accuracy figures in the release.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "arctic-bacterium-animal-plant-metabolism",
+   "field": "Life sciences",
+   "where": "Canada · Concordia University",
+   "title": "Arctic microbe both eats and harvests light",
+   "text": "Genomic analysis of *Porticoccus arcticus* from the Beaufort Sea shows it feeds on organic matter like an animal and captures light like a plant; it makes up to 9% of bacteria at some sites. Peer-reviewed in *Nature Communications*.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
   {
    "id": "science-breakthrough-ai-mathematics",
    "field": "AI · Research",
@@ -2628,6 +3178,247 @@
   }
  ],
  "roundup": [
+  {
+   "id": "haiti-election-security-cep",
+   "where": "Haiti",
+   "text": "PM Alix Didier Fils-Aimé promised security for 2027 elections and the electoral council named a new executive director, as Le Nouvelliste reported its historic offices looted; judges want new penal codes due on 1 January delayed.",
+   "countries": [
+    "Haiti"
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "canada-carney-us-auto-tariff-threat",
+   "where": "Canada",
+   "text": "Mark Carney said Canada will not rush into a bad deal as Washington threatens 50% tariffs on Canadian auto parts from 1 January.",
+   "countries": [
+    "Canada"
+   ],
+   "links": [
+    {
+     "outlet": "CP24",
+     "url": "https://www.cp24.com/news/canada/2026/12/16/prime-minister-carney-to-address-reporters-in-year-end-news-conference/"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "mangione-federal-sentence-425-months",
+   "where": "United States",
+   "text": "A federal judge sentenced Luigi Mangione to 425 months for stalking linked to the 2024 killing of UnitedHealthcare's chief executive; his state murder trial opens on 9 February.",
+   "countries": [
+    "United States of America"
+   ],
+   "links": [
+    {
+     "outlet": "Northeastern Global News",
+     "url": "https://news.northeastern.edu/2026/12/18/luigi-mangione-federal-stalking-sentence/"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "france-cost-of-living-protests-december-19",
+   "where": "France",
+   "text": "About 70,000 police are deployed for Saturday's \"Act X\" of cost-of-living protests, with marches banned in city centres and Macron chairing a defence council on Friday; turnout has fallen since up to 800,000 marched on 17 October.",
+   "countries": [
+    "France"
+   ],
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/18/macron-convenes-defence-council-before-saturdays-nationwide-cost-of-living-protests"
+    },
+    {
+     "outlet": "Noovo (AFP)",
+     "url": "https://www.noovo.info/nouvelles/international/article/colere-sociale-nombreux-appels-a-manifester-en-france-le-19-decembre/",
+     "lang": "French"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "finland-vornanen-expulsion-signal-hacking",
+   "where": "Finland",
+   "text": "MPs cleared the way to expel ex-Finns Party MP Timo Vornanen over a 2024 shooting, as Helsinki accused Russian intelligence of targeting officials' Signal accounts and the central bank warned debt may top 100% of GDP.",
+   "countries": [
+    "Finland"
+   ],
+   "links": [
+    {
+     "outlet": "Yle",
+     "url": "https://yle.fi/a/74-20263170"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "hungary-lifts-veto-ukraine-moldova-clusters",
+   "where": "Hungary",
+   "text": "Péter Magyar lifted Hungary's veto on opening the last EU accession clusters for Ukraine and Moldova after Kyiv passed a minority-rights law.",
+   "countries": [
+    "Hungary",
+    "Ukraine",
+    "Moldova"
+   ],
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "serbia-eu-aid-baric-election",
+   "where": "Serbia",
+   "text": "The EU pledged €60m to rebuild after the Barič explosives-plant disaster, which killed 16, as Aleksandar Vučić took over his SNS party a week before the 27 December presidential vote; acting president Aleksandar Čupić convened the security council.",
+   "countries": [
+    "Serbia"
+   ],
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/18/diplomatic-make-ups-and-political-break-ups-2026-thats-a-wrap"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "georgia-online-media-regulation",
+   "where": "Georgia",
+   "text": "Speaker Shalva Papuashvili said Georgia may regulate online media with 15,000+ followers, citing a new Danish law; Georgia ranks 135th in RSF's press-freedom index, Denmark 4th.",
+   "countries": [
+    "Georgia"
+   ],
+   "links": [
+    {
+     "outlet": "OC Media",
+     "url": "https://oc-media.org/georgian-dream-floats-new-regulations-for-online-media/"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "drc-suspends-tv5monde-tshisekedi-probe",
+   "where": "DR Congo",
+   "text": "Kinshasa suspended TV5Monde over its report on a Belgian money-laundering probe into President Tshisekedi's family; Belgian prosecutors confirmed October searches but called a reported €446m seizure inaccurate, and Congolese analysts questioned whether the ban is proportionate.",
+   "countries": [
+    "Dem. Rep. Congo"
+   ],
+   "links": [
+    {
+     "outlet": "Koaci",
+     "url": "https://www.koaci.com/article/2026/12/16/congo-rdc/politique/rdc-belgique-la-justice-belge-dement-les-revelations-sur-une-fortune-de-446-millions-deuros-liee-a-la-famille-tshisekedi_203753.html",
+     "lang": "French"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "iraq-takes-jurf-al-sakhar",
+   "where": "Iraq",
+   "text": "Iraqi forces took control of Jurf al-Sakhar, held by Kataib Hezbollah since 2014, as its fighters withdrew; Prime Minister Ali al-Zaidi made the first visit there by an Iraqi premier, and Basra signed oil deals with Chevron and ExxonMobil.",
+   "countries": [
+    "Iraq"
+   ],
+   "links": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/18/al-zaidi-arrives-in-jurf-al-sakhar-on-first-visit-by-an-iraqi-pm-since-2014/"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "iran-says-us-arming-dissidents-weapons",
+   "where": "Iran",
+   "text": "State media say nearly 500 smuggled weapons were seized in a month and accuse the US of arming dissidents, as Trump says he needs the defence bill to \"finish the job\" with Iran.",
+   "countries": [
+    "Iran"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "houthis-claim-riyadh-refinery-strike",
+   "where": "Saudi Arabia · Yemen",
+   "text": "The Houthis claimed strikes on refineries in Riyadh and Jazan and an Eastern Province gas plant on Friday; Saudi Arabia did not confirm damage.",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "pakistan-kp-ordinances-speaker-immunity",
+   "where": "Pakistan",
+   "text": "Ordinances stripping the Khyber Pakhtunkhwa speaker of immunity from arrest were tabled in the Senate; a minister said the assembly will return after governor's rule but the PTI government will not, as the PTI demands proof that detained leaders are alive.",
+   "countries": [
+    "Pakistan"
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "japan-security-documents-approved",
+   "where": "Japan",
+   "text": "Sanae Takaichi's cabinet approved a ¥66.3tn five-year defence build-up and a 2027 decision on nuclear-powered submarines; Beijing calls it \"neo-militarism\".",
+   "countries": [
+    "Japan"
+   ],
+   "links": [
+    {
+     "outlet": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "thailand-tourist-entry-fee-450-baht",
+   "where": "Thailand",
+   "text": "The cabinet approved a flat 450-baht entry fee for foreign tourists, expected to raise 14.9bn baht a year, as preparations continue for Queen Sirikit's funeral processions.",
+   "countries": [
+    "Thailand"
+   ],
+   "links": [
+    {
+     "outlet": "Bernama (state)",
+     "url": "https://www.bernama.com/en/news.php?id=2648610"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "fiji-first-referendum-constitution",
+   "where": "Fiji",
+   "text": "Sitiveni Rabuka secured the votes for Fiji's first national referendum, on amending the 2013 constitution, due early next year.",
+   "countries": [
+    "Fiji"
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
   {
    "id": "mauritius-uk-chagos-roadmap-two-months",
    "where": "Mauritius",
@@ -3461,48 +4252,6 @@
    }
   },
   {
-   "id": "icc-unseals-venezuela-commander-warrants",
-   "where": "Venezuela",
-   "region": "americas",
-   "title": "ICC unseals arrest warrants for two Venezuelan military commanders",
-   "text": "Judges of the International Criminal Court made public warrants for two senior Venezuelan military officers, Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala, in the court's crimes-against-humanity investigation of Venezuela. The ICC prosecutor's office called the warrants a first step towards ending impunity.",
-   "countries": [
-    "Venezuela"
-   ],
-   "links": [
-    {
-     "outlet": "ICC",
-     "url": "https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko",
-     "title": "Situation in Venezuela I: ICC judges unseal arrest warrants against Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala"
-    },
-    {
-     "outlet": "La Nación",
-     "url": "https://www.lanacion.com.ar/el-mundo/la-corte-penal-internacional-revelo-ordenes-de-captura-contra-dos-altos-mandos-militares-de-maduro-nid17122026/",
-     "lang": "Spanish",
-     "title": "ICC reveals arrest warrants against two senior Maduro military commanders"
-    }
-   ],
-   "place": {
-    "lon": -66.9,
-    "lat": 10.48,
-    "label": "Caracas",
-    "span": 14,
-    "highlight": [
-     "Venezuela"
-    ],
-    "secondary": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-17T15:12:00Z",
-   "updated": "2026-12-17T15:12:00Z",
-   "image": {
-    "file": "images/icc-unseals-venezuela-commander-warrants.jpg",
-    "caption": "The International Criminal Court, The Hague (archive photo)",
-    "credit": "Olga Berrios / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
    "id": "golan-peacekeepers-toll-disputed",
    "where": "Syria · Golan",
    "text": "The UN says four Nepalese peacekeepers died and about a dozen were wounded when an Israeli artillery shell hit a UNDOF post in southern Syria on Wednesday; Israel calls it inadvertent and promises an investigation, while Damascus demands a withdrawal to the 1974 line and Nepal's foreign minister called it a grave violation.",
@@ -4068,6 +4817,50 @@
  ],
  "swiss": [
   {
+   "id": "swiss-parliament-2027-budget-94bn",
+   "where": "Federal budget",
+   "title": "Parliament approves CHF 94bn federal budget for 2027",
+   "text": "Parliament wrapped up a CHF 94bn federal budget for 2027, adding CHF 110m for farming and CHF 101m for defence and trimming asylum spending.",
+   "links": [
+    {
+     "outlet": "swissinfo (Keystone-SDA)",
+     "url": "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-approves-chf94bn-federal-budget-for-2027/92552459"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "switzerland-2038-olympics-ioc-dialogue",
+   "where": "Olympics",
+   "title": "IOC opens targeted talks on Swiss 2038 Winter Games",
+   "text": "The IOC opened targeted talks with Switzerland for the 2038 Winter Games; Vaud would host the opening ceremony and ice events.",
+   "links": [
+    {
+     "outlet": "vd.ch",
+     "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-se-felicite-de-louverture-dun-dialogue-cible-entre-la-suisse-et-le-comite-international-olympique",
+     "lang": "French"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "swiss-christmas-trees-heat-losses",
+   "where": "Climate",
+   "title": "Summer heat kills young Christmas trees",
+   "text": "At a Thierrens grower, 98% of firs planted in 2025 died in summer heat that peaked at 40°C.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/actualite/articles/sapins-de-noel-la-canicule-menace-la-production-suisse",
+     "lang": "French"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
    "id": "swiss-army-fund-vat-2028",
    "where": "Parliament",
    "text": "Parliament agreed to start a smaller army procurement fund in 2027 without waiting for a VAT vote, now due in 2028; if voters say no, it may borrow up to CHF 9bn.",
@@ -4304,96 +5097,59 @@
     "caption": "Lausanne (archive photo)",
     "credit": "Urs Zeier / Wikimedia Commons, CC BY-SA 3.0"
    }
-  },
-  {
-   "id": "council-states-loosens-home-office-rules",
-   "where": "Parliament",
-   "title": "Council of States loosens working-time rules for home office",
-   "text": "The Council of States voted on Tuesday to loosen working-time rules for people working from home: the daily span may grow from 14 to 17 hours and minimum rest shrink from 11 to 9 hours. It struck out Sunday work without a permit; the bill returns to the National Council.",
-   "links": [
-    {
-     "outlet": "blue News (Keystone-SDA)",
-     "url": "https://www.bluewin.ch/de/news/parlament-will-regeln-fuer-arbeit-im-homeoffice-lockern-li.3712250",
-     "lang": "German"
-    }
-   ],
-   "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z",
-   "image": {
-    "file": "images/council-states-loosens-home-office-rules.jpg",
-    "caption": "The Federal Palace in Bern (archive photo)",
-    "credit": "Mike Lehmann, Mike Switzerland (talk) 05:54, 14 July 2010 (U / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "place": {
-    "lon": 7.444,
-    "lat": 46.947,
-    "label": "Bern",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
-  },
-  {
-   "id": "switzerland-mpox-cases-double",
-   "where": "Health",
-   "title": "Mpox cases in Switzerland have more than doubled this year",
-   "text": "Mpox infections have more than doubled: the Federal Office of Public Health has counted 144 cases so far this year, against 68 in all of 2025, with monthly numbers above earlier years since April.",
-   "links": [
-    {
-     "outlet": "blue News (Keystone-SDA)",
-     "url": "https://www.bluewin.ch/de/news/zahl-der-mpox-infektionen-in-der-schweiz-steigt-li.3712183",
-     "lang": "German"
-    }
-   ],
-   "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z",
-   "image": {
-    "file": "images/switzerland-mpox-cases-double.jpg",
-    "caption": "Mpox virus under the microscope (archive image)",
-    "credit": "NIAID / Wikimedia Commons, CC BY 2.0"
-   },
-   "place": {
-    "lon": 7.444,
-    "lat": 46.947,
-    "label": "Bern",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
-  },
-  {
-   "id": "sandoz-insulin-biosimilar-novartis-approval",
-   "where": "Pharma",
-   "title": "Sandoz launches its first insulin biosimilar in Europe",
-   "text": "Sandoz launched Ondibta, its first insulin biosimilar in Europe, and Novartis won US approval for Khondaya, a treatment for Sjögren's syndrome. Lonza is buying an antibody-drug-conjugate platform.",
-   "links": [
-    {
-     "outlet": "finanzen.ch (AWP)",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-schluss-smi-im-sinkflug-kurseinbrueche-bei-einigen-titeln-1036842798",
-     "lang": "German"
-    }
-   ],
-   "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z",
-   "image": {
-    "file": "images/sandoz-insulin-biosimilar-novartis-approval.jpg",
-    "caption": "Insulin pens (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, public domain"
-   },
-   "place": {
-    "lon": 7.588,
-    "lat": 47.56,
-    "label": "Basel",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
   }
  ],
  "local": [
+  {
+   "id": "vaud-cybersecurity-strategy",
+   "where": "Cybersecurity",
+   "title": "Vaud adopts a cybersecurity strategy after attacks on communes",
+   "text": "The canton adopted a cybersecurity strategy with an intervention force for communes; cyber-scams cost CHF 28.6m in 2025.",
+   "links": [
+    {
+     "outlet": "vd.ch",
+     "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/vaud-adopte-une-strategie-de-cybersecurite-pour-accompagner-tout-le-canton",
+     "lang": "French"
+    },
+    {
+     "outlet": "LFM",
+     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/vaud-presente-son-plan-contre-les-cyberattaques/",
+     "lang": "French"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "vaud-conseil-etat-election-27-candidates",
+   "where": "Elections",
+   "title": "27 candidates on 8 lists for Vaud's government",
+   "text": "27 candidates on 8 lists, including minister Valérie Dittli on a new list, filed for the 2027 Conseil d'État election.",
+   "links": [
+    {
+     "outlet": "LFM",
+     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/vingt-sept-candidats-se-lancent-pour-le-conseil-detat-vaudois/",
+     "lang": "French"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "vaud-police-odyssee-it-logobject",
+   "where": "Police",
+   "title": "Vaud police IT system awarded to LogObject",
+   "text": "The CHF 22m Odyssée police IT system goes to LogObject, sole bidder, replacing the hacked Xplain.",
+   "links": [
+    {
+     "outlet": "La Télé (ATS)",
+     "url": "https://latele.ch/articles/programme-informatique-odyssee-nouveau-systeme-central-adjuge",
+     "lang": "French"
+    }
+   ],
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
   {
    "id": "vaud-tax-shield-coges-report",
    "where": "Grand Conseil",
@@ -4640,117 +5396,44 @@
     "caption": "Lausanne public transport (archive photo)",
     "credit": "Luckydes / Wikimedia Commons, CC BY-SA 3.0"
    }
-  },
-  {
-   "id": "vaud-budget-first-debate-ends",
-   "where": "Grand Conseil",
-   "title": "Vaud's parliament ends its first reading of the 2027 budget",
-   "text": "After about 33 hours of debate, the first reading of the 2027 cantonal budget ended on Tuesday. The right-leaning majority rejected every left-wing revenue plan, including a CHF 50m tax on large fortunes, and cut the planned CHF 549m draw on reserves by CHF 66m. A second reading follows.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/budget-vaudois-le-premier-debat-touche-a-sa-fin",
-     "lang": "French",
-     "title": "Vaud budget: the first debate comes to an end"
-    },
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/emissions/info-vaud/info-vaud-s-2026-e-197",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z",
-   "image": {
-    "file": "images/vaud-budget-first-debate-ends.jpg",
-    "caption": "Château Saint-Maire, Lausanne (archive photo)",
-    "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "place": {
-    "lon": 6.633,
-    "lat": 46.523,
-    "label": "Lausanne",
-    "span": 5,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
-  },
-  {
-   "id": "vidy-sludge-incinerator-permit",
-   "where": "Environment",
-   "title": "Vidy wastewater plant gets its permit for a sludge incinerator",
-   "text": "The Vidy wastewater plant has its permit for a CHF 93m sludge-incineration line, guaranteed by the City. It will burn 48,000 tonnes a year from Lausanne and about 100 other Vaud plants, feed the district-heating network and use 2.5 times less gas. Work starts in 2027; it opens in 2031.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/step-de-vidy-feu-vert-pour-la-ligne-d-incineration-des-boues",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z",
-   "image": {
-    "file": "images/vidy-sludge-incinerator-permit.jpg",
-    "caption": "Vidy, on the lake shore in Lausanne (archive photo)",
-    "credit": "Olivier Bruchez from Lausanne, Switzerland / Wikimedia Commons, CC BY-SA 2.0"
-   },
-   "place": {
-    "lon": 6.598,
-    "lat": 46.517,
-    "label": "Vidy",
-    "span": 5,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
-  },
-  {
-   "id": "vaud-efas-care-financing-consultation",
-   "where": "Health",
-   "title": "Vaud puts its law on uniform care financing out for consultation",
-   "text": "The cantonal health department under Roger Nordmann put its draft law on uniform financing of care, Vaud's version of the federal EFAS reform, out for consultation on Monday.",
-   "links": [],
-   "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-16T05:27:00Z",
-   "image": {
-    "file": "images/vaud-efas-care-financing-consultation.jpg",
-    "caption": "Château d'Ouchy, Lausanne (archive photo)",
-    "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "place": {
-    "lon": 6.633,
-    "lat": 46.523,
-    "label": "Lausanne",
-    "span": 5,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
   }
  ],
  "colombia": [
   {
-   "id": "colombia-ley-de-rescate-plenaries",
-   "where": "Congress",
-   "text": "Both chambers passed most of the Rescue Law; the House voted 105–52 to give President De la Espriella six months of powers to merge state bodies.",
+   "id": "banrep-raises-rate-12-50",
+   "where": "Central bank",
+   "title": "Banco de la República raises its rate to 12.50%",
+   "text": "The board raised the policy rate by a quarter-point to 12.50% on Friday, by majority, its fourth rise this year.",
    "links": [
     {
-     "outlet": "El Tiempo",
-     "url": "https://www.eltiempo.com/politica/congreso/plenaria-de-la-camara-aprobo-30-articulos-de-la-ley-de-rescate-fiscal-elimino-4-dio-facultades-extraordinarias-al-presidente-por-seis-meses-3609959",
-     "title": "House plenary approves 30 articles of the Rescue Law",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/17/asi-va-la-ley-de-rescate-economico-senado-aprueba-33-articulos-y-camara-suma-18-el-debate-sigue-este-jueves/",
-     "title": "Where the Rescue Law stands",
+     "outlet": "Banco de la República",
+     "url": "https://www.banrep.gov.co/es/noticias/calendario-actividades-junta-directiva/reunion-diciembre-2026",
      "lang": "Spanish"
     }
    ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Colombian House gives De la Espriella six months of powers to merge state bodies",
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "moodys-colombia-outlook-negative",
+   "where": "Credit rating",
+   "title": "Moody's cuts Colombia's outlook to negative",
+   "text": "Moody's kept Colombia at Baa3, its last investment-grade rung, but cut the outlook to negative on Thursday.",
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "colombia-ley-de-rescate-plenaries",
+   "where": "Congress",
+   "title": "Rescue Law revenue shrinks as Congress races to Monday",
+   "text": "Expected revenue from the Rescue Law has shrunk from COP 80tn to 53tn after changes, the finance minister says; extra sessions end Monday.",
+   "links": [
+    {
+     "outlet": "La República",
+     "url": "https://www.larepublica.co/economia/siga-el-cubrimiento-en-vivo-de-la-discusion-de-la-ley-de-rescate-en-el-congreso-4548290",
+     "lang": "Spanish"
+    }
+   ],
    "place": {
     "lon": -74.07,
     "lat": 4.71,
@@ -4764,7 +5447,9 @@
     "file": "images/colombia-ley-de-rescate-plenaries.jpg",
     "caption": "Capitolio Nacional on Plaza de Bolívar, Bogotá (archive photo)",
     "credit": "Jilgam569 / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "published": "2026-12-18T05:22:00Z",
+   "updated": "2026-12-19T05:48:00Z"
   },
   {
    "id": "colombia-drone-explosives-factory-bolivar",
@@ -4960,80 +5645,6 @@
     "caption": "Bogotá (archive photo)",
     "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
    }
-  },
-  {
-   "id": "minimum-wage-monday-talks-failed-employers",
-   "where": "Minimum wage",
-   "title": "Colombia raises the minimum wage by 10.1% in a negotiated deal",
-   "whats_new": "On Tuesday government, employers and two union federations agreed a 10.1% rise; the CUT refused to sign.",
-   "text": "The 2027 minimum wage rises 10.1% to COP 1,927,746, the first negotiated deal in three years. Employers, the government and the CTC and CGT unions signed; the CUT and the pensioners' CPC, which wanted 16%, refused. President De la Espriella: \"Colombia, we did it!\"",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/15/salario-minimo-2027-la-cut-y-la-cpc-rechazaron-el-aumento-del-101-anunciado-por-el-gobierno-y-cuestionaron-el-acuerdo-avalado-por-otros-sindicatos/",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Semana",
-     "url": "https://www.semana.com/economia/empresas/articulo/sin-firma-de-la-cut-alza-del-salario-minimo-2027-se-definio-por-acuerdo-gremios-se-pronuncian/202616/",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-16T05:27:00Z",
-   "image": {
-    "file": "images/minimum-wage-monday-talks-failed-employers.jpg",
-    "caption": "Bogotá (archive photo)",
-    "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
-   },
-   "place": {
-    "lon": -74.072,
-    "lat": 4.711,
-    "label": "Bogotá",
-    "span": 12,
-    "highlight": [
-     "Colombia"
-    ]
-   }
-  },
-  {
-   "id": "diplomacy-president-abelardo-de-la-espriella",
-   "where": "Diplomacy",
-   "title": "Nicaragua and Cuba hit back after Colombia breaks off relations",
-   "whats_new": "Nicaragua said the break does not free Colombia from ICJ rulings on San Andrés; Cuba's ambassador left for Caracas.",
-   "text": "Nicaragua replied that the break does not free Colombia from the World Court's rulings on San Andrés; Cuba called it \"hostile\" and its ambassador left for Caracas. Washington applauded.",
-   "links": [
-    {
-     "outlet": "Minuto30",
-     "url": "https://www.minuto30.com/nicaragua-responde-ruptura-diplomatica-colombia/464528/",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/15/abelardo-de-la-espriella-anuncio-la-ruptura-de-relaciones-de-colombia-con-cuba-y-nicaragua-y-desato-una-oleada-de-reacciones-en-el-pais-colombia-no-sera-complice-de-dictaduras/",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-15T05:20:00Z",
-   "updated": "2026-12-16T05:27:00Z",
-   "image": {
-    "file": "images/diplomacy-president-abelardo-de-la-espriella.jpg",
-    "caption": "Palacio de San Carlos, Colombia's foreign ministry, Bogotá (archive photo)",
-    "credit": "Felipe Restrepo Acosta / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "place": {
-    "lon": -74.072,
-    "lat": 4.711,
-    "label": "Bogotá",
-    "span": 30,
-    "highlight": [
-     "Colombia"
-    ],
-    "secondary": [
-     "Nicaragua",
-     "Cuba"
-    ]
-   }
   }
  ],
  "markets": [
@@ -5046,7 +5657,7 @@
     86.18,
     89.66
    ],
-   "asof": "Closes of 17 Dec"
+   "asof": "Closes of 17 Dec; USD/COP 18 Dec"
   },
   {
    "name": "Gold",
@@ -5087,111 +5698,93 @@
   {
    "name": "USD/COP",
    "value": "3,459",
-   "change": "−0.5%",
+   "change": "−1.3%",
    "series": [
-    3527.6,
-    3489.1,
-    3503.27,
-    3510.07,
-    3476.29,
-    3458.75
+    3486.37,
+    3530.93,
+    3502.5,
+    3505.18,
+    3459.43
    ]
   }
  ],
  "opinion": [
   {
-   "id": "opinion-g20-what-europe-gained",
-   "field": "G20 in Miami",
+   "field": "Russia · Europe",
    "where": "European press",
-   "title": "What did Europe get from Miami?",
-   "text": "Süddeutsche Zeitung (Germany) says Europe defended its values and Ukraine; Bulgaria's Trud fears Trump may leave Europe alone with Ukraine; Corriere della Sera (Italy) sees a world of three strongmen.",
+   "title": "Is the confrontation escalating?",
+   "text": "Denmark's *Weekendavisen* warns Moscow may stage a Kaliningrad crisis to split Europe from the US; Sweden's *Expressen* backs joint cyber operations against Russian targets; Romania's *Maszol* argues fear of war serves every side.",
    "links": [
     {
      "outlet": "eurotopics",
-     "url": "https://www.eurotopics.net/en/368850/g20-summit-what-did-europe-get-out-of-it"
+     "url": "https://www.eurotopics.net/en/368985/russia-vs-europe-is-the-confrontation-escalating"
     }
    ]
   },
   {
-   "id": "opinion-ukraine-elections-realistic",
-   "field": "Ukraine",
-   "where": "European and Russian exile press",
-   "title": "Can Ukraine hold elections?",
-   "text": "Der Standard (Austria) calls a wartime vote practically impossible; the exile Russian Echo says legitimacy is for Ukrainians to judge; Finland's Iltalehti expects US aid to flow more easily from January.",
+   "field": "United Kingdom",
+   "where": "Irish, German, Italian and British press",
+   "title": "Burnham's ten-year plan",
+   "text": "*The Irish Times* praises \"commendable foresight\"; Germany's *Die Zeit* says Burnham lacks a mandate for most of it; *Corriere della Sera* sees a constitutional clash over the Lords; *The Times* calls it uncosted.",
    "links": [
     {
      "outlet": "eurotopics",
-     "url": "https://www.eurotopics.net/en/368918/ukraine-are-elections-realistic"
+     "url": "https://www.eurotopics.net/en/368986/burnham-presents-ten-year-plan-for-the-uk"
     }
    ]
   },
   {
-   "id": "opinion-lebanon-al-jadeed-hezbollah",
-   "field": "Lebanon",
-   "where": "Lebanese press",
-   "title": "A siege by rubbish",
-   "text": "Beirut's Al Jadeed accuses Hezbollah of imposing a \"state of siege\" with protests and landfill closures, and asks whether France has bowed to Washington.",
+   "field": "Israel",
+   "where": "Palestinian press",
+   "title": "A government tested in the street",
+   "text": "In *Al-Quds*, Ismail Maslamani argues Netanyahu is keeping Israel's first government reliant on Arab votes in a permanent legitimacy crisis, and that rhetoric has turned into street racism that Eisenkot must confront.",
    "links": [
     {
-     "outlet": "Al Jadeed",
-     "url": "https://www.aljadeed.tv/news/news-reports/599752/introduction-of-the-evening-news-17-12-2026/en",
-     "title": "Introduction of the evening news, 17 December"
+     "outlet": "Al-Quds",
+     "url": "https://alquds.com/en/posts/527583-netanyahu-ignites-the-street-eisenkot-faces-a-governance-test-and-arabs-are-in"
     }
    ]
   },
   {
-   "id": "opinion-serbia-von-der-leyen-visit",
-   "field": "Serbia",
-   "where": "Serbian press",
-   "title": "Solidarity with a message",
-   "text": "On N1, Andrej Ivanji calls Ursula von der Leyen's visit after the Barič blasts, her first since Aleksandar Vučić's party lost October's election, solidarity with a political message; the EU offered about €60m in aid.",
+   "field": "Niger · Nigeria",
+   "where": "Nigerian press",
+   "title": "Whose problem are the Mahamid?",
+   "text": "*Daily Trust* sets out Nigeria's dilemma: analysts call Niger's expulsion collective punishment and warn of insurgent recruitment, while a retired general wants the arrivals declared persona non grata.",
    "links": [
     {
-     "outlet": "N1 Serbia",
-     "url": "https://n1info.rs/video/novi-dan/press-andrej-ivanji-17122026n1",
-     "title": "Press: Andrej Ivanji",
-     "lang": "Serbian"
-    },
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/17/eu-offers-serbia-60-million-in-emergency-support-after-explosives-factory-disaster"
+     "outlet": "Daily Trust",
+     "url": "https://dailytrust.com/nigers-expelled-nigerias-dilemma"
     }
    ]
   },
   {
-   "id": "opinion-pakistan-new-provinces",
-   "field": "Pakistan",
-   "where": "Pakistani press",
-   "title": "Provinces by improvisation",
-   "text": "Dawn's editorial attacks ministers' conflicting plans for new provinces, as the PPP warns against any forced division of Sindh.",
+   "field": "France",
+   "where": "French press",
+   "title": "The RN at a survivors' memorial",
+   "text": "*Libération* sees political cynicism in place of respect in the far right's attendance at a Holocaust survivor's memorial; *Le Point* says the party's past is back under the spotlight.",
    "links": [
     {
-     "outlet": "Dawn",
-     "url": "https://www.dawn.com/news/2051883/bilawal-knocks-on-oppositions-door-day-after-meeting-with-pm-shehbaz-on-new-provinces"
+     "outlet": "eurotopics",
+     "url": "https://www.eurotopics.net/en/368988/france-row-over-rn-s-attendance-at-memorial-service"
     }
    ]
   }
  ],
  "week": [
   {
-   "date": "Fri 18 Dec",
-   "where": "United Nations",
-   "text": "Security Council session on France's post-UNIFIL draft for Lebanon"
+   "date": "Sat 19 Dec",
+   "where": "France",
+   "text": "\"Act X\" of cost-of-living protests; 70,000 police deployed"
   },
   {
-   "date": "Fri 18 Dec",
-   "where": "Colombia",
-   "text": "Banco de la República rate decision"
-  },
-  {
-   "date": "Fri 18 Dec",
-   "where": "Berlin",
-   "text": "Saudi, Egyptian, Pakistani and Turkish ministers meet their German, French, Italian and UK peers"
+   "date": "Sat 19 Dec",
+   "where": "Israel",
+   "text": "Netanyahu addresses opposition rally in Tel Aviv"
   },
   {
    "date": "Mon 21 Dec",
-   "where": "Montenegro",
-   "text": "Possible conference to close EU talks, if Croatia lifts its block"
+   "where": "United Nations",
+   "text": "Security Council meets on a caretaker secretary-general"
   },
   {
    "date": "Mon 21 Dec",
@@ -5199,39 +5792,44 @@
    "text": "Extra sessions of Congress on the Rescue Law end"
   },
   {
+   "date": "Mon 21 Dec",
+   "where": "Mozambique",
+   "text": "Closing arguments in Venâncio Mondlane's trial"
+  },
+  {
    "date": "21–22 Dec",
    "where": "EU · Ukraine, Moldova",
-   "text": "Intergovernmental conference to open the last negotiating clusters"
+   "text": "Conferences to open the last accession clusters"
   },
   {
    "date": "Tue 22 Dec",
-   "where": "US · Israel",
-   "text": "Prime Minister Eisenkot meets Trump at Mar-a-Lago"
+   "where": "Vaud",
+   "text": "Grand Conseil's final vote on the 2027 budget"
   },
   {
-   "date": "Wed 23 Dec",
-   "where": "Eurozone · Hungary",
-   "text": "ECB's 2.75% deposit rate takes effect; €10bn of EU funds due to reach Hungary"
+   "date": "24–25 Dec",
+   "where": "Russia · Ukraine",
+   "text": "First 48-hour holiday truce"
   },
   {
-   "date": "By 26 Dec",
-   "where": "Lebanon",
-   "text": "Expected signing of the US \"Lebanon Sovereignty Initiative\""
+   "date": "Sun 27 Dec",
+   "where": "Serbia",
+   "text": "Presidential election"
   },
   {
    "date": "Thu 31 Dec",
-   "where": "Lebanon",
-   "text": "UNIFIL's mandate expires"
+   "where": "Niger",
+   "text": "Deadline for Mahamid Arabs to leave Diffa and Zinder"
+  },
+  {
+   "date": "Fri 1 Jan",
+   "where": "Canada · US",
+   "text": "Threatened 50% US tariff on Canadian auto parts"
   },
   {
    "date": "Fri 1 Jan",
    "where": "Switzerland",
-   "text": "Marco Chiesa joins the Federal Council"
-  },
-  {
-   "date": "Thu 7 Jan",
-   "where": "Kyrgyzstan",
-   "text": "Deadline for EU firms to wind down business with MBANK"
+   "text": "Ignazio Cassis becomes Confederation president"
   }
  ],
  "swiss_line": {
@@ -5323,22 +5921,22 @@
   "source": "Source: Noticias RCN, Wilkinson, closes"
  },
  "swiss_chart": {
-  "title": "Tropical nights in 2026",
+  "title": "2027 budget additions, CHF m",
   "bars": [
    {
-    "label": "Locarno",
-    "value": 57
-   },
-   {
-    "label": "Lugano",
-    "value": 55
-   },
-   {
-    "label": "Pully (VD)",
-    "value": 40,
+    "label": "Agriculture",
+    "value": 110,
     "highlight": true
+   },
+   {
+    "label": "Defence",
+    "value": 101
+   },
+   {
+    "label": "Bilateral aid",
+    "value": 11.7
    }
   ],
-  "source": "Source: MeteoSwiss via Radio Lac"
+  "source": "Source: Keystone-SDA, swissinfo"
  }
 }
