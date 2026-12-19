@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-19",
-  "updated": "2026-12-19T18:07:00Z"
+  "updated": "2026-12-19T19:07:00Z"
  },
  "stories": [
   {
@@ -663,6 +663,90 @@
    },
    "published": "2026-12-19T05:48:00Z",
    "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "saudi-houthi-escalation-sanaa-taiz-jazan",
+   "kicker": "Middle East · Yemen",
+   "status": "Developing",
+   "region": "mena",
+   "score": 24,
+   "title": "Saudi-led air strikes hit Sanaa as Houthis attack Saudi power sites",
+   "facts": [
+    "Cross-border fighting between Saudi Arabia and Yemen's Houthis has escalated since 9 December, when the Houthis hit Riyadh's Kingdom Tower, injuring 13, and a gas plant in Khamis Mushait. The Saudi-led coalition and Yemen's government then widened air and ground operations; the Houthis say hundreds of air strikes hit Sanaa, Taiz and Saada and that civilians were killed.",
+    "On 16 December a Houthi projectile hit a power plant in Saudi Arabia's Jazan region, cutting power to a limited number of customers; the coalition says it intercepted two ballistic missiles aimed at the Eastern Province and promises a response. Government forces and Houthis are fighting around Taiz, where the UN agency OCHA says commercial supplies in the besieged city have fallen about 80 percent. A Yemeni NGO counts about 53 children killed since August. President Trump has said Washington may have to 'do something' about the Houthis."
+   ],
+   "views": [
+    {
+     "who": "Saudi-led coalition and Yemeni government:",
+     "view": "say they are answering systematic Houthi attacks on civilian sites and claim hundreds of Houthi fighters 'neutralised'; the figures are unverified.",
+     "links": [
+      {
+       "outlet": "The National",
+       "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+       "title": "Houthi attack disrupts power supplies in Saudi Arabia's Jazan region"
+      }
+     ]
+    },
+    {
+     "who": "Houthis (Al Masirah TV):",
+     "view": "blame Saudi air raids for civilian deaths in Sanaa and vow retaliation, framing their strikes on Saudi energy sites as a response.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+       "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike"
+      }
+     ]
+    },
+    {
+     "who": "Aid agencies and Yemeni civil society:",
+     "view": "stress the toll on civilians, especially children, and the shortage of food and water in besieged Taiz.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia",
+       "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia",
+     "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+     "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike"
+    },
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+     "title": "Houthi attack disrupts power supplies in Saudi Arabia's Jazan region"
+    }
+   ],
+   "place": {
+    "lon": 44.2,
+    "lat": 15.4,
+    "label": "Sanaa",
+    "span": 14,
+    "highlight": [
+     "Yemen"
+    ],
+    "secondary": [
+     "Saudi Arabia"
+    ]
+   },
+   "whats_new": "On Friday, Houthis hit a Saudi power plant in Jazan while coalition strikes continued on Sanaa and fighting raged around Taiz.",
+   "image": {
+    "file": "images/saudi-houthi-escalation-sanaa-taiz-jazan.jpg",
+    "caption": "Old city of Sanaa (archive photo)",
+    "credit": "Dan from Brussels, Europe / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "published": "2026-12-19T19:07:00Z",
+   "updated": "2026-12-19T19:07:00Z"
   },
   {
    "id": "trump-ties-us-troops-in-korea-to-trade-lee-summit",
@@ -2225,15 +2309,37 @@
   {
    "id": "serbia-baric-explosives-factory-blasts",
    "kicker": "Europe · Serbia",
-   "status": "Day 7",
+   "status": "Day 8",
    "region": "europe",
    "score": 22,
-   "title": "Serbia's Baric factory blasts kill at least 14 as cause stays unknown",
+   "title": "US officials blame Russian military intelligence for Serbia's deadly Baric factory blasts",
    "facts": [
-    "A series of explosions at the state-owned Prva Iskra explosives plant in Baric, southwest of Belgrade, killed at least 14 people, according to Interior Minister Ivica Dacic's count on 14 December; Russia's TASS reported 16 on Friday. More than 1,700 people were treated for injuries, about 240 were still in hospital, and thousands fled nearby settlements, where around 2,000 homes were damaged.",
-    "Investigators are weighing technical failure, human error and sabotage; the factory's director said the first blast came where explosives were in an automated drying process. Serbia declared three days of mourning and raised security at defence sites. Health authorities have warned residents near Obrenovac to stay indoors because of elevated formaldehyde and not to drink local tap water."
+    "The New York Times reported on Saturday that US intelligence assesses Russia's military intelligence service, the GRU, was behind the 12 December explosions at the state-owned Prva Iskra plant in Baric, southwest of Belgrade. The paper cites anonymous US officials and an allied intelligence official; no evidence has been made public, and Russia's government has not publicly responded.",
+    "At least 14 people died, by the interior minister's count; Russia's TASS reported 16. More than 1,700 people were treated for injuries and about 2,000 homes were damaged. Serbian authorities have not named a cause: Defence Minister Bratislav Gasic has not ruled out sabotage, officials declined to comment on the report, and the National Security Council has decided to seek international expert help. Russia's foreign intelligence service had earlier accused companies linked to the plant of supplying ammunition to Ukraine."
    ],
    "views": [
+    {
+     "who": "US officials (anonymous, via the New York Times):",
+     "view": "say they believe the GRU carried out deliberate sabotage; the evidence has not been published.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://www.yahoo.com/news/world/articles/us-intelligence-believes-russian-spies-175353777.html",
+       "title": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT"
+      }
+     ]
+    },
+    {
+     "who": "Serbian authorities and press (Vreme):",
+     "view": "authorities decline to comment on the report and have not announced a cause; Vreme notes the evidence is not public and that the security council wants international experts.",
+     "links": [
+      {
+       "outlet": "Vreme",
+       "url": "https://vreme.com/en/vesti/njujork-tajms-gru-odgovoran-za-eksplozije-u-baricu/",
+       "title": "New York Times: GRU responsible for the explosions in Baric"
+      }
+     ]
+    },
     {
      "who": "Serbian authorities:",
      "view": "urge the public not to speculate, say the cause is still being established, and have raised security at military and defence-industry sites.",
@@ -2271,6 +2377,16 @@
    ],
    "links": [
     {
+     "outlet": "Kyiv Independent",
+     "url": "https://www.yahoo.com/news/world/articles/us-intelligence-believes-russian-spies-175353777.html",
+     "title": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT"
+    },
+    {
+     "outlet": "Vreme",
+     "url": "https://vreme.com/en/vesti/njujork-tajms-gru-odgovoran-za-eksplozije-u-baricu/",
+     "title": "New York Times: GRU responsible for the explosions in Baric"
+    },
+    {
      "outlet": "N1",
      "url": "https://n1info.rs/english/news/baric-death-toll-rises-to-14-air-pollution-warning-issued/",
      "title": "Baric death toll rises to 14, air pollution warning issued"
@@ -2295,14 +2411,20 @@
      "Serbia"
     ]
    },
-   "whats_new": "On Friday, TASS reported the death toll at 16, two above the 14 the interior minister gave earlier in the week.",
+   "whats_new": "On Saturday, the New York Times reported that US intelligence blames Russia's GRU for the blasts, citing anonymous officials; Belgrade has not named a cause.",
    "published": "2026-12-18T18:08:00Z",
-   "updated": "2026-12-18T18:08:00Z",
+   "updated": "2026-12-19T19:07:00Z",
    "image": {
     "file": "images/serbia-baric-explosives-factory-blasts.jpg",
     "caption": "Obrenovac area (archive photo)",
     "credit": "Original uploader was :en:User:Majstor Mile at en.wikipedia  / Wikimedia Commons, public domain"
-   }
+   },
+   "updates": [
+    {
+     "time": "2026-12-18T18:08:00Z",
+     "text": "On Friday, TASS reported the death toll at 16, two above the 14 the interior minister gave earlier in the week."
+    }
+   ]
   },
   {
    "id": "ecuador-el-nino-floods-63-dead",
@@ -3565,604 +3687,6 @@
    }
   },
   {
-   "id": "us-doj-defies-epstein-files-law",
-   "where": "United States",
-   "text": "After the House (415–5) and Senate (98–1) overrode Trump's veto, Attorney-General Todd Blanche said parts of the Epstein files law are unconstitutional and the Justice Department will not comply with them; the law lets survivors and state attorneys-general sue over withheld files. It is the first override of Trump's second term.",
-   "countries": [
-    "United States of America"
-   ],
-   "links": [
-    {
-     "outlet": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
-    },
-    {
-     "outlet": "Daily Caller",
-     "url": "https://dailycaller.com/2026/12/17/senate-overrides-trump-veto-epstein-files-transparency-act/"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Justice Department says it will not comply with parts of Epstein files law",
-   "place": {
-    "lon": -77.0,
-    "lat": 38.9,
-    "label": "Washington",
-    "span": 9,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "image": {
-    "file": "images/us-doj-defies-epstein-files-law.jpg",
-    "caption": "Department of Justice headquarters in Washington (archive photo)",
-    "credit": "APK / Wikimedia Commons, CC BY 4.0"
-   }
-  },
-  {
-   "id": "mexico-samuel-garcia-asf-clash",
-   "where": "Mexico",
-   "text": "Nuevo León's opposition governor Samuel García is accused of shutting state offices to dodge the federal auditor; he says his accounts were frozen, blames the ruling Morena and is seeking an injunction, Reforma reported on Thursday. The electoral tribunal upheld, 4–1, limits on parties' over-representation for 2027.",
-   "countries": [
-    "Mexico"
-   ],
-   "links": [
-    {
-     "outlet": "UnoTV",
-     "url": "https://www.unotv.com/nacional/las-de-hoy-17-de-diciembre-de-2026/",
-     "title": "Today's front pages, 17 December",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Excélsior",
-     "url": "https://excelsior.com.mx/opinion/frentes-politicos-17-diciembre-2026",
-     "title": "Frentes Políticos, 17 December",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Nuevo León governor accused of shutting offices to dodge federal auditor",
-   "place": {
-    "lon": -100.3,
-    "lat": 25.7,
-    "label": "Monterrey",
-    "span": 8,
-    "highlight": [
-     "Mexico"
-    ]
-   },
-   "image": {
-    "file": "images/mexico-samuel-garcia-asf-clash.jpg",
-    "caption": "Monterrey (archive photo)",
-    "credit": "Rick González / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
-   "id": "brazil-congress-overrides-lula-vetoes",
-   "where": "Brazil",
-   "text": "Congress overrode Lula's vetoes to give judicial and audit-court staff two 8% raises costing about R$3.5bn, and a committee approved the 2027 budget with a record R$68.7bn for lawmakers' own amendments. The budget raises Bolsa Família by 15%.",
-   "countries": [
-    "Brazil"
-   ],
-   "links": [
-    {
-     "outlet": "Exame",
-     "url": "https://exame.com/brasil/congresso-derruba-vetos-de-lula-e-concede-reajustes-a-servidores-do-judiciario-do-tcu-e-do-mpu/",
-     "title": "Congress overrides Lula's vetoes",
-     "lang": "Portuguese"
-    },
-    {
-     "outlet": "Exame",
-     "url": "https://exame.com/brasil/comissao-aprova-orcamento-da-uniao-para-2027-com-r-69-bi-para-emendas-parlamentares/",
-     "title": "Committee approves 2027 budget",
-     "lang": "Portuguese"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Brazil's Congress overrides Lula vetoes on public-sector pay raises",
-   "place": {
-    "lon": -47.9,
-    "lat": -15.8,
-    "label": "Brasília",
-    "span": 14,
-    "highlight": [
-     "Brazil"
-    ]
-   },
-   "image": {
-    "file": "images/brazil-congress-overrides-lula-vetoes.jpg",
-    "caption": "Brasília's central district (archive photo)",
-    "credit": "Arturdiasr / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "argentina-suspends-paso-primaries",
-   "where": "Argentina",
-   "text": "The lower house voted 139–113 to suspend the 2027 open primaries, a boost for Javier Milei's re-election bid, on the day official data confirmed a recession: GDP fell 1.6% in the third quarter. Monthly inflation fell to 1.5% in November, the lowest of Milei's term.",
-   "countries": [
-    "Argentina"
-   ],
-   "links": [
-    {
-     "outlet": "Buenos Aires Times",
-     "url": "https://batimes.com.ar/news/argentina/argentina-suspends-primaries-in-boost-to-mileis-re-election-bid.phtml"
-    },
-    {
-     "outlet": "Buenos Aires Times",
-     "url": "https://batimes.com.ar/news/economy/indec-confirms-argentinas-economy-has-entered-recession.phtml"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Argentine deputies vote 139-113 to suspend 2027 primaries as GDP falls 1.6%",
-   "place": {
-    "lon": -58.4,
-    "lat": -34.6,
-    "label": "Buenos Aires",
-    "span": 8,
-    "highlight": [
-     "Argentina"
-    ]
-   },
-   "image": {
-    "file": "images/argentina-suspends-paso-primaries.jpg",
-    "caption": "Argentine Congress, Buenos Aires (archive photo)",
-    "credit": "Deensel / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
-   "id": "uk-burnham-plan-abolish-lords",
-   "where": "United Kingdom",
-   "text": "Prime Minister Andy Burnham's 10-year plan would replace the House of Lords with an elected \"Senate of the Nations and Regions\"; Buckingham Palace said it is discussing the practicalities, and the Conservatives called it \"constitutional vandalism\".",
-   "countries": [
-    "United Kingdom"
-   ],
-   "links": [
-    {
-     "outlet": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810"
-    },
-    {
-     "outlet": "Proto Thema",
-     "url": "https://en.protothema.gr/2026/12/17/burnham-pushes-for-historic-reform-abolishing-the-house-of-lords-and-replacing-it-with-an-elected-senate-buckingham-palaces-reaction/"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Burnham plans to replace the House of Lords with an elected senate",
-   "place": {
-    "lon": -0.13,
-    "lat": 51.5,
-    "label": "London",
-    "span": 6,
-    "highlight": [
-     "United Kingdom"
-    ]
-   },
-   "image": {
-    "file": "images/uk-burnham-plan-abolish-lords.jpg",
-    "caption": "House of Lords chamber (archive photo)",
-    "credit": "ukhouseoflords / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
-   "id": "belgium-de-wever-snap-election",
-   "where": "Belgium",
-   "text": "Caretaker premier Bart De Wever told parliament a snap election is the only option if coalition talks fail, after his five-party government broke over €10bn of savings; no date is set.",
-   "countries": [
-    "Belgium"
-   ],
-   "links": [
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/17/belgium-takes-first-steps-towards-snap-vote-amid-government-deadlock"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "De Wever says snap election is the only option if coalition talks fail",
-   "place": {
-    "lon": 4.35,
-    "lat": 50.85,
-    "label": "Brussels",
-    "span": 4,
-    "highlight": [
-     "Belgium"
-    ]
-   },
-   "image": {
-    "file": "images/belgium-de-wever-snap-election.jpg",
-    "caption": "Brussels (archive photo)",
-    "credit": "Francisco Conde Sánchez / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "latvia-revokes-exiled-russian-journalists",
-   "where": "Latvia",
-   "text": "Latvia has refused to renew residence permits for exiled Russian journalists; RSF says at least eight have been told to leave and about 160 could be affected. One works for Novaya Gazeta Europe.",
-   "countries": [
-    "Latvia"
-   ],
-   "links": [
-    {
-     "outlet": "bne IntelliNews",
-     "url": "https://www.intellinews.com/latvia-refuses-to-renew-permits-for-exiled-russian-journalists/"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Latvia refuses residence renewals to exiled Russian journalists",
-   "place": {
-    "lon": 24.1,
-    "lat": 56.95,
-    "label": "Riga",
-    "span": 6,
-    "highlight": [
-     "Latvia"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   },
-   "image": {
-    "file": "images/latvia-revokes-exiled-russian-journalists.jpg",
-    "caption": "Riga (archive photo)",
-    "credit": "Jorge Franganillo from Barcelona, Spain / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
-   "id": "romania-foils-russian-sabotage-plots",
-   "where": "Romania",
-   "text": "Intelligence and defence officials say they foiled Russian-coordinated plots against an air base, explosives and drone plants and energy sites, with recruits paid via Telegram.",
-   "countries": [
-    "Romania"
-   ],
-   "links": [
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/17/romania-uncovers-alleged-russian-plots-targeting-military-and-energy-sites"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Romania says it foiled Russian-coordinated sabotage plots",
-   "place": {
-    "lon": 26.1,
-    "lat": 44.43,
-    "label": "Bucharest",
-    "span": 8,
-    "highlight": [
-     "Romania"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   },
-   "image": {
-    "file": "images/romania-foils-russian-sabotage-plots.jpg",
-    "caption": "archive photo of Bucharest",
-    "credit": "Madalin Pentelie / Wikimedia Commons, CC0"
-   }
-  },
-  {
-   "id": "armenia-opposition-blocks-referendum",
-   "where": "Armenia",
-   "text": "All 41 opposition MPs pledged not to back a constitutional referendum that Baku demands before signing a peace treaty; Nikol Pashinyan called them \"parties of war\".",
-   "countries": [
-    "Armenia",
-    "Azerbaijan"
-   ],
-   "links": [
-    {
-     "outlet": "OC Media",
-     "url": "https://oc-media.org/armenian-opposition-signs-declaration-vowing-not-to-vote-for-constitution-referendum/"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Armenian opposition MPs vow to block referendum Baku demands for peace treaty",
-   "place": {
-    "lon": 44.5,
-    "lat": 40.18,
-    "label": "Yerevan",
-    "span": 6,
-    "highlight": [
-     "Armenia"
-    ],
-    "secondary": [
-     "Azerbaijan"
-    ]
-   },
-   "image": {
-    "file": "images/armenia-opposition-blocks-referendum.jpg",
-    "caption": "Mount Ararat and the Yerevan skyline (2018 archive photo)",
-    "credit": "Սէրուժ Ուրիշեան (Serouj Ourishian) / Wikimedia Commons, CC BY 4.0"
-   }
-  },
-  {
-   "id": "senegal-bargny-boat-survivors",
-   "where": "Senegal",
-   "text": "Survivors of a migrant boat that left Bargny on 19 November with 395 aboard say 219 died at sea after water ran out on day five; it was rescued off Mauritania.",
-   "countries": [
-    "Senegal",
-    "Mauritania"
-   ],
-   "links": [
-    {
-     "outlet": "CrispNG (Africa evening wrap)",
-     "url": "https://crispng.com/africa-evening-wrap-december-17-2026/"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Survivors say 219 of 395 died on migrant boat from Senegal",
-   "place": {
-    "lon": -17.2,
-    "lat": 14.7,
-    "label": "Bargny",
-    "span": 12,
-    "highlight": [
-     "Senegal"
-    ],
-    "secondary": [
-     "Mauritania"
-    ]
-   },
-   "image": {
-    "file": "images/senegal-bargny-boat-survivors.jpg",
-    "caption": "Coast near Dakar, Senegal (archive photo)",
-    "credit": "mostroneddo / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
-   "id": "sudan-army-bombs-rsf-nyala",
-   "where": "Sudan",
-   "text": "The army said on Tuesday it bombed an RSF headquarters in Nyala, killing at least 150 fighters bound for Kordofan and Blue Nile; the RSF has not commented.",
-   "countries": [
-    "Sudan"
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Sudan's army says it killed at least 150 RSF fighters in Nyala strike",
-   "place": {
-    "lon": 24.9,
-    "lat": 12.05,
-    "label": "Nyala",
-    "span": 10,
-    "highlight": [
-     "Sudan"
-    ]
-   },
-   "image": {
-    "file": "images/sudan-army-bombs-rsf-nyala.jpg",
-    "caption": "Nyala, South Darfur (archive photo)",
-    "credit": "Taha hussain33 / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "south-africa-lamola-g20-rebuke",
-   "where": "South Africa",
-   "text": "Foreign minister Ronald Lamola criticised Nigeria and Kenya for not backing South Africa after its exclusion from the US-hosted G20 summit in Miami.",
-   "countries": [
-    "South Africa",
-    "Nigeria",
-    "Kenya"
-   ],
-   "links": [
-    {
-     "outlet": "CrispNG (Africa evening wrap)",
-     "url": "https://crispng.com/africa-evening-wrap-december-17-2026/"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "South Africa's Lamola rebukes Nigeria and Kenya over G20 exclusion",
-   "place": {
-    "lon": 28.2,
-    "lat": -25.7,
-    "label": "Pretoria",
-    "span": 10,
-    "highlight": [
-     "South Africa"
-    ],
-    "secondary": [
-     "Nigeria",
-     "Kenya"
-    ]
-   }
-  },
-  {
-   "id": "tunisia-december-17-march-ep",
-   "where": "Tunisia",
-   "text": "About 5,000 marched in Tunis for freedoms on the revolution's anniversary, with scuffles in Sidi Bouzid, as the European Parliament voted 461–17 for the release of jailed journalists. The resolution also calls for repeal of Decree-Law 54 on \"false news\".",
-   "countries": [
-    "Tunisia"
-   ],
-   "links": [
-    {
-     "outlet": "Business News",
-     "url": "https://businessnews.com.tn/2026/12/17/marche-du-17-decembre-parlement-europeen-ghassen-boughdiriles-5-infos-de-la-journee/1434442/",
-     "title": "17 December march, European Parliament: the day's 5 stories",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Thousands march in Tunis as European Parliament demands journalists' release",
-   "place": {
-    "lon": 10.18,
-    "lat": 36.8,
-    "label": "Tunis",
-    "span": 6,
-    "highlight": [
-     "Tunisia"
-    ]
-   },
-   "image": {
-    "file": "images/tunisia-december-17-march-ep.jpg",
-    "caption": "Tunis (archive photo)",
-    "credit": "Dacoslett / Wikimedia Commons, CC0"
-   }
-  },
-  {
-   "id": "israel-settlement-units-eisenkot",
-   "where": "Israel · West Bank",
-   "text": "Planners advanced 3,104 settlement homes, including three new settlements; Peace Now says Gadi Eisenkot's new government chose not to stop it, and France called it a \"worrying signal\". AFP counts more than 1,720 Palestinians killed in Gaza since the October 2025 ceasefire.",
-   "countries": [
-    "Palestine",
-    "Israel"
-   ],
-   "links": [
-    {
-     "outlet": "KFGO (Reuters)",
-     "url": "https://kfgo.com/2026/12/16/israel-approves-the-advancement-of-new-settlement-plans-in-occupied-west-bank/"
-    },
-    {
-     "outlet": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/features/5353893-palestinians-expect-reprieve-no-deep-rooted-change-new-israel-govt"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Israel advances 3,104 settlement homes in the West Bank",
-   "place": {
-    "lon": 35.2,
-    "lat": 31.9,
-    "label": "West Bank",
-    "span": 5,
-    "highlight": [
-     "Palestine"
-    ],
-    "secondary": [
-     "Israel"
-    ]
-   },
-   "image": {
-    "file": "images/israel-settlement-units-eisenkot.jpg",
-    "caption": "A West Bank settlement (archive photo)",
-    "credit": "Gilabrand / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "taiwan-porcupine-act-rate-rise",
-   "where": "Taiwan",
-   "text": "A US bill letting third countries pass US-made arms to Taiwan went to Trump after House passage; Taiwan's central bank raised rates by 12.5 basis points while easing housing curbs.",
-   "countries": [
-    "Taiwan"
-   ],
-   "links": [
-    {
-     "outlet": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869668"
-    },
-    {
-     "outlet": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869669"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "US bill on third-country arms for Taiwan goes to Trump as Taiwan raises rates",
-   "place": {
-    "lon": 121.0,
-    "lat": 23.7,
-    "label": "Taiwan",
-    "span": 8,
-    "highlight": [
-     "Taiwan"
-    ]
-   },
-   "image": {
-    "file": "images/taiwan-porcupine-act-rate-rise.jpg",
-    "caption": "Taipei (archive photo)",
-    "credit": "毛貓大少爺 / Wikimedia Commons, CC BY-SA 2.0"
-   }
-  },
-  {
-   "id": "png-papua-lng-final-investment",
-   "where": "Papua New Guinea",
-   "text": "The government hailed the final investment decision on the ExxonMobil-led Papua LNG project, at about $14bn the largest investment in the country's history.",
-   "countries": [
-    "Papua New Guinea"
-   ],
-   "links": [
-    {
-     "outlet": "Upstream",
-     "url": "https://www.upstreamonline.com/field-development/fid-imminent-for-exxonmobil-led-papua-lng-project/2-1-2088327"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Papua New Guinea hails $14bn Papua LNG investment decision",
-   "place": {
-    "lon": 145.0,
-    "lat": -6.3,
-    "label": "Papua New Guinea",
-    "span": 14,
-    "highlight": [
-     "Papua New Guinea"
-    ]
-   },
-   "image": {
-    "file": "images/png-papua-lng-final-investment.jpg",
-    "caption": "Port Moresby, Papua New Guinea (archive photo)",
-    "credit": "MSchlauch / Wikimedia Commons, public domain"
-   }
-  },
-  {
-   "id": "peru-huancavelica-landslide-13-dead",
-   "where": "Peru",
-   "region": "americas",
-   "countries": [
-    "Peru"
-   ],
-   "title": "Landslide kills 19 in Peru's Huancavelica region as search for missing resumes",
-   "text": "A landslide from the Aparinacu hill buried more than 50 homes in Ascensión district on Wednesday evening; Peru's national emergency centre now counts 19 dead, including two children, and nine injured. Searches for the missing resume on Friday, and displaced residents are sheltered in tents.",
-   "links": [
-    {
-     "outlet": "La República",
-     "lang": "Spanish",
-     "title": "Girl rescued alive from Huancavelica landslide that leaves 13 dead",
-     "url": "https://larepublica.pe/sociedad/2026/12/17/huancavelica-rescatan-con-vida-a-nina-sepultada-por-huaico-que-deja-13-fallecidos-y-cuatro-desaparecidos-788528"
-    },
-    {
-     "outlet": "Caretas",
-     "lang": "Spanish",
-     "title": "Huancavelica tragedy: landslide destroys 23 homes, 13 dead",
-     "url": "https://caretas.pe/nacional/tragedia-en-huancavelica-deslizamiento-en-el-cerro-aparinacu-destruye-23-viviendas-y-deja-13-muertos-video"
-    },
-    {
-     "outlet": "UPI",
-     "title": "Landslide kills at least 13, leaves four missing in Peru",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/latam-peru-huancavelica-landslide-rescue/4611797519853"
-    }
-   ],
-   "place": {
-    "lon": -74.9,
-    "lat": -12.8,
-    "label": "Ascensión, Huancavelica",
-    "span": 8,
-    "highlight": [
-     "Peru"
-    ]
-   },
-   "published": "2026-12-17T18:07:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "image": {
-    "file": "images/peru-huancavelica-landslide-13-dead.jpg",
-    "caption": "Huancavelica area (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
    "id": "golan-peacekeepers-toll-disputed",
    "where": "Syria · Golan",
    "text": "The UN says four Nepalese peacekeepers died and about a dozen were wounded when an Israeli artillery shell hit a UNDOF post in southern Syria on Wednesday; Israel calls it inadvertent and promises an investigation, while Damascus demands a withdrawal to the 1974 line and Nepal's foreign minister called it a grave violation.",
@@ -4205,46 +3729,6 @@
     "caption": "Golan area (archive photo)",
     "credit": "Almog / Wikimedia Commons, public domain"
    }
-  },
-  {
-   "id": "argentina-senate-passes-2027-budget-super-rigi",
-   "where": "Argentina",
-   "region": "americas",
-   "countries": [
-    "Argentina"
-   ],
-   "title": "Argentine Senate passes 2027 budget 44-27, plus Súper RIGI and deregulation law",
-   "text": "Overnight the Senate approved President Milei's 2027 budget by 44 votes to 27 after an agreement with universities set their funding at 9.3 trillion pesos, below the 11 trillion deputies had voted. It also passed the Súper RIGI investment regime 42-28 and the Hojarasca deregulation law 40-27; the budget and Súper RIGI return to the lower house, which the government wants to convene on 22 December.",
-   "links": [
-    {
-     "outlet": "Yahoo Noticias",
-     "lang": "Spanish",
-     "title": "Senate approves 2027 budget with 44 votes and it returns to Deputies",
-     "url": "https://es-us.noticias.yahoo.com/senado-aprob%C3%B3-presupuesto-2027-44-003000399.html"
-    },
-    {
-     "outlet": "La Nación",
-     "lang": "Spanish",
-     "title": "Ruling party wins approval of Súper RIGI and advances on Hojarasca law",
-     "url": "https://www.lanacion.com.ar/politica/el-oficialismo-consiguio-la-aprobacion-del-super-rigi-y-avanza-en-el-tratamiento-de-la-ley-de-nid18122026/"
-    }
-   ],
-   "place": {
-    "lon": -58.4,
-    "lat": -34.6,
-    "label": "Buenos Aires",
-    "span": 8,
-    "highlight": [
-     "Argentina"
-    ]
-   },
-   "image": {
-    "file": "images/argentina-senate-passes-2027-budget-super-rigi.jpg",
-    "caption": "Buenos Aires (archive photo)",
-    "credit": "Deensel / Wikimedia Commons, CC BY 2.0"
-   },
-   "published": "2026-12-18T06:08:00Z",
-   "updated": "2026-12-18T06:08:00Z"
   },
   {
    "id": "us-glossip-freed-after-plea-sentence",
