@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-19",
-  "updated": "2026-12-19T05:48:00Z"
+  "updated": "2026-12-19T06:11:00Z"
  },
  "stories": [
   {
@@ -2398,6 +2398,80 @@
     "caption": "Obrenovac area (archive photo)",
     "credit": "Original uploader was :en:User:Majstor Mile at en.wikipedia  / Wikimedia Commons, public domain"
    }
+  },
+  {
+   "id": "ecuador-el-nino-floods-63-dead",
+   "region": "americas",
+   "score": 23,
+   "kicker": "Americas · Ecuador · El Niño",
+   "status": "Developing",
+   "title": "Ecuador's El Niño floods kill 63 and affect more than 230,000 people",
+   "facts": [
+    "Ecuador's risk-management agency (SNGR) counted 63 deaths, 82 injuries and about 234,800 people affected or displaced between 29 August and 13 December, with emergencies in all 24 provinces. Guayas, Los Ríos, Esmeraldas and Manabí account for roughly 82% of those affected.",
+    "The agency reports 281 homes destroyed, more than 63,000 damaged, 17 bridges destroyed and damage to 138 health centres and 171 schools. A national red alert has been in force since 29 August, when the El Niño phenomenon was officially declared.",
+    "In Manabí, rivers overflowed around Manta this week; Portoviejo opened a second shelter and declared a focused emergency, and the San Vicente–Jama road was reported closed again by a sinkhole. Indian outlet The Hindu reports a further flood left 11 dead and 12 missing on Friday; that figure is not yet confirmed by Ecuadorian official sources."
+   ],
+   "views": [
+    {
+     "who": "Ecuadorian press (Diario Extra, Vistazo):",
+     "view": "stress the scale of the toll and the spread across all provinces, with Guayas, Los Ríos and Manabí hit hardest.",
+     "links": [
+      {
+       "outlet": "Diario Extra",
+       "url": "https://www.extra.ec/noticia/ecuador/nino-deja-63-fallecidos-234-000-afectados-ecuador-170760.html",
+       "lang": "Spanish",
+       "title": "El Niño leaves 63 dead and more than 234,000 affected in Ecuador"
+      }
+     ]
+    },
+    {
+     "who": "Ecuadorian local authorities (Portoviejo, Manta):",
+     "view": "warn residents near overflowing rivers and urge those at risk to stay with relatives in safer areas.",
+     "links": [
+      {
+       "outlet": "Diario Extra",
+       "url": "https://www.extra.ec/noticia/ecuador/lluvias-manabi-zonas-manta-portoviejo-vigilancia-170998.html",
+       "lang": "Spanish",
+       "title": "Rains in Manabí: Manta and Portoviejo zones under watch"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Diario Extra",
+     "url": "https://www.extra.ec/noticia/ecuador/nino-deja-63-fallecidos-234-000-afectados-ecuador-170760.html",
+     "lang": "Spanish",
+     "title": "El Niño leaves 63 dead and more than 234,000 affected in Ecuador"
+    },
+    {
+     "outlet": "Vistazo",
+     "url": "https://www.vistazo.com/actualidad/2026-12-12-guayas-manabi-los-rios-provincias-mas-fallecidos-causa-lluvias-fenomeno-el-nino-AF11365234",
+     "lang": "Spanish",
+     "title": "Guayas, Manabí and Los Ríos have the most deaths from El Niño rains"
+    },
+    {
+     "outlet": "Diario Extra",
+     "url": "https://www.extra.ec/noticia/ecuador/lluvias-manabi-zonas-manta-portoviejo-vigilancia-170998.html",
+     "lang": "Spanish",
+     "title": "Rains in Manabí: Manta and Portoviejo zones under watch"
+    }
+   ],
+   "place": {
+    "lon": -80.1,
+    "lat": -0.9,
+    "label": "Manabí",
+    "span": 9,
+    "highlight": [
+     "Ecuador"
+    ],
+    "secondary": [
+     "Colombia",
+     "Peru"
+    ]
+   },
+   "published": "2026-12-19T06:07:00Z",
+   "updated": "2026-12-19T06:07:00Z"
   }
  ],
  "missing": [
@@ -2665,7 +2739,19 @@
     "source": "Source: TASS, Newsquawk"
    },
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 37.6,
+    "lat": 55.75,
+    "label": "Moscow",
+    "span": 40,
+    "highlight": [
+     "Russia"
+    ],
+    "secondary": [
+     "Mexico"
+    ]
+   }
   },
   {
    "id": "brent-pares-rally-chinese-refiners-contracts",
@@ -2680,7 +2766,20 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 50.0,
+    "lat": 26.0,
+    "label": "Persian Gulf",
+    "span": 30,
+    "highlight": [
+     "Saudi Arabia",
+     "Iran"
+    ],
+    "secondary": [
+     "China"
+    ]
+   }
   },
   {
    "id": "novo-cagrisema-fda-sanofi-cheplapharm",
@@ -2695,7 +2794,19 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 12.6,
+    "lat": 55.7,
+    "label": "Copenhagen",
+    "span": 14,
+    "highlight": [
+     "Denmark"
+    ],
+    "secondary": [
+     "France"
+    ]
+   }
   },
   {
    "id": "argentina-technical-recession-q3",
@@ -2711,7 +2822,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": -58.4,
+    "lat": -34.6,
+    "label": "Buenos Aires",
+    "span": 30,
+    "highlight": [
+     "Argentina"
+    ]
+   }
   },
   {
    "id": "ecb-hikes-boe-holds",
@@ -2920,7 +3040,16 @@
     "source": "Source: BAMSE cohort, UEG Week 2026"
    },
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 18.0,
+    "lat": 59.3,
+    "label": "Stockholm",
+    "span": 12,
+    "highlight": [
+     "Sweden"
+    ]
+   }
   },
   {
    "id": "tardigrades-mars-surface-survival",
@@ -2935,7 +3064,20 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 10.0,
+    "lat": 50.0,
+    "label": "Europe",
+    "span": 35,
+    "highlight": [
+     "Germany"
+    ],
+    "secondary": [
+     "Italy",
+     "United Kingdom"
+    ]
+   }
   },
   {
    "id": "north-sea-wind-farms-mud-carbon",
@@ -2950,7 +3092,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 8.0,
+    "lat": 54.5,
+    "label": "North Sea",
+    "span": 12,
+    "highlight": [
+     "Germany"
+    ]
+   }
   },
   {
    "id": "ancient-human-dna-cave-walls",
@@ -2965,7 +3116,20 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": -3.0,
+    "lat": 41.0,
+    "label": "Iberia",
+    "span": 25,
+    "highlight": [
+     "Spain"
+    ],
+    "secondary": [
+     "Portugal",
+     "Germany"
+    ]
+   }
   },
   {
    "id": "speech-clock-dementia-latin-america",
@@ -2980,7 +3144,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": -6.26,
+    "lat": 53.35,
+    "label": "Dublin",
+    "span": 9,
+    "highlight": [
+     "Ireland"
+    ]
+   }
   },
   {
    "id": "arctic-bacterium-animal-plant-metabolism",
@@ -2995,7 +3168,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": -137.0,
+    "lat": 71.0,
+    "label": "Beaufort Sea",
+    "span": 30,
+    "highlight": [
+     "Canada"
+    ]
+   }
   },
   {
    "id": "science-breakthrough-ai-mathematics",
@@ -3186,7 +3368,17 @@
     "Haiti"
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Haiti's prime minister promises security for 2027 elections",
+   "place": {
+    "lon": -72.3,
+    "lat": 18.55,
+    "label": "Port-au-Prince",
+    "span": 6,
+    "highlight": [
+     "Haiti"
+    ]
+   }
   },
   {
    "id": "canada-carney-us-auto-tariff-threat",
@@ -3202,7 +3394,20 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Carney says Canada will not rush into a bad deal as Washington threatens 50% tariffs",
+   "place": {
+    "lon": -75.7,
+    "lat": 45.4,
+    "label": "Ottawa",
+    "span": 40,
+    "highlight": [
+     "Canada"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "mangione-federal-sentence-425-months",
@@ -3218,7 +3423,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Mangione gets 425 months in federal prison for stalking",
+   "place": {
+    "lon": -74.0,
+    "lat": 40.75,
+    "label": "New York",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "france-cost-of-living-protests-december-19",
@@ -3239,7 +3454,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "70,000 police deployed for Saturday's cost-of-living protests across France",
+   "place": {
+    "lon": 2.35,
+    "lat": 48.86,
+    "label": "Paris",
+    "span": 9,
+    "highlight": [
+     "France"
+    ]
+   }
   },
   {
    "id": "finland-vornanen-expulsion-signal-hacking",
@@ -3255,7 +3480,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Finnish MPs clear the way to expel ex-Finns Party MP Vornanen",
+   "place": {
+    "lon": 24.94,
+    "lat": 60.17,
+    "label": "Helsinki",
+    "span": 9,
+    "highlight": [
+     "Finland"
+    ]
+   }
   },
   {
    "id": "hungary-lifts-veto-ukraine-moldova-clusters",
@@ -3273,7 +3508,21 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Hungary lifts its veto on opening EU accession clusters for Ukraine and Moldova",
+   "place": {
+    "lon": 19.04,
+    "lat": 47.5,
+    "label": "Budapest",
+    "span": 12,
+    "highlight": [
+     "Hungary"
+    ],
+    "secondary": [
+     "Ukraine",
+     "Moldova"
+    ]
+   }
   },
   {
    "id": "serbia-eu-aid-baric-election",
@@ -3289,7 +3538,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "EU pledges €60m to rebuild after Serbia's Barič explosives-plant disaster",
+   "place": {
+    "lon": 20.0,
+    "lat": 44.3,
+    "label": "Barič",
+    "span": 7,
+    "highlight": [
+     "Serbia"
+    ]
+   }
   },
   {
    "id": "georgia-online-media-regulation",
@@ -3305,7 +3564,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Georgia's parliament speaker says online media with 15,000+ followers may be regulated",
+   "place": {
+    "lon": 44.8,
+    "lat": 41.7,
+    "label": "Tbilisi",
+    "span": 8,
+    "highlight": [
+     "Georgia"
+    ]
+   }
   },
   {
    "id": "drc-suspends-tv5monde-tshisekedi-probe",
@@ -3322,7 +3591,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "DR Congo suspends TV5Monde over report on probe into President Tshisekedi",
+   "place": {
+    "lon": 15.3,
+    "lat": -4.32,
+    "label": "Kinshasa",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ]
+   }
   },
   {
    "id": "iraq-takes-jurf-al-sakhar",
@@ -3338,7 +3617,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Iraqi forces take control of Jurf al-Sakhar from Kataib Hezbollah",
+   "place": {
+    "lon": 44.2,
+    "lat": 32.9,
+    "label": "Jurf al-Sakhar",
+    "span": 7,
+    "highlight": [
+     "Iraq"
+    ]
+   }
   },
   {
    "id": "iran-says-us-arming-dissidents-weapons",
@@ -3354,7 +3643,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Iran says it seized nearly 500 smuggled weapons and accuses the US of arming dissidents",
+   "place": {
+    "lon": 51.4,
+    "lat": 35.7,
+    "label": "Tehran",
+    "span": 16,
+    "highlight": [
+     "Iran"
+    ]
+   }
   },
   {
    "id": "houthis-claim-riyadh-refinery-strike",
@@ -3365,7 +3664,20 @@
     "Yemen"
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Houthis claim strikes on Saudi refineries and a gas facility",
+   "place": {
+    "lon": 46.7,
+    "lat": 24.7,
+    "label": "Riyadh",
+    "span": 18,
+    "highlight": [
+     "Saudi Arabia"
+    ],
+    "secondary": [
+     "Yemen"
+    ]
+   }
   },
   {
    "id": "pakistan-kp-ordinances-speaker-immunity",
@@ -3375,7 +3687,17 @@
     "Pakistan"
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Pakistan's Khyber Pakhtunkhwa tables ordinances stripping the speaker of arrest immunity",
+   "place": {
+    "lon": 71.5,
+    "lat": 34.0,
+    "label": "Peshawar",
+    "span": 8,
+    "highlight": [
+     "Pakistan"
+    ]
+   }
   },
   {
    "id": "japan-security-documents-approved",
@@ -3391,7 +3713,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Japan's cabinet approves a ¥66.3tn five-year defence build-up",
+   "place": {
+    "lon": 139.7,
+    "lat": 35.7,
+    "label": "Tokyo",
+    "span": 12,
+    "highlight": [
+     "Japan"
+    ]
+   }
   },
   {
    "id": "thailand-tourist-entry-fee-450-baht",
@@ -3407,7 +3739,17 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Thailand's cabinet approves a flat 450-baht entry fee for foreign tourists",
+   "place": {
+    "lon": 100.5,
+    "lat": 13.75,
+    "label": "Bangkok",
+    "span": 10,
+    "highlight": [
+     "Thailand"
+    ]
+   }
   },
   {
    "id": "fiji-first-referendum-constitution",
@@ -3417,7 +3759,17 @@
     "Fiji"
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T06:07:00Z",
+   "title": "Fiji's Rabuka secures the votes for the country's first national referendum",
+   "place": {
+    "lon": 178.0,
+    "lat": -18.1,
+    "label": "Suva",
+    "span": 8,
+    "highlight": [
+     "Fiji"
+    ]
+   }
   },
   {
    "id": "mauritius-uk-chagos-roadmap-two-months",
@@ -4828,7 +5180,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 7.45,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "switzerland-2038-olympics-ioc-dialogue",
@@ -4843,7 +5204,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 4,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "swiss-christmas-trees-heat-losses",
@@ -4858,7 +5228,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 6.7,
+    "lat": 46.7,
+    "label": "Thierrens",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "swiss-army-fund-vat-2028",
@@ -5118,7 +5497,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vaud-conseil-etat-election-27-candidates",
@@ -5133,7 +5521,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vaud-police-odyssee-it-logobject",
@@ -5148,7 +5545,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vaud-tax-shield-coges-report",
@@ -5412,7 +5818,16 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 8,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "moodys-colombia-outlook-negative",
@@ -5420,7 +5835,16 @@
    "title": "Moody's cuts Colombia's outlook to negative",
    "text": "Moody's kept Colombia at Baa3, its last investment-grade rung, but cut the outlook to negative on Thursday.",
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 8,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "colombia-ley-de-rescate-plenaries",
