@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-19",
-  "updated": "2026-12-20T00:07:00Z"
+  "updated": "2026-12-20T01:08:00Z"
  },
  "stories": [
   {
@@ -836,9 +836,10 @@
    "score": 23,
    "kicker": "Middle East · Israel",
    "status": "Developing",
-   "title": "Eisenkot warns of bloodshed as anti-Arab riots spread",
+   "title": "Netanyahu vows to bring down Eisenkot's government as Tel Aviv rally turns violent",
    "facts": [
-    "Prime Minister Gadi Eisenkot on Friday condemned a \"violent witch hunt\" against Arab citizens at protests by his predecessor's supporters, warning it could lead to bloodshed. A riot at Jerusalem's entrance on Thursday involved arson and assaults; police detained 11, seven of them minors. Benjamin Netanyahu, who calls the government illegitimate because it relies on Arab votes, speaks at a Tel Aviv rally tonight, where police expect 20,000 people."
+    "Thousands of right-wing protesters gathered in central Tel Aviv on Saturday evening, the largest rally against Prime Minister Gadi Eisenkot's government so far. The protest spilled onto the closed Ayalon highway, where police say hundreds threw stones, set off fireworks and lit fires; police used a water cannon, six officers were hurt and nearby train services were suspended. Former prime minister Benjamin Netanyahu addressed the crowd by livestream, urged supporters to rally again next Saturday and said they would protest until they \"bring down the government of deception\". He spoke against violence but did not single out attacks on Arab citizens.",
+    "On Friday Eisenkot condemned a \"violent witch hunt\" against Arab citizens at earlier protests by Netanyahu's supporters, warning it could lead to bloodshed, and said his government \"will not stand idly by\". A riot at Jerusalem's entrance on Thursday involved arson and assaults; police detained 11, seven of them minors. Netanyahu calls the government illegitimate because it relies on Arab votes."
    ],
    "views": [
     {
@@ -884,6 +885,11 @@
    ],
    "links": [
     {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+     "title": "Thousands of anti-government protesters rally in Tel Aviv with Netanyahu's support"
+    },
+    {
      "outlet": "Times of Israel",
      "url": "https://www.timesofisrael.com/eisenkot-condemns-violent-witch-hunt-against-arabs-warns-efforts-to-set-streets-ablaze-could-lead-to-bloodshed/"
     },
@@ -918,16 +924,17 @@
     },
     {
      "value": "~20,000",
-     "label": "expected at tonight's rally"
+     "label": "expected by police at Saturday's rally"
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T21:12:00Z",
+   "updated": "2026-12-20T01:07:00Z",
    "image": {
     "file": "images/israel-anti-arab-riots-netanyahu-rally.jpg",
     "caption": "Nahariya, northern Israel (archive photo)",
     "credit": "Remi Jouan / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "whats_new": "On Saturday evening, a Tel Aviv rally of thousands turned violent and Netanyahu vowed to keep protesting until the government falls."
   },
   {
    "id": "bangladesh-hasina-supporters-clashes-gopalganj",
@@ -935,12 +942,12 @@
    "score": 24,
    "kicker": "Asia · Bangladesh",
    "status": "Developing",
-   "title": "Five killed in Bangladesh as forces clash with Hasina supporters",
+   "title": "Seven killed in Bangladesh as forces clash with Hasina supporters",
    "facts": [
-    "At least five people died and more than 60 were injured, many with gunshot wounds, on Saturday when security forces clashed with supporters of ousted leader Sheikh Hasina in Gopalganj, her ancestral home, and nearby Madaripur. Supporters had blocked highways to back her announced return from exile in India. Prothom Alo reports forces opened fire to disperse them.",
-    "Hasina told AP in November she would come back in December \"at any cost\". The government of Prime Minister Tarique Rahman has refused her requests for a state aircraft, a passport and a national ID, and wants India to extradite her; India has not responded. She was sentenced to death in absentia over the 2024 crackdown, in which the UN says up to 1,400 people died, and rejects the verdict. Violence since her announcement has killed at least 17."
+    "At least seven people died (three in Gopalganj, four in Madaripur, per Prothom Alo) and more than 60 were injured, many with gunshot wounds, on Saturday when security forces clashed with supporters of ousted leader Sheikh Hasina in her ancestral home Gopalganj and nearby Madaripur. Supporters had blocked highways to back her announced return from exile in India. Prothom Alo reports forces opened fire to disperse them.",
+    "Hasina told AP in November she would come back in December \"at any cost\". The government of Prime Minister Tarique Rahman has refused her requests for a state aircraft, a passport and a national ID, and wants India to extradite her; India has not responded. She was sentenced to death in absentia over the 2024 crackdown, in which the UN says up to 1,400 people died, and rejects the verdict. Violence since her announcement has killed nearly 20. She has postponed an earlier return date of 16 December and, in an audio clip shared by a party leader, said she would come back by 31 December."
    ],
-   "whats_new": "On Saturday, five people were killed in clashes between security forces and Hasina supporters in Gopalganj and Madaripur.",
+   "whats_new": "On Saturday, the toll in clashes between security forces and Hasina supporters in Gopalganj and Madaripur rose to seven.",
    "views": [
     {
      "who": "Bangladeshi press (Prothom Alo):",
@@ -967,6 +974,11 @@
    ],
    "links": [
     {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+     "title": "Seven killed as Hasina's supporters clash with Bangladeshi security forces"
+    },
+    {
      "outlet": "AP (via Yahoo)",
      "url": "https://ca.news.yahoo.com/5-killed-scores-hurt-bangladesh-145504515.html",
      "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina"
@@ -985,12 +997,18 @@
     ]
    },
    "published": "2026-12-19T16:07:00Z",
-   "updated": "2026-12-19T21:12:00Z",
+   "updated": "2026-12-20T01:07:00Z",
    "image": {
     "file": "images/bangladesh-hasina-supporters-clashes-gopalganj.jpg",
     "caption": "A temple in Madaripur district, Bangladesh (archive photo)",
     "credit": "Kazi Rashed Abdallah / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "updates": [
+    {
+     "time": "2026-12-19T21:12:00Z",
+     "text": "On Saturday, five people were killed in clashes between security forces and Hasina supporters in Gopalganj and Madaripur."
+    }
+   ]
   },
   {
    "id": "haiti-carrefour-offensive-un-297-dead",
@@ -3556,78 +3574,6 @@
     "caption": "Golan area (archive photo)",
     "credit": "Almog / Wikimedia Commons, public domain"
    }
-  },
-  {
-   "id": "us-glossip-freed-after-plea-sentence",
-   "where": "United States",
-   "region": "americas",
-   "title": "Oklahoma judge frees Richard Glossip after nearly 30 years on death row",
-   "text": "Judge Natalie Mai on Thursday sentenced Glossip, 63, to 35 years credited as time served plus probation, after he pleaded guilty to being an accessory after the fact in the 1997 killing of motel owner Barry Van Treese; prosecutors had sought 45 years. Glossip, whose earlier conviction the US Supreme Court overturned, still says he is innocent; the victim's daughter said her family is exhausted by the decades of uncertainty.",
-   "countries": [
-    "United States of America"
-   ],
-   "links": [
-    {
-     "outlet": "Euronews",
-     "url": "https://euronews.com/2026/12/18/us-death-row-inmate-who-had-three-last-meals-walks-free-after-plea-deal",
-     "title": "US death row inmate who had three 'last meals' walks free after plea deal"
-    },
-    {
-     "outlet": "NonDoc",
-     "url": "https://nondoc.com/2026/12/17/richard-glossip-free-after-oklahoma-county-judge-credits-time-served-suspends-remainder/",
-     "title": "Richard Glossip free after Oklahoma County judge credits time served, suspends remainder"
-    }
-   ],
-   "place": {
-    "lon": -97.52,
-    "lat": 35.47,
-    "label": "Oklahoma City",
-    "span": 9,
-    "highlight": [
-     "United States of America"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/us-glossip-freed-after-plea-sentence.jpg",
-    "caption": "Oklahoma City (archive photo)",
-    "credit": "Quintin Soloviev / Wikimedia Commons, CC BY 4.0"
-   },
-   "published": "2026-12-18T12:08:00Z",
-   "updated": "2026-12-18T12:08:00Z"
-  },
-  {
-   "id": "cameroon-constitutional-council-124-appeals-kamto-list",
-   "where": "Cameroon",
-   "region": "africa",
-   "title": "Cameroon's Constitutional Council hears 124 appeals over candidate lists, including Kamto's",
-   "text": "The council sat in public in Yaoundé on Friday on disputes over lists for the 7 February 2027 legislative and municipal elections. The interior minister and the ruling RDPC contest the list Elecam validated for opposition leader Maurice Kamto's MRC in Mfoundi; appeals do not suspend lists, and a ruling is due within about ten days.",
-   "countries": [
-    "Cameroon"
-   ],
-   "links": [
-    {
-     "outlet": "Camer.be",
-     "url": "https://camer.be/actualites/legislatives-et-municipales/cameroun-palais-des-congres-vendredi-les-juges-face-aux-listes-rejetees",
-     "lang": "French",
-     "title": "Palais des congrès, Friday: the judges face the rejected lists"
-    }
-   ],
-   "place": {
-    "lon": 11.52,
-    "lat": 3.87,
-    "label": "Yaoundé",
-    "span": 8,
-    "highlight": [
-     "Cameroon"
-    ],
-    "secondary": [
-     "Nigeria",
-     "Chad"
-    ]
-   },
-   "published": "2026-12-18T12:08:00Z",
-   "updated": "2026-12-18T12:08:00Z"
   },
   {
    "id": "kurils-shikotan-magnitude-7-1-quake",

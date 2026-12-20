@@ -579,28 +579,6 @@
    "bars.2.label": "Ayuda bilateral"
   }
  },
- "us-glossip-freed-after-plea-sentence": {
-  "src": "3413f06a16ae700c",
-  "text": {
-   "where": "Estados Unidos",
-   "title": "Un juez de Oklahoma deja en libertad a Richard Glossip tras casi 30 años en el corredor de la muerte",
-   "text": "La jueza Natalie Mai condenó el jueves a Glossip, de 63 años, a 35 años de prisión, que se dan por cumplidos con el tiempo ya pasado en la cárcel, más libertad condicional, después de que se declarara culpable de encubrimiento en el asesinato en 1997 del dueño de un motel, Barry Van Treese; la fiscalía había pedido 45 años. Glossip, cuya condena anterior anuló el Tribunal Supremo de Estados Unidos, sigue afirmando que es inocente; la hija de la víctima dijo que su familia está agotada tras décadas de incertidumbre.",
-   "links.0.title": "Un condenado a muerte de EE. UU. que tuvo tres «últimas comidas» queda libre tras un acuerdo de culpabilidad",
-   "links.1.title": "Richard Glossip, libre después de que un juez del condado de Oklahoma computara el tiempo cumplido y suspendiera el resto de la pena",
-   "place.label": "Oklahoma City",
-   "image.caption": "Oklahoma City (foto de archivo)"
-  }
- },
- "cameroon-constitutional-council-124-appeals-kamto-list": {
-  "src": "3d13a6650f4dd42c",
-  "text": {
-   "where": "Camerún",
-   "title": "El Consejo Constitucional de Camerún examina 124 recursos sobre listas de candidatos, incluida la de Kamto",
-   "text": "El Consejo celebró el viernes una audiencia pública en Yaundé sobre los litigios por las listas para las elecciones legislativas y municipales del 7 de febrero de 2027. El ministro del Interior y el partido gobernante RDPC impugnan la lista que Elecam validó para el MRC del opositor Maurice Kamto en Mfoundi; los recursos no suspenden las listas y se espera un fallo en unos diez días.",
-   "links.0.title": "Palacio de Congresos, viernes: los jueces ante las listas rechazadas",
-   "place.label": "Yaundé"
-  }
- },
  "germany-bundesrat-afd-ban-review-working-group": {
   "src": "12394157320f9496",
   "text": {
@@ -922,25 +900,28 @@
   }
  },
  "israel-anti-arab-riots-netanyahu-rally": {
-  "src": "703025450080c84b",
+  "src": "27c6db44cc5a75f6",
   "text": {
    "kicker": "Oriente Medio · Israel",
    "status": "En desarrollo",
-   "title": "Eisenkot advierte de un baño de sangre mientras se extienden los disturbios antiárabes",
-   "facts.0": "El primer ministro Gadi Eisenkot condenó el viernes una \"caza de brujas violenta\" contra ciudadanos árabes en protestas de partidarios de su predecesor, y advirtió de que podría derivar en un baño de sangre. Un disturbio a la entrada de Jerusalén el jueves incluyó incendios y agresiones; la policía detuvo a 11 personas, siete de ellas menores. Benjamin Netanyahu, que califica de ilegítimo al Gobierno porque depende de votos árabes, habla esta noche en un mitin en Tel Aviv, donde la policía espera a 20.000 personas.",
+   "title": "Netanyahu promete derribar el Gobierno de Eisenkot mientras una concentración en Tel Aviv se vuelve violenta",
+   "facts.0": "Miles de manifestantes de derecha se reunieron el sábado por la tarde en el centro de Tel Aviv, la mayor concentración hasta ahora contra el Gobierno del primer ministro Gadi Eisenkot. La protesta se extendió a la autopista Ayalon, cortada al tráfico, donde según la policía cientos de personas lanzaron piedras, encendieron petardos y prendieron fuegos; la policía usó un cañón de agua, seis agentes resultaron heridos y se suspendieron los servicios de tren cercanos. El ex primer ministro Benjamin Netanyahu se dirigió a la multitud por transmisión en directo, pidió a sus seguidores que vuelvan a concentrarse el próximo sábado y dijo que protestarán hasta «derribar el Gobierno del engaño». Habló en contra de la violencia, pero no señaló en concreto los ataques contra ciudadanos árabes.",
+   "facts.1": "El viernes, Eisenkot condenó una «cacería violenta» contra ciudadanos árabes en protestas anteriores de los seguidores de Netanyahu, advirtió de que podría derivar en derramamiento de sangre y dijo que su Gobierno «no se quedará de brazos cruzados». El jueves, un disturbio a la entrada de Jerusalén incluyó incendios provocados y agresiones; la policía detuvo a 11 personas, siete de ellas menores. Netanyahu considera ilegítimo al Gobierno porque depende de votos árabes.",
    "views.0.who": "Prensa israelí de centro (Times of Israel):",
    "views.0.view": "trata la violencia como incitación racista y subraya la igualdad de derechos.",
-   "views.1.who": "Prensa israelí de derecha (Jerusalem Post):",
-   "views.1.view": "informa de los ataques, pero da relieve al comentario de \"judeonazi\" de un diputado de la lista árabe.",
+   "views.1.who": "Prensa israelí de tendencia derechista (Jerusalem Post):",
+   "views.1.view": "informa de los ataques, pero da relieve a la expresión «judeonazi» de un diputado de la lista árabe.",
    "views.2.who": "Prensa palestina (Al-Quds, opinión):",
-   "views.2.view": "ve un paso \"de la incitación retórica al racismo sobre el terreno\".",
+   "views.2.view": "ve un paso «de la incitación retórica al racismo sobre el terreno».",
    "views.3.who": "AFP (vía Al-Monitor):",
-   "views.3.view": "cita al ministro de Exteriores, Lapid, que dice sentir \"vergüenza\".",
+   "views.3.view": "cita al ministro de Exteriores Lapid, quien dice sentir «vergüenza».",
+   "links.0.title": "Miles de manifestantes contra el Gobierno se concentran en Tel Aviv con el apoyo de Netanyahu",
    "place.label": "Tel Aviv",
    "place.extra.0.label": "Jerusalén",
    "stats.0.label": "detenidos tras el disturbio de Jerusalén, 7 menores",
-   "stats.1.label": "esperados en el mitin de esta noche",
-   "image.caption": "Nahariya, norte de Israel (foto de archivo)"
+   "stats.1.label": "previstos por la policía en la concentración del sábado",
+   "image.caption": "Nahariya, norte de Israel (foto de archivo)",
+   "whats_new": "El sábado por la tarde, una concentración de miles de personas en Tel Aviv se volvió violenta y Netanyahu prometió seguir protestando hasta que caiga el Gobierno."
   }
  },
  "ecuador-el-nino-floods-63-dead": {
@@ -1516,23 +1497,25 @@
   }
  },
  "bangladesh-hasina-supporters-clashes-gopalganj": {
-  "src": "8e52247296dadd1b",
+  "src": "b309a4bf66501012",
   "text": {
    "kicker": "Asia · Bangladés",
    "status": "En desarrollo",
-   "title": "Cinco muertos en Bangladés en choques de las fuerzas de seguridad con partidarios de Hasina",
-   "facts.0": "Al menos cinco personas murieron y más de 60 resultaron heridas, muchas por disparos, el sábado, cuando las fuerzas de seguridad chocaron con partidarios de la líder depuesta Sheikh Hasina en Gopalganj, su tierra natal, y en la cercana Madaripur. Los partidarios habían bloqueado carreteras para respaldar su anunciado regreso del exilio en la India. Prothom Alo informa de que las fuerzas abrieron fuego para dispersarlos.",
-   "facts.1": "Hasina dijo a AP en noviembre que regresaría en diciembre \"cueste lo que cueste\". El Gobierno del primer ministro Tarique Rahman ha rechazado sus solicitudes de un avión estatal, un pasaporte y un documento nacional de identidad, y quiere que la India la extradite; la India no ha respondido. Fue condenada a muerte en ausencia por la represión de 2024, en la que, según la ONU, murieron hasta 1.400 personas, y rechaza el veredicto. La violencia desde su anuncio ha causado al menos 17 muertos.",
-   "whats_new": "El sábado murieron cinco personas en choques entre las fuerzas de seguridad y partidarios de Hasina en Gopalganj y Madaripur.",
-   "views.0.who": "Prensa de Bangladés (Prothom Alo):",
+   "title": "Siete muertos en Bangladés en choques de las fuerzas de seguridad con partidarios de Hasina",
+   "facts.0": "Al menos siete personas murieron (tres en Gopalganj y cuatro en Madaripur, según Prothom Alo) y más de 60 resultaron heridas, muchas por disparos, el sábado, cuando las fuerzas de seguridad chocaron con partidarios de la líder derrocada Sheikh Hasina en Gopalganj, su localidad natal, y en la vecina Madaripur. Los partidarios habían bloqueado carreteras para respaldar su anunciado regreso desde el exilio en la India. Prothom Alo informa de que las fuerzas abrieron fuego para dispersarlos.",
+   "facts.1": "Hasina dijo a AP en noviembre que volvería en diciembre «cueste lo que cueste». El Gobierno del primer ministro Tarique Rahman ha rechazado sus peticiones de un avión estatal, un pasaporte y un documento de identidad, y quiere que la India la extradite; la India no ha respondido. Fue condenada a muerte en ausencia por la represión de 2024, en la que según la ONU murieron hasta 1.400 personas, y rechaza la sentencia. La violencia desde su anuncio ha causado casi 20 muertos. Ha aplazado una fecha de regreso anterior, el 16 de diciembre, y en un audio difundido por un dirigente de su partido dijo que volvería antes del 31 de diciembre.",
+   "whats_new": "El sábado, el balance de los choques entre las fuerzas de seguridad y los partidarios de Hasina en Gopalganj y Madaripur subió a siete muertos.",
+   "views.0.who": "Prensa bangladesí (Prothom Alo):",
    "views.0.view": "informa de 61 heridos y dice que las fuerzas de seguridad abrieron fuego para disolver los bloqueos de carreteras.",
-   "views.0.links.0.title": "5 muertos y decenas de heridos tras choques de las fuerzas de seguridad de Bangladés con partidarios de la exlíder Hasina",
+   "views.0.links.0.title": "5 muertos y decenas de heridos tras los choques de las fuerzas de seguridad de Bangladés con partidarios de la ex líder Hasina",
    "views.1.who": "Hasina y sus partidarios:",
-   "views.1.view": "afirman que la Liga Awami, excluida de las elecciones, sufre represión política y que ella regresará pese a la condena a muerte.",
-   "views.1.links.0.title": "5 muertos y decenas de heridos tras choques de las fuerzas de seguridad de Bangladés con partidarios de la exlíder Hasina",
-   "links.0.title": "5 muertos y decenas de heridos tras choques de las fuerzas de seguridad de Bangladés con partidarios de la exlíder Hasina",
+   "views.1.view": "afirman que la Liga Awami, excluida de las elecciones, sufre represión política y que ella volverá pese a la condena a muerte.",
+   "views.1.links.0.title": "5 muertos y decenas de heridos tras los choques de las fuerzas de seguridad de Bangladés con partidarios de la ex líder Hasina",
+   "links.0.title": "Siete muertos en choques de partidarios de Hasina con las fuerzas de seguridad de Bangladés",
+   "links.1.title": "5 muertos y decenas de heridos tras los choques de las fuerzas de seguridad de Bangladés con partidarios de la ex líder Hasina",
    "place.label": "Gopalganj",
-   "image.caption": "Un templo en el distrito de Madaripur, Bangladés (foto de archivo)"
+   "image.caption": "Un templo en el distrito de Madaripur, Bangladés (foto de archivo)",
+   "updates.0.text": "El sábado, cinco personas murieron en choques entre las fuerzas de seguridad y partidarios de Hasina en Gopalganj y Madaripur."
   }
  },
  "bukavu-building-collapse-22-dead": {
