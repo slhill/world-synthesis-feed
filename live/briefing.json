@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T09:09:00Z"
+  "updated": "2026-12-20T11:07:00Z"
  },
  "stories": [
   {
@@ -2840,7 +2840,12 @@
    ],
    "published": "2026-12-20T05:32:00Z",
    "updated": "2026-12-20T05:32:00Z",
-   "region": "asia"
+   "region": "asia",
+   "image": {
+    "file": "images/uzbekistan-gas-crisis-schools-closed.jpg",
+    "caption": "The Registan, Samarkand (archive photo)",
+    "credit": "*Registan_-_Gusjer.jpg: Gustavo Jeronimo from Aranjuez, Spai / Wikimedia Commons, CC BY 2.0"
+   }
   },
   {
    "id": "xinjiang-mers-cases-urumqi",
@@ -2870,7 +2875,12 @@
    ],
    "published": "2026-12-20T05:32:00Z",
    "updated": "2026-12-20T05:32:00Z",
-   "region": "asia"
+   "region": "asia",
+   "image": {
+    "file": "images/xinjiang-mers-cases-urumqi.jpg",
+    "caption": "Xinjiang landscape (archive photo)",
+    "credit": "Maryliflower / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "el-nino-drought-mozambique-pacific",
@@ -4685,48 +4695,6 @@
    "region": "oceania"
   },
   {
-   "id": "gaza-aid-restrictions-eisenkot-government",
-   "where": "Gaza",
-   "region": "mena",
-   "title": "Gaza aid limits stay in place a week into Eisenkot's government",
-   "text": "Aid groups say Israel has not eased restrictions since Gadi Eisenkot took office on 10 December, while the Gaza health ministry says storms have killed at least 15 and fuel for several hospitals will run out within days. The ministry counts 21 deaths in the three days after the swearing-in, against seven in the three days before.",
-   "countries": [
-    "Palestine",
-    "Israel"
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/amp/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
-     "title": "Palestine Weekly: Eisenkot takes office but few changes on the ground"
-    },
-    {
-     "outlet": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/no-easing-gaza-aid-restrictions-under-new-israeli-government-aid-groups",
-     "title": "No easing of Gaza aid restrictions under new Israeli government, aid groups say"
-    }
-   ],
-   "place": {
-    "lon": 34.4,
-    "lat": 31.45,
-    "label": "Gaza",
-    "span": 4,
-    "highlight": [
-     "Palestine"
-    ],
-    "secondary": [
-     "Israel"
-    ]
-   },
-   "published": "2026-12-18T22:12:00Z",
-   "updated": "2026-12-18T22:12:00Z",
-   "image": {
-    "file": "images/gaza-aid-restrictions-eisenkot-government.jpg",
-    "caption": "The Kerem Shalom crossing, an aid route into Gaza (archive photo)",
-    "credit": "U.S. Embassy Jerusalem / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
    "id": "chile-valparaiso-megafire-sentences",
    "where": "Chile",
    "region": "americas",
@@ -5796,7 +5764,12 @@
      "Colombia"
     ]
    },
-   "region": "americas"
+   "region": "americas",
+   "image": {
+    "file": "images/de-la-espriella-powers-restructure-state.jpg",
+    "caption": "Capitolio Nacional, Bogotá (archive photo)",
+    "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
+   }
   },
   {
    "id": "colombia-el-nino-december-heat-records",
@@ -5821,7 +5794,12 @@
      "Colombia"
     ]
    },
-   "region": "americas"
+   "region": "americas",
+   "image": {
+    "file": "images/colombia-el-nino-december-heat-records.jpg",
+    "caption": "Barranquilla (archive photo)",
+    "credit": "Jdvillalobos / Wikimedia Commons, CC BY 3.0"
+   }
   },
   {
    "id": "banrep-raises-rate-12-50",
