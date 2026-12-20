@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T08:09:00Z"
+  "updated": "2026-12-20T09:09:00Z"
  },
  "stories": [
   {
@@ -585,7 +585,12 @@
      "time": "2026-12-19T21:12:00Z",
      "text": "On Saturday, five people were killed in clashes between security forces and Hasina supporters in Gopalganj and Madaripur."
     }
-   ]
+   ],
+   "image": {
+    "file": "images/bangladesh-hasina-supporters-clashes-gopalganj.jpg",
+    "caption": "Aerial view of Dhaka, Bangladesh's capital (archive photo)",
+    "credit": "Sifat777 / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "ecuador-el-nino-floods-63-dead",
@@ -1605,6 +1610,99 @@
    "updated": "2026-12-19T19:07:00Z"
   },
   {
+   "id": "us-congress-overrides-trump-epstein-files-veto",
+   "kicker": "Americas · United States",
+   "status": "Developing",
+   "title": "Congress overrides Trump's veto and makes the Epstein files bill law",
+   "score": 22,
+   "region": "americas",
+   "facts": [
+    "The House voted 415–5 and the Senate 98–1 on Thursday to override President Trump's veto of the Epstein Files Transparency Act, making it law. Trump had vetoed it shortly before midnight on Wednesday, minutes before it would have taken effect without his signature. It is the first successful veto override since January 2021.",
+    "The law lets Epstein's survivors, state attorneys general and members of Congress sue the Justice Department if they believe records were unlawfully withheld, delayed or heavily redacted. The department has released more than 3.5 million pages and says it held back only material identifying victims or covered by legal privilege; Representative Jamie Raskin says about 3 million records are still withheld.",
+    "Trump calls the law unconstitutional and says the files are \"old\" news, that he is \"fully exonerated\" and has \"nothing to hide\". Attorney General Todd Blanche says parts of the statute will have to be fought in court."
+   ],
+   "whats_new": "On Thursday Congress overrode Trump's veto, turning the Epstein files bill into law.",
+   "views": [
+    {
+     "who": "Republican sponsors and dissidents (Thomas Massie, Ralph Norman):",
+     "view": "say Trump misjudged his party and that his hold on Republicans in Congress has weakened.",
+     "links": [
+      {
+       "outlet": "IBTimes UK",
+       "url": "https://www.ibtimes.co.uk/congress-overrides-trump-epstein-files-veto-1839610",
+       "title": "Trump vows to veto Epstein files bill 'again and again' as Congress makes it law"
+      }
+     ]
+    },
+    {
+     "who": "White House and Justice Department:",
+     "view": "argue the bill is unconstitutional because it lets state and local prosecutors act against federal officials, would divert resources and could expose victims; Blanche signals court challenges.",
+     "links": [
+      {
+       "outlet": "KTAR (AP)",
+       "url": "https://ktar.com/national-news/epstein-files-bill-law-house-senate-override-trump-veto",
+       "title": "Epstein files bill becomes law after Congress overrides Trump's veto"
+      }
+     ]
+    },
+    {
+     "who": "Democrats (Hakeem Jeffries, Jamie Raskin):",
+     "view": "call the veto a cover-up attempt and plan renewed House investigations once they take control in January.",
+     "links": [
+      {
+       "outlet": "The National (UAE)",
+       "url": "https://thenationalnews.com/news/us/2026/12/17/us-congress-moves-to-override-trumps-veto-of-epstein-bill",
+       "title": "US Congress moves to override Trump's veto of Epstein bill"
+      }
+     ]
+    },
+    {
+     "who": "Pakistani and Gulf-region press (Arab News Pakistan):",
+     "view": "frames the vote as a rare rebuke of Trump by his own party after the midterm losses.",
+     "links": [
+      {
+       "outlet": "Arab News Pakistan",
+       "url": "https://www.arabnews.pk/world/congress-swiftly-overrides-epstein-veto-in-rebuke-to-trump-3010247",
+       "title": "Congress swiftly overrides Epstein veto in rebuke to Trump"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "KTAR (AP)",
+     "url": "https://ktar.com/national-news/epstein-files-bill-law-house-senate-override-trump-veto",
+     "title": "Epstein files bill becomes law after Congress overrides Trump's veto"
+    },
+    {
+     "outlet": "The National (UAE)",
+     "url": "https://thenationalnews.com/news/us/2026/12/17/us-congress-moves-to-override-trumps-veto-of-epstein-bill",
+     "title": "US Congress moves to override Trump's veto of Epstein bill"
+    },
+    {
+     "outlet": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/world/congress-swiftly-overrides-epstein-veto-in-rebuke-to-trump-3010247",
+     "title": "Congress swiftly overrides Epstein veto in rebuke to Trump"
+    }
+   ],
+   "place": {
+    "lon": -77.01,
+    "lat": 38.89,
+    "label": "Washington",
+    "span": 14,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-20T09:07:00Z",
+   "updated": "2026-12-20T09:07:00Z",
+   "image": {
+    "file": "images/us-congress-overrides-trump-epstein-files-veto.jpg",
+    "caption": "The US Capitol in Washington (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
    "id": "trump-ties-us-troops-in-korea-to-trade-lee-summit",
    "region": "asia",
    "score": 24,
@@ -1684,103 +1782,6 @@
     "file": "images/trump-ties-us-troops-in-korea-to-trade-lee-summit.jpg",
     "caption": "US base in South Korea (archive photo)",
     "credit": "Camp Humphreys / Wikimedia Commons, public domain"
-   }
-  },
-  {
-   "id": "congo-ebola-bundibugyo-13000-cases-worst-outbreak",
-   "score": 28,
-   "region": "africa",
-   "kicker": "Africa · Congo Ebola outbreak",
-   "status": "Month 7",
-   "title": "Congo's Ebola outbreak passes 13,000 cases and 6,500 deaths as fighting hampers response",
-   "dek": "The Bundibugyo-strain outbreak, declared in May in Ituri, is the country's deadliest of 17 and has reached 8 of 26 provinces; no approved vaccine or treatment exists.",
-   "facts": [
-    "Congo's health ministry reported 13,037 confirmed cases and 6,495 deaths in data released on 11 December, seven months after the outbreak was declared in Ituri province in mid-May, according to Al Jazeera. Swiss broadcaster SRF said on Friday that the toll was close to 7,000 dead. It is the country's deadliest Ebola outbreak and, on current trends, could pass the 2014–2016 West African epidemic, which killed about 11,000 people.",
-    "The strain is Bundibugyo, for which no approved vaccine or treatment exists, though several clinical trials are under way. The virus has reached 8 of Congo's 26 provinces. North Kivu now accounts for more than half of new cases, infections are still rising in Ituri, and four provinces have reported no cases for 42 days.",
-    "The WHO says fighting in Ituri cut seven health zones off from aid for about two weeks, stopping teams from tracing 1,000 contacts, testing and carrying out safe burials. Director-General Tedros Adhanom Ghebreyesus warned that violence could make containment \"nearly impossible\" and the WHO urged the UN to press for a truce in eastern Congo. The true toll may be higher because patients in conflict zones are hard to track."
-   ],
-   "views": [
-    {
-     "who": "WHO:",
-     "view": "says relentless fighting in eastern Congo is actively derailing the Ebola response and calls for a truce so health workers can reach affected areas.",
-     "links": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://www.aljazeera.com/amp/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
-       "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
-      }
-     ]
-    },
-    {
-     "who": "Congolese and French-language press (allAfrica, Euronews French):",
-     "view": "stress the 6,000-death threshold crossed at the end of November and how rising violence slows the response.",
-     "links": [
-      {
-       "outlet": "Euronews (French)",
-       "url": "https://fr.euronews.com/2026/11/30/plus-de-6-000-morts-debola-en-rdc-une-violence-accrue-freine-la-riposte",
-       "lang": "French",
-       "title": "More than 6,000 Ebola deaths in DRC: rising violence slows the response"
-      }
-     ]
-    },
-    {
-     "who": "Swiss press (SRF):",
-     "view": "counts nearly 7,000 deaths seven months after the outbreak began, framing it as one of the largest epidemics on record."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/amp/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
-     "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
-    },
-    {
-     "outlet": "Daily Maverick",
-     "url": "https://www.dailymaverick.co.za/article/2026-12-11-congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response.md",
-     "title": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response"
-    },
-    {
-     "outlet": "Euronews (French)",
-     "url": "https://fr.euronews.com/2026/11/30/plus-de-6-000-morts-debola-en-rdc-une-violence-accrue-freine-la-riposte",
-     "lang": "French",
-     "title": "More than 6,000 Ebola deaths in DRC: rising violence slows the response"
-    }
-   ],
-   "place": {
-    "lon": 29.5,
-    "lat": 1.5,
-    "label": "Ituri and North Kivu",
-    "span": 14,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ],
-    "secondary": [
-     "Uganda",
-     "Rwanda",
-     "S. Sudan"
-    ]
-   },
-   "stats": [
-    {
-     "value": "13,037",
-     "label": "confirmed cases (11 Dec)"
-    },
-    {
-     "value": "6,495",
-     "label": "deaths (11 Dec)"
-    },
-    {
-     "value": "8 of 26",
-     "label": "provinces affected"
-    }
-   ],
-   "whats_new": "On Friday 18 December Swiss broadcaster SRF put the death toll near 7,000, seven months after the outbreak began.",
-   "published": "2026-12-18T21:07:00Z",
-   "updated": "2026-12-18T21:07:00Z",
-   "image": {
-    "file": "images/congo-ebola-bundibugyo-13000-cases-worst-outbreak.jpg",
-    "caption": "Archive photo, not from the current outbreak response",
-    "credit": "Rafał Kozubek / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -4684,160 +4685,6 @@
    "region": "oceania"
   },
   {
-   "id": "mauritius-uk-chagos-roadmap-two-months",
-   "where": "Mauritius",
-   "region": "africa",
-   "title": "Mauritius says it agreed a roadmap with the UK to settle the Chagos dispute",
-   "text": "Prime minister Navin Ramgoolam told parliament on Friday that a roadmap gives a credible path to a settlement within about two months; its details are not public and a Mauritian delegation is due in London around the turn of the year to finalise it. The UK suspended the 2025 treaty in April after Washington objected, and UK and US officials are to meet in January.",
-   "countries": [
-    "Mauritius",
-    "United Kingdom"
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm",
-     "title": "Mauritius agrees 'roadmap' with UK over Chagos islands: PM"
-    }
-   ],
-   "place": {
-    "lon": 72.4,
-    "lat": -7.3,
-    "label": "Diego Garcia",
-    "span": 20,
-    "highlight": [
-     "Mauritius"
-    ],
-    "secondary": [
-     "United Kingdom"
-    ]
-   },
-   "published": "2026-12-18T20:13:00Z",
-   "updated": "2026-12-18T20:13:00Z"
-  },
-  {
-   "id": "zaluzhnyi-submits-resignation-uk-ambassador",
-   "where": "Ukraine",
-   "region": "europe",
-   "title": "Zaluzhnyi submits resignation as Ukraine's ambassador to Britain",
-   "text": "A spokesperson for the former army chief told Ukrainian media he has resigned and will not comment until the president decides. Zelensky's office says it has not received the resignation and had not spoken to him; no reason has been given.",
-   "countries": [
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "links": [
-    {
-     "outlet": "LB.ua",
-     "url": "https://en.lb.ua/news/2026/12/18/55228_zaluzhny_submits_resignation_uk.html",
-     "title": "Zaluzhny submits resignation as UK ambassador; presidential office denies receiving it"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
-     "title": "Ukraine's ambassador to UK Valerii Zaluzhnyi resigns"
-    }
-   ],
-   "place": {
-    "lon": -0.13,
-    "lat": 51.5,
-    "label": "London",
-    "span": 9,
-    "highlight": [
-     "United Kingdom"
-    ],
-    "secondary": [
-     "Ukraine"
-    ]
-   },
-   "published": "2026-12-18T20:13:00Z",
-   "updated": "2026-12-18T20:13:00Z",
-   "image": {
-    "file": "images/zaluzhnyi-submits-resignation-uk-ambassador.jpg",
-    "caption": "London (archive photo)",
-    "credit": "Ilya Grigorik / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "oris-sofi-tanker-drone-sulina-captain-missing",
-   "where": "Romania",
-   "region": "europe",
-   "title": "Drone sets tanker ablaze in Romanian waters; Turkish captain missing",
-   "text": "The Panama-flagged Oris Sofi, empty and bound for the Ukrainian Danube port of Izmail, was hit about six nautical miles south of the Sulina Canal; 13 of 14 crew are accounted for. Romania's deputy transport minister said the drone type is unknown, and Bucharest scrambled six jets. No one is blamed in the reporting; Russia has denied targeting Ukraine's neighbours.",
-   "countries": [
-    "Romania"
-   ],
-   "links": [
-    {
-     "outlet": "Al-Monitor (Reuters)",
-     "url": "https://www.al-monitor.com/originals/2026/12/romania-searching-missing-captain-cargo-ship-struck-drone-black-sea",
-     "title": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea"
-    }
-   ],
-   "place": {
-    "lon": 29.7,
-    "lat": 45.1,
-    "label": "Sulina",
-    "span": 8,
-    "highlight": [
-     "Romania"
-    ],
-    "secondary": [
-     "Ukraine"
-    ]
-   },
-   "published": "2026-12-18T20:13:00Z",
-   "updated": "2026-12-18T20:13:00Z",
-   "image": {
-    "file": "images/oris-sofi-tanker-drone-sulina-captain-missing.jpg",
-    "caption": "The Danube Delta, Romania (archive photo)",
-    "credit": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC / Wikimedia Commons, public domain"
-   }
-  },
-  {
-   "id": "germany-bundesrat-afd-ban-review-working-group",
-   "where": "Germany",
-   "region": "europe",
-   "title": "German Bundesrat votes 12 of 16 states for a working group on banning the AfD",
-   "text": "The Bundesrat backed the ten-state motion on Friday, with Bavaria and Saxony-Anhalt, now governed by the AfD, against and Hesse and Saxony abstaining. It asks the federal government to set up a group of interior ministers, intelligence officials and legal experts to report by November 2027; Berlin has not yet agreed, and Interior Minister Dobrindt (CSU) prefers a panel of independent judges. This is a review, not a ban application, which only the Constitutional Court could decide.",
-   "countries": [
-    "Germany"
-   ],
-   "links": [
-    {
-     "outlet": "The Local Germany",
-     "url": "https://www.thelocal.de/20261218/twelve-of-16-germany-states-vote-to-look-at-banning-the-afd",
-     "title": "Twelve of 16 Germany states vote to look at banning the AfD"
-    },
-    {
-     "outlet": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-vorstoss-bundesrat-100.html",
-     "title": "AfD review: several states demand a working group",
-     "lang": "German"
-    },
-    {
-     "outlet": "Brussels Signal",
-     "url": "https://brusselssignal.eu/2026/12/german-states-push-afd-ban-review-as-party-tops-national-polls/",
-     "title": "German states push AfD ban review as party tops national polls"
-    }
-   ],
-   "place": {
-    "lon": 13.38,
-    "lat": 52.51,
-    "label": "Berlin",
-    "span": 9,
-    "highlight": [
-     "Germany"
-    ]
-   },
-   "published": "2026-12-18T14:08:00Z",
-   "updated": "2026-12-18T20:13:00Z",
-   "image": {
-    "file": "images/germany-bundesrat-afd-ban-review-working-group.jpg",
-    "caption": "Museum Island in Berlin (archive photo)",
-    "credit": "* File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg: Kasa F / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
    "id": "gaza-aid-restrictions-eisenkot-government",
    "where": "Gaza",
    "region": "mena",
@@ -5195,7 +5042,12 @@
      "Switzerland"
     ]
    },
-   "region": "home"
+   "region": "home",
+   "image": {
+    "file": "images/galaxus-customer-data-blackmail.jpg",
+    "caption": "Zürich, where Galaxus is based (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "id": "federal-council-health-cost-targets",
