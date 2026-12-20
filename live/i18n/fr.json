@@ -1712,30 +1712,33 @@
   }
  },
  "russia-named-war-dead-300000": {
-  "src": "f97f7c382ecb8b74",
+  "src": "b1642bfd7a899b36",
   "text": {
    "where": "Russie",
-   "text": "Mediazona et BBC Russian ont désormais identifié nommément 300 131 soldats russes tués en Ukraine ; le Kremlin dit de « ne pas tenir compte » de tels décomptes.",
-   "title": "Mediazona et BBC Russian identifient 300 131 soldats russes tués en Ukraine",
-   "place.label": "Moscou"
+   "text": "Mediazona et BBC Russie ont désormais identifié nommément 300 131 soldats russes tués en Ukraine ; le Kremlin affirme qu'il faut « ne pas tenir compte » de ces décomptes.",
+   "title": "Mediazona et BBC Russie identifient 300 131 soldats russes tués en Ukraine",
+   "place.label": "Moscou",
+   "image.caption": "Soldats ukrainiens (photo d'archives)"
   }
  },
  "senegal-creditors-back-imf-programme": {
-  "src": "c53a19a2b2ec9fd3",
+  "src": "c05d2947329f1ba9",
   "text": {
    "where": "Sénégal",
    "text": "Les créanciers officiels ont demandé au FMI d'approuver rapidement un programme d'environ 2,2 milliards de dollars pour le Sénégal, étranglé par la dette.",
    "title": "Les créanciers officiels pressent le FMI d'approuver un programme de 2,2 milliards de dollars pour le Sénégal",
-   "place.label": "Dakar"
+   "place.label": "Dakar",
+   "image.caption": "Dakar (photo d'archives)"
   }
  },
  "algeria-tebboune-no-afcon-bid": {
-  "src": "411628e29bd080cd",
+  "src": "1cf2e4b7085a2883",
   "text": {
    "where": "Algérie",
-   "text": "Tebboune a exclu une candidature à la Coupe d'Afrique des nations, affirmant que l'Algérie avait été écartée « avec mépris » au profit du Maroc.",
+   "text": "Tebboune a exclu une candidature à la Coupe d'Afrique des nations, estimant que l'Algérie a été écartée « avec mépris » au profit du Maroc.",
    "title": "Tebboune exclut une candidature algérienne à la Coupe d'Afrique des nations",
-   "place.label": "Alger"
+   "place.label": "Alger",
+   "image.caption": "Coupe d'Afrique des nations (photo d'archives)"
   }
  },
  "turkey-van-earthquake-5-7": {
@@ -1915,6 +1918,17 @@
    "links.2.title": "Des centaines de milliers de personnes envahissent Beyrouth en un vaste soutien au Hezbollah",
    "place.label": "Beyrouth",
    "image.caption": "Panorama de Beyrouth (photo d'archive)"
+  }
+ },
+ "iran-shuts-government-tuesday-fuel": {
+  "src": "e74221506102cfc6",
+  "text": {
+   "where": "Iran",
+   "title": "L'Iran fermera les administrations mardi pour économiser le carburant, selon la télévision d'État",
+   "text": "La télévision d'État iranienne annonce que les administrations fermeront mardi, nouvelle fermeture après plusieurs autres ce mois-ci, alors que la pénurie hivernale de gaz se fait sentir. La porte-parole du gouvernement avait indiqué plus tôt que l'Iran doit encore réduire de 20 % sa consommation d'énergie pour passer l'hiver, et impute le déficit aux dégâts de la guerre et au blocus américain de ses exportations de pétrole.",
+   "links.0.title": "L'Iran déclare un nouveau jour férié pour économiser l'énergie",
+   "place.label": "Téhéran",
+   "image.caption": "Vue de Téhéran (photo d'archives)"
   }
  }
 }

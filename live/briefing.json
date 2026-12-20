@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T14:09:00Z"
+  "updated": "2026-12-20T15:07:00Z"
  },
  "stories": [
   {
@@ -3804,6 +3804,43 @@
  ],
  "roundup": [
   {
+   "id": "iran-shuts-government-tuesday-fuel",
+   "where": "Iran",
+   "region": "mena",
+   "title": "Iran to close government offices on Tuesday to save fuel, state TV reports",
+   "text": "Iranian state television says government offices will shut on Tuesday, the latest of several closures this month as winter gas shortages bite. The government spokesperson said earlier that Iran still needs to cut energy use by 20 percent to get through the winter, while blaming damage from the war and a US blockade of its oil exports for the shortfall.",
+   "countries": [
+    "Iran"
+   ],
+   "links": [
+    {
+     "outlet": "Ahram Online",
+     "url": "https://english.ahram.org.eg/News/585667.aspx",
+     "title": "Iran declares fresh public holiday to save energy"
+    }
+   ],
+   "place": {
+    "lon": 51.39,
+    "lat": 35.69,
+    "label": "Tehran",
+    "span": 8,
+    "highlight": [
+     "Iran"
+    ],
+    "secondary": [
+     "Iraq",
+     "Turkey"
+    ]
+   },
+   "image": {
+    "file": "images/iran-shuts-government-tuesday-fuel.jpg",
+    "caption": "Tehran skyline (archive photo)",
+    "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-20T15:07:00Z",
+   "updated": "2026-12-20T15:07:00Z"
+  },
+  {
    "id": "jordan-hangs-nine-terrorism-karak-church",
    "where": "Jordan",
    "region": "mena",
@@ -4072,7 +4109,12 @@
      "Ukraine"
     ]
    },
-   "region": "europe"
+   "region": "europe",
+   "image": {
+    "file": "images/russia-named-war-dead-300000.jpg",
+    "caption": "Ukrainian soldiers (archive photo)",
+    "credit": "Ministry of Defense of Ukraine / Wikimedia Commons, CC BY-SA 2.0"
+   }
   },
   {
    "id": "senegal-creditors-back-imf-programme",
@@ -4100,7 +4142,12 @@
      "Senegal"
     ]
    },
-   "region": "africa"
+   "region": "africa",
+   "image": {
+    "file": "images/senegal-creditors-back-imf-programme.jpg",
+    "caption": "Dakar (archive photo)",
+    "credit": "mostroneddo / Wikimedia Commons, CC BY 2.0"
+   }
   },
   {
    "id": "algeria-tebboune-no-afcon-bid",
@@ -4132,7 +4179,12 @@
      "Morocco"
     ]
    },
-   "region": "mena"
+   "region": "mena",
+   "image": {
+    "file": "images/algeria-tebboune-no-afcon-bid.jpg",
+    "caption": "Africa Cup of Nations (archive photo)",
+    "credit": "Manini row / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "turkey-van-earthquake-5-7",
