@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T05:32:00Z"
+  "updated": "2026-12-20T06:09:00Z"
  },
  "stories": [
   {
@@ -471,7 +471,12 @@
      "time": "2026-12-20T01:07:00Z",
      "text": "On Saturday evening, a Tel Aviv rally of thousands turned violent and Netanyahu vowed to keep protesting until the government falls."
     }
-   ]
+   ],
+   "image": {
+    "file": "images/israel-anti-arab-riots-netanyahu-rally.jpg",
+    "caption": "Tel Aviv (archive photo)",
+    "credit": "Ynhockey / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "bangladesh-hasina-supporters-clashes-gopalganj",
@@ -679,7 +684,12 @@
     "source": "Source: SNGR via Diario Extra"
    },
    "published": "2026-12-19T06:07:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "image": {
+    "file": "images/ecuador-el-nino-floods-63-dead.jpg",
+    "caption": "Guayaquil, Ecuador (archive photo)",
+    "credit": "Freddy eduardo / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "taiwan-rejects-trump-chips-made-in-china",
@@ -750,7 +760,12 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "image": {
+    "file": "images/taiwan-rejects-trump-chips-made-in-china.jpg",
+    "caption": "Semiconductor industry in Hsinchu, Taiwan (archive photo)",
+    "credit": "Chang.ms / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "russia-gerasimov-nato-truce-extension",
@@ -882,6 +897,91 @@
    },
    "published": "2026-12-19T05:48:00Z",
    "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "west-bengal-chinakuri-coal-mine-blast-dead",
+   "score": 26,
+   "kicker": "Asia · India",
+   "status": "Day 6",
+   "region": "asia",
+   "title": "Toll passes 36 in West Bengal coal mine blast as rescuers push through toxic gas",
+   "facts": [
+    "An explosion on the evening of Sunday 13 December in the Chinakuri No. 3 underground coal mine near Asansol, in West Bengal's Paschim Bardhaman district, killed at least 36 miners by Thursday, according to Indian reports. Singapore's CNA put the toll at 42 on Sunday 20 December as army divers joined the search. Authorities counted about 54 workers missing at the outset, and some 26 were still trapped after 98 hours.",
+    "Carbon monoxide at more than 40 times the permitted level was found in several sections, and the blast damaged the ventilation system. The mine belongs to Eastern Coalfields Ltd, part of Coal India, and is run with a private partner, Innovative Mining Projects, under a revenue-sharing deal. No cause has been established. Police have arrested three people and issued look-out notices for two company directors; the federal coal minister announced a nationwide mine-safety audit, and Australian rescue experts and Indian Army engineers are helping."
+   ],
+   "views": [
+    {
+     "who": "Indian federal and state authorities:",
+     "view": "say rescue is about 70% done and stress arrests, look-out notices for the directors and a nationwide safety audit; bodies are being identified through forensic and DNA tests.",
+     "links": [
+      {
+       "outlet": "Siasat",
+       "url": "https://www.siasat.com/bengal-mine-blast-death-toll-at-36-rescuers-make-final-push-3603335/",
+       "title": "Bengal mine blast: death toll at 36, rescuers make final push"
+      }
+     ]
+    },
+    {
+     "who": "West Bengal opposition and Congress (Mamata Banerjee, Rahul Gandhi):",
+     "view": "question the handover of mining to a private operator and demand an independent investigation and better gas monitoring and evacuation.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion",
+       "title": "Death toll rises to 33 in India coal mine explosion"
+      }
+     ]
+    },
+    {
+     "who": "Families of the miners (via Gulf and Indian press):",
+     "view": "describe waiting days for news, with little hope left that those still underground survive.",
+     "links": [
+      {
+       "outlet": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/world/asia/hopes-survivors-dim-deadly-west-bengal-mine-blast",
+       "title": "'Life is all over': Hopes of survivors dim after deadly West Bengal mine blast"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion",
+     "title": "Death toll rises to 33 in India coal mine explosion"
+    },
+    {
+     "outlet": "Siasat",
+     "url": "https://www.siasat.com/bengal-mine-blast-death-toll-at-36-rescuers-make-final-push-3603335/",
+     "title": "Bengal mine blast: death toll at 36, rescuers make final push"
+    },
+    {
+     "outlet": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/asia/hopes-survivors-dim-deadly-west-bengal-mine-blast",
+     "title": "'Life is all over': Hopes of survivors dim after deadly West Bengal mine blast"
+    }
+   ],
+   "place": {
+    "lon": 87.0,
+    "lat": 23.7,
+    "label": "Asansol, West Bengal",
+    "span": 8,
+    "highlight": [
+     "India"
+    ],
+    "secondary": [
+     "Bangladesh",
+     "Nepal"
+    ]
+   },
+   "whats_new": "On Sunday, rescuers including army divers were still working through toxic gas, with one outlet putting the toll at 42.",
+   "image": {
+    "file": "images/west-bengal-chinakuri-coal-mine-blast-dead.jpg",
+    "caption": "Asansol, West Bengal (archive photo)",
+    "credit": "Jayantamitra980 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-20T06:07:00Z",
+   "updated": "2026-12-20T06:07:00Z"
   },
   {
    "id": "sudan-kigali-truce-drone-strikes",
@@ -2037,130 +2137,6 @@
    "updated": "2026-12-19T16:07:00Z"
   },
   {
-   "id": "iraq-disbands-kataib-hezbollah-brigades",
-   "score": 24,
-   "kicker": "Middle East · Iraq",
-   "status": "Developing",
-   "title": "Iraq takes Jurf al-Sakhar from Kataib Hezbollah as fighters withdraw",
-   "facts": [
-    "Iraqi federal police, Defence Ministry forces and Popular Mobilisation Forces (PMF) units took full security control of Jurf al-Sakhar, a town about 60 km south of Baghdad held by Kataib Hezbollah since 2014. The Interior Ministry says the handover was smooth and without violations; Prime Minister Ali al-Zaidi visited on Friday, the first by an Iraqi premier since 2014, and Kataib Hezbollah flags were reported taken down.",
-    "The move followed Mr al-Zaidi's order to dissolve the PMF's 45th, 46th and 47th brigades, which gave their members 72 hours to report to designated camps, cut ties with Kataib Hezbollah and hand over weapons. The national security adviser says the group is withdrawing peacefully; more than 300 fighters have been registered in Muthanna province, and the government says about 4,000 members have joined other PMF units. A military spokesman called the order \"impulsive\" and at odds with understandings in the Coordination Framework, the ruling alliance. All weapons are to be under state control by 30 June 2027.",
-    "On the same day Basra Oil Company signed a term sheet with Chevron for West Qurna 2 and the Nasiriyah field, and a deal with ExxonMobil for Majnoon, aiming to lift southern export capacity to 6.6m barrels a day."
-   ],
-   "views": [
-    {
-     "who": "Saudi press (Asharq Al-Awsat):",
-     "view": "reads a strategic turn away from Tehran; its analyst expects Kataib Hezbollah to wait for Iran's cue rather than fight Baghdad.",
-     "links": [
-      {
-       "outlet": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/arab-world/5353521-will-iraq%E2%80%99s-kataib-hezbollah-choose-armed-confrontation",
-       "title": "Will Iraq's Kataib Hezbollah choose armed confrontation?"
-      }
-     ]
-    },
-    {
-     "who": "Kataib Hezbollah's camp:",
-     "view": "media close to the group urge \"restraint\", and its parliamentary bloc has issued no threat.",
-     "links": [
-      {
-       "outlet": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/arab-world/5353521-will-iraq%E2%80%99s-kataib-hezbollah-choose-armed-confrontation"
-      }
-     ]
-    },
-    {
-     "who": "Washington (envoy Tom Barrack):",
-     "view": "calls the oil deals a \"first step\" to a multi-year commitment of billions.",
-     "links": [
-      {
-       "outlet": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/business/5353426-iraq-signs-agreements-us-oil-majors-advance-projects-boost-output",
-       "title": "Iraq signs agreements with US oil majors"
-      }
-     ]
-    },
-    {
-     "who": "Iraqi state and government:",
-     "view": "present the takeover as a \"message of Iraqi sovereignty\" achieved without bloodshed; officials say the next step is reopening public service offices in the district.",
-     "links": [
-      {
-       "outlet": "The National",
-       "url": "https://www.thenationalnews.com/news/mena/2026/12/18/al-zaidi-arrives-in-jurf-al-sakhar-on-first-visit-by-an-iraqi-pm-since-2014/",
-       "title": "Al Zaidi arrives in Jurf Al Sakhar on first visit by an Iraqi PM since 2014"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/18/al-zaidi-arrives-in-jurf-al-sakhar-on-first-visit-by-an-iraqi-pm-since-2014/",
-     "title": "Al Zaidi arrives in Jurf Al Sakhar on first visit by an Iraqi PM since 2014"
-    },
-    {
-     "outlet": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/18/iraq-control-kataib-hezbollah-stronghold/",
-     "title": "Iraq Takes Control of Kataib Hezbollah Stronghold South of Baghdad"
-    },
-    {
-     "outlet": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/arab-world/5353521-will-iraq%E2%80%99s-kataib-hezbollah-choose-armed-confrontation"
-    },
-    {
-     "outlet": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/business/5353426-iraq-signs-agreements-us-oil-majors-advance-projects-boost-output"
-    },
-    {
-     "outlet": "Iran International",
-     "url": "https://www.iranintl.com/en/202612169992"
-    }
-   ],
-   "place": {
-    "lon": 44.2,
-    "lat": 32.9,
-    "label": "Jurf al-Sakhar",
-    "span": 13,
-    "highlight": [
-     "Iraq"
-    ],
-    "secondary": [
-     "Iran"
-    ],
-    "extra": [
-     {
-      "lon": 47.8,
-      "lat": 30.5,
-      "label": "Basra"
-     }
-    ]
-   },
-   "chart": {
-    "title": "Output targets, '000 barrels a day",
-    "bars": [
-     {
-      "label": "Majnoon (Exxon)",
-      "value": 970,
-      "highlight": true
-     },
-     {
-      "label": "W. Qurna 2 (Chevron)",
-      "value": 800
-     }
-    ],
-    "source": "Source: Basra Oil Co, via Asharq Al-Awsat"
-   },
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-18T18:07:00Z",
-   "image": {
-    "file": "images/iraq-disbands-kataib-hezbollah-brigades.jpg",
-    "caption": "Baghdad (archive photo)",
-    "credit": "USACE HQ , JIM GORDAN, CIV, USACE / Wikimedia Commons, public domain"
-   },
-   "whats_new": "On Friday, Iraqi forces took control of Jurf al-Sakhar as Kataib Hezbollah fighters withdrew and Prime Minister al-Zaidi made the first visit by an Iraqi premier since 2014.",
-   "region": "mena"
-  },
-  {
    "id": "peru-huancavelica-landslide-19-dead",
    "score": 22,
    "kicker": "Americas · Peru",
@@ -2716,7 +2692,13 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "region": "africa",
+   "image": {
+    "file": "images/mozambique-namuno-naparama-killings.jpg",
+    "caption": "Cabo Delgado province, Mozambique (archive photo)",
+    "credit": "F Mira from Lisbon, Portugal / Wikimedia Commons, CC BY-SA 2.0"
+   }
   },
   {
    "id": "uzbekistan-gas-crisis-schools-closed",
@@ -2758,7 +2740,8 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "region": "asia"
   },
   {
    "id": "xinjiang-mers-cases-urumqi",
@@ -2787,7 +2770,8 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "region": "asia"
   },
   {
    "id": "el-nino-drought-mozambique-pacific",
@@ -2822,7 +2806,8 @@
     "file": "images/el-nino-drought-mozambique-pacific.jpg",
     "caption": "Mozambique coast (archive photo)",
     "credit": "Cornelius Kibelka from Berlin, Germany / Wikimedia Commons, CC BY-SA 2.0"
-   }
+   },
+   "region": "world"
   },
   {
    "id": "mozambique-ronda-testimony-mondlane-trial",
@@ -2857,7 +2842,8 @@
     "credit": "Photo: F Mira / Wikimedia Commons, CC BY-SA 2.0"
    },
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z"
+   "updated": "2026-12-19T05:48:00Z",
+   "region": "africa"
   },
   {
    "id": "libya-un-briefing-fuel-smuggling",
@@ -2891,7 +2877,8 @@
     "file": "images/libya-un-briefing-fuel-smuggling.jpg",
     "caption": "Tripoli's central business district (archive photo)",
     "credit": "Abdul-Jawad Elhusuni (عبدالجواد الحسوني) / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "mena"
   }
  ],
  "business": [
@@ -2899,7 +2886,7 @@
    "id": "brent-weekly-gain-tanker-attacks",
    "field": "Oil",
    "where": "Global",
-   "title": "Brent ends the week up 6% at $90",
+   "title": "Brent ends the week up 6% at $90 after tanker attacks",
    "text": "Brent settled at $90.01 a barrel on Friday, up 6.2% on the week from a four-month low of $82.61 on Tuesday, after Iran struck at least eight tankers in a day. Gains were capped by signs of plenty: JPMorgan says Middle East crude exports run at 110% of pre-war levels, and Chinese and Indian refiners are delaying 2027 contracts as traders expect a surplus.",
    "line": {
     "title": "Brent, $ a barrel",
@@ -2949,13 +2936,26 @@
     "credit": "US Navy, public domain"
    },
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "place": {
+    "lon": 52,
+    "lat": 27,
+    "label": "Gulf",
+    "span": 25,
+    "highlight": [
+     "Iran"
+    ],
+    "secondary": [
+     "Saudi Arabia"
+    ]
+   },
+   "region": "world"
   },
   {
    "id": "fed-january-hike-bets-gold-falls",
    "field": "Central banks",
    "where": "United States",
-   "title": "Markets bet on a January Fed hike; gold slips",
+   "title": "Markets price an 85% chance of a January Fed hike; gold slips",
    "text": "Futures price about an 85% chance that the Fed raises rates again in January after November producer prices rose 5.7% on a year; New York Fed chief John Williams says rates must go \"somewhat higher\". Gold fell 1.5% to $3,677.90 and the dollar headed for an eighth weekly gain, its longest run since 2023.",
    "links": [
     {
@@ -2968,7 +2968,17 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "place": {
+    "lon": -77.04,
+    "lat": 38.9,
+    "label": "Washington",
+    "span": 35,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "wall-street-best-week-anthropic-2-trillion",
@@ -2987,13 +2997,23 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "place": {
+    "lon": -74.01,
+    "lat": 40.71,
+    "label": "New York",
+    "span": 25,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "smi-options-expiry-franc-firms",
    "field": "Switzerland",
    "where": "Zurich",
-   "title": "SMI rises 1% on expiry day as the franc firms",
+   "title": "SMI rises 1% on options expiry day as the franc firms",
    "text": "All 20 SMI stocks rose on Friday's quarterly options expiry, lifting the index 0.97% to 14,810, though it lost 0.4% on the week; Logitech gained 3.9%. The euro fell to 0.9276 francs late in the day, as the ECB's rate rise gave it little support.",
    "links": [
     {
@@ -3008,13 +3028,23 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "place": {
+    "lon": 8.54,
+    "lat": 47.37,
+    "label": "Zurich",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "eacop-first-ugandan-oil-tanga",
    "field": "Energy",
    "where": "Uganda · Tanzania",
-   "title": "First Ugandan crude due at Tanga terminal",
+   "title": "First Ugandan crude due at Tanzania's Tanga terminal",
    "text": "Tanzania expects the first oil through the $5bn East African Crude Oil Pipeline to reach the Chongoleani terminal near Tanga on Sunday, with the first large tankers due in February or March; rights groups have long opposed the project.",
    "links": [
     {
@@ -3023,7 +3053,20 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "place": {
+    "lon": 39.1,
+    "lat": -5.07,
+    "label": "Tanga",
+    "span": 14,
+    "highlight": [
+     "Tanzania"
+    ],
+    "secondary": [
+     "Uganda"
+    ]
+   },
+   "region": "africa"
   },
   {
    "id": "bank-of-russia-holds-14",
@@ -3090,7 +3133,8 @@
     "file": "images/bank-of-russia-holds-14.jpg",
     "caption": "Bank of Russia headquarters, Moscow (archive photo)",
     "credit": "Ludvig14 / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "brent-pares-rally-chinese-refiners-contracts",
@@ -3118,7 +3162,8 @@
     "secondary": [
      "China"
     ]
-   }
+   },
+   "region": "world"
   },
   {
    "id": "novo-cagrisema-fda-sanofi-cheplapharm",
@@ -3145,7 +3190,8 @@
     "secondary": [
      "France"
     ]
-   }
+   },
+   "region": "world"
   },
   {
    "id": "argentina-technical-recession-q3",
@@ -3175,7 +3221,8 @@
     "file": "images/argentina-technical-recession-q3.jpg",
     "caption": "Buenos Aires (archive photo)",
     "credit": "Fernando / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "americas"
   }
  ],
  "science": [
@@ -3183,7 +3230,7 @@
    "id": "high-fat-diet-inflammatory-memory-mice",
    "field": "Health · Immunology",
    "where": "United States · UCSF",
-   "title": "Four days of fatty food leave a lasting \"inflammatory memory\" in mice",
+   "title": "Four days of fatty food leave a lasting 'inflammatory memory' in mice",
    "text": "Lean mice fed a high-fat diet for just four days developed inflammation as severe as obese mice, and memory T cells kept it elevated weeks after normal feeding resumed. Peer-reviewed in Nature (17 Dec); the work is in mice only.",
    "links": [
     {
@@ -3192,13 +3239,23 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "place": {
+    "lon": -122.46,
+    "lat": 37.76,
+    "label": "San Francisco",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "low-calorie-diet-muscle-loss-curtin",
    "field": "Health · Nutrition",
    "where": "Australia · Curtin University; UK · Rowett Institute",
-   "title": "Very-low-calorie diets burn more muscle",
+   "title": "Very-low-calorie diets burn more muscle, small trial finds",
    "text": "In a small trial of 18 men, protein made up 8.5% of the weight lost on a very-low-calorie diet against 4.2% on a moderate one. Peer-reviewed in Clinical Nutrition; the sample is small and male-only.",
    "chart": {
     "title": "Share of weight lost as protein",
@@ -3222,7 +3279,17 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "place": {
+    "lon": 115.89,
+    "lat": -32.0,
+    "label": "Perth",
+    "span": 30,
+    "highlight": [
+     "Australia"
+    ]
+   },
+   "region": "oceania"
   },
   {
    "id": "narwhals-arctic-diet-overlap-japan",
@@ -3260,7 +3327,17 @@
     "source": "Source: NIPR, Hokkaido and Kyoto universities"
    },
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "place": {
+    "lon": -40,
+    "lat": 70,
+    "label": "Greenland",
+    "span": 30,
+    "highlight": [
+     "Greenland"
+    ]
+   },
+   "region": "world"
   },
   {
    "id": "baja-california-double-subduction-japan",
@@ -3275,13 +3352,23 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "place": {
+    "lon": -112,
+    "lat": 26,
+    "label": "Gulf of California",
+    "span": 14,
+    "highlight": [
+     "Mexico"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "honeybee-semen-nosema-antifungal",
    "field": "Biology · Agriculture",
    "where": "United States · UC Riverside; Spain",
-   "title": "Bee semen compounds fight a hive parasite",
+   "title": "Compounds in honeybee semen fight a hive parasite",
    "text": "Researchers found 165 compounds in honeybee semen, including antifungal acids; supplemented bees had about 73% less Nosema infection. Peer-reviewed in PNAS. In a Spanish field study, infected colonies made about half as much honey.",
    "links": [
     {
@@ -3290,7 +3377,17 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "place": {
+    "lon": -117.4,
+    "lat": 33.97,
+    "label": "Riverside",
+    "span": 25,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "g20-doral-ai-warnings-no-rulebook",
@@ -3310,7 +3407,17 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "place": {
+    "lon": -80.35,
+    "lat": 25.81,
+    "label": "Doral, Florida",
+    "span": 12,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "region": "world"
   },
   {
    "id": "childhood-antibiotics-ibs-sweden",
@@ -3355,7 +3462,8 @@
     "highlight": [
      "Sweden"
     ]
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "tardigrades-mars-surface-survival",
@@ -3383,7 +3491,8 @@
      "Italy",
      "United Kingdom"
     ]
-   }
+   },
+   "region": "world"
   },
   {
    "id": "north-sea-wind-farms-mud-carbon",
@@ -3407,7 +3516,8 @@
     "highlight": [
      "Germany"
     ]
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "ancient-human-dna-cave-walls",
@@ -3435,7 +3545,8 @@
      "Portugal",
      "Germany"
     ]
-   }
+   },
+   "region": "world"
   },
   {
    "id": "speech-clock-dementia-latin-america",
@@ -3459,7 +3570,8 @@
     "highlight": [
      "Ireland"
     ]
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "arctic-bacterium-animal-plant-metabolism",
@@ -3483,7 +3595,8 @@
     "highlight": [
      "Canada"
     ]
-   }
+   },
+   "region": "world"
   }
  ],
  "roundup": [
@@ -3506,7 +3619,21 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Cuba opens to fully foreign-owned firms and vows to resist any US attack",
+   "place": {
+    "lon": -79.5,
+    "lat": 21.7,
+    "label": "Havana",
+    "span": 10,
+    "highlight": [
+     "Cuba"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "peru-vizcarra-14-year-sentence-upheld",
@@ -3523,7 +3650,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Peruvian appeals court upholds ex-president Vizcarra's 14-year sentence",
+   "place": {
+    "lon": -77.04,
+    "lat": -12.05,
+    "label": "Lima",
+    "span": 9,
+    "highlight": [
+     "Peru"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "canada-carney-us-tariff-deal-almost-there",
@@ -3539,7 +3677,21 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Carney says a tariff deal with Washington is 'almost there'",
+   "place": {
+    "lon": -75.7,
+    "lat": 45.4,
+    "label": "Ottawa",
+    "span": 30,
+    "highlight": [
+     "Canada"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "lampedusa-shipwreck-19-dead",
@@ -3557,7 +3709,21 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Lampedusa shipwreck toll rises to 19 with 3 missing",
+   "place": {
+    "lon": 12.6,
+    "lat": 35.5,
+    "label": "Lampedusa",
+    "span": 8,
+    "highlight": [
+     "Italy"
+    ],
+    "secondary": [
+     "Libya"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "orlen-cyberattack-lithuania-stations",
@@ -3574,7 +3740,21 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Cyberattack on Orlen shuts all 30 of its Lithuanian petrol stations",
+   "place": {
+    "lon": 23.9,
+    "lat": 54.9,
+    "label": "Lithuania",
+    "span": 9,
+    "highlight": [
+     "Lithuania"
+    ],
+    "secondary": [
+     "Poland"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "kosovo-parliament-brawl-haradinaj-detained",
@@ -3590,7 +3770,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Ex-PM Haradinaj held for 48 hours after parliament brawl in Kosovo",
+   "place": {
+    "lon": 21.17,
+    "lat": 42.67,
+    "label": "Pristina",
+    "span": 5,
+    "highlight": [
+     "Kosovo"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "russia-named-war-dead-300000",
@@ -3606,7 +3797,21 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Mediazona and BBC Russian name 300,131 Russian soldiers killed in Ukraine",
+   "place": {
+    "lon": 37.6,
+    "lat": 55.75,
+    "label": "Moscow",
+    "span": 30,
+    "highlight": [
+     "Russia"
+    ],
+    "secondary": [
+     "Ukraine"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "senegal-creditors-back-imf-programme",
@@ -3623,7 +3828,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Official creditors urge IMF to approve $2.2bn programme for Senegal",
+   "place": {
+    "lon": -14.45,
+    "lat": 14.5,
+    "label": "Dakar",
+    "span": 9,
+    "highlight": [
+     "Senegal"
+    ]
+   },
+   "region": "africa"
   },
   {
    "id": "algeria-tebboune-no-afcon-bid",
@@ -3641,7 +3857,21 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Tebboune rules out Algerian bid for the Africa Cup of Nations",
+   "place": {
+    "lon": 3.06,
+    "lat": 36.75,
+    "label": "Algiers",
+    "span": 20,
+    "highlight": [
+     "Algeria"
+    ],
+    "secondary": [
+     "Morocco"
+    ]
+   },
+   "region": "mena"
   },
   {
    "id": "turkey-van-earthquake-5-7",
@@ -3657,7 +3887,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Magnitude-5.7 earthquake in Turkey's Van province injures five",
+   "place": {
+    "lon": 43.4,
+    "lat": 38.5,
+    "label": "Van",
+    "span": 7,
+    "highlight": [
+     "Turkey"
+    ]
+   },
+   "region": "mena"
   },
   {
    "id": "malaysia-caps-instant-payments-cyber-threat",
@@ -3673,7 +3914,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Malaysian banks cap instant transfers at RM10,000 over cyber threats",
+   "place": {
+    "lon": 101.7,
+    "lat": 3.14,
+    "label": "Kuala Lumpur",
+    "span": 9,
+    "highlight": [
+     "Malaysia"
+    ]
+   },
+   "region": "asia"
   },
   {
    "id": "australia-nauru-offshore-detention-cost",
@@ -3690,7 +3942,21 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Australia's offshore detention in Nauru has cost A$4.5bn in ten years",
+   "place": {
+    "lon": 166.93,
+    "lat": -0.53,
+    "label": "Nauru",
+    "span": 30,
+    "highlight": [
+     "Australia"
+    ],
+    "secondary": [
+     "Nauru"
+    ]
+   },
+   "region": "oceania"
   },
   {
    "id": "australia-bondi-royal-commission-74-recommendations",
@@ -3797,7 +4063,8 @@
     "file": "images/haiti-election-security-cep.jpg",
     "caption": "Port-au-Prince (archive photo)",
     "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class M / Wikimedia Commons, public domain"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "canada-carney-us-auto-tariff-threat",
@@ -3831,7 +4098,8 @@
     "file": "images/canada-carney-us-auto-tariff-threat.jpg",
     "caption": "Parliament Hill, Ottawa (archive photo)",
     "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "mangione-federal-sentence-425-months",
@@ -3862,7 +4130,8 @@
     "file": "images/mangione-federal-sentence-425-months.jpg",
     "caption": "Manhattan skyline (archive photo)",
     "credit": "Dllu / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "france-cost-of-living-protests-december-19",
@@ -3898,7 +4167,8 @@
     "file": "images/france-cost-of-living-protests-december-19.jpg",
     "caption": "The Eiffel Tower seen from Paris (archive photo)",
     "credit": "Yann Caradec from Paris, France / Wikimedia Commons, CC BY-SA 2.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "finland-vornanen-expulsion-signal-hacking",
@@ -3929,7 +4199,8 @@
     "file": "images/finland-vornanen-expulsion-signal-hacking.jpg",
     "caption": "Helsinki, Finland (archive photo)",
     "credit": "Michal Pise, Michal.Pise / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "hungary-lifts-veto-ukraine-moldova-clusters",
@@ -3966,7 +4237,8 @@
     "file": "images/hungary-lifts-veto-ukraine-moldova-clusters.jpg",
     "caption": "Budapest, Hungary (archive photo)",
     "credit": "Kilyann Le Hen / Wikimedia Commons, CC BY 4.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "serbia-eu-aid-baric-election",
@@ -3997,7 +4269,8 @@
     "file": "images/serbia-eu-aid-baric-election.jpg",
     "caption": "Barič, Belgrade, Serbia (archive photo)",
     "credit": "Bjoertvedt / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "georgia-online-media-regulation",
@@ -4028,7 +4301,8 @@
     "file": "images/georgia-online-media-regulation.jpg",
     "caption": "Tbilisi, Georgia (archive photo)",
     "credit": "Alexey Komarov / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "drc-suspends-tv5monde-tshisekedi-probe",
@@ -4060,7 +4334,8 @@
     "file": "images/drc-suspends-tv5monde-tshisekedi-probe.jpg",
     "caption": "Kinshasa (archive photo)",
     "credit": "Francis Shok Mweze / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "africa"
   },
   {
    "id": "iraq-takes-jurf-al-sakhar",
@@ -4091,7 +4366,8 @@
     "file": "images/iraq-takes-jurf-al-sakhar.jpg",
     "caption": "Babil Governorate, Iraq (archive photo)",
     "credit": "James K. McGann / Wikimedia Commons, CC0"
-   }
+   },
+   "region": "mena"
   },
   {
    "id": "iran-says-us-arming-dissidents-weapons",
@@ -4122,7 +4398,8 @@
     "file": "images/iran-says-us-arming-dissidents-weapons.jpg",
     "caption": "Tehran skyline (archive photo)",
     "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "mena"
   },
   {
    "id": "houthis-claim-riyadh-refinery-strike",
@@ -4151,7 +4428,8 @@
     "file": "images/houthis-claim-riyadh-refinery-strike.jpg",
     "caption": "Riyadh Metro, Saudi Arabia (archive photo)",
     "credit": "Saudi Press Agency (SPA) / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "mena"
   },
   {
    "id": "pakistan-kp-ordinances-speaker-immunity",
@@ -4176,7 +4454,8 @@
     "file": "images/pakistan-kp-ordinances-speaker-immunity.jpg",
     "caption": "Islamia College in Peshawar (archive photo)",
     "credit": "Zafarmaini / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "japan-security-documents-approved",
@@ -4207,7 +4486,8 @@
     "file": "images/japan-security-documents-approved.jpg",
     "caption": "Tokyo (archive photo)",
     "credit": "Morio / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "thailand-tourist-entry-fee-450-baht",
@@ -4238,7 +4518,8 @@
     "file": "images/thailand-tourist-entry-fee-450-baht.jpg",
     "caption": "The Grand Palace in Bangkok (archive photo)",
     "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "fiji-first-referendum-constitution",
@@ -4263,7 +4544,8 @@
     "file": "images/fiji-first-referendum-constitution.jpg",
     "caption": "Suva, Fiji (archive photo)",
     "credit": "Maksym Kozlenko / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "oceania"
   },
   {
    "id": "mauritius-uk-chagos-roadmap-two-months",
@@ -4417,43 +4699,6 @@
     "file": "images/germany-bundesrat-afd-ban-review-working-group.jpg",
     "caption": "Museum Island in Berlin (archive photo)",
     "credit": "* File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg: Kasa F / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "israel-returns-palestinian-teenagers-bodies",
-   "where": "Israel / Palestine",
-   "region": "mena",
-   "title": "Israel returns bodies of Palestinian teenagers it held for months",
-   "text": "Al Jazeera reports Israel has handed back the bodies of Palestinian teenagers withheld for months. Rights groups said earlier this month that Israeli court deadlines required the handovers of three young Palestinians by 17 December; the groups say Israel still holds 806 bodies.",
-   "countries": [
-    "Palestine",
-    "Israel"
-   ],
-   "links": [
-    {
-     "outlet": "Arab News",
-     "url": "https://www.arabnews.pk/article/israel-to-release-bodies-of-three-palestinian-youths-by-mid-december-3008904",
-     "title": "Israel to release bodies of three Palestinian youths by mid-December"
-    }
-   ],
-   "place": {
-    "lon": 35.0,
-    "lat": 31.9,
-    "label": "West Bank",
-    "span": 4,
-    "highlight": [
-     "Palestine"
-    ],
-    "secondary": [
-     "Israel"
-    ]
-   },
-   "published": "2026-12-18T18:07:00Z",
-   "updated": "2026-12-18T18:07:00Z",
-   "image": {
-    "file": "images/israel-returns-palestinian-teenagers-bodies.jpg",
-    "caption": "Bethlehem (archive photo)",
-    "credit": "Neil Ward / Wikimedia Commons, CC BY 2.0"
    }
   },
   {
@@ -4773,7 +5018,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Court opens bankruptcy proceedings against Wetzikon hospital",
+   "place": {
+    "lon": 8.8,
+    "lat": 47.32,
+    "label": "Wetzikon",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "galaxus-customer-data-blackmail",
@@ -4787,7 +5043,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Hackers threaten to publish data of 450,000 Galaxus customers",
+   "place": {
+    "lon": 8.54,
+    "lat": 47.37,
+    "label": "Zurich",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "federal-council-health-cost-targets",
@@ -4806,7 +5073,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Federal Council caps health-insurance spending growth at 3% a year",
+   "place": {
+    "lon": 7.45,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 4,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "blatten-extra-federal-aid",
@@ -4820,7 +5098,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Bern proposes CHF 59–66m in extra aid for glacier-hit Blatten",
+   "place": {
+    "lon": 7.82,
+    "lat": 46.42,
+    "label": "Blatten",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "wawrinka-farewell-geneva-palexpo",
@@ -4885,7 +5174,8 @@
     "file": "images/swiss-parliament-2027-budget-94bn.jpg",
     "caption": "The Federal Palace in Bern, seat of the Swiss parliament (archive photo)",
     "credit": "Flooffy / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "switzerland-2038-olympics-ioc-dialogue",
@@ -4914,7 +5204,8 @@
     "file": "images/switzerland-2038-olympics-ioc-dialogue.jpg",
     "caption": "Swiss Alps winter sports resort (archive photo)",
     "credit": "Travelleronthego49 / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "swiss-christmas-trees-heat-losses",
@@ -4943,7 +5234,8 @@
     "file": "images/swiss-christmas-trees-heat-losses.jpg",
     "caption": "A Korean fir, a conifer grown as a Christmas tree (archive photo)",
     "credit": "Marktee1 / Wikimedia Commons, CC BY 4.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "swiss-army-fund-vat-2028",
@@ -4973,7 +5265,8 @@
     "file": "images/swiss-army-fund-vat-2028.jpg",
     "caption": "The Federal Palace in Bern (archive photo)",
     "credit": "Mike Lehmann, Mike Switzerland (talk) 05:54, 14 July 2010 (U / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "switzerland-2026-warmest-year",
@@ -5003,7 +5296,8 @@
     "file": "images/switzerland-2026-warmest-year.jpg",
     "caption": "The Aletsch Glacier in the Swiss Alps (archive photo)",
     "credit": "Robert J Heath / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "swiss-exports-fall-november",
@@ -5033,7 +5327,8 @@
     "file": "images/swiss-exports-fall-november.jpg",
     "caption": "Swiss city (archive photo)",
     "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "swiss-producer-prices-november",
@@ -5061,97 +5356,8 @@
     "file": "images/swiss-producer-prices-november.jpg",
     "caption": "Zürich (archive photo)",
     "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "national-council-eu-package-referendum",
-   "where": "Swiss–EU",
-   "text": "After 35 hours of debate the National Council voted 104–93 that the new package of agreements with the EU should face only an optional referendum decided by the people, not the double majority of people and cantons the Council of States wants; it backed the bilateral path 112–81.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/accords-avec-l-ue-le-national-veut-seulement-le-vote-du-peuple",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T06:08:00Z",
-   "title": "National Council backs optional referendum for Swiss-EU package, 104 votes to 93",
-   "place": {
-    "lon": 7.44,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 5,
-    "highlight": [
-     "Switzerland"
-    ],
-    "secondary": []
    },
-   "image": {
-    "file": "images/national-council-eu-package-referendum.jpg",
-    "caption": "The Federal Palace in Bern (archive photo)",
-    "credit": "Mike Lehmann, Mike Switzerland (talk) 05:54, 14 July 2010 (U / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "switzerland-eu-cohesion-contribution",
-   "where": "Parliament",
-   "text": "Parliament approved CHF 3.3bn for EU cohesion: CHF 2bn plus CHF 273m for migration over 2030–36, and a one-off CHF 1bn to bridge the years until the agreements apply. The National Council voted 118–76, with the SVP against.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/suisse-ue-la-suisse-participera-au-fonds-de-cohesion",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T06:08:00Z",
-   "title": "Parliament approves CHF 3.3bn for EU cohesion, with SVP opposed",
-   "place": {
-    "lon": 7.44,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 5,
-    "highlight": [
-     "Switzerland"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/switzerland-eu-cohesion-contribution.jpg",
-    "caption": "The Federal Palace in Bern (archive photo)",
-    "credit": "Mike Lehmann, Mike Switzerland (talk) 05:54, 14 July 2010 (U / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "axpo-cyberattack",
-   "where": "Energy",
-   "text": "Axpo, Switzerland's largest energy company, was hit by a cyberattack spanning several countries; the grid and power plants were not affected. The federal cybersecurity office warned the same day of a surge in AI-driven attacks.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/axpo-victime-d-une-cyberattaque",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T06:08:00Z",
-   "title": "Axpo, Switzerland's largest energy firm, hit by multi-country cyberattack",
-   "place": {
-    "lon": 8.04,
-    "lat": 47.48,
-    "label": "Baden",
-    "span": 5,
-    "highlight": [
-     "Switzerland"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/axpo-cyberattack.jpg",
-    "caption": "Swiss power plant (archive photo)",
-    "credit": "* Source file: Le Grand Portage * Derivative work: Rehman / Wikimedia Commons, CC BY 2.0"
-   }
+   "region": "home"
   }
  ],
  "local": [
@@ -5187,7 +5393,8 @@
     "credit": "references = / Wikimedia Commons, public domain"
    },
    "published": "2026-12-19T21:12:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "region": "home"
   },
   {
    "id": "tl-cyberattack-customer-data-stolen",
@@ -5201,7 +5408,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "tl says customer identities were stolen in cyberattack, no bank data",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 2,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "lausanne-renens-tram-50000-passengers",
@@ -5215,7 +5433,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "New Lausanne–Renens tram carries 50,000 passengers in three days",
+   "place": {
+    "lon": 6.59,
+    "lat": 46.54,
+    "label": "Renens",
+    "span": 2,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "vaud-budget-final-vote-tuesday",
@@ -5229,7 +5458,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Vaud's 2027 budget faces an uncertain final vote on Tuesday",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 2,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "vaud-cybersecurity-strategy",
@@ -5263,7 +5503,8 @@
     "file": "images/vaud-cybersecurity-strategy.jpg",
     "caption": "Map of the canton of Vaud",
     "credit": "Tschubby / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "vaud-conseil-etat-election-27-candidates",
@@ -5292,7 +5533,8 @@
     "file": "images/vaud-conseil-etat-election-27-candidates.jpg",
     "caption": "Map of the canton of Vaud (archive map)",
     "credit": "Tschubby / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "vaud-police-odyssee-it-logobject",
@@ -5321,7 +5563,8 @@
     "file": "images/vaud-police-odyssee-it-logobject.jpg",
     "caption": "Lausanne waterfront at Ouchy (archive photo)",
     "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "vaud-tax-shield-coges-report",
@@ -5351,7 +5594,8 @@
     "file": "images/vaud-tax-shield-coges-report.jpg",
     "caption": "Lausanne (archive photo)",
     "credit": "Tschubby / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "vaud-dittli-prosecution-authorised",
@@ -5381,7 +5625,8 @@
     "file": "images/vaud-dittli-prosecution-authorised.jpg",
     "caption": "Lausanne (archive photo)",
     "credit": "Urs Zeier / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "vaud-police-noisy-cars-2026",
@@ -5411,7 +5656,8 @@
     "file": "images/vaud-police-noisy-cars-2026.jpg",
     "caption": "Map of the canton of Vaud",
     "credit": "Tschubby / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "lausanne-2027-budget-rejected",
@@ -5441,7 +5687,8 @@
     "file": "images/lausanne-2027-budget-rejected.jpg",
     "caption": "Lausanne (archive photo)",
     "credit": "Urs Zeier / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "dittli-third-criminal-inquiry-authorised",
@@ -5479,96 +5726,6 @@
    },
    "published": "2026-12-17T23:07:00Z",
    "updated": "2026-12-17T23:07:00Z"
-  },
-  {
-   "id": "vaud-budget-second-reading",
-   "where": "Grand Conseil",
-   "text": "At the second reading of the 2027 budget (deficit CHF 356m), deputies halved the cut to the CHUV's \"Impulsion\" programme to CHF 3m, rejected a CHF 4m cut to home care and added more than CHF 9m for higher education. The final vote is due on Tuesday.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/budget-vaudois-compromis-sur-les-hautes-ecoles-et-le-chuv",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T06:08:00Z",
-   "title": "Vaud parliament halves CHUV cut in second reading of 2027 budget",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/vaud-budget-second-reading.jpg",
-    "caption": "Lausanne, seat of Vaud's government (archive photo)",
-    "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "lausanne-cites-last-issue",
-   "where": "Media",
-   "text": "Lausanne Cités, the free weekly delivered to homes since 1980, publishes its last issue today after no buyer was found. Its staff blame a worn-out all-free model, not a lack of readers.",
-   "links": [
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/actualite/articles/lausanne-cite-tire-sa-reverence-apres-46-ans-d-existence",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T06:08:00Z",
-   "title": "Free weekly Lausanne Cités publishes its last issue after 46 years",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/lausanne-cites-last-issue.jpg",
-    "caption": "Lausanne (archive photo)",
-    "credit": "references = / Wikimedia Commons, public domain"
-   }
-  },
-  {
-   "id": "tl-lausanne-cyberattack",
-   "where": "Transport",
-   "text": "A cyberattack on the tl has knocked out real-time passenger information and customer services since Tuesday evening; buses and the metro run normally.",
-   "links": [
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/articles/lausanne-une-cyberattaque-perturbe-l-informatique-des-tl",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T06:08:00Z",
-   "title": "Cyberattack knocks out Lausanne transport firm tl's passenger information",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/tl-lausanne-cyberattack.jpg",
-    "caption": "Lausanne public transport (archive photo)",
-    "credit": "Luckydes / Wikimedia Commons, CC BY-SA 3.0"
-   }
   }
  ],
  "colombia": [
@@ -5605,7 +5762,8 @@
     "credit": "Jilgam569 / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "region": "americas"
   },
   {
    "id": "de-la-espriella-powers-restructure-state",
@@ -5619,7 +5777,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "Congress gives De la Espriella six months to merge or abolish state agencies",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 8,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "colombia-el-nino-december-heat-records",
@@ -5633,7 +5802,18 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T06:07:00Z",
+   "title": "El Niño heat breaks December records in Colombia",
+   "place": {
+    "lon": -75.2,
+    "lat": 3.9,
+    "label": "Natagaima",
+    "span": 8,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "banrep-raises-rate-12-50",
@@ -5662,7 +5842,8 @@
     "file": "images/banrep-raises-rate-12-50.jpg",
     "caption": "Bogotá, Colombia (archive photo)",
     "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "moodys-colombia-outlook-negative",
@@ -5684,7 +5865,8 @@
     "file": "images/moodys-colombia-outlook-negative.jpg",
     "caption": "Casa de Nariño, Bogotá (archive photo)",
     "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "colombia-drone-explosives-factory-bolivar",
@@ -5714,7 +5896,8 @@
     "file": "images/colombia-drone-explosives-factory-bolivar.jpg",
     "caption": "Colombian Army soldiers (archive photo)",
     "credit": "Caracol Radio / Wikimedia Commons, CC BY 4.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "colombia-drone-attacks-cauca-valle",
@@ -5744,7 +5927,8 @@
     "file": "images/colombia-drone-attacks-cauca-valle.jpg",
     "caption": "Colombian city in the south-west (archive photo)",
     "credit": "Junior Segura fotografía / Wikimedia Commons, CC0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "yumbo-army-patrol-blast-soldier-killed",
@@ -5781,104 +5965,6 @@
     "file": "images/yumbo-army-patrol-blast-soldier-killed.jpg",
     "caption": "Yumbo area (archive photo)",
     "credit": "Jdmacarenoq / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "colombia-ley-de-rescate-final-debate",
-   "where": "Congress",
-   "whats_new": "Decree 1948 calls Congress into extra sessions from 17 to 21 December to vote on the Rescue Law.",
-   "text": "Decree 1948 calls Congress into extra sessions from today to Monday 21 December on the \"Rescue Law\". The government's ally, the Centro Democrático, resists a surcharge lifting corporate tax to about 40%.",
-   "links": [
-    {
-     "outlet": "Portafolio",
-     "url": "https://www.portafolio.co/economia/gobierno/gobierno-convoca-a-sesiones-extras-al-congreso-hasta-el-21-de-diciembre-para-debatir-la-ley-de-rescate-economico-508413",
-     "title": "Government calls extra sessions until 21 December",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Portafolio",
-     "url": "https://www.portafolio.co/economia/gobierno/a-dos-dias-de-cerrar-legislatura-tributaria-se-enreda-centro-democratico-rechazaria-que-renta-a-empresas-sea-508239",
-     "lang": "Spanish"
-    }
-   ],
-   "title": "Colombia's 'Rescue Law' stalls in its final debate",
-   "place": {
-    "lon": -74.072,
-    "lat": 4.711,
-    "label": "Bogotá",
-    "span": 12,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "image": {
-    "file": "images/colombia-ley-de-rescate-final-debate.jpg",
-    "caption": "The Capitolio Nacional, Colombia's Congress, Bogotá (archive photo)",
-    "credit": "Jilgam569 / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-16T05:27:00Z",
-   "updated": "2026-12-17T05:35:00Z"
-  },
-  {
-   "id": "pacto-historico-alternative-rescue-law",
-   "where": "Opposition",
-   "text": "The left-wing Pacto Histórico filed its own version, raising COP 18.1 trillion in 2027 from high incomes and banks while lifting the income-tax threshold to COP 77.9m.",
-   "links": [
-    {
-     "outlet": "Portafolio",
-     "url": "https://www.portafolio.co/economia/impuestos/propuesta-alternativa-a-la-ley-de-rescate-se-presenta-hoy-en-el-congreso-busca-recaudar-18-1-billones-adicionales-508420",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T06:08:00Z",
-   "title": "Colombia's Pacto Histórico files rival 'Rescue Law' taxing high incomes and banks",
-   "place": {
-    "lon": -74.07,
-    "lat": 4.71,
-    "label": "Bogotá",
-    "span": 9,
-    "highlight": [
-     "Colombia"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/pacto-historico-alternative-rescue-law.jpg",
-    "caption": "The Capitolio Nacional, Bogotá (archive photo)",
-    "credit": "Jilgam569 / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "colombia-china-gifts-row",
-   "where": "Diplomacy",
-   "text": "The foreign ministry protested to China's ambassador after ex-president Gustavo Petro handed out 600 Christmas gifts \"donated by China\"; the embassy says it gives gifts through all parties.",
-   "links": [
-    {
-     "outlet": "Cambio",
-     "url": "https://cambiocolombia.com/pais/articulo/2026/12/la-respuesta-de-la-embajada-de-china-a-la-polemica-por-regalos-entregados-por-petro-en-pereira",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-17T06:08:00Z",
-   "title": "Colombia protests to China's ambassador over Petro's 600 Christmas gifts",
-   "place": {
-    "lon": -74.07,
-    "lat": 4.71,
-    "label": "Bogotá",
-    "span": 9,
-    "highlight": [
-     "Colombia"
-    ],
-    "secondary": [
-     "China"
-    ]
-   },
-   "image": {
-    "file": "images/colombia-china-gifts-row.jpg",
-    "caption": "Bogotá (archive photo)",
-    "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
    }
   }
  ],
