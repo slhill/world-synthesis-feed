@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T21:09:00Z"
+  "updated": "2026-12-20T22:08:00Z"
  },
  "stories": [
   {
@@ -268,7 +268,8 @@
    },
    "published": "2026-12-20T05:32:00Z",
    "updated": "2026-12-20T17:10:00Z",
-   "whats_new": "On Sunday, Tasis put the Nyala drone-strike toll at 120 and the UN spoke of dozens killed and hundreds wounded, far above the 10 first reported."
+   "whats_new": "On Sunday, Tasis put the Nyala drone-strike toll at 120 and the UN spoke of dozens killed and hundreds wounded, far above the 10 first reported.",
+   "region": "africa"
   },
   {
    "id": "romania-russia-drones-three-cargo-ships-black-sea",
@@ -390,7 +391,8 @@
      "time": "2026-12-19T21:12:00Z",
      "text": "On Friday, drones hit three cargo ships in Romanian waters, and Bucharest blamed Russia."
     }
-   ]
+   ],
+   "region": "europe"
   },
   {
    "id": "drc-bundibugyo-ebola-13000-cases-mabalako",
@@ -574,7 +576,8 @@
     "credit": "oaurelien / Wikimedia Commons, CC BY-SA 3.0"
    },
    "published": "2026-12-19T18:07:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T05:32:00Z",
+   "region": "americas"
   },
   {
    "id": "israel-anti-arab-riots-netanyahu-rally",
@@ -687,7 +690,8 @@
     "file": "images/israel-anti-arab-riots-netanyahu-rally.jpg",
     "caption": "Tel Aviv (archive photo)",
     "credit": "Ynhockey / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "mena"
   },
   {
    "id": "bangladesh-hasina-supporters-clashes-gopalganj",
@@ -801,7 +805,8 @@
     "file": "images/bangladesh-hasina-supporters-clashes-gopalganj.jpg",
     "caption": "Aerial view of Dhaka, Bangladesh's capital (archive photo)",
     "credit": "Sifat777 / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "lebanon-hezbollah-beirut-rally-no-limits",
@@ -1006,7 +1011,8 @@
     "file": "images/ecuador-el-nino-floods-63-dead.jpg",
     "caption": "Guayaquil, Ecuador (archive photo)",
     "credit": "Freddy eduardo / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "crimean-bridge-200-drones-missiles-aksyonov",
@@ -1191,7 +1197,8 @@
     "file": "images/taiwan-rejects-trump-chips-made-in-china.jpg",
     "caption": "Semiconductor industry in Hsinchu, Taiwan (archive photo)",
     "credit": "Chang.ms / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "west-bengal-chinakuri-coal-mine-blast-dead",
@@ -1765,7 +1772,8 @@
      "time": "2026-12-16T06:07:00Z",
      "text": "On Wednesday, closing arguments were heard, a day before the Senate's verdict vote."
     }
-   ]
+   ],
+   "region": "asia"
   },
   {
    "id": "maduro-immunity-hearing-venezuela-releases",
@@ -1884,7 +1892,8 @@
     "file": "images/maduro-immunity-hearing-venezuela-releases.jpg",
     "caption": "Caracas, Venezuela (archive photo)",
     "credit": "Olga Berrios / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "spain-eppo-search-vox-headquarters",
@@ -1996,7 +2005,8 @@
     }
    ],
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-19T16:07:00Z"
+   "updated": "2026-12-19T16:07:00Z",
+   "region": "europe"
   },
   {
    "id": "peru-huancavelica-landslide-19-dead",
@@ -3730,6 +3740,40 @@
     "caption": "Bukavu, South Kivu (archive photo)",
     "credit": "Mukengere karume / Wikimedia Commons, CC0"
    }
+  },
+  {
+   "id": "chile-kast-fourth-cabinet-reshuffle",
+   "where": "Chile",
+   "region": "americas",
+   "title": "Chile's Kast replaces labour and economy ministers in fourth cabinet reshuffle",
+   "text": "President José Antonio Kast named Ximena Rincón to Economy, Diego Schalper (RN) to Labour and Guillermo Ramírez (UDI) to Energy on Friday, after Labour Minister Tomás Rau left following disagreements with Finance Minister Jorge Quiroz over how to answer rising unemployment. The changes also bring more parties into the government nine months into Kast's term.",
+   "links": [
+    {
+     "outlet": "Emol",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/18/1220278/cinco-claves-cambio-de-gabinete.html",
+     "lang": "Spanish",
+     "title": "Five keys to the cabinet change"
+    }
+   ],
+   "place": {
+    "lon": -70.65,
+    "lat": -33.45,
+    "label": "Santiago",
+    "span": 8,
+    "highlight": [
+     "Chile"
+    ]
+   },
+   "countries": [
+    "Chile"
+   ],
+   "image": {
+    "file": "images/chile-kast-fourth-cabinet-reshuffle.jpg",
+    "caption": "La Moneda Palace in Santiago (archive photo)",
+    "credit": "Miguel hernandez / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "published": "2026-12-20T22:08:00Z",
+   "updated": "2026-12-20T22:08:00Z"
   }
  ],
  "swiss": [
