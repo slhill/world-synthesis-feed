@@ -186,18 +186,6 @@
    "whats_new": "Vendredi, les forces irakiennes ont pris le contrôle de Jurf al-Sakhr tandis que les combattants du Kataëb Hezbollah se retiraient et que le Premier ministre al-Zaidi effectuait la première visite d'un chef de gouvernement irakien depuis 2014."
   }
  },
- "golan-peacekeepers-toll-disputed": {
-  "src": "2326068968409022",
-  "text": {
-   "where": "Syrie · Golan",
-   "text": "L'ONU indique que quatre Casques bleus népalais sont morts et une douzaine ont été blessés lorsqu'un obus d'artillerie israélien a touché un poste de la FNUOD dans le sud de la Syrie mercredi ; Israël parle d'un tir involontaire et promet une enquête, tandis que Damas exige un retrait sur la ligne de 1974 et que le ministre népalais des Affaires étrangères dénonce une grave violation.",
-   "links.1.title": "L'armée israélienne tire par erreur sur une installation de l'ONU dans le sud de la Syrie",
-   "links.2.title": "Des Casques bleus népalais tués dans une frappe israélienne sur un poste de l'ONU en Syrie",
-   "title": "Quatre Casques bleus népalais tués par un obus israélien sur un poste de l'ONU en Syrie",
-   "place.label": "Plateau du Golan",
-   "image.caption": "Région du Golan (photo d'archives)"
-  }
- },
  "national-council-eu-package-referendum": {
   "src": "28b2a9eac7b66594",
   "text": {
@@ -1178,12 +1166,13 @@
   }
  },
  "drc-suspends-tv5monde-tshisekedi-probe": {
-  "src": "ff79cf31591e14b3",
+  "src": "a60581f9f5989261",
   "text": {
    "where": "RD Congo",
-   "text": "Kinshasa a suspendu TV5Monde pour son reportage sur une enquête belge pour blanchiment visant la famille du président Tshisekedi ; le parquet belge a confirmé les perquisitions d'octobre mais jugé inexacte une saisie de 446 millions d'euros évoquée, et des analystes congolais ont mis en doute la proportionnalité de l'interdiction.",
+   "text": "Kinshasa a suspendu TV5Monde après un reportage sur une enquête belge pour blanchiment visant la famille du président Tshisekedi ; le parquet belge a confirmé des perquisitions en octobre mais jugé inexacte une saisie de 446 millions d'euros évoquée, et des analystes congolais se demandent si l'interdiction est proportionnée.",
    "title": "La RD Congo suspend TV5Monde après un reportage sur l'enquête visant le président Tshisekedi",
-   "place.label": "Kinshasa"
+   "place.label": "Kinshasa",
+   "image.caption": "Kinshasa (photo d'archives)"
   }
  },
  "iraq-takes-jurf-al-sakhar": {
@@ -1217,12 +1206,13 @@
   }
  },
  "pakistan-kp-ordinances-speaker-immunity": {
-  "src": "67c11481cead8eab",
+  "src": "fdb920acf4c509b2",
   "text": {
    "where": "Pakistan",
-   "text": "Des ordonnances retirant au président de l'assemblée du Khyber Pakhtunkhwa son immunité contre l'arrestation ont été déposées au Sénat ; un ministre a déclaré que l'assemblée reprendra après le régime du gouverneur, mais pas le gouvernement du PTI, tandis que le PTI exige des preuves que ses dirigeants détenus sont en vie.",
-   "title": "Au Pakistan, le Khyber Pakhtunkhwa dépose des ordonnances retirant au président de l'assemblée son immunité d'arrestation",
-   "place.label": "Peshawar"
+   "text": "Des ordonnances retirant au président de l'assemblée du Khyber Pakhtunkhwa son immunité contre l'arrestation ont été déposées au Sénat ; un ministre a dit que l'assemblée reviendra après le régime du gouverneur, mais pas le gouvernement du PTI, le PTI exigeant la preuve que les dirigeants détenus sont en vie.",
+   "title": "Le Khyber Pakhtunkhwa dépose des ordonnances retirant au président de l'assemblée son immunité contre l'arrestation",
+   "place.label": "Peshawar",
+   "image.caption": "Islamia College à Peshawar (photo d'archives)"
   }
  },
  "japan-security-documents-approved": {
@@ -1374,14 +1364,15 @@
   }
  },
  "israel-shell-undof-nepalese-peacekeepers-syria": {
-  "src": "061c2a9287e0b119",
+  "src": "b870ae9670fb313c",
   "text": {
    "where": "Syrie",
    "title": "Un obus israélien frappe un poste de l'ONU en Syrie et tue des Casques bleus népalais",
-   "text": "Mercredi, un obus d'artillerie israélien a touché une position de la FNUOD dans le sud de la Syrie ; Al Jazeera fait état de quatre Casques bleus népalais tués et 15 blessés, tandis que les chiffres du chef de l'ONU cités à côté donnent deux morts et 12 blessés. Israël affirme que l'obus a dévié et a ordonné une enquête ; Damas juge les décès évitables et met en cause la présence israélienne en Syrie, et des commentateurs syriens ont déclaré à Arab News que la frappe était délibérée.",
+   "text": "Mercredi, un obus d'artillerie israélien a touché une position de la FNUOD dans le sud de la Syrie ; Al Jazeera fait état de quatre Casques bleus népalais tués et 15 blessés, tandis que les chiffres du chef de l'ONU cités à côté en donnent deux morts et 12 blessés. Israël affirme que l'obus s'est écarté de sa cible et a ordonné une enquête ; Damas juge ces décès évitables et met en cause la présence d'Israël en Syrie, et des commentateurs syriens ont dit à Arab News que la frappe était délibérée.",
    "links.0.title": "Frappe contre des Casques bleus : pourquoi des troupes israéliennes sont-elles en Syrie ?",
    "links.1.title": "Une frappe israélienne sur un site de l'ONU en Syrie tue deux Casques bleus népalais",
-   "place.label": "Golan / sud de la Syrie"
+   "place.label": "Golan / sud de la Syrie",
+   "image.caption": "Région du mont Hermon (photo d'archives)"
   }
  },
  "opinion.2": {
@@ -1519,14 +1510,15 @@
   }
  },
  "bukavu-building-collapse-22-dead": {
-  "src": "72c216a288c85dfb",
+  "src": "1c96e4eea29afacb",
   "text": {
    "where": "RD Congo",
-   "title": "L'effondrement d'un immeuble à Bukavu, aux mains des rebelles, fait 22 morts pendant le coulage d'une dalle",
-   "text": "Un immeuble en construction s'est effondré le 13 décembre dans le quartier de Nguba, à Bukavu, faisant 22 morts et 15 survivants, selon le gouverneur installé par les autorités de l'AFC/M23. Les autorités ont interdit les chantiers aux mineurs et le coulage de dalles le dimanche ; la cause n'est pas confirmée.",
+   "title": "L'effondrement d'un bâtiment à Bukavu, aux mains des rebelles, fait 22 morts pendant le coulage d'une dalle",
+   "text": "Un bâtiment en construction s'est effondré le 13 décembre dans le quartier de Nguba, à Bukavu, faisant 22 morts et 15 survivants, selon le gouverneur installé par les autorités de l'AFC/M23. Les autorités ont interdit les chantiers aux mineurs et le coulage de dalles le dimanche ; la cause n'est pas confirmée.",
    "links.0.title": "Bukavu : le bilan de l'effondrement à Nguba passe à 22 morts",
-   "links.1.title": "Au moins 19 morts dans l'effondrement d'un immeuble dans l'est de la RDC",
-   "place.label": "Bukavu"
+   "links.1.title": "Au moins 19 morts dans l'effondrement d'un bâtiment dans l'est de la RD Congo",
+   "place.label": "Bukavu",
+   "image.caption": "Bukavu, Sud-Kivu (photo d'archives)"
   }
  },
  "haiti-carrefour-offensive-un-297-dead": {

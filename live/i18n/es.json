@@ -186,18 +186,6 @@
    "whats_new": "El viernes, las fuerzas iraquíes tomaron el control de Jurf al Sajar mientras los combatientes de Kataib Hezbolá se retiraban y el primer ministro al Zaidi realizaba la primera visita de un jefe de Gobierno iraquí desde 2014."
   }
  },
- "golan-peacekeepers-toll-disputed": {
-  "src": "2326068968409022",
-  "text": {
-   "where": "Siria · Golán",
-   "text": "La ONU dice que cuatro cascos azules nepaleses murieron y unos doce resultaron heridos cuando un proyectil de artillería israelí alcanzó un puesto de la FNUOS en el sur de Siria el miércoles; Israel lo califica de involuntario y promete una investigación, mientras Damasco exige una retirada hasta la línea de 1974 y el ministro de Exteriores de Nepal habló de una grave violación.",
-   "links.1.title": "El ejército israelí dispara por error contra una instalación de la ONU en el sur de Siria",
-   "links.2.title": "Cascos azules nepaleses mueren en un ataque israelí contra un puesto de la ONU en Siria",
-   "title": "Cuatro cascos azules nepaleses mueren por un proyectil israelí contra un puesto de la ONU en Siria",
-   "place.label": "Altos del Golán",
-   "image.caption": "Zona del Golán (foto de archivo)"
-  }
- },
  "national-council-eu-package-referendum": {
   "src": "28b2a9eac7b66594",
   "text": {
@@ -1178,12 +1166,13 @@
   }
  },
  "drc-suspends-tv5monde-tshisekedi-probe": {
-  "src": "ff79cf31591e14b3",
+  "src": "a60581f9f5989261",
   "text": {
-   "where": "RD del Congo",
-   "text": "Kinshasa suspendió a TV5Monde por su reportaje sobre una investigación belga por blanqueo de capitales que afecta a la familia del presidente Tshisekedi; la fiscalía belga confirmó los registros de octubre, pero calificó de inexacta una supuesta incautación de 446 millones de euros, y analistas congoleños cuestionaron que la prohibición sea proporcionada.",
-   "title": "La RD del Congo suspende a TV5Monde por un reportaje sobre la investigación al presidente Tshisekedi",
-   "place.label": "Kinshasa"
+   "where": "RD Congo",
+   "text": "Kinsasa suspendió a TV5Monde por su reportaje sobre una investigación belga por blanqueo de dinero que afecta a la familia del presidente Tshisekedi; la fiscalía belga confirmó los registros de octubre, pero calificó de inexacta la incautación de 446 millones de euros que se mencionó, y analistas congoleños cuestionaron si la prohibición es proporcionada.",
+   "title": "La RD Congo suspende a TV5Monde por un reportaje sobre la investigación al presidente Tshisekedi",
+   "place.label": "Kinsasa",
+   "image.caption": "Kinsasa (foto de archivo)"
   }
  },
  "iraq-takes-jurf-al-sakhar": {
@@ -1217,12 +1206,13 @@
   }
  },
  "pakistan-kp-ordinances-speaker-immunity": {
-  "src": "67c11481cead8eab",
+  "src": "fdb920acf4c509b2",
   "text": {
    "where": "Pakistán",
-   "text": "Se presentaron en el Senado decretos que retiran al presidente de la asamblea de Khyber Pakhtunkhwa la inmunidad frente a la detención; un ministro dijo que la asamblea volverá tras el gobierno del gobernador, pero que el gobierno del PTI no, mientras el PTI exige pruebas de que los dirigentes detenidos siguen con vida.",
-   "title": "Khyber Pakhtunkhwa, en Pakistán, presenta decretos que retiran al presidente de la asamblea la inmunidad frente a la detención",
-   "place.label": "Peshawar"
+   "text": "Se presentaron en el Senado ordenanzas que retiran al presidente de la asamblea de Khyber Pakhtunkhwa la inmunidad frente a arrestos; un ministro dijo que la asamblea volverá tras el gobierno del gobernador, pero el gobierno del PTI no, ya que el PTI exige pruebas de que los líderes detenidos siguen con vida.",
+   "title": "Khyber Pakhtunkhwa presenta ordenanzas que retiran al presidente de la asamblea la inmunidad frente a arrestos",
+   "place.label": "Peshawar",
+   "image.caption": "Colegio Islamia de Peshawar (foto de archivo)"
   }
  },
  "japan-security-documents-approved": {
@@ -1374,14 +1364,15 @@
   }
  },
  "israel-shell-undof-nepalese-peacekeepers-syria": {
-  "src": "061c2a9287e0b119",
+  "src": "b870ae9670fb313c",
   "text": {
    "where": "Siria",
    "title": "Un proyectil israelí alcanza un puesto de la ONU en Siria y mata a cascos azules nepalíes",
-   "text": "El miércoles un proyectil de artillería israelí impactó una posición de la UNDOF en el sur de Siria; Al Jazeera informa de cuatro cascos azules nepalíes muertos y 15 heridos, mientras que las cifras del jefe de la ONU citadas junto a ellas son dos muertos y 12 heridos. Israel dice que el proyectil se desvió y ha ordenado una investigación; Damasco califica las muertes de evitables y culpa a la presencia israelí en Siria, y comentaristas sirios dijeron a Arab News que el ataque fue deliberado.",
-   "links.0.title": "Ataque a cascos azules: ¿por qué hay tropas israelíes en Siria?",
-   "links.1.title": "Un ataque israelí contra un puesto de la ONU en Siria mata a dos cascos azules nepalíes",
-   "place.label": "Golán / sur de Siria"
+   "text": "El miércoles un proyectil de artillería israelí alcanzó una posición de la FNUOS en el sur de Siria; Al Jazeera informa de cuatro cascos azules nepalíes muertos y 15 heridos, mientras que las cifras del jefe de la ONU citadas junto a ellas hablan de dos muertos y 12 heridos. Israel afirma que el proyectil se desvió y ha ordenado una investigación; Damasco califica las muertes de evitables y culpa a la presencia de Israel en Siria, y comentaristas sirios dijeron a Arab News que el ataque fue deliberado.",
+   "links.0.title": "Ataque a cascos azules de la ONU: ¿por qué hay tropas israelíes en Siria?",
+   "links.1.title": "Un ataque israelí contra una instalación de la ONU en Siria mata a dos cascos azules nepalíes",
+   "place.label": "Golán / sur de Siria",
+   "image.caption": "Zona del monte Hermón (foto de archivo)"
   }
  },
  "opinion.2": {
@@ -1519,14 +1510,15 @@
   }
  },
  "bukavu-building-collapse-22-dead": {
-  "src": "72c216a288c85dfb",
+  "src": "1c96e4eea29afacb",
   "text": {
-   "where": "RD del Congo",
-   "title": "El derrumbe de un edificio en Bukavu, controlada por los rebeldes, deja 22 muertos mientras se hormigonaba una losa",
-   "text": "Un edificio en construcción se derrumbó el 13 de diciembre en el barrio de Nguba, en Bukavu, y causó 22 muertos y 15 supervivientes, según el gobernador designado por las autoridades de la AFC/M23. Las autoridades prohibieron que los menores accedan a las obras y que se hormigonen losas los domingos; la causa no está confirmada.",
+   "where": "RD Congo",
+   "title": "Un derrumbe en Bukavu, en manos rebeldes, mata a 22 personas mientras se vertía una losa",
+   "text": "Un edificio en construcción se derrumbó el 13 de diciembre en el distrito de Nguba, en Bukavu, y causó 22 muertos y 15 supervivientes, según el gobernador instalado por las autoridades de la AFC/M23. Las autoridades prohibieron a menores en las obras y el vertido de losas en domingo; no se ha confirmado la causa.",
    "links.0.title": "Bukavu: el balance del derrumbe en Nguba sube a 22 muertos",
-   "links.1.title": "Al menos 19 muertos en el derrumbe de un edificio en el este de la RD del Congo",
-   "place.label": "Bukavu"
+   "links.1.title": "Al menos 19 muertos en el derrumbe de un edificio en el este de la RD Congo",
+   "place.label": "Bukavu",
+   "image.caption": "Bukavu, Kivu Sur (foto de archivo)"
   }
  },
  "haiti-carrefour-offensive-un-297-dead": {

@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-19",
-  "updated": "2026-12-20T01:08:00Z"
+  "updated": "2026-12-20T02:08:00Z"
  },
  "stories": [
   {
@@ -2894,7 +2894,12 @@
     ]
    },
    "published": "2026-12-19T08:07:00Z",
-   "updated": "2026-12-19T08:07:00Z"
+   "updated": "2026-12-19T08:07:00Z",
+   "image": {
+    "file": "images/israel-shell-undof-nepalese-peacekeepers-syria.jpg",
+    "caption": "Mount Hermon area (archive photo)",
+    "credit": "Almog / Wikimedia Commons, public domain"
+   }
   },
   {
    "id": "haiti-election-security-cep",
@@ -3177,6 +3182,11 @@
     "highlight": [
      "Dem. Rep. Congo"
     ]
+   },
+   "image": {
+    "file": "images/drc-suspends-tv5monde-tshisekedi-probe.jpg",
+    "caption": "Kinshasa (archive photo)",
+    "credit": "Francis Shok Mweze / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -3288,6 +3298,11 @@
     "highlight": [
      "Pakistan"
     ]
+   },
+   "image": {
+    "file": "images/pakistan-kp-ordinances-speaker-immunity.jpg",
+    "caption": "Islamia College in Peshawar (archive photo)",
+    "credit": "Zafarmaini / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -3529,50 +3544,6 @@
     "file": "images/germany-bundesrat-afd-ban-review-working-group.jpg",
     "caption": "Museum Island in Berlin (archive photo)",
     "credit": "* File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg: Kasa F / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "golan-peacekeepers-toll-disputed",
-   "where": "Syria · Golan",
-   "text": "The UN says four Nepalese peacekeepers died and about a dozen were wounded when an Israeli artillery shell hit a UNDOF post in southern Syria on Wednesday; Israel calls it inadvertent and promises an investigation, while Damascus demands a withdrawal to the 1974 line and Nepal's foreign minister called it a grave violation.",
-   "countries": [
-    "Syria"
-   ],
-   "links": [
-    {
-     "outlet": "Enab Baladi",
-     "url": "https://english.enabbaladi.net/archives/2026/12/israeli-violations-continue-in-southern-syria-despite-new-government/"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
-     "title": "Israeli military inadvertently fires on UN facility in southern Syria"
-    },
-    {
-     "outlet": "Kathmandu Post",
-     "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria",
-     "title": "Nepali peacekeepers killed in Israeli strike on UN post in Syria"
-    }
-   ],
-   "published": "2026-12-17T05:35:00Z",
-   "updated": "2026-12-18T13:08:00Z",
-   "title": "Four Nepalese peacekeepers killed by Israeli shell on UN post in Syria",
-   "place": {
-    "lon": 35.85,
-    "lat": 33.0,
-    "label": "Golan Heights",
-    "span": 5,
-    "highlight": [
-     "Syria"
-    ],
-    "secondary": [
-     "Israel"
-    ]
-   },
-   "image": {
-    "file": "images/golan-peacekeepers-toll-disputed.jpg",
-    "caption": "Golan area (archive photo)",
-    "credit": "Almog / Wikimedia Commons, public domain"
    }
   },
   {
@@ -3945,7 +3916,12 @@
     ]
    },
    "published": "2026-12-19T17:07:00Z",
-   "updated": "2026-12-19T17:07:00Z"
+   "updated": "2026-12-19T17:07:00Z",
+   "image": {
+    "file": "images/bukavu-building-collapse-22-dead.jpg",
+    "caption": "Bukavu, South Kivu (archive photo)",
+    "credit": "Mukengere karume / Wikimedia Commons, CC0"
+   }
   }
  ],
  "swiss": [
