@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T15:07:00Z"
+  "updated": "2026-12-20T16:12:00Z"
  },
  "stories": [
   {
@@ -4079,7 +4079,12 @@
      "Kosovo"
     ]
    },
-   "region": "europe"
+   "region": "europe",
+   "image": {
+    "file": "images/kosovo-parliament-brawl-haradinaj-detained.jpg",
+    "caption": "A view of Pristina, Kosovo (archive photo)",
+    "credit": "IEstiv03 / Wikimedia Commons, CC0"
+   }
   },
   {
    "id": "russia-named-war-dead-300000",
@@ -4211,7 +4216,12 @@
      "Turkey"
     ]
    },
-   "region": "mena"
+   "region": "mena",
+   "image": {
+    "file": "images/turkey-van-earthquake-5-7.jpg",
+    "caption": "Lake Van, eastern Turkey (archive photo)",
+    "credit": "Volker Höhfeld / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "malaysia-caps-instant-payments-cyber-threat",
@@ -4238,7 +4248,12 @@
      "Malaysia"
     ]
    },
-   "region": "asia"
+   "region": "asia",
+   "image": {
+    "file": "images/malaysia-caps-instant-payments-cyber-threat.jpg",
+    "caption": "Bukit Bintang junction in Kuala Lumpur, Malaysia (2023 photo)",
+    "credit": "Renek78 / Wikimedia Commons, CC0"
+   }
   },
   {
    "id": "australia-nauru-offshore-detention-cost",
