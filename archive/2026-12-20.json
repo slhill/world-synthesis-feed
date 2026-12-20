@@ -221,7 +221,685 @@
     "caption": "Archive photo, not from the current outbreak response",
     "credit": "Rafał Kozubek / Wikimedia Commons, CC BY-SA 4.0"
    }
+  },
+  {
+   "id": "russia-gerasimov-nato-truce-extension",
+   "region": "europe",
+   "score": 31,
+   "kicker": "Russia–Ukraine war · NATO",
+   "status": "Truce from 24 Dec",
+   "title": "Russia's top general accuses NATO of a build-up as Kyiv seeks longer truces",
+   "dek": "Moscow's warnings to the Baltic flank and a disputed holiday ceasefire frame the war's fifth winter as Europe weighs the risk of a wider clash.",
+   "facts": [
+    "Russia's chief of staff Valery Gerasimov told foreign attachés on Friday that NATO is building a \"Baltic defensive line\" and adapting €100bn of roads and bridges for armour; Meduza reports he also claimed NATO could mass 300,000 troops near Russia within a month, without evidence.",
+    "Zelensky asked for the holiday truces from 24 December to be extended past 8 January; Moscow has not replied."
+   ],
+   "views": [
+    {
+     "who": "Russian state media (TASS):",
+     "view": "calls NATO's border works unjustified and a source of incidents.",
+     "links": [
+      {
+       "outlet": "TASS (state)",
+       "url": "https://tass.com/defense/2238021",
+       "title": "Gerasimov: NATO building 'Baltic defensive line'"
+      }
+     ]
+    },
+    {
+     "who": "Independent Russian press (Meduza, in exile):",
+     "view": "notes the lack of evidence and that 300,131 Russian dead are now named.",
+     "links": [
+      {
+       "outlet": "Meduza",
+       "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
+      },
+      {
+       "outlet": "Meduza",
+       "url": "https://meduza.io/en/news/2026/12/18/journalists-identify-more-than-300-000-russian-soldiers-killed-in-the-war-in-ukraine"
+      }
+     ]
+    },
+    {
+     "who": "Ukrainian press (Kyiv Independent; Ukrinform, state):",
+     "view": "says Moscow is stalling until spring.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+      },
+      {
+       "outlet": "Ukrinform (state)",
+       "url": "https://www.ukrinform.net/rubric-polytics/4196824-new-round-of-talks-between-us-ukraine-russia-may-take-place-after-new-year-holidays-zelensky.html"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+     "title": "Ukraine proposes extending holiday ceasefires with Russia"
+    },
+    {
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/defense/2238021"
+    },
+    {
+     "outlet": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"
+    },
+    {
+     "outlet": "Ukrinform (state)",
+     "url": "https://www.ukrinform.net/rubric-polytics/4196824-new-round-of-talks-between-us-ukraine-russia-may-take-place-after-new-year-holidays-zelensky.html"
+    }
+   ],
+   "place": {
+    "lon": 21.5,
+    "lat": 54.8,
+    "label": "Kaliningrad",
+    "span": 16,
+    "highlight": [
+     "Russia"
+    ],
+    "secondary": [
+     "Lithuania",
+     "Poland",
+     "Latvia",
+     "Estonia",
+     "Belarus"
+    ],
+    "extra": [
+     {
+      "lon": 24.1,
+      "lat": 56.9,
+      "label": "Riga"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "300,131",
+     "label": "Russian soldiers killed, identified by name"
+    },
+    {
+     "value": "€100bn+",
+     "label": "NATO transport projects Gerasimov cites"
+    },
+    {
+     "value": "73.5%",
+     "label": "of Donetsk oblast held by Russia (DeepState)"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "18 Dec",
+     "text": "Gerasimov briefs attachés on 'Baltic line'"
+    },
+    {
+     "date": "24–25 Dec",
+     "text": "First holiday truce"
+    },
+    {
+     "date": "5–7 Jan",
+     "text": "Last agreed truce; Kyiv wants it extended"
+    }
+   ],
+   "image": {
+    "file": "../live/images/lead.jpg",
+    "caption": "The point where Poland, Lithuania and Russia's Kaliningrad region meet, near the Suwałki gap",
+    "credit": "Photo: Nostrix / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "sudan-kigali-truce-drone-strikes",
+   "region": "africa",
+   "score": 28,
+   "kicker": "Africa · Sudan",
+   "status": "Day 980",
+   "title": "Sudanese parties in Kigali back a humanitarian truce as army drones kill civilians",
+   "dek": "Civilian groups agree a first step toward dialogue, but neither warring side signed up and drone strikes keep killing civilians in Kordofan.",
+   "facts": [
+    "Sudanese civilian and political groups ended UN-, AU- and EU-backed consultations in Kigali on Wednesday by agreeing that a humanitarian truce should precede an inclusive dialogue, to be prepared by a committee of up to 40 members. The RSF-aligned Tasees alliance and two other groups stayed away, a JEM delegate walked out and the Democratic Bloc later rejected the outcome.",
+    "Radio Dabanga reports army drone strikes killed at least 16 civilians in West Kordofan on 15 December; UN figures attribute 1,630 of 2,230 verified civilian deaths this year to drones. UNHCR puts the displaced at 11.4 million."
+   ],
+   "views": [
+    {
+     "who": "Sudanese independent press (Radio Dabanga):",
+     "view": "reports the communiqué in full but stresses the walkouts.",
+     "links": [
+      {
+       "outlet": "Radio Dabanga",
+       "url": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue"
+      }
+     ]
+    },
+    {
+     "who": "Sudan Tribune:",
+     "view": "leads on consensus that a truce is \"key\", but notes absentees and that no warring party has endorsed it.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322454"
+      }
+     ]
+    },
+    {
+     "who": "Civilians in Kordofan and Blue Nile (via Dabanga):",
+     "view": "describe drone strikes on roads and villages far from front lines.",
+     "links": [
+      {
+       "outlet": "Radio Dabanga",
+       "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+      },
+      {
+       "outlet": "allAfrica (Dabanga)",
+       "url": "https://allafrica.com/stories/202612160060.html"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Radio Dabanga",
+     "url": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue",
+     "title": "Kigali meeting agrees on humanitarian truce before Sudan political dialogue"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322454"
+    },
+    {
+     "outlet": "Radio Dabanga",
+     "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+    }
+   ],
+   "place": {
+    "lon": 30.2,
+    "lat": 12.5,
+    "label": "Sudan",
+    "span": 22,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "Rwanda",
+     "S. Sudan",
+     "Chad"
+    ],
+    "extra": [
+     {
+      "lon": 30.06,
+      "lat": -1.95,
+      "label": "Kigali"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Verified civilian deaths, Jan–Oct 2026",
+    "bars": [
+     {
+      "label": "Drone strikes",
+      "value": 1630,
+      "highlight": true
+     },
+     {
+      "label": "Other causes",
+      "value": 600
+     }
+    ],
+    "source": "Source: UN figures cited by Radio Dabanga"
+   },
+   "stats": [
+    {
+     "value": "11.4m",
+     "label": "Sudanese displaced (UNHCR)"
+    },
+    {
+     "value": "≤40",
+     "label": "members of proposed dialogue committee"
+    }
+   ],
+   "image": {
+    "file": "../live/images/kigali.jpg",
+    "caption": "The Kigali Convention Centre in Rwanda's capital",
+    "credit": "Photo: IGANZE / Wikimedia Commons, CC0"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
+  },
+  {
+   "id": "un-security-council-caretaker-guterres-successor",
+   "region": "world",
+   "score": 28,
+   "kicker": "World · United Nations",
+   "status": "Council meets Monday",
+   "title": "UN prepares a caretaker chief after 11 failed polls for Guterres's successor",
+   "whats_new": "Diplomats say Catherine Pollard is the likely caretaker, with the Security Council due to meet on Monday.",
+   "facts": [
+    "After 11 secret straw polls since July, the Security Council has no agreed successor to António Guterres, whose term ends on 31 December. Diplomats quoted by AP and Reuters say no candidate has the backing of all five veto holders; Costa Rica's Rebeca Grynspan has led with 10 favourable votes. Members are consulting capitals this weekend and are due to meet on Monday on naming a senior UN official, reportedly Guyana's Catherine Pollard, as caretaker for about two months, which the General Assembly would then have to approve. The Charter does not provide for an interim chief."
+   ],
+   "views": [
+    {
+     "who": "Latin American and Caribbean states (Panama's ambassador):",
+     "view": "say it is the region's turn and that failing to choose will \"weaken the image of the organization\".",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say"
+      }
+     ]
+    },
+    {
+     "who": "Wire reports on the veto holders (Reuters, AP):",
+     "view": "say Russia and the US are believed to oppose Grynspan.",
+     "links": [
+      {
+       "outlet": "Al-Monitor (Reuters)",
+       "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief"
+      },
+      {
+       "outlet": "Arab News (AP)",
+       "url": "https://www.arabnews.pk/world/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time-3010229"
+      }
+     ]
+    },
+    {
+     "who": "Indian business press (Business Standard):",
+     "view": "reports Pollard as the likely pick, stressing continuity.",
+     "links": [
+      {
+       "outlet": "Business Standard",
+       "url": "https://business-standard.com/amp/world-news/catherine-pollard-likely-to-lead-un-as-caretaker-after-guterres-term-ends-126121900053_1.html"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say"
+    },
+    {
+     "outlet": "Business Standard",
+     "url": "https://business-standard.com/amp/world-news/catherine-pollard-likely-to-lead-un-as-caretaker-after-guterres-term-ends-126121900053_1.html"
+    },
+    {
+     "outlet": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief"
+    }
+   ],
+   "place": {
+    "lon": -73.97,
+    "lat": 40.75,
+    "label": "UN headquarters, New York",
+    "span": 14,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": [
+     "Canada"
+    ]
+   },
+   "stats": [
+    {
+     "value": "11",
+     "label": "straw polls without a winner"
+    },
+    {
+     "value": "31 Dec",
+     "label": "Guterres's term ends"
+    }
+   ],
+   "image": {
+    "file": "../live/images/un-security-council-caretaker-guterres-successor.jpg",
+    "caption": "Midtown Manhattan with the UN headquarters (archive photo)",
+    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-19T03:08:00Z",
+   "updated": "2026-12-19T05:48:00Z",
+   "updates": [
+    {
+     "time": "2026-12-19T03:08:00Z",
+     "text": "On Friday, diplomats said the Security Council would appoint a senior UN official as caretaker, with Catherine Pollard reported as the likely choice, to be settled at a meeting on Monday."
+    }
+   ]
+  },
+  {
+   "id": "lebanon-unifil-end-hezbollah-us-plan",
+   "region": "mena",
+   "score": 27,
+   "kicker": "Middle East · Lebanon",
+   "status": "Mandate ends 31 Dec",
+   "title": "Security Council votes 13–0 for UNIFIL's phased exit from Lebanon",
+   "whats_new": "The Council adopted the French resolution on Friday evening; Hezbollah called it an \"extremely dangerous turning point\".",
+   "facts": [
+    "The Security Council on Friday adopted a French resolution 13–0, with Russia and China abstaining: UNIFIL's mandate ends on 31 December but its roughly 7,500 peacekeepers will draw down through 2027, keeping tasks such as demining. President Aoun and Prime Minister Salam welcomed it; Hezbollah said it ignores Israel's presence in the south and that any foreign force without consent would be treated as an occupier."
+   ],
+   "views": [
+    {
+     "who": "Lebanese government (Aoun, Salam):",
+     "view": "say the text avoids a security vacuum though it falls short; Aoun wants a multinational force for areas UNIFIL leaves.",
+     "links": [
+      {
+       "outlet": "Arab News Pakistan",
+       "url": "https://www.arabnews.pk/middle-east/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council-3010382"
+      }
+     ]
+    },
+    {
+     "who": "Hezbollah:",
+     "view": "calls the vote dangerous and also rejects the US \"Lebanon Sovereignty Initiative\" to disarm it.",
+     "links": [
+      {
+       "outlet": "Yahoo News",
+       "url": "https://www.yahoo.com/news/world/articles/hezbollah-rejects-un-resolution-unifil-190322840.html"
+      },
+      {
+       "outlet": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/hezbollah-rejects-us-led-lebanon-initiative-warns-it-would-be-considered-an-occupation-3016757"
+      }
+     ]
+    },
+    {
+     "who": "Al Jadeed (Lebanese TV, critical of Hezbollah):",
+     "view": "calls the street confrontation with the state \"manufactured\".",
+     "links": [
+      {
+       "outlet": "Al Jadeed",
+       "url": "https://www.aljadeed.tv/news/news-reports/599752/introduction-of-the-evening-news-17-12-2026/en"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/middle-east/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council-3010382"
+    },
+    {
+     "outlet": "Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/hezbollah-rejects-un-resolution-unifil-190322840.html"
+    },
+    {
+     "outlet": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/france-seeks-un-vote-week-reduced-lebanon-peacekeeper-role-diplomats-say"
+    }
+   ],
+   "place": {
+    "lon": 35.6,
+    "lat": 33.5,
+    "label": "Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Israel",
+     "Syria"
+    ],
+    "extra": [
+     {
+      "lon": 35.14,
+      "lat": 33.12,
+      "label": "Naqoura"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "13–0",
+     "label": "Council vote; Russia, China abstain"
+    },
+    {
+     "value": "~7,500",
+     "label": "peacekeepers to leave by end-2027"
+    }
+   ],
+   "published": "2026-12-18T05:22:00Z",
+   "updated": "2026-12-19T05:48:00Z",
+   "updates": [
+    {
+     "time": "2026-12-18T20:13:00Z",
+     "text": "On Friday evening the Security Council adopted the French resolution 13-0 with Russia and China abstaining, confirming UNIFIL's drawdown through 2027."
+    }
+   ],
+   "image": {
+    "file": "../live/images/lebanon-unifil-end-hezbollah-us-plan.jpg",
+    "caption": "The ancient harbour at Tyre in southern Lebanon (archive photo)",
+    "credit": "RomanDeckert / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "niger-expels-mahamid-arabs-nigeria",
+   "region": "africa",
+   "score": 25,
+   "kicker": "Africa · Niger · Nigeria",
+   "status": "Deadline 31 Dec",
+   "title": "Nearly 13,000 Mahamid Arabs expelled by Niger reach Nigeria",
+   "facts": [
+    "Niger's military government has ordered its Mahamid Arab minority out of parts of Diffa and Zinder by 31 December, accusing members of supplying jihadists and trafficking arms, and has ordered their identity papers seized. Yobe State in Nigeria counts 12,998 arrivals from 1,878 households; hundreds more have gone to Chad. Diffa's governor says only individuals are targeted, while Human Rights Watch says the expulsion breaches Niger's obligations."
+   ],
+   "views": [
+    {
+     "who": "Niger's authorities (Diffa governor, via Sahara Reporters):",
+     "view": "present the order as a security measure against criminals and jihadist suppliers, not an ethnic expulsion.",
+     "links": [
+      {
+       "outlet": "Sahara Reporters",
+       "url": "https://saharareporters.com/2026/12/15/niger-republic-confirms-expelling-arabs-alleged-terrorism-arms-trafficking-nearly-13000"
+      }
+     ]
+    },
+    {
+     "who": "Nigerian press and analysts (Daily Trust):",
+     "view": "call it Nigeria's dilemma: analyst Bulama Bukarti calls it collective punishment.",
+     "links": [
+      {
+       "outlet": "Daily Trust",
+       "url": "https://dailytrust.com/nigers-expelled-nigerias-dilemma",
+       "title": "Niger's expelled, Nigeria's dilemma"
+      }
+     ]
+    },
+    {
+     "who": "The expelled (AP, AFP):",
+     "view": "say they lost homes across Diffa region and will not go back; a Geidam resident says he feels pity, not fear.",
+     "links": [
+      {
+       "outlet": "AP (via WSOC-TV)",
+       "url": "https://www.wsoctv.com/news/world/thousands-arab/P5MWOTWILQ7EPL6VG25Z4DQ6AQ/"
+      },
+      {
+       "outlet": "AFP (via Malay Mail)",
+       "url": "https://malaymail.com/news/world/2026/12/16/niger-expels-mahamid-arabs-nearly-13000-arrive-in-nigeria-with-little-more-than-the-clothes-on-their-backs/247393"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Sahara Reporters",
+     "url": "https://saharareporters.com/2026/12/15/niger-republic-confirms-expelling-arabs-alleged-terrorism-arms-trafficking-nearly-13000"
+    },
+    {
+     "outlet": "AFP (via Malay Mail)",
+     "url": "https://malaymail.com/news/world/2026/12/16/niger-expels-mahamid-arabs-nearly-13000-arrive-in-nigeria-with-little-more-than-the-clothes-on-their-backs/247393"
+    },
+    {
+     "outlet": "AP (via WSOC-TV)",
+     "url": "https://www.wsoctv.com/news/world/thousands-arab/P5MWOTWILQ7EPL6VG25Z4DQ6AQ/"
+    }
+   ],
+   "place": {
+    "lon": 12.6,
+    "lat": 13.3,
+    "label": "Diffa",
+    "span": 9,
+    "highlight": [
+     "Niger",
+     "Nigeria"
+    ],
+    "secondary": [
+     "Chad"
+    ],
+    "extra": [
+     {
+      "lon": 11.93,
+      "lat": 12.9,
+      "label": "Geidam"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Arrivals in Yobe, by area",
+    "bars": [
+     {
+      "label": "Machina",
+      "value": 4815,
+      "highlight": true
+     },
+     {
+      "label": "Geidam",
+      "value": 4784
+     },
+     {
+      "label": "Yunusari",
+      "value": 2407
+     },
+     {
+      "label": "Karasuwa",
+      "value": 456
+     },
+     {
+      "label": "Nguru",
+      "value": 380
+     },
+     {
+      "label": "Yusufari",
+      "value": 156
+     }
+    ],
+    "source": "Source: Yobe State government, via Sahara Reporters"
+   },
+   "image": {
+    "file": "../live/images/diffa.jpg",
+    "caption": "The main market in Diffa, south-eastern Niger",
+    "credit": "Photo: Moutari Abdou / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z"
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "el-nino-drought-mozambique-pacific",
+   "where": "Southern Africa · Pacific",
+   "title": "El Niño drought threatens millions from Mozambique to Tonga",
+   "text": "Mozambique's disaster agency says more than 5 million people in six provinces may be hit by drought, yet early response is funded in only 15 of 39 targeted districts. Zimbabwe has launched food relief as over 2 million face hunger, Tonga has extended its drought emergency and New Zealand's El Niño aid to Pacific islands has passed NZ$26m.",
+   "why": "One climate pattern is straining food and water on two continents in the lean season.",
+   "evidence": "Led Club of Mozambique (Lusa) and RNZ Pacific; no Reuters, AP, AFP, BBC or Al Jazeera English report found.",
+   "links": [
+    {
+     "outlet": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/mozambique-24-districts-still-lack-early-drought-response-funding/",
+     "title": "24 districts still lack early drought response funding"
+    }
+   ],
+   "place": {
+    "lon": 35.5,
+    "lat": -19.0,
+    "label": "Mozambique",
+    "span": 28,
+    "highlight": [
+     "Mozambique",
+     "Zimbabwe"
+    ],
+    "secondary": [
+     "Malawi"
+    ]
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z",
+   "image": {
+    "file": "../live/images/el-nino-drought-mozambique-pacific.jpg",
+    "caption": "Mozambique coast (archive photo)",
+    "credit": "Cornelius Kibelka from Berlin, Germany / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "region": "world"
+  },
+  {
+   "id": "mozambique-ronda-testimony-mondlane-trial",
+   "where": "Mozambique · Maputo",
+   "title": "Ex-minister tells Mondlane trial police used only tear gas",
+   "text": "Former interior minister Pascoal Ronda told the Supreme Court he was never told protesters died from police fire and that police used only tear gas in the 2024–25 unrest, contradicting earlier statements. The NGO Decide counts more than 400 shot dead. Closing arguments in Venâncio Mondlane's trial are due on Monday.",
+   "why": "The trial will shape accountability for Mozambique's deadliest crackdown in decades.",
+   "evidence": "Led Club of Mozambique; no coverage found from Reuters, AP, BBC, Le Monde or Al Jazeera English this week.",
+   "links": [
+    {
+     "outlet": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/mozambique-ronda-claims-to-be-unaware-of-live-ammunition-used-by-police-against-demonstrators/",
+     "title": "Ronda claims to be unaware of live ammunition used by police"
+    }
+   ],
+   "place": {
+    "lon": 32.57,
+    "lat": -25.97,
+    "label": "Maputo",
+    "span": 14,
+    "highlight": [
+     "Mozambique"
+    ],
+    "secondary": [
+     "South Africa",
+     "Eswatini"
+    ]
+   },
+   "image": {
+    "file": "../live/images/maputo.jpg",
+    "caption": "Avenida Samora Machel towards Maputo City Hall",
+    "credit": "Photo: F Mira / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z",
+   "region": "africa"
+  },
+  {
+   "id": "libya-un-briefing-fuel-smuggling",
+   "where": "Libya",
+   "title": "UN says up to half of Libya's fuel imports are smuggled out",
+   "text": "UN officials told the Security Council on Tuesday that 30–50% of Libya's fuel imports, worth $2.4–4.4bn, were smuggled out in January–September, while inflation passed 20% in October. 2.8 million voters are registered for elections due within two years under an August deal.",
+   "why": "Fuel smuggling funds armed groups and drains the budget of a divided state ahead of elections.",
+   "evidence": "Reported through the UN and allAfrica; no Reuters, AP, BBC or Al Jazeera English report found this week.",
+   "links": [
+    {
+     "outlet": "allAfrica (UN)",
+     "url": "https://allafrica.com/stories/202612160062.html"
+    }
+   ],
+   "place": {
+    "lon": 17.0,
+    "lat": 27.0,
+    "label": "Libya",
+    "span": 20,
+    "highlight": [
+     "Libya"
+    ],
+    "secondary": [
+     "Tunisia",
+     "Egypt"
+    ]
+   },
+   "published": "2026-12-19T05:48:00Z",
+   "updated": "2026-12-19T05:48:00Z",
+   "image": {
+    "file": "../live/images/libya-un-briefing-fuel-smuggling.jpg",
+    "caption": "Tripoli's central business district (archive photo)",
+    "credit": "Abdul-Jawad Elhusuni (عبدالجواد الحسوني) / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "region": "mena"
+  }
+ ]
 }
