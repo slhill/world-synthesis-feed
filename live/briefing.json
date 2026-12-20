@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T16:12:00Z"
+  "updated": "2026-12-20T17:16:00Z"
  },
  "stories": [
   {
@@ -13,11 +13,11 @@
    "score": 33,
    "kicker": "Africa · Sudan · Horn of Africa",
    "status": "Developing",
-   "title": "Sudan's army rushes troops to the Ethiopian border as drones kill children in Darfur camp",
+   "title": "Drone strikes kill dozens in Darfur's Nyala as Sudan's army sends troops to Ethiopian border",
    "dek": "Khartoum's threat of \"a thousand attacks\" on Ethiopia raises the risk that Africa's deadliest war spills across a 750 km border.",
    "facts": [
-    "Sudan's army sent Sudan Shield Forces reinforcements to Gedaref state on Saturday after reports that RSF fighters were gathering across the border in Ethiopia's Amhara region. Gedaref's governor said any attack \"by the Janjaweed or Ethiopia\" would be met with \"a thousand attacks\"; a drone was shot down over the city on 16 December.",
-    "The same evening, drones hit a night market and the Dereig displacement camp in RSF-held Nyala, South Darfur. Witnesses say at least 10 civilians, four of them children, died on a football pitch in the camp; military sources say the army is stepping up air raids before ground offensives. Khartoum accuses Ethiopia, and the UAE behind it, of backing the RSF; Addis Ababa denies it."
+    "Drone strikes on Saturday evening hit a camp for displaced people at Dereig (Dreij) and adjoining markets in RSF-held Nyala, South Darfur. The UN's humanitarian office says dozens of civilians were killed and hundreds wounded and names no party. The RSF-aligned Tasis alliance says at least 120 were killed, 80 of them at the Mawasir market, and blames Sudan's army; the Emergency Lawyers group counts 13 dead, four of them children, on a football pitch in the camp. None of the tolls can be independently verified, and the army has not commented in the sources reviewed. Radio Dabanga reports a further army drone strike on Abu Karinka in East Darfur on Sunday.",
+    "Separately, Sudan's army sent Sudan Shield Forces reinforcements to Gedaref state on Saturday after reports that RSF fighters were gathering across the border in Ethiopia's Amhara region. Gedaref's governor said any attack \"by the Janjaweed or Ethiopia\" would be met with \"a thousand attacks\"; a drone was shot down over the city on 16 December. Khartoum accuses Ethiopia, and the UAE behind it, of backing the RSF; Addis Ababa denies it."
    ],
    "views": [
     {
@@ -67,9 +67,25 @@
        "url": "https://www.aljazeera.com/amp/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
       }
      ]
+    },
+    {
+     "who": "RSF-aligned Tasis alliance and Sudanese monitors (Radio Dabanga, Emergency Lawyers):",
+     "view": "attribute the Nyala strikes to the army, call them war crimes and give far higher tolls than first reports; Emergency Lawyers hold army leadership responsible.",
+     "links": [
+      {
+       "outlet": "Radio Dabanga",
+       "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm",
+       "title": "More civilians die in Darfur drone strikes, UN raises alarm"
+      }
+     ]
     }
    ],
    "links": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+     "title": "Sudan army drones target refugee camp and market in deadly Darfur attack"
+    },
     {
      "outlet": "Sudan Tribune",
      "url": "https://sudantribune.com/article/322515"
@@ -148,7 +164,8 @@
     "credit": "Photo: Mussapedia / Wikimedia Commons, CC BY-SA 3.0"
    },
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z"
+   "updated": "2026-12-20T17:10:00Z",
+   "whats_new": "On Sunday, Tasis put the Nyala drone-strike toll at 120 and the UN spoke of dozens killed and hundreds wounded, far above the 10 first reported."
   },
   {
    "id": "romania-russia-drones-three-cargo-ships-black-sea",
@@ -271,6 +288,92 @@
      "text": "On Friday, drones hit three cargo ships in Romanian waters, and Bucharest blamed Russia."
     }
    ]
+  },
+  {
+   "id": "drc-bundibugyo-ebola-13000-cases-mabalako",
+   "score": 31,
+   "region": "africa",
+   "kicker": "Africa · DR Congo · Ebola",
+   "status": "Developing",
+   "title": "WHO chief visits Mabalako as DR Congo's Ebola outbreak passes 13,000 cases",
+   "dek": "The Bundibugyo strain has no approved vaccine or treatment, and rebel attacks have scattered patients and their contacts.",
+   "facts": [
+    "Tedros Adhanom Ghebreyesus, the WHO director-general, visited Mabalako in North Kivu on Sunday, the epicentre of what is the Democratic Republic of Congo's largest and fastest-spreading Ebola outbreak. Since it was declared in May, more than 13,000 cases have been confirmed and, according to Congolese government data, about half of those infected have died. It is the rare Bundibugyo strain, for which there is no approved vaccine or treatment; trials of both are under way in the worst-hit areas.",
+    "Two attacks in November on Mabalako and nearby Cantine, blamed on the Islamic State-linked Allied Democratic Forces, killed nearly 100 civilians and displaced about 34,000 people. Health facilities were looted and burned and health workers fled; five confirmed patients and about 1,000 high-risk contacts left, which Tedros said badly undermines contact tracing. He says cases have doubled and deaths tripled since the attacks, while the outbreak is under control in areas spared by violence. Eight provinces are affected, North Kivu accounted for nearly 60% of new cases in the three weeks to 15 December, and the UN says fighting involving the M23 has added to the displacement. Tedros renewed his call for humanitarian truces and \"safe, unhindered access\" for health workers, and has urged the Security Council to back a six-month truce in affected areas."
+   ],
+   "views": [
+    {
+     "who": "WHO and UN agencies (via AP, Euronews, UN News):",
+     "view": "stress that violence, not the virus alone, is driving the spread, and press for truces and access for health workers.",
+     "links": [
+      {
+       "outlet": "Euronews",
+       "url": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
+       "title": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces"
+      }
+     ]
+    },
+    {
+     "who": "WHO Africa office and UN News:",
+     "view": "stress that insecurity is disrupting surveillance, treatment and burials, and that the response cannot succeed without access and security.",
+     "links": [
+      {
+       "outlet": "WHO",
+       "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/insecurity-hampers-democratic-republic-congos-ebola-response",
+       "title": "Insecurity hampers Democratic Republic of the Congo's Ebola response"
+      }
+     ]
+    },
+    {
+     "who": "US press (New York Times, AP):",
+     "view": "frames the outbreak as a looming threat to a major city and a test of whether trials of a vaccine can proceed in a war zone.",
+     "links": [
+      {
+       "outlet": "AP via WSLS",
+       "url": "https://www.wsls.com/news/world/2026/12/20/who-chief-visits-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/",
+       "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "AP via WSLS",
+     "url": "https://www.wsls.com/news/world/2026/12/20/who-chief-visits-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/",
+     "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
+     "title": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces"
+    },
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168991",
+     "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response"
+    }
+   ],
+   "place": {
+    "lon": 29.3,
+    "lat": 0.55,
+    "label": "Mabalako",
+    "span": 9,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda",
+     "Rwanda",
+     "Burundi"
+    ]
+   },
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/drc-bundibugyo-ebola-13000-cases-mabalako.jpg",
+    "caption": "Image of the Bundibugyo ebolavirus (archive image)",
+    "credit": "TomPearlDesciple / Wikimedia Commons, CC0"
+   }
   },
   {
    "id": "haiti-carrefour-offensive-un-297-dead",
@@ -486,11 +589,12 @@
   {
    "id": "lebanon-hezbollah-beirut-rally-no-limits",
    "kicker": "Middle East · Lebanon",
-   "status": "New",
-   "title": "Hezbollah supporters pack central Beirut as Qassem vows protests 'without limits'",
+   "status": "Developing",
+   "title": "Two killed by gunfire as Hezbollah supporters pack central Beirut",
    "facts": [
-    "Supporters of Hezbollah converged on central Beirut on Sunday in the largest rally of a protest campaign now in its third week, many bused in from the group's strongholds. A security source cited by Al-Monitor put the crowd at about 200,000; Hezbollah-aligned Press TV speaks of \"hundreds of thousands\", and no independent count is available. Marchers carried Hezbollah flags and portraits of Hassan Nasrallah and chanted against Prime Minister Nawaf Salam and President Joseph Aoun, and Hezbollah security men pushed back some who tried to remove barriers near the government palace.",
-    "The campaign began after the cabinet referred a seized half-tonne shipment of explosives to a special criminal court. Hezbollah says the explosives were meant for use against Israeli forces in the south and demands their return, the release of detainees and a reversal of the government's ban on its military activity. Naim Qassem said the movement would go on \"without limits\" until its aims are met, called it peaceful, and demanded the expulsion of US ambassador Michel Issa. Salam says the government wants no confrontation and is open to dialogue, but will not reverse its decisions; Aoun has urged protesters to lift the road closures, including on the airport road. Hezbollah's main political allies stayed away."
+    "Supporters of Hezbollah converged on central Beirut on Sunday in the largest rally of a protest campaign now in its third week, many bused in from the group's strongholds. A security source cited by Al-Monitor put the crowd at about 200,000; Hezbollah-aligned Press TV speaks of \"hundreds of thousands\", and no independent count is available. Marchers chanted against Prime Minister Nawaf Salam and President Joseph Aoun, and Naim Qassem said the movement would go on \"without limits\" until its aims are met, calling it peaceful and demanding the expulsion of US ambassador Michel Issa.",
+    "As the rally broke up, unidentified gunmen opened fire near marchers passing a Sunni-majority district of the city. Two security officials told Al-Monitor that two people were killed, a man at the scene and a woman who died later, and five were wounded; it was unclear what set off the shooting or whether the victims were protesters. The army says it arrested a shooter and deployed to secure the area, and Salam ordered a judge to open a swift investigation, warning that anyone involved faces the \"harshest punishment\".",
+    "The campaign began after the cabinet referred a seized half-tonne shipment of explosives to a special criminal court. Hezbollah says the explosives were meant for use against Israeli forces in the south and demands their return, the release of detainees and a reversal of the government's ban on its military activity. Salam says the government is open to dialogue but will not reverse its decisions; Aoun has urged protesters to lift road closures, including on the airport road. Hezbollah's main political allies stayed away."
    ],
    "views": [
     {
@@ -534,6 +638,11 @@
    ],
    "links": [
     {
+     "outlet": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+     "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut"
+    },
+    {
      "outlet": "AP",
      "url": "https://www.clickorlando.com/news/world/2026/12/20/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/",
      "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
@@ -565,21 +674,22 @@
    "region": "mena",
    "score": 27,
    "published": "2026-12-20T14:07:00Z",
-   "updated": "2026-12-20T14:07:00Z",
+   "updated": "2026-12-20T17:10:00Z",
    "image": {
     "file": "images/lebanon-hezbollah-beirut-rally-no-limits.jpg",
     "caption": "Skyline of Beirut (archive photo)",
     "credit": "Richardsaad75 / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "whats_new": "On Sunday afternoon, gunfire killed two people as the Hezbollah rally broke up; the army says it has arrested a shooter."
   },
   {
    "id": "bangladesh-hasina-supporters-clashes-gopalganj",
    "score": 27,
    "kicker": "Asia · Bangladesh",
    "status": "Day 2",
-   "title": "Eight dead as Bangladesh forces clash with Hasina supporters",
+   "title": "Nine dead as Bangladesh forces clash with Hasina supporters",
    "facts": [
-    "At least eight people have been killed and more than 100 injured, many by gunshots, in clashes between security forces and supporters of ousted prime minister Sheikh Hasina in Gopalganj and Madaripur, The Business Standard reported on Sunday. Border guards (BGB) moved on Sunday morning to clear an Awami League \"lockdown\" blockade on the Dhaka–Barishal highway at Tekerhat, setting off new chases; residents stayed indoors and police issued no statement.",
+    "At least nine people have been killed, six in Gopalganj and three in Madaripur, and more than 50 injured, many by gunshots, in clashes between security forces and supporters of ousted prime minister Sheikh Hasina, Dhaka Tribune reports. More than 2,000 security personnel have been deployed in Gopalganj. Border guards (BGB) moved on Sunday morning to clear an Awami League \"lockdown\" blockade on the Dhaka–Barishal highway at Tekerhat, setting off new chases. Hasina, from exile, alleges 12 of her supporters were killed. Prime Minister Tarique Rahman has urged Bangladeshis to unite against \"fascist forces\", a reference to the Awami League.",
     "Supporters are blocking roads to back Hasina's promised return from exile in India by 31 December; she was sentenced to death in absentia over the 2024 crackdown."
    ],
    "whats_new": "The toll rose to eight on Sunday as border guards moved to clear highway blockades and clashes resumed.",
@@ -620,6 +730,11 @@
     }
    ],
    "links": [
+    {
+     "outlet": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/nation/428067/death-toll-from-gopalganj-madaripur-clashes-rises",
+     "title": "Death toll from Gopalganj-Madaripur clashes rises to nine"
+    },
     {
      "outlet": "The Business Standard",
      "url": "https://www.tbsnews.net/bangladesh/least-8-killed-gopalganj-madaripur-clashes-awami-league-lockdown-continues-1637881"
@@ -664,7 +779,7 @@
     "source": "Source: The Business Standard, 20 Dec"
    },
    "published": "2026-12-19T16:07:00Z",
-   "updated": "2026-12-20T05:32:00Z",
+   "updated": "2026-12-20T17:10:00Z",
    "updates": [
     {
      "time": "2026-12-20T01:07:00Z",
@@ -793,15 +908,15 @@
   {
    "id": "crimean-bridge-200-drones-missiles-aksyonov",
    "kicker": "Europe · Russia–Ukraine war",
-   "status": "New",
+   "status": "Developing",
    "region": "europe",
    "score": 22,
-   "title": "Crimea's head says Ukraine fired 200 drones and missiles at the Crimean Bridge",
+   "title": "Kyiv says strikes damaged Crimean Bridge rail span and halted all traffic to Crimea",
    "facts": [
-    "Crimea's Moscow-installed head Sergei Aksyonov said on Sunday morning that Ukrainian forces attacked the Crimean Bridge with more than 200 drones and missiles and that vehicle traffic was suspended. Suburban trains between Kerch and Taman also stopped. Russian outlets report no confirmed new damage or casualties, and Kyiv had not commented in the sources reviewed.",
-    "Road traffic on the bridge has been closed since Ukrainian strikes on 16–17 November damaged the road span; Russia opened a terrorism case. After an attack on 18 December, Deputy Prime Minister Marat Khusnullin said there was no critical damage. Russia's Transport Ministry is now inspecting the structures."
+    "Ukraine's General Staff says a multi-stage operation brought more than 20 strikes on the railway section of the Crimean Bridge, damaging an arch, a support pillar, a structural joint and tracks, and that \"all transport links\" to Crimea are halted. Defence Minister Yevhenii Khmara said the bridge belongs \"at the bottom of the Black Sea\". Crimea's Moscow-installed head Sergei Aksyonov said earlier on Sunday that Ukraine fired more than 200 drones and missiles at the bridge and that vehicle traffic and suburban trains were suspended. Russia has not commented on Kyiv's damage claim, and the damage has not been independently confirmed.",
+    "Road traffic has been closed since Ukrainian strikes on 16–17 November damaged the road span; Russia opened a terrorism case. After an attack on 18 December, Deputy Prime Minister Marat Khusnullin said there was no critical damage and Russia's Transport Ministry said rail services had resumed."
    ],
-   "whats_new": "On Sunday morning, Crimea's head said Ukraine hit the bridge with over 200 drones and missiles, halting rail traffic.",
+   "whats_new": "On Sunday, Kyiv said more than 20 strikes damaged the bridge's rail span and halted all transport links to Crimea.",
    "views": [
     {
      "who": "Russian officials and media (TASS, Kommersant):",
@@ -837,9 +952,24 @@
        "title": "Part of Crimean Bridge collapses after second Ukrainian attack in two days"
       }
      ]
+    },
+    {
+     "who": "Ukrainian government (General Staff, Defence Ministry):",
+     "view": "present the strikes as a deliberate, multi-stage operation that has cut Crimea's transport links; no independent confirmation yet.",
+     "links": [
+      {
+       "outlet": "The Moscow Times",
+       "url": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"
+      }
+     ]
     }
    ],
    "links": [
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579",
+     "title": "New Ukrainian strikes halt transport across Crimean Bridge, Kyiv says"
+    },
     {
      "outlet": "Kommersant",
      "url": "https://www.kommersant.ru/doc/9203779",
@@ -876,7 +1006,13 @@
     "credit": "NASA / Wikimedia Commons, public domain"
    },
    "published": "2026-12-20T07:08:00Z",
-   "updated": "2026-12-20T07:08:00Z"
+   "updated": "2026-12-20T17:10:00Z",
+   "updates": [
+    {
+     "time": "2026-12-20T07:08:00Z",
+     "text": "On Sunday morning, Crimea's head said Ukraine hit the bridge with over 200 drones and missiles, halting rail traffic."
+    }
+   ]
   },
   {
    "id": "taiwan-rejects-trump-chips-made-in-china",
@@ -1089,11 +1225,11 @@
    "id": "west-bengal-chinakuri-coal-mine-blast-dead",
    "score": 26,
    "kicker": "Asia · India",
-   "status": "Day 6",
+   "status": "Day 8",
    "region": "asia",
    "title": "Toll reaches 42 in West Bengal coal mine blast as the Centre orders a safety inquiry",
    "facts": [
-    "An explosion on the evening of Sunday 13 December in the Chinakuri No. 3 underground coal mine near Asansol, in West Bengal's Paschim Bardhaman district, has killed 42 miners, according to Siasat and Singapore's CNA. Of the 42, 23 bodies have been brought to the surface and 19 have been located but not yet recovered; Eastern Coalfields' chairman said 56 people were inside when the blast happened. Army divers joined the search on Sunday, and rescue paused for about 12 hours on 18 December when an exhaust fan failed.",
+    "An explosion on the evening of Sunday 13 December in the Chinakuri No. 3 underground coal mine near Asansol, in West Bengal's Paschim Bardhaman district, has killed at least 42 miners, according to Eastern Coalfields (ECL). On Sunday the 35th body was brought to the surface; ECL says 16 more are still to be located, and army divers have joined a rescue hampered by flooding in the deepest workings. Some outlets, citing AFP, put the toll at 50 with about eight missing, and families have been told to prepare for the worst. Police have caught the mine's original managing director, Abodh Thakur, and are seeking director Alok Agarwal.",
     "On Friday 18 December the federal government announced a high-level panel to examine the cause, whether safety rules were followed, whether gas monitoring and ventilation were adequate, and any lapses by management, contractors or supervisors; it must report within 15 days. Carbon monoxide and methane built up after the blast damaged the main ventilation fan, and the mine has a single entry point. It belongs to Eastern Coalfields Ltd, part of Coal India, and is run with a private partner under a revenue-sharing deal. Police have made arrests and issued look-out notices for two company directors; police used a baton charge on protesting families, and the coal minister announced a nationwide mine-safety audit."
    ],
    "views": [
@@ -1132,6 +1268,11 @@
     }
    ],
    "links": [
+    {
+     "outlet": "Business Standard",
+     "url": "https://www.business-standard.com/india-news/india-news-chinakuri-coal-mine-blast-35-bodies-recovered-bengal-cm-arrests-rescue-126122000212_1.html",
+     "title": "Bengal mine disaster: 35 bodies retrieved, search on for company director"
+    },
     {
      "outlet": "Siasat",
      "url": "https://www.siasat.com/high-level-panel-to-probe-bengal-mine-blast-that-claimed-42-lives-3603482/",
@@ -1173,7 +1314,7 @@
     "credit": "Jayantamitra980 / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-20T06:07:00Z",
-   "updated": "2026-12-20T08:07:00Z"
+   "updated": "2026-12-20T17:10:00Z"
   },
   {
    "id": "sudan-kigali-truce-drone-strikes",
@@ -1966,7 +2107,7 @@
    "id": "sara-duterte-impeachment-verdict-senate-thursday",
    "score": 23,
    "kicker": "Southeast Asia · Philippines",
-   "status": "Marcos to name successor",
+   "status": "Marcos names VP Monday",
    "title": "Marcos to pick new vice-president after Duterte's removal",
    "whats_new": "On Friday Sara Duterte said she accepts the Senate verdict, calling herself a \"private citizen fighting politicians\", and has not decided on a legal challenge.",
    "facts": [
@@ -2069,7 +2210,7 @@
     "credit": "Photo: Bagoto / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-16T06:07:00Z",
-   "updated": "2026-12-19T16:07:00Z",
+   "updated": "2026-12-20T17:10:00Z",
    "updates": [
     {
      "time": "2026-12-18T05:22:00Z",
@@ -3804,6 +3945,183 @@
  ],
  "roundup": [
   {
+   "id": "iran-safadasht-car-blast-kills-tech-manager",
+   "where": "Iran",
+   "region": "mena",
+   "title": "Car blast west of Tehran kills a tech-firm manager and his driver",
+   "text": "A vehicle exploded in Safadasht, about 65 km west of Tehran, killing a senior manager at a private knowledge-based company and his driver. Tasnim and Fars call it a targeted assassination; no official has confirmed that or named a suspect, and the judiciary has ordered an investigation. Tehran has blamed Israel for earlier killings of scientists during the war.",
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination",
+     "title": "Explosion near Tehran kills two in suspected assassination"
+    }
+   ],
+   "place": {
+    "lon": 50.9,
+    "lat": 35.65,
+    "label": "Safadasht",
+    "span": 6,
+    "highlight": [
+     "Iran"
+    ],
+    "secondary": [
+     "Iraq"
+    ]
+   },
+   "countries": [
+    "Iran"
+   ],
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/iran-safadasht-car-blast-kills-tech-manager.jpg",
+    "caption": "Tehran skyline (archive photo)",
+    "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "basra-ports-drone-hits-tanker-sht2",
+   "where": "Iraq",
+   "region": "mena",
+   "title": "Drone hits tanker at Iraq's Basra loading area; no casualties",
+   "text": "A drone struck the Marshall Islands-flagged tanker SHT2 at the ship-to-ship loading area off Basra, and debris hit the Panama-flagged Ophelia 1, Iraq's military media office says. No casualties were reported and nobody has claimed the attack, which follows other tanker strikes this month.",
+   "links": [
+    {
+     "outlet": "gCaptain",
+     "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+     "title": "Two oil tankers struck by drone at Iraq's Basra ports"
+    }
+   ],
+   "place": {
+    "lon": 48.6,
+    "lat": 29.9,
+    "label": "Basra",
+    "span": 7,
+    "highlight": [
+     "Iraq"
+    ],
+    "secondary": [
+     "Iran",
+     "Kuwait"
+    ]
+   },
+   "countries": [
+    "Iraq"
+   ],
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/basra-ports-drone-hits-tanker-sht2.jpg",
+    "caption": "Basra port area (archive photo)",
+    "credit": "File:Basra city.jpg / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "id": "pakistan-four-nationals-killed-sistan-baluchestan",
+   "where": "Iran · Pakistan",
+   "region": "mena",
+   "title": "Four Pakistanis killed in attack in Iran's Sistan-Baluchestan",
+   "text": "Gunmen killed four Pakistani citizens and wounded two in the village of Darkas in south-eastern Iran on Saturday night, Pakistan's Foreign Office says. Islamabad asks Tehran for a thorough investigation, has sought consular access to the injured and is arranging the return of the bodies; no group has claimed the attack.",
+   "links": [
+    {
+     "outlet": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/pakistan/pakistan-says-four-nationals-killed-two-injured-in-attack-southeast-iran-3010586",
+     "title": "Pakistan says four nationals killed, two injured in attack in southeast Iran"
+    }
+   ],
+   "place": {
+    "lon": 60.9,
+    "lat": 27.2,
+    "label": "Sistan-Baluchestan",
+    "span": 9,
+    "highlight": [
+     "Iran"
+    ],
+    "secondary": [
+     "Pakistan"
+    ]
+   },
+   "countries": [
+    "Iran",
+    "Pakistan"
+   ],
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z"
+  },
+  {
+   "id": "thailand-koh-kam-migrants-found-ransom-claims",
+   "where": "Thailand",
+   "region": "asia",
+   "title": "Over 120 Rohingya and other migrants found on uninhabited Thai island",
+   "text": "Thai police found 42 migrants on Koh Kam off Krabi on Saturday and 80 more on Sunday, Bangladeshis, Myanmar nationals and Rohingya. Two Bangladeshi men who escaped a nearby camp say they were lured with job offers and held for ransom with more than 170 others; police are screening for trafficking, have filed no charges and are widening the search to other islands.",
+   "links": [
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.com/world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-3017156",
+     "title": "Over 120 migrants from Myanmar, Bangladesh found on Thai island"
+    }
+   ],
+   "place": {
+    "lon": 98.9,
+    "lat": 8.0,
+    "label": "Krabi coast",
+    "span": 6,
+    "highlight": [
+     "Thailand"
+    ],
+    "secondary": [
+     "Malaysia",
+     "Myanmar"
+    ]
+   },
+   "countries": [
+    "Thailand",
+    "Myanmar",
+    "Bangladesh"
+   ],
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/thailand-koh-kam-migrants-found-ransom-claims.jpg",
+    "caption": "Coast near Krabi (archive photo)",
+    "credit": "kallerna / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "us-senate-blocks-ndaa-first-time-65-years",
+   "where": "United States",
+   "region": "americas",
+   "title": "US Senate blocks $1.15tn defence bill for the first time in 65 years",
+   "text": "The Senate voted 56–42 to advance the annual defence authorisation bill, four short of the 60 needed. Democrats object in part to the cost and length of the US campaign against Iran, launched without congressional approval; Republican leaders wanted it passed before Democrats take control of Congress on 3 January. The Senate separately renewed FISA Section 702 surveillance powers 73–25.",
+   "links": [
+    {
+     "outlet": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/u-senate-blocks-1-15-105523260.html",
+     "title": "U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal"
+    }
+   ],
+   "place": {
+    "lon": -77.01,
+    "lat": 38.89,
+    "label": "Washington",
+    "span": 12,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "countries": [
+    "United States of America"
+   ],
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/us-senate-blocks-ndaa-first-time-65-years.jpg",
+    "caption": "The US Capitol, seat of the Senate (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
    "id": "iran-shuts-government-tuesday-fuel",
    "where": "Iran",
    "region": "mena",
@@ -4052,7 +4370,12 @@
      "Poland"
     ]
    },
-   "region": "europe"
+   "region": "europe",
+   "image": {
+    "file": "images/orlen-cyberattack-lithuania-stations.jpg",
+    "caption": "Orlen petrol station (archive photo)",
+    "credit": "orlen.pl / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "kosovo-parliament-brawl-haradinaj-detained",
@@ -4284,7 +4607,12 @@
      "Nauru"
     ]
    },
-   "region": "oceania"
+   "region": "oceania",
+   "image": {
+    "file": "images/australia-nauru-offshore-detention-cost.jpg",
+    "caption": "Nauru (archive photo)",
+    "credit": "Sean Kelleher from Melbourne, Australia / Wikimedia Commons, CC BY-SA 2.0"
+   }
   },
   {
    "id": "australia-bondi-royal-commission-74-recommendations",
@@ -5027,6 +5355,40 @@
  ],
  "swiss": [
   {
+   "id": "valais-fmep-it-provider-cyberattack-20000-emails",
+   "where": "Valais",
+   "region": "home",
+   "title": "Hackers steal data of Valais police, judges and civil servants from IT provider",
+   "text": "The Valais federation of magistrates, teachers and civil servants says an attack on its IT provider exposed names, birth dates, addresses and in some cases job titles; hackers claim 20,000 email addresses, over 500 of them police. The group Ven0m claims it, per a monitoring site; the federation says no payment data or passwords were taken and has filed a criminal complaint.",
+   "links": [
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/world/europe/switzerland-cyberattack-targets-police-officers-judges-and-officials-1.500790538",
+     "title": "Switzerland cyberattack exposes sensitive data of police, judges and officials"
+    }
+   ],
+   "place": {
+    "lon": 7.6,
+    "lat": 46.2,
+    "label": "Valais",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": [
+     "France",
+     "Italy"
+    ]
+   },
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/valais-fmep-it-provider-cyberattack-20000-emails.jpg",
+    "caption": "Sion, Valais (archive photo)",
+    "credit": "Christian David / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
    "id": "wetzikon-hospital-bankruptcy",
    "where": "Health",
    "text": "A court opened bankruptcy proceedings against Wetzikon hospital (900 staff) after creditors rejected its rescue plan.",
@@ -5402,6 +5764,37 @@
  ],
  "local": [
   {
+   "id": "vevey-zonca-elected-municipality",
+   "where": "Vevey",
+   "region": "home",
+   "title": "Greens' Valérie Zonca wins Vevey executive seat in run-off",
+   "text": "Valérie Zonca of the Greens won the second round of the by-election with 1,912 votes (49.1%), ahead of the PLR's Anna Iamartino-Sica (1,504, 38.7%) and Karine Römer of Vevey Libre (438, 11.3%); turnout was 28%. She takes the seat left by Green Alexandra Melchior, who resigned this summer, keeping the left's majority.",
+   "links": [
+    {
+     "outlet": "Bluewin",
+     "url": "https://www.bluewin.ch/fr/infos/politique/val-rie-zonca-lue-la-municipalit-de-vevey-li.3721163",
+     "lang": "French",
+     "title": "Valérie Zonca élue à la Municipalité de Vevey"
+    }
+   ],
+   "place": {
+    "lon": 6.84,
+    "lat": 46.46,
+    "label": "Vevey",
+    "span": 4,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/vevey-zonca-elected-municipality.jpg",
+    "caption": "Vevey on Lake Geneva (archive photo)",
+    "credit": "Foto-Falk / Wikimedia Commons, CC BY 3.0"
+   }
+  },
+  {
    "id": "lausanne-gen-z-demonstration-riot",
    "where": "Unrest",
    "text": "About 100 people at an unauthorised \"Gen Z\" march smashed shops, cars and buses on Saturday; police fired rubber bullets.",
@@ -5489,7 +5882,12 @@
      "Switzerland"
     ]
    },
-   "region": "home"
+   "region": "home",
+   "image": {
+    "file": "images/lausanne-renens-tram-50000-passengers.jpg",
+    "caption": "Public transport in the Lausanne area (archive photo)",
+    "credit": "Smiley.toerist / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "vaud-budget-final-vote-tuesday",
@@ -5779,6 +6177,105 @@
   }
  ],
  "colombia": [
+  {
+   "id": "quinchia-irra-massacre-eight-dead",
+   "where": "Risaralda",
+   "region": "americas",
+   "title": "Gunmen kill eight and wound five at Irra in Quinchía, Risaralda",
+   "text": "Armed men in a vehicle opened fire on about 30 people gathered after nightspots closed in the Irra district of Quinchía, on the Manizales–Medellín road, early on Sunday. Indepaz counts eight dead and calls it the 122nd massacre of 2026, pointing to the Clan del Golfo and local gangs; the army has reinforced the area and no official toll or suspect has been announced.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/20/8-personas-fueron-asesinadas-en-un-ataque-armado-en-quinchia-risaralda/",
+     "lang": "Spanish",
+     "title": "8 personas fueron asesinadas en un ataque armado en Quinchía, Risaralda"
+    }
+   ],
+   "place": {
+    "lon": -75.73,
+    "lat": 5.34,
+    "label": "Quinchía",
+    "span": 5,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/quinchia-irra-massacre-eight-dead.jpg",
+    "caption": "Pereira, capital of Risaralda (archive photo)",
+    "credit": "SebastianJPereira / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "catatumbo-drone-explosions-tibu-el-tarra",
+   "where": "Norte de Santander",
+   "region": "americas",
+   "title": "Drone blasts hit Tibú and El Tarra in Catatumbo; three wounded",
+   "text": "Fourteen explosions shook Campo Dos, a rural area of Tibú, on Saturday night, and drones dropped four devices on a house at Filo El Gringo in El Tarra, wounding three people, the Personería says. Reports differ on injuries in Tibú and nobody has claimed the attacks; a rights representative attributes drone use in the area to the ELN and Farc dissidents.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/20/reportan-14-explosiones-en-tibu-y-ataque-con-drones-deja-tres-heridos-en-el-tarra/",
+     "lang": "Spanish",
+     "title": "Reportan 14 explosiones en Tibú y ataque con drones deja tres heridos en El Tarra"
+    }
+   ],
+   "place": {
+    "lon": -72.73,
+    "lat": 8.63,
+    "label": "Tibú",
+    "span": 5,
+    "highlight": [
+     "Colombia"
+    ],
+    "secondary": [
+     "Venezuela"
+    ]
+   },
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/catatumbo-drone-explosions-tibu-el-tarra.jpg",
+    "caption": "Tibú, Norte de Santander (archive photo)",
+    "credit": "Julianruizp / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "us-senate-rejects-morris-colombia-ambassador",
+   "where": "Washington · Bogotá",
+   "region": "americas",
+   "title": "US Senate rejects Nate Morris as ambassador to Colombia, 54–44",
+   "text": "The Senate voted 54–44 on Sunday against Kentucky businessman Nate Morris, Trump's June pick for Bogotá; Democrats, independents and seven Republicans opposed him. The Senate Foreign Relations Committee had approved him in November, which President De la Espriella welcomed, and the White House can now renominate him or choose someone else. Hugo Guevara remains chargé d'affaires.",
+   "links": [
+    {
+     "outlet": "Forbes Colombia",
+     "url": "https://forbes.co/2026/12/20/actualidad/senado-de-ee-uu-rechaza-la-nominacion-de-nate-morris-como-embajador-en-colombia/",
+     "lang": "Spanish",
+     "title": "Senado de EE. UU. rechaza la nominación de Nate Morris como embajador en Colombia"
+    }
+   ],
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 8,
+    "highlight": [
+     "Colombia"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/us-senate-rejects-morris-colombia-ambassador.jpg",
+    "caption": "The US Capitol, seat of the Senate (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
   {
    "id": "colombia-ley-de-rescate-plenaries",
    "where": "Congress",
