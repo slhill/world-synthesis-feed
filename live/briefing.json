@@ -5,9 +5,112 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T18:07:00Z"
+  "updated": "2026-12-20T19:08:00Z"
  },
  "stories": [
+  {
+   "id": "gulf-tanker-attacks-iraq-halts-basra-pumping",
+   "score": 34,
+   "region": "mena",
+   "kicker": "Middle East · Gulf shipping",
+   "status": "Developing",
+   "title": "Iraq halts Basra crude pumping after drone strikes on tankers as Iran reports Hormuz blasts",
+   "dek": "Attacks on tankers from the Iraqi coast to the Strait of Hormuz are now an almost daily event, with no one claiming the Basra strikes.",
+   "facts": [
+    "Basra Oil Company temporarily stopped pumping crude on Sunday after drones hit tankers in the ship-to-ship loading area off Iraq's Basra ports, according to sources cited by Reuters and Al Jazeera. A drone hit the funnel of the Marshall Islands-flagged SHT2 and debris fell on the Panama-flagged Ophelia 1; no crew were hurt. Iraq's government called the attacks a serious violation of its sovereignty and an attempt to disrupt oil exports, and promised to find and prosecute those responsible. Its security media cell has not named an attacker, and the UK maritime trade office separately reported a tanker hit by an unknown projectile south of Al Faw. The strikes are the third such incident near Basra since 15 December.",
+    "In the Strait of Hormuz, the Revolutionary Guards navy says two more tankers it calls \"violators\" caught fire after hitting naval mines, four since early Saturday; it gave no ship names. The claim is unverified: AFP found no confirmed case of a ship striking a mine among about 200 attacks it reviewed, and analysts say the damage looks more like drone or missile hits. Iran has stepped up attacks on tankers carrying Gulf oil since the US imposed a naval blockade on its ports, and Al Jazeera counted at least eight tankers hit in 24 hours on 16–17 December, the most in one day since the war began on 28 February."
+   ],
+   "views": [
+    {
+     "who": "Iraqi government:",
+     "view": "condemns the strikes as a breach of sovereignty aimed at its oil exports, while declining to say who launched them.",
+     "links": [
+      {
+       "outlet": "Yahoo News Canada (Euronews)",
+       "url": "https://ca.news.yahoo.com/drone-strike-halts-oil-pumping-180432127.html",
+       "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz"
+      }
+     ]
+    },
+    {
+     "who": "Press TV (Iranian state) and Fars (IRGC-linked):",
+     "view": "present the Hormuz fires as mine strikes on tankers breaking Iran's maritime rules, and Fars calls the Basra ships Emirati vessels tied to a US \"plan to smuggle oil\"; none of this is independently verified.",
+     "links": [
+      {
+       "outlet": "Press TV (state)",
+       "url": "https://www.presstv.co.uk/Detail/2026/12/19/783584/two-more-oil-tankers-violating-irans-regulations-suffer-explosions-in-strait-of-hormuz-irgc-navy",
+       "title": "Two more violating oil tankers strike mines, catch fire in Strait of Hormuz: IRGC Navy"
+      }
+     ]
+    },
+    {
+     "who": "Al Jazeera (Qatar):",
+     "view": "ties the surge in attacks to Iran's response to the US blockade of its oil and records the damage to Gulf-produced crude exports.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+       "title": "Iran attacks most tankers in single day since start of war"
+      }
+     ]
+    },
+    {
+     "who": "Wire services and maritime analysts (Reuters, AFP):",
+     "view": "report that no party has claimed the Basra drone strikes and question the Guards' explanation that mines caused the Hormuz blasts.",
+     "links": [
+      {
+       "outlet": "Al Jazeera (citing Reuters)",
+       "url": "https://tilt.now/news/story/2026-12-20-iraq-halts-crude-oil-pumping-after-drone-attacks-on-basra-03s8i1h47hhcw2ndc3w3celcv",
+       "title": "Iraq halts crude oil pumping after drone attacks on Basra tankers"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Yahoo News Canada (Euronews)",
+     "url": "https://ca.news.yahoo.com/drone-strike-halts-oil-pumping-180432127.html",
+     "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz"
+    },
+    {
+     "outlet": "Press TV (state)",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/19/783584/two-more-oil-tankers-violating-irans-regulations-suffer-explosions-in-strait-of-hormuz-irgc-navy",
+     "title": "Two more violating oil tankers strike mines, catch fire in Strait of Hormuz: IRGC Navy"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+     "title": "Iran attacks most tankers in single day since start of war"
+    },
+    {
+     "outlet": "gCaptain",
+     "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+     "title": "Two oil tankers struck by drone at Iraq's Basra ports"
+    }
+   ],
+   "place": {
+    "lon": 50.0,
+    "lat": 28.5,
+    "label": "Basra and the Gulf",
+    "span": 14,
+    "highlight": [
+     "Iraq"
+    ],
+    "secondary": [
+     "Iran",
+     "Kuwait",
+     "Saudi Arabia"
+    ]
+   },
+   "whats_new": "On Sunday, Iraq halted crude pumping at Basra after drones hit two tankers, while Iran's Guards reported two more tanker fires in the Strait of Hormuz.",
+   "image": {
+    "file": "images/gulf-tanker-attacks-iraq-halts-basra-pumping.jpg",
+    "caption": "Basra port area (archive photo)",
+    "credit": "File:Basra city.jpg / Wikimedia Commons, public domain"
+   },
+   "published": "2026-12-20T19:08:00Z",
+   "updated": "2026-12-20T19:08:00Z"
+  },
   {
    "id": "sudan-army-gedaref-ethiopia-nyala-drones",
    "score": 33,
@@ -587,102 +690,6 @@
    }
   },
   {
-   "id": "lebanon-hezbollah-beirut-rally-no-limits",
-   "kicker": "Middle East · Lebanon",
-   "status": "Developing",
-   "title": "Two killed by gunfire as Hezbollah supporters pack central Beirut",
-   "facts": [
-    "Supporters of Hezbollah converged on central Beirut on Sunday in the largest rally of a protest campaign now in its third week, many bused in from the group's strongholds. A security source cited by Al-Monitor put the crowd at about 200,000; Hezbollah-aligned Press TV speaks of \"hundreds of thousands\", and no independent count is available. Marchers chanted against Prime Minister Nawaf Salam and President Joseph Aoun, and Naim Qassem said the movement would go on \"without limits\" until its aims are met, calling it peaceful and demanding the expulsion of US ambassador Michel Issa.",
-    "As the rally broke up, unidentified gunmen opened fire near marchers passing a Sunni-majority district of the city. Two security officials told Al-Monitor that two people were killed, a man at the scene and a woman who died later, and five were wounded; it was unclear what set off the shooting or whether the victims were protesters. The army says it arrested a shooter and deployed to secure the area, and Salam ordered a judge to open a swift investigation, warning that anyone involved faces the \"harshest punishment\".",
-    "The campaign began after the cabinet referred a seized half-tonne shipment of explosives to a special criminal court. Hezbollah says the explosives were meant for use against Israeli forces in the south and demands their return, the release of detainees and a reversal of the government's ban on its military activity. Salam says the government is open to dialogue but will not reverse its decisions; Aoun has urged protesters to lift road closures, including on the airport road. Hezbollah's main political allies stayed away."
-   ],
-   "views": [
-    {
-     "who": "Hezbollah and allied media (Press TV, Iranian state):",
-     "view": "present the rally as a defence of the Shia community's existence against decisions taken under US and Israeli pressure, and stress the size of the turnout.",
-     "links": [
-      {
-       "outlet": "Press TV (state)",
-       "url": "https://www.presstv.co.uk/Detail/2026/12/20/783650/thousands-rally-in-beirut-in-support-of-hezbollah-amid-tensions-with-government",
-       "title": "Hundreds of thousands flood Beirut in massive show of support for Hezbollah"
-      }
-     ]
-    },
-    {
-     "who": "Lebanese government and its backers (via AP):",
-     "view": "say disarming all non-state groups is needed to rebuild state authority, point to the road closures hurting people of every sect, and note that Hezbollah's allies stayed away.",
-     "links": [
-      {
-       "outlet": "AP",
-       "url": "https://www.clickorlando.com/news/world/2026/12/20/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/",
-       "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
-      }
-     ]
-    },
-    {
-     "who": "Regional press (Al-Monitor, Asharq Al-Awsat):",
-     "view": "follow the standoff as a test of whether the cabinet can enforce its weapons decisions without clashing with the army or Hezbollah's street.",
-     "links": [
-      {
-       "outlet": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
-       "title": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'"
-      },
-      {
-       "outlet": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/node/5352002",
-       "title": "Hezbollah supporters hold fresh anti-govt rally in central Beirut"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
-     "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut"
-    },
-    {
-     "outlet": "AP",
-     "url": "https://www.clickorlando.com/news/world/2026/12/20/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/",
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
-    },
-    {
-     "outlet": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
-     "title": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'"
-    },
-    {
-     "outlet": "Press TV (state)",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/20/783650/thousands-rally-in-beirut-in-support-of-hezbollah-amid-tensions-with-government",
-     "title": "Hundreds of thousands flood Beirut in massive show of support for Hezbollah"
-    }
-   ],
-   "place": {
-    "lon": 35.5,
-    "lat": 33.89,
-    "label": "Beirut",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ],
-    "secondary": [
-     "Israel",
-     "Syria"
-    ]
-   },
-   "region": "mena",
-   "score": 27,
-   "published": "2026-12-20T14:07:00Z",
-   "updated": "2026-12-20T17:10:00Z",
-   "image": {
-    "file": "images/lebanon-hezbollah-beirut-rally-no-limits.jpg",
-    "caption": "Skyline of Beirut (archive photo)",
-    "credit": "Richardsaad75 / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "whats_new": "On Sunday afternoon, gunfire killed two people as the Hezbollah rally broke up; the army says it has arrested a shooter."
-  },
-  {
    "id": "bangladesh-hasina-supporters-clashes-gopalganj",
    "score": 27,
    "kicker": "Asia · Bangladesh",
@@ -795,6 +802,102 @@
     "caption": "Aerial view of Dhaka, Bangladesh's capital (archive photo)",
     "credit": "Sifat777 / Wikimedia Commons, CC BY-SA 4.0"
    }
+  },
+  {
+   "id": "lebanon-hezbollah-beirut-rally-no-limits",
+   "kicker": "Middle East · Lebanon",
+   "status": "Developing",
+   "title": "Two killed by gunfire as Hezbollah supporters pack central Beirut",
+   "facts": [
+    "Supporters of Hezbollah converged on central Beirut on Sunday in the largest rally of a protest campaign now in its third week, many bused in from the group's strongholds. A security source cited by Al-Monitor put the crowd at about 200,000; Hezbollah-aligned Press TV speaks of \"hundreds of thousands\", and no independent count is available. Marchers chanted against Prime Minister Nawaf Salam and President Joseph Aoun, and Naim Qassem said the movement would go on \"without limits\" until its aims are met, calling it peaceful and demanding the expulsion of US ambassador Michel Issa.",
+    "As the rally broke up, unidentified gunmen opened fire near marchers passing a Sunni-majority district of the city. Two security officials told Al-Monitor that two people were killed, a man at the scene and a woman who died later, and five were wounded; it was unclear what set off the shooting or whether the victims were protesters. The army says it arrested a shooter and deployed to secure the area, and Salam ordered a judge to open a swift investigation, warning that anyone involved faces the \"harshest punishment\".",
+    "The campaign began after the cabinet referred a seized half-tonne shipment of explosives to a special criminal court. Hezbollah says the explosives were meant for use against Israeli forces in the south and demands their return, the release of detainees and a reversal of the government's ban on its military activity. Salam says the government is open to dialogue but will not reverse its decisions; Aoun has urged protesters to lift road closures, including on the airport road. Hezbollah's main political allies stayed away."
+   ],
+   "views": [
+    {
+     "who": "Hezbollah and allied media (Press TV, Iranian state):",
+     "view": "present the rally as a defence of the Shia community's existence against decisions taken under US and Israeli pressure, and stress the size of the turnout.",
+     "links": [
+      {
+       "outlet": "Press TV (state)",
+       "url": "https://www.presstv.co.uk/Detail/2026/12/20/783650/thousands-rally-in-beirut-in-support-of-hezbollah-amid-tensions-with-government",
+       "title": "Hundreds of thousands flood Beirut in massive show of support for Hezbollah"
+      }
+     ]
+    },
+    {
+     "who": "Lebanese government and its backers (via AP):",
+     "view": "say disarming all non-state groups is needed to rebuild state authority, point to the road closures hurting people of every sect, and note that Hezbollah's allies stayed away.",
+     "links": [
+      {
+       "outlet": "AP",
+       "url": "https://www.clickorlando.com/news/world/2026/12/20/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/",
+       "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
+      }
+     ]
+    },
+    {
+     "who": "Regional press (Al-Monitor, Asharq Al-Awsat):",
+     "view": "follow the standoff as a test of whether the cabinet can enforce its weapons decisions without clashing with the army or Hezbollah's street.",
+     "links": [
+      {
+       "outlet": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+       "title": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'"
+      },
+      {
+       "outlet": "Asharq Al-Awsat",
+       "url": "https://english.aawsat.com/node/5352002",
+       "title": "Hezbollah supporters hold fresh anti-govt rally in central Beirut"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+     "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut"
+    },
+    {
+     "outlet": "AP",
+     "url": "https://www.clickorlando.com/news/world/2026/12/20/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/",
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
+    },
+    {
+     "outlet": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+     "title": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'"
+    },
+    {
+     "outlet": "Press TV (state)",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/20/783650/thousands-rally-in-beirut-in-support-of-hezbollah-amid-tensions-with-government",
+     "title": "Hundreds of thousands flood Beirut in massive show of support for Hezbollah"
+    }
+   ],
+   "place": {
+    "lon": 35.5,
+    "lat": 33.89,
+    "label": "Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Israel",
+     "Syria"
+    ]
+   },
+   "region": "mena",
+   "score": 27,
+   "published": "2026-12-20T14:07:00Z",
+   "updated": "2026-12-20T17:10:00Z",
+   "image": {
+    "file": "images/lebanon-hezbollah-beirut-rally-no-limits.jpg",
+    "caption": "Skyline of Beirut (archive photo)",
+    "credit": "Richardsaad75 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "whats_new": "On Sunday afternoon, gunfire killed two people as the Hezbollah rally broke up; the army says it has arrested a shooter."
   },
   {
    "id": "ecuador-el-nino-floods-63-dead",
@@ -2674,7 +2777,12 @@
      "United States of America"
     ]
    },
-   "region": "americas"
+   "region": "americas",
+   "image": {
+    "file": "images/wall-street-best-week-anthropic-2-trillion.jpg",
+    "caption": "Wall Street, New York (archive photo)",
+    "credit": "Ajay Suresh / Wikimedia Commons, CC BY 4.0"
+   }
   },
   {
    "id": "smi-options-expiry-franc-firms",
@@ -2705,7 +2813,12 @@
      "Switzerland"
     ]
    },
-   "region": "home"
+   "region": "home",
+   "image": {
+    "file": "images/smi-options-expiry-franc-firms.jpg",
+    "caption": "Zurich's old town (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "id": "eacop-first-ugandan-oil-tanga",
@@ -2733,7 +2846,12 @@
      "Uganda"
     ]
    },
-   "region": "africa"
+   "region": "africa",
+   "image": {
+    "file": "images/eacop-first-ugandan-oil-tanga.jpg",
+    "caption": "Tanga, Tanzania (archive photo)",
+    "credit": "Halidtz / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "us-senate-chip-export-bills-nvidia-scandal",
@@ -2882,7 +3000,12 @@
      "Greenland"
     ]
    },
-   "region": "world"
+   "region": "world",
+   "image": {
+    "file": "images/narwhals-arctic-diet-overlap-japan.jpg",
+    "caption": "Narwhals (archive photo)",
+    "credit": "пресс-служба ПАО \"Газпром нефть\" / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "baja-california-double-subduction-japan",
@@ -3000,43 +3123,6 @@
     "file": "images/iran-safadasht-car-blast-kills-tech-manager.jpg",
     "caption": "Tehran skyline (archive photo)",
     "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "basra-ports-drone-hits-tanker-sht2",
-   "where": "Iraq",
-   "region": "mena",
-   "title": "Drone hits tanker at Iraq's Basra loading area; no casualties",
-   "text": "A drone struck the Marshall Islands-flagged tanker SHT2 at the ship-to-ship loading area off Basra, and debris hit the Panama-flagged Ophelia 1, Iraq's military media office says. No casualties were reported and nobody has claimed the attack, which follows other tanker strikes this month.",
-   "links": [
-    {
-     "outlet": "gCaptain",
-     "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
-     "title": "Two oil tankers struck by drone at Iraq's Basra ports"
-    }
-   ],
-   "place": {
-    "lon": 48.6,
-    "lat": 29.9,
-    "label": "Basra",
-    "span": 7,
-    "highlight": [
-     "Iraq"
-    ],
-    "secondary": [
-     "Iran",
-     "Kuwait"
-    ]
-   },
-   "countries": [
-    "Iraq"
-   ],
-   "published": "2026-12-20T17:10:00Z",
-   "updated": "2026-12-20T17:10:00Z",
-   "image": {
-    "file": "images/basra-ports-drone-hits-tanker-sht2.jpg",
-    "caption": "Basra port area (archive photo)",
-    "credit": "File:Basra city.jpg / Wikimedia Commons, public domain"
    }
   },
   {
@@ -3717,584 +3803,6 @@
     "caption": "Mount Hermon area (archive photo)",
     "credit": "Almog / Wikimedia Commons, public domain"
    }
-  },
-  {
-   "id": "haiti-election-security-cep",
-   "where": "Haiti",
-   "text": "PM Alix Didier Fils-Aimé promised security for 2027 elections and the electoral council named a new executive director, as Le Nouvelliste reported its historic offices looted; judges want new penal codes due on 1 January delayed.",
-   "countries": [
-    "Haiti"
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Haiti's prime minister promises security for 2027 elections",
-   "place": {
-    "lon": -72.3,
-    "lat": 18.55,
-    "label": "Port-au-Prince",
-    "span": 6,
-    "highlight": [
-     "Haiti"
-    ]
-   },
-   "image": {
-    "file": "images/haiti-election-security-cep.jpg",
-    "caption": "Port-au-Prince (archive photo)",
-    "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class M / Wikimedia Commons, public domain"
-   },
-   "region": "americas"
-  },
-  {
-   "id": "canada-carney-us-auto-tariff-threat",
-   "where": "Canada",
-   "text": "Mark Carney said Canada will not rush into a bad deal as Washington threatens 50% tariffs on Canadian auto parts from 1 January.",
-   "countries": [
-    "Canada"
-   ],
-   "links": [
-    {
-     "outlet": "CP24",
-     "url": "https://www.cp24.com/news/canada/2026/12/16/prime-minister-carney-to-address-reporters-in-year-end-news-conference/"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Carney says Canada will not rush into a bad deal as Washington threatens 50% tariffs",
-   "place": {
-    "lon": -75.7,
-    "lat": 45.4,
-    "label": "Ottawa",
-    "span": 40,
-    "highlight": [
-     "Canada"
-    ],
-    "secondary": [
-     "United States of America"
-    ]
-   },
-   "image": {
-    "file": "images/canada-carney-us-auto-tariff-threat.jpg",
-    "caption": "Parliament Hill, Ottawa (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "americas"
-  },
-  {
-   "id": "mangione-federal-sentence-425-months",
-   "where": "United States",
-   "text": "A federal judge sentenced Luigi Mangione to 425 months for stalking linked to the 2024 killing of UnitedHealthcare's chief executive; his state murder trial opens on 9 February.",
-   "countries": [
-    "United States of America"
-   ],
-   "links": [
-    {
-     "outlet": "Northeastern Global News",
-     "url": "https://news.northeastern.edu/2026/12/18/luigi-mangione-federal-stalking-sentence/"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Mangione gets 425 months in federal prison for stalking",
-   "place": {
-    "lon": -74.0,
-    "lat": 40.75,
-    "label": "New York",
-    "span": 8,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "image": {
-    "file": "images/mangione-federal-sentence-425-months.jpg",
-    "caption": "Manhattan skyline (archive photo)",
-    "credit": "Dllu / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "region": "americas"
-  },
-  {
-   "id": "france-cost-of-living-protests-december-19",
-   "where": "France",
-   "text": "About 70,000 police are deployed for Saturday's \"Act X\" of cost-of-living protests, with marches banned in city centres and Macron chairing a defence council on Friday; turnout has fallen since up to 800,000 marched on 17 October.",
-   "countries": [
-    "France"
-   ],
-   "links": [
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/18/macron-convenes-defence-council-before-saturdays-nationwide-cost-of-living-protests"
-    },
-    {
-     "outlet": "Noovo (AFP)",
-     "url": "https://www.noovo.info/nouvelles/international/article/colere-sociale-nombreux-appels-a-manifester-en-france-le-19-decembre/",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "70,000 police deployed for Saturday's cost-of-living protests across France",
-   "place": {
-    "lon": 2.35,
-    "lat": 48.86,
-    "label": "Paris",
-    "span": 9,
-    "highlight": [
-     "France"
-    ]
-   },
-   "image": {
-    "file": "images/france-cost-of-living-protests-december-19.jpg",
-    "caption": "The Eiffel Tower seen from Paris (archive photo)",
-    "credit": "Yann Caradec from Paris, France / Wikimedia Commons, CC BY-SA 2.0"
-   },
-   "region": "europe"
-  },
-  {
-   "id": "finland-vornanen-expulsion-signal-hacking",
-   "where": "Finland",
-   "text": "MPs cleared the way to expel ex-Finns Party MP Timo Vornanen over a 2024 shooting, as Helsinki accused Russian intelligence of targeting officials' Signal accounts and the central bank warned debt may top 100% of GDP.",
-   "countries": [
-    "Finland"
-   ],
-   "links": [
-    {
-     "outlet": "Yle",
-     "url": "https://yle.fi/a/74-20263170"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Finnish MPs clear the way to expel ex-Finns Party MP Vornanen",
-   "place": {
-    "lon": 24.94,
-    "lat": 60.17,
-    "label": "Helsinki",
-    "span": 9,
-    "highlight": [
-     "Finland"
-    ]
-   },
-   "image": {
-    "file": "images/finland-vornanen-expulsion-signal-hacking.jpg",
-    "caption": "Helsinki, Finland (archive photo)",
-    "credit": "Michal Pise, Michal.Pise / Wikimedia Commons, CC BY 2.0"
-   },
-   "region": "europe"
-  },
-  {
-   "id": "hungary-lifts-veto-ukraine-moldova-clusters",
-   "where": "Hungary",
-   "text": "Péter Magyar lifted Hungary's veto on opening the last EU accession clusters for Ukraine and Moldova after Kyiv passed a minority-rights law.",
-   "countries": [
-    "Hungary",
-    "Ukraine",
-    "Moldova"
-   ],
-   "links": [
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Hungary lifts its veto on opening EU accession clusters for Ukraine and Moldova",
-   "place": {
-    "lon": 19.04,
-    "lat": 47.5,
-    "label": "Budapest",
-    "span": 12,
-    "highlight": [
-     "Hungary"
-    ],
-    "secondary": [
-     "Ukraine",
-     "Moldova"
-    ]
-   },
-   "image": {
-    "file": "images/hungary-lifts-veto-ukraine-moldova-clusters.jpg",
-    "caption": "Budapest, Hungary (archive photo)",
-    "credit": "Kilyann Le Hen / Wikimedia Commons, CC BY 4.0"
-   },
-   "region": "europe"
-  },
-  {
-   "id": "serbia-eu-aid-baric-election",
-   "where": "Serbia",
-   "text": "The EU pledged €60m to rebuild after the Barič explosives-plant disaster, which killed 16, as Aleksandar Vučić took over his SNS party a week before the 27 December presidential vote; acting president Aleksandar Čupić convened the security council.",
-   "countries": [
-    "Serbia"
-   ],
-   "links": [
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/18/diplomatic-make-ups-and-political-break-ups-2026-thats-a-wrap"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "EU pledges €60m to rebuild after Serbia's Barič explosives-plant disaster",
-   "place": {
-    "lon": 20.0,
-    "lat": 44.3,
-    "label": "Barič",
-    "span": 7,
-    "highlight": [
-     "Serbia"
-    ]
-   },
-   "image": {
-    "file": "images/serbia-eu-aid-baric-election.jpg",
-    "caption": "Barič, Belgrade, Serbia (archive photo)",
-    "credit": "Bjoertvedt / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "region": "europe"
-  },
-  {
-   "id": "georgia-online-media-regulation",
-   "where": "Georgia",
-   "text": "Speaker Shalva Papuashvili said Georgia may regulate online media with 15,000+ followers, citing a new Danish law; Georgia ranks 135th in RSF's press-freedom index, Denmark 4th.",
-   "countries": [
-    "Georgia"
-   ],
-   "links": [
-    {
-     "outlet": "OC Media",
-     "url": "https://oc-media.org/georgian-dream-floats-new-regulations-for-online-media/"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Georgia's parliament speaker says online media with 15,000+ followers may be regulated",
-   "place": {
-    "lon": 44.8,
-    "lat": 41.7,
-    "label": "Tbilisi",
-    "span": 8,
-    "highlight": [
-     "Georgia"
-    ]
-   },
-   "image": {
-    "file": "images/georgia-online-media-regulation.jpg",
-    "caption": "Tbilisi, Georgia (archive photo)",
-    "credit": "Alexey Komarov / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "region": "europe"
-  },
-  {
-   "id": "drc-suspends-tv5monde-tshisekedi-probe",
-   "where": "DR Congo",
-   "text": "Kinshasa suspended TV5Monde over its report on a Belgian money-laundering probe into President Tshisekedi's family; Belgian prosecutors confirmed October searches but called a reported €446m seizure inaccurate, and Congolese analysts questioned whether the ban is proportionate.",
-   "countries": [
-    "Dem. Rep. Congo"
-   ],
-   "links": [
-    {
-     "outlet": "Koaci",
-     "url": "https://www.koaci.com/article/2026/12/16/congo-rdc/politique/rdc-belgique-la-justice-belge-dement-les-revelations-sur-une-fortune-de-446-millions-deuros-liee-a-la-famille-tshisekedi_203753.html",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "DR Congo suspends TV5Monde over report on probe into President Tshisekedi",
-   "place": {
-    "lon": 15.3,
-    "lat": -4.32,
-    "label": "Kinshasa",
-    "span": 14,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ]
-   },
-   "image": {
-    "file": "images/drc-suspends-tv5monde-tshisekedi-probe.jpg",
-    "caption": "Kinshasa (archive photo)",
-    "credit": "Francis Shok Mweze / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "region": "africa"
-  },
-  {
-   "id": "iraq-takes-jurf-al-sakhar",
-   "where": "Iraq",
-   "text": "Iraqi forces took control of Jurf al-Sakhar, held by Kataib Hezbollah since 2014, as its fighters withdrew; Prime Minister Ali al-Zaidi made the first visit there by an Iraqi premier, and Basra signed oil deals with Chevron and ExxonMobil.",
-   "countries": [
-    "Iraq"
-   ],
-   "links": [
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/18/al-zaidi-arrives-in-jurf-al-sakhar-on-first-visit-by-an-iraqi-pm-since-2014/"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Iraqi forces take control of Jurf al-Sakhar from Kataib Hezbollah",
-   "place": {
-    "lon": 44.2,
-    "lat": 32.9,
-    "label": "Jurf al-Sakhar",
-    "span": 7,
-    "highlight": [
-     "Iraq"
-    ]
-   },
-   "image": {
-    "file": "images/iraq-takes-jurf-al-sakhar.jpg",
-    "caption": "Babil Governorate, Iraq (archive photo)",
-    "credit": "James K. McGann / Wikimedia Commons, CC0"
-   },
-   "region": "mena"
-  },
-  {
-   "id": "iran-says-us-arming-dissidents-weapons",
-   "where": "Iran",
-   "text": "State media say nearly 500 smuggled weapons were seized in a month and accuse the US of arming dissidents, as Trump says he needs the defence bill to \"finish the job\" with Iran.",
-   "countries": [
-    "Iran"
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Iran says it seized nearly 500 smuggled weapons and accuses the US of arming dissidents",
-   "place": {
-    "lon": 51.4,
-    "lat": 35.7,
-    "label": "Tehran",
-    "span": 16,
-    "highlight": [
-     "Iran"
-    ]
-   },
-   "image": {
-    "file": "images/iran-says-us-arming-dissidents-weapons.jpg",
-    "caption": "Tehran skyline (archive photo)",
-    "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "mena"
-  },
-  {
-   "id": "houthis-claim-riyadh-refinery-strike",
-   "where": "Saudi Arabia · Yemen",
-   "text": "The Houthis claimed strikes on refineries in Riyadh and Jazan and an Eastern Province gas plant on Friday; Saudi Arabia did not confirm damage.",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Houthis claim strikes on Saudi refineries and a gas facility",
-   "place": {
-    "lon": 46.7,
-    "lat": 24.7,
-    "label": "Riyadh",
-    "span": 18,
-    "highlight": [
-     "Saudi Arabia"
-    ],
-    "secondary": [
-     "Yemen"
-    ]
-   },
-   "image": {
-    "file": "images/houthis-claim-riyadh-refinery-strike.jpg",
-    "caption": "Riyadh Metro, Saudi Arabia (archive photo)",
-    "credit": "Saudi Press Agency (SPA) / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "region": "mena"
-  },
-  {
-   "id": "pakistan-kp-ordinances-speaker-immunity",
-   "where": "Pakistan",
-   "text": "Ordinances stripping the Khyber Pakhtunkhwa speaker of immunity from arrest were tabled in the Senate; a minister said the assembly will return after governor's rule but the PTI government will not, as the PTI demands proof that detained leaders are alive.",
-   "countries": [
-    "Pakistan"
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Pakistan's Khyber Pakhtunkhwa tables ordinances stripping the speaker of arrest immunity",
-   "place": {
-    "lon": 71.5,
-    "lat": 34.0,
-    "label": "Peshawar",
-    "span": 8,
-    "highlight": [
-     "Pakistan"
-    ]
-   },
-   "image": {
-    "file": "images/pakistan-kp-ordinances-speaker-immunity.jpg",
-    "caption": "Islamia College in Peshawar (archive photo)",
-    "credit": "Zafarmaini / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "region": "asia"
-  },
-  {
-   "id": "japan-security-documents-approved",
-   "where": "Japan",
-   "text": "Sanae Takaichi's cabinet approved a ¥66.3tn five-year defence build-up and a 2027 decision on nuclear-powered submarines; Beijing calls it \"neo-militarism\".",
-   "countries": [
-    "Japan"
-   ],
-   "links": [
-    {
-     "outlet": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Japan's cabinet approves a ¥66.3tn five-year defence build-up",
-   "place": {
-    "lon": 139.7,
-    "lat": 35.7,
-    "label": "Tokyo",
-    "span": 12,
-    "highlight": [
-     "Japan"
-    ]
-   },
-   "image": {
-    "file": "images/japan-security-documents-approved.jpg",
-    "caption": "Tokyo (archive photo)",
-    "credit": "Morio / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "asia"
-  },
-  {
-   "id": "thailand-tourist-entry-fee-450-baht",
-   "where": "Thailand",
-   "text": "The cabinet approved a flat 450-baht entry fee for foreign tourists, expected to raise 14.9bn baht a year, as preparations continue for Queen Sirikit's funeral processions.",
-   "countries": [
-    "Thailand"
-   ],
-   "links": [
-    {
-     "outlet": "Bernama (state)",
-     "url": "https://www.bernama.com/en/news.php?id=2648610"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Thailand's cabinet approves a flat 450-baht entry fee for foreign tourists",
-   "place": {
-    "lon": 100.5,
-    "lat": 13.75,
-    "label": "Bangkok",
-    "span": 10,
-    "highlight": [
-     "Thailand"
-    ]
-   },
-   "image": {
-    "file": "images/thailand-tourist-entry-fee-450-baht.jpg",
-    "caption": "The Grand Palace in Bangkok (archive photo)",
-    "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY 2.0"
-   },
-   "region": "asia"
-  },
-  {
-   "id": "fiji-first-referendum-constitution",
-   "where": "Fiji",
-   "text": "Sitiveni Rabuka secured the votes for Fiji's first national referendum, on amending the 2013 constitution, due early next year.",
-   "countries": [
-    "Fiji"
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T06:07:00Z",
-   "title": "Fiji's Rabuka secures the votes for the country's first national referendum",
-   "place": {
-    "lon": 178.0,
-    "lat": -18.1,
-    "label": "Suva",
-    "span": 8,
-    "highlight": [
-     "Fiji"
-    ]
-   },
-   "image": {
-    "file": "images/fiji-first-referendum-constitution.jpg",
-    "caption": "Suva, Fiji (archive photo)",
-    "credit": "Maksym Kozlenko / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "region": "oceania"
-  },
-  {
-   "id": "armenia-turkey-border-roadmap-tripp-stake",
-   "where": "Armenia",
-   "region": "europe",
-   "countries": [
-    "Armenia",
-    "Turkey"
-   ],
-   "title": "Pashinyan says Armenia and Turkey agree a roadmap to open their border",
-   "text": "Prime Minister Nikol Pashinyan said a roadmap for opening the Armenia–Turkey border has been agreed, tied to Turkey joining the TRIPP transit route. The government also approved a stake in TRIPP Development, with Armenia holding 26% and the US side 74%.",
-   "links": [
-    {
-     "outlet": "JAMnews",
-     "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-14-18-december-2026/",
-     "title": "Armenia, Azerbaijan and Georgia: top stories, 14–18 December 2026"
-    }
-   ],
-   "place": {
-    "lon": 44.5,
-    "lat": 40.18,
-    "label": "Yerevan",
-    "span": 6,
-    "highlight": [
-     "Armenia"
-    ],
-    "secondary": [
-     "Turkey",
-     "Azerbaijan"
-    ]
-   },
-   "image": {
-    "file": "images/armenia-turkey-border-roadmap-tripp-stake.jpg",
-    "caption": "Yerevan (archive photo)",
-    "credit": "Սէրուժ Ուրիշեան (Serouj Ourishian) / Wikimedia Commons, CC BY 4.0"
-   },
-   "published": "2026-12-19T07:07:00Z",
-   "updated": "2026-12-19T07:07:00Z"
-  },
-  {
-   "id": "georgia-court-deliberates-opposition-party-ban",
-   "where": "Georgia",
-   "region": "europe",
-   "countries": [
-    "Georgia"
-   ],
-   "title": "Georgia's Constitutional Court begins deliberating ruling party's bid to ban five opposition parties",
-   "text": "The court finished hearings on the Georgian Dream petition and started deliberations; critics call the case part of a crackdown on dissent. Separately, opposition leader Nika Melia is due to be released from prison.",
-   "links": [
-    {
-     "outlet": "JAMnews",
-     "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-14-18-december-2026/",
-     "title": "Armenia, Azerbaijan and Georgia: top stories, 14–18 December 2026"
-    }
-   ],
-   "place": {
-    "lon": 44.8,
-    "lat": 41.7,
-    "label": "Tbilisi",
-    "span": 8,
-    "highlight": [
-     "Georgia"
-    ]
-   },
-   "image": {
-    "file": "images/georgia-court-deliberates-opposition-party-ban.jpg",
-    "caption": "Tbilisi (archive photo)",
-    "credit": "Alexey Komarov / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-19T07:07:00Z",
-   "updated": "2026-12-19T07:07:00Z"
   },
   {
    "id": "thiam-pdci-presidency-annulled-court-abidjan",
@@ -5508,43 +5016,6 @@
     "credit": "Junior Segura fotografía / Wikimedia Commons, CC0"
    },
    "region": "americas"
-  },
-  {
-   "id": "yumbo-army-patrol-blast-soldier-killed",
-   "where": "Security",
-   "region": "americas",
-   "title": "Blast near army base in Yumbo kills one soldier and wounds at least three",
-   "text": "An explosive device hit an Army vehicle leaving the El Trébol base in Yumbo, Valle del Cauca, on Thursday morning; the Army confirmed one soldier dead and three wounded, and the health office treated at least 12 people. No group has claimed it and the mayor says early checks ruled out a drone; President Abelardo De La Espriella said those responsible \"will pay\".",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "lang": "Spanish",
-     "title": "Explosive attack near military base in Yumbo leaves one soldier dead",
-     "url": "https://infobae.com/colombia/2026/12/17/atentado-con-explosivos-cerca-a-canton-militar-en-yumbo-valle-del-cauca-dejo-un-militar-muerto-esto-se-sabe"
-    },
-    {
-     "outlet": "El Tiempo",
-     "lang": "Spanish",
-     "title": "President announces offensive against those responsible for Yumbo attack",
-     "url": "https://www.eltiempo.com/colombia/cali/presidente-abelardo-de-la-espriella-anuncia-ofensiva-contra-responsables-de-atentado-en-yumbo-no-quedara-sin-respuesta-3610085"
-    }
-   ],
-   "place": {
-    "lon": -76.49,
-    "lat": 3.58,
-    "label": "Yumbo",
-    "span": 7,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-17T18:07:00Z",
-   "updated": "2026-12-17T18:07:00Z",
-   "image": {
-    "file": "images/yumbo-army-patrol-blast-soldier-killed.jpg",
-    "caption": "Yumbo area (archive photo)",
-    "credit": "Jdmacarenoq / Wikimedia Commons, CC BY-SA 4.0"
-   }
   }
  ],
  "markets": [
