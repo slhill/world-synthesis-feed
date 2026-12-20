@@ -143,86 +143,6 @@
    "updates.4.text": "El miércoles se escucharon los alegatos finales, un día antes de la votación del veredicto en el Senado."
   }
  },
- "national-council-eu-package-referendum": {
-  "src": "28b2a9eac7b66594",
-  "text": {
-   "where": "Suiza–UE",
-   "text": "Tras 35 horas de debate, el Consejo Nacional votó 104-93 que el nuevo paquete de acuerdos con la UE solo se someta a referéndum facultativo decidido por el pueblo, y no a la doble mayoría de pueblo y cantones que quiere el Consejo de los Estados; respaldó la vía bilateral por 112 a 81.",
-   "title": "El Consejo Nacional respalda el referéndum facultativo para el paquete Suiza-UE, por 104 votos a 93",
-   "place.label": "Berna",
-   "image.caption": "El Palacio Federal en Berna (foto de archivo)"
-  }
- },
- "switzerland-eu-cohesion-contribution": {
-  "src": "024fcdea5d6869d1",
-  "text": {
-   "where": "Parlamento",
-   "text": "El Parlamento aprobó 3.300 millones de francos para la cohesión de la UE: 2.000 millones más 273 millones para migración durante 2030-2036, y un pago único de 1.000 millones para cubrir los años hasta que se apliquen los acuerdos. El Consejo Nacional votó 118-76, con el UDC en contra.",
-   "title": "El Parlamento aprueba 3.300 millones de francos para la cohesión de la UE, con el UDC en contra",
-   "place.label": "Berna",
-   "image.caption": "El Palacio Federal en Berna (foto de archivo)"
-  }
- },
- "axpo-cyberattack": {
-  "src": "1c22d44a1bf3c612",
-  "text": {
-   "where": "Energía",
-   "text": "Axpo, la mayor empresa energética de Suiza, sufrió un ciberataque que afectó a varios países; la red y las centrales no se vieron afectadas. La oficina federal de ciberseguridad advirtió el mismo día de un aumento de los ataques impulsados por IA.",
-   "title": "Axpo, la mayor empresa energética suiza, sufre un ciberataque en varios países",
-   "place.label": "Baden",
-   "image.caption": "Central eléctrica suiza (foto de archivo)"
-  }
- },
- "vaud-budget-second-reading": {
-  "src": "5e6b15c1d92a792e",
-  "text": {
-   "where": "Gran Consejo",
-   "text": "En la segunda lectura del presupuesto de 2027 (déficit de 356 millones de francos), los diputados redujeron a la mitad el recorte del programa «Impulsion» del CHUV, hasta 3 millones, rechazaron un recorte de 4 millones a la atención a domicilio y añadieron más de 9 millones para la enseñanza superior. La votación final es el martes.",
-   "title": "El Parlamento vaudois reduce a la mitad el recorte al CHUV en la segunda lectura del presupuesto 2027",
-   "place.label": "Lausana",
-   "image.caption": "Lausana, sede del gobierno vaudois (foto de archivo)"
-  }
- },
- "lausanne-cites-last-issue": {
-  "src": "aaab0e83ac7f1190",
-  "text": {
-   "where": "Medios",
-   "text": "Lausanne Cités, el semanario gratuito repartido a domicilio desde 1980, publica hoy su último número tras no encontrar comprador. Su plantilla culpa a un modelo totalmente gratuito agotado, no a la falta de lectores.",
-   "title": "El semanario gratuito Lausanne Cités publica su último número tras 46 años",
-   "place.label": "Lausana",
-   "image.caption": "Lausana (foto de archivo)"
-  }
- },
- "tl-lausanne-cyberattack": {
-  "src": "ab05f98e0277323d",
-  "text": {
-   "where": "Transporte",
-   "text": "Un ciberataque contra la tl ha dejado sin información en tiempo real para los viajeros ni servicios de atención al cliente desde el martes por la tarde; los autobuses y el metro circulan con normalidad.",
-   "title": "Un ciberataque deja sin información a los viajeros de la empresa de transportes de Lausana tl",
-   "place.label": "Lausana",
-   "image.caption": "Transporte público de Lausana (foto de archivo)"
-  }
- },
- "pacto-historico-alternative-rescue-law": {
-  "src": "11c7f1406b81592b",
-  "text": {
-   "where": "Oposición",
-   "text": "El Pacto Histórico, de izquierda, presentó su propia versión, que recauda 18,1 billones de pesos en 2027 de los ingresos altos y la banca y eleva el umbral del impuesto de renta a 77,9 millones de pesos.",
-   "title": "El Pacto Histórico de Colombia presenta una «Ley de Rescate» rival que grava los ingresos altos y a los bancos",
-   "place.label": "Bogotá",
-   "image.caption": "El Capitolio Nacional, en Bogotá (foto de archivo)"
-  }
- },
- "colombia-china-gifts-row": {
-  "src": "a5c8d05b98adfc67",
-  "text": {
-   "where": "Diplomacia",
-   "text": "La cancillería protestó ante el embajador de China después de que el expresidente Gustavo Petro repartiera 600 regalos de Navidad «donados por China»; la embajada dice que entrega regalos a través de todos los partidos.",
-   "title": "Colombia protesta ante el embajador chino por los 600 regalos de Navidad de Petro",
-   "place.label": "Bogotá",
-   "image.caption": "Bogotá (foto de archivo)"
-  }
- },
  "colombia_line": {
   "src": "01210abaf1322212",
   "text": {
@@ -477,11 +397,12 @@
   }
  },
  "colombia-ley-de-rescate-plenaries": {
-  "src": "29f5aae66e93b8e3",
+  "src": "86726da95812967a",
   "text": {
    "where": "Congreso",
-   "title": "El recaudo de la Ley de Rescate se reduce mientras el Congreso corre hacia el lunes",
-   "text": "El recaudo esperado de la Ley de Rescate se ha reducido de 80 billones a 53 billones de pesos tras los cambios, según el ministro de Hacienda; las sesiones extra terminan el lunes.",
+   "text": "Ambas cámaras aprobaron la Ley de Rescate, que revive un impuesto al patrimonio; el pleno del Senado debate esta noche la conciliación, antes de que terminen las sesiones el lunes.",
+   "whats_new": "Ambas cámaras aprobaron el proyecto, la Cámara revivió un impuesto al patrimonio y la conciliación en plenaria está fijada para la noche del domingo.",
+   "title": "Los recaudos de la Ley de Rescate se reducen mientras el Congreso corre hacia el lunes",
    "place.label": "Bogotá",
    "image.caption": "Capitolio Nacional en la Plaza de Bolívar, Bogotá (foto de archivo)"
   }
@@ -823,27 +744,28 @@
   }
  },
  "israel-anti-arab-riots-netanyahu-rally": {
-  "src": "7840f38f67d88370",
+  "src": "7e3478b8779fdf0a",
   "text": {
    "kicker": "Oriente Medio · Israel",
    "status": "En desarrollo",
-   "title": "Netanyahu promete derribar a Eisenkot mientras la manifestación de Tel Aviv se vuelve violenta",
-   "facts.0": "Miles de manifestantes de derecha se concentraron el sábado en el centro de Tel Aviv, la mayor protesta hasta ahora contra el Gobierno del primer ministro Gadi Eisenkot. Cientos invadieron la autopista de Ayalon, cerrada al tráfico, donde según la policía lanzaron piedras y fuegos artificiales y encendieron hogueras; la policía usó un cañón de agua, seis agentes resultaron heridos y se suspendieron los servicios de tren. El ex primer ministro Benjamin Netanyahu, por retransmisión en directo, instó a sus seguidores a volver el próximo sábado hasta que derriben \"el gobierno del engaño\"; habló en contra de la violencia, pero no mencionó de forma específica los ataques contra ciudadanos árabes.",
-   "facts.1": "Eisenkot había advertido el viernes de que una \"violenta caza de brujas\" contra los ciudadanos árabes podría derivar en derramamiento de sangre. El martes se reúne con el presidente Trump.",
-   "whats_new": "La manifestación del sábado en Tel Aviv se volvió violenta y Netanyahu prometió protestas semanales hasta que caiga el Gobierno.",
-   "views.0.who": "Prensa israelí de centro (Times of Israel):",
-   "views.0.view": "trata la violencia como incitación racista.",
+   "title": "Netanyahu promete derribar a Eisenkot mientras una concentración en Tel Aviv se vuelve violenta",
+   "facts.0": "Miles de manifestantes de derecha se concentraron el sábado en el centro de Tel Aviv, la mayor protesta hasta ahora contra el gobierno del primer ministro Gadi Eisenkot; la AFP contó entre 7.000 y 8.000 personas al comienzo. Cientos invadieron la autopista Ayalón, cerrada al tráfico, donde según la policía lanzaron piedras y fuegos artificiales y encendieron hogueras; la policía usó cañones de agua y granadas aturdidoras, afirma que 29 agentes resultaron heridos y ha detenido a más de 20 personas, y se suspendieron los trenes. El ex primer ministro Benjamín Netanyahu, por transmisión en directo, calificó de ilegítimo al gobierno, instó a sus seguidores a volver el próximo sábado y dijo que «lucharemos en la Knéset, en las calles»; se pronunció contra la violencia, pero no señaló los ataques contra ciudadanos árabes. El ministro de Seguridad, Yair Golan, dijo que hay «una línea clara entre la protesta y el linchamiento».",
+   "facts.1": "Eisenkot había advertido el viernes de que una «caza de brujas violenta» contra los ciudadanos árabes podía derivar en un baño de sangre. El martes se reúne con el presidente Trump.",
+   "whats_new": "La concentración del sábado en Tel Aviv se volvió violenta y Netanyahu prometió protestas semanales hasta que caiga el gobierno.",
+   "views.0.who": "Prensa centrista israelí (Times of Israel):",
+   "views.0.view": "considera la violencia una incitación racista.",
    "views.1.who": "Prensa palestina (Al-Quds, opinión):",
-   "views.1.view": "ve un paso \"de la incitación retórica al racismo sobre el terreno\".",
+   "views.1.view": "ve un paso «de la incitación retórica al racismo sobre el terreno».",
    "views.2.who": "Prensa egipcia (Ahram Online):",
-   "views.2.view": "enmarca las protestas por sus cánticos antiárabes.",
+   "views.2.view": "enmarca las protestas por sus consignas antiárabes.",
+   "links.3.title": "Miles de personas participan en la mayor protesta hasta ahora contra el nuevo gobierno de Israel",
    "place.label": "Tel Aviv",
    "place.extra.0.label": "Jerusalén",
-   "timeline.0.text": "La primera concentración de la derecha bloquea Ayalon; 32 detenidos",
+   "timeline.0.text": "La primera concentración de la derecha bloquea el Ayalón; 32 detenidos",
    "timeline.1.text": "Disturbios a la entrada de Jerusalén; 11 detenidos",
-   "timeline.2.text": "La mayor concentración hasta ahora; cañón de agua en Ayalon",
-   "timeline.3.text": "Eisenkot debe reunirse con Trump",
-   "updates.0.text": "El sábado por la tarde, una concentración de miles de personas en Tel Aviv se volvió violenta y Netanyahu prometió seguir protestando hasta que caiga el Gobierno.",
+   "timeline.2.text": "La mayor concentración hasta ahora; 29 policías heridos, más de 20 detenidos",
+   "timeline.3.text": "Eisenkot se reunirá con Trump",
+   "updates.0.text": "El sábado por la tarde, una concentración de miles de personas en Tel Aviv se volvió violenta y Netanyahu prometió seguir protestando hasta que caiga el gobierno.",
    "image.caption": "Tel Aviv (foto de archivo)"
   }
  },
@@ -1285,21 +1207,21 @@
   }
  },
  "opinion.0": {
-  "src": "fb1c0e1562fff425",
+  "src": "bc4bb57c9d74ff91",
   "text": {
-   "field": "Rusia · Europa",
+   "field": "UE · TikTok",
    "where": "Prensa europea",
-   "title": "¿Se intensifica el enfrentamiento?",
-   "text": "El danés *Weekendavisen* advierte de que Moscú podría provocar una crisis en Kaliningrado para separar a Europa de EE. UU.; el sueco *Expressen* apoya operaciones cibernéticas conjuntas contra objetivos rusos; el rumano *Maszol* sostiene que el miedo a la guerra beneficia a todas las partes."
+   "title": "¿Una multa para una máquina tragaperras?",
+   "text": "Tras la multa de 1.910 millones de euros de Bruselas a TikTok por su diseño adictivo, Les Échos (Francia) compara la aplicación con una máquina tragaperras; Le Point duda de que algo vaya a cambiar; la ZDF alemana cita a una eurodiputada verde que considera pequeña la suma."
   }
  },
  "opinion.1": {
-  "src": "af0269377484f5c2",
+  "src": "b2f487d38d12e732",
   "text": {
-   "field": "Reino Unido",
-   "where": "Prensa irlandesa, alemana, italiana y británica",
-   "title": "El plan a diez años de Burnham",
-   "text": "*The Irish Times* elogia una «previsión encomiable»; el alemán *Die Zeit* dice que Burnham carece de mandato para la mayor parte; *Corriere della Sera* ve un choque constitucional por la Cámara de los Lores; *The Times* lo califica de sin presupuestar."
+   "field": "Euro · Billetes",
+   "where": "Prensa austriaca, alemana y polaca",
+   "title": "Aves en los nuevos billetes de euro",
+   "text": "Kurier (Austria) califica de sabio compromiso el diseño de aves y ríos; Die Welt (Alemania) dice que los billetes parecen dinero de juguete y alimentan los temores de un euro débil; Rzeczpospolita (Polonia) lo trata con humor."
   }
  },
  "israel-shell-undof-nepalese-peacekeepers-syria": {
@@ -1550,15 +1472,13 @@
   }
  },
  "lausanne-gen-z-demonstration-riot": {
-  "src": "34e87c496ba26bd1",
+  "src": "a0ad9545a3155393",
   "text": {
-   "where": "Lausana",
+   "where": "Disturbios",
+   "text": "Unas 100 personas en una marcha «Gen Z» no autorizada destrozaron comercios, coches y autobuses el sábado; la policía disparó balas de goma.",
    "title": "La policía dispara balas de goma cuando una marcha «Gen Z» no autorizada se vuelve violenta en Lausana",
-   "text": "Entre 400 y 550 personas participaron en una marcha no autorizada convocada en redes sociales; un pequeño grupo rompió escaparates y dañó vehículos. La policía usó gas lacrimógeno y balas de goma, y la fiscalía abrió una investigación por disturbios.",
-   "links.0.title": "Lausana: una manifestación juvenil degenera, la policía dispara balas de goma",
-   "links.1.title": "Lausana: una manifestación «Gen Z» degenera en disturbios",
    "place.label": "Lausana",
-   "image.caption": "Orilla del lago en Ouchy, Lausana (foto de archivo)"
+   "image.caption": "La ribera de Lausana en Ouchy (foto de archivo)"
   }
  },
  "wawrinka-farewell-geneva-palexpo": {
@@ -1838,6 +1758,207 @@
    "text": "Mark Carney dijo que un acuerdo para reducir los aranceles de EE. UU. está \"casi listo\", antes de que el 1 de enero entre en vigor un arancel del 50 % de EE. UU. a los automóviles canadienses.",
    "title": "Carney dice que un acuerdo arancelario con Washington está \"casi listo\"",
    "place.label": "Ottawa"
+  }
+ },
+ "crimean-bridge-200-drones-missiles-aksyonov": {
+  "src": "a315b29d4c97d082",
+  "text": {
+   "kicker": "Europa · Guerra Rusia-Ucrania",
+   "status": "Nuevo",
+   "title": "El jefe de Crimea dice que Ucrania lanzó 200 drones y misiles contra el puente de Crimea",
+   "facts.0": "Serguéi Aksiónov, jefe de Crimea designado por Moscú, dijo el domingo por la mañana que las fuerzas ucranianas atacaron el puente de Crimea con más de 200 drones y misiles y que se suspendió el tráfico de vehículos. También se detuvieron los trenes de cercanías entre Kerch y Taman. Los medios rusos no informan de nuevos daños ni víctimas confirmados, y Kiev no se había pronunciado en las fuentes consultadas.",
+   "facts.1": "El tráfico por carretera en el puente está cerrado desde que los ataques ucranianos del 16 y 17 de noviembre dañaron el tramo de la calzada; Rusia abrió una causa por terrorismo. Tras un ataque el 18 de diciembre, el viceprimer ministro Marat Jusnulin dijo que no había daños críticos. El Ministerio de Transporte ruso inspecciona ahora las estructuras.",
+   "whats_new": "El domingo por la mañana, el jefe de Crimea dijo que Ucrania golpeó el puente con más de 200 drones y misiles, lo que detuvo el tráfico ferroviario.",
+   "views.0.who": "Autoridades y medios rusos (TASS, Kommersant):",
+   "views.0.view": "Informan de la magnitud del ataque según Aksiónov y de la suspensión del tráfico ferroviario y por carretera, pero no confirman daños; recuerdan la causa por terrorismo abierta por los ataques de noviembre y la postura de Moscú de que el puente tiene uso civil.",
+   "views.0.links.0.title": "Fuerzas ucranianas golpean el puente de Crimea con 200 drones y misiles",
+   "views.1.who": "Medios ucranianos (Radio Svoboda, Armyinform):",
+   "views.1.view": "El Estado Mayor y el Servicio de Seguridad de Ucrania han presentado los ataques de noviembre como operaciones deliberadas contra el puente; informaciones anteriores citaban a Zelenski nombrando los drones y misiles empleados.",
+   "views.1.links.0.title": "El Estado Mayor y el SBU dan detalles de la operación contra el puente de Kerch",
+   "views.2.who": "Novaya Gazeta Europe (prensa rusa independiente, en el exilio):",
+   "views.2.view": "Documentó el derrumbe en noviembre de parte del tramo de carretera y las afirmaciones no verificadas sobre la magnitud de los daños.",
+   "views.2.links.0.title": "Se derrumba parte del puente de Crimea tras el segundo ataque ucraniano en dos días",
+   "links.0.title": "Fuerzas ucranianas golpean el puente de Crimea con 200 drones y misiles",
+   "links.1.title": "Fuerzas ucranianas atacaron el puente de Crimea",
+   "links.2.title": "Se derrumba parte del puente de Crimea tras el segundo ataque ucraniano en dos días",
+   "place.label": "Estrecho de Kerch",
+   "image.caption": "El puente de Crimea (foto de archivo)"
+  }
+ },
+ "jordan-hangs-nine-terrorism-karak-church": {
+  "src": "9f002282b3b84eec",
+  "text": {
+   "where": "Jordania",
+   "title": "Jordania ahorca a nueve por terrorismo, entre ellos tres por el ataque a la iglesia de Karak",
+   "text": "Jordania ejecutó el domingo a nueve hombres, entre ellos tres condenados por el tiroteo del 23 de octubre durante un funeral en una iglesia de Karak que mató a nueve personas; según Reuters, es la mayor ejecución masiva desde 2017. Otros seis fueron ahorcados en casos de terrorismo no relacionados.",
+   "links.0.title": "Jordania ahorca a nueve condenados por delitos de terrorismo",
+   "place.label": "Karak",
+   "image.caption": "Karak, Jordania (foto de archivo)"
+  }
+ },
+ "lampedusa-shipwreck-19-dead": {
+  "src": "2db618bac1feb033",
+  "text": {
+   "where": "Italia",
+   "text": "El balance del naufragio de una embarcación de migrantes procedente de Zuara, en Libia, que chocó contra las rocas frente a Lampedusa, subió a 19 muertos y 3 desaparecidos.",
+   "title": "El naufragio de Lampedusa deja ya 19 muertos y 3 desaparecidos",
+   "place.label": "Lampedusa"
+  }
+ },
+ "orlen-cyberattack-lithuania-stations": {
+  "src": "276f3a1cb2ac819e",
+  "text": {
+   "where": "Lituania · Polonia",
+   "text": "Un ciberataque contra el grupo polaco Orlen cerró sus 30 gasolineras en Lituania; siete habían reabierto el viernes.",
+   "title": "Un ciberataque contra Orlen cierra sus 30 gasolineras en Lituania",
+   "place.label": "Lituania"
+  }
+ },
+ "kosovo-parliament-brawl-haradinaj-detained": {
+  "src": "5c3336db917861fd",
+  "text": {
+   "where": "Kosovo",
+   "text": "El ex primer ministro Ramush Haradinaj fue detenido durante 48 horas tras golpear a un diputado en una pelea durante el debate presupuestario; miles de personas protestaron.",
+   "title": "El ex primer ministro Haradinaj, detenido 48 horas tras una pelea en el Parlamento de Kosovo",
+   "place.label": "Pristina"
+  }
+ },
+ "russia-named-war-dead-300000": {
+  "src": "f97f7c382ecb8b74",
+  "text": {
+   "where": "Rusia",
+   "text": "Mediazona y BBC Russian han identificado ya por su nombre a 300.131 soldados rusos muertos en Ucrania; el Kremlin pide «hacer caso omiso» de esos recuentos.",
+   "title": "Mediazona y BBC Russian identifican a 300.131 soldados rusos muertos en Ucrania",
+   "place.label": "Moscú"
+  }
+ },
+ "senegal-creditors-back-imf-programme": {
+  "src": "c53a19a2b2ec9fd3",
+  "text": {
+   "where": "Senegal",
+   "text": "Los acreedores oficiales pidieron al FMI que apruebe con rapidez un programa de unos 2.200 millones de dólares para Senegal, lastrado por la deuda.",
+   "title": "Los acreedores oficiales instan al FMI a aprobar un programa de 2.200 millones de dólares para Senegal",
+   "place.label": "Dakar"
+  }
+ },
+ "algeria-tebboune-no-afcon-bid": {
+  "src": "411628e29bd080cd",
+  "text": {
+   "where": "Argelia",
+   "text": "Tebboune descartó presentar una candidatura a la Copa Africana de Naciones y dijo que Argelia fue ignorada «con desprecio» en favor de Marruecos.",
+   "title": "Tebboune descarta que Argelia opte a organizar la Copa Africana de Naciones",
+   "place.label": "Argel"
+  }
+ },
+ "turkey-van-earthquake-5-7": {
+  "src": "c07a05de9da3fee4",
+  "text": {
+   "where": "Turquía",
+   "text": "Un terremoto de magnitud 5,7 en la provincia de Van hirió a cinco personas en la madrugada del domingo y fue seguido de 74 réplicas.",
+   "title": "Un terremoto de magnitud 5,7 en la provincia turca de Van deja cinco heridos",
+   "place.label": "Van"
+  }
+ },
+ "malaysia-caps-instant-payments-cyber-threat": {
+  "src": "eae752ddac431014",
+  "text": {
+   "where": "Malasia",
+   "text": "Los bancos limitaron las transferencias instantáneas a 10.000 ringgit desde el sábado como medida de precaución ante amenazas cibernéticas.",
+   "title": "Los bancos malasios limitan las transferencias instantáneas a 10.000 ringgit por amenazas cibernéticas",
+   "place.label": "Kuala Lumpur"
+  }
+ },
+ "australia-nauru-offshore-detention-cost": {
+  "src": "2a6ba20f125d0eed",
+  "text": {
+   "where": "Australia · Nauru",
+   "text": "Datos obtenidos por transparencia muestran que se gastaron 4.500 millones de dólares australianos en el procesamiento de solicitantes en Nauru en diez años, ahora unos 3,7 millones por detenido.",
+   "title": "La detención en Nauru ha costado a Australia 4.500 millones de dólares australianos en diez años",
+   "place.label": "Nauru"
+  }
+ },
+ "wetzikon-hospital-bankruptcy": {
+  "src": "49537ac41252b0a7",
+  "text": {
+   "where": "Salud",
+   "text": "Un tribunal abrió el procedimiento de quiebra contra el hospital de Wetzikon (900 empleados) después de que los acreedores rechazaran su plan de rescate.",
+   "title": "Un tribunal abre el procedimiento de quiebra contra el hospital de Wetzikon",
+   "place.label": "Wetzikon",
+   "image.caption": "Wetzikon (foto de archivo)"
+  }
+ },
+ "galaxus-customer-data-blackmail": {
+  "src": "2687f254f2eeea1f",
+  "text": {
+   "where": "Ciberdelincuencia",
+   "text": "Unos hackers afirman tener datos de 450.000 clientes de Digitec Galaxus y amenazan con publicarlos en Navidad si no se les paga.",
+   "title": "Hackers amenazan con publicar los datos de 450.000 clientes de Galaxus",
+   "place.label": "Zúrich"
+  }
+ },
+ "federal-council-health-cost-targets": {
+  "src": "e0f0e02d814cfdbf",
+  "text": {
+   "where": "Consejo Federal",
+   "text": "Berna limitó al 3 % anual el crecimiento del gasto del seguro obligatorio para 2028-2029.",
+   "title": "El Consejo Federal limita al 3 % anual el crecimiento del gasto del seguro de salud",
+   "place.label": "Berna"
+  }
+ },
+ "blatten-extra-federal-aid": {
+  "src": "e816bea8dbc43a83",
+  "text": {
+   "where": "Valais",
+   "text": "Berna propone entre 59 y 66 millones de francos suizos en ayuda adicional para Blatten, sepultada por el derrumbe de un glaciar.",
+   "title": "Berna propone entre 59 y 66 millones de francos de ayuda adicional para Blatten, golpeada por el glaciar",
+   "place.label": "Blatten",
+   "image.caption": "El valle de Lötschental (foto de archivo)"
+  }
+ },
+ "tl-cyberattack-customer-data-stolen": {
+  "src": "22fc5fca78eb8128",
+  "text": {
+   "where": "Transporte",
+   "text": "tl afirma que en su ciberataque se robaron identidades de clientes y datos de abonos, pero no datos bancarios.",
+   "title": "tl dice que en el ciberataque se robaron identidades de clientes, pero no datos bancarios",
+   "place.label": "Lausana",
+   "image.caption": "Lausana (foto de archivo)"
+  }
+ },
+ "lausanne-renens-tram-50000-passengers": {
+  "src": "437c0323b0ac66eb",
+  "text": {
+   "where": "Tranvía",
+   "text": "El nuevo tranvía Lausana–Renens transportó a 50.000 pasajeros en sus tres primeros días.",
+   "title": "El nuevo tranvía Lausana–Renens transporta a 50.000 pasajeros en tres días",
+   "place.label": "Renens"
+  }
+ },
+ "vaud-budget-final-vote-tuesday": {
+  "src": "12f64547fa5566e2",
+  "text": {
+   "where": "Gran Consejo",
+   "text": "El presupuesto de 2027 afronta el martes una votación final incierta; necesita 76 de los 150 votos.",
+   "title": "El presupuesto de Vaud para 2027 afronta el martes una votación final incierta",
+   "place.label": "Lausana"
+  }
+ },
+ "de-la-espriella-powers-restructure-state": {
+  "src": "8a92782ac6cdd593",
+  "text": {
+   "where": "Gobierno",
+   "text": "El Congreso dio al presidente De la Espriella seis meses para fusionar o suprimir entidades del Estado; un senador demandará.",
+   "title": "El Congreso da a De la Espriella seis meses para fusionar o suprimir entidades del Estado",
+   "place.label": "Bogotá"
+  }
+ },
+ "colombia-el-nino-december-heat-records": {
+  "src": "912f6a5c35fedc6b",
+  "text": {
+   "where": "Clima",
+   "text": "El calor de El Niño batió récords de diciembre: 41,2 °C en Natagaima y 33,1 °C en Medellín.",
+   "title": "El calor de El Niño bate récords de diciembre en Colombia",
+   "place.label": "Natagaima"
   }
  }
 }

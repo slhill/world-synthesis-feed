@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T06:09:00Z"
+  "updated": "2026-12-20T07:08:00Z"
  },
  "stories": [
   {
@@ -377,7 +377,7 @@
    "status": "Developing",
    "title": "Netanyahu vows to topple Eisenkot as Tel Aviv rally turns violent",
    "facts": [
-    "Thousands of right-wing protesters rallied in central Tel Aviv on Saturday, the largest protest yet against Prime Minister Gadi Eisenkot's government. Hundreds spilled onto the closed Ayalon highway, where police say they threw stones and fireworks and lit fires; police used a water cannon, six officers were hurt and train services were halted. Former prime minister Benjamin Netanyahu, by livestream, urged supporters back next Saturday until they bring down \"the government of deception\"; he spoke against violence but did not single out attacks on Arab citizens.",
+    "Thousands of right-wing protesters rallied in central Tel Aviv on Saturday, the largest protest yet against Prime Minister Gadi Eisenkot's government; AFP counted 7,000–8,000 at the start. Hundreds spilled onto the closed Ayalon highway, where police say they threw stones and fireworks and lit fires; police used water cannon and stun grenades, say 29 officers were injured and have arrested more than 20 people, and train services were halted. Former prime minister Benjamin Netanyahu, by livestream, called the government illegitimate, urged supporters back next Saturday and said \"we will fight in the Knesset, in the streets\"; he spoke against violence but did not single out attacks on Arab citizens. Security Minister Yair Golan said there is \"a clear line between protest and lynching\".",
     "Eisenkot had warned on Friday that a \"violent witch hunt\" against Arab citizens could lead to bloodshed. He meets President Trump on Tuesday."
    ],
    "whats_new": "Saturday's Tel Aviv rally turned violent and Netanyahu vowed weekly protests until the government falls.",
@@ -425,6 +425,11 @@
     {
      "outlet": "Al-Monitor (AFP)",
      "url": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-crackdown-after-racist-anti-arab-riot"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+     "title": "Thousands join Israel's biggest protest yet against new government"
     }
    ],
    "place": {
@@ -457,7 +462,7 @@
     },
     {
      "date": "19 Dec",
-     "text": "Largest rally yet; water cannon on Ayalon"
+     "text": "Largest rally yet; 29 police hurt, 20+ arrested"
     },
     {
      "date": "22 Dec",
@@ -465,7 +470,7 @@
     }
    ],
    "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-20T05:32:00Z",
+   "updated": "2026-12-20T07:08:00Z",
    "updates": [
     {
      "time": "2026-12-20T01:07:00Z",
@@ -690,6 +695,94 @@
     "caption": "Guayaquil, Ecuador (archive photo)",
     "credit": "Freddy eduardo / Wikimedia Commons, CC BY-SA 4.0"
    }
+  },
+  {
+   "id": "crimean-bridge-200-drones-missiles-aksyonov",
+   "kicker": "Europe · Russia–Ukraine war",
+   "status": "New",
+   "region": "europe",
+   "score": 22,
+   "title": "Crimea's head says Ukraine fired 200 drones and missiles at the Crimean Bridge",
+   "facts": [
+    "Crimea's Moscow-installed head Sergei Aksyonov said on Sunday morning that Ukrainian forces attacked the Crimean Bridge with more than 200 drones and missiles and that vehicle traffic was suspended. Suburban trains between Kerch and Taman also stopped. Russian outlets report no confirmed new damage or casualties, and Kyiv had not commented in the sources reviewed.",
+    "Road traffic on the bridge has been closed since Ukrainian strikes on 16–17 November damaged the road span; Russia opened a terrorism case. After an attack on 18 December, Deputy Prime Minister Marat Khusnullin said there was no critical damage. Russia's Transport Ministry is now inspecting the structures."
+   ],
+   "whats_new": "On Sunday morning, Crimea's head said Ukraine hit the bridge with over 200 drones and missiles, halting rail traffic.",
+   "views": [
+    {
+     "who": "Russian officials and media (TASS, Kommersant):",
+     "view": "Report the scale of the attack from Aksyonov and the halt to rail and road traffic, but give no confirmed damage; they recall the terrorism case over the November strikes and Moscow's line that the bridge serves civilians.",
+     "links": [
+      {
+       "outlet": "Kommersant",
+       "url": "https://www.kommersant.ru/doc/9203779",
+       "lang": "Russian",
+       "title": "Ukrainian forces hit the Crimean Bridge with 200 drones and missiles"
+      }
+     ]
+    },
+    {
+     "who": "Ukrainian outlets (Radio Svoboda, Armyinform):",
+     "view": "Ukraine's General Staff and Security Service have presented the November strikes as deliberate operations against the bridge; earlier reporting cited Zelensky naming the drones and missiles used.",
+     "links": [
+      {
+       "outlet": "Radio Svoboda",
+       "url": "https://radiosvoboda.org/a/news-krym-mist-ataka/33900283.html",
+       "lang": "Ukrainian",
+       "title": "General Staff and SBU give details of the operation against the Kerch bridge"
+      }
+     ]
+    },
+    {
+     "who": "Novaya Gazeta Europe (Russian independent, exile):",
+     "view": "Documented the November collapse of part of the road span and the unverified claims circulating about the scale of damage.",
+     "links": [
+      {
+       "outlet": "Novaya Gazeta Europe",
+       "url": "https://novayagazeta.eu/en/articles/2026/11/17/part-of-crimean-bridge-collapses-after-second-ukrainian-attack-in-two-days-en-news",
+       "title": "Part of Crimean Bridge collapses after second Ukrainian attack in two days"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Kommersant",
+     "url": "https://www.kommersant.ru/doc/9203779",
+     "lang": "Russian",
+     "title": "Ukrainian forces hit the Crimean Bridge with 200 drones and missiles"
+    },
+    {
+     "outlet": "TASS (state)",
+     "url": "https://tass.ru/proisshestviya/28436157",
+     "lang": "Russian",
+     "title": "Ukrainian forces attacked the Crimean Bridge"
+    },
+    {
+     "outlet": "Novaya Gazeta Europe",
+     "url": "https://novayagazeta.eu/en/articles/2026/11/17/part-of-crimean-bridge-collapses-after-second-ukrainian-attack-in-two-days-en-news",
+     "title": "Part of Crimean Bridge collapses after second Ukrainian attack in two days"
+    }
+   ],
+   "place": {
+    "lon": 36.51,
+    "lat": 45.31,
+    "label": "Kerch Strait",
+    "span": 6,
+    "highlight": [
+     "Ukraine"
+    ],
+    "secondary": [
+     "Russia"
+    ]
+   },
+   "image": {
+    "file": "images/crimean-bridge-200-drones-missiles-aksyonov.jpg",
+    "caption": "The Crimean Bridge (archive photo)",
+    "credit": "NASA / Wikimedia Commons, public domain"
+   },
+   "published": "2026-12-20T07:08:00Z",
+   "updated": "2026-12-20T07:08:00Z"
   },
   {
    "id": "taiwan-rejects-trump-chips-made-in-china",
@@ -3601,6 +3694,44 @@
  ],
  "roundup": [
   {
+   "id": "jordan-hangs-nine-terrorism-karak-church",
+   "where": "Jordan",
+   "region": "mena",
+   "title": "Jordan hangs nine for terrorism, including three over the Karak church attack",
+   "text": "Jordan executed nine men on Sunday, including three convicted over the 23 October shooting at a funeral in a Karak church that killed nine; Reuters says it is the largest mass execution since 2017. Six others were hanged in unrelated terrorism cases.",
+   "countries": [
+    "Jordan"
+   ],
+   "links": [
+    {
+     "outlet": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/middle-east/jordan-hangs-nine-convicted-of-terrorism-offenses-3017114",
+     "title": "Jordan hangs nine convicted of terrorism offences"
+    }
+   ],
+   "place": {
+    "lon": 35.8,
+    "lat": 31.18,
+    "label": "Karak",
+    "span": 7,
+    "highlight": [
+     "Jordan"
+    ],
+    "secondary": [
+     "Syria",
+     "Israel",
+     "Saudi Arabia"
+    ]
+   },
+   "image": {
+    "file": "images/jordan-hangs-nine-terrorism-karak-church.jpg",
+    "caption": "Karak, Jordan (archive photo)",
+    "credit": "Berthold Werner / Wikimedia Commons, CC BY 3.0"
+   },
+   "published": "2026-12-20T07:08:00Z",
+   "updated": "2026-12-20T07:08:00Z"
+  },
+  {
    "id": "cuba-assembly-investment-law-us-threat",
    "where": "Cuba",
    "text": "The National Assembly allowed fully foreign-owned firms for up to 99 years and vowed to resist any US \"military operation\", after reports of Pentagon planning.",
@@ -5029,7 +5160,12 @@
      "Switzerland"
     ]
    },
-   "region": "home"
+   "region": "home",
+   "image": {
+    "file": "images/wetzikon-hospital-bankruptcy.jpg",
+    "caption": "Wetzikon (archive photo)",
+    "credit": "Roland zh / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "id": "galaxus-customer-data-blackmail",
@@ -5109,7 +5245,12 @@
      "Switzerland"
     ]
    },
-   "region": "home"
+   "region": "home",
+   "image": {
+    "file": "images/blatten-extra-federal-aid.jpg",
+    "caption": "The Lötschental valley (archive photo)",
+    "credit": "Johnw / Wikimedia Commons, public domain"
+   }
   },
   {
    "id": "wawrinka-farewell-geneva-palexpo",
@@ -5419,7 +5560,12 @@
      "Switzerland"
     ]
    },
-   "region": "home"
+   "region": "home",
+   "image": {
+    "file": "images/tl-cyberattack-customer-data-stolen.jpg",
+    "caption": "Lausanne (archive photo)",
+    "credit": "Luckydes / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "id": "lausanne-renens-tram-50000-passengers",
