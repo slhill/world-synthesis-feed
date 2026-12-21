@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-21T18:07:00Z"
+  "updated": "2026-12-21T19:08:00Z"
  },
  "stories": [
   {
@@ -2452,178 +2452,6 @@
    }
   },
   {
-   "id": "brent-weekly-gain-tanker-attacks",
-   "field": "Oil",
-   "where": "Global",
-   "title": "Brent ends the week up 6% at $90 after tanker attacks",
-   "text": "Brent settled at $90.01 a barrel on Friday, up 6.2% on the week from a four-month low of $82.61 on Tuesday, after Iran struck at least eight tankers in a day. Gains were capped by signs of plenty: JPMorgan says Middle East crude exports run at 110% of pre-war levels, and Chinese and Indian refiners are delaying 2027 contracts as traders expect a surplus.",
-   "line": {
-    "title": "Brent, $ a barrel",
-    "unit": "$",
-    "points": [
-     {
-      "x": "11 Dec",
-      "y": 84.77
-     },
-     {
-      "x": "14 Dec",
-      "y": 84.78
-     },
-     {
-      "x": "15 Dec",
-      "y": 83.17
-     },
-     {
-      "x": "16 Dec",
-      "y": 86.18
-     },
-     {
-      "x": "17 Dec",
-      "y": 89.66
-     },
-     {
-      "x": "18 Dec",
-      "y": 90.01,
-      "label": "$90.01"
-     }
-    ],
-    "source": "Source: EnergyNow (Reuters data)"
-   },
-   "links": [
-    {
-     "outlet": "EnergyNow (Reuters)",
-     "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
-    },
-    {
-     "outlet": "The Nation (Thailand)",
-     "url": "https://www.nationthailand.com/news/world/40074805"
-    }
-   ],
-   "image": {
-    "file": "images/tanker.jpg",
-    "caption": "A very large crude carrier, the class of tanker exposed in the Gulf",
-    "credit": "US Navy, public domain"
-   },
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "place": {
-    "lon": 52,
-    "lat": 27,
-    "label": "Gulf",
-    "span": 25,
-    "highlight": [
-     "Iran"
-    ],
-    "secondary": [
-     "Saudi Arabia"
-    ]
-   },
-   "region": "world"
-  },
-  {
-   "id": "fed-january-hike-bets-gold-falls",
-   "field": "Central banks",
-   "where": "United States",
-   "title": "Markets price an 85% chance of a January Fed hike; gold slips",
-   "text": "Futures price about an 85% chance that the Fed raises rates again in January after November producer prices rose 5.7% on a year; New York Fed chief John Williams says rates must go \"somewhat higher\". Gold fell 1.5% to $3,677.90 and the dollar headed for an eighth weekly gain, its longest run since 2023.",
-   "links": [
-    {
-     "outlet": "The Nation (Thailand)",
-     "url": "https://www.nationthailand.com/business/trading-investment/40074806"
-    },
-    {
-     "outlet": "Vistamark",
-     "url": "https://vistamark.com/insights/market-recap-outlook-your-weekly-market-compass-december-18-2026/"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "place": {
-    "lon": -77.04,
-    "lat": 38.9,
-    "label": "Washington",
-    "span": 35,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "region": "americas",
-   "image": {
-    "file": "images/fed-january-hike-bets-gold-falls.jpg",
-    "caption": "Federal Reserve headquarters in Washington (archive photo)",
-    "credit": "Federalreserve / Wikimedia Commons, public domain"
-   }
-  },
-  {
-   "id": "smi-options-expiry-franc-firms",
-   "field": "Switzerland",
-   "where": "Zurich",
-   "title": "SMI rises 1% on options expiry day as the franc firms",
-   "text": "All 20 SMI stocks rose on Friday's quarterly options expiry, lifting the index 0.97% to 14,810, though it lost 0.4% on the week; Logitech gained 3.9%. The euro fell to 0.9276 francs late in the day, as the ECB's rate rise gave it little support.",
-   "links": [
-    {
-     "outlet": "finanzen.ch",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-schluss-smi-beendet-hexensabbat-klar-im-plus-1036847892",
-     "lang": "German"
-    },
-    {
-     "outlet": "cash.ch",
-     "url": "https://www.cash.ch/news/devisen-euro-gibt-weiter-nach-994073",
-     "lang": "German"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "place": {
-    "lon": 8.54,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 5,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "region": "home",
-   "image": {
-    "file": "images/smi-options-expiry-franc-firms.jpg",
-    "caption": "Zurich's old town (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "eacop-first-ugandan-oil-tanga",
-   "field": "Energy",
-   "where": "Uganda · Tanzania",
-   "title": "First Ugandan crude due at Tanzania's Tanga terminal",
-   "text": "Tanzania expects the first oil through the $5bn East African Crude Oil Pipeline to reach the Chongoleani terminal near Tanga on Sunday, with the first large tankers due in February or March; rights groups have long opposed the project.",
-   "links": [
-    {
-     "outlet": "CrispNG (The EastAfrican)",
-     "url": "https://crispng.com/africa-evening-wrap-december-19-2026/"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "place": {
-    "lon": 39.1,
-    "lat": -5.07,
-    "label": "Tanga",
-    "span": 14,
-    "highlight": [
-     "Tanzania"
-    ],
-    "secondary": [
-     "Uganda"
-    ]
-   },
-   "region": "africa",
-   "image": {
-    "file": "images/eacop-first-ugandan-oil-tanga.jpg",
-    "caption": "Tanga, Tanzania (archive photo)",
-    "credit": "Halidtz / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
    "id": "us-senate-chip-export-bills-nvidia-scandal",
    "field": "Technology",
    "where": "United States",
@@ -2833,108 +2661,35 @@
    }
   },
   {
-   "id": "high-fat-diet-inflammatory-memory-mice",
-   "field": "Health · Immunology",
-   "where": "United States · UCSF",
-   "title": "Four days of fatty food leave a lasting 'inflammatory memory' in mice",
-   "text": "Lean mice fed a high-fat diet for just four days developed inflammation as severe as obese mice, and memory T cells kept it elevated weeks after normal feeding resumed. Peer-reviewed in Nature (17 Dec); the work is in mice only.",
+   "id": "china-urumqi-first-mers-cases-since-2015",
+   "field": "Public health",
+   "where": "China · Xinjiang",
+   "region": "asia",
+   "title": "China confirms three MERS cases in Urumqi, one fatal, its first since 2015",
+   "text": "Officials say three patients first flagged with pneumonia of unknown cause on 30 November tested positive for MERS; a 79-year-old woman with serious chronic illnesses died. They report no further cases among close contacts.",
    "links": [
     {
-     "outlet": "ScienceDaily (UCSF)",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm"
+     "outlet": "The Standard (Hong Kong)",
+     "url": "https://www.thestandard.com.hk/china/article/351803/Three-MERS-cases-confirmed-in-Urumqi-leaving-one-dead",
+     "title": "Three MERS cases confirmed in Urumqi leaving one dead"
     }
    ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
+   "why": "MERS rarely appears outside the Middle East, so health agencies will watch for any link to camels or travel.",
    "place": {
-    "lon": -122.46,
-    "lat": 37.76,
-    "label": "San Francisco",
-    "span": 30,
+    "lon": 87.62,
+    "lat": 43.83,
+    "label": "Urumqi",
+    "span": 9,
     "highlight": [
-     "United States of America"
+     "China"
     ]
    },
-   "region": "americas",
+   "published": "2026-12-21T19:07:00Z",
+   "updated": "2026-12-21T19:07:00Z",
    "image": {
-    "file": "images/high-fat-diet-inflammatory-memory-mice.jpg",
-    "caption": "A laboratory mouse (archive photo)",
-    "credit": "James Heilman, MD / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "low-calorie-diet-muscle-loss-curtin",
-   "field": "Health · Nutrition",
-   "where": "Australia · Curtin University; UK · Rowett Institute",
-   "title": "Very-low-calorie diets burn more muscle, small trial finds",
-   "text": "In a small trial of 18 men, protein made up 8.5% of the weight lost on a very-low-calorie diet against 4.2% on a moderate one. Peer-reviewed in Clinical Nutrition; the sample is small and male-only.",
-   "chart": {
-    "title": "Share of weight lost as protein",
-    "bars": [
-     {
-      "label": "Very-low-calorie",
-      "value": 8.5,
-      "highlight": true
-     },
-     {
-      "label": "Moderate diet",
-      "value": 4.2
-     }
-    ],
-    "source": "Source: Curtin University, Clinical Nutrition; %"
-   },
-   "links": [
-    {
-     "outlet": "ScienceDaily (Curtin)",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "place": {
-    "lon": 115.89,
-    "lat": -32.0,
-    "label": "Perth",
-    "span": 30,
-    "highlight": [
-     "Australia"
-    ]
-   },
-   "region": "oceania",
-   "image": {
-    "file": "images/low-calorie-diet-muscle-loss-curtin.jpg",
-    "caption": "Perth skyline (archive photo)",
-    "credit": "* File:Perth CBD skyline from State War Memorial Lookout, 20 / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "honeybee-semen-nosema-antifungal",
-   "field": "Biology · Agriculture",
-   "where": "United States · UC Riverside; Spain",
-   "title": "Compounds in honeybee semen fight a hive parasite",
-   "text": "Researchers found 165 compounds in honeybee semen, including antifungal acids; supplemented bees had about 73% less Nosema infection. Peer-reviewed in PNAS. In a Spanish field study, infected colonies made about half as much honey.",
-   "links": [
-    {
-     "outlet": "ScienceDaily (UC Riverside)",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "place": {
-    "lon": -117.4,
-    "lat": 33.97,
-    "label": "Riverside",
-    "span": 25,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "region": "americas",
-   "image": {
-    "file": "images/honeybee-semen-nosema-antifungal.jpg",
-    "caption": "Honeybees on a comb (archive photo)",
-    "credit": "Andreas Trepte / Wikimedia Commons, CC BY-SA 2.5"
+    "file": "images/china-urumqi-first-mers-cases-since-2015.jpg",
+    "caption": "Ürümqi (archive photo)",
+    "credit": "HaziiDozen / Wikimedia Commons, CC BY-SA 4.0"
    }
   }
  ],
@@ -3706,6 +3461,11 @@
     "highlight": [
      "Iraq"
     ]
+   },
+   "image": {
+    "file": "images/iraq-baghdad-erbil-joint-border-command.jpg",
+    "caption": "Erbil (archive photo)",
+    "credit": "USACE HQ , JIM GORDAN, CIV, USACE / Wikimedia Commons, public domain"
    }
   },
   {
@@ -4074,424 +3834,6 @@
    "updated": "2026-12-20T07:08:00Z"
   },
   {
-   "id": "cuba-assembly-investment-law-us-threat",
-   "where": "Cuba",
-   "text": "The National Assembly allowed fully foreign-owned firms for up to 99 years and vowed to resist any US \"military operation\", after reports of Pentagon planning.",
-   "countries": [
-    "Cuba"
-   ],
-   "links": [
-    {
-     "outlet": "Gazeta do Povo (EFE)",
-     "url": "https://www.gazetadopovo.com.br/mundo/parlamento-de-cuba-aprova-lei-que-amplia-investimento-estrangeiro-em-meio-a-pressao-dos-eua/",
-     "lang": "Portuguese"
-    },
-    {
-     "outlet": "Latin Times",
-     "url": "https://www.latintimes.com/pentagon-planners-consider-possible-cuba-operation-603091"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Cuba opens to fully foreign-owned firms and vows to resist any US attack",
-   "place": {
-    "lon": -79.5,
-    "lat": 21.7,
-    "label": "Havana",
-    "span": 10,
-    "highlight": [
-     "Cuba"
-    ],
-    "secondary": [
-     "United States of America"
-    ]
-   },
-   "region": "americas",
-   "image": {
-    "file": "images/cuba-assembly-investment-law-us-threat.jpg",
-    "caption": "Capitolio, Havana (archive photo)",
-    "credit": "Nigel Pacquette / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "peru-vizcarra-14-year-sentence-upheld",
-   "where": "Peru",
-   "text": "An appeals court upheld ex-president Martín Vizcarra's 14-year bribery sentence; he calls it persecution.",
-   "countries": [
-    "Peru"
-   ],
-   "links": [
-    {
-     "outlet": "Prensa Latina (state)",
-     "url": "https://www.prensa-latina.cu/2026/12/18/justicia-rechaza-pedido-de-anular-condena-de-expresidente-de-peru/",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Peruvian appeals court upholds ex-president Vizcarra's 14-year sentence",
-   "place": {
-    "lon": -77.04,
-    "lat": -12.05,
-    "label": "Lima",
-    "span": 9,
-    "highlight": [
-     "Peru"
-    ]
-   },
-   "region": "americas",
-   "image": {
-    "file": "images/peru-vizcarra-14-year-sentence-upheld.jpg",
-    "caption": "Lima Cathedral (archive photo)",
-    "credit": "David Felipe Ruiz Hoyos / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "canada-carney-us-tariff-deal-almost-there",
-   "where": "Canada",
-   "text": "Mark Carney said a deal to cut US tariffs is \"almost there\", before a 50% US duty on Canadian autos starts on 1 January.",
-   "countries": [
-    "Canada"
-   ],
-   "links": [
-    {
-     "outlet": "Investing.com (Reuters)",
-     "url": "https://za.investing.com/news/economy-news/canada-nearing-tariff-reduction-deal-with-us-carney-says-4636813"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Carney says a tariff deal with Washington is 'almost there'",
-   "place": {
-    "lon": -75.7,
-    "lat": 45.4,
-    "label": "Ottawa",
-    "span": 30,
-    "highlight": [
-     "Canada"
-    ],
-    "secondary": [
-     "United States of America"
-    ]
-   },
-   "region": "americas",
-   "image": {
-    "file": "images/canada-carney-us-tariff-deal-almost-there.jpg",
-    "caption": "Parliament Hill, Ottawa (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "lampedusa-shipwreck-19-dead",
-   "where": "Italy",
-   "text": "The toll from a migrant boat from Zuwara, Libya, that hit rocks off Lampedusa rose to 19, with 3 missing.",
-   "countries": [
-    "Italy",
-    "Libya"
-   ],
-   "links": [
-    {
-     "outlet": "Euronews",
-     "url": "https://fr.euronews.com/2026/12/19/lampedusa-le-bilan-du-naufrage-dune-embarcation-de-migrants-grimpe-a-19-morts",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Lampedusa shipwreck toll rises to 19 with 3 missing",
-   "place": {
-    "lon": 12.6,
-    "lat": 35.5,
-    "label": "Lampedusa",
-    "span": 8,
-    "highlight": [
-     "Italy"
-    ],
-    "secondary": [
-     "Libya"
-    ]
-   },
-   "region": "europe",
-   "image": {
-    "file": "images/lampedusa-shipwreck-19-dead.jpg",
-    "caption": "Lampedusa island (archive photo)",
-    "credit": "Luca Siragusa / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
-   "id": "orlen-cyberattack-lithuania-stations",
-   "where": "Lithuania · Poland",
-   "text": "A cyberattack on Polish group Orlen shut all 30 of its Lithuanian petrol stations; seven had reopened by Friday.",
-   "countries": [
-    "Lithuania",
-    "Poland"
-   ],
-   "links": [
-    {
-     "outlet": "LRT",
-     "url": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Cyberattack on Orlen shuts all 30 of its Lithuanian petrol stations",
-   "place": {
-    "lon": 23.9,
-    "lat": 54.9,
-    "label": "Lithuania",
-    "span": 9,
-    "highlight": [
-     "Lithuania"
-    ],
-    "secondary": [
-     "Poland"
-    ]
-   },
-   "region": "europe",
-   "image": {
-    "file": "images/orlen-cyberattack-lithuania-stations.jpg",
-    "caption": "Orlen petrol station (archive photo)",
-    "credit": "orlen.pl / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "kosovo-parliament-brawl-haradinaj-detained",
-   "where": "Kosovo",
-   "text": "Ex-PM Ramush Haradinaj was held for 48 hours after striking an MP in a budget-debate brawl; thousands protested.",
-   "countries": [
-    "Kosovo"
-   ],
-   "links": [
-    {
-     "outlet": "Yahoo News (AFP)",
-     "url": "https://au.news.yahoo.com/kosovo-parliament-scuffle-triggers-protests-075434742.html"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Ex-PM Haradinaj held for 48 hours after parliament brawl in Kosovo",
-   "place": {
-    "lon": 21.17,
-    "lat": 42.67,
-    "label": "Pristina",
-    "span": 5,
-    "highlight": [
-     "Kosovo"
-    ]
-   },
-   "region": "europe",
-   "image": {
-    "file": "images/kosovo-parliament-brawl-haradinaj-detained.jpg",
-    "caption": "A view of Pristina, Kosovo (archive photo)",
-    "credit": "IEstiv03 / Wikimedia Commons, CC0"
-   }
-  },
-  {
-   "id": "russia-named-war-dead-300000",
-   "where": "Russia",
-   "text": "Mediazona and BBC Russian have now named 300,131 Russian soldiers killed in Ukraine; the Kremlin says to \"disregard\" such counts.",
-   "countries": [
-    "Russia"
-   ],
-   "links": [
-    {
-     "outlet": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/18/journalists-identify-more-than-300-000-russian-soldiers-killed-in-the-war-in-ukraine"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Mediazona and BBC Russian name 300,131 Russian soldiers killed in Ukraine",
-   "place": {
-    "lon": 37.6,
-    "lat": 55.75,
-    "label": "Moscow",
-    "span": 30,
-    "highlight": [
-     "Russia"
-    ],
-    "secondary": [
-     "Ukraine"
-    ]
-   },
-   "region": "europe",
-   "image": {
-    "file": "images/russia-named-war-dead-300000.jpg",
-    "caption": "Ukrainian soldiers (archive photo)",
-    "credit": "Ministry of Defense of Ukraine / Wikimedia Commons, CC BY-SA 2.0"
-   }
-  },
-  {
-   "id": "senegal-creditors-back-imf-programme",
-   "where": "Senegal",
-   "text": "Official creditors asked the IMF to approve quickly a programme of about $2.2bn for debt-hit Senegal.",
-   "countries": [
-    "Senegal"
-   ],
-   "links": [
-    {
-     "outlet": "Seneweb",
-     "url": "https://seneweb.com/fr/news/Economie/22-milliards-de-dollars-du-fmi-le-soutien-decisif-des-creanciers-officiels-du-senegal_n_999006843.html",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Official creditors urge IMF to approve $2.2bn programme for Senegal",
-   "place": {
-    "lon": -14.45,
-    "lat": 14.5,
-    "label": "Dakar",
-    "span": 9,
-    "highlight": [
-     "Senegal"
-    ]
-   },
-   "region": "africa",
-   "image": {
-    "file": "images/senegal-creditors-back-imf-programme.jpg",
-    "caption": "Dakar (archive photo)",
-    "credit": "mostroneddo / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
-   "id": "algeria-tebboune-no-afcon-bid",
-   "where": "Algeria",
-   "text": "Tebboune ruled out bidding for the Africa Cup of Nations, saying Algeria was snubbed \"with contempt\" for Morocco.",
-   "countries": [
-    "Algeria",
-    "Morocco"
-   ],
-   "links": [
-    {
-     "outlet": "Hespress",
-     "url": "https://fr.hespress.com/500912-can-face-au-modele-marocain-alger-choisit-le-retrait.html",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Tebboune rules out Algerian bid for the Africa Cup of Nations",
-   "place": {
-    "lon": 3.06,
-    "lat": 36.75,
-    "label": "Algiers",
-    "span": 20,
-    "highlight": [
-     "Algeria"
-    ],
-    "secondary": [
-     "Morocco"
-    ]
-   },
-   "region": "mena",
-   "image": {
-    "file": "images/algeria-tebboune-no-afcon-bid.jpg",
-    "caption": "Africa Cup of Nations (archive photo)",
-    "credit": "Manini row / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "turkey-van-earthquake-5-7",
-   "where": "Turkey",
-   "text": "A magnitude-5.7 quake in Van province injured five early on Sunday, followed by 74 aftershocks.",
-   "countries": [
-    "Turkey"
-   ],
-   "links": [
-    {
-     "outlet": "Anadolu (state)",
-     "url": "https://www.usmuslims.com/update-5-injured-as-magnitude-5-7-earthquake-strikes-eastern-turkiye-388344h.htm"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Magnitude-5.7 earthquake in Turkey's Van province injures five",
-   "place": {
-    "lon": 43.4,
-    "lat": 38.5,
-    "label": "Van",
-    "span": 7,
-    "highlight": [
-     "Turkey"
-    ]
-   },
-   "region": "mena",
-   "image": {
-    "file": "images/turkey-van-earthquake-5-7.jpg",
-    "caption": "Lake Van, eastern Turkey (archive photo)",
-    "credit": "Volker Höhfeld / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "malaysia-caps-instant-payments-cyber-threat",
-   "where": "Malaysia",
-   "text": "Banks capped instant transfers at RM10,000 from Saturday as a precaution against cyber threats.",
-   "countries": [
-    "Malaysia"
-   ],
-   "links": [
-    {
-     "outlet": "SCMP",
-     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Malaysian banks cap instant transfers at RM10,000 over cyber threats",
-   "place": {
-    "lon": 101.7,
-    "lat": 3.14,
-    "label": "Kuala Lumpur",
-    "span": 9,
-    "highlight": [
-     "Malaysia"
-    ]
-   },
-   "region": "asia",
-   "image": {
-    "file": "images/malaysia-caps-instant-payments-cyber-threat.jpg",
-    "caption": "Bukit Bintang junction in Kuala Lumpur, Malaysia (2023 photo)",
-    "credit": "Renek78 / Wikimedia Commons, CC0"
-   }
-  },
-  {
-   "id": "australia-nauru-offshore-detention-cost",
-   "where": "Australia · Nauru",
-   "text": "FOI data show A$4.5bn spent on offshore processing in Nauru in ten years, now about A$3.7m per detainee.",
-   "countries": [
-    "Australia",
-    "Nauru"
-   ],
-   "links": [
-    {
-     "outlet": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Australia's offshore detention in Nauru has cost A$4.5bn in ten years",
-   "place": {
-    "lon": 166.93,
-    "lat": -0.53,
-    "label": "Nauru",
-    "span": 30,
-    "highlight": [
-     "Australia"
-    ],
-    "secondary": [
-     "Nauru"
-    ]
-   },
-   "region": "oceania",
-   "image": {
-    "file": "images/australia-nauru-offshore-detention-cost.jpg",
-    "caption": "Nauru (archive photo)",
-    "credit": "Sean Kelleher from Melbourne, Australia / Wikimedia Commons, CC BY-SA 2.0"
-   }
-  },
-  {
    "id": "chile-kast-fourth-cabinet-reshuffle",
    "where": "Chile",
    "region": "americas",
@@ -4709,6 +4051,39 @@
    },
    "published": "2026-12-21T16:07:00Z",
    "updated": "2026-12-21T16:07:00Z"
+  },
+  {
+   "id": "spain-cyberattack-wave-redsys-aena-interior",
+   "where": "Spain",
+   "region": "europe",
+   "title": "Spain reports a wave of cyberattacks on payments, tax, airports and ministries",
+   "text": "Since 30 November the payment platform Redsys (about 500,000 cards potentially exposed), the tax agency, the transplant body, airport operator Aena and an interior-ministry office have reported breaches. No link between them is established and no attacker has been named.",
+   "countries": [
+    "Spain"
+   ],
+   "links": [
+    {
+     "outlet": "The Local Spain (AFP)",
+     "url": "https://www.thelocal.es/20261218/spain-hit-by-series-of-cyberattacks",
+     "title": "Spain hit by series of cyberattacks"
+    }
+   ],
+   "place": {
+    "lon": -3.7,
+    "lat": 40.4,
+    "label": "Madrid",
+    "span": 10,
+    "highlight": [
+     "Spain"
+    ]
+   },
+   "image": {
+    "file": "images/spain-cyberattack-wave-redsys-aena-interior.jpg",
+    "caption": "Madrid (archive photo)",
+    "credit": "Zarateman / Wikimedia Commons, CC0"
+   },
+   "published": "2026-12-21T19:07:00Z",
+   "updated": "2026-12-21T19:07:00Z"
   }
  ],
  "swiss": [
@@ -4778,7 +4153,12 @@
     ]
    },
    "published": "2026-12-21T17:08:00Z",
-   "updated": "2026-12-21T17:08:00Z"
+   "updated": "2026-12-21T17:08:00Z",
+   "image": {
+    "file": "images/hug-geneva-it-outage-surgeries-postponed.jpg",
+    "caption": "Geneva University Hospitals (archive photo)",
+    "credit": ":fr:Utilisateur:Stéphane_Pecorini / Wikimedia Commons, CC BY-SA 2.0"
+   }
   },
   {
    "id": "seco-budliger-secrecy-prosecutor",
@@ -5803,6 +5183,32 @@
     "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
    },
    "region": "americas"
+  },
+  {
+   "id": "carabali-son-kidnapped-cauca-jep",
+   "where": "Security",
+   "region": "americas",
+   "title": "JEP and UN demand release of Afro-Colombian leader's son kidnapped in Cauca",
+   "text": "Abel Eduardo Carabalí, 23-year-old son of former presidential adviser Clemencia Carabalí, was intercepted on 13 December on the road between La Balsa and Santander de Quilichao. The JEP tribunal and the UN ask for his immediate release; no group has been named as responsible.",
+   "links": [
+    {
+     "outlet": "Blu Radio",
+     "url": "https://www.bluradio.com/nacion/jep-exige-la-liberacion-inmediata-del-hijo-de-la-lideresa-clemencia-carabali-secuestrado-en-cauca-rg10",
+     "lang": "Spanish",
+     "title": "JEP demands immediate release of the son of leader Clemencia Carabalí"
+    }
+   ],
+   "place": {
+    "lon": -76.48,
+    "lat": 3.01,
+    "label": "Santander de Quilichao",
+    "span": 6,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-21T19:07:00Z",
+   "updated": "2026-12-21T19:07:00Z"
   }
  ],
  "markets": [
