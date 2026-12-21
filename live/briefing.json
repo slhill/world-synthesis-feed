@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-21T02:10:00Z"
+  "updated": "2026-12-21T03:09:00Z"
  },
  "stories": [
   {
@@ -694,6 +694,82 @@
    "region": "mena"
   },
   {
+   "id": "malaysia-bn-quits-unity-government-anwar",
+   "score": 27,
+   "region": "asia",
+   "kicker": "Asia · Malaysia politics",
+   "status": "New",
+   "title": "Barisan Nasional quits Malaysia's unity government and says it has lost confidence in Anwar",
+   "facts": [
+    "Barisan Nasional (BN), the coalition led by UMNO, said on 21 December it was withdrawing support for the unity government and no longer has confidence in Prime Minister Anwar Ibrahim. BN chairman Ahmad Zahid Hamidi said the decision had the mandate of UMNO's supreme council and the agreement of BN's component parties, and that all BN ministers and deputy ministers, eight and five according to one report, would resign.",
+    "Zahid says Anwar telephoned a senior UMNO leader, whom he did not name, to say he would advise the king to appoint that person deputy prime minister in place of Zahid, with a swearing-in set for 22 December. Zahid calls this a breach of clauses 5 and 9 of the 2022 unity government agreement and an attempt to split UMNO. Days earlier Anwar had said a plot to topple his government had collapsed. His reply to the BN announcement had not been reported at the time of writing, and no seat arithmetic had been published."
+   ],
+   "whats_new": "Early on Monday 21 December, BN announced it was quitting the unity government and that all its ministers would resign.",
+   "views": [
+    {
+     "who": "Barisan Nasional / UMNO (Zahid Hamidi):",
+     "view": "says Anwar tried to bypass UMNO's leadership over the deputy prime minister post, breaking the unity pact, and dismisses Anwar's talk of a \"backdoor\" takeover plot as a distraction.",
+     "links": [
+      {
+       "outlet": "The Sun (Malaysia)",
+       "url": "https://thesun.my/news/malaysia-news/people-issues/bn-pulls-support-for-anwar-amid-dispute-over-alleged-dpm-appointment/"
+      }
+     ]
+    },
+    {
+     "who": "Malaysian press (Free Malaysia Today, The Rakyat Post):",
+     "view": "report the walkout and the resignation order for ministers; both note that Anwar's response and the parliamentary numbers are not yet known.",
+     "links": [
+      {
+       "outlet": "Free Malaysia Today",
+       "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/bn-pulls-out-of-unity-government"
+      },
+      {
+       "outlet": "The Rakyat Post",
+       "url": "https://www.therakyatpost.com/news/2026/12/21/bn-pulls-support-from-madani-government-all-ministers-told-to-resign/"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/bn-pulls-out-of-unity-government",
+     "title": "BN pulls out of unity government"
+    },
+    {
+     "outlet": "The Sun (Malaysia)",
+     "url": "https://thesun.my/news/malaysia-news/people-issues/bn-pulls-support-for-anwar-amid-dispute-over-alleged-dpm-appointment/",
+     "title": "BN pulls support for Anwar amid dispute over alleged DPM appointment"
+    },
+    {
+     "outlet": "The Rakyat Post",
+     "url": "https://www.therakyatpost.com/news/2026/12/21/bn-pulls-support-from-madani-government-all-ministers-told-to-resign/",
+     "title": "BN pulls support from Madani government, all ministers told to resign"
+    }
+   ],
+   "place": {
+    "lon": 101.69,
+    "lat": 3.14,
+    "label": "Kuala Lumpur",
+    "span": 9,
+    "highlight": [
+     "Malaysia"
+    ],
+    "secondary": [
+     "Thailand",
+     "Indonesia"
+    ]
+   },
+   "image": {
+    "file": "images/malaysia-bn-quits-unity-government-anwar.jpg",
+    "caption": "Kuala Lumpur skyline (archive photo)",
+    "credit": "Renek78 / Wikimedia Commons, CC0"
+   },
+   "published": "2026-12-21T03:08:00Z",
+   "updated": "2026-12-21T03:08:00Z"
+  },
+  {
    "id": "bangladesh-hasina-supporters-clashes-gopalganj",
    "score": 27,
    "kicker": "Asia · Bangladesh",
@@ -1239,7 +1315,12 @@
    },
    "whats_new": "On Sunday, UNHCR put the number who have fled Niger's expulsion order to Nigeria and Chad at nearly 15,000, with a 31 December deadline ahead.",
    "published": "2026-12-21T02:07:00Z",
-   "updated": "2026-12-21T02:07:00Z"
+   "updated": "2026-12-21T02:07:00Z",
+   "image": {
+    "file": "images/niger-mahamid-arabs-expelled-nigeria-yobe.jpg",
+    "caption": "Lake Chad (archive photo)",
+    "credit": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC / Wikimedia Commons, public domain"
+   }
   },
   {
    "id": "taiwan-rejects-trump-chips-made-in-china",
@@ -2708,7 +2789,12 @@
      "United States of America"
     ]
    },
-   "region": "americas"
+   "region": "americas",
+   "image": {
+    "file": "images/fed-january-hike-bets-gold-falls.jpg",
+    "caption": "Federal Reserve headquarters in Washington (archive photo)",
+    "credit": "Federalreserve / Wikimedia Commons, public domain"
+   }
   },
   {
    "id": "wall-street-best-week-anthropic-2-trillion",
@@ -2872,7 +2958,12 @@
      "United States of America"
     ]
    },
-   "region": "americas"
+   "region": "americas",
+   "image": {
+    "file": "images/high-fat-diet-inflammatory-memory-mice.jpg",
+    "caption": "A laboratory mouse (archive photo)",
+    "credit": "James Heilman, MD / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "id": "low-calorie-diet-muscle-loss-curtin",
@@ -3055,7 +3146,12 @@
      "United States of America"
     ]
    },
-   "region": "world"
+   "region": "world",
+   "image": {
+    "file": "images/g20-doral-ai-warnings-no-rulebook.jpg",
+    "caption": "Miami (archive photo)",
+    "credit": "Sharon Hahn Darlin / Wikimedia Commons, CC BY 2.0"
+   }
   }
  ],
  "roundup": [
