@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-21T11:08:00Z"
+  "updated": "2026-12-21T12:08:00Z"
  },
  "stories": [
   {
@@ -3411,6 +3411,44 @@
  ],
  "roundup": [
   {
+   "id": "libya-france-reopens-benghazi-consulate",
+   "where": "Libya",
+   "region": "mena",
+   "title": "France reopens its consulate general in Benghazi after 42 years",
+   "text": "Paris announced on 8 December that it is reopening its consulate general in Libya's second city, closed since 1984, to support what it calls Libya's unity, stability and sovereignty. New consul general Henri d'Aragon was presented to the authorities in Tripoli and is due to travel to Benghazi; Jeune Afrique reported on Monday that the post has now reopened. Benghazi is the base of the eastern authorities rival to the Tripoli government.",
+   "links": [
+    {
+     "outlet": "French Foreign Ministry",
+     "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/libye-reouverture-du-consulat-general-de-france-a-benghazi",
+     "lang": "French",
+     "title": "Libya – Reopening of the Consulate General of France in Benghazi"
+    }
+   ],
+   "place": {
+    "lon": 20.07,
+    "lat": 32.12,
+    "label": "Benghazi",
+    "span": 8,
+    "highlight": [
+     "Libya"
+    ],
+    "secondary": [
+     "France"
+    ]
+   },
+   "countries": [
+    "Libya",
+    "France"
+   ],
+   "image": {
+    "file": "images/libya-france-reopens-benghazi-consulate.jpg",
+    "caption": "Benghazi waterfront (archive photo)",
+    "credit": "Siculo73 / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-21T12:08:00Z",
+   "updated": "2026-12-21T12:08:00Z"
+  },
+  {
    "id": "egypt-mohamed-mounir-dies-72",
    "where": "Egypt",
    "region": "mena",
@@ -3754,6 +3792,11 @@
     "highlight": [
      "Mexico"
     ]
+   },
+   "image": {
+    "file": "images/mexico-yaqui-ejido-land-returned.jpg",
+    "caption": "Yaqui territory (archive photo)",
+    "credit": "Tomascastelazo / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
