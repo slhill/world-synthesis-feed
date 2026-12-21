@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-21T22:15:00Z"
+  "updated": "2026-12-21T23:07:00Z"
  },
  "stories": [
   {
@@ -658,7 +658,12 @@
    },
    "whats_new": "On Monday, Security Council members put forward Catherine Pollard as caretaker after failing to agree on a successor to Guterres.",
    "published": "2026-12-21T21:09:00Z",
-   "updated": "2026-12-21T21:09:00Z"
+   "updated": "2026-12-21T21:09:00Z",
+   "image": {
+    "file": "images/un-no-secretary-general-pollard-caretaker.jpg",
+    "caption": "The UN Security Council chamber (archive photo)",
+    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "lebanon-hezbollah-beirut-rally-no-limits",
@@ -2527,20 +2532,21 @@
    "id": "starship-flight-16-scrubbed-china-launch",
    "field": "Space",
    "where": "United States · China",
-   "title": "Starship scrubs as China adds internet satellites",
-   "text": "A ground-equipment leak scrubbed Starship's 16th flight on Sunday; China launched 32nd batch of internet satellites on Monday (Xinhua, state).",
+   "title": "SpaceX catches Starship booster and sends ship into orbit on Flight 16",
+   "text": "SpaceX launched Starship from Texas on Monday and caught the Super Heavy booster at the tower, the first catch of the V3 booster; the ship reached orbit and began releasing 24 Starlink V3 satellites. A ship catch is planned for Tuesday only if systems check out.",
    "links": [
+    {
+     "outlet": "Via Satellite",
+     "url": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
+     "title": "SpaceX catches Super Heavy booster and sends Starship to orbit"
+    },
     {
      "outlet": "The Hindu (AP)",
      "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
-    },
-    {
-     "outlet": "Xinhua (state)",
-     "url": "https://english.news.cn/20261221/62c97ee55fa84a5a9a7e6955f5a2852a/c.html"
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z",
+   "updated": "2026-12-21T23:07:00Z",
    "place": {
     "lon": -97.2,
     "lat": 25.99,

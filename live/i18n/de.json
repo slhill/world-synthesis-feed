@@ -1158,12 +1158,13 @@
   }
  },
  "starship-flight-16-scrubbed-china-launch": {
-  "src": "4bdda8bbd6f8dfc6",
+  "src": "4488943ec9fc0d36",
   "text": {
-   "field": "Raumfahrt",
-   "where": "Vereinigte Staaten · China",
-   "title": "Starship-Start abgesagt, China bringt weitere Internetsatelliten ins All",
-   "text": "Ein Leck an Bodenausrüstung ließ den 16. Flug des Starship am Sonntag ausfallen; China startete am Montag die 32. Charge von Internetsatelliten (Xinhua, staatlich).",
+   "field": "Weltraum",
+   "where": "USA · China",
+   "title": "SpaceX fängt Starship-Booster auf und bringt Raumschiff bei Flug 16 in die Umlaufbahn",
+   "text": "SpaceX startete Starship am Montag in Texas und fing die Super-Heavy-Stufe am Turm auf, der erste Fang eines V3-Boosters; das Raumschiff erreichte die Umlaufbahn und begann, 24 Starlink-V3-Satelliten auszusetzen. Ein Fang des Raumschiffs ist für Dienstag nur geplant, wenn die Systeme es zulassen.",
+   "links.0.title": "SpaceX fängt Super-Heavy-Booster auf und schickt Starship in die Umlaufbahn",
    "place.label": "Starbase, Texas"
   }
  },
@@ -1687,27 +1688,28 @@
   }
  },
  "un-no-secretary-general-pollard-caretaker": {
-  "src": "4ba119621b0b0918",
+  "src": "a6a819ed99bf2c11",
   "text": {
    "kicker": "Welt · Vereinte Nationen",
-   "status": "Übergangschefin ausstehend",
-   "title": "UN-Sicherheitsrat findet keinen Generalsekretär und setzt auf eine Übergangslösung",
-   "facts.0": "Nach einer elften gescheiterten Abstimmung am 17. Dezember haben Mitglieder des Sicherheitsrats Catherine Pollard, eine hochrangige UN-Beamtin aus Guyana, als Übergangschefin vorgeschlagen, die António Guterres nach Ende seiner Amtszeit am 31. Dezember nachfolgen soll, berichten Reuters und AP. Die Mitglieder wollten sich mit ihren Hauptstädten abstimmen und am Montag erneut zusammenkommen; die Generalversammlung hat das letzte Wort, die Ernennung ist noch nicht förmlich.",
-   "facts.1": "Kein Kandidat erreichte die erforderlichen neun Stimmen ohne Veto. Rebeca Grynspan, Lana Nusseibeh und Rafael Grossi erhielten jeweils mindestens eine «Abrat»-Stimme eines ständigen Mitglieds. Die USA und Russland unterstützen Berichten zufolge Nusseibeh aus den Vereinigten Arabischen Emiraten; Großbritannien lehnt sie wegen der mutmaßlichen Rolle der Emirate im Sudan-Krieg ab, die diese bestreiten. Die Übergangschefin würde Berichten zufolge etwa zwei Monate amtieren, verlängerbar, und noch nie ist ein Generalsekretär ohne Nachfolger aus dem Amt geschieden.",
+   "status": "Interimslösung ausstehend",
+   "title": "UN-Sicherheitsrat einigt sich nicht auf Generalsekretär und setzt auf Übergangslösung",
+   "facts.0": "Nach einer 11. gescheiterten Abstimmung am 17. Dezember haben Mitglieder des Sicherheitsrats Catherine Pollard, eine hochrangige UN-Beamtin aus Guyana, als Übergangschefin vorgeschlagen, die Generalsekretär António Guterres nach Ende seiner Amtszeit am 31. Dezember nachfolgen soll, berichten Reuters und AP. Die Mitglieder wollten sich mit ihren Hauptstädten abstimmen und am Montag erneut treffen; die Generalversammlung hat das letzte Wort, die Ernennung ist noch nicht formell.",
+   "facts.1": "Kein Kandidat erreichte die erforderlichen neun Stimmen ohne Veto. Rebeca Grynspan, Lana Nusseibeh und Rafael Grossi erhielten jeweils mindestens eine «Abraten»-Stimme eines ständigen Mitglieds. Die USA und Russland unterstützen Berichten zufolge Nusseibeh aus den Vereinigten Arabischen Emiraten; Großbritannien lehnt sie wegen der mutmaßlichen Rolle der Emirate im Sudan-Krieg ab, was diese bestreiten. Die Übergangslösung würde Berichten zufolge etwa zwei Monate dauern, mit Verlängerungsoption, und noch nie ist ein Generalsekretär ohne Nachfolger aus dem Amt geschieden.",
    "views.0.who": "Panamas UN-Botschafter:",
-   "views.0.view": "sagt, das gescheiterte Verfahren schwäche das Ansehen der Organisation.",
-   "views.0.links.0.title": "UN-Sicherheitsrat einigt sich auf hohe UN-Beamtin als Übergangslösung, nachdem er keinen neuen Chef gefunden hat",
+   "views.0.view": "sagt, der gescheiterte Prozess schwäche das Ansehen der Organisation.",
+   "views.0.links.0.title": "UN-Sicherheitsrat einigt sich auf hochrangige UN-Beamtin als Übergangschefin, nachdem er keinen neuen Chef bestimmen konnte",
    "views.1.who": "Al Jazeera (Katar):",
-   "views.1.view": "führt die Blockade auf Vetos gegen die Kandidatin der Emirate und auf den lateinamerikanischen Anspruch zurück, dass die Region an der Reihe sei.",
+   "views.1.view": "führt die Blockade auf Vetos gegen den Kandidaten der Emirate und auf den lateinamerikanischen Anspruch zurück, dass die Region an der Reihe sei.",
    "views.1.links.0.title": "Blockade im Sicherheitsrat: Warum die UNO ihren nächsten Chef nicht ernennen konnte",
    "views.2.who": "Al-Ahram (Ägypten, staatlich):",
-   "views.2.view": "zeigt Optionen auf, darunter eine kommissarische Ernennung durch die Generalversammlung, und warnt, eine Übergangschefin könnte gegenüber Staats- und Regierungschefs an Autorität einbüßen.",
-   "views.2.links.0.title": "Analyse: Die UNO kann sich nicht auf einen neuen Generalsekretär einigen. Was nun?",
-   "links.0.title": "UNO bestimmt Übergangschefin, nachdem keine Einigung über Generalsekretär erzielt wurde, sagt ein Diplomat",
+   "views.2.view": "zeigt Optionen auf, darunter eine kommissarische Ernennung durch die Generalversammlung, und warnt, eine Übergangslösung könnte bei Staats- und Regierungschefs an Autorität fehlen.",
+   "views.2.links.0.title": "Analyse: Die UNO findet keinen neuen Generalsekretär. Was passiert jetzt?",
+   "links.0.title": "UNO wählt Übergangschef, nachdem keine Einigung über Generalsekretär erzielt wurde, sagt ein Diplomat",
    "links.1.title": "Blockade im Sicherheitsrat: Warum die UNO ihren nächsten Chef nicht ernennen konnte",
-   "links.2.title": "Die UNO kann sich nicht auf einen neuen Generalsekretär einigen. Was nun?",
+   "links.2.title": "Die UNO findet keinen neuen Generalsekretär. Was passiert jetzt?",
    "place.label": "UN-Hauptquartier, New York",
-   "whats_new": "Am Montag schlugen Mitglieder des Sicherheitsrats Catherine Pollard als Übergangschefin vor, nachdem sie sich nicht auf einen Nachfolger für Guterres einigen konnten."
+   "whats_new": "Am Montag schlugen Mitglieder des Sicherheitsrats Catherine Pollard als Übergangschefin vor, nachdem sie sich nicht auf einen Nachfolger Guterres' einigen konnten.",
+   "image.caption": "Der Saal des UN-Sicherheitsrats (Archivfoto)"
   }
  }
 }

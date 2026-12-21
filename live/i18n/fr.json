@@ -1158,12 +1158,13 @@
   }
  },
  "starship-flight-16-scrubbed-china-launch": {
-  "src": "4bdda8bbd6f8dfc6",
+  "src": "4488943ec9fc0d36",
   "text": {
    "field": "Espace",
    "where": "États-Unis · Chine",
-   "title": "Starship reporté, la Chine ajoute des satellites Internet",
-   "text": "Une fuite sur un équipement au sol a fait reporter dimanche le 16e vol de Starship ; la Chine a lancé lundi son 32e lot de satellites Internet (Xinhua, agence d'État).",
+   "title": "SpaceX rattrape le propulseur de Starship et place le vaisseau en orbite lors du vol 16",
+   "text": "SpaceX a lancé Starship depuis le Texas lundi et rattrapé le propulseur Super Heavy dans la tour, première capture d'un propulseur V3 ; le vaisseau a atteint l'orbite et commencé à larguer 24 satellites Starlink V3. Une capture du vaisseau est prévue mardi, seulement si les systèmes le permettent.",
+   "links.0.title": "SpaceX rattrape le propulseur Super Heavy et envoie Starship en orbite",
    "place.label": "Starbase, Texas"
   }
  },
@@ -1687,27 +1688,28 @@
   }
  },
  "un-no-secretary-general-pollard-caretaker": {
-  "src": "4ba119621b0b0918",
+  "src": "a6a819ed99bf2c11",
   "text": {
    "kicker": "Monde · Nations unies",
    "status": "Intérim en attente",
    "title": "Le Conseil de sécurité de l'ONU ne parvient pas à choisir un secrétaire général et se tourne vers un intérimaire",
-   "facts.0": "Après un 11e vote infructueux le 17 décembre, des membres du Conseil de sécurité ont proposé Catherine Pollard, haute fonctionnaire de l'ONU originaire du Guyana, comme secrétaire générale par intérim pour succéder à António Guterres à la fin de son mandat, le 31 décembre, selon Reuters et l'AP. Les membres devaient consulter leurs capitales et se réunir de nouveau lundi ; l'Assemblée générale a le dernier mot et la nomination n'est pas encore officielle.",
-   "facts.1": "Aucun candidat n'a obtenu les neuf voix et l'absence de veto requises. Rebeca Grynspan, Lana Nusseibeh et Rafael Grossi ont chacun reçu au moins un vote de « déconseil » d'un membre permanent. Les États-Unis et la Russie soutiendraient Lana Nusseibeh, des Émirats arabes unis ; le Royaume-Uni s'y oppose en raison du rôle présumé des Émirats dans la guerre au Soudan, qu'ils démentent. L'intérimaire exercerait, selon les informations disponibles, environ deux mois, renouvelables, et aucun secrétaire général n'a jamais quitté ses fonctions sans successeur.",
+   "facts.0": "Après un 11e vote infructueux le 17 décembre, les membres du Conseil de sécurité ont proposé Catherine Pollard, haute fonctionnaire onusienne originaire du Guyana, comme intérimaire pour succéder au secrétaire général António Guterres à la fin de son mandat le 31 décembre, selon Reuters et l'AP. Les membres devaient consulter leurs capitales et se retrouver lundi ; l'Assemblée générale a le dernier mot et la nomination n'est pas encore officielle.",
+   "facts.1": "Aucun candidat n'a réuni les neuf voix et l'absence de veto requises. Rebeca Grynspan, Lana Nusseibeh et Rafael Grossi ont chacun reçu au moins un vote « déconseillé » d'un membre permanent. Les États-Unis et la Russie soutiendraient Nusseibeh, des Émirats arabes unis ; le Royaume-Uni s'y oppose en raison du rôle présumé des Émirats dans la guerre au Soudan, qu'ils démentent. L'intérimaire serait en poste environ deux mois, renouvelables, et aucun secrétaire général n'a jamais quitté ses fonctions sans successeur.",
    "views.0.who": "Ambassadeur du Panama à l'ONU :",
    "views.0.view": "estime que l'échec du processus affaiblit l'image de l'organisation.",
-   "views.0.links.0.title": "Le Conseil de sécurité de l'ONU s'accorde sur un haut responsable comme intérimaire faute de pouvoir désigner un nouveau chef",
+   "views.0.links.0.title": "Le Conseil de sécurité de l'ONU accepte un haut fonctionnaire comme intérimaire après avoir échoué à choisir un nouveau chef",
    "views.1.who": "Al Jazeera (Qatar) :",
-   "views.1.view": "attribue le blocage aux vetos visant la candidate des Émirats et à la revendication latino-américaine que c'est le tour de la région.",
-   "views.1.links.0.title": "Blocage au Conseil de sécurité : pourquoi l'ONU n'a pas réussi à nommer son prochain chef",
+   "views.1.view": "attribue l'impasse aux vetos contre le candidat des Émirats et à la revendication latino-américaine d'un tour de rôle pour la région.",
+   "views.1.links.0.title": "Impasse au Conseil de sécurité : pourquoi l'ONU n'a pas nommé son prochain chef",
    "views.2.who": "Al-Ahram (Égypte, propriété de l'État) :",
-   "views.2.view": "expose plusieurs options, dont une nomination par intérim par l'Assemblée générale, et avertit qu'un intérimaire pourrait manquer d'autorité face aux dirigeants du monde.",
-   "views.2.links.0.title": "Analyse : l'ONU ne parvient pas à s'accorder sur un nouveau secrétaire général. Que se passe-t-il maintenant ?",
-   "links.0.title": "L'ONU choisira un chef intérimaire faute d'accord sur le secrétaire général, selon un diplomate",
-   "links.1.title": "Blocage au Conseil de sécurité : pourquoi l'ONU n'a pas réussi à nommer son prochain chef",
-   "links.2.title": "L'ONU ne parvient pas à s'accorder sur un nouveau secrétaire général. Que se passe-t-il maintenant ?",
+   "views.2.view": "expose des options, dont une nomination par intérim de l'Assemblée générale, et avertit qu'un intérimaire pourrait manquer d'autorité auprès des dirigeants mondiaux.",
+   "views.2.links.0.title": "Analyse : l'ONU ne s'accorde pas sur un nouveau secrétaire général. Que se passe-t-il maintenant ?",
+   "links.0.title": "L'ONU choisira un chef par intérim faute d'accord sur le secrétaire général, selon un diplomate",
+   "links.1.title": "Impasse au Conseil de sécurité : pourquoi l'ONU n'a pas nommé son prochain chef",
+   "links.2.title": "L'ONU ne s'accorde pas sur un nouveau secrétaire général. Que se passe-t-il maintenant ?",
    "place.label": "Siège de l'ONU, New York",
-   "whats_new": "Lundi, des membres du Conseil de sécurité ont proposé Catherine Pollard comme intérimaire faute d'accord sur un successeur à Guterres."
+   "whats_new": "Lundi, des membres du Conseil de sécurité ont proposé Catherine Pollard comme intérimaire faute d'accord sur un successeur à Guterres.",
+   "image.caption": "La salle du Conseil de sécurité de l'ONU (photo d'archive)"
   }
  }
 }
