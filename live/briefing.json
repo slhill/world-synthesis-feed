@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-21T13:09:00Z"
+  "updated": "2026-12-21T14:08:00Z"
  },
  "stories": [
   {
@@ -697,7 +697,7 @@
    "id": "malaysia-bn-quits-unity-government-anwar",
    "score": 21,
    "kicker": "Asia · Malaysia",
-   "status": "New",
+   "status": "Developing",
    "title": "Barisan Nasional quits Anwar's government, costing him two-thirds",
    "whats_new": "BN's 30 MPs left on Monday, leaving Anwar with about 126 of 218 sitting MPs, while Bersatu's Muhyiddin offered support for stability.",
    "facts": [
@@ -838,7 +838,7 @@
     }
    ],
    "published": "2026-12-21T03:08:00Z",
-   "updated": "2026-12-21T05:39:00Z",
+   "updated": "2026-12-21T14:08:00Z",
    "updates": [
     {
      "time": "2026-12-21T03:08:00Z",
@@ -1962,7 +1962,7 @@
    "id": "taiwan-rejects-trump-chips-made-in-china",
    "score": 22,
    "kicker": "Asia · Taiwan · US–China",
-   "status": "New",
+   "status": "Developing",
    "title": "Taiwan rebuts Trump's \"made in China\" chip remark",
    "facts": [
     "Taiwan's foreign ministry said on Saturday that \"made in Taiwan means made in Taiwan\" after President Trump described Taiwanese chips as made in China. Trump also said he and Xi Jinping \"didn't really talk about Taiwan, almost at all\" at their dinner; Xinhua's account says he told Xi the US does not support the views of Taiwan's leader, which a State Department official called inaccurate.",
@@ -2027,7 +2027,7 @@
     }
    ],
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T05:32:00Z",
+   "updated": "2026-12-21T14:08:00Z",
    "image": {
     "file": "images/taiwan-rejects-trump-chips-made-in-china.jpg",
     "caption": "Semiconductor industry in Hsinchu, Taiwan (archive photo)",
@@ -3544,7 +3544,12 @@
     ]
    },
    "published": "2026-12-21T13:08:00Z",
-   "updated": "2026-12-21T13:08:00Z"
+   "updated": "2026-12-21T13:08:00Z",
+   "image": {
+    "file": "images/pakistan-reko-diq-dossier-envoys.jpg",
+    "caption": "Chagai district, Balochistan (archive photo)",
+    "credit": "laibaimran003 / Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "libya-france-reopens-benghazi-consulate",
@@ -5097,6 +5102,83 @@
     "caption": "Ancient harbour ruins at Tyre, southern Lebanon (archive photo)",
     "credit": "RomanDeckert / Wikimedia Commons, CC BY-SA 4.0"
    }
+  },
+  {
+   "id": "spain-pp-vox-deal-cortes-presidencies",
+   "where": "Spain",
+   "region": "europe",
+   "title": "PP and Vox agree to share Spain's parliamentary leadership before Wednesday's opening",
+   "text": "El País reports that the PP keeps the presidencies of both the Congress and the Senate after a deal with Vox, which is expected to receive a seat on the Congress governing board. The PP and Vox together hold 186 of 350 seats after the 29 November election, and the new Cortes are constituted on 23 December.",
+   "countries": [
+    "Spain"
+   ],
+   "links": [
+    {
+     "outlet": "Artículo 14",
+     "url": "https://www.articulo14.es/politica/feijoo-quiere-la-presidencia-del-congreso-para-cuca-gamarra-y-cedes-una-vicepresidencia-y-una-secretaria-a-abascal-20261217.html",
+     "lang": "Spanish",
+     "title": "Feijóo wants the Congress presidency for Gamarra and to cede a vice-presidency and a secretariat to Abascal"
+    },
+    {
+     "outlet": "Qué!",
+     "url": "https://www.que.es/2026/12/11/pacto-pp-vox-investidura-feijoo-3/",
+     "lang": "Spanish",
+     "title": "PP-Vox pact: what is closed, what is missing and why 23 December matters"
+    }
+   ],
+   "place": {
+    "lon": -3.7,
+    "lat": 40.4,
+    "label": "Madrid",
+    "span": 12,
+    "highlight": [
+     "Spain"
+    ]
+   },
+   "image": {
+    "file": "images/spain-pp-vox-deal-cortes-presidencies.jpg",
+    "caption": "The Congress of Deputies in Madrid (archive photo)",
+    "credit": "Luis García (Zaqarbal) / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-21T14:08:00Z",
+   "updated": "2026-12-21T14:08:00Z"
+  },
+  {
+   "id": "israel-names-meir-cohen-ambassador-morocco",
+   "where": "Israel · Morocco",
+   "region": "mena",
+   "title": "Israel names former minister Meir Cohen its first ambassador to Morocco",
+   "text": "Israel picks Moroccan-born former minister Meir Cohen as its envoy in Rabat, reciprocating Morocco's appointment last week of Zineb Bentahila as its first ambassador to Israel. The two countries have upgraded their liaison offices to embassies.",
+   "countries": [
+    "Israel",
+    "Morocco"
+   ],
+   "links": [
+    {
+     "outlet": "Ynet",
+     "url": "https://www.ynetnews.com/article/bjybd3kwxx",
+     "title": "Moroccan-born Lapid ally eyes ambassador post as ties with Rabat deepen"
+    }
+   ],
+   "place": {
+    "lon": -6.85,
+    "lat": 34.02,
+    "label": "Rabat",
+    "span": 12,
+    "highlight": [
+     "Morocco"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   },
+   "image": {
+    "file": "images/israel-names-meir-cohen-ambassador-morocco.jpg",
+    "caption": "Rabat, Morocco (archive photo)",
+    "credit": "Holger Uwe Schmitt / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-21T14:08:00Z",
+   "updated": "2026-12-21T14:08:00Z"
   }
  ],
  "swiss": [
@@ -5215,6 +5297,11 @@
     "highlight": [
      "Switzerland"
     ]
+   },
+   "image": {
+    "file": "images/swiss-fuel-importers-overcharged-270m.jpg",
+    "caption": "Crude oil samples in laboratory glassware (archive photo)",
+    "credit": "Nefronus / Wikimedia Commons, CC0"
    }
   },
   {
@@ -5536,6 +5623,11 @@
     "highlight": [
      "Switzerland"
     ]
+   },
+   "image": {
+    "file": "images/leclanche-yverdon-debt-moratorium.jpg",
+    "caption": "Yverdon-les-Bains (archive photo)",
+    "credit": "Kristoferb / Wikimedia Commons, CC BY-SA 3.0"
    }
   },
   {
@@ -5584,6 +5676,11 @@
     "highlight": [
      "Switzerland"
     ]
+   },
+   "image": {
+    "file": "images/lausanne-geneva-rail-bursins-fault.jpg",
+    "caption": "Renens railway station (archive photo)",
+    "credit": "Nursangaion / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
