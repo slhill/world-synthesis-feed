@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-21T05:39:00Z"
+  "updated": "2026-12-21T06:14:00Z"
  },
  "stories": [
   {
@@ -2287,12 +2287,13 @@
    "id": "sara-duterte-impeachment-verdict-senate-thursday",
    "score": 23,
    "kicker": "Southeast Asia · Philippines",
-   "status": "Marcos names VP Monday",
-   "title": "Marcos to pick new vice-president after Duterte's removal",
-   "whats_new": "On Friday Sara Duterte said she accepts the Senate verdict, calling herself a \"private citizen fighting politicians\", and has not decided on a legal challenge.",
+   "status": "Congress vote expected Wednesday",
+   "title": "Marcos nominates Senator Tito Sotto as vice-president after Duterte's removal",
+   "whats_new": "On Monday, Marcos nominated Senate President Pro Tempore Tito Sotto, who voted to convict Duterte, as vice-president; Congress is expected to vote on Wednesday.",
    "facts": [
-    "Sara Duterte said on Friday she accepts her removal, though she has not decided whether to challenge it in court and says there are \"many valid legal questions\", Philstar reported. The Senate convicted her 15–4, with one abstention, over unexplained wealth of ₱817m, removing her and barring her for life from office, which ends her 2028 bid.",
-    "Ferdinand Marcos Jr will nominate a successor from Congress \"in the coming days\"; the nominee needs a majority of each chamber and would serve until 30 June 2028. About 5,000 police watched rival rallies."
+    "President Ferdinand Marcos Jr nominated Senator Vicente \"Tito\" Sotto III, the Senate's president pro tempore, as vice-president on Monday 21 December, four days after the Senate removed Sara Duterte. Sotto voted to convict her, saying she had not rebutted the unexplained-wealth allegations.",
+    "The nominee needs a majority of all members of each chamber, voting separately. Senator Panfilo Lacson said Congress was expected to vote on Wednesday 23 December, alongside ratification of the 2027 budget; if confirmed, Sotto would serve until 30 June 2028.",
+    "Duterte said on Friday she accepts her removal, though she has not decided whether to challenge it in court. The Senate convicted her 15–4, with one abstention, over unexplained wealth of ₱817m, removing her and barring her for life from office."
    ],
    "views": [
     {
@@ -2328,6 +2329,16 @@
     }
    ],
    "links": [
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2360813/marcos-nominates-tito-sotto-as-next-vice-president",
+     "title": "Marcos nominates Tito Sotto as next vice president"
+    },
+    {
+     "outlet": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1013259/tito-sotto-nominated-by-marcos-as-ph-s-next-vice-president/story/",
+     "title": "Tito Sotto nominated by Marcos as PH's next vice president"
+    },
     {
      "outlet": "Philstar",
      "url": "https://www.philstar.com/headlines/2026/12/18/2577680/sara-convicted-unexplained-wealth-now-private-citizen-fighting-politicians",
@@ -2390,8 +2401,12 @@
     "credit": "Photo: Bagoto / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-16T06:07:00Z",
-   "updated": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-21T06:12:00Z",
    "updates": [
+    {
+     "time": "2026-12-20T17:10:00Z",
+     "text": "On Friday Sara Duterte said she accepts the Senate verdict, calling herself a \"private citizen fighting politicians\", and has not decided on a legal challenge."
+    },
     {
      "time": "2026-12-18T05:22:00Z",
      "text": "Marcos says he will nominate a new vice-president from Congress in the coming days; the final Senate tally was 15–4 with one abstention."
@@ -2955,7 +2970,16 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": 116.4,
+    "lat": 39.9,
+    "label": "Beijing",
+    "span": 30,
+    "highlight": [
+     "China"
+    ]
+   }
   },
   {
    "id": "nikkei-rises-chip-gear-falls-house-curbs",
@@ -2976,7 +3000,16 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": 139.7,
+    "lat": 35.7,
+    "label": "Tokyo",
+    "span": 14,
+    "highlight": [
+     "Japan"
+    ]
+   }
   },
   {
    "id": "catl-sues-pentagon-1260h-list",
@@ -2992,7 +3025,16 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": -77.0,
+    "lat": 38.9,
+    "label": "Washington",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "brazil-delays-tax-reform-march",
@@ -3008,7 +3050,16 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": -47.9,
+    "lat": -15.8,
+    "label": "Brasília",
+    "span": 35,
+    "highlight": [
+     "Brazil"
+    ]
+   }
   },
   {
    "id": "gold-worst-year-since-2013",
@@ -3037,7 +3088,13 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": -74.0,
+    "lat": 40.7,
+    "label": "New York",
+    "span": 40
+   }
   },
   {
    "id": "snb-board-reelected-payout-2027",
@@ -3058,7 +3115,16 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "brent-weekly-gain-tanker-attacks",
@@ -3316,7 +3382,13 @@
    ],
    "why": "If land sinks stay weak into 2027, climate targets get harder even with flat emissions.",
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": -155.6,
+    "lat": 19.5,
+    "label": "Mauna Loa",
+    "span": 60
+   }
   },
   {
    "id": "riken-plastic-from-air-co2",
@@ -3331,7 +3403,16 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": 139.6,
+    "lat": 35.9,
+    "label": "Wakō, Saitama",
+    "span": 10,
+    "highlight": [
+     "Japan"
+    ]
+   }
   },
   {
    "id": "oman-dhofar-toolmakers-early-migration",
@@ -3347,7 +3428,16 @@
    ],
    "why": "When modern humans first left Africa for good is still debated.",
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": 54.1,
+    "lat": 17.0,
+    "label": "Dhofar",
+    "span": 9,
+    "highlight": [
+     "Oman"
+    ]
+   }
   },
   {
    "id": "austria-court-strikes-messenger-spyware",
@@ -3364,7 +3454,16 @@
    ],
    "why": "Courts across Europe are testing how far states may break encryption to fight crime.",
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": 16.37,
+    "lat": 48.21,
+    "label": "Vienna",
+    "span": 8,
+    "highlight": [
+     "Austria"
+    ]
+   }
   },
   {
    "id": "woscops-statins-30-year-follow-up",
@@ -3379,7 +3478,16 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": -4.25,
+    "lat": 55.86,
+    "label": "Glasgow",
+    "span": 7,
+    "highlight": [
+     "United Kingdom"
+    ]
+   }
   },
   {
    "id": "starship-flight-16-scrubbed-china-launch",
@@ -3398,7 +3506,16 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": -97.2,
+    "lat": 25.99,
+    "label": "Starbase, Texas",
+    "span": 20,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "anthropic-claude-biology-conjectures",
@@ -3413,7 +3530,16 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "place": {
+    "lon": -122.4,
+    "lat": 37.77,
+    "label": "San Francisco",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "high-fat-diet-inflammatory-memory-mice",
@@ -3650,7 +3776,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Mexico returns 7,039 hectares of communal land to the Yaqui people",
+   "place": {
+    "lon": -109.9,
+    "lat": 27.5,
+    "label": "Sonora",
+    "span": 14,
+    "highlight": [
+     "Mexico"
+    ]
+   }
   },
   {
    "id": "venezuela-foro-penal-243-prisoners-freed",
@@ -3672,7 +3808,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Foro Penal verifies 243 political prisoners freed in Venezuela since pardon",
+   "place": {
+    "lon": -66.9,
+    "lat": 10.5,
+    "label": "Caracas",
+    "span": 12,
+    "highlight": [
+     "Venezuela"
+    ]
+   }
   },
   {
    "id": "argentina-cgt-general-strike-milei",
@@ -3694,7 +3840,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Argentina's CGT unions hold four-hour general strike against Milei",
+   "place": {
+    "lon": -58.4,
+    "lat": -34.6,
+    "label": "Buenos Aires",
+    "span": 14,
+    "highlight": [
+     "Argentina"
+    ]
+   }
   },
   {
    "id": "spain-pardon-former-attorney-general",
@@ -3711,7 +3867,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Spain's outgoing government pardons ex-attorney general García Ortiz",
+   "place": {
+    "lon": -3.7,
+    "lat": 40.4,
+    "label": "Madrid",
+    "span": 12,
+    "highlight": [
+     "Spain"
+    ]
+   }
   },
   {
    "id": "poland-court-same-sex-parents-birth-certificate",
@@ -3727,7 +3893,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Polish court orders recognition of birth certificate with two same-sex parents",
+   "place": {
+    "lon": 21.0,
+    "lat": 52.2,
+    "label": "Warsaw",
+    "span": 10,
+    "highlight": [
+     "Poland"
+    ]
+   }
   },
   {
    "id": "estonia-narva-border-closure-businesses",
@@ -3743,7 +3919,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Narva firms doubt state aid will offset Russian border closure",
+   "place": {
+    "lon": 28.2,
+    "lat": 59.38,
+    "label": "Narva",
+    "span": 6,
+    "highlight": [
+     "Estonia"
+    ]
+   }
   },
   {
    "id": "serbia-cupic-presidential-duties-election",
@@ -3759,7 +3945,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Serbia's acting president consults experts on powers before Sunday's election",
+   "place": {
+    "lon": 20.46,
+    "lat": 44.8,
+    "label": "Belgrade",
+    "span": 7,
+    "highlight": [
+     "Serbia"
+    ]
+   }
   },
   {
    "id": "armenia-kocharyan-hospitalised-detention",
@@ -3775,7 +3971,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Jailed ex-president Kocharyan taken to hospital in Armenia",
+   "place": {
+    "lon": 44.5,
+    "lat": 40.18,
+    "label": "Yerevan",
+    "span": 6,
+    "highlight": [
+     "Armenia"
+    ]
+   }
   },
   {
    "id": "nigeria-acled-second-deadliest-election-violence",
@@ -3796,7 +4002,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "ACLED ranks Nigeria second-deadliest conflict as election violence kills 34",
+   "place": {
+    "lon": 7.5,
+    "lat": 9.07,
+    "label": "Abuja",
+    "span": 12,
+    "highlight": [
+     "Nigeria"
+    ]
+   }
   },
   {
    "id": "south-africa-kzn-orange-level-5-storm",
@@ -3812,7 +4028,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Orange level-5 storm warning covers KwaZulu-Natal at holiday peak",
+   "place": {
+    "lon": 30.9,
+    "lat": -29.9,
+    "label": "Durban",
+    "span": 8,
+    "highlight": [
+     "South Africa"
+    ]
+   }
   },
   {
    "id": "algeria-tebboune-53-percent-pay-rise",
@@ -3829,7 +4055,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Algeria's Tebboune decrees 53% public-sector pay rise for 2027",
+   "place": {
+    "lon": 3.06,
+    "lat": 36.75,
+    "label": "Algiers",
+    "span": 12,
+    "highlight": [
+     "Algeria"
+    ]
+   }
   },
   {
    "id": "iraq-baghdad-erbil-joint-border-command",
@@ -3845,7 +4081,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Baghdad and Erbil agree joint border command under the army",
+   "place": {
+    "lon": 44.0,
+    "lat": 36.2,
+    "label": "Erbil",
+    "span": 9,
+    "highlight": [
+     "Iraq"
+    ]
+   }
   },
   {
    "id": "india-pakistan-summon-envoys-border-killing",
@@ -3866,7 +4112,20 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "India and Pakistan summon envoys after border killing of Pakistani farmer",
+   "place": {
+    "lon": 74.45,
+    "lat": 31.12,
+    "label": "Kasur",
+    "span": 8,
+    "highlight": [
+     "Pakistan"
+    ],
+    "secondary": [
+     "India"
+    ]
+   }
   },
   {
    "id": "south-korea-chief-justice-jo-impeachment-trial",
@@ -3905,22 +4164,6 @@
     "credit": "Eunmi Park / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-21T02:07:00Z",
-   "updated": "2026-12-21T05:39:00Z"
-  },
-  {
-   "id": "philippines-sotto-nominated-vice-president",
-   "where": "Philippines",
-   "text": "President Marcos nominated ex-Senate president Vicente Sotto, 78, as vice-president after Sara Duterte's removal.",
-   "countries": [
-    "Philippines"
-   ],
-   "links": [
-    {
-     "outlet": "CNA",
-     "url": "https://www.channelnewsasia.com/asia/philippines-marcos-nominates-vicente-sotto-vice-president-duterte-impeached-6728861"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
    "updated": "2026-12-21T05:39:00Z"
   },
   {
@@ -4761,7 +5004,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Federal Chancellery refers SECO chief Budliger to prosecutor over tariff papers",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "wetzikon-hospital-bankruptcy",
@@ -4805,7 +5058,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Swiss fertility hits record low of 1.28 children per woman",
+   "place": {
+    "lon": 8.2,
+    "lat": 46.8,
+    "label": "Switzerland",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "swiss-fuel-importers-overcharged-270m",
@@ -4819,7 +5082,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Federal study finds fuel importers overcharged Swiss drivers up to CHF 270m",
+   "place": {
+    "lon": 8.2,
+    "lat": 46.8,
+    "label": "Switzerland",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "valais-fmep-it-provider-cyberattack-20000-emails",
@@ -5075,128 +5348,6 @@
     "credit": "Marktee1 / Wikimedia Commons, CC BY 4.0"
    },
    "region": "home"
-  },
-  {
-   "id": "swiss-army-fund-vat-2028",
-   "where": "Parliament",
-   "text": "Parliament agreed to start a smaller army procurement fund in 2027 without waiting for a VAT vote, now due in 2028; if voters say no, it may borrow up to CHF 9bn.",
-   "links": [
-    {
-     "outlet": "swissinfo (Keystone-ATS)",
-     "url": "https://swissinfo.ch/fre/le-fonds-pour-l'arm%C3%A9e-doit-%C3%AAtre-mis-en-place-sans-attendre/92557528",
-     "title": "The army fund must be set up without waiting",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Parliament starts smaller army fund in 2027 without waiting for VAT vote",
-   "place": {
-    "lon": 7.44,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/swiss-army-fund-vat-2028.jpg",
-    "caption": "The Federal Palace in Bern (archive photo)",
-    "credit": "Mike Lehmann, Mike Switzerland (talk) 05:54, 14 July 2010 (U / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "switzerland-2026-warmest-year",
-   "where": "Climate",
-   "text": "MeteoSwiss makes 2026 the warmest year on record, 2.0°C above the 1991–2020 norm; Pully, by Lausanne, had 40 tropical nights, double its record.",
-   "links": [
-    {
-     "outlet": "Radio Lac (ATS)",
-     "url": "https://www.radiolac.ch/actualite/suisse/2026-en-passe-de-devenir-lannee-la-plus-chaude-en-suisse/",
-     "title": "2026 set to become the hottest year in Switzerland",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "MeteoSwiss makes 2026 Switzerland's warmest year on record",
-   "place": {
-    "lon": 8.2,
-    "lat": 46.8,
-    "label": "Switzerland",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/switzerland-2026-warmest-year.jpg",
-    "caption": "The Aletsch Glacier in the Swiss Alps (archive photo)",
-    "credit": "Robert J Heath / Wikimedia Commons, CC BY 2.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "swiss-exports-fall-november",
-   "where": "Trade",
-   "text": "Exports fell 1.6% in November to CHF 24.3bn, leaving a trade surplus of CHF 3.1bn; watch exports rose 16% from a weak base.",
-   "links": [
-    {
-     "outlet": "finanzen.ch (AWP)",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-schluss-smi-beendet-verlustserie-mit-endspurt-1036846286",
-     "title": "SMI ends losing streak",
-     "lang": "German"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Swiss exports fall 1.6% in November to CHF 24.3bn",
-   "place": {
-    "lon": 8.2,
-    "lat": 46.8,
-    "label": "Switzerland",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/swiss-exports-fall-november.jpg",
-    "caption": "Swiss city (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "swiss-producer-prices-november",
-   "where": "Prices",
-   "text": "Producer and import prices rose 0.4% in November, the Federal Statistical Office said.",
-   "links": [
-    {
-     "outlet": "admin.ch",
-     "url": "https://www.admin.ch/en/newnsb/7ncq-RqsHac4"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Swiss producer and import prices rise 0.4% in November",
-   "place": {
-    "lon": 8.2,
-    "lat": 46.8,
-    "label": "Switzerland",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/swiss-producer-prices-november.jpg",
-    "caption": "Zürich (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "home"
   }
  ],
  "local": [
@@ -5252,7 +5403,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Yverdon battery maker Leclanché seeks debt moratorium as staff go unpaid",
+   "place": {
+    "lon": 6.64,
+    "lat": 46.78,
+    "label": "Yverdon-les-Bains",
+    "span": 1.5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "lausanne-cites-ghi-close",
@@ -5266,7 +5427,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Free weeklies Lausanne Cités and GHI close, with about 30 jobs lost",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 1.2,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "lausanne-geneva-rail-bursins-fault",
@@ -5280,7 +5451,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Power-line fault at Bursins halts Renens–Geneva trains",
+   "place": {
+    "lon": 6.25,
+    "lat": 46.45,
+    "label": "Bursins",
+    "span": 1.5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vevey-zonca-elected-municipality",
@@ -5497,130 +5678,6 @@
     "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
    },
    "region": "home"
-  },
-  {
-   "id": "vaud-tax-shield-coges-report",
-   "where": "Grand Conseil",
-   "text": "A committee report on the misapplied tax shield finds \"diluted responsibilities\" but no deliberate deception; the badly drafted law cost up to about CHF 203m in 2009–2021.",
-   "links": [
-    {
-     "outlet": "LFM (Keystone-ATS)",
-     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/bouclier-fiscal-mal-applique-une-dilution-des-responsabilites/",
-     "title": "Misapplied tax shield: a dilution of responsibilities",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Vaud committee finds 'diluted responsibilities' in tax-shield error costing CHF 203m",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 1.2,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/vaud-tax-shield-coges-report.jpg",
-    "caption": "Lausanne (archive photo)",
-    "credit": "Tschubby / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "vaud-dittli-prosecution-authorised",
-   "where": "Politics",
-   "text": "The Grand Conseil's bureau authorised a criminal inquiry into State Councillor Valérie Dittli over a CHF 22,000 party account fed by wine-sector donors; she does not oppose it.",
-   "links": [
-    {
-     "outlet": "LFM (Keystone-ATS)",
-     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/le-bureau-du-grand-conseil-autorise-lenquete-contre-valerie-dittli-2/",
-     "title": "Grand Conseil bureau authorises inquiry into Valérie Dittli",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Vaud parliament authorises criminal inquiry into minister Dittli over party account",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 1.2,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/vaud-dittli-prosecution-authorised.jpg",
-    "caption": "Lausanne (archive photo)",
-    "credit": "Urs Zeier / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "vaud-police-noisy-cars-2026",
-   "where": "Roads",
-   "text": "Police checked 585 noisy or modified cars in 19 operations this year: 212 were reported and 16 seized.",
-   "links": [
-    {
-     "outlet": "LFM (ATS)",
-     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/vehicules-bruyants-et-non-conformes-212-cas-denonces-en-2026/",
-     "title": "Noisy vehicles: 212 cases reported in 2026",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Vaud police report 212 noisy or modified cars this year",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Vaud",
-    "span": 1.5,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/vaud-police-noisy-cars-2026.jpg",
-    "caption": "Map of the canton of Vaud",
-    "credit": "Tschubby / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "lausanne-2027-budget-rejected",
-   "where": "City council",
-   "text": "Lausanne enters 2027 without a budget after the council rejected it 46–45 on 9 December, freezing 200 new childcare places and subsidies to Vidy and the Opéra; it had a CHF 77m deficit.",
-   "links": [
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/articles/lausanne-le-conseil-communal-refuse-le-budget-2027",
-     "title": "Lausanne: the city council rejects the 2027 budget",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Lausanne starts 2027 without a budget after council rejects it 46-45",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 0.5,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/lausanne-2027-budget-rejected.jpg",
-    "caption": "Lausanne (archive photo)",
-    "credit": "Urs Zeier / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "home"
   }
  ],
  "colombia": [
@@ -5671,7 +5728,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Fifth suspect held over Pasto attack on President De La Espriella",
+   "place": {
+    "lon": -77.28,
+    "lat": 1.21,
+    "label": "Pasto",
+    "span": 6,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "cumbal-narino-truck-bomb-defused",
@@ -5685,7 +5752,17 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T06:12:00Z",
+   "title": "Troops defuse truck bomb in Cumbal, Nariño",
+   "place": {
+    "lon": -77.79,
+    "lat": 0.9,
+    "label": "Cumbal",
+    "span": 5,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "quinchia-irra-massacre-eight-dead",
@@ -5896,68 +5973,6 @@
     "file": "images/moodys-colombia-outlook-negative.jpg",
     "caption": "Casa de Nariño, Bogotá (archive photo)",
     "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
-   },
-   "region": "americas"
-  },
-  {
-   "id": "colombia-drone-explosives-factory-bolivar",
-   "where": "Security",
-   "text": "Troops dismantled a drone-explosives factory in Morales, Bolívar, that the president links to the ELN and dissidents.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/17/de-la-espriella-confirmo-contundente-golpe-contra-el-eln-y-las-disidencias-acabamos-fabrica-de-explosivos-para-drones-a-la-alianza-narcoterrorista/",
-     "title": "De la Espriella confirms blow against the ELN and dissidents",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Troops dismantle drone-explosives factory in Morales, Bolívar",
-   "place": {
-    "lon": -73.9,
-    "lat": 8.3,
-    "label": "Morales, Bolívar",
-    "span": 7,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "image": {
-    "file": "images/colombia-drone-explosives-factory-bolivar.jpg",
-    "caption": "Colombian Army soldiers (archive photo)",
-    "credit": "Caracol Radio / Wikimedia Commons, CC BY 4.0"
-   },
-   "region": "americas"
-  },
-  {
-   "id": "colombia-drone-attacks-cauca-valle",
-   "where": "Attacks",
-   "text": "Drones dropped explosives on a police station in Mercaderes, Cauca, hours after an attack in Yumbo, Valle, killed a soldier.",
-   "links": [
-    {
-     "outlet": "Semana",
-     "url": "https://www.semana.com/nacion/cali/articulo/otro-ataque-con-drones-en-el-cauca-lanzaron-explosivos-contra-estacion-de-policia-de-mercaderes-cauca/202616/",
-     "title": "Another drone attack in Cauca",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-18T06:08:00Z",
-   "title": "Drones hit Mercaderes police station hours after Yumbo attack kills soldier",
-   "place": {
-    "lon": -76.9,
-    "lat": 1.8,
-    "label": "Mercaderes, Cauca",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "image": {
-    "file": "images/colombia-drone-attacks-cauca-valle.jpg",
-    "caption": "Colombian city in the south-west (archive photo)",
-    "credit": "Junior Segura fotografía / Wikimedia Commons, CC0"
    },
    "region": "americas"
   }
