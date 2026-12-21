@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-21T12:08:00Z"
+  "updated": "2026-12-21T13:09:00Z"
  },
  "stories": [
   {
@@ -1119,6 +1119,107 @@
    "updated": "2026-12-20T17:10:00Z",
    "whats_new": "On Sunday, Tasis put the Nyala drone-strike toll at 120 and the UN spoke of dozens killed and hundreds wounded, far above the 10 first reported.",
    "region": "africa"
+  },
+  {
+   "id": "serbia-baric-explosives-plant-blast-sabotage-probe",
+   "score": 30,
+   "kicker": "Europe · Serbia · Explosives plant blast",
+   "status": "Developing",
+   "region": "europe",
+   "title": "Serbia's Baric explosives blast kills 14 as sabotage inquiry widens",
+   "facts": [
+    "Overnight on 12–13 December, explosions tore through the state-owned Prva Iskra-Namenska explosives plant at Baric, southwest of Belgrade, killing 14 people, including a firefighter, and injuring more than 1,700. About 6,000 residents were evacuated and Serbia declared three days of mourning. The plant, founded in 1938, supplied Serbia's army and defence makers; media reports say some of its output reached Ukraine through third countries.",
+    "The cause is officially undetermined. Serbia's caretaker defence minister says sabotage is not ruled out, while the military security agency says it has no information pointing to it. The plant's director reportedly told police it was either lightning or sabotage. An organised-crime prosecutor began an on-site inquiry on 17 December and seized servers holding camera footage. The EU has sent liaison officers and, on Monday, European investigators were reported to be joining the probe; Russia has offered help, and Meduza reports Bloomberg as saying US intelligence suspects Russia's GRU, which neither Belgrade nor Moscow has confirmed. A BIRN report says a 2025 inspection found hundreds of tonnes of explosives stored above legal limits."
+   ],
+   "views": [
+    {
+     "who": "Serbian caretaker government:",
+     "view": "urges no speculation, tightens security at defence sites and keeps sabotage open as a hypothesis.",
+     "links": [
+      {
+       "outlet": "N1 (Serbia)",
+       "url": "https://n1info.rs/english/news/on-site-investigation-begins-at-baric-defense-plant/",
+       "title": "On-site investigation begins at Baric defense plant"
+      }
+     ]
+    },
+    {
+     "who": "Russian diplomats and state-aligned media:",
+     "view": "express sorrow and say Russia offered help at once; Serbian pro-government Novosti carries the ambassador's offer.",
+     "links": [
+      {
+       "outlet": "Novosti (Serbia)",
+       "url": "https://www.novosti.rs/planeta/svet/1680802/ambasador-rusije-srbiji-zalimo-zbog-tragedije-odmah-smo-ponudili-pomoc",
+       "lang": "Serbian",
+       "title": "Russian ambassador in Serbia: we regret the tragedy, we offered help at once"
+      }
+     ]
+    },
+    {
+     "who": "Western analysts (Atlantic Council):",
+     "view": "split on whether Russia was behind it; some see a pattern of hostile acts in Europe, others say an accident is possible and attribution would be hard.",
+     "links": [
+      {
+       "outlet": "Atlantic Council",
+       "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/",
+       "title": "Experts react: Why officials aren't ruling out 'sabotage' after Serbia's explosion"
+      }
+     ]
+    },
+    {
+     "who": "Russian independent press (Novaya Gazeta Europe):",
+     "view": "argues negligence and sabotage can both be true, notes the excess storage, and calls for an independent European inquiry because state bodies are in transition.",
+     "links": [
+      {
+       "outlet": "Novaya Gazeta Europe",
+       "url": "https://novayagazeta.eu/articles/2026/12/16/vzryv-v-period-mezhduvlastiia",
+       "lang": "Russian",
+       "title": "An explosion in an interregnum"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on",
+     "title": "Serbia blast is latest at a European arms factory: what's going on?"
+    },
+    {
+     "outlet": "N1 (Serbia)",
+     "url": "https://n1info.rs/english/news/european-commissioner-eu-coordinating-response-after-baric-explosions-deploying-two-experts/",
+     "title": "EU coordinating response after Baric explosions, deploying two experts"
+    },
+    {
+     "outlet": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/",
+     "title": "Experts react: Why officials aren't ruling out 'sabotage' after Serbia's explosion"
+    }
+   ],
+   "whats_new": "On Monday, European investigators were reported to be joining Serbia's inquiry as a Bloomberg report, relayed by Meduza, said US intelligence suspects Russia's GRU; neither Belgrade nor Moscow has confirmed it.",
+   "place": {
+    "lon": 20.3,
+    "lat": 44.55,
+    "label": "Baric",
+    "span": 7,
+    "highlight": [
+     "Serbia"
+    ],
+    "secondary": [
+     "Bosnia and Herz.",
+     "Croatia",
+     "Hungary",
+     "Romania",
+     "Bulgaria"
+    ]
+   },
+   "image": {
+    "file": "images/serbia-baric-explosives-plant-blast-sabotage-probe.jpg",
+    "caption": "Explosives plant area near Baric (archive photo)",
+    "credit": "Bjoertvedt / Wikimedia Commons, CC BY 4.0"
+   },
+   "published": "2026-12-21T13:08:00Z",
+   "updated": "2026-12-21T13:08:00Z"
   },
   {
    "id": "romania-russia-drones-three-cargo-ships-black-sea",
@@ -3411,6 +3512,41 @@
  ],
  "roundup": [
   {
+   "id": "pakistan-reko-diq-dossier-envoys",
+   "where": "Pakistan",
+   "region": "asia",
+   "title": "Pakistan briefs envoys on Reko Diq mine attack and blames India",
+   "text": "Pakistan's military spokesman and foreign secretary briefed foreign envoys and defence attachés on the 5 December attack on the Reko Diq gold-and-copper mine in Balochistan, which killed three foreigners among nine dead. Islamabad accuses India's intelligence agency of masterminding it; India and the Taliban reject this.",
+   "countries": [
+    "Pakistan",
+    "India",
+    "Afghanistan"
+   ],
+   "links": [
+    {
+     "outlet": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/pakistan/pakistan-discusses-mine-attack-with-canadian-eu-envoys-vows-to-combat-militancy-3009248",
+     "title": "Pakistan discusses mine attack with Canadian, EU envoys, vows to combat militancy"
+    }
+   ],
+   "place": {
+    "lon": 62.4,
+    "lat": 28.8,
+    "label": "Reko Diq, Chagai",
+    "span": 9,
+    "highlight": [
+     "Pakistan"
+    ],
+    "secondary": [
+     "Afghanistan",
+     "Iran",
+     "India"
+    ]
+   },
+   "published": "2026-12-21T13:08:00Z",
+   "updated": "2026-12-21T13:08:00Z"
+  },
+  {
    "id": "libya-france-reopens-benghazi-consulate",
    "where": "Libya",
    "region": "mena",
@@ -3861,6 +3997,11 @@
     "highlight": [
      "Argentina"
     ]
+   },
+   "image": {
+    "file": "images/argentina-cgt-general-strike-milei.jpg",
+    "caption": "Buenos Aires (archive photo)",
+    "credit": "Fernando / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {

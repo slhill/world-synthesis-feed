@@ -1646,12 +1646,13 @@
   }
  },
  "argentina-cgt-general-strike-milei": {
-  "src": "4af98b593e05b3b6",
+  "src": "7de549adfee113d5",
   "text": {
    "where": "Argentine",
-   "text": "Les syndicats de la CGT observent lundi une grève générale de quatre heures contre Milei ; le syndicat des chauffeurs de bus a refusé de s'y joindre.",
-   "title": "Les syndicats argentins de la CGT font une grève générale de quatre heures contre Milei",
-   "place.label": "Buenos Aires"
+   "text": "Les syndicats de la CGT font lundi une grève générale de quatre heures contre Milei ; le syndicat des conducteurs de bus a refusé de s'y joindre.",
+   "title": "Les syndicats de la CGT argentine font une grève générale de quatre heures contre Milei",
+   "place.label": "Buenos Aires",
+   "image.caption": "Buenos Aires (photo d'archives)"
   }
  },
  "spain-pardon-former-attorney-general": {
@@ -1940,6 +1941,44 @@
    "links.0.title": "Libye – Réouverture du consulat général de France à Benghazi",
    "place.label": "Benghazi",
    "image.caption": "Le front de mer de Benghazi (photo d'archives)"
+  }
+ },
+ "serbia-baric-explosives-plant-blast-sabotage-probe": {
+  "src": "0f87b677007ae5bc",
+  "text": {
+   "kicker": "Europe · Serbie · Explosion dans une usine d'explosifs",
+   "status": "En cours",
+   "title": "L'explosion de Baric en Serbie fait 14 morts et l'enquête sur un sabotage s'élargit",
+   "facts.0": "Dans la nuit du 12 au 13 décembre, des explosions ont ravagé l'usine publique d'explosifs Prva Iskra-Namenska, à Baric, au sud-ouest de Belgrade, tuant 14 personnes, dont un pompier, et en blessant plus de 1 700. Environ 6 000 habitants ont été évacués et la Serbie a décrété trois jours de deuil national. L'usine, fondée en 1938, fournissait l'armée serbe et des fabricants d'armement ; selon la presse, une partie de sa production a atteint l'Ukraine par des pays tiers.",
+   "facts.1": "La cause n'est officiellement pas établie. Le ministre de la Défense par intérim affirme que le sabotage n'est pas exclu, tandis que l'agence de sécurité militaire dit ne disposer d'aucune information en ce sens. Le directeur de l'usine aurait déclaré à la police qu'il s'agissait de la foudre ou d'un sabotage. Un procureur chargé du crime organisé a ouvert le 17 décembre une enquête sur place et saisi des serveurs contenant des images de vidéosurveillance. L'UE a envoyé des officiers de liaison et, selon les informations, des enquêteurs européens rejoignent l'enquête ce lundi ; la Russie a proposé son aide, et Meduza rapporte que, selon Bloomberg, les renseignements américains soupçonnent le GRU russe, ce que ni Belgrade ni Moscou n'ont confirmé. Un rapport du BIRN indique qu'une inspection de 2025 avait relevé des centaines de tonnes d'explosifs stockés au-delà des limites légales.",
+   "views.0.who": "Gouvernement serbe par intérim :",
+   "views.0.view": "appelle à éviter les spéculations, renforce la sécurité des sites de défense et maintient le sabotage comme hypothèse ouverte.",
+   "views.0.links.0.title": "L'enquête sur place commence à l'usine de défense de Baric",
+   "views.1.who": "Diplomates russes et médias proches de l'État :",
+   "views.1.view": "expriment leur tristesse et disent que la Russie a immédiatement proposé son aide ; le quotidien serbe progouvernemental Novosti relaie l'offre de l'ambassadeur.",
+   "views.1.links.0.title": "Ambassadeur de Russie en Serbie : nous regrettons la tragédie et avons aussitôt proposé notre aide",
+   "views.2.who": "Analystes occidentaux (Atlantic Council) :",
+   "views.2.view": "divisés sur une éventuelle responsabilité de la Russie ; certains y voient un schéma d'actes hostiles en Europe, d'autres jugent un accident possible et l'attribution difficile.",
+   "views.2.links.0.title": "Des experts réagissent : pourquoi les autorités n'excluent pas un « sabotage » après l'explosion en Serbie",
+   "views.3.who": "Presse indépendante russe (Novaya Gazeta Europe) :",
+   "views.3.view": "estime que négligence et sabotage peuvent être vrais en même temps, relève le stockage excessif et réclame une enquête européenne indépendante, les institutions de l'État étant en transition.",
+   "views.3.links.0.title": "Une explosion en période d'interrègne",
+   "links.0.title": "L'explosion en Serbie est la dernière dans une usine d'armement européenne : que se passe-t-il ?",
+   "links.1.title": "L'UE coordonne la réponse après les explosions de Baric et déploie deux experts",
+   "links.2.title": "Des experts réagissent : pourquoi les autorités n'excluent pas un « sabotage » après l'explosion en Serbie",
+   "whats_new": "Lundi, des enquêteurs européens auraient rejoint l'enquête serbe, tandis qu'un article de Bloomberg, relayé par Meduza, affirme que les renseignements américains soupçonnent le GRU russe ; ni Belgrade ni Moscou ne l'ont confirmé.",
+   "place.label": "Baric",
+   "image.caption": "Site de l'usine d'explosifs près de Baric (photo d'archives)"
+  }
+ },
+ "pakistan-reko-diq-dossier-envoys": {
+  "src": "f30c2448cf645b94",
+  "text": {
+   "where": "Pakistan",
+   "title": "Le Pakistan informe les ambassadeurs sur l'attaque de la mine de Reko Diq et accuse l'Inde",
+   "text": "Le porte-parole de l'armée et le secrétaire aux Affaires étrangères du Pakistan ont informé des ambassadeurs et des attachés de défense étrangers de l'attaque du 5 décembre contre la mine d'or et de cuivre de Reko Diq, au Baloutchistan, qui a fait neuf morts, dont trois étrangers. Islamabad accuse les services de renseignement indiens de l'avoir orchestrée ; l'Inde et les talibans le rejettent.",
+   "links.0.title": "Le Pakistan évoque l'attaque de la mine avec les ambassadeurs du Canada et de l'UE et promet de combattre l'activisme armé",
+   "place.label": "Reko Diq, Chagai"
   }
  }
 }

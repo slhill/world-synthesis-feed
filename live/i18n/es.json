@@ -1646,12 +1646,13 @@
   }
  },
  "argentina-cgt-general-strike-milei": {
-  "src": "4af98b593e05b3b6",
+  "src": "7de549adfee113d5",
   "text": {
    "where": "Argentina",
-   "text": "Los sindicatos de la CGT realizan el lunes un paro general de cuatro horas contra Milei; el sindicato de choferes de colectivos se negó a sumarse.",
+   "text": "Los sindicatos de la CGT realizan este lunes un paro general de cuatro horas contra Milei; el sindicato de conductores de autobús se negó a sumarse.",
    "title": "Los sindicatos de la CGT de Argentina realizan un paro general de cuatro horas contra Milei",
-   "place.label": "Buenos Aires"
+   "place.label": "Buenos Aires",
+   "image.caption": "Buenos Aires (foto de archivo)"
   }
  },
  "spain-pardon-former-attorney-general": {
@@ -1940,6 +1941,44 @@
    "links.0.title": "Libia – Reapertura del Consulado General de Francia en Bengasi",
    "place.label": "Bengasi",
    "image.caption": "Paseo marítimo de Bengasi (foto de archivo)"
+  }
+ },
+ "serbia-baric-explosives-plant-blast-sabotage-probe": {
+  "src": "0f87b677007ae5bc",
+  "text": {
+   "kicker": "Europa · Serbia · Explosión en una fábrica de explosivos",
+   "status": "En desarrollo",
+   "title": "La explosión de Baric en Serbia deja 14 muertos y la investigación por sabotaje se amplía",
+   "facts.0": "En la noche del 12 al 13 de diciembre, varias explosiones devastaron la fábrica estatal de explosivos Prva Iskra-Namenska, en Baric, al suroeste de Belgrado, y mataron a 14 personas, entre ellas un bombero, además de herir a más de 1.700. Unos 6.000 vecinos fueron evacuados y Serbia decretó tres días de luto. La planta, fundada en 1938, abastecía al ejército serbio y a fabricantes de defensa; según informes de prensa, parte de su producción llegó a Ucrania a través de terceros países.",
+   "facts.1": "La causa oficial sigue sin determinarse. El ministro de Defensa en funciones de Serbia afirma que no se descarta el sabotaje, mientras que la agencia de seguridad militar dice no tener información que apunte a él. El director de la planta habría dicho a la policía que fue un rayo o un sabotaje. Un fiscal de crimen organizado inició el 17 de diciembre una investigación in situ y confiscó servidores con grabaciones de cámaras. La UE ha enviado oficiales de enlace y, según informes, este lunes se sumarán investigadores europeos; Rusia ha ofrecido ayuda, y Meduza informa de que Bloomberg dice que la inteligencia estadounidense sospecha del GRU ruso, algo que ni Belgrado ni Moscú han confirmado. Un informe de BIRN señala que una inspección de 2025 halló cientos de toneladas de explosivos almacenados por encima de los límites legales.",
+   "views.0.who": "Gobierno serbio en funciones:",
+   "views.0.view": "pide no especular, refuerza la seguridad en instalaciones de defensa y mantiene el sabotaje como hipótesis abierta.",
+   "views.0.links.0.title": "Comienza la investigación in situ en la planta de defensa de Baric",
+   "views.1.who": "Diplomáticos rusos y medios afines al Estado:",
+   "views.1.view": "expresan pesar y dicen que Rusia ofreció ayuda de inmediato; el diario progubernamental serbio Novosti recoge el ofrecimiento del embajador.",
+   "views.1.links.0.title": "Embajador ruso en Serbia: lamentamos la tragedia y ofrecimos ayuda de inmediato",
+   "views.2.who": "Analistas occidentales (Atlantic Council):",
+   "views.2.view": "están divididos sobre si Rusia está detrás; unos ven un patrón de actos hostiles en Europa, otros dicen que un accidente es posible y que la atribución sería difícil.",
+   "views.2.links.0.title": "Expertos opinan: por qué las autoridades no descartan el «sabotaje» tras la explosión en Serbia",
+   "views.3.who": "Prensa independiente rusa (Novaya Gazeta Europe):",
+   "views.3.view": "sostiene que negligencia y sabotaje pueden ser ciertos a la vez, señala el almacenamiento excesivo y pide una investigación europea independiente porque las instituciones del Estado están en transición.",
+   "views.3.links.0.title": "Una explosión en un periodo de interregno",
+   "links.0.title": "La explosión en Serbia es la última en una fábrica de armas europea: ¿qué ocurre?",
+   "links.1.title": "La UE coordina la respuesta tras las explosiones de Baric y despliega a dos expertos",
+   "links.2.title": "Expertos opinan: por qué las autoridades no descartan el «sabotaje» tras la explosión en Serbia",
+   "whats_new": "El lunes se informó de que investigadores europeos se suman a la investigación serbia, mientras un informe de Bloomberg, difundido por Meduza, afirma que la inteligencia estadounidense sospecha del GRU ruso; ni Belgrado ni Moscú lo han confirmado.",
+   "place.label": "Baric",
+   "image.caption": "Zona de la fábrica de explosivos cerca de Baric (foto de archivo)"
+  }
+ },
+ "pakistan-reko-diq-dossier-envoys": {
+  "src": "f30c2448cf645b94",
+  "text": {
+   "where": "Pakistán",
+   "title": "Pakistán informa a los embajadores sobre el ataque a la mina de Reko Diq y culpa a la India",
+   "text": "El portavoz militar y el secretario de Exteriores de Pakistán informaron a embajadores y agregados de defensa extranjeros sobre el ataque del 5 de diciembre contra la mina de oro y cobre de Reko Diq, en Baluchistán, que causó nueve muertos, tres de ellos extranjeros. Islamabad acusa a la agencia de inteligencia india de haberlo orquestado; la India y los talibanes lo rechazan.",
+   "links.0.title": "Pakistán analiza el ataque a la mina con embajadores de Canadá y la UE y promete combatir la militancia",
+   "place.label": "Reko Diq, Chagai"
   }
  }
 }
