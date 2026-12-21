@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-21T09:09:00Z"
+  "updated": "2026-12-21T10:08:00Z"
  },
  "stories": [
   {
@@ -2123,88 +2123,6 @@
    }
   },
   {
-   "id": "trump-ties-us-troops-in-korea-to-trade-lee-summit",
-   "region": "asia",
-   "score": 24,
-   "kicker": "East Asia · South Korea · United States",
-   "status": "Developing",
-   "title": "Trump ties US troops in Korea to trade at Lee summit",
-   "facts": [
-    "At Mar-a-Lago on Friday Donald Trump told South Korea's President Lee Jae Myung that trade with Seoul is \"unfair\" and linked the roughly 28,500 US troops there to the deficit: \"If we can't [work something out], we'll have to leave\", he said, while adding that a deal was being worked on. Lee repeated plans to lift defence spending towards 3.5% of GDP. Trump said he expects to meet Kim Jong Un next year; no new agreement was announced."
-   ],
-   "views": [
-    {
-     "who": "Korean press (The Korea Herald):",
-     "view": "stresses that Trump tied the troops explicitly to trade.",
-     "links": [
-      {
-       "outlet": "The Korea Herald",
-       "url": "https://www.koreaherald.com/article/10974551"
-      }
-     ]
-    },
-    {
-     "who": "Korean press (The Korea Times):",
-     "view": "notes Trump overstated the force at 45,000.",
-     "links": [
-      {
-       "outlet": "The Korea Times",
-       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence"
-      }
-     ]
-    },
-    {
-     "who": "South Korean government (Lee Jae Myung):",
-     "view": "says Seoul is taking responsibility for its own defence.",
-     "links": [
-      {
-       "outlet": "The Korea Times",
-       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10974551"
-    },
-    {
-     "outlet": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence"
-    }
-   ],
-   "place": {
-    "lon": 127.0,
-    "lat": 37.5,
-    "label": "Seoul",
-    "span": 9,
-    "highlight": [
-     "South Korea"
-    ],
-    "secondary": [
-     "North Korea"
-    ]
-   },
-   "stats": [
-    {
-     "value": "28,500",
-     "label": "US troops in South Korea"
-    },
-    {
-     "value": "3.5%",
-     "label": "of GDP: Lee's defence target"
-    }
-   ],
-   "published": "2026-12-19T00:08:00Z",
-   "updated": "2026-12-19T21:12:00Z",
-   "image": {
-    "file": "images/trump-ties-us-troops-in-korea-to-trade-lee-summit.jpg",
-    "caption": "US base in South Korea (archive photo)",
-    "credit": "Camp Humphreys / Wikimedia Commons, public domain"
-   }
-  },
-  {
    "id": "sara-duterte-impeachment-verdict-senate-thursday",
    "score": 23,
    "kicker": "Southeast Asia · Philippines",
@@ -2439,86 +2357,6 @@
     "file": "images/peru-huancavelica-landslide-19-dead.jpg",
     "caption": "Andean highlands in Peru (archive photo)",
     "credit": "Jorge Gobbi from Buenos Aires, Argentina / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
-   "id": "france-cost-of-living-protests-662-arrests",
-   "kicker": "Europe · France",
-   "status": "New",
-   "region": "europe",
-   "score": 21,
-   "title": "France arrests 662 as 73,000 join cost-of-living protests on 19 December",
-   "facts": [
-    "Unions including the CGT and Solidaires, student groups and the yellow-vest movement called nationwide protests on Saturday over the cost of living, wages and school and university funding. The interior minister said 662 people were detained across France, 163 of them in Paris; France 24 reported about 73,000 demonstrators and tensions in several cities, including Rennes and Nantes.",
-    "Authorities banned the planned Paris march from République to Nation, and the city's administrative court upheld the ban on Thursday; the prefecture offered a static rally instead. About 70,000 police were deployed amid fears of a repeat of the 17 October unrest. The CFDT and FO did not join the call."
-   ],
-   "views": [
-    {
-     "who": "French mainstream press (franceinfo, Ouest-France):",
-     "view": "focuses on the arrest toll announced by the interior minister and on the heavy security deployment.",
-     "links": [
-      {
-       "outlet": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-des-rassemblements-interdits-a-paris-des-tensions-a-rennes-nantes-90c87ac9-c15e-43d5-9335-ebc98875a123",
-       "lang": "French",
-       "title": "December 19 demonstrations: 662 arrests in France, 163 in Paris"
-      }
-     ]
-    },
-    {
-     "who": "Organisers (CGT Paris, Solidaires, student unions):",
-     "view": "say the day is about prices, wages and education funding, and object to the ban on the Paris march.",
-     "links": [
-      {
-       "outlet": "Sortir à Paris",
-       "url": "https://www.sortiraparis.com/en/news/in-paris/articles/360927-december-19-protest-yellow-vests-and-high-school-students-mobilize-again",
-       "title": "December 19 protest: are the Yellow Vests and high school students mobilizing again?"
-      }
-     ]
-    },
-    {
-     "who": "Russian press (Kommersant):",
-     "view": "leads on the number detained, over 660, in France.",
-     "links": [
-      {
-       "outlet": "Kommersant",
-       "url": "https://www.kommersant.ru/doc/9203691",
-       "lang": "Russian",
-       "title": "More than 660 people detained during protests in France"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "France 24",
-     "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
-     "lang": "French",
-     "title": "December 19 mobilisation: 73,000 demonstrators, tensions in several cities"
-    },
-    {
-     "outlet": "Ouest-France",
-     "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-des-rassemblements-interdits-a-paris-des-tensions-a-rennes-nantes-90c87ac9-c15e-43d5-9335-ebc98875a123",
-     "lang": "French",
-     "title": "December 19 demonstrations: 662 arrests in France, 163 in Paris"
-    }
-   ],
-   "place": {
-    "lon": 2.35,
-    "lat": 48.85,
-    "label": "Paris",
-    "span": 14,
-    "highlight": [
-     "France"
-    ]
-   },
-   "whats_new": "On Saturday, the interior minister announced 662 arrests across France during the 19 December protests.",
-   "published": "2026-12-19T21:12:00Z",
-   "updated": "2026-12-19T21:12:00Z",
-   "image": {
-    "file": "images/france-cost-of-living-protests-662-arrests.jpg",
-    "caption": "Paris (archive photo)",
-    "credit": "Yann Caradec from Paris, France / Wikimedia Commons, CC BY-SA 2.0"
    }
   }
  ],
@@ -3572,6 +3410,48 @@
   }
  ],
  "roundup": [
+  {
+   "id": "lebanon-kahwaji-arrested-beirut-port-blast",
+   "where": "Lebanon",
+   "region": "mena",
+   "title": "Lebanon arrests ex-army chief Kahwaji and three officers over Beirut port blast",
+   "text": "Lebanese authorities detained former army commander Jean Kahwaji and three other former senior officers on Monday on the orders of investigating judge Tarek Bitar, according to AFP and The National, which did not give the charges. Bitar has summoned about 30 people, including former prime minister Hassan Diab, and, per The National, issued an in-absentia warrant for ex-General Security chief Abbas Ibrahim.",
+   "countries": [
+    "Lebanon"
+   ],
+   "links": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
+     "title": "Lebanon arrests former army chief Jean Kahwaji over Beirut port blast"
+    },
+    {
+     "outlet": "Arab News (AFP)",
+     "url": "https://www.arabnews.pk/middle-east/lebanon-arrests-ex-army-chief-over-2020-beirut-port-blast-judicial-source-to-afp-3010635",
+     "title": "Lebanon arrests ex-army chief over 2020 Beirut port blast: judicial source to AFP"
+    }
+   ],
+   "place": {
+    "lon": 35.52,
+    "lat": 33.9,
+    "label": "Port of Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Syria",
+     "Israel"
+    ]
+   },
+   "image": {
+    "file": "images/lebanon-kahwaji-arrested-beirut-port-blast.jpg",
+    "caption": "The Port of Beirut (archive photo)",
+    "credit": "Ismail Küpeli / Wikimedia Commons, CC BY 2.0"
+   },
+   "published": "2026-12-21T10:08:00Z",
+   "updated": "2026-12-21T10:08:00Z"
+  },
   {
    "id": "france-barrot-enters-gaza-kerem-shalom",
    "where": "Gaza / France",
@@ -5696,6 +5576,11 @@
     "highlight": [
      "Colombia"
     ]
+   },
+   "image": {
+    "file": "images/pasto-attack-fifth-suspect-crosty.jpg",
+    "caption": "Pasto (archive photo)",
+    "credit": "Luis Eduardo White Patiño / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {

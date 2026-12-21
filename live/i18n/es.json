@@ -214,25 +214,6 @@
    "bars.2.label": "Ayuda bilateral"
   }
  },
- "trump-ties-us-troops-in-korea-to-trade-lee-summit": {
-  "src": "733502ff9630075b",
-  "text": {
-   "kicker": "Asia Oriental · Corea del Sur · Estados Unidos",
-   "status": "En desarrollo",
-   "title": "Trump vincula las tropas de EE. UU. en Corea con el comercio en la cumbre con Lee",
-   "facts.0": "En Mar-a-Lago, el viernes, Donald Trump dijo al presidente surcoreano, Lee Jae Myung, que el comercio con Seúl es \"injusto\" y vinculó con el déficit a los unos 28.500 soldados estadounidenses allí: \"Si no podemos [llegar a un acuerdo], tendremos que irnos\", dijo, aunque añadió que se trabaja en un pacto. Lee reiteró sus planes de elevar el gasto en defensa hacia el 3,5 % del PIB. Trump dijo esperar reunirse con Kim Jong Un el próximo año; no se anunció ningún acuerdo nuevo.",
-   "views.0.who": "Prensa coreana (The Korea Herald):",
-   "views.0.view": "subraya que Trump vinculó expresamente las tropas con el comercio.",
-   "views.1.who": "Prensa coreana (The Korea Times):",
-   "views.1.view": "señala que Trump exageró el contingente al cifrarlo en 45.000.",
-   "views.2.who": "Gobierno surcoreano (Lee Jae Myung):",
-   "views.2.view": "dice que Seúl asume la responsabilidad de su propia defensa.",
-   "place.label": "Seúl",
-   "stats.0.label": "soldados de EE. UU. en Corea del Sur",
-   "stats.1.label": "del PIB: objetivo de defensa de Lee",
-   "image.caption": "Base estadounidense en Corea del Sur (foto de archivo)"
-  }
- },
  "israel-anti-arab-riots-netanyahu-rally": {
   "src": "7e3478b8779fdf0a",
   "text": {
@@ -436,30 +417,6 @@
    "stats.1.label": "huidos de Carrefour",
    "stats.2.label": "soldados salvadoreños muertos",
    "image.caption": "Puerto Príncipe, Haití (foto de archivo)"
-  }
- },
- "france-cost-of-living-protests-662-arrests": {
-  "src": "a503928c2490ed4b",
-  "text": {
-   "kicker": "Europa · Francia",
-   "status": "Nuevo",
-   "title": "Francia detiene a 662 personas mientras 73.000 se manifiestan contra el coste de la vida el 19 de diciembre",
-   "facts.0": "Sindicatos como la CGT y Solidaires, grupos estudiantiles y el movimiento de los chalecos amarillos convocaron el sábado protestas en todo el país por el coste de la vida, los salarios y la financiación de escuelas y universidades. El ministro del Interior dijo que 662 personas fueron detenidas en toda Francia, 163 de ellas en París; France 24 informó de unos 73.000 manifestantes y de tensiones en varias ciudades, entre ellas Rennes y Nantes.",
-   "facts.1": "Las autoridades prohibieron la marcha prevista en París de República a Nación, y el tribunal administrativo de la ciudad confirmó la prohibición el jueves; la prefectura ofreció en su lugar una concentración estática. Se desplegaron unos 70.000 policías ante el temor de que se repitieran los disturbios del 17 de octubre. La CFDT y FO no se sumaron a la convocatoria.",
-   "views.0.who": "Prensa francesa generalista (franceinfo, Ouest-France):",
-   "views.0.view": "se centra en el balance de detenciones anunciado por el ministro del Interior y en el amplio dispositivo de seguridad.",
-   "views.0.links.0.title": "Manifestaciones del 19 de diciembre: 662 detenciones en Francia, 163 en París",
-   "views.1.who": "Organizadores (CGT París, Solidaires, sindicatos estudiantiles):",
-   "views.1.view": "dicen que la jornada trata de los precios, los salarios y la financiación de la educación, y rechazan la prohibición de la marcha en París.",
-   "views.1.links.0.title": "Protesta del 19 de diciembre: ¿vuelven a movilizarse los chalecos amarillos y los estudiantes de secundaria?",
-   "views.2.who": "Prensa rusa (Kommersant):",
-   "views.2.view": "abre con el número de detenidos, más de 660, en Francia.",
-   "views.2.links.0.title": "Más de 660 personas detenidas durante las protestas en Francia",
-   "links.0.title": "Movilización del 19 de diciembre: 73.000 manifestantes, tensiones en varias ciudades",
-   "links.1.title": "Manifestaciones del 19 de diciembre: 662 detenciones en Francia, 163 en París",
-   "place.label": "París",
-   "whats_new": "El sábado, el ministro del Interior anunció 662 detenciones en toda Francia durante las protestas del 19 de diciembre.",
-   "image.caption": "París (foto de archivo)"
   }
  },
  "lausanne-gen-z-demonstration-riot": {
@@ -1843,12 +1800,13 @@
   }
  },
  "pasto-attack-fifth-suspect-crosty": {
-  "src": "56c8165a81b6753f",
+  "src": "628b4519c41772a8",
   "text": {
    "where": "Seguridad",
    "text": "Un quinto sospechoso del atentado de Pasto contra el presidente De La Espriella, alias «Crosty», está detenido en La Picota.",
-   "title": "Detienen a un quinto sospechoso del atentado de Pasto contra el presidente De La Espriella",
-   "place.label": "Pasto"
+   "title": "Detienen a un quinto sospechoso por el atentado de Pasto contra el presidente De La Espriella",
+   "place.label": "Pasto",
+   "image.caption": "Pasto (foto de archivo)"
   }
  },
  "cumbal-narino-truck-bomb-defused": {
@@ -1925,6 +1883,18 @@
    "links.0.title": "En medio año los tribunales rusos dictaron más sentencias por traición y espionaje que en todos los años de preguerra",
    "place.label": "Moscú",
    "image.caption": "Moscú (foto de archivo)"
+  }
+ },
+ "lebanon-kahwaji-arrested-beirut-port-blast": {
+  "src": "b643ade939d9c956",
+  "text": {
+   "where": "Líbano",
+   "title": "El Líbano detiene al exjefe del ejército Kahwaji y a tres oficiales por la explosión del puerto de Beirut",
+   "text": "Las autoridades libanesas detuvieron el lunes al excomandante del ejército Jean Kahwaji y a otros tres antiguos altos oficiales por orden del juez instructor Tarek Bitar, según AFP y The National, que no precisaron los cargos. Bitar ha citado a unas 30 personas, entre ellas el ex primer ministro Hassan Diab, y, según The National, dictó una orden de arresto en rebeldía contra el exjefe de Seguridad General Abbas Ibrahim.",
+   "links.0.title": "El Líbano detiene al exjefe del ejército Jean Kahwaji por la explosión del puerto de Beirut",
+   "links.1.title": "El Líbano detiene al exjefe del ejército por la explosión de 2020 en el puerto de Beirut: fuente judicial a AFP",
+   "place.label": "Puerto de Beirut",
+   "image.caption": "El puerto de Beirut (foto de archivo)"
   }
  }
 }
