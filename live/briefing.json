@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-20",
-  "updated": "2026-12-20T23:07:00Z"
+  "updated": "2026-12-21T01:10:00Z"
  },
  "stories": [
   {
@@ -812,13 +812,25 @@
    "id": "lebanon-hezbollah-beirut-rally-no-limits",
    "kicker": "Middle East · Lebanon",
    "status": "Developing",
-   "title": "Two killed by gunfire as Hezbollah supporters pack central Beirut",
+   "title": "Lebanon's Salam proposes referendum on Hezbollah disarmament after deadly Beirut shooting",
    "facts": [
-    "Supporters of Hezbollah converged on central Beirut on Sunday in the largest rally of a protest campaign now in its third week, many bused in from the group's strongholds. A security source cited by Al-Monitor put the crowd at about 200,000; Hezbollah-aligned Press TV speaks of \"hundreds of thousands\", and no independent count is available. Marchers chanted against Prime Minister Nawaf Salam and President Joseph Aoun, and Naim Qassem said the movement would go on \"without limits\" until its aims are met, calling it peaceful and demanding the expulsion of US ambassador Michel Issa.",
-    "As the rally broke up, unidentified gunmen opened fire near marchers passing a Sunni-majority district of the city. Two security officials told Al-Monitor that two people were killed, a man at the scene and a woman who died later, and five were wounded; it was unclear what set off the shooting or whether the victims were protesters. The army says it arrested a shooter and deployed to secure the area, and Salam ordered a judge to open a swift investigation, warning that anyone involved faces the \"harshest punishment\".",
-    "The campaign began after the cabinet referred a seized half-tonne shipment of explosives to a special criminal court. Hezbollah says the explosives were meant for use against Israeli forces in the south and demands their return, the release of detainees and a reversal of the government's ban on its military activity. Salam says the government is open to dialogue but will not reverse its decisions; Aoun has urged protesters to lift road closures, including on the airport road. Hezbollah's main political allies stayed away."
+    "Prime Minister Nawaf Salam proposed a national referendum on whether Lebanese back the government's March decisions banning Hezbollah's military and security activity, after Hezbollah's biggest rally yet in central Beirut. He said a referendum is not required by the constitution but not barred either, and could spare the country \"one street against another\". He challenged Naim Qassem's claim that more than half of Lebanese support the group keeping its weapons; Hezbollah had not formally answered at the time of writing.",
+    "Supporters of Hezbollah converged on central Beirut on Sunday in the largest rally of a protest campaign now in its third week. A security source cited by Al-Monitor put the crowd at about 200,000; Hezbollah-aligned Press TV speaks of \"hundreds of thousands\", and no independent count is available. Qassem said the movement would go on \"without limits\" and demanded the expulsion of US ambassador Michel Issa.",
+    "As the rally broke up, unidentified gunmen opened fire near marchers. Reports differ on the toll: Arab News and Australian agency reports say one man was killed, while two security officials quoted by Al-Monitor said two people died and five were hurt. The army says it arrested a shooter; Salam ordered a swift judicial inquiry and urged unity to avoid strife, while Hezbollah said it would not be dragged into strife and Amal called for prosecutions. Salam also says protest blockades and clashes have injured more than 150 soldiers and police.",
+    "The campaign began after the cabinet referred a seized half-tonne shipment of explosives to a special criminal court. Hezbollah says the explosives were meant for use against Israeli forces in the south and demands their return, the release of detainees and a reversal of the weapons ban. Salam says the government is open to dialogue but will not reverse its decisions; Hezbollah's main political allies stayed away from the rally."
    ],
    "views": [
+    {
+     "who": "Lebanese government and Salam's backers (Daily Beirut, Yalibnan commentary):",
+     "view": "present the referendum as a democratic way to settle who may bear arms and avoid street confrontation; opponents of Hezbollah's arsenal argue no country can have two armies.",
+     "links": [
+      {
+       "outlet": "Daily Beirut",
+       "url": "https://dailybeirut.com/en/lebanon-news/accept-referendum-admit-sovereignty-salam-responds-qassem/",
+       "title": "Salam challenges Qassem: accept referendum or admit sovereignty"
+      }
+     ]
+    },
     {
      "who": "Hezbollah and allied media (Press TV, Iranian state):",
      "view": "present the rally as a defence of the Shia community's existence against decisions taken under US and Israeli pressure, and stress the size of the turnout.",
@@ -860,6 +872,21 @@
    ],
    "links": [
     {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/lebanon-pm-warns-of-sedition-after-fatal-shooting-of-hezbollah-supporters-3017205",
+     "title": "Lebanon PM warns of sedition after fatal shooting of Hezbollah supporters"
+    },
+    {
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/world/2238563",
+     "title": "Lebanese PM proposes referendum on disarming Hezbollah"
+    },
+    {
+     "outlet": "Daily Beirut",
+     "url": "https://dailybeirut.com/en/lebanon-news/accept-referendum-admit-sovereignty-salam-responds-qassem/",
+     "title": "Salam challenges Qassem: accept referendum or admit sovereignty"
+    },
+    {
      "outlet": "Al-Monitor",
      "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
      "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut"
@@ -896,13 +923,19 @@
    "region": "mena",
    "score": 27,
    "published": "2026-12-20T14:07:00Z",
-   "updated": "2026-12-20T17:10:00Z",
+   "updated": "2026-12-21T01:07:00Z",
    "image": {
     "file": "images/lebanon-hezbollah-beirut-rally-no-limits.jpg",
     "caption": "Skyline of Beirut (archive photo)",
     "credit": "Richardsaad75 / Wikimedia Commons, CC BY-SA 4.0"
    },
-   "whats_new": "On Sunday afternoon, gunfire killed two people as the Hezbollah rally broke up; the army says it has arrested a shooter."
+   "whats_new": "Late on Sunday, after the rally, Prime Minister Nawaf Salam proposed a national referendum on the government's ban on Hezbollah's military activity, challenging Naim Qassem's claim that half of Lebanon backs the group's arms.",
+   "updates": [
+    {
+     "time": "2026-12-20T17:10:00Z",
+     "text": "On Sunday afternoon, gunfire killed two people as the Hezbollah rally broke up; the army says it has arrested a shooter."
+    }
+   ]
   },
   {
    "id": "ecuador-el-nino-floods-63-dead",
@@ -1552,95 +1585,6 @@
     "file": "images/trump-ties-us-troops-in-korea-to-trade-lee-summit.jpg",
     "caption": "US base in South Korea (archive photo)",
     "credit": "Camp Humphreys / Wikimedia Commons, public domain"
-   }
-  },
-  {
-   "id": "ethiopia-tigray-war-sudan-rsf-border-tensions",
-   "kicker": "Africa · Horn of Africa",
-   "status": "Developing",
-   "title": "Ethiopia's Tigray war widens as Sudan accuses Addis Ababa of hosting RSF fighters",
-   "facts": [
-    "Fighting that resumed in Tigray on 23 September, when TPLF forces stormed three airports, has spread into Afar and Amhara, according to Chatham House and the US-based Critical Threats project. Critical Threats logged clashes between Ethiopian federal troops and TPLF fighters at Inda Mikael, north-east of Mekelle, on 12 December, and between federal forces and Fano militia in Amhara from 9 to 13 December. Most combat claims come from partisan social-media accounts and are unverified.",
-    "On 14 December Sudan's foreign ministry said an RSF build-up near Gedaref, on the Ethiopian border, risked grave military developments, and asked the UN and African Union to intervene. Sudan accuses Ethiopia of backing the RSF; Ethiopia denies it and, through Getachew Reda, an adviser to Prime Minister Abiy Ahmed, blamed Egypt for stoking tension. On 16 December eight countries, including Egypt, Saudi Arabia, Somalia and Turkey, urged restraint without naming Ethiopia. Ethiopia in turn accuses Egypt, Eritrea and Sudan of backing Tigrayan rebels; all three deny it."
-   ],
-   "views": [
-    {
-     "who": "Sudanese government (army-aligned):",
-     "view": "says Ethiopia lets RSF fighters and UAE-supplied equipment pass through its territory and launch drones; asks the UN and African Union to act.",
-     "links": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
-       "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?"
-      }
-     ]
-    },
-    {
-     "who": "Ethiopian government:",
-     "view": "denies hosting the RSF and says escalation is against its interest; points at Egypt, Eritrea and Sudan for supporting Tigrayan rebels.",
-     "links": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
-       "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?"
-      }
-     ]
-    },
-    {
-     "who": "Analysts (Chatham House, Critical Threats):",
-     "view": "warn the war may not stay inside Ethiopia, citing Eritrea's reported ties to the TPLF, Ethiopia's Red Sea ambitions and the new Egypt–Sudan–Eritrea alignment.",
-     "links": [
-      {
-       "outlet": "Chatham House",
-       "url": "https://www.chathamhouse.org/2026/10/war-has-returned-tigray-time-it-may-not-stay-ethiopia",
-       "title": "War has returned to Tigray. This time it may not stay in Ethiopia"
-      },
-      {
-       "outlet": "Critical Threats",
-       "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026",
-       "title": "Ethiopia War Security Review, December 15, 2026"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
-     "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?"
-    },
-    {
-     "outlet": "Chatham House",
-     "url": "https://www.chathamhouse.org/2026/10/war-has-returned-tigray-time-it-may-not-stay-ethiopia",
-     "title": "War has returned to Tigray. This time it may not stay in Ethiopia"
-    },
-    {
-     "outlet": "Critical Threats",
-     "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026",
-     "title": "Ethiopia War Security Review, December 15, 2026"
-    }
-   ],
-   "place": {
-    "lon": 39.5,
-    "lat": 12.8,
-    "label": "Tigray",
-    "span": 14,
-    "highlight": [
-     "Ethiopia"
-    ],
-    "secondary": [
-     "Eritrea",
-     "Sudan"
-    ]
-   },
-   "region": "africa",
-   "score": 26,
-   "published": "2026-12-19T12:07:00Z",
-   "updated": "2026-12-19T12:07:00Z",
-   "image": {
-    "file": "images/ethiopia-tigray-war-sudan-rsf-border-tensions.jpg",
-    "caption": "Archive photo of Ethiopia",
-    "credit": "Abshewaga / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
@@ -3030,6 +2974,39 @@
   }
  ],
  "roundup": [
+  {
+   "title": "Fiji sets 3 February 2027 for election and constitutional referendum",
+   "where": "Fiji",
+   "region": "oceania",
+   "countries": [
+    "Fiji"
+   ],
+   "text": "Prime Minister Sitiveni Rabuka says Fiji's general election and a referendum on constitutional amendments will be held together on 3 February, with writs to be sought once Parliament finishes its business; he has said Parliament will be dissolved on 24 December.",
+   "links": [
+    {
+     "outlet": "PINA",
+     "url": "https://pina.com.fj/2026/12/18/fiji-pm-rabuka-confirms-03-february-date-for-election-and-referendum-writs/",
+     "title": "Fiji PM Rabuka confirms 03 February date for election and referendum writs"
+    }
+   ],
+   "place": {
+    "lon": 178.0,
+    "lat": -17.7,
+    "label": "Fiji",
+    "span": 8,
+    "highlight": [
+     "Fiji"
+    ]
+   },
+   "id": "fiji-sets-3-february-2027-election",
+   "published": "2026-12-21T01:07:00Z",
+   "updated": "2026-12-21T01:07:00Z",
+   "image": {
+    "file": "images/fiji-sets-3-february-2027-election.jpg",
+    "caption": "Suva, Fiji's capital (archive photo)",
+    "credit": "Maksym Kozlenko / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
   {
    "id": "iran-safadasht-car-blast-kills-tech-manager",
    "where": "Iran",
@@ -4596,43 +4573,6 @@
     "credit": "Urs Zeier / Wikimedia Commons, CC BY-SA 3.0"
    },
    "region": "home"
-  },
-  {
-   "id": "dittli-third-criminal-inquiry-authorised",
-   "where": "Vaud",
-   "region": "home",
-   "title": "Vaud parliament's bureau authorises a third criminal inquiry into minister Dittli",
-   "text": "The bureau of Vaud's Grand Council has cleared prosecutors to open a new criminal investigation into State Councillor Valérie Dittli, RTS reported on Thursday evening. Prosecutors suspect she accepted an advantage and may have misused funds linked to a sub-account of Le Centre Vaud; she is presumed innocent.",
-   "links": [
-    {
-     "outlet": "Le Temps",
-     "url": "https://www.letemps.ch/en/switzerland/vaud/vaud-minister-valerie-dittli-targeted-by-a-third-criminal-investigation-by-the-public-prosecutor-s-office",
-     "title": "Vaud minister Valérie Dittli targeted by a third criminal investigation by the public prosecutor's office"
-    },
-    {
-     "outlet": "Canton de Vaud (press release)",
-     "url": "https://vd.ch/fileadmin/PDFs/tx_vdpressreleases_domain_model_pressrelease-31677/compte-du-centre-vaud-le-procureur-general-demande-lautorisation-douvrir-une-instruction-penale-2026-12-10.pdf",
-     "title": "Centre Vaud account: the attorney general asks leave to open a criminal investigation",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": 6.635,
-    "lat": 46.522,
-    "label": "Lausanne",
-    "span": 7,
-    "highlight": [
-     "Switzerland"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/dittli-third-criminal-inquiry-authorised.jpg",
-    "caption": "Château Saint-Maire, seat of Vaud's government, Lausanne (archive photo)",
-    "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-17T23:07:00Z",
-   "updated": "2026-12-17T23:07:00Z"
   }
  ],
  "colombia": [
