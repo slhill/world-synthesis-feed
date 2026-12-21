@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T05:32:18Z",
+ "updated": "2026-12-21T05:39:38Z",
  "editions": [
+  {
+   "date": "2026-12-21",
+   "date_long": "Monday 21 December 2026",
+   "headlines": [
+    "Two ships burn in Hormuz as Iraq halts Basra pumping",
+    "Kyiv says Crimean Bridge rail link is cut; Russian strikes kill seven",
+    "Battle for Sange brings war near Uvira; Ebola passes 13,000 cases"
+   ],
+   "json": "2026-12-21/briefing.json",
+   "pdf": "2026-12-21/World Synthesis 2026-12-21.pdf"
+  },
   {
    "date": "2026-12-20",
    "date_long": "Sunday 20 December 2026",
@@ -104,12 +115,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-21T03:09:00Z",
-  "stories": 25,
+  "updated": "2026-12-21T05:39:00Z",
+  "stories": 24,
   "headlines": [
-   "Iraq halts Basra crude pumping after drone strikes on tankers as Iran reports Hormuz blasts",
-   "Drone strikes kill dozens in Darfur's Nyala as Sudan's army sends troops to Ethiopian border",
-   "Romania blames Russia as drones hit three cargo ships inside NATO waters"
+   "Ships burn in Hormuz as Iraq halts Basra oil pumping after drone strikes",
+   "Kyiv says Crimean Bridge rail link is cut as Russian strikes kill seven",
+   "Fighting reaches Sange near Uvira as Ebola cases pass 13,000"
   ]
  }
 }
