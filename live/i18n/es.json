@@ -438,18 +438,6 @@
    "image.caption": "Puerto Príncipe, Haití (foto de archivo)"
   }
  },
- "australia-bondi-royal-commission-74-recommendations": {
-  "src": "1109bb4731af73db",
-  "text": {
-   "where": "Australia",
-   "title": "Una comisión australiana concluye que el ataque de Bondi no era claramente evitable y formula 74 recomendaciones",
-   "text": "El informe final de la comisionada Virginia Bell, entregado el viernes, no halló base razonable para concluir que el atentado de Janucá de diciembre de 2025, que causó 16 muertos, pudiera haberse evitado, salvo por algunos fallos de inteligencia; calificó de insuficiente el despliegue de cuatro policías y de defectuosa la concesión de licencia de armas a uno de los atacantes. Pide unidades armadas de respuesta rápida en todos los cuerpos y más protección para los lugares judíos; el primer ministro Albanese respalda las recomendaciones en principio, mientras las organizaciones judías discrepan sobre su alcance.",
-   "links.0.title": "La investigación australiana sobre el tiroteo masivo de Bondi Beach presenta su informe final",
-   "links.1.title": "Conclusiones de la comisión real sobre Bondi",
-   "place.label": "Bondi Beach, Sídney",
-   "image.caption": "Bondi Beach, Sídney (foto de archivo)"
-  }
- },
  "france-cost-of-living-protests-662-arrests": {
   "src": "a503928c2490ed4b",
   "text": {
@@ -1415,31 +1403,32 @@
   }
  },
  "asia-cyberattack-wave-banks-agencies": {
-  "src": "29c06b3ac38abbf0",
+  "src": "f5ff819b1198b0c2",
   "text": {
    "kicker": "Asia · Ciberseguridad",
    "status": "En desarrollo",
-   "title": "Ciberataques dejan fuera de servicio a bancos y organismos desde Daca hasta Canberra",
-   "facts.0": "Al menos 11 bancos de Bangladés, entre ellos el estatal Sonali, han suspendido o limitado sus servicios digitales, y uno informa del robo de dinero de la cuenta de un cliente. Malasia ha fijado un tope de 10.000 ringgit en algunas transferencias instantáneas y eleva el jueves su nivel de amenaza cibernética; su Ejército informa de cerca de 200.000 intentos de ataque este año. El Departamento de Interior de Australia desconectó sus formularios en línea tras un ataque el domingo.",
-   "facts.1": "The Business Standard, de Daca, contabiliza 543 incidentes de dominio público en 18 países asiáticos este mes. Ningún gobierno afirma que los ataques estén relacionados.",
+   "title": "Ciberataques dejan fuera de línea a bancos y organismos, de Dacca a Canberra",
+   "facts.0": "Al menos 11 bancos de Bangladés, entre ellos el estatal Sonali, han suspendido o limitado sus servicios digitales, y uno informa del robo de dinero de la cuenta de un cliente. Malasia ha fijado un tope de 10.000 RM a algunas transferencias instantáneas y eleva el jueves su nivel de alerta cibernética; su ejército habla de casi 200.000 intentos de ataque este año. En Australia, el Departamento de Interior retiró formularios en línea tras un ataque el domingo.",
+   "facts.1": "The Business Standard, de Dacca, contabiliza 543 incidentes de dominio público en 18 países asiáticos este mes. Ningún gobierno dice que los ataques estén vinculados.",
    "views.0.who": "Prensa de Bangladés (The Business Standard):",
    "views.0.view": "cita a banqueros que dicen que «no hay motivo para el pánico».",
-   "views.0.links.0.title": "Varios bancos suspenden sus servicios digitales para afrontar el riesgo de ciberataques",
-   "views.1.who": "Autoridades de Malasia (citadas por CNA):",
-   "views.1.view": "califican los topes de medidas de precaución y dicen que no se ha robado ningún ahorro.",
-   "views.1.links.0.title": "Malasia dice que el sistema bancario es seguro y que no se han denunciado robos de ahorros por ciberataques",
-   "views.1.links.1.title": "El Ejército de Malasia, en máxima alerta ante las ciberamenazas",
-   "views.2.who": "Gobierno de Australia (citado por Reuters):",
-   "views.2.view": "dice que solo se vieron afectados servicios «no esenciales» y investiga posibles vínculos criminales.",
+   "views.0.links.0.title": "Varios bancos suspenden servicios digitales para afrontar el riesgo de ciberataques",
+   "views.1.who": "Autoridades malasias (vía CNA):",
+   "views.1.view": "presentan los topes como medidas de precaución y aseguran que no se ha robado ningún ahorro.",
+   "views.1.links.0.title": "Malasia asegura que su sistema bancario es seguro y que no se han robado ahorros en ciberataques",
+   "views.1.links.1.title": "El ejército de Malasia, en máxima alerta ante las ciberamenazas",
+   "views.2.who": "Gobierno australiano (vía Reuters):",
+   "views.2.view": "afirma que solo se vieron afectados servicios «no esenciales» e investiga posibles vínculos criminales.",
    "views.2.links.0.title": "El Departamento de Interior de Australia sufre un ciberataque en sus servicios en línea",
-   "stats.0.label": "bancos de Bangladés que limitan sus servicios en línea",
-   "stats.1.label": "ataques contra los sistemas del Ejército de Malasia este año",
-   "place.label": "Daca",
+   "stats.0.label": "bancos bangladesíes que limitan sus servicios en línea",
+   "stats.1.label": "ataques contra los sistemas del ejército malasio este año",
+   "place.label": "Dacca",
    "place.extra.0.label": "Kuala Lumpur",
    "place.extra.1.label": "Canberra",
-   "links.0.title": "Varios bancos suspenden sus servicios digitales para afrontar el riesgo de ciberataques",
-   "links.1.title": "El Ejército de Malasia, en máxima alerta ante las ciberamenazas",
-   "links.2.title": "El Departamento de Interior de Australia sufre un ciberataque en sus servicios en línea"
+   "links.0.title": "Varios bancos suspenden servicios digitales para afrontar el riesgo de ciberataques",
+   "links.1.title": "El ejército de Malasia, en máxima alerta ante las ciberamenazas",
+   "links.2.title": "El Departamento de Interior de Australia sufre un ciberataque en sus servicios en línea",
+   "image.caption": "Dacca (foto de archivo)"
   }
  },
  "cuba-rubio-failed-state-china-sanctions": {
@@ -1472,16 +1461,17 @@
   }
  },
  "mali-drone-family-ten-killed-taoudenit": {
-  "src": "4767d87439b29b74",
+  "src": "50bfaacb6b87cbf3",
   "text": {
-   "where": "Malí · Taoudéni",
-   "title": "Un dron mata a diez miembros de una misma familia que huía del norte de Malí",
-   "text": "Un ataque con dron el sábado en la región maliense de Taoudéni mató a diez miembros de una misma familia, entre ellos un bebé de diez días, cuando huían hacia Mauritania. Los supervivientes culpan al Ejército y al Africa Corps ruso; una fuente militar dijo a AFP que hay una investigación en marcha. La junta también prohibió el sábado 22 asociaciones, entre ellas la principal red anticorrupción, cuyo presidente dijo hace poco que unos hombres encapuchados habían ido a buscarle. La orden no daba más motivo que unas supuestas infracciones de las normas, sin especificar.",
-   "why": "Las muertes de civiles por ataques con drones en el norte de Malí siguen aumentando sin que haya un recuento oficial.",
-   "evidence": "Información de RFI a partir de AFP; no se encontró ninguna noticia de Reuters, AP ni Al Jazeera English.",
-   "place.label": "Región de Taoudéni",
-   "links.0.title": "Malí: diez civiles de una misma familia muertos por un dron; se culpa al Ejército y al Africa Corps",
-   "links.1.title": "Malí: las autoridades prohíben 22 asociaciones locales"
+   "where": "Malí · Taoudenit",
+   "title": "Un dron mata a diez miembros de una misma familia que huían del norte de Malí",
+   "text": "Un ataque con dron el sábado en la región maliense de Taoudenit mató a diez miembros de una misma familia, entre ellos un bebé de diez días, cuando huían hacia Mauritania. Los supervivientes culpan al ejército y al Africa Corps ruso; una fuente militar dijo a la AFP que hay una investigación en curso. La junta también prohibió el sábado 22 asociaciones, entre ellas la principal red anticorrupción, cuyo presidente dijo hace poco que hombres encapuchados habían ido a buscarlo. La orden no da más motivo que infracciones no especificadas de la normativa.",
+   "why": "Las muertes de civiles por ataques con drones en el norte de Malí siguen aumentando sin un recuento oficial.",
+   "evidence": "Publicado por RFI a partir de la AFP; no se halló información de Reuters, AP ni Al Jazeera English.",
+   "place.label": "Región de Taoudenit",
+   "links.0.title": "Malí: diez civiles de una misma familia muertos por un dron; se culpa al ejército y al Africa Corps",
+   "links.1.title": "Malí: las autoridades prohíben 22 asociaciones locales",
+   "image.caption": "Tombuctú, Malí (foto de archivo)"
   }
  },
  "somalia-laftagareen-forces-seize-wajid": {
@@ -1499,15 +1489,16 @@
   }
  },
  "bougainville-independence-2030-roadmap": {
-  "src": "d40216b9c48876a7",
+  "src": "c919145055367a53",
   "text": {
    "where": "Papúa Nueva Guinea · Bougainville",
-   "title": "Los dirigentes de Bougainville trazan su propio camino hacia la independencia",
-   "text": "Los dirigentes de Bougainville, cuyo pueblo votó en un 97,7 % a favor de la independencia en 2019, reafirmaron el autogobierno para septiembre de 2027 y la independencia para 2030, después de que el Parlamento de Papúa Nueva Guinea se negara a ratificar la votación. Rechazaron la propuesta del primer ministro Marape de esperar 15 años. El vicepresidente Ezekiel Masatt dice que la vía del acuerdo de paz está «agotada», lo que deja una constitución propia, ahora ante la asamblea constituyente de Bougainville, y la presión diplomática internacional. Señala que la industria atunera de la región, de mil millones de kinas, sigue gestionándose desde Port Moresby.",
-   "why": "La votación bloqueada es la principal prueba del acuerdo de paz que puso fin a la guerra civil de 1988-1998.",
-   "evidence": "Publicado en primicia por PACNEWS e Islands Business; ausente de las grandes agencias.",
+   "title": "Los líderes de Bougainville fijan su propio camino hacia la independencia",
+   "text": "Los líderes de Bougainville, cuya población votó en 2019 un 97,7 % a favor de la independencia, reafirmaron el autogobierno para septiembre de 2027 y la independencia para 2030 después de que el Parlamento de Papúa Nueva Guinea se negara a ratificar el voto. Rechazaron la espera de 15 años propuesta por el primer ministro Marape. El vicepresidente Ezekiel Masatt afirma que la vía del acuerdo de paz está «agotada», lo que deja una constitución propia, ahora ante la asamblea constituyente de Bougainville, y el cabildeo internacional. Señala que la industria atunera de la región, de mil millones de kinas, sigue gestionándose desde Port Moresby.",
+   "why": "El voto bloqueado es la principal prueba del acuerdo de paz que puso fin a la guerra civil de 1988-1998.",
+   "evidence": "Lo destacaron PACNEWS e Islands Business; ausente de las grandes agencias.",
    "place.label": "Bougainville",
-   "links.0.title": "Los dirigentes de Bougainville reafirman la hoja de ruta de la «independencia en 2030» tras el rechazo del Parlamento de PNG"
+   "links.0.title": "Líderes de Bougainville reafirman la hoja de ruta de «independencia en 2030» tras el rechazo del Parlamento de Papúa Nueva Guinea",
+   "image.caption": "Bougainville (foto de archivo)"
   }
  },
  "china-lpr-hold-19th-month-world-bank": {
@@ -1912,6 +1903,28 @@
    "where": "Prensa paquistaní",
    "title": "Ni violencia ni balas",
    "text": "Dawn pide moderación tanto a las fuerzas de seguridad de Bangladés como a los seguidores de la Liga Awami tras nueve muertes."
+  }
+ },
+ "france-barrot-enters-gaza-kerem-shalom": {
+  "src": "35125e7cfa175c96",
+  "text": {
+   "where": "Gaza / Francia",
+   "title": "El ministro francés Barrot entra brevemente en Gaza con camiones de ayuda, algo inédito para un ministro de Exteriores extranjero",
+   "text": "El ministro de Exteriores francés, Jean-Noël Barrot, entró el lunes en Gaza desde Kerem Shalom con siete camiones de tiendas de campaña francesas, lo que según la AFP es la primera entrada de un ministro de Exteriores desde el comienzo de la guerra. Dijo que la puerta se había abierto «al menos una rendija» y que no debe volver a cerrarse a la ayuda, los periodistas ni los diplomáticos; no se informó de ninguna declaración oficial del Gobierno israelí.",
+   "links.0.title": "Barrot, de Francia, entra brevemente en Gaza, algo inédito para un ministro de Exteriores desde la guerra",
+   "place.label": "Paso de Kerem Shalom",
+   "image.caption": "Paso de Kerem Shalom (foto de archivo)"
+  }
+ },
+ "russia-record-treason-verdicts-2026": {
+  "src": "5ddf9d06f6a467e5",
+  "text": {
+   "where": "Rusia",
+   "title": "Los tribunales rusos dictan un récord de 627 sentencias por traición y delitos afines en once meses",
+   "text": "Novaya Gazeta Europe informa de que los tribunales rusos dictaron 627 condenas por traición y delitos afines en los primeros once meses de 2026, casi cuatro veces más que en los 25 años de antes de la guerra juntos. Un estudio que citó a comienzos de año halló una condena mediana de 15 años y ninguna absolución.",
+   "links.0.title": "En medio año los tribunales rusos dictaron más sentencias por traición y espionaje que en todos los años de preguerra",
+   "place.label": "Moscú",
+   "image.caption": "Moscú (foto de archivo)"
   }
  }
 }

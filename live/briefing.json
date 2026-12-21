@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-21T08:08:00Z"
+  "updated": "2026-12-21T09:09:00Z"
  },
  "stories": [
   {
@@ -546,7 +546,12 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "image": {
+    "file": "images/asia-cyberattack-wave-banks-agencies.jpg",
+    "caption": "Dhaka (archive photo)",
+    "credit": "Swilsonmc / Wikimedia Commons, CC BY-SA 3.0"
+   }
   },
   {
    "id": "lebanon-hezbollah-beirut-rally-no-limits",
@@ -2553,7 +2558,12 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "image": {
+    "file": "images/mali-drone-family-ten-killed-taoudenit.jpg",
+    "caption": "Timbuktu, Mali (archive photo)",
+    "credit": "Flickr user: Emilio Labrador Santiago de Chile https://www.f / Wikimedia Commons, CC BY 2.0"
+   }
   },
   {
    "id": "somalia-laftagareen-forces-seize-wajid",
@@ -2624,7 +2634,12 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "image": {
+    "file": "images/bougainville-independence-2030-roadmap.jpg",
+    "caption": "Bougainville (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, public domain"
+   }
   },
   {
    "id": "mozambique-namuno-naparama-killings",
@@ -3557,6 +3572,78 @@
   }
  ],
  "roundup": [
+  {
+   "id": "france-barrot-enters-gaza-kerem-shalom",
+   "where": "Gaza / France",
+   "region": "mena",
+   "title": "French minister Barrot briefly enters Gaza with aid trucks, a first for a foreign minister",
+   "text": "France's foreign minister Jean-Noël Barrot crossed into Gaza from Kerem Shalom on Monday with seven trucks of French tents, which AFP reports is the first entry by a foreign minister since the war began. He said the door had opened 'at the very least a crack' and must not close again to aid, journalists or diplomats; no formal Israeli government statement was reported.",
+   "countries": [
+    "France",
+    "Palestine",
+    "Israel"
+   ],
+   "links": [
+    {
+     "outlet": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/middle-east/frances-barrot-enters-gaza-briefly-first-for-a-foreign-minister-since-war-3017242",
+     "title": "France's Barrot enters Gaza briefly, first for a foreign minister since war"
+    }
+   ],
+   "place": {
+    "lon": 34.28,
+    "lat": 31.23,
+    "label": "Kerem Shalom crossing",
+    "span": 5,
+    "highlight": [
+     "Palestine"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   },
+   "published": "2026-12-21T09:08:00Z",
+   "updated": "2026-12-21T09:08:00Z",
+   "image": {
+    "file": "images/france-barrot-enters-gaza-kerem-shalom.jpg",
+    "caption": "Kerem Shalom crossing (archive photo)",
+    "credit": "U.S. Embassy Jerusalem / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
+   "id": "russia-record-treason-verdicts-2026",
+   "where": "Russia",
+   "region": "europe",
+   "title": "Russian courts hand down a record 627 treason-related verdicts in 11 months",
+   "text": "Novaya Gazeta Europe reports that Russian courts issued 627 sentences for treason and related offences in the first 11 months of 2026, almost four times as many as in the 25 pre-war years combined. A study it cited earlier this year found a median sentence of 15 years and no acquittals.",
+   "countries": [
+    "Russia"
+   ],
+   "links": [
+    {
+     "outlet": "Novaya Gazeta Europe",
+     "url": "https://novayagazeta.eu/amp/articles/2026/09/01/za-polgoda-sudy-rf-vynesli-bolshe-prigovorov-po-delam-o-gosizmene-i-shpionazhe-chem-za-vse-dovoennye-gody-news",
+     "lang": "Russian",
+     "title": "In half a year Russian courts passed more treason and espionage verdicts than in all pre-war years"
+    }
+   ],
+   "place": {
+    "lon": 37.62,
+    "lat": 55.75,
+    "label": "Moscow",
+    "span": 14,
+    "highlight": [
+     "Russia"
+    ]
+   },
+   "published": "2026-12-21T09:08:00Z",
+   "updated": "2026-12-21T09:08:00Z",
+   "image": {
+    "file": "images/russia-record-treason-verdicts-2026.jpg",
+    "caption": "Moscow (archive photo)",
+    "credit": "AndyVolykhov / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
   {
    "id": "israel-liberman-three-months-hamas-disarm",
    "where": "Israel / Gaza",
@@ -4775,45 +4862,6 @@
     "caption": "Nauru (archive photo)",
     "credit": "Sean Kelleher from Melbourne, Australia / Wikimedia Commons, CC BY-SA 2.0"
    }
-  },
-  {
-   "id": "australia-bondi-royal-commission-74-recommendations",
-   "where": "Australia",
-   "region": "oceania",
-   "title": "Australian inquiry finds Bondi attack was not clearly preventable, makes 74 recommendations",
-   "text": "Commissioner Virginia Bell's final report, delivered on Friday, found no reasonable basis to conclude the December 2025 Hanukkah attack that killed 16 could have been prevented beyond some intelligence failings, while calling the four-officer police deployment inadequate and the gunman's firearms licensing flawed. It urges armed rapid-response units for every force and more protection for Jewish sites; Prime Minister Albanese backs the recommendations in principle, while Jewish groups split over how far they should go.",
-   "countries": [
-    "Australia"
-   ],
-   "links": [
-    {
-     "outlet": "The Star (Malaysia)",
-     "url": "https://www.thestar.com.my/news/world/2026/12/18/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report",
-     "title": "Australian inquiry into Bondi Beach mass shooting submits final report"
-    },
-    {
-     "outlet": "The New Daily",
-     "url": "https://www.thenewdaily.com.au/news/national/2026/12/18/bondi-royal-commission-findings",
-     "title": "Bondi royal commission findings"
-    }
-   ],
-   "place": {
-    "lon": 151.27,
-    "lat": -33.89,
-    "label": "Bondi Beach, Sydney",
-    "span": 8,
-    "highlight": [
-     "Australia"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/australia-bondi-royal-commission-74-recommendations.jpg",
-    "caption": "Bondi Beach, Sydney (archive photo)",
-    "credit": "Nick Ang / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-19T20:17:00Z",
-   "updated": "2026-12-19T20:17:00Z"
   },
   {
    "id": "chile-kast-fourth-cabinet-reshuffle",
