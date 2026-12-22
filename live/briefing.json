@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-22",
-  "updated": "2026-12-22T11:07:00Z"
+  "updated": "2026-12-22T12:07:00Z"
  },
  "stories": [
   {
@@ -15,12 +15,23 @@
    "status": "Developing",
    "title": "Iran threatens the UAE over an ex-commander's claim of strikes on Tehran",
    "dek": "Tehran now points at a Gulf neighbour directly, as missiles fly at Kuwait and a chemist is killed near the capital.",
-   "whats_new": "On Monday evening, a drone strike in southern Iraq killed a Kataeb Hezbollah commander and three Iranians; Baghdad ordered an inquiry and Tehran is investigating.",
+   "whats_new": "On Tuesday, Iran blamed the United States for the Dhi Qar drone strike, US officials reportedly confirmed it to Axios, and Tehran's security chief vowed \"painful revenge\".",
    "facts": [
-    "A drone strike on a highway in Iraq's southern Dhi Qar province on Monday evening killed a Kataeb Hezbollah commander and three Iranians; Iraq's prime minister, Ali al-Zaidi, ordered an investigation and called it a violation of Iraqi sovereignty. Nobody has claimed it, and local media suspect the United States. Iran's Revolutionary Guards threatened retaliation on Monday after a retired Emirati air force commander, Maj. Gen. Khalid Al Mazrouei, said on a podcast that UAE jets had struck targets as far as Tehran during the US–Israeli war on Iran. The UAE has not confirmed it and the interview was taken down; Tehran says it will go to the UN Security Council. The Guards also claim a missile strike on a US Patriot battery at Kuwait's Ali Al Salem air base; Kuwait confirmed no hit, and sirens sounded there again early on Tuesday.",
+    "A drone strike on a vehicle in al-Batha, Dhi Qar province, southern Iraq, on Monday evening killed three Iranians and a Kataib Hezbollah commander. On Tuesday Iran's Foreign Ministry blamed the United States, called it a \"terrorist attack\" and a breach of Iraqi sovereignty, and said it would use \"all available means\"; Iran's security chief promised \"painful revenge\". Anonymous US officials told Axios that US forces carried out the strike, according to Al Jazeera, and Washington has made no public statement. Iraqi Prime Minister Ali al-Zaidi called it a \"flagrant violation\" of international law and ordered an inquiry. Separately, Iran's Revolutionary Guards threatened retaliation after a retired Emirati air force commander, Maj. Gen. Khalid Al Mazrouei, said on a podcast that UAE jets had struck targets as far as Tehran during the US–Israeli war on Iran. The UAE has not confirmed it and the interview was taken down; Tehran says it will go to the UN Security Council. The Guards also claim a missile strike on a US Patriot battery at Kuwait's Ali Al Salem air base; Kuwait confirmed no hit.",
     "Near Tehran, a car bomb on Sunday killed chemist Reza Shahrabi Farahani; Axios, citing three sources, says he led a chemical-weapons project, and Israel declined to comment. A Houthi projectile killed a worker at Saudi Arabia's Jazan port."
    ],
    "views": [
+    {
+     "who": "Iranian government:",
+     "view": "calls the Iraq strike a US \"terrorist attack\" and a violation of Iraqi sovereignty, and promises revenge.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
+       "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi"
+      }
+     ]
+    },
     {
      "who": "Iran International (opposition, London):",
      "view": "found no evidence Farahani worked on weapons; notes state-aligned Fars and Tasnim call his death an assassination.",
@@ -65,6 +76,11 @@
     }
    ],
    "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
+     "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi"
+    },
     {
      "outlet": "Iran International",
      "url": "https://www.iranintl.com/en/202612227969",
@@ -169,8 +185,12 @@
     "credit": "NASA GSFC MODIS Rapid Response, public domain"
    },
    "published": "2026-12-20T19:08:00Z",
-   "updated": "2026-12-22T06:09:00Z",
+   "updated": "2026-12-22T12:07:00Z",
    "updates": [
+    {
+     "time": "2026-12-22T06:09:00Z",
+     "text": "On Monday evening, a drone strike in southern Iraq killed a Kataeb Hezbollah commander and three Iranians; Baghdad ordered an inquiry and Tehran is investigating."
+    },
     {
      "time": "2026-12-22T05:44:00Z",
      "text": "On Monday Iran's Revolutionary Guards threatened retaliation against the UAE after a retired Emirati air force commander said its jets had struck targets as far as Tehran during the war."
@@ -2503,6 +2523,42 @@
  ],
  "business": [
   {
+   "id": "senegal-imf-2bn-programme-approved",
+   "where": "Senegal",
+   "region": "africa",
+   "field": "Sovereign debt",
+   "title": "IMF board approves $2bn programme for Senegal and waives $882m repayment",
+   "text": "The IMF executive board approved a 36-month, roughly $2bn Extended Credit Facility on Monday, releasing $365.6m at once, after Senegal's hidden-debt scandal froze funding. The board waived early repayment of about $882m from earlier programmes, and Senegal must seek debt treatment under the G20 Common Framework; President Faye says savings and pensions are protected.",
+   "links": [
+    {
+     "outlet": "MLQ.ai",
+     "url": "https://mlq.ai/news/imf-approves-2-billion-for-senegal-waives-882m-hidden-debt-repayment/",
+     "title": "IMF approves $2 billion for Senegal, waives $882M hidden-debt repayment"
+    },
+    {
+     "outlet": "SocialNetLink",
+     "url": "https://www.socialnetlink.org/2026/12/22/diomaye-faye-imf-programme-reaction/",
+     "title": "IMF: Diomaye Faye says savings and pensions are protected"
+    }
+   ],
+   "place": {
+    "lon": -17.45,
+    "lat": 14.69,
+    "label": "Dakar",
+    "span": 8,
+    "highlight": [
+     "Senegal"
+    ]
+   },
+   "image": {
+    "file": "images/senegal-imf-2bn-programme-approved.jpg",
+    "caption": "Dakar skyline (archive photo)",
+    "credit": "mostroneddo / Wikimedia Commons, CC BY 2.0"
+   },
+   "published": "2026-12-22T12:07:00Z",
+   "updated": "2026-12-22T12:07:00Z"
+  },
+  {
    "id": "hanwha-ocean-raid-samsung-heavy-flng-leak",
    "where": "South Korea",
    "region": "asia",
@@ -4786,42 +4842,6 @@
     "file": "images/chavalit-yongchaiyudh-dies-95.jpg",
     "caption": "Bangkok skyline (archive photo)",
     "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY 2.0"
-   }
-  },
-  {
-   "id": "lebanon-unifil-phased-withdrawal-2027",
-   "where": "Lebanon",
-   "region": "mena",
-   "title": "UN Security Council sets phased 2027 withdrawal of UNIFIL peacekeepers from Lebanon",
-   "text": "The council voted on Friday for a withdrawal spread over about a year, with UNIFIL keeping some demining and Israeli–Lebanese army liaison tasks and a decision on further multilateral support due by the end of March. Lebanon's prime minister said it fell short of expectations, Israel said UNIFIL failed to stop Hezbollah, and Hezbollah warned that any force without a UN mandate and Lebanese consent would be 'an occupying force'.",
-   "links": [
-    {
-     "outlet": "Al-Monitor",
-     "url": "https://al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon",
-     "title": "UN Security Council backs phased UNIFIL exit from Lebanon"
-    }
-   ],
-   "place": {
-    "lon": 35.3,
-    "lat": 33.1,
-    "label": "South Lebanon",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ],
-    "secondary": [
-     "Israel"
-    ]
-   },
-   "countries": [
-    "Lebanon"
-   ],
-   "published": "2026-12-20T23:07:00Z",
-   "updated": "2026-12-20T23:07:00Z",
-   "image": {
-    "file": "images/lebanon-unifil-phased-withdrawal-2027.jpg",
-    "caption": "Ancient harbour ruins at Tyre, southern Lebanon (archive photo)",
-    "credit": "RomanDeckert / Wikimedia Commons, CC BY-SA 4.0"
    }
   },
   {
