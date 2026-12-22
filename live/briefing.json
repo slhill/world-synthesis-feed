@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-22",
-  "updated": "2026-12-22T20:10:00Z"
+  "updated": "2026-12-22T21:10:00Z"
  },
  "stories": [
   {
@@ -760,6 +760,61 @@
    }
   },
   {
+   "id": "peru-san-gaban-landslide-buses-23-dead",
+   "kicker": "Americas · Peru",
+   "status": "New",
+   "region": "americas",
+   "score": 24,
+   "title": "Landslide buries buses and cars on a road in southeast Peru, killing at least 23",
+   "facts": [
+    "A landslide of rock and mud hit a road in San Gabán district, Carabaya province, in Peru's south-east on Monday night, catching two buses and several cars. At least 23 people were killed and about 38 injured, according to reports on Tuesday. Helicopters were sent to the remote area, and police said the road was blocked by rocks and mud.",
+    "It is the second deadly landslide in Peru in a week: on 16 December a mudslide in Ascensión district, Huancavelica, killed 25. Peru is under a nationwide El Niño emergency, and the World Meteorological Organization says this El Niño is breaking records. The reports do not state a specific trigger for the San Gabán slide."
+   ],
+   "views": [
+    {
+     "who": "Peruvian officials (via local media):",
+     "view": "Agriculture Minister Marco Vinelli gave the vehicle count and said helicopters were being flown in; police stress that the road is cut off, which slows rescue.",
+     "links": [
+      {
+       "outlet": "Yahoo News",
+       "url": "https://www.yahoo.com/news/world/articles/least-23-dead-mudslide-peru-183320825.html",
+       "title": "At least 23 dead after mudslide in Peru"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/least-23-dead-mudslide-peru-183320825.html",
+     "title": "At least 23 dead after mudslide in Peru"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
+     "title": "Death toll from mudslide in Peruvian Andes rises to 21"
+    }
+   ],
+   "place": {
+    "lon": -70.4,
+    "lat": -13.6,
+    "label": "San Gabán, Carabaya (Puno)",
+    "span": 7,
+    "highlight": [
+     "Peru"
+    ]
+   },
+   "whats_new": "On Monday night, a landslide hit buses and cars on a road in San Gabán, killing at least 23.",
+   "image": {
+    "file": "images/peru-san-gaban-landslide-buses-23-dead.jpg",
+    "caption": "Isla Suasi de Puno (2007)",
+    "credit": "Incacity / Wikimedia Commons, CC BY-SA 2.0",
+    "source": "Isla_Suasi_PUNO-PERU.jpg"
+   },
+   "published": "2026-12-22T21:09:00Z",
+   "updated": "2026-12-22T21:09:00Z"
+  },
+  {
    "id": "beirut-port-blast-indictment-bitar-warrants",
    "score": 26,
    "region": "mena",
@@ -1161,6 +1216,66 @@
     "credit": "Sifat777 / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Drone view from Kamal Atatürk Avenue.jpg"
    }
+  },
+  {
+   "id": "kanlaon-volcano-alert-level-3-evacuation",
+   "kicker": "Asia · Philippines",
+   "status": "New",
+   "region": "asia",
+   "score": 21,
+   "title": "Philippines raises Kanlaon volcano to Alert Level 3 and urges evacuation within 6 km",
+   "facts": [
+    "The Philippine volcano agency PHIVOLCS raised Kanlaon, on Negros island, from Alert Level 2 to Level 3 at 11 p.m. on Tuesday, citing an intensifying swarm of volcanic earthquakes that signals \"increasing magmatic unrest\". The swarm began at 9:24 p.m. beneath the eastern flank, with magnitudes between 2.5 and 4.3; the strongest shaking was felt in Canlaon City and Barangay Malaiba (Negros Oriental) and in La Carlota City and La Castellana (Negros Occidental), where sulfur fumes were reported.",
+    "PHIVOLCS recommended that communities within 6 km of the summit crater leave because of possible lava flows, rockfalls and pyroclastic density currents. The civil defence office for the Negros Island Region ordered pre-emptive evacuation of residents in the danger zone, and pilots were told to avoid the summit. Sulfur dioxide output has stayed high since the volcano's June 2024 eruption, at about 2,504 tonnes a day on 5 December. The reports give no figure for the number of residents affected."
+   ],
+   "views": [
+    {
+     "who": "Philippine press (GMA News, Daily Tribune):",
+     "view": "report the alert change and the evacuation order, and stress the risk of rain-triggered lahars in the coming days; neither gives a count of people moved so far.",
+     "links": [
+      {
+       "outlet": "GMA News",
+       "url": "https://www.gmanetwork.com/news/topstories/regions/1013458/phivolcs-raises-kanlaon-volcano-alert-to-level-3/story/",
+       "title": "PHIVOLCS raises Kanlaon Volcano alert to Level 3"
+      },
+      {
+       "outlet": "Daily Tribune",
+       "url": "https://tribune.net.ph/2026/12/22/kanlaon-volcano-raised-to-alert-level-3-evacuation-urged-within-6km-zone",
+       "title": "Kanlaon Volcano raised to Alert Level 3; evacuation urged within 6km zone"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/regions/1013458/phivolcs-raises-kanlaon-volcano-alert-to-level-3/story/",
+     "title": "PHIVOLCS raises Kanlaon Volcano alert to Level 3"
+    },
+    {
+     "outlet": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/22/kanlaon-volcano-raised-to-alert-level-3-evacuation-urged-within-6km-zone",
+     "title": "Kanlaon Volcano raised to Alert Level 3; evacuation urged within 6km zone"
+    }
+   ],
+   "place": {
+    "lon": 123.13,
+    "lat": 10.41,
+    "label": "Kanlaon Volcano, Negros",
+    "span": 6,
+    "highlight": [
+     "Philippines"
+    ]
+   },
+   "whats_new": "On Tuesday night, PHIVOLCS raised Kanlaon to Alert Level 3 after an earthquake swarm and urged evacuation within 6 km.",
+   "image": {
+    "file": "images/kanlaon-volcano-alert-level-3-evacuation.jpg",
+    "caption": "Showing a mansion as foreground, i took the photo of Mt. Kanlaon spewing small amount of smoke (2023)",
+    "credit": "Bien02 / Wikimedia Commons, CC BY 4.0",
+    "source": "Drone_Shot_of_Mt._Kanlaon.jpg"
+   },
+   "published": "2026-12-22T21:09:00Z",
+   "updated": "2026-12-22T21:09:00Z"
   },
   {
    "id": "iran-women-motorcycle-licence-tests",
@@ -3466,79 +3581,6 @@
    },
    "published": "2026-12-21T11:08:00Z",
    "updated": "2026-12-21T11:08:00Z"
-  },
-  {
-   "id": "france-barrot-enters-gaza-kerem-shalom",
-   "where": "Gaza / France",
-   "region": "mena",
-   "title": "French minister Barrot briefly enters Gaza with aid trucks, a first for a foreign minister",
-   "text": "France's foreign minister Jean-Noël Barrot crossed into Gaza from Kerem Shalom on Monday with seven trucks of French tents, which AFP reports is the first entry by a foreign minister since the war began. He said the door had opened 'at the very least a crack' and must not close again to aid, journalists or diplomats; no formal Israeli government statement was reported.",
-   "countries": [
-    "France",
-    "Palestine",
-    "Israel"
-   ],
-   "links": [
-    {
-     "outlet": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/middle-east/frances-barrot-enters-gaza-briefly-first-for-a-foreign-minister-since-war-3017242",
-     "title": "France's Barrot enters Gaza briefly, first for a foreign minister since war"
-    }
-   ],
-   "place": {
-    "lon": 34.28,
-    "lat": 31.23,
-    "label": "Kerem Shalom crossing",
-    "span": 5,
-    "highlight": [
-     "Palestine"
-    ],
-    "secondary": [
-     "Israel"
-    ]
-   },
-   "published": "2026-12-21T09:08:00Z",
-   "updated": "2026-12-21T09:08:00Z",
-   "image": {
-    "file": "images/france-barrot-enters-gaza-kerem-shalom.jpg",
-    "caption": "A US delegation at the Kerem Shalom crossing in 2016 (archive photo)",
-    "credit": "U.S. Embassy Jerusalem / Wikimedia Commons, CC BY 2.0",
-    "source": "Kerem Shalom border crossing - US Shannon visit (29233312732).jpg"
-   }
-  },
-  {
-   "id": "russia-record-treason-verdicts-2026",
-   "where": "Russia",
-   "region": "europe",
-   "title": "Russian courts hand down a record 627 treason-related verdicts in 11 months",
-   "text": "Novaya Gazeta Europe reports that Russian courts issued 627 sentences for treason and related offences in the first 11 months of 2026, almost four times as many as in the 25 pre-war years combined. A study it cited earlier this year found a median sentence of 15 years and no acquittals.",
-   "countries": [
-    "Russia"
-   ],
-   "links": [
-    {
-     "outlet": "Novaya Gazeta Europe",
-     "url": "https://novayagazeta.eu/amp/articles/2026/09/01/za-polgoda-sudy-rf-vynesli-bolshe-prigovorov-po-delam-o-gosizmene-i-shpionazhe-chem-za-vse-dovoennye-gody-news",
-     "lang": "Russian",
-     "title": "In half a year Russian courts passed more treason and espionage verdicts than in all pre-war years"
-    }
-   ],
-   "place": {
-    "lon": 37.62,
-    "lat": 55.75,
-    "label": "Moscow",
-    "span": 14,
-    "highlight": [
-     "Russia"
-    ]
-   },
-   "published": "2026-12-21T09:08:00Z",
-   "updated": "2026-12-21T09:08:00Z",
-   "image": {
-    "file": "images/russia-record-treason-verdicts-2026.jpg",
-    "caption": "Moscow (archive photo)",
-    "credit": "AndyVolykhov / Wikimedia Commons, CC BY-SA 4.0"
-   }
   },
   {
    "id": "spain-pp-vox-deal-cortes-presidencies",
