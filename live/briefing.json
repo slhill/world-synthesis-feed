@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-22",
-  "updated": "2026-12-22T05:44:00Z"
+  "updated": "2026-12-22T06:11:00Z"
  },
  "stories": [
   {
@@ -15,9 +15,9 @@
    "status": "Developing",
    "title": "Iran threatens the UAE over an ex-commander's claim of strikes on Tehran",
    "dek": "Tehran now points at a Gulf neighbour directly, as missiles fly at Kuwait and a chemist is killed near the capital.",
-   "whats_new": "On Monday Iran's Revolutionary Guards threatened retaliation against the UAE after a retired Emirati air force commander said its jets had struck targets as far as Tehran during the war.",
+   "whats_new": "On Monday evening, a drone strike in southern Iraq killed a Kataeb Hezbollah commander and three Iranians; Baghdad ordered an inquiry and Tehran is investigating.",
    "facts": [
-    "Iran's Revolutionary Guards threatened retaliation on Monday after a retired Emirati air force commander, Maj. Gen. Khalid Al Mazrouei, said on a podcast that UAE jets had struck targets as far as Tehran during the US–Israeli war on Iran. The UAE has not confirmed it and the interview was taken down; Tehran says it will go to the UN Security Council. The Guards also claim a missile strike on a US Patriot battery at Kuwait's Ali Al Salem air base; Kuwait confirmed no hit, and sirens sounded there again early on Tuesday.",
+    "A drone strike on a highway in Iraq's southern Dhi Qar province on Monday evening killed a Kataeb Hezbollah commander and three Iranians; Iraq's prime minister, Ali al-Zaidi, ordered an investigation and called it a violation of Iraqi sovereignty. Nobody has claimed it, and local media suspect the United States. Iran's Revolutionary Guards threatened retaliation on Monday after a retired Emirati air force commander, Maj. Gen. Khalid Al Mazrouei, said on a podcast that UAE jets had struck targets as far as Tehran during the US–Israeli war on Iran. The UAE has not confirmed it and the interview was taken down; Tehran says it will go to the UN Security Council. The Guards also claim a missile strike on a US Patriot battery at Kuwait's Ali Al Salem air base; Kuwait confirmed no hit, and sirens sounded there again early on Tuesday.",
     "Near Tehran, a car bomb on Sunday killed chemist Reza Shahrabi Farahani; Axios, citing three sources, says he led a chemical-weapons project, and Israel declined to comment. A Houthi projectile killed a worker at Saudi Arabia's Jazan port."
    ],
    "views": [
@@ -78,6 +78,16 @@
     {
      "outlet": "Gulf News",
      "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
+    },
+    {
+     "outlet": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians",
+     "title": "Drone strike in Iraq kills Kataeb Hezbollah commander, 3 Iranians"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+     "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike"
     }
    ],
    "place": {
@@ -159,8 +169,12 @@
     "credit": "NASA GSFC MODIS Rapid Response, public domain"
    },
    "published": "2026-12-20T19:08:00Z",
-   "updated": "2026-12-22T05:44:00Z",
+   "updated": "2026-12-22T06:09:00Z",
    "updates": [
+    {
+     "time": "2026-12-22T05:44:00Z",
+     "text": "On Monday Iran's Revolutionary Guards threatened retaliation against the UAE after a retired Emirati air force commander said its jets had struck targets as far as Tehran during the war."
+    },
     {
      "time": "2026-12-22T02:08:00Z",
      "text": "On Monday night, Iran's Revolutionary Guards said they fired missiles at a US Patriot battery at Kuwait's Ali Al Salem air base, and sirens sounded across Kuwait."
@@ -494,7 +508,12 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "image": {
+    "file": "images/sudan-kassala-gold-mine-collapse.jpg",
+    "caption": "Central Kassala (archive photo)",
+    "credit": "Bertramz / Wikimedia Commons, CC BY 3.0"
+   }
   },
   {
    "id": "netanyahu-eisenkot-iran-strike-order-row",
@@ -580,7 +599,12 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "image": {
+    "file": "images/netanyahu-eisenkot-iran-strike-order-row.jpg",
+    "caption": "The Dome of the Rock seen from the Mount of Olives, Jerusalem (archive photo)",
+    "credit": "askii / Wikimedia Commons, CC BY-SA 2.0"
+   }
   },
   {
    "id": "imamoglu-prosecutor-seeks-2520-years",
@@ -654,7 +678,12 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "image": {
+    "file": "images/imamoglu-prosecutor-seeks-2520-years.jpg",
+    "caption": "Istanbul (archive photo)",
+    "credit": "Hunanuk / Wikimedia Commons, CC0"
+   }
   },
   {
    "id": "bangladesh-hasina-supporters-clashes-gopalganj",
@@ -1369,11 +1398,11 @@
    "id": "ecuador-el-nino-rains-74-dead-san-vicente",
    "score": 27,
    "kicker": "Americas · Ecuador",
-   "status": "Day 3 of alert",
+   "status": "Day 4 of alert",
    "region": "americas",
-   "title": "El Niño rains kill 74 in Ecuador as 265,000 people are affected",
+   "title": "El Niño rains kill 86 in Ecuador as more than 310,000 people are affected",
    "facts": [
-    "Ecuador's risk-management agency (SNGR) reported 74 dead, 83 injured and about 265,000 people affected or displaced in its latest bulletin, current to 18 December. Some 70,700 homes are damaged and 307 destroyed, 19 bridges are down and 82 more damaged, with Guayas, Los Ríos, Esmeraldas, Manabí, El Oro, Santa Elena and Bolívar the worst-hit provinces.",
+    "Ecuador's risk-management agency (SNGR) reported 86 dead, 86 injured and more than 310,000 people affected, 150,383 of them displaced, in its Monday bulletin; about 80,000 homes have been damaged since 29 November. Twenty of Manabí province's 33 deaths followed the mudflow at San Vicente, which has been declared a disaster zone. Earlier bulletins listed 19 bridges down and 82 damaged, with Guayas, Los Ríos, Esmeraldas, Manabí, El Oro, Santa Elena and Bolívar worst hit.",
     "A mudflow on the morning of 18 December in San Vicente, Manabí, killed nine and left some 14 people missing, the second major flow there in 13 days; the canton has counted 17 deaths in three events since late November. Roads including Guayaquil–Santa Elena are cut and classes stay suspended in Manabí and Santa Elena."
    ],
    "views": [
@@ -1410,6 +1439,12 @@
    ],
    "links": [
     {
+     "outlet": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/22/lluvias-asociadas-a-el-nino-dejan-86-fallecidos-y-mas-de-310000-impactados-en-ecuador/",
+     "lang": "Spanish",
+     "title": "El Niño rains leave 86 dead and more than 310,000 affected in Ecuador"
+    },
+    {
      "outlet": "Vistazo",
      "url": "https://www.vistazo.com/actualidad/2026-12-19-ecuador-registra-74-fallecidos-por-lluvias-fenomeno-de-el-nino-AE11375674",
      "title": "Ecuador records 74 dead in El Niño-linked rains",
@@ -1437,17 +1472,17 @@
    },
    "whats_new": "On Friday, the SNGR raised the toll to 74 dead after a second deadly mudflow in San Vicente on 18 December.",
    "published": "2026-12-22T01:09:00Z",
-   "updated": "2026-12-22T01:09:00Z"
+   "updated": "2026-12-22T06:09:00Z"
   },
   {
    "id": "malaysia-bn-quits-unity-government-anwar",
    "score": 21,
    "kicker": "Asia · Malaysia",
    "status": "Developing",
-   "title": "UMNO rejects every cabinet post as Anwar reshuffles and names Khaled deputy PM",
-   "whats_new": "On Monday evening, UMNO's supreme council rejected all cabinet posts and called for parliament to be dissolved, after Anwar named Defence Minister Khaled Nordin deputy prime minister and took the Home portfolio.",
+   "title": "Anwar's deputy prime minister pick Khaled skips his swearing-in as UMNO quits government",
+   "whats_new": "On Tuesday morning, UMNO's Mohamed Khaled Nordin did not turn up at Istana Negara to be sworn in as deputy prime minister, leaving the post unfilled.",
    "facts": [
-    "Barisan Nasional left Malaysia's unity government on Monday 21 December. Its ministers resigned collectively that morning, and Prime Minister Anwar Ibrahim answered with a reshuffle: Defence Minister Mohamed Khaled Nordin replaces Ahmad Zahid Hamidi as deputy prime minister, Anwar gives up Finance to become Home Minister, and Treasury chief Johan Mahmood Merican is named finance minister. Anwar says the King approved the changes and that ministers who stay, including BN ones, keep their posts.",
+    "Mohamed Khaled Nordin, the UMNO vice-president Anwar Ibrahim named deputy prime minister, did not attend his swearing-in at Istana Negara on Tuesday 22 December; an aide told Berita Harian he was following the party's decision to reject further cooperation. Neither the palace nor the Prime Minister's Office has commented on the status of his appointment. Barisan Nasional left Malaysia's unity government on Monday 21 December. Its ministers resigned collectively that morning, and Prime Minister Anwar Ibrahim answered with a reshuffle: Khaled replaces Ahmad Zahid Hamidi as deputy prime minister, Anwar gives up Finance to become Home Minister, and Treasury chief Johan Mahmood Merican is named finance minister. Anwar says the King approved the changes and that ministers who stay, including BN ones, keep their posts.",
     "After a nearly three-hour meeting that night, UMNO's supreme council unanimously rejected every cabinet post on offer, from deputy prime minister down, and Zahid called for parliament to be dissolved. He disputes that the King's consent was valid, arguing that under Article 40(1) the King acts on the prime minister's advice. Anwar keeps about 126 of 218 sitting MPs, a majority but short of two-thirds; his government falls only if Sarawak's GPS (23 MPs) leaves. Opposition leader Muhyiddin Yassin offered support for stability. The next election is due by February 2028."
    ],
    "views": [
@@ -1597,11 +1632,25 @@
      "outlet": "The Star",
      "url": "https://www.thestar.com.my/news/nation/2026/12/21/govt-must-plug-cabinet-gaps-following-barisan-departure-says-gps-info-chief",
      "title": "Govt must plug cabinet gaps following Barisan departure, says GPS info chief"
+    },
+    {
+     "outlet": "Malay Mail",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/22/khaled-nordin-a-no-show-at-istana-negara-for-deputy-pm-swearing-in/248072",
+     "title": "Khaled Nordin a no-show at Istana Negara for deputy PM swearing-in"
+    },
+    {
+     "outlet": "New Straits Times",
+     "url": "https://www.nst.com.my/news/nation/2026/12/1603848/updated-khaled-absent-swearing-ceremony-deputy-prime-minister",
+     "title": "Khaled absent from swearing-in ceremony as deputy prime minister"
     }
    ],
    "published": "2026-12-21T03:08:00Z",
-   "updated": "2026-12-21T17:08:00Z",
+   "updated": "2026-12-22T06:09:00Z",
    "updates": [
+    {
+     "time": "2026-12-21T17:08:00Z",
+     "text": "On Monday evening, UMNO's supreme council rejected all cabinet posts and called for parliament to be dissolved, after Anwar named Defence Minister Khaled Nordin deputy prime minister and took the Home portfolio."
+    },
     {
      "time": "2026-12-21T14:08:00Z",
      "text": "BN's 30 MPs left on Monday, leaving Anwar with about 126 of 218 sitting MPs, while Bersatu's Muhyiddin offered support for stability."
@@ -1902,7 +1951,7 @@
    "status": "Developing",
    "title": "Nigeria closes border crossings with Niger as nearly 15,000 expelled Mahamid Arabs flee",
    "facts": [
-    "Nigeria has closed some border crossings with Niger, Interior Minister Olubunmi Tunji-Ojo announced for President Bola Tinubu on Monday. He said the arrivals are held in \"secured holding centers\", that a special inter-agency border task force has been set up, and that Abuja is talking with Chad and Niger about \"diplomatic solutions\". Nigerian outlets report the closure is justified as a response to suspected militants exploiting the influx.",
+    "Nigeria has closed some border crossings with Niger, Interior Minister Olubunmi Tunji-Ojo announced for President Bola Tinubu. A task force led by the immigration service and coordinated by National Security Adviser Nuhu Ribadu now handles the arrivals, who are profiled and held in \"secured holding centers\"; Abuja is talking with Chad and Niger about \"diplomatic solutions\". Yobe's governor counts 12,998 migrants from 1,878 households. Nigerian outlets report the closure is justified as a response to suspected militants exploiting the influx; Amnesty International Nigeria questions the state's capacity to screen so many people.",
     "Niger's government has ordered members of the Mahamid Arab community, a nomadic minority settled mainly in the Diffa region since the 1970s, to leave by 31 December. UNHCR counts at least 14,759 people who have reached Nigeria and Chad, with nearly 13,000 registered in Nigeria's Yobe State, many sheltering in Geidam; more are expected before the deadline.",
     "Niamey says individuals among the community were involved in arms trafficking, drug smuggling and links to armed groups, and that the order targets people, not the whole ethnic group. Arrivals told AFP their passports and ID cards were revoked and their homes and belongings seized or burned. UNHCR warns the measures could leave tens of thousands stateless and calls for safeguards against collective expulsion; Human Rights Watch says the expulsions breach Niger's human rights obligations."
    ],
@@ -1977,6 +2026,11 @@
      "outlet": "Sahara Reporters",
      "url": "https://saharareporters.com/2026/12/15/niger-republic-confirms-expelling-arabs-alleged-terrorism-arms-trafficking-nearly-13000",
      "title": "Niger confirms expelling Arabs over alleged terrorism and arms trafficking; nearly 13,000 arrive"
+    },
+    {
+     "outlet": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/22/tinubu-orders-border-shutdown-sets-up-ribadu-led-task-force-over-nigers-expelled-arabs/",
+     "title": "Tinubu orders border shutdown, sets up Ribadu-led task force over Niger's expelled Arabs"
     }
    ],
    "place": {
@@ -1992,15 +2046,19 @@
      "Chad"
     ]
    },
-   "whats_new": "On Monday, Nigeria closed some border crossings with Niger and set up a border security task force in response to the arrival of nearly 13,000 expelled Mahamid Arabs in Yobe.",
+   "whats_new": "On Tuesday, Nigeria's President Tinubu set up a task force of the immigration service, coordinated by security adviser Nuhu Ribadu, as Yobe's governor counted 12,998 arrivals.",
    "published": "2026-12-21T02:07:00Z",
-   "updated": "2026-12-22T00:07:00Z",
+   "updated": "2026-12-22T06:09:00Z",
    "image": {
     "file": "images/niger-mahamid-arabs-expelled-nigeria-yobe.jpg",
     "caption": "Lake Chad (archive photo)",
     "credit": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC / Wikimedia Commons, public domain"
    },
    "updates": [
+    {
+     "time": "2026-12-22T00:07:00Z",
+     "text": "On Monday, Nigeria closed some border crossings with Niger and set up a border security task force in response to the arrival of nearly 13,000 expelled Mahamid Arabs in Yobe."
+    },
     {
      "time": "2026-12-21T02:07:00Z",
      "text": "On Sunday, UNHCR put the number who have fled Niger's expulsion order to Nigeria and Chad at nearly 15,000, with a 31 December deadline ahead."
@@ -2265,7 +2323,8 @@
     "credit": "Photo: Andreas31 / Wikimedia Commons, CC BY-SA 3.0"
    },
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "region": "africa"
   },
   {
    "id": "myanmar-junta-retakes-kanpetlet",
@@ -2307,7 +2366,8 @@
     "credit": "Photo: Khun Kt / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "region": "asia"
   },
   {
    "id": "mali-drone-family-ten-killed-taoudenit",
@@ -2349,7 +2409,8 @@
     "file": "images/mali-drone-family-ten-killed-taoudenit.jpg",
     "caption": "Timbuktu, Mali (archive photo)",
     "credit": "Flickr user: Emilio Labrador Santiago de Chile https://www.f / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "africa"
   },
   {
    "id": "somalia-laftagareen-forces-seize-wajid",
@@ -2391,7 +2452,8 @@
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "region": "africa"
   },
   {
    "id": "bougainville-independence-2030-roadmap",
@@ -2425,10 +2487,42 @@
     "file": "images/bougainville-independence-2030-roadmap.jpg",
     "caption": "Bougainville (archive photo)",
     "credit": "Unknown author / Wikimedia Commons, public domain"
-   }
+   },
+   "region": "oceania"
   }
  ],
  "business": [
+  {
+   "id": "hanwha-ocean-raid-samsung-heavy-flng-leak",
+   "where": "South Korea",
+   "region": "asia",
+   "field": "Shipbuilding",
+   "title": "Police raid Hanwha Ocean over alleged leak of Samsung Heavy floating-gas designs",
+   "text": "Investigators searched Hanwha Ocean's Geoje headquarters and Seoul office on Tuesday over claims that three current and former employees took floating LNG (FLNG) blueprints from Samsung Heavy Industries, their former employer. The company is not on the suspect list.",
+   "links": [
+    {
+     "outlet": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261222/hanwha-ocean-headquarters-raided-over-alleged-tech-leak",
+     "title": "Hanwha Ocean headquarters raided over alleged tech leak"
+    },
+    {
+     "outlet": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/society/2026/12/22/prosecutors-raid-hanwha-oceans-geoje-headquarters-over",
+     "title": "Prosecutors raid Hanwha Ocean's Geoje headquarters over alleged tech leak"
+    }
+   ],
+   "place": {
+    "lon": 128.62,
+    "lat": 34.88,
+    "label": "Geoje",
+    "span": 8,
+    "highlight": [
+     "South Korea"
+    ]
+   },
+   "published": "2026-12-22T06:09:00Z",
+   "updated": "2026-12-22T06:09:00Z"
+  },
   {
    "id": "wall-street-up-chip-stocks-fall-export-bill",
    "field": "Markets",
@@ -2442,7 +2536,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": -74.01,
+    "lat": 40.71,
+    "label": "New York",
+    "span": 12,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "abbvie-raynovent-obesity-deal",
@@ -2467,7 +2571,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": 113.26,
+    "lat": 23.13,
+    "label": "Guangzhou",
+    "span": 20,
+    "highlight": [
+     "China"
+    ]
+   },
+   "region": "asia"
   },
   {
    "id": "imperial-brands-altria-jt-bid",
@@ -2482,7 +2596,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": -2.6,
+    "lat": 51.45,
+    "label": "Bristol",
+    "span": 12,
+    "highlight": [
+     "United Kingdom"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "singapore-megaspeed-nvidia-chip-inspection",
@@ -2497,7 +2621,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": 103.82,
+    "lat": 1.35,
+    "label": "Singapore",
+    "span": 3,
+    "highlight": [
+     "Singapore"
+    ]
+   },
+   "region": "asia"
   },
   {
    "id": "jet-fuel-airfares-2027",
@@ -2512,7 +2646,19 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": 10,
+    "lat": 50,
+    "label": "Europe",
+    "span": 30,
+    "highlight": [
+     "Germany",
+     "France",
+     "United Kingdom"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "china-lpr-hold-19th-month-world-bank",
@@ -2545,7 +2691,8 @@
     "file": "images/china-lpr-hold-19th-month-world-bank.jpg",
     "caption": "Beijing financial district (archive photo)",
     "credit": "N509FZ / Wikimedia Commons, CC BY 4.0"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "nikkei-rises-chip-gear-falls-house-curbs",
@@ -2580,7 +2727,8 @@
     "file": "images/nikkei-rises-chip-gear-falls-house-curbs.jpg",
     "caption": "Tokyo Stock Exchange (archive photo)",
     "credit": "Kakidai / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "catl-sues-pentagon-1260h-list",
@@ -2610,7 +2758,8 @@
     "file": "images/catl-sues-pentagon-1260h-list.jpg",
     "caption": "CATL battery plant (archive photo)",
     "credit": "Giorno2 / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "brazil-delays-tax-reform-march",
@@ -2640,7 +2789,8 @@
     "file": "images/brazil-delays-tax-reform-march.jpg",
     "caption": "Brasília government district (archive photo)",
     "credit": "Arturdiasr / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "gold-worst-year-since-2013",
@@ -2680,7 +2830,8 @@
     "file": "images/gold-worst-year-since-2013.jpg",
     "caption": "Gold bars (archive photo)",
     "credit": "Szaaman / Wikimedia Commons, public domain"
-   }
+   },
+   "region": "world"
   },
   {
    "id": "snb-board-reelected-payout-2027",
@@ -2715,7 +2866,8 @@
     "file": "images/snb-board-reelected-payout-2027.jpg",
     "caption": "Swiss National Bank in Bern (archive photo)",
     "credit": "Conceptuel / Wikimedia Commons, CC0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "us-senate-chip-export-bills-nvidia-scandal",
@@ -2791,6 +2943,42 @@
  ],
  "science": [
   {
+   "id": "anthropic-self-improving-ai-ft-report",
+   "where": "United States · Anthropic",
+   "region": "americas",
+   "field": "Artificial intelligence",
+   "title": "Anthropic expects self-improving AI by next summer, FT reports",
+   "text": "The Financial Times, citing Anthropic's internal estimates, reports the company expects systems that can substantially improve themselves without human intervention as early as mid-2027. Reuters relayed the claim and could not verify it independently.",
+   "links": [
+    {
+     "outlet": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer-ft-reports",
+     "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports"
+    },
+    {
+     "outlet": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/anthropic-reportedly-expects-self-improving-ai-by-next-summe-33a6adb0",
+     "title": "Anthropic reportedly expects self-improving AI by next summer, according to FT"
+    }
+   ],
+   "place": {
+    "lon": -122.42,
+    "lat": 37.77,
+    "label": "San Francisco",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-22T06:09:00Z",
+   "updated": "2026-12-22T06:09:00Z",
+   "image": {
+    "file": "images/anthropic-self-improving-ai-ft-report.jpg",
+    "caption": "Office buildings on Howard Street, San Francisco (archive photo)",
+    "credit": "HaeB / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
    "id": "epfl-borate-wood-fractionation",
    "field": "Chemistry · Materials",
    "where": "Switzerland · EPFL",
@@ -2804,7 +2992,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": 6.57,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 2,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "kaist-hydrogen-alloy-impurities",
@@ -2819,7 +3017,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": 127.37,
+    "lat": 36.37,
+    "label": "Daejeon",
+    "span": 8,
+    "highlight": [
+     "South Korea"
+    ]
+   },
+   "region": "asia"
   },
   {
    "id": "esa-ozone-hole-2026-large",
@@ -2844,7 +3052,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": 0,
+    "lat": -80,
+    "label": "Antarctica",
+    "span": 40,
+    "highlight": [
+     "Antarctica"
+    ]
+   },
+   "region": "world"
   },
   {
    "id": "greenland-camp-century-ice-free",
@@ -2859,7 +3077,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": -61.1,
+    "lat": 77.17,
+    "label": "Camp Century, Greenland",
+    "span": 25,
+    "highlight": [
+     "Greenland"
+    ]
+   },
+   "region": "world"
   },
   {
    "id": "exeter-noncoding-genes-neonatal-diabetes",
@@ -2874,7 +3102,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": -3.53,
+    "lat": 50.72,
+    "label": "Exeter",
+    "span": 6,
+    "highlight": [
+     "United Kingdom"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "iiasa-ai-data-centres-critical-minerals",
@@ -2889,7 +3127,17 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "place": {
+    "lon": 16.37,
+    "lat": 48.21,
+    "label": "Vienna",
+    "span": 8,
+    "highlight": [
+     "Austria"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "co2-record-buildup-land-sink-el-nino",
@@ -2911,7 +3159,8 @@
     "lat": 19.5,
     "label": "Mauna Loa",
     "span": 60
-   }
+   },
+   "region": "world"
   },
   {
    "id": "riken-plastic-from-air-co2",
@@ -2940,7 +3189,8 @@
     "file": "images/riken-plastic-from-air-co2.jpg",
     "caption": "RIKEN campus, Wako (archive photo)",
     "credit": "ImGz / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "oman-dhofar-toolmakers-early-migration",
@@ -2965,7 +3215,8 @@
     "highlight": [
      "Oman"
     ]
-   }
+   },
+   "region": "mena"
   },
   {
    "id": "austria-court-strikes-messenger-spyware",
@@ -2996,7 +3247,8 @@
     "file": "images/austria-court-strikes-messenger-spyware.jpg",
     "caption": "Vienna (archive photo)",
     "credit": "Kasa Fue / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "woscops-statins-30-year-follow-up",
@@ -3020,7 +3272,8 @@
     "highlight": [
      "United Kingdom"
     ]
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "starship-flight-16-scrubbed-china-launch",
@@ -3049,7 +3302,8 @@
     "highlight": [
      "United States of America"
     ]
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "anthropic-claude-biology-conjectures",
@@ -3073,7 +3327,8 @@
     "highlight": [
      "United States of America"
     ]
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "china-urumqi-first-mers-cases-since-2015",
@@ -3110,6 +3365,47 @@
  ],
  "roundup": [
   {
+   "id": "north-korea-kim-plenary-nuclear-expansion-2027",
+   "where": "North Korea",
+   "region": "asia",
+   "countries": [
+    "North Korea"
+   ],
+   "title": "Kim Jong Un vows to expand nuclear forces in 2027 at year-end party plenary",
+   "text": "At the four-day Workers' Party plenary, Kim said \"additional decisive measures\" had strengthened the nuclear posture, without naming them, and that the line set at the Ninth Party Congress is unchanged. Seoul notes he sent no message to Washington or Seoul; the meeting also named new leaders of the military political bureau and the assembly's standing committee.",
+   "links": [
+    {
+     "outlet": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting",
+     "title": "N. Korea's Kim vows no change in military policy, more nuclear expansion"
+    },
+    {
+     "outlet": "U.S. News (Reuters)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-21/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+     "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027"
+    }
+   ],
+   "place": {
+    "lon": 125.75,
+    "lat": 39.03,
+    "label": "Pyongyang",
+    "span": 9,
+    "highlight": [
+     "North Korea"
+    ],
+    "secondary": [
+     "South Korea"
+    ]
+   },
+   "published": "2026-12-22T06:09:00Z",
+   "updated": "2026-12-22T06:09:00Z",
+   "image": {
+    "file": "images/north-korea-kim-plenary-nuclear-expansion-2027.jpg",
+    "caption": "Pyongyang skyline (archive photo)",
+    "credit": "Clay Gilliland / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  },
+  {
    "id": "cuba-un-fuel-medicine-shortages",
    "where": "Cuba",
    "text": "Citing the UN resident coordinator, teleSUR reports Cuba got about 7% of the fuel it needs this year, faces a GDP fall of over 10% and lacks 76% of essential medicines.",
@@ -3128,7 +3424,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Cuba gets a fraction of its fuel and lacks 76% of essential medicines, UN official says",
+   "place": {
+    "lon": -79.5,
+    "lat": 21.8,
+    "label": "Cuba",
+    "span": 12,
+    "highlight": [
+     "Cuba"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "brazil-lula-ministers-drip-feed",
@@ -3145,7 +3452,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Lula names ministers every other day until his 5 January inauguration",
+   "place": {
+    "lon": -47.88,
+    "lat": -15.79,
+    "label": "Brasília",
+    "span": 30,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "france-2027-budgets-adopted",
@@ -3161,7 +3479,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "France adopts its 2027 state and social-security budgets after 14 no-confidence votes fail",
+   "place": {
+    "lon": 2.35,
+    "lat": 48.86,
+    "label": "Paris",
+    "span": 10,
+    "highlight": [
+     "France"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "georgia-stray-dog-law-protests",
@@ -3177,7 +3506,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Thousands in Georgia protest a law allowing stray dogs to be put down",
+   "place": {
+    "lon": 44.8,
+    "lat": 41.72,
+    "label": "Tbilisi",
+    "span": 6,
+    "highlight": [
+     "Georgia"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "russia-far-east-heating-failures",
@@ -3187,7 +3527,18 @@
     "Russia"
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Heating failures leave 22,000 without warmth in Vladivostok as Blagoveshchensk declares emergency",
+   "place": {
+    "lon": 131.9,
+    "lat": 43.12,
+    "label": "Vladivostok",
+    "span": 16,
+    "highlight": [
+     "Russia"
+    ]
+   },
+   "region": "europe"
   },
   {
    "id": "nigeria-closes-niger-border-crossings",
@@ -3204,7 +3555,21 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Nigeria closes Niger border crossings and sets up a task force as expelled Arabs arrive",
+   "place": {
+    "lon": 11.97,
+    "lat": 12.2,
+    "label": "Geidam, Yobe",
+    "span": 8,
+    "highlight": [
+     "Nigeria"
+    ],
+    "secondary": [
+     "Niger"
+    ]
+   },
+   "region": "africa"
   },
   {
    "id": "uganda-drc-mission-creep-icg",
@@ -3221,7 +3586,21 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Crisis Group warns Uganda's Congo operation risks entanglement with militias and Rwanda",
+   "place": {
+    "lon": 30.0,
+    "lat": 1.5,
+    "label": "Ituri",
+    "span": 12,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda"
+    ]
+   },
+   "region": "africa"
   },
   {
    "id": "south-africa-tzaneen-bus-truck-crash",
@@ -3237,7 +3616,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Bus-truck collision near Tzaneen kills 14 at the start of South Africa's festive travel peak",
+   "place": {
+    "lon": 30.16,
+    "lat": -23.83,
+    "label": "Tzaneen, Limpopo",
+    "span": 6,
+    "highlight": [
+     "South Africa"
+    ]
+   },
+   "region": "africa"
   },
   {
    "id": "algeria-frees-six-chinese-hostages-mali",
@@ -3256,7 +3646,22 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Algeria frees six Chinese hostages held in Mali by an Islamic State-linked group",
+   "place": {
+    "lon": 3.1,
+    "lat": 36.55,
+    "label": "Boufarik",
+    "span": 16,
+    "highlight": [
+     "Algeria"
+    ],
+    "secondary": [
+     "Mali",
+     "China"
+    ]
+   },
+   "region": "mena"
   },
   {
    "id": "libya-boulos-unification-deal-near",
@@ -3272,7 +3677,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "US envoy Boulos says a plan to unify Libya's rival institutions is nearly complete",
+   "place": {
+    "lon": 13.19,
+    "lat": 32.89,
+    "label": "Tripoli",
+    "span": 14,
+    "highlight": [
+     "Libya"
+    ]
+   },
+   "region": "mena"
   },
   {
    "id": "west-bengal-chinakuri-coal-mine-blast-dead",
@@ -3288,7 +3704,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Chinakuri coal mine rescue reaches ninth day with 50 bodies located",
+   "place": {
+    "lon": 86.9,
+    "lat": 23.67,
+    "label": "Chinakuri, West Bengal",
+    "span": 8,
+    "highlight": [
+     "India"
+    ]
+   },
+   "region": "asia"
   },
   {
    "id": "taiwan-china-travel-rule-core-tech",
@@ -3304,7 +3731,21 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Taiwan wants staff on ten core technologies to get approval before travelling to China",
+   "place": {
+    "lon": 121.56,
+    "lat": 25.04,
+    "label": "Taipei",
+    "span": 6,
+    "highlight": [
+     "Taiwan"
+    ],
+    "secondary": [
+     "China"
+    ]
+   },
+   "region": "asia"
   },
   {
    "id": "saipan-landfill-fire-disaster",
@@ -3314,7 +3755,18 @@
     "N. Mariana Is."
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Saipan declares a disaster over a fire at the island's only landfill",
+   "place": {
+    "lon": 145.75,
+    "lat": 15.19,
+    "label": "Saipan",
+    "span": 3,
+    "highlight": [
+     "N. Mariana Is."
+    ]
+   },
+   "region": "oceania"
   },
   {
    "id": "pakistan-reko-diq-dossier-envoys",
@@ -3743,7 +4195,8 @@
     "file": "images/mexico-yaqui-ejido-land-returned.jpg",
     "caption": "Yaqui territory (archive photo)",
     "credit": "Tomascastelazo / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "venezuela-foro-penal-243-prisoners-freed",
@@ -3780,7 +4233,8 @@
     "file": "images/venezuela-foro-penal-243-prisoners-freed.jpg",
     "caption": "Caracas (archive photo)",
     "credit": "Olga Berrios / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "argentina-cgt-general-strike-milei",
@@ -3817,7 +4271,8 @@
     "file": "images/argentina-cgt-general-strike-milei.jpg",
     "caption": "Buenos Aires (archive photo)",
     "credit": "Fernando / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "spain-pardon-former-attorney-general",
@@ -3849,7 +4304,8 @@
     "file": "images/spain-pardon-former-attorney-general.jpg",
     "caption": "Supreme Court of Spain, Madrid (archive photo)",
     "credit": "Zarateman / Wikimedia Commons, CC0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "poland-court-same-sex-parents-birth-certificate",
@@ -3880,7 +4336,8 @@
     "file": "images/poland-court-same-sex-parents-birth-certificate.jpg",
     "caption": "Warsaw (archive photo)",
     "credit": "Emptywords / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "estonia-narva-border-closure-businesses",
@@ -3911,7 +4368,8 @@
     "file": "images/estonia-narva-border-closure-businesses.jpg",
     "caption": "The Narva river border with Russia (archive photo)",
     "credit": "WeaponizingArchitecture / Wikimedia Commons, CC BY 4.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "serbia-cupic-presidential-duties-election",
@@ -3942,7 +4400,8 @@
     "file": "images/serbia-cupic-presidential-duties-election.jpg",
     "caption": "Belgrade (archive photo)",
     "credit": "ZlatanJovanovic / Wikimedia Commons, CC BY 3.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "armenia-kocharyan-hospitalised-detention",
@@ -3973,7 +4432,8 @@
     "file": "images/armenia-kocharyan-hospitalised-detention.jpg",
     "caption": "Yerevan (archive photo)",
     "credit": "Սէրուժ Ուրիշեան (Serouj Ourishian) / Wikimedia Commons, CC BY 4.0"
-   }
+   },
+   "region": "europe"
   },
   {
    "id": "nigeria-acled-second-deadliest-election-violence",
@@ -4009,7 +4469,8 @@
     "file": "images/nigeria-acled-second-deadliest-election-violence.jpg",
     "caption": "Abuja, Nigeria (archive photo)",
     "credit": "MediaMOF / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "africa"
   },
   {
    "id": "south-africa-kzn-orange-level-5-storm",
@@ -4040,7 +4501,8 @@
     "file": "images/south-africa-kzn-orange-level-5-storm.jpg",
     "caption": "Coast of KwaZulu-Natal (archive photo)",
     "credit": "South African Tourism from South Africa / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "africa"
   },
   {
    "id": "algeria-tebboune-53-percent-pay-rise",
@@ -4072,7 +4534,8 @@
     "file": "images/algeria-tebboune-53-percent-pay-rise.jpg",
     "caption": "Algiers (archive photo)",
     "credit": "Manini row / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "mena"
   },
   {
    "id": "iraq-baghdad-erbil-joint-border-command",
@@ -4103,7 +4566,8 @@
     "file": "images/iraq-baghdad-erbil-joint-border-command.jpg",
     "caption": "Erbil (archive photo)",
     "credit": "USACE HQ , JIM GORDAN, CIV, USACE / Wikimedia Commons, public domain"
-   }
+   },
+   "region": "mena"
   },
   {
    "id": "india-pakistan-summon-envoys-border-killing",
@@ -4142,7 +4606,8 @@
     "file": "images/india-pakistan-summon-envoys-border-killing.jpg",
     "caption": "Satellite map of the Kashmir region (2019 archive image)",
     "credit": "US Central Intelligence Agency / Wikimedia Commons, public domain"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "south-korea-chief-justice-jo-impeachment-trial",
@@ -4181,7 +4646,8 @@
     "credit": "Eunmi Park / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-21T02:07:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "region": "asia"
   },
   {
    "id": "fiji-sets-3-february-2027-election",
@@ -4217,7 +4683,8 @@
     "credit": "Maksym Kozlenko / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-21T01:07:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "region": "oceania"
   },
   {
    "id": "chavalit-yongchaiyudh-dies-95",
@@ -4516,12 +4983,18 @@
    "id": "peru-huancavelica-mudslide-ascension",
    "where": "Peru",
    "region": "americas",
-   "title": "Peru mudslide in Huancavelica kills at least 21, with 11 missing",
-   "text": "A mudslide after days of heavy rain hit Ascensión district, in Peru's Huancavelica region, on 16 December; the deputy defence minister put the toll at 21 dead and 11 missing, with about 40 houses destroyed. Rescuers say unstable ground slows the search, and Peru is under a nationwide El Niño emergency.",
+   "title": "Peru ends search after Huancavelica mudslide with 25 dead",
+   "text": "Peru's regional government closed the search after the 16 December mudslide in Ascensión district, Huancavelica, found the last two missing on Monday and put the final toll at 25 dead. Efforts now turn to aid, clearing debris and rehabilitation; Peru is under a nationwide El Niño emergency.",
    "countries": [
     "Peru"
    ],
    "links": [
+    {
+     "outlet": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/22/concluye-la-busqueda-de-desaparecidos-tras-deslizamiento-que-dejo-25-fallecidos-en-peru/",
+     "lang": "Spanish",
+     "title": "Search ends after landslide that left 25 dead in Peru"
+    },
     {
      "outlet": "Al Jazeera",
      "url": "https://aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
@@ -4548,7 +5021,7 @@
     "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
    },
    "published": "2026-12-22T03:08:00Z",
-   "updated": "2026-12-22T03:08:00Z"
+   "updated": "2026-12-22T06:09:00Z"
   }
  ],
  "swiss": [
@@ -4567,7 +5040,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "SVP vice-president Amaudruz says her party's leadership rigged its Federal Council ticket",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "switzerland-changes-1-january-2027",
@@ -4580,7 +5064,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Swiss pensions rise 1.6% and health premiums 5% from 1 January",
+   "place": {
+    "lon": 8.23,
+    "lat": 46.82,
+    "label": "Switzerland",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "switzerland-covid-flu-cases-week",
@@ -4593,7 +5088,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Switzerland logs more than 1,300 Covid and about 600 flu cases in a week",
+   "place": {
+    "lon": 8.23,
+    "lat": 46.82,
+    "label": "Switzerland",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "migros-eisele-named-ceo-2027",
@@ -4700,7 +5206,8 @@
     "file": "images/seco-budliger-secrecy-prosecutor.jpg",
     "caption": "Bern, seat of the federal administration (archive photo)",
     "credit": "Flooffy / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "wetzikon-hospital-bankruptcy",
@@ -4730,7 +5237,8 @@
     "credit": "Roland zh / Wikimedia Commons, CC BY-SA 3.0"
    },
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-21T05:39:00Z",
+   "region": "home"
   },
   {
    "id": "switzerland-fertility-record-low-1-28",
@@ -4759,7 +5267,8 @@
     "file": "images/switzerland-fertility-record-low-1-28.jpg",
     "caption": "Bern (archive photo)",
     "credit": "Flooffy / Wikimedia Commons, CC BY 2.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "swiss-fuel-importers-overcharged-270m",
@@ -4788,7 +5297,8 @@
     "file": "images/swiss-fuel-importers-overcharged-270m.jpg",
     "caption": "Crude oil samples in laboratory glassware (archive photo)",
     "credit": "Nefronus / Wikimedia Commons, CC0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "valais-fmep-it-provider-cyberattack-20000-emails",
@@ -4955,95 +5465,6 @@
    },
    "published": "2026-12-19T23:07:00Z",
    "updated": "2026-12-19T23:07:00Z"
-  },
-  {
-   "id": "swiss-parliament-2027-budget-94bn",
-   "where": "Federal budget",
-   "title": "Parliament approves CHF 94bn federal budget for 2027",
-   "text": "Parliament wrapped up a CHF 94bn federal budget for 2027, adding CHF 110m for farming and CHF 101m for defence and trimming asylum spending.",
-   "links": [
-    {
-     "outlet": "swissinfo (Keystone-SDA)",
-     "url": "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-approves-chf94bn-federal-budget-for-2027/92552459"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z",
-   "place": {
-    "lon": 7.45,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 5,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/swiss-parliament-2027-budget-94bn.jpg",
-    "caption": "The Federal Palace in Bern, seat of the Swiss parliament (archive photo)",
-    "credit": "Flooffy / Wikimedia Commons, CC BY 2.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "switzerland-2038-olympics-ioc-dialogue",
-   "where": "Olympics",
-   "title": "IOC opens targeted talks on Swiss 2038 Winter Games",
-   "text": "The IOC opened targeted talks with Switzerland for the 2038 Winter Games; Vaud would host the opening ceremony and ice events.",
-   "links": [
-    {
-     "outlet": "vd.ch",
-     "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-se-felicite-de-louverture-dun-dialogue-cible-entre-la-suisse-et-le-comite-international-olympique",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 4,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/switzerland-2038-olympics-ioc-dialogue.jpg",
-    "caption": "Swiss Alps winter sports resort (archive photo)",
-    "credit": "Travelleronthego49 / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "swiss-christmas-trees-heat-losses",
-   "where": "Climate",
-   "title": "Summer heat kills young Christmas trees",
-   "text": "At a Thierrens grower, 98% of firs planted in 2025 died in summer heat that peaked at 40°C.",
-   "links": [
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/actualite/articles/sapins-de-noel-la-canicule-menace-la-production-suisse",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z",
-   "place": {
-    "lon": 6.7,
-    "lat": 46.7,
-    "label": "Thierrens",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/swiss-christmas-trees-heat-losses.jpg",
-    "caption": "A Korean fir, a conifer grown as a Christmas tree (archive photo)",
-    "credit": "Marktee1 / Wikimedia Commons, CC BY 4.0"
-   },
-   "region": "home"
   }
  ],
  "local": [
@@ -5078,7 +5499,8 @@
     "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "region": "home"
   },
   {
    "id": "lausanne-gen-z-demonstration-riot",
@@ -5107,7 +5529,8 @@
     "credit": "references = / Wikimedia Commons, public domain"
    },
    "published": "2026-12-19T21:12:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "region": "home"
   },
   {
    "id": "vaud-noisy-vehicle-checks-2026",
@@ -5121,7 +5544,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Vaud police find 212 of 585 checked noisy or modified vehicles non-compliant this year",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Vaud",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "region": "home"
   },
   {
    "id": "leclanche-yverdon-debt-moratorium",
@@ -5155,7 +5589,8 @@
     "file": "images/leclanche-yverdon-debt-moratorium.jpg",
     "caption": "Yverdon-les-Bains (archive photo)",
     "credit": "Kristoferb / Wikimedia Commons, CC BY-SA 3.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "lausanne-cites-ghi-close",
@@ -5179,7 +5614,8 @@
     "highlight": [
      "Switzerland"
     ]
-   }
+   },
+   "region": "home"
   },
   {
    "id": "lausanne-geneva-rail-bursins-fault",
@@ -5208,7 +5644,8 @@
     "file": "images/lausanne-geneva-rail-bursins-fault.jpg",
     "caption": "Renens railway station (archive photo)",
     "credit": "Nursangaion / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "home"
   },
   {
    "id": "vevey-zonca-elected-municipality",
@@ -5300,104 +5737,44 @@
     "caption": "Public transport in the Lausanne area (archive photo)",
     "credit": "Smiley.toerist / Wikimedia Commons, CC BY-SA 4.0"
    }
-  },
-  {
-   "id": "vaud-cybersecurity-strategy",
-   "where": "Cybersecurity",
-   "title": "Vaud adopts a cybersecurity strategy after attacks on communes",
-   "text": "The canton adopted a cybersecurity strategy with an intervention force for communes; cyber-scams cost CHF 28.6m in 2025.",
-   "links": [
-    {
-     "outlet": "vd.ch",
-     "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/vaud-adopte-une-strategie-de-cybersecurite-pour-accompagner-tout-le-canton",
-     "lang": "French"
-    },
-    {
-     "outlet": "LFM",
-     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/vaud-presente-son-plan-contre-les-cyberattaques/",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/vaud-cybersecurity-strategy.jpg",
-    "caption": "Map of the canton of Vaud",
-    "credit": "Tschubby / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "vaud-conseil-etat-election-27-candidates",
-   "where": "Elections",
-   "title": "27 candidates on 8 lists for Vaud's government",
-   "text": "27 candidates on 8 lists, including minister Valérie Dittli on a new list, filed for the 2027 Conseil d'État election.",
-   "links": [
-    {
-     "outlet": "LFM",
-     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/vingt-sept-candidats-se-lancent-pour-le-conseil-detat-vaudois/",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/vaud-conseil-etat-election-27-candidates.jpg",
-    "caption": "Map of the canton of Vaud (archive map)",
-    "credit": "Tschubby / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "region": "home"
-  },
-  {
-   "id": "vaud-police-odyssee-it-logobject",
-   "where": "Police",
-   "title": "Vaud police IT system awarded to LogObject",
-   "text": "The CHF 22m Odyssée police IT system goes to LogObject, sole bidder, replacing the hacked Xplain.",
-   "links": [
-    {
-     "outlet": "La Télé (ATS)",
-     "url": "https://latele.ch/articles/programme-informatique-odyssee-nouveau-systeme-central-adjuge",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/vaud-police-odyssee-it-logobject.jpg",
-    "caption": "Lausanne waterfront at Ouchy (archive photo)",
-    "credit": "Gzzz / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "region": "home"
   }
  ],
  "colombia": [
+  {
+   "id": "de-la-espriella-expels-80-venezuelans",
+   "where": "Migration",
+   "region": "americas",
+   "title": "Colombia expels 80 Venezuelans after raids across 18 coffee-region municipalities",
+   "text": "President De La Espriella says the 80 Venezuelans, picked up in Caldas, Risaralda and Quindío, had 612 corrective measures between them, and that ten had active arrest warrants in Venezuela; they were handed over in Norte de Santander. Official reports do not say which offences applied to whom.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/22/expulsaron-a-80-extranjeros-de-colombia-tras-operativo-en-18-municipios-del-eje-cafetero-esta-es-la-razon/",
+     "lang": "Spanish",
+     "title": "80 foreigners expelled from Colombia after operation in 18 coffee-region municipalities"
+    },
+    {
+     "outlet": "El Tiempo",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/presidente-de-la-espriella-anuncio-la-expulsion-de-80-venezolanos-con-612-medidas-correctivas-tras-operacion-conjunta-en-caldas-risaralda-y-quindio-3611118",
+     "lang": "Spanish",
+     "title": "President De La Espriella announces expulsion of 80 Venezuelans"
+    }
+   ],
+   "place": {
+    "lon": -75.7,
+    "lat": 4.8,
+    "label": "Pereira",
+    "span": 6,
+    "highlight": [
+     "Colombia"
+    ],
+    "secondary": [
+     "Venezuela"
+    ]
+   },
+   "published": "2026-12-22T06:09:00Z",
+   "updated": "2026-12-22T06:09:00Z"
+  },
   {
    "id": "segovia-drone-attack-soldiers",
    "where": "Security",
@@ -5415,7 +5792,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Explosive drones wound three soldiers in Segovia, Antioquia",
+   "place": {
+    "lon": -74.7,
+    "lat": 7.08,
+    "label": "Segovia, Antioquia",
+    "span": 4,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "guainia-bombing-dissidents",
@@ -5429,7 +5817,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Colombia's air force bombs Teófilo Forero dissidents in Guainía",
+   "place": {
+    "lon": -67.9,
+    "lat": 2.7,
+    "label": "Barrancominas, Guainía",
+    "span": 5,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "colombia-ley-de-rescate-plenaries",
@@ -5458,7 +5857,8 @@
     "credit": "Jilgam569 / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T05:44:00Z",
+   "region": "americas"
   },
   {
    "id": "unidiplo-career-ambassadors",
@@ -5472,7 +5872,18 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "title": "Diplomats' union says career ambassadors fall to 26% under De La Espriella and mulls court action",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 5,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "region": "americas"
   },
   {
    "id": "pasto-attack-fifth-suspect-crosty",
@@ -5501,7 +5912,8 @@
     "file": "images/pasto-attack-fifth-suspect-crosty.jpg",
     "caption": "Pasto (archive photo)",
     "credit": "Luis Eduardo White Patiño / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "cumbal-narino-truck-bomb-defused",
@@ -5530,7 +5942,8 @@
     "file": "images/cumbal-narino-truck-bomb-defused.jpg",
     "caption": "Nariño department (archive photo)",
     "credit": "Luis Eduardo White Patiño / Wikimedia Commons, CC BY-SA 4.0"
-   }
+   },
+   "region": "americas"
   },
   {
    "id": "quinchia-irra-massacre-eight-dead",
@@ -5690,59 +6103,6 @@
     "caption": "Barranquilla (archive photo)",
     "credit": "Jdvillalobos / Wikimedia Commons, CC BY 3.0"
    }
-  },
-  {
-   "id": "banrep-raises-rate-12-50",
-   "where": "Central bank",
-   "title": "Banco de la República raises its rate to 12.50%",
-   "text": "The board raised the policy rate by a quarter-point to 12.50% on Friday, by majority, its fourth rise this year.",
-   "links": [
-    {
-     "outlet": "Banco de la República",
-     "url": "https://www.banrep.gov.co/es/noticias/calendario-actividades-junta-directiva/reunion-diciembre-2026",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z",
-   "place": {
-    "lon": -74.07,
-    "lat": 4.71,
-    "label": "Bogotá",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "image": {
-    "file": "images/banrep-raises-rate-12-50.jpg",
-    "caption": "Bogotá, Colombia (archive photo)",
-    "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
-   },
-   "region": "americas"
-  },
-  {
-   "id": "moodys-colombia-outlook-negative",
-   "where": "Credit rating",
-   "title": "Moody's cuts Colombia's outlook to negative",
-   "text": "Moody's kept Colombia at Baa3, its last investment-grade rung, but cut the outlook to negative on Thursday.",
-   "published": "2026-12-19T05:48:00Z",
-   "updated": "2026-12-19T05:48:00Z",
-   "place": {
-    "lon": -74.07,
-    "lat": 4.71,
-    "label": "Bogotá",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "image": {
-    "file": "images/moodys-colombia-outlook-negative.jpg",
-    "caption": "Casa de Nariño, Bogotá (archive photo)",
-    "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0"
-   },
-   "region": "americas"
   },
   {
    "id": "carabali-son-kidnapped-cauca-jep",
