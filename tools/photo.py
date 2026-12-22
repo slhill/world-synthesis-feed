@@ -105,7 +105,7 @@ def fold(text):
 
 # Plain words a caption may open with; any other capitalised first word is taken for a name.
 OPENERS = set('aerial view views rooftops roofs street streets skyline panorama downtown central centre center coast '
-              'waterfront satellite map office buildings building houses market inside night sunset sunrise a an the'.split())
+              'waterfront satellite map office buildings building houses market inside two three people night sunset sunrise a an the'.split())
 
 
 def unsupported(caption, shows):

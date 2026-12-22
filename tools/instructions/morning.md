@@ -44,6 +44,7 @@ This paper is the morning snapshot of a live story list. An hourly live desk kee
 - Older live stories follow NO REPEATS as usual.
 - IDs: give every main story, "missing", "Around the world", Switzerland, Lausanne & Vaud, Colombia, business and science item an "id": 3–6 lowercase words joined by hyphens naming the event, e.g. "yemen-saada-prison-strike". When a story or item is the same event as one in live/briefing.json, reuse that id exactly, so the app shows it as the same story with its history. Never give two different events the same id.
 - On a continuing story, set "whats_new" to one sentence on the latest development when it is new since the live version. Do not write "published", "updated" or "updates": tools/live.py fills them in.
+- Keep "kind", "connection" and "marks" from the live version when you reuse its id, and correct them if your reading shows they are wrong.
 - If live/briefing.json is missing, carry on and say so in "gaps".
 
 SUB-REGION SWEEP (every day, as part of reading all the sources)
@@ -53,8 +54,9 @@ COVERAGE AUDIT (after reading all the sources, before choosing stories and writi
 Tabulate outlets read per region (with dates) and the top story per sub-region. If a region is below its minimum, try at least 4 more outlets; state any shortfall in "gaps".
 
 EDITORIAL JUDGEMENT: WHAT LEADS AND IN WHAT ORDER
-1. Score every candidate story from 1 to 5 on: HUMAN IMPACT (people killed, displaced or harmed), weight 3; REACH (consequences beyond its region), weight 2; WHAT CHANGED TODAY (a real turning point scores high; a routine day low), weight 2; RELEVANCE TO THE READER (links to Switzerland and Europe, or to science, AI and health), weight 1. Do NOT score how much attention a story gets in the media; a high-impact story with little coverage goes to "Missing from the world's front pages". Record each story's total in "score" in the JSON.
+1. Score every candidate story from 1 to 5 on: HUMAN IMPACT, for better or worse (lives lost or saved, rights won or lost, homes, work and health), weight 3; REACH (consequences beyond its region), weight 2; WHAT CHANGED TODAY (a real turning point scores high; a routine day low), weight 2; WHAT IT SHOWS about how people live that a reader would not otherwise know, weight 1. Do NOT score how much attention a story gets in the media; a high-impact story with little coverage goes to "Missing from the world's front pages". Record each story's total in "score" in the JSON.
 2. Main stories: 7–9, in descending score order, with these balancing rules: no more than two main stories from the same region; story 2 (the "second lead", which follows the lead across the full page width) must come from a different region from story 1; after that, avoid two consecutive stories from the same region where scores allow. Group linked developments into one story. A long-running story appears only when a significant new development happened (see NO REPEATS); otherwise leave it out entirely.
+   The day's biggest news always leads. The seventh, eighth or ninth main story may be a STORY ABOUT PEOPLE ("kind": "life", no "score"), chosen by the three questions under that name in tools/instructions/live.md. If none is good enough, run none.
 3. At least two main stories should come from regions outside Europe, the US, Russia/Ukraine and the Middle East when the scores allow.
 4. "Today in brief": 5–6 bullets in score order, each tied to its story number; add one bullet for the top "missing" story with "tag": "Under-covered".
 5. Order "Around the world" geographically: Americas → Europe → Africa → Middle East → Asia → Pacific.

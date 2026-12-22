@@ -44,7 +44,7 @@ EDITION_KEYS = ['tagline', 'coverage', 'coverage_note', 'ear_left']
 # of outlets and photo credits, country names the maps look up, map coordinates).
 SKIP = {'id', 'published', 'updated', 'corrected', 'region', 'score', 'url', 'file', 'lang', 'outlet', 'credit', 'countries',
         'highlight', 'secondary', 'lon', 'lat', 'span', 'color', 'json', 'time', 'source', 'date',
-        'value', 'mark', 'total', 'majority', 'seats', 'y', 'asof', 'change', 'series'}
+        'kind', 'to', 'claimed', 'value', 'mark', 'total', 'majority', 'seats', 'y', 'asof', 'change', 'series'}
 # The app picks a region colour from these English fields, so the translated copy keeps them in "_en".
 REGION_KEYS = ['kicker', 'where', 'who', 'field', 'title']
 
@@ -163,6 +163,12 @@ def set_(live):
             empty = [p for p, t in tr.items() if not isinstance(t, str) or not t.strip()]
             if empty:
                 bad.append(f'{key}: empty translations at {empty[:5]}')
+                continue
+            # A mark sits on exact words, so its translated words must be in the translated text.
+            body = '\n'.join(t for p, t in tr.items() if p == 'text' or p.startswith('facts.'))
+            lost = [p for p, t in tr.items() if p.endswith('.words') and body.count(t) != 1]
+            if lost:
+                bad.append(f'{key}: {", ".join(lost)} must be copied exactly from your translation of the text, where it appears once')
                 continue
             if src['src'] != digest(flat(current[key])):
                 bad.append(f'{key}: the English changed after todo; run todo again')

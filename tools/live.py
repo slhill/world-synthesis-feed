@@ -51,8 +51,11 @@ IMAGE_DAYS = 14         # photos no longer used are deleted after this many days
 
 ITEM_LISTS = ['missing', 'business', 'science', 'roundup', 'swiss', 'local', 'colombia']
 PANELS = {'swiss', 'local', 'colombia'}
-# Not news: changing these does not mark a story as updated (re-ranking, a new photo or map, its region).
-TIME_KEYS = {'published', 'updated', 'updates', 'corrected', 'score', 'image', 'place', 'region'}
+# Not news: changing these does not mark a story as updated (re-ranking, a new photo or map, its region,
+# a mark on words already there, a connection to another story).
+TIME_KEYS = {'published', 'updated', 'updates', 'corrected', 'score', 'image', 'place', 'region', 'kind', 'marks', 'connection'}
+MARK_KINDS = {'disputed', 'told', 'unknown'}
+HEADLINES = 6           # the biggest stories open the list; a story about people comes after them
 # The world regions the app balances the big stories across and colours stories by.
 REGIONS = {'europe', 'mena', 'africa', 'asia', 'americas', 'oceania', 'home', 'world'}
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
@@ -124,6 +127,54 @@ def empty_live():
 
 # ---------- checks ----------
 
+def check_notes(it, label, ids):
+    """Marks and the connection sit on exact words of the story, and lead to stories that exist."""
+    errs = []
+    text = '\n'.join(it.get('facts') or [it.get('text') or ''])
+    marks = it.get('marks') or []
+    if len(marks) > 3:
+        errs.append(f'{label}: {len(marks)} marks; at most 3')
+    link = it.get('connection')
+    for name, m in [('mark', m) for m in marks] + ([('connection', link)] if link else []):
+        words = m.get('words') or ''
+        if not words or text.count(words) != 1:
+            errs.append(f'{label}: the {name} words "{words}" must appear in the text exactly once (found {text.count(words) if words else 0})')
+        if not m.get('note'):
+            errs.append(f'{label}: the {name} on "{words}" needs a "note"')
+        if name == 'mark' and m.get('kind') not in MARK_KINDS:
+            errs.append(f'{label}: a mark\'s "kind" must be one of {", ".join(sorted(MARK_KINDS))}')
+    if link:
+        if not link.get('links'):
+            errs.append(f'{label}: the connection needs the article that makes it, in "links"')
+        if not link.get('to') and not link.get('at'):
+            errs.append(f'{label}: the connection needs "to" (story ids) or "at" (places)')
+        for i in link.get('to') or []:
+            if i not in ids or i == it.get('id'):
+                errs.append(f'{label}: the connection leads to "{i}", which is not another story in the live list')
+    return errs
+
+
+def big_news_first(live):
+    """The biggest stories open the list: a story about people placed among them moves just below."""
+    news = [s for s in live['stories'] if s.get('kind') != 'life'][:HEADLINES]
+    live['stories'] = news + [s for s in live['stories'] if not any(s is n for n in news)]
+
+
+def drop_dead_connections(live):
+    """A connection to a story that has left the list goes with it, unless it also leads to a place."""
+    ids = {it.get('id') for k in ['stories'] + ITEM_LISTS for it in live.get(k) or []}
+    for k in ['stories'] + ITEM_LISTS:
+        for it in live.get(k) or []:
+            link = it.get('connection')
+            if not link or not link.get('to'):
+                continue
+            link['to'] = [i for i in link['to'] if i in ids]
+            if not link['to']:
+                link.pop('to')
+                if not link.get('at'):
+                    it.pop('connection')
+
+
 def check(live, strict=True):
     errs = []
     if not isinstance(live.get('stories'), list):
@@ -151,6 +202,13 @@ def check(live, strict=True):
                     errs.append(f'{label}: needs "facts"')
                 if not it.get('links'):
                     errs.append(f'{label}: needs at least one entry in "links"')
+                if it.get('kind') not in (None, 'life'):
+                    errs.append(f'{label}: "kind" can only be "life" (a story about people); leave it out otherwise')
+                if it.get('kind') == 'life':
+                    if it.get('score') is not None:
+                        errs.append(f'{label}: a story about people has no "score"')
+                    if strict and not it.get('place'):
+                        errs.append(f'{label}: a story about people needs a "place"')
             else:
                 if not it.get('text'):
                     errs.append(f'{label}: needs "text"')
@@ -169,6 +227,9 @@ def check(live, strict=True):
             for link in (it.get('links') or []) + [l for v in (it.get('views') or []) for l in (v.get('links') or [])]:
                 if not str(link.get('url', '')).startswith('http'):
                     errs.append(f'{label}: a link has no real URL')
+    for where in ['stories'] + ITEM_LISTS:
+        for it in live.get(where) or []:
+            errs += check_notes(it, f'{where} ({it.get("id")})', ids)
     if len(live['stories']) > MAX_STORIES:
         errs.append(f'{len(live["stories"])} stories; keep at most {MAX_STORIES} (drop or merge the weakest)')
     return errs
@@ -293,6 +354,8 @@ def finish(live, now=None, quiet=False, strict=True):
     live['edition'] = {**base['edition'], **{k: v for k, v in live['edition'].items() if k not in ('date_long', 'edition_label')}}
     stamp(live, before, now, log)
     retire(live, now, log)
+    drop_dead_connections(live)
+    big_news_first(live)
     errs = check(live, strict)
     if errs:
         print('Not published. Fix these and run it again:')
