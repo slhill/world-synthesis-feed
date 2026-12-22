@@ -164,12 +164,14 @@
   }
  },
  "colombia-ley-de-rescate-plenaries": {
-  "src": "c892aa52940a1154",
+  "src": "e2fe9f98f56c92f0",
   "text": {
    "where": "Congreso",
-   "whats_new": "La comisión de conciliación eliminó el impuesto al patrimonio y se convocó a ambas cámaras a votar el texto final pasada la medianoche.",
-   "text": "Los conciliadores eliminaron el impuesto al patrimonio de la Ley de Rescate; ambas cámaras debían votar el texto final pasada la medianoche, al terminar las sesiones extra.",
-   "title": "La Ley de Rescate recauda menos mientras el Congreso corre contra el reloj del lunes",
+   "whats_new": "En la madrugada del lunes, ambas cámaras aprobaron el texto conciliado, que elimina el impuesto al patrimonio, y lo enviaron al presidente para su sanción.",
+   "text": "Ambas cámaras aprobaron en la madrugada del lunes la Ley de Rescate conciliada y la enviaron al presidente De la Espriella para su sanción. El texto final elimina el impuesto al patrimonio y los cambios en los subsidios a los combustibles y en el SOAT, sube el IVA de los licores y fija un tramo del 9 % en el impuesto de renta de las personas. Otorga al presidente seis meses de facultades para fusionar o suprimir entidades del Estado. Las estimaciones del recaudo varían mucho.",
+   "links.0.title": "El Congreso aprueba la Ley de Rescate y la envía a sanción presidencial",
+   "links.1.title": "El Congreso aprobó la Ley de Rescate Económico: qué quedó aprobado, qué cambió y qué se eliminó",
+   "title": "El Congreso de Colombia aprueba la Ley de Rescate sin impuesto al patrimonio",
    "place.label": "Bogotá",
    "image.caption": "Capitolio Nacional en la Plaza de Bolívar, Bogotá (foto de archivo)"
   }
@@ -568,17 +570,6 @@
    "links.3.title": "Dos muertos tras el mayor mitin antigubernamental de Hezbolá hasta la fecha en Beirut",
    "updates.0.text": "A última hora del domingo, tras el mitin, el primer ministro, Nawaf Salam, propuso un referéndum nacional sobre la prohibición gubernamental de la actividad militar de Hezbolá, y desafió la afirmación de Naim Qassem de que la mitad del Líbano respalda las armas del grupo.",
    "updates.1.text": "El domingo por la tarde, los disparos mataron a dos personas cuando se disolvía el mitin de Hezbolá; el Ejército dice haber detenido a un tirador."
-  }
- },
- "iran-shuts-government-tuesday-fuel": {
-  "src": "e74221506102cfc6",
-  "text": {
-   "where": "Irán",
-   "title": "Irán cerrará las oficinas del Gobierno el martes para ahorrar combustible, según la televisión estatal",
-   "text": "La televisión estatal iraní informa de que las oficinas del Gobierno cerrarán el martes, el último de varios cierres este mes por la escasez invernal de gas. La portavoz del Gobierno había dicho antes que Irán aún necesita reducir un 20 % su consumo de energía para superar el invierno, y atribuye el déficit a los daños de la guerra y al bloqueo estadounidense de sus exportaciones de petróleo.",
-   "links.0.title": "Irán declara un nuevo día festivo para ahorrar energía",
-   "place.label": "Teherán",
-   "image.caption": "Panorámica de Teherán (foto de archivo)"
   }
  },
  "drc-bundibugyo-ebola-13000-cases-mabalako": {
@@ -1113,13 +1104,14 @@
   }
  },
  "riken-plastic-from-air-co2": {
-  "src": "b3dad09b9f8b8a0c",
+  "src": "17733d2b6ea393f2",
   "text": {
    "field": "Química",
    "where": "Japón · RIKEN, Universidad de Tokio",
-   "title": "Químicos japoneses obtienen plástico reciclable directamente del aire",
-   "text": "Un equipo de RIKEN y la Universidad de Tokio ha creado un plástico reciclable que se forma en segundos a partir del CO2 del aire, sin catalizador ni calor. Revisado por pares, Science.",
-   "place.label": "Wakō, Saitama"
+   "title": "Químicos japoneses fabrican plástico reciclable directamente del aire",
+   "text": "Un equipo de RIKEN y la Universidad de Tokio ha creado un plástico reciclable que se forma en segundos a partir del CO2 del aire, sin catalizador ni calor. Revisado por pares, publicado en Science.",
+   "place.label": "Wakō, Saitama",
+   "image.caption": "Campus de RIKEN, Wako (foto de archivo)"
   }
  },
  "oman-dhofar-toolmakers-early-migration": {
@@ -1741,6 +1733,18 @@
    "links.0.title": "Un tribunal ordena paralizar 10 días Los Bronces de Anglo American por la contaminación del Mapocho",
    "place.label": "Los Bronces",
    "whats_new": "El sábado, un tribunal ordenó detener la mina durante 10 días."
+  }
+ },
+ "peru-huancavelica-mudslide-ascension": {
+  "src": "2d150f206d93c440",
+  "text": {
+   "where": "Perú",
+   "title": "Un aluvión en Huancavelica, Perú, deja al menos 21 muertos y 11 desaparecidos",
+   "text": "Un aluvión tras varios días de lluvias intensas golpeó el distrito de Ascensión, en la región peruana de Huancavelica, el 16 de diciembre; el viceministro de Defensa cifró el balance en 21 muertos y 11 desaparecidos, con unas 40 viviendas destruidas. Los rescatistas dicen que el terreno inestable dificulta la búsqueda, y Perú se encuentra bajo una emergencia nacional por El Niño.",
+   "links.0.title": "El balance del aluvión en los Andes peruanos sube a 21 muertos",
+   "links.1.title": "Tragedia en Huancavelica, Perú: el deslizamiento deja 21 muertos en Ascensión",
+   "place.label": "Ascensión, Huancavelica",
+   "image.caption": "Panorámica de los Andes (foto de archivo)"
   }
  }
 }

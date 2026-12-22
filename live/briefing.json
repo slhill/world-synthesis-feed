@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-22T02:08:00Z"
+  "updated": "2026-12-22T03:08:00Z"
  },
  "stories": [
   {
@@ -2550,6 +2550,11 @@
     "highlight": [
      "Japan"
     ]
+   },
+   "image": {
+    "file": "images/riken-plastic-from-air-co2.jpg",
+    "caption": "RIKEN campus, Wako (archive photo)",
+    "credit": "ImGz / Wikimedia Commons, CC BY-SA 3.0"
    }
   },
   {
@@ -3804,43 +3809,6 @@
    }
   },
   {
-   "id": "iran-shuts-government-tuesday-fuel",
-   "where": "Iran",
-   "region": "mena",
-   "title": "Iran to close government offices on Tuesday to save fuel, state TV reports",
-   "text": "Iranian state television says government offices will shut on Tuesday, the latest of several closures this month as winter gas shortages bite. The government spokesperson said earlier that Iran still needs to cut energy use by 20 percent to get through the winter, while blaming damage from the war and a US blockade of its oil exports for the shortfall.",
-   "countries": [
-    "Iran"
-   ],
-   "links": [
-    {
-     "outlet": "Ahram Online",
-     "url": "https://english.ahram.org.eg/News/585667.aspx",
-     "title": "Iran declares fresh public holiday to save energy"
-    }
-   ],
-   "place": {
-    "lon": 51.39,
-    "lat": 35.69,
-    "label": "Tehran",
-    "span": 8,
-    "highlight": [
-     "Iran"
-    ],
-    "secondary": [
-     "Iraq",
-     "Turkey"
-    ]
-   },
-   "image": {
-    "file": "images/iran-shuts-government-tuesday-fuel.jpg",
-    "caption": "Tehran skyline (archive photo)",
-    "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY-SA 3.0"
-   },
-   "published": "2026-12-20T15:07:00Z",
-   "updated": "2026-12-20T15:07:00Z"
-  },
-  {
    "id": "chile-kast-fourth-cabinet-reshuffle",
    "where": "Chile",
    "region": "americas",
@@ -4091,6 +4059,44 @@
    },
    "published": "2026-12-21T19:07:00Z",
    "updated": "2026-12-21T19:07:00Z"
+  },
+  {
+   "id": "peru-huancavelica-mudslide-ascension",
+   "where": "Peru",
+   "region": "americas",
+   "title": "Peru mudslide in Huancavelica kills at least 21, with 11 missing",
+   "text": "A mudslide after days of heavy rain hit Ascensión district, in Peru's Huancavelica region, on 16 December; the deputy defence minister put the toll at 21 dead and 11 missing, with about 40 houses destroyed. Rescuers say unstable ground slows the search, and Peru is under a nationwide El Niño emergency.",
+   "countries": [
+    "Peru"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
+     "title": "Death toll from mudslide in Peruvian Andes rises to 21"
+    },
+    {
+     "outlet": "Andina (state)",
+     "url": "https://andina.pe/ingles/noticia-tragedy-in-perus-huancavelica-landslide-leaves-21-dead-in-ascension-1104253.aspx",
+     "title": "Tragedy in Peru's Huancavelica: landslide leaves 21 dead in Ascensión"
+    }
+   ],
+   "place": {
+    "lon": -74.98,
+    "lat": -12.78,
+    "label": "Ascensión, Huancavelica",
+    "span": 6,
+    "highlight": [
+     "Peru"
+    ]
+   },
+   "image": {
+    "file": "images/peru-huancavelica-mudslide-ascension.jpg",
+    "caption": "Panorama of the Andes (archive photo)",
+    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-22T03:08:00Z",
+   "updated": "2026-12-22T03:08:00Z"
   }
  ],
  "swiss": [
@@ -4889,21 +4895,23 @@
   {
    "id": "colombia-ley-de-rescate-plenaries",
    "where": "Congress",
-   "whats_new": "The conciliation committee dropped the wealth tax, and both chambers were called to vote the final text after midnight.",
-   "text": "Conciliators dropped the wealth tax from the Rescue Law; both chambers were to vote the final text after midnight as extra sessions end.",
+   "whats_new": "In the early hours of Monday, both chambers approved the conciliated text, which drops the wealth tax, and sent it to the president for sanction.",
+   "text": "Both chambers approved the conciliated Rescue Law in the early hours of Monday and sent it to President De la Espriella for sanction. The final text drops the wealth tax and the fuel-subsidy and SOAT changes, raises VAT on liquor and sets a 9% personal-income-tax band. It gives the president six months of powers to merge or abolish state agencies. Estimates of the revenue vary widely.",
    "links": [
     {
-     "outlet": "Semana",
-     "url": "https://www.semana.com/politica/articulo/se-cayo-el-impuesto-a-la-riqueza-fue-eliminado-en-el-informe-de-conciliacion-del-congreso/202630/",
-     "lang": "Spanish"
+     "outlet": "Forbes Colombia",
+     "url": "https://forbes.co/2026/12/21/economia-y-finanzas/congreso-aprueba-la-ley-de-rescate-y-el-proyecto-pasa-a-sancion-presidencial",
+     "lang": "Spanish",
+     "title": "Congress approves the Rescue Law and sends it to presidential sanction"
     },
     {
-     "outlet": "El Colombiano",
-     "url": "https://www.elcolombiano.com/colombia/reforma-tributaria-conciliacion-congreso-senado-camara-CI45098846",
-     "lang": "Spanish"
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-que-quedo-aprobado-que-cambio-y-que-medidas-se-eliminaron/",
+     "lang": "Spanish",
+     "title": "Congress passed the Rescue Law: what was approved, what changed, what was removed"
     }
    ],
-   "title": "Rescue Law revenue shrinks as Congress races to Monday",
+   "title": "Colombia's Congress passes the Rescue Law without a wealth tax",
    "place": {
     "lon": -74.07,
     "lat": 4.71,
@@ -4919,7 +4927,8 @@
     "credit": "Jilgam569 / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-21T05:39:00Z"
+   "updated": "2026-12-22T03:08:00Z",
+   "region": "americas"
   },
   {
    "id": "pasto-attack-fifth-suspect-crosty",

@@ -164,14 +164,16 @@
   }
  },
  "colombia-ley-de-rescate-plenaries": {
-  "src": "c892aa52940a1154",
+  "src": "e2fe9f98f56c92f0",
   "text": {
    "where": "Congrès",
-   "whats_new": "La commission de conciliation a supprimé l’impôt sur le patrimoine, et les deux chambres ont été convoquées pour voter le texte final après minuit.",
-   "text": "Les conciliateurs ont retiré l’impôt sur le patrimoine de la loi de sauvetage ; les deux chambres devaient voter le texte final après minuit, à la fin des sessions extraordinaires.",
-   "title": "La loi de sauvetage rapporte moins alors que le Congrès court vers lundi",
+   "whats_new": "Dans la nuit de dimanche à lundi, les deux chambres ont adopté le texte de conciliation, qui supprime l'impôt sur le patrimoine, et l'ont transmis au président pour promulgation.",
+   "text": "Les deux chambres ont adopté dans la nuit de dimanche à lundi la loi de sauvetage issue de la conciliation et l'ont transmise au président De la Espriella pour promulgation. Le texte final supprime l'impôt sur le patrimoine ainsi que les modifications des subventions aux carburants et du SOAT, relève la TVA sur les alcools et fixe une tranche de 9 % à l'impôt sur le revenu des particuliers. Il donne au président six mois de pouvoirs pour fusionner ou supprimer des organismes publics. Les estimations des recettes varient fortement.",
+   "links.0.title": "Le Congrès adopte la loi de sauvetage et l'envoie à la promulgation présidentielle",
+   "links.1.title": "Le Congrès a adopté la loi de sauvetage économique : ce qui est approuvé, ce qui change, ce qui est supprimé",
+   "title": "Le Congrès colombien adopte la loi de sauvetage sans impôt sur le patrimoine",
    "place.label": "Bogotá",
-   "image.caption": "Capitole national sur la place Bolívar, Bogotá (photo d’archive)"
+   "image.caption": "Capitole national sur la place Bolívar, Bogotá (photo d'archives)"
   }
  },
  "week.11": {
@@ -568,17 +570,6 @@
    "links.3.title": "Deux morts après le plus grand rassemblement antigouvernemental du Hezbollah à Beyrouth",
    "updates.0.text": "Dimanche soir, après le rassemblement, le Premier ministre Nawaf Salam a proposé un référendum national sur l'interdiction par le gouvernement de l'activité militaire du Hezbollah, contestant l'affirmation de Naïm Qassem selon laquelle la moitié du Liban soutient les armes du mouvement.",
    "updates.1.text": "Dimanche après-midi, des tirs ont tué deux personnes à la dispersion du rassemblement du Hezbollah ; l'armée dit avoir arrêté un tireur."
-  }
- },
- "iran-shuts-government-tuesday-fuel": {
-  "src": "e74221506102cfc6",
-  "text": {
-   "where": "Iran",
-   "title": "L'Iran fermera les administrations mardi pour économiser le carburant, selon la télévision d'État",
-   "text": "La télévision d'État iranienne annonce que les administrations fermeront mardi, nouvelle fermeture après plusieurs autres ce mois-ci, alors que la pénurie hivernale de gaz se fait sentir. La porte-parole du gouvernement avait indiqué plus tôt que l'Iran doit encore réduire de 20 % sa consommation d'énergie pour passer l'hiver, et impute le déficit aux dégâts de la guerre et au blocus américain de ses exportations de pétrole.",
-   "links.0.title": "L'Iran déclare un nouveau jour férié pour économiser l'énergie",
-   "place.label": "Téhéran",
-   "image.caption": "Vue de Téhéran (photo d'archives)"
   }
  },
  "drc-bundibugyo-ebola-13000-cases-mabalako": {
@@ -1113,13 +1104,14 @@
   }
  },
  "riken-plastic-from-air-co2": {
-  "src": "b3dad09b9f8b8a0c",
+  "src": "17733d2b6ea393f2",
   "text": {
    "field": "Chimie",
-   "where": "Japon · RIKEN, université de Tokyo",
-   "title": "Des chimistes japonais fabriquent un plastique recyclable directement à partir de l'air",
-   "text": "Une équipe du RIKEN et de l'université de Tokyo a mis au point un plastique recyclable qui se forme en quelques secondes à partir du CO2 de l'air, sans catalyseur ni chaleur. Évalué par des pairs, Science.",
-   "place.label": "Wakō, Saitama"
+   "where": "Japon · RIKEN, Université de Tokyo",
+   "title": "Des chimistes japonais fabriquent du plastique recyclable directement à partir de l'air",
+   "text": "Une équipe du RIKEN et de l'Université de Tokyo a mis au point un plastique recyclable qui se forme en quelques secondes à partir du CO2 de l'air, sans catalyseur ni chaleur. Étude évaluée par des pairs, publiée dans Science.",
+   "place.label": "Wakō, Saitama",
+   "image.caption": "Campus du RIKEN, Wako (photo d'archives)"
   }
  },
  "oman-dhofar-toolmakers-early-migration": {
@@ -1741,6 +1733,18 @@
    "links.0.title": "Un tribunal ordonne l'arrêt de 10 jours de Los Bronces, d'Anglo American, après la contamination du Mapocho",
    "place.label": "Los Bronces",
    "whats_new": "Samedi, un tribunal a ordonné l'arrêt de la mine pendant 10 jours."
+  }
+ },
+ "peru-huancavelica-mudslide-ascension": {
+  "src": "2d150f206d93c440",
+  "text": {
+   "where": "Pérou",
+   "title": "Une coulée de boue à Huancavelica, au Pérou, fait au moins 21 morts et 11 disparus",
+   "text": "Une coulée de boue provoquée par plusieurs jours de fortes pluies a frappé le district d'Ascensión, dans la région péruvienne de Huancavelica, le 16 décembre ; le vice-ministre de la Défense a fait état de 21 morts et 11 disparus, avec une quarantaine de maisons détruites. Les sauveteurs affirment que l'instabilité du terrain ralentit les recherches, et le Pérou est sous état d'urgence national en raison d'El Niño.",
+   "links.0.title": "Le bilan de la coulée de boue dans les Andes péruviennes passe à 21 morts",
+   "links.1.title": "Tragédie à Huancavelica, au Pérou : le glissement de terrain fait 21 morts à Ascensión",
+   "place.label": "Ascensión, Huancavelica",
+   "image.caption": "Panorama des Andes (photo d'archives)"
   }
  }
 }
