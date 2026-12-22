@@ -6,80 +6,80 @@
   }
  },
  "week.0": {
-  "src": "d72149126ff91ef0",
+  "src": "05c22db1e43aab1c",
   "text": {
-   "where": "Rusia",
-   "text": "Cumbre informal de la CEI en San Petersburgo; el martes sigue la cumbre de la Unión Económica Euroasiática"
+   "where": "Israel · EE. UU.",
+   "text": "El primer ministro Gadi Eisenkot se reúne con Donald Trump en Mar-a-Lago, a última hora de la tarde"
   }
  },
  "week.1": {
-  "src": "20f4858b599a68ee",
-  "text": {
-   "where": "Argentina",
-   "text": "Huelga general de cuatro horas de la CGT contra las políticas de Milei"
-  }
- },
- "week.2": {
-  "src": "63b180f539b3d7d6",
-  "text": {
-   "where": "EE. UU. · Israel",
-   "text": "El primer ministro Eisenkot se reúne con Trump en Mar-a-Lago"
-  }
- },
- "week.3": {
   "src": "7977c6baf69cae9a",
   "text": {
    "where": "Vaud",
    "text": "Votación final del Gran Consejo sobre el presupuesto de 2027; se necesitan 76 votos antes de las 22:00"
   }
  },
- "week.4": {
+ "week.2": {
   "src": "3c5f0832948365ba",
   "text": {
    "where": "Argentina",
-   "text": "Sentencia en el juicio por negligencia médica en el caso Maradona, San Isidro"
+   "text": "Veredicto en el juicio por negligencia médica en el caso Maradona, San Isidro"
+  }
+ },
+ "week.3": {
+  "src": "38250ee01c9c47d1",
+  "text": {
+   "where": "Rusia · UEEA",
+   "text": "Consejo Económico Supremo Euroasiático en San Petersburgo; el futuro de Armenia en el bloque, en la agenda"
+  }
+ },
+ "week.4": {
+  "src": "5f33a88ab8e30266",
+  "text": {
+   "where": "Pakistán",
+   "text": "La Asamblea Nacional retoma el aplazado proyecto de ley sobre la autoridad de la industria de defensa"
   }
  },
  "week.5": {
-  "src": "f442cc147b277704",
+  "src": "87608bb21afe9b74",
   "text": {
-   "where": "Corea del Sur",
-   "text": "Concentración estudiantil en Sinchon contra la destitución del presidente del Tribunal Supremo"
+   "where": "Reino Unido",
+   "text": "Plazo para que Altria y Japan Tobacco concreten su oferta por Imperial Brands"
   }
  },
  "week.6": {
-  "src": "7197409278e1929b",
+  "src": "5d665d6ca0f4694c",
   "text": {
-   "where": "Turquía",
-   "text": "Audiencia en el juicio por espionaje contra Ekrem İmamoğlu"
+   "where": "Rusia · Ucrania",
+   "text": "Primera tregua navideña, desde las 00:01 hora de Moscú del 24 de dic.; la siguiente, del 31 de dic. al 2 de ene."
   }
  },
  "week.7": {
-  "src": "b7ecd1b223208e96",
+  "src": "18d08f429c82ce04",
   "text": {
-   "where": "Rusia · Ucrania",
-   "text": "Comienza la primera tregua festiva de 48 horas"
+   "where": "Libia",
+   "text": "Libyan Airlines reanuda sus vuelos en el aeropuerto internacional de Trípoli"
   }
  },
  "week.8": {
-  "src": "1e7394ed4a666fa9",
+  "src": "15ba922377f10c92",
   "text": {
-   "where": "Serbia",
-   "text": "Elección presidencial, cinco candidatos"
+   "where": "Bangladés",
+   "text": "Fecha en la que Sheikh Hasina dice que regresará"
   }
  },
  "week.9": {
-  "src": "ce162dd5f43138b7",
+  "src": "a558ed5fe3de9d01",
   "text": {
-   "where": "Colombia",
-   "text": "La terna para tres embajadas y diez consulados generales llega al presidente"
+   "where": "Unión Europea",
+   "text": "Entra en vigor la prohibición de la UE a las importaciones de GNL ruso"
   }
  },
  "week.10": {
-  "src": "31caa4166d89a6a2",
+  "src": "c897704c937175b9",
   "text": {
-   "where": "Níger",
-   "text": "Plazo para que los árabes mahamid abandonen Diffa y Zinder"
+   "where": "Turquía",
+   "text": "Se abren las respuestas de la defensa y la audiencia de sentencia en el caso İmamoğlu"
   }
  },
  "swiss_line": {
@@ -150,27 +150,23 @@
   }
  },
  "colombia_line": {
-  "src": "8d2b9b7fa0445dc1",
+  "src": "795f6411d862f899",
   "text": {
-   "title": "Peso: dólar oficial (TRM)",
-   "points.0.x": "11 dic",
-   "points.1.x": "14 dic",
-   "points.2.x": "15 dic",
-   "points.3.x": "16 dic",
-   "points.4.x": "17 dic",
-   "points.5.x": "18 dic",
-   "points.6.x": "19–21 dic",
-   "points.6.label": "3.446"
+   "title": "Dólar oficial, pesos",
+   "points.0.x": "14 dic.",
+   "points.1.x": "15 dic.",
+   "points.2.x": "16 dic.",
+   "points.3.x": "17 dic.",
+   "points.4.x": "18 dic.",
+   "points.5.x": "21 dic.",
+   "points.5.label": "3.446"
   }
  },
  "colombia-ley-de-rescate-plenaries": {
-  "src": "e2fe9f98f56c92f0",
+  "src": "7abc7e06952d68db",
   "text": {
-   "where": "Congreso",
-   "whats_new": "En la madrugada del lunes, ambas cámaras aprobaron el texto conciliado, que elimina el impuesto al patrimonio, y lo enviaron al presidente para su sanción.",
-   "text": "Ambas cámaras aprobaron en la madrugada del lunes la Ley de Rescate conciliada y la enviaron al presidente De la Espriella para su sanción. El texto final elimina el impuesto al patrimonio y los cambios en los subsidios a los combustibles y en el SOAT, sube el IVA de los licores y fija un tramo del 9 % en el impuesto de renta de las personas. Otorga al presidente seis meses de facultades para fusionar o suprimir entidades del Estado. Las estimaciones del recaudo varían mucho.",
-   "links.0.title": "El Congreso aprueba la Ley de Rescate y la envía a sanción presidencial",
-   "links.1.title": "El Congreso aprobó la Ley de Rescate Económico: qué quedó aprobado, qué cambió y qué se eliminó",
+   "where": "Economía",
+   "text": "La Ley de Rescate aún espera la firma del presidente, y los ingresos previstos han bajado de unos 95 billones de pesos a unos 53 billones.",
    "title": "El Congreso de Colombia aprueba la Ley de Rescate sin impuesto al patrimonio",
    "place.label": "Bogotá",
    "image.caption": "Capitolio Nacional en la Plaza de Bolívar, Bogotá (foto de archivo)"
@@ -1931,12 +1927,13 @@
   }
  },
  "switzerland-covid-flu-cases-week": {
-  "src": "a1b777d04cb34a14",
+  "src": "7ea1bef15193bc4c",
   "text": {
    "where": "Salud",
-   "text": "La semana pasada se notificaron más de 1.300 casos de covid y unos 600 de gripe, con el Jura a la cabeza con 29 casos de covid por 100.000 habitantes, informan RTS y RSI.",
+   "text": "La semana pasada se notificaron más de 1.300 casos de covid y unos 600 de gripe; el Jura registra la tasa más alta, con 29 casos de covid por 100.000 habitantes, según RTS y RSI.",
    "title": "Suiza registra más de 1.300 casos de covid y unos 600 de gripe en una semana",
-   "place.label": "Suiza"
+   "place.label": "Suiza",
+   "image.caption": "Berna, Suiza (foto de archivo)"
   }
  },
  "vaud-noisy-vehicle-checks-2026": {
@@ -1975,6 +1972,60 @@
    "text": "La Fuerza Aérea bombardeó a la disidencia Teófilo Forero en Barrancominas, Guainía, el lunes.",
    "title": "La Fuerza Aérea de Colombia bombardea a disidentes de Teófilo Forero en Guainía",
    "place.label": "Barrancominas, Guainía"
+  }
+ },
+ "unidiplo-career-ambassadors": {
+  "src": "c033dd830f328d1e",
+  "text": {
+   "where": "Diplomacia",
+   "text": "El sindicato de diplomáticos Unidiplo afirma que la proporción de embajadores de carrera ha caído al 26 % con este Gobierno y que podría acudir a los tribunales.",
+   "title": "El sindicato de diplomáticos dice que los embajadores de carrera caen al 26 % con De La Espriella y estudia acudir a los tribunales",
+   "place.label": "Bogotá"
+  }
+ },
+ "opinion.0": {
+  "src": "1b6687e426794055",
+  "text": {
+   "field": "Serbia · Explosión de Barič",
+   "where": "Prensa europea",
+   "title": "¿Fue Rusia?",
+   "text": "El austriaco *Salzburger Nachrichten* no ve pruebas por ahora y se pregunta por qué Moscú arriesgaría sus lazos con Belgrado. El medio de la oposición rusa *Eho* sostiene que saldrá mal, porque los serbios culparán a la anterior dirigencia por tolerar a agentes rusos."
+  }
+ },
+ "opinion.1": {
+  "src": "2def4fa0a30fd7b7",
+  "text": {
+   "field": "Italia · Migración",
+   "where": "Prensa italiana y suiza",
+   "title": "Muertes frente a Lampedusa",
+   "text": "Tras el ahogamiento de 20 personas frente a Lampedusa, el *Corriere della Sera* sostiene que hay que cerrar la ruta pero salvar vidas, y que los centros de Albania han fracasado. El izquierdista *Il Manifesto* acusa a la derecha de tratar las muertes como un precio aceptable."
+  }
+ },
+ "opinion.2": {
+  "src": "3ba16b4902d5c04a",
+  "text": {
+   "field": "Alemania · AfD",
+   "where": "Prensa alemana, danesa y checa",
+   "title": "¿Prohibir la AfD?",
+   "text": "Tras el respaldo del Bundesrat a un grupo de trabajo sobre la prohibición de la AfD, el *FAZ* dice que los partidos deberían ofrecer mejores políticas, mientras que *Die Zeit* apoya la iniciativa. El danés *Jyllands-Posten* se centra en el plan de la AfD de poner fin a los tratados de radiodifusión pública; el checo *Reflex* afirma que las divisiones en la CDU son el verdadero obstáculo."
+  }
+ },
+ "opinion.3": {
+  "src": "8f91ae6708067fba",
+  "text": {
+   "field": "Bangladés · Disturbios",
+   "where": "Prensa bangladesí",
+   "title": "Firmeza dentro de la ley",
+   "text": "*The Daily Star* sostiene que la salida de los disturbios es la «firmeza dentro de la ley»: culpa a los partidarios de Hasina de incendios y bloqueos, pero advierte de que las muertes a manos de las fuerzas de seguridad darían mártires a la prohibida Liga Awami, y pide fuerza proporcional y rendición de cuentas."
+  }
+ },
+ "opinion.4": {
+  "src": "34e57e63a0699075",
+  "text": {
+   "field": "Taiwán · China",
+   "where": "Prensa taiwanesa",
+   "title": "No vale el carné de identidad",
+   "text": "Un editorial del *Taipei Times* describe un esquema que prestaba dinero a taiwaneses en situación financiera vulnerable y luego los presionaba para solicitar documentos de identidad chinos, y sostiene que el coste para ellos supera con creces cualquier ganancia."
   }
  }
 }
