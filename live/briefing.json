@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-21",
-  "updated": "2026-12-22T00:07:00Z"
+  "updated": "2026-12-22T01:09:00Z"
  },
  "stories": [
   {
@@ -818,6 +818,80 @@
      "text": "On Sunday afternoon, gunfire killed two people as the Hezbollah rally broke up; the army says it has arrested a shooter."
     }
    ]
+  },
+  {
+   "id": "ecuador-el-nino-rains-74-dead-san-vicente",
+   "score": 27,
+   "kicker": "Americas · Ecuador",
+   "status": "Day 3 of alert",
+   "region": "americas",
+   "title": "El Niño rains kill 74 in Ecuador as 265,000 people are affected",
+   "facts": [
+    "Ecuador's risk-management agency (SNGR) reported 74 dead, 83 injured and about 265,000 people affected or displaced in its latest bulletin, current to 18 December. Some 70,700 homes are damaged and 307 destroyed, 19 bridges are down and 82 more damaged, with Guayas, Los Ríos, Esmeraldas, Manabí, El Oro, Santa Elena and Bolívar the worst-hit provinces.",
+    "A mudflow on the morning of 18 December in San Vicente, Manabí, killed nine and left some 14 people missing, the second major flow there in 13 days; the canton has counted 17 deaths in three events since late November. Roads including Guayaquil–Santa Elena are cut and classes stay suspended in Manabí and Santa Elena."
+   ],
+   "views": [
+    {
+     "who": "Ecuadorian press (Vistazo, Primicias):",
+     "view": "track the rising national toll and the damage to roads and bridges; Primicias notes that a 2012 hazard map had already flagged the San Vicente gullies that flooded, raising questions about prevention.",
+     "links": [
+      {
+       "outlet": "Vistazo",
+       "url": "https://www.vistazo.com/actualidad/2026-12-19-ecuador-registra-74-fallecidos-por-lluvias-fenomeno-de-el-nino-AE11375674",
+       "title": "Ecuador records 74 dead in El Niño-linked rains",
+       "lang": "Spanish"
+      },
+      {
+       "outlet": "Primicias",
+       "url": "https://www.primicias.ec/revistagestion/analisis/aluviones-san-vicente-impacto-economico-nino-139868/",
+       "title": "San Vicente mudflows and the economic impact of El Niño",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Ecuadorian authorities:",
+     "view": "say they are tracking over 3,200 adverse events in all 24 provinces and 46 overflowing water bodies, and keep schools closed in the worst-hit coastal provinces.",
+     "links": [
+      {
+       "outlet": "Vistazo",
+       "url": "https://www.vistazo.com/actualidad/2026-12-19-ecuador-registra-74-fallecidos-por-lluvias-fenomeno-de-el-nino-AE11375674",
+       "title": "Ecuador records 74 dead in El Niño-linked rains",
+       "lang": "Spanish"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Vistazo",
+     "url": "https://www.vistazo.com/actualidad/2026-12-19-ecuador-registra-74-fallecidos-por-lluvias-fenomeno-de-el-nino-AE11375674",
+     "title": "Ecuador records 74 dead in El Niño-linked rains",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Primicias",
+     "url": "https://www.primicias.ec/revistagestion/analisis/aluviones-san-vicente-impacto-economico-nino-139868/",
+     "title": "San Vicente mudflows and the economic impact of El Niño",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -80.1,
+    "lat": -1.6,
+    "label": "Manabí and Guayas",
+    "span": 8,
+    "highlight": [
+     "Ecuador"
+    ],
+    "secondary": [
+     "Peru",
+     "Colombia"
+    ]
+   },
+   "whats_new": "On Friday, the SNGR raised the toll to 74 dead after a second deadly mudflow in San Vicente on 18 December.",
+   "published": "2026-12-22T01:09:00Z",
+   "updated": "2026-12-22T01:09:00Z"
   },
   {
    "id": "malaysia-bn-quits-unity-government-anwar",
@@ -2462,6 +2536,37 @@
    "published": "2026-12-20T18:07:00Z",
    "updated": "2026-12-22T00:07:00Z",
    "whats_new": "On Monday, the House passed the bill 331–0, sending it to President Trump."
+  },
+  {
+   "id": "anglo-los-bronces-halt-mapocho-spill",
+   "field": "Mining",
+   "where": "Chile",
+   "region": "americas",
+   "title": "Court halts Anglo American's Los Bronces copper mine for 10 days after new spill",
+   "text": "Chile's Second Environmental Court authorised a 10-day shutdown of extraction and processing at Los Bronces on Saturday after a metal-rich solution again leaked into a tributary of the Mapocho river, the mine's third episode since 25 November. Anglo American says it will comply at once; six water plants serving about 500,000 people in eastern Santiago remain out of service.",
+   "links": [
+    {
+     "outlet": "Forbes Chile",
+     "url": "https://forbes.cl/sostenibilidad/2026-12-19/justicia-ordena-paralizacion-de-10-dias-a-mina-los-bronces-de-anglo-american-por-contaminacion-del-rio-mapocho/",
+     "title": "Court orders 10-day halt at Anglo American's Los Bronces over Mapocho contamination",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -70.27,
+    "lat": -33.15,
+    "label": "Los Bronces",
+    "span": 6,
+    "highlight": [
+     "Chile"
+    ],
+    "secondary": [
+     "Argentina"
+    ]
+   },
+   "whats_new": "On Saturday, a court ordered a 10-day halt at the mine.",
+   "published": "2026-12-22T01:09:00Z",
+   "updated": "2026-12-22T01:09:00Z"
   }
  ],
  "science": [
