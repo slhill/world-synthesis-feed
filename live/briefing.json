@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-22",
-  "updated": "2026-12-22T13:24:00Z"
+  "updated": "2026-12-22T14:08:00Z"
  },
  "stories": [
   {
@@ -747,6 +747,99 @@
     "credit": "Francesco Veronesi (on Flickr) / Wikimedia Commons, CC BY-SA 2.0",
     "source": "Cocoa_beans_drying_Mpenkro_2014_B002a.jpg"
    }
+  },
+  {
+   "id": "beirut-port-blast-indictment-bitar-warrants",
+   "score": 26,
+   "region": "mena",
+   "kicker": "Middle East · Lebanon",
+   "status": "New",
+   "title": "Beirut port blast judge indicts 70 and orders arrests of ex-army chief and ex-officials",
+   "whats_new": "On Monday Judge Tarek Bitar issued his indictment in the 2020 Beirut port blast case, with arrests and warrants for former military and political figures.",
+   "facts": [
+    "Lebanese investigating judge Tarek Bitar issued his long-awaited indictment on Monday over the 4 August 2020 explosion at the Port of Beirut, which killed at least 220 people and injured about 6,500. Arab News reports that 70 people are accused and the case goes to the Judicial Council for trial. Former army chief Jean Kahwaji was detained after appearing before Bitar, and former General Security chief Abbas Ibrahim was ordered arrested at a Beirut hospital after missing a hearing on a medical excuse the judge rejected.",
+    "Warrants were also issued in absentia for former prime minister Hassan Diab, who is in the United States, and for ex-public prosecutor Ghassan Oueidat. Al Jazeera's source says Diab is accused of homicide under *dolus eventualis*, meaning he knew his inaction could be fatal. Bitar referred former president Michel Aoun to parliament, which must decide whether he can be tried; leaked judicial findings say he knew in advance that ammonium nitrate was stored at the port. Some indicted officials, including two MPs, hold immunity, and Al Jazeera says the warrants must be approved by the Court of Cassation before they can be enforced."
+   ],
+   "views": [
+    {
+     "who": "Lebanese government (Prime Minister Nawaf Salam):",
+     "view": "welcomed the warrants as \"an essential step toward truth and justice\".",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+       "title": "Arrest warrant issued for Lebanese ex-president in Beirut explosion probe"
+      }
+     ]
+    },
+    {
+     "who": "Victims' families (via their lawyer, Arab News):",
+     "view": "call the day \"historic\" after years of delays; Lebanese media describe the moves as an \"earthquake\".",
+     "links": [
+      {
+       "outlet": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders-3017251",
+       "title": "Beirut port blast judge issues indictment, orders arrest of former military, political leaders"
+      }
+     ]
+    },
+    {
+     "who": "Hezbollah and allied officials (as reported by Al Jazeera):",
+     "view": "have accused Bitar of bias and campaigned for his removal, and named officials have filed suits to slow the probe; the case divides the government and Hezbollah-allied groups.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast",
+       "title": "Lebanon judge summons former PM, dozens others over Beirut port blast"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+     "title": "Arrest warrant issued for Lebanese ex-president in Beirut explosion probe"
+    },
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders-3017251",
+     "title": "Beirut port blast judge issues indictment, orders arrest of former military, political leaders"
+    },
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
+     "title": "Lebanon arrests former army chief Jean Kahwaji over Beirut port blast"
+    }
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "Diab is accused of homicide under *dolus eventualis*",
+     "note": "Al Jazeera's judicial source says warrants were issued for both Aoun and Diab; Arab News says Aoun was only referred to parliament and Diab's warrant is in absentia. Reports differ on the exact measures."
+    }
+   ],
+   "place": {
+    "lon": 35.52,
+    "lat": 33.9,
+    "label": "Port of Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Syria",
+     "Israel"
+    ]
+   },
+   "image": {
+    "file": "images/lebanon-kahwaji-arrested-beirut-port-blast.jpg",
+    "caption": "The Port of Beirut (archive photo)",
+    "credit": "Ismail Küpeli / Wikimedia Commons, CC BY 2.0",
+    "source": "Hafen von Beirut.jpg"
+   },
+   "published": "2026-12-22T14:08:00Z",
+   "updated": "2026-12-22T14:08:00Z"
   },
   {
    "id": "saudi-houthi-war-sanaa-riyadh-strikes",
@@ -4445,49 +4538,6 @@
    "updated": "2026-12-21T11:08:00Z"
   },
   {
-   "id": "lebanon-kahwaji-arrested-beirut-port-blast",
-   "where": "Lebanon",
-   "region": "mena",
-   "title": "Lebanon arrests ex-army chief Kahwaji and three officers over Beirut port blast",
-   "text": "Lebanese authorities detained former army commander Jean Kahwaji and three other former senior officers on Monday on the orders of investigating judge Tarek Bitar, according to AFP and The National, which did not give the charges. Bitar has summoned about 30 people, including former prime minister Hassan Diab, and, per The National, issued an in-absentia warrant for ex-General Security chief Abbas Ibrahim.",
-   "countries": [
-    "Lebanon"
-   ],
-   "links": [
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
-     "title": "Lebanon arrests former army chief Jean Kahwaji over Beirut port blast"
-    },
-    {
-     "outlet": "Arab News (AFP)",
-     "url": "https://www.arabnews.pk/middle-east/lebanon-arrests-ex-army-chief-over-2020-beirut-port-blast-judicial-source-to-afp-3010635",
-     "title": "Lebanon arrests ex-army chief over 2020 Beirut port blast: judicial source to AFP"
-    }
-   ],
-   "place": {
-    "lon": 35.52,
-    "lat": 33.9,
-    "label": "Port of Beirut",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ],
-    "secondary": [
-     "Syria",
-     "Israel"
-    ]
-   },
-   "image": {
-    "file": "images/lebanon-kahwaji-arrested-beirut-port-blast.jpg",
-    "caption": "The Port of Beirut (archive photo)",
-    "credit": "Ismail Küpeli / Wikimedia Commons, CC BY 2.0",
-    "source": "Hafen von Beirut.jpg"
-   },
-   "published": "2026-12-21T10:08:00Z",
-   "updated": "2026-12-21T10:08:00Z"
-  },
-  {
    "id": "france-barrot-enters-gaza-kerem-shalom",
    "where": "Gaza / France",
    "region": "mena",
@@ -5198,48 +5248,6 @@
    "published": "2026-12-21T01:07:00Z",
    "updated": "2026-12-21T05:39:00Z",
    "region": "oceania"
-  },
-  {
-   "id": "chavalit-yongchaiyudh-dies-95",
-   "where": "Thailand",
-   "region": "asia",
-   "title": "Former Thai prime minister Chavalit Yongchaiyudh dies in Bangkok",
-   "text": "Chavalit, army chief in the late 1980s and prime minister when Thailand floated the baht in July 1997, died at King Chulalongkorn Memorial Hospital on Monday. Nation Thailand gives his age as 95; Bangkok Post says 94.",
-   "links": [
-    {
-     "outlet": "Nation Thailand",
-     "url": "https://www.nationthailand.com/news/general/40074858",
-     "title": "Former Thai PM Chavalit Yongchaiyudh dies aged 95 on Dec 21"
-    },
-    {
-     "outlet": "Bangkok Post",
-     "url": "https://www.bangkokpost.com/thailand/politics/3376131/former-pm-chavalit-yongchaiyudh-dies-at-94",
-     "title": "Former PM Chavalit Yongchaiyudh dies at 94"
-    }
-   ],
-   "place": {
-    "lon": 100.5,
-    "lat": 13.75,
-    "label": "Bangkok",
-    "span": 8,
-    "highlight": [
-     "Thailand"
-    ],
-    "secondary": [
-     "Cambodia"
-    ]
-   },
-   "countries": [
-    "Thailand"
-   ],
-   "published": "2026-12-21T02:07:00Z",
-   "updated": "2026-12-21T02:07:00Z",
-   "image": {
-    "file": "images/chavalit-yongchaiyudh-dies-95.jpg",
-    "caption": "Bangkok skyline (archive photo)",
-    "credit": "Ninara from Helsinki, Finland / Wikimedia Commons, CC BY 2.0",
-    "source": "4Y1A1159 Bangkok (33536795515).jpg"
-   }
   },
   {
    "id": "spain-pp-vox-deal-cortes-presidencies",
