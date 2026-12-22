@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-22",
-  "updated": "2026-12-22T19:09:00Z"
+  "updated": "2026-12-22T20:10:00Z"
  },
  "stories": [
   {
@@ -3769,6 +3769,123 @@
    },
    "published": "2026-12-22T03:08:00Z",
    "updated": "2026-12-22T06:09:00Z"
+  },
+  {
+   "id": "red-cross-hq-sale-trump-library",
+   "where": "United States",
+   "region": "americas",
+   "countries": [
+    "United States of America"
+   ],
+   "title": "Trump says the US will sell the Red Cross's Washington headquarters to his library foundation for $25 million",
+   "text": "The Washington Post reported the deal on 21 December and Trump confirmed it on Monday. The price is under a quarter of the $111 million assessed value, and the foundation is run by Eric Trump and Michael Boulos. The Red Cross says it was not told and sees no legal basis for the sale, which Congress's 1913 law made its \"permanent headquarters\"; a House Oversight Democrat calls it potentially illegal, while the General Services Administration expects to close within 90 days.",
+   "links": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+     "title": "Trump says government signed deal to sell Red Cross headquarters to his library foundation"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
+     "title": "Trump says his library foundation is buying Red Cross HQ for $25 million"
+    }
+   ],
+   "place": {
+    "lon": -77.04,
+    "lat": 38.894,
+    "label": "Washington, D.C.",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-22T20:07:00Z",
+   "updated": "2026-12-22T20:07:00Z",
+   "image": {
+    "file": "images/red-cross-hq-sale-trump-library-2.jpg",
+    "caption": "The American Red Cross headquarters building in Washington, D.C. (archive photograph)",
+    "credit": "Unknown author / Wikimedia Commons, public domain",
+    "source": "Headquarters_building_of_the_American_Red_Cross,_Washington,_D.C_LCCN2011632232.jpg"
+   }
+  },
+  {
+   "id": "macron-lebanon-multinational-force",
+   "where": "Lebanon",
+   "region": "mena",
+   "countries": [
+    "Lebanon",
+    "France"
+   ],
+   "title": "Macron offers a new multinational force for south Lebanon as UN peacekeepers wind down",
+   "text": "Visiting French UNIFIL troops on Monday and President Aoun on Tuesday, Macron said France is ready to lead a new mission to support the Lebanese army, but only if the framework is clear. UNIFIL's mandate ends this month and its withdrawal is set for 2027; Hezbollah says it would treat any such force as an occupier, and Israel has reservations about French troops.",
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon",
+     "title": "France's Macron proposes new multinational force in Lebanon"
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
+     "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit"
+    }
+   ],
+   "place": {
+    "lon": 35.5,
+    "lat": 33.3,
+    "label": "South Lebanon",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   },
+   "published": "2026-12-22T20:07:00Z",
+   "updated": "2026-12-22T20:07:00Z"
+  },
+  {
+   "id": "mexico-vampire-novelist-arrested-jalisco",
+   "where": "Mexico",
+   "region": "americas",
+   "countries": [
+    "Mexico"
+   ],
+   "title": "Jalisco arrests a novelist over a murder said to echo his vampire book; Sheinbaum asks for the evidence",
+   "text": "State prosecutors arrested Sergio Jesús Rodríguez, 59, on Monday, accusing him of glorifying crime after a man charged with killing a 24-year-old woman in Zapopan in September allegedly reproduced scenes from his 2013 novel. Jalisco's governor said no one can be prosecuted for writing a novel, and President Sheinbaum said prosecutors must explain their evidence; they have not said which passages are at issue.",
+   "links": [
+    {
+     "outlet": "Telemundo",
+     "url": "https://telemundo.com/noticias/noticias-telemundo/internacional/sergio-rodriguez-escrito-mexico-novela-vampiros-asesinato-jalisco-rcna615960",
+     "lang": "Spanish",
+     "title": "Author of a vampire novel arrested in Mexico, accused of inspiring a woman's murder"
+    },
+    {
+     "outlet": "Primicias",
+     "url": "https://www.primicias.ec/internacional/mexico-detencion-escritor-novela-vampiros-inspiro-asesinato-mujer-140027/",
+     "lang": "Spanish",
+     "title": "Vampire-novel writer detained in Mexico over alleged inspiration of a murder"
+    }
+   ],
+   "place": {
+    "lon": -103.35,
+    "lat": 20.67,
+    "label": "Guadalajara, Jalisco",
+    "span": 8,
+    "highlight": [
+     "Mexico"
+    ]
+   },
+   "published": "2026-12-22T20:07:00Z",
+   "updated": "2026-12-22T20:07:00Z",
+   "image": {
+    "file": "images/mexico-vampire-novelist-arrested-jalisco-3.jpg",
+    "caption": "Panorama of Guadalajara looking north from the Bansi building (2010s)",
+    "credit": "Isacdaavid / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Panorámica_Guadalajara_desde_edificio_Bansi_hacia_norte_(cropped).jpg"
+   }
   }
  ],
  "swiss": [
