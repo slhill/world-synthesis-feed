@@ -3,6 +3,7 @@
 
   python3 tools/photo.py <story-id> "<Wikipedia article>" ["<another article>" ...] [--caption "..."]
   python3 tools/photo.py --missing      list live stories and items that have no photo yet
+  python3 tools/photo.py --check        check the caption of every photo set by this tool again
 
 Every story the readers see has a photo: the ranked stories and the short items alike
 (under the radar, Switzerland, Vaud, Colombia, the round-up, business, science), since
@@ -15,9 +16,11 @@ is downloaded, scaled to at most 900 px wide (JPEG), saved as live/images/<story
 and set as the story's "image" in live/briefing.json, with its credit and a caption.
 
 The caption is the photo's own Commons description, with its date, unless --caption is
-given. In --caption, {article} stands for the article the photo came from, e.g.
---caption "{article} (archive photo)". Read what it printed: the caption must say plainly what the photo shows, so nobody
-takes an archive picture for today's news. Never use a photo whose subject is an
+given. An article's lead photo often shows something other than the article's subject
+("Data center" shows one in Utah), so a caption is refused unless the photo's own Commons
+page (its file name, description and categories) names what the caption names. Write the
+caption from what the tool prints the photo shows, never from the story or the article.
+It must say plainly what the photo shows, so nobody takes an archive picture for today's news. Never use a photo whose subject is an
 identifiable person, or a graphic image: run it again with another article instead.
 
 Then run python3 tools/live.py finish as usual. Adding a photo does not mark a story as
@@ -29,6 +32,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -94,8 +98,33 @@ def field(text, name):
     return m.group(1).strip() if m else ''
 
 
+def fold(text):
+    """Lower case, without accents: "Zürich" and "Zurich" match."""
+    return unicodedata.normalize('NFKD', text).encode('ascii', 'ignore').decode().lower()
+
+
+# Plain words a caption may open with; any other capitalised first word is taken for a name.
+OPENERS = set('aerial view views rooftops roofs street streets skyline panorama downtown central centre center coast '
+              'waterfront satellite map office buildings building houses market inside night sunset sunrise a an the'.split())
+
+
+def unsupported(caption, shows):
+    """The names and years in a caption that the photo's Commons page does not mention.
+
+    Names are the capitalised words before the first comma or bracket; what follows is
+    background ("Bukavu, capital of South Kivu"). A plain first word ("Rooftops of Gedaref")
+    does not count."""
+    have = set(re.findall(r'[a-z0-9]+', fold(shows)))
+    head = re.split(r'[,(;:]', caption, maxsplit=1)[0]
+    words = re.findall(r"[^\W_]+", re.sub(r"['’]s\b", '', head))
+    names = [w for w in words if w[0].isupper()]
+    names = [w for i, w in enumerate(names) if not (i == 0 and w == words[0] and fold(w) in OPENERS)] + re.findall(r'\b(?:1[89]|20)\d\d\b', caption)
+    # "UN" is written out on most Commons pages.
+    return [w for w in names if fold(w) and fold(w) not in have and not (w == 'UN' and {'united', 'nations'} <= have)]
+
+
 def licence(name):
-    """(licence, author, description, date) from the Commons file page, or None if not free."""
+    """(licence, author, description, year, what the page says it shows) from the Commons file page, or None if not free."""
     try:
         text = get('https://commons.wikimedia.org/w/index.php?' + urllib.parse.urlencode({'title': f'File:{name}', 'action': 'raw'}))
     except urllib.error.HTTPError:
@@ -114,13 +143,15 @@ def licence(name):
         print(f'  {name}: no free licence found on its Commons page')
         return None
     desc = field(text, 'description')
+    shows = ' '.join([os.path.splitext(name)[0].replace('_', ' '), desc, field(text, 'title'), field(text, 'depicted place'),
+                      field(text, 'date')] + re.findall(r'\[\[\s*Category:([^|\]]+)', text, re.I))
     en = re.search(r'\{\{\s*en\s*\|\s*(?:1\s*=\s*)?(.*?)\}\}', desc, re.S)
     desc = clean(en.group(1) if en else desc)
     author = clean(field(text, 'author') or field(text, 'artist') or field(text, 'photographer'))
     author = re.sub(r'^(User:)', '', author)[:60] or 'Unknown author'
     date = clean(field(text, 'date'))
     year = re.search(r'(1[89]\d\d|20\d\d)', date)
-    return lic, author, desc, year.group(1) if year else ''
+    return lic, author, desc, year.group(1) if year else '', shows
 
 
 def fetch_image(name, dest):
@@ -159,6 +190,17 @@ def main(argv):
                 n += 1
                 print(f'{n:2}. {s.get("id")}  |  {where}  |  {s.get("kicker") or s.get("where", "")}  |  {s.get("title", "")}')
         return 0
+    if argv[:1] == ['--check']:
+        bad = 0
+        for where, s in everything(live):
+            img = s.get('image') or {}
+            page = licence(img['source']) if img.get('source') else None
+            wrong = unsupported(img.get('caption', ''), page[4]) if page else []
+            if wrong:
+                bad += 1
+                print(f'{s.get("id")}: caption "{img.get("caption")}" names {", ".join(wrong)}, but the photo is {img["source"]}: {page[2][:200]}')
+        print(f'{bad} captions to fix' if bad else 'every caption matches its photo')
+        return 1 if bad else 0
     caption = None
     if '--caption' in argv:
         i = argv.index('--caption')
@@ -173,7 +215,11 @@ def main(argv):
         print(f'no live story with id "{sid}"; run with --missing to list them')
         return 1
     os.makedirs(os.path.join(LIVE, 'images'), exist_ok=True)
-    dest = os.path.join(LIVE, 'images', f'{sid}.jpg')
+    # A replacement gets a new file name: phones keep a photo they have already downloaded.
+    base, n = sid, 2
+    while os.path.exists(os.path.join(LIVE, 'images', f'{base}.jpg')):
+        base, n = f'{sid}-{n}', n + 1
+    dest = os.path.join(LIVE, 'images', f'{base}.jpg')
     for article in articles:
         name = lead_file(article)
         if name and NOT_PHOTO.search(name):
@@ -186,23 +232,31 @@ def main(argv):
         lic = licence(name)
         if not lic:
             continue
-        lic_name, author, desc, year = lic
+        lic_name, author, desc, year, shows = lic
+        # Without a description, the file's own name says what it shows; the article's title may not.
+        shown = desc[:140] or re.sub(r'[_\s]+', ' ', os.path.splitext(name)[0]).strip()
+        cap = caption or shown + (f' ({year})' if year and year not in shown else '')
+        wrong = unsupported(caption, shows) if caption else []
+        if wrong:
+            print(f'  {article}: caption refused. It names {", ".join(wrong)}, which the photo\'s own page does not mention.')
+            print(f'    The photo is {name}: {shown}{f" ({year})" if year else ""}')
+            print('    Caption what it shows, leave --caption out to use that description, or try another article.')
+            continue
         try:
             if not fetch_image(name, dest):
                 continue
         except Exception as e:  # network or image error: try the next article
             print(f'  {name}: could not download ({e})')
             continue
-        name_only = re.sub(r'\s*\([^)]*\)$', '', article)
-        cap = caption.replace('{article}', name_only) if caption else (desc[:140] + (f' ({year})' if year and year not in desc else '') if desc else f'{article} ({year})' if year else article)
-        story['image'] = {'file': f'images/{sid}.jpg', 'caption': cap, 'credit': f'{author} / Wikimedia Commons, {lic_name}'}
+        story['image'] = {'file': f'images/{base}.jpg', 'caption': cap, 'credit': f'{author} / Wikimedia Commons, {lic_name}', 'source': name}
         with open(LIVE_JSON, 'w', encoding='utf-8') as f:
             json.dump(live, f, ensure_ascii=False, indent=1)
             f.write('\n')
         print(f'photo set for {sid} from "{article}": {name}')
         print(f'  caption: {cap}')
         print(f'  credit:  {story["image"]["credit"]}')
-        print('Check the caption says plainly what the photo shows; to change it, run again with --caption "...".')
+        print(f'  shows:   {shown}')
+        print('The caption must say plainly what the photo shows; to change it, run again with --caption "...".')
         return 0
     print(f'no usable photo for {sid} from: {", ".join(articles)}. Try other articles (the place, a landmark, the institution).')
     return 1
