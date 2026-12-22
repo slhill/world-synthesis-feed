@@ -1,0 +1,1790 @@
+{
+ "edition": {
+  "title": "The World Synthesis",
+  "tagline": "A daily reading of the world press, in its own languages",
+  "ear_left": "Lausanne edition",
+  "date_long": "Tuesday 22 December 2026",
+  "coverage": "67 outlets · 34 countries · 12 languages",
+  "edition_label": "Morning edition",
+  "coverage_note": "Coverage today: 15 regions, 21 of 22 sub-regions. Thin: Central & Eastern Europe, Oceania, Japan."
+ },
+ "stories": [
+  {
+   "id": "gulf-tanker-attacks-iraq-halts-basra-pumping",
+   "score": 30,
+   "kicker": "Middle East · Iran war",
+   "status": "Developing",
+   "title": "Iran threatens the UAE over an ex-commander's claim of strikes on Tehran",
+   "dek": "Tehran now points at a Gulf neighbour directly, as missiles fly at Kuwait and a chemist is killed near the capital.",
+   "whats_new": "On Monday Iran's Revolutionary Guards threatened retaliation against the UAE after a retired Emirati air force commander said its jets had struck targets as far as Tehran during the war.",
+   "facts": [
+    "Iran's Revolutionary Guards threatened retaliation on Monday after a retired Emirati air force commander, Maj. Gen. Khalid Al Mazrouei, said on a podcast that UAE jets had struck targets as far as Tehran during the US–Israeli war on Iran. The UAE has not confirmed it and the interview was taken down; Tehran says it will go to the UN Security Council. The Guards also claim a missile strike on a US Patriot battery at Kuwait's Ali Al Salem air base; Kuwait confirmed no hit, and sirens sounded there again early on Tuesday.",
+    "Near Tehran, a car bomb on Sunday killed chemist Reza Shahrabi Farahani; Axios, citing three sources, says he led a chemical-weapons project, and Israel declined to comment. A Houthi projectile killed a worker at Saudi Arabia's Jazan port."
+   ],
+   "views": [
+    {
+     "who": "Iran International (opposition, London):",
+     "view": "found no evidence Farahani worked on weapons; notes state-aligned Fars and Tasnim call his death an assassination.",
+     "links": [
+      {
+       "outlet": "Iran International",
+       "url": "https://www.iranintl.com/en/202612220585",
+       "title": "Iranian chemist's killing puts suspected chemical weapons program in focus"
+      }
+     ]
+    },
+    {
+     "who": "Iranian officials:",
+     "view": "cast the missile fire as self-defence against the blockade and its helpers, while offering Gulf talks.",
+     "links": [
+      {
+       "outlet": "Iran International",
+       "url": "https://www.iranintl.com/en/202612227969",
+       "title": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran"
+      }
+     ]
+    },
+    {
+     "who": "Gulf press (Gulf News):",
+     "view": "stresses that Kuwait neither confirmed a hit nor named Iran.",
+     "links": [
+      {
+       "outlet": "Gulf News",
+       "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
+      }
+     ]
+    },
+    {
+     "who": "Iraqi government (via Middle East Eye):",
+     "view": "calls the strike on the Baghdad–Basra road a \"flagrant violation\" and orders an inquiry, without naming Washington.",
+     "links": [
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Iran International",
+     "url": "https://www.iranintl.com/en/202612227969",
+     "title": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran"
+    },
+    {
+     "outlet": "Iran International",
+     "url": "https://www.iranintl.com/en/202612220585",
+     "title": "Iranian chemist's killing puts suspected chemical weapons program in focus"
+    },
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
+    }
+   ],
+   "place": {
+    "lon": 52.5,
+    "lat": 27.5,
+    "label": "Gulf",
+    "span": 22,
+    "highlight": [
+     "Iran",
+     "United Arab Emirates",
+     "Kuwait"
+    ],
+    "secondary": [
+     "Saudi Arabia",
+     "Iraq",
+     "Yemen"
+    ],
+    "extra": [
+     {
+      "lon": 51.39,
+      "lat": 35.69,
+      "label": "Tehran"
+     },
+     {
+      "lon": 47.52,
+      "lat": 29.35,
+      "label": "Ali Al Salem"
+     },
+     {
+      "lon": 42.55,
+      "lat": 16.89,
+      "label": "Jazan"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "174",
+     "label": "ships turned back by the US blockade, Washington says"
+    },
+    {
+     "value": "4",
+     "label": "killed in Monday's strike on Iraq's Baghdad–Basra road"
+    },
+    {
+     "value": "$81.67",
+     "label": "WTI crude, Monday close"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "15 Dec",
+     "text": "First drone attack on tankers off Basra"
+    },
+    {
+     "date": "20 Dec",
+     "text": "Iraq halts Basra crude pumping after drones hit tankers"
+    },
+    {
+     "date": "20 Dec",
+     "text": "Chemist killed near Tehran; Houthi strike on Jazan port"
+    },
+    {
+     "date": "21 Dec",
+     "text": "Strike on Baghdad–Basra road kills four"
+    },
+    {
+     "date": "21 Dec",
+     "text": "Guards claim Kuwait strike; threaten UAE"
+    },
+    {
+     "date": "22 Dec",
+     "text": "Sirens again in Kuwait"
+    }
+   ],
+   "image": {
+    "file": "images/hormuz.jpg",
+    "caption": "The Strait of Hormuz and Musandam peninsula seen from orbit (2018)",
+    "credit": "NASA GSFC MODIS Rapid Response, public domain"
+   }
+  },
+  {
+   "id": "serbia-baric-explosives-plant-blast-sabotage-probe",
+   "score": 28,
+   "kicker": "Europe · Serbia",
+   "status": "Developing",
+   "title": "Merz says Serbia's Barič blast is 'practically obviously' tied to Ukraine war",
+   "dek": "If the US intelligence claim holds, a Russian sabotage attack would have hit Moscow's closest partner in Europe.",
+   "whats_new": "Germany's Merz said a link to the war in Ukraine was 'practically obvious', Eurojust experts joined the inquiry and Russia asked to take part.",
+   "facts": [
+    "German Chancellor Friedrich Merz said on Tuesday that the link between the 12 December explosions at the Prva Iskra explosives plant in Barič and Russia's war in Ukraine was \"practically obvious\", though unconfirmed. The New York Times reported on 19 December that US intelligence believes Russia's GRU caused the blasts; no evidence has been published. The European Commission voiced \"deep concern\" and Eurojust experts have arrived to help Serbian prosecutors, who are examining whether a device was planted. A Serbian emergency official says the plant's director appeared disoriented on the night.",
+    "Counts of the dead range from 16 to 17, with some 1,700–1,800 injured. Romanian media report the plant was due to ship 16 tonnes of explosives to a Czech firm that supplies Ukraine. In Belgrade, Russian minister Maxim Reshetnikov called the claims an \"information attack\" and said Moscow expects to join any probe that includes third countries; Romania's prosecutors are checking a link to a sabotage attempt in Brașov. Serbia, run by a caretaker government, elects a new president on Sunday."
+   ],
+   "views": [
+    {
+     "who": "Serbian press (B92, pro-government):",
+     "view": "quotes ex-president Vučić that the blast \"could not have happened just like that\" and an official who says the public will be \"shocked\" by the findings; carries a Ukrainian op-ed calling it a message to Europe.",
+     "links": [
+      {
+       "outlet": "B92",
+       "url": "https://www.b92.net/english/world/295413/did-russia-send-europe-a-message-through-serbia/vest",
+       "title": "Did Russia send Europe a message through Serbia?"
+      }
+     ]
+    },
+    {
+     "who": "Russian officials (via B92 and Kyiv Independent):",
+     "view": "call the US claim a lie meant to drive a wedge between Belgrade and Moscow; a senator suggests Ukrainian intelligence instead.",
+     "links": [
+      {
+       "outlet": "B92",
+       "url": "https://www.b92.net/english/society/295237/moscow-rejects-cia-allegations-over-baric-explosion/vest",
+       "title": "Moscow rejects CIA allegations over Barič explosion"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russia-expects-invitation-to-serbia-blast-probe-if-other-countries-involved/",
+       "title": "Russia expects invitation to Serbia blast probe"
+      }
+     ]
+    },
+    {
+     "who": "Romanian press (SpotMedia, independent):",
+     "view": "stresses the pending shipment to a Ukraine supplier and says a confirmed attack could count as an act of war.",
+     "links": [
+      {
+       "outlet": "SpotMedia",
+       "url": "https://spotmedia.ro/stiri/eveniment/nyt-serviciile-americane-cred-ca-rusia-este-in-spatele-exploziilor-devastatoare-din-serbia-un-asemenea-atac-ar-putea-fi-considerat-un-act-de-razboi",
+       "title": "US services believe Russia is behind the Serbian blasts",
+       "lang": "Romanian"
+      }
+     ]
+    },
+    {
+     "who": "Swiss agency (Keystone-SDA via blue News):",
+     "view": "leads on Merz's caveat that nothing is confirmed, and on the EU's \"deep concern\".",
+     "links": [
+      {
+       "outlet": "blue News (Keystone-SDA)",
+       "url": "https://www.bluewin.ch/en/news/merz-explosion-in-serbia-likely-linked-to-the-war-in-ukraine-li.3724856"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "blue News (Keystone-SDA)",
+     "url": "https://www.bluewin.ch/en/news/merz-explosion-in-serbia-likely-linked-to-the-war-in-ukraine-li.3724856"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-expects-invitation-to-serbia-blast-probe-if-other-countries-involved/"
+    },
+    {
+     "outlet": "B92",
+     "url": "https://www.b92.net/english/society/295087/new-york-times-russian-military-intelligence-behind-explosions-in-baric/vest",
+     "title": "New York Times: Russian military intelligence behind explosions in Barič"
+    }
+   ],
+   "place": {
+    "lon": 20.3,
+    "lat": 44.55,
+    "label": "Barič",
+    "span": 9,
+    "highlight": [
+     "Serbia"
+    ],
+    "secondary": [
+     "Romania",
+     "Czechia"
+    ],
+    "extra": [
+     {
+      "lon": 20.46,
+      "lat": 44.82,
+      "label": "Belgrade"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "16–17",
+     "label": "dead, by different counts"
+    },
+    {
+     "value": "1,700+",
+     "label": "injured"
+    }
+   ],
+   "image": {
+    "file": "images/baric.jpg",
+    "caption": "The Sava river at Barič, with the explosives plant on its bank (2015)",
+    "credit": "Photo: Bjoertvedt / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "zaluzhnyi-quits-london-zelensky-rift",
+   "score": 27,
+   "kicker": "Europe · Ukraine",
+   "status": "New",
+   "title": "Zaluzhnyi quits London post and plans return, widening rift with Zelensky",
+   "facts": [
+    "Valerii Zaluzhnyi, Ukraine's former army chief and ambassador to Britain, has resigned and will go home despite British warnings about threats to him, his adviser Oksana Torop said on Monday. She said relations with President Zelensky had long been strained and worsened after Zaluzhnyi \"rejected a joint political project\". Zelensky, who must sign off the resignation, dismissed the ambassadors to Poland and the Czech Republic on Monday ahead of a wider reshuffle. A late-November Rating Group poll put Zelensky at 31% and Zaluzhnyi at 18.6% in a first round.",
+    "Zelensky also approved new long-range strikes on launch sites and oil facilities in Russia. Russian attacks killed six people on Monday, and the Kremlin says it knows of no Ukrainian request to extend the holiday truce that begins on 24 December."
+   ],
+   "views": [
+    {
+     "who": "Ukrainian press (Kyiv Independent):",
+     "view": "reports the split straight, quoting Torop and noting the president's office has not commented.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/zaluzhnyi-plans-to-return-to-ukraine-amid-growing-pressure-adviser-says/",
+       "title": "Zaluzhnyi to return to Ukraine amid mounting pressure, adviser says"
+      }
+     ]
+    },
+    {
+     "who": "Russian exile press (Meduza, Novaya Gazeta Europe):",
+     "view": "frame it as the opening of a presidential rivalry and link the ambassador firings to it.",
+     "links": [
+      {
+       "outlet": "Novaya Gazeta Europe",
+       "url": "https://novayagazeta.eu/articles/2026/12/20/zelenskii-pytalsia-otgovorit-zaluzhnogo-ot-uchastiia-v-prezidentskikh-vyborakh-ukrainy-byvshii-glavkom-vsu-gotovitsia-brosit-emu-vyzov-bloomberg-news",
+       "title": "Bloomberg: Zelensky tried to talk Zaluzhnyi out of running",
+       "lang": "Russian"
+      }
+     ]
+    },
+    {
+     "who": "Russian state media (TASS):",
+     "view": "ignore the rift and stress the truce timetable and Kyiv's alleged violations.",
+     "links": [
+      {
+       "outlet": "TASS (state)",
+       "url": "https://tass.com/politics/2238855",
+       "title": "Peskov on the holiday ceasefire"
+      }
+     ]
+    },
+    {
+     "who": "Italian press (Il Foglio):",
+     "view": "reads the resignation as Zaluzhnyi clearing the way to challenge Zelensky at the polls.",
+     "links": [
+      {
+       "outlet": "Il Foglio",
+       "url": "https://www.ilfoglio.it/world/2026/12/18/news/lambasciatore-ucraino-valerii-zaluzhny-ha-presentato-le-sue-dimissioni-e-lascia-il-suo-incarico-a-londra--417203",
+       "lang": "Italian"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zaluzhnyi-plans-to-return-to-ukraine-amid-growing-pressure-adviser-says/",
+     "title": "Zaluzhnyi to return to Ukraine amid mounting pressure, adviser says"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
+     "title": "Zelensky approves new long-range strikes against Russia"
+    },
+    {
+     "outlet": "European Pravda",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/18/7252490/",
+     "title": "Zaluzhnyi resigns as Ukraine's ambassador to UK"
+    }
+   ],
+   "place": {
+    "lon": 30.52,
+    "lat": 50.45,
+    "label": "Kyiv",
+    "span": 16,
+    "highlight": [
+     "Ukraine"
+    ],
+    "secondary": [
+     "Russia",
+     "Poland",
+     "Czechia"
+    ]
+   },
+   "chart": {
+    "title": "First-round poll, late Nov",
+    "bars": [
+     {
+      "label": "Zelensky",
+      "value": 31,
+      "highlight": true
+     },
+     {
+      "label": "Zaluzhnyi",
+      "value": 18.6
+     }
+    ],
+    "source": "Source: Rating Group, via Kyiv Independent"
+   },
+   "image": {
+    "file": "images/kyiv.jpg",
+    "caption": "The Mariinskyi Palace, Kyiv's ceremonial presidential residence (2018)",
+    "credit": "Photo: Roman Naumov / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "sudan-kassala-gold-mine-collapse",
+   "score": 25,
+   "kicker": "Africa · Sudan",
+   "status": "New",
+   "title": "Gold mine collapse kills 35 in Sudan's Kassala state",
+   "facts": [
+    "The Karkara gold mine in River Atbara locality, Kassala state, collapsed on Monday, killing 35 miners and injuring nine, the state-owned Sudanese Mineral Resources Company said, blaming a broken ladder in the shaft. It is the second fatal collapse in eastern Sudan in under two months. Artisanal digging, which the company says now yields over 80% of Sudan's gold, has boomed since the war began in April 2023, often without safety gear. Army chief of staff al-Atta vowed on Monday there would be \"fighting only\" until towns from El Geneina to El Fasher are retaken."
+   ],
+   "views": [
+    {
+     "who": "Sudanese state company (via Sudan Tribune):",
+     "view": "blames equipment failure and says all trapped miners were brought out; sends an inspection team.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322603",
+       "title": "35 miners killed in Kassala gold mine collapse"
+      }
+     ]
+    },
+    {
+     "who": "Sudan Tribune (independent, Paris):",
+     "view": "notes the army has lost ground near Ed Damazin to the RSF and SPLM-N this year, tempering al-Atta's vow.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322621"
+      }
+     ]
+    },
+    {
+     "who": "European Council members (via Sudan Tribune):",
+     "view": "press for a delayed UN report on arms reaching Darfur that reportedly touches on the UAE, which denies backing the RSF.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322623"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322603",
+     "title": "35 miners killed in Kassala gold mine collapse"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322612",
+     "title": "World Bank approves $240m for Sudan"
+    }
+   ],
+   "place": {
+    "lon": 36.4,
+    "lat": 15.45,
+    "label": "Kassala",
+    "span": 14,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "Eritrea",
+     "Ethiopia"
+    ]
+   },
+   "stats": [
+    {
+     "value": "35",
+     "label": "miners killed at Karkara"
+    },
+    {
+     "value": "80%+",
+     "label": "of Sudan's gold from artisanal mines"
+    }
+   ]
+  },
+  {
+   "id": "netanyahu-eisenkot-iran-strike-order-row",
+   "score": 24,
+   "kicker": "Middle East · Israel",
+   "status": "Trump meeting today",
+   "title": "Netanyahu says Eisenkot cancelled his Iran strike order",
+   "facts": [
+    "Opposition leader Benjamin Netanyahu said on Monday that on 9 December, before handing over power, he ordered the army to prepare to strike Iran within days \"even without the US\", and that Prime Minister Gadi Eisenkot and Defence Minister Avigdor Liberman cancelled it. Liberman's office confirmed rescinding a written order it called \"illegal\"; Eisenkot's Yashar party said Netanyahu \"lies as easily as he breathes\", and a White House official and US Central Command denied any such plan.",
+    "Flying to Florida for his first meeting with Donald Trump at Mar-a-Lago on Tuesday, Eisenkot said he had received no directive and called for a review by the Knesset intelligence subcommittee. Morocco's king wrote to congratulate him, the first Israeli premier \"from a Moroccan Jewish family\"."
+   ],
+   "views": [
+    {
+     "who": "Times of Israel (centrist):",
+     "view": "leads with the American and Yashar denials and the timing on the eve of the Trump meeting.",
+     "links": [
+      {
+       "outlet": "Times of Israel",
+       "url": "https://www.timesofisrael.com/netanyahu-says-he-was-ready-to-attack-iran-without-us-claims-eisenkot-canceled-strike-yashar-lies/",
+       "title": "Netanyahu says he was ready to attack Iran without US"
+      }
+     ]
+    },
+    {
+     "who": "Arutz Sheva (right, settler):",
+     "view": "headlines Liberman's admission that he cancelled an \"illegal\" order, echoing Netanyahu, then Eisenkot's rebuke.",
+     "links": [
+      {
+       "outlet": "Israel National News",
+       "url": "https://www.israelnationalnews.com/news/439215"
+      },
+      {
+       "outlet": "Israel National News",
+       "url": "https://www.israelnationalnews.com/news/439226"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Times of Israel",
+     "url": "https://www.timesofisrael.com/netanyahu-says-he-was-ready-to-attack-iran-without-us-claims-eisenkot-canceled-strike-yashar-lies/"
+    },
+    {
+     "outlet": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-21-2026/",
+     "title": "Live blog, 21 December"
+    },
+    {
+     "outlet": "Israel National News",
+     "url": "https://www.israelnationalnews.com/news/439226"
+    }
+   ],
+   "place": {
+    "lon": 35.0,
+    "lat": 31.8,
+    "label": "Israel",
+    "span": 14,
+    "highlight": [
+     "Israel"
+    ],
+    "secondary": [
+     "Iran",
+     "Morocco"
+    ]
+   },
+   "timeline": [
+    {
+     "date": "9 Dec",
+     "text": "Netanyahu says he ordered strike preparations"
+    },
+    {
+     "date": "10 Dec",
+     "text": "Eisenkot government sworn in"
+    },
+    {
+     "date": "21 Dec",
+     "text": "Netanyahu goes public; Liberman calls order illegal"
+    },
+    {
+     "date": "22 Dec",
+     "text": "Eisenkot meets Trump at Mar-a-Lago"
+    }
+   ]
+  },
+  {
+   "id": "imamoglu-prosecutor-seeks-2520-years",
+   "score": 22,
+   "kicker": "Europe · Turkey",
+   "status": "Verdict hearing 4 Jan",
+   "title": "Prosecutor seeks up to 2,520 years for Istanbul's jailed mayor",
+   "facts": [
+    "In a 1,234-page final opinion filed on Monday, the prosecutor asked for up to 2,520 years in prison for Ekrem İmamoğlu, or 377 years once concurrent-sentence rules apply, calling him the leader of a criminal organisation guilty of fraud, bid-rigging, bribery, extortion and money laundering; he denies wrongdoing. The case covers 155 acts and 436 defendants, 37 detained. The prosecutor asked for four journalists to be acquitted. Defence responses and the verdict hearing open on 4 January."
+   ],
+   "views": [
+    {
+     "who": "Turkish opposition press (Cumhuriyet):",
+     "view": "attributes the \"leader\" charge firmly to the prosecution and lists the acquittals sought.",
+     "links": [
+      {
+       "outlet": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/ibb-davasinda-yeni-gelisme-savci-esas-hakkinda-1234-sayfalik-mutalaayi-dosyaya-sundu-2567001",
+       "title": "Prosecutor files 1,234-page opinion in İBB case",
+       "lang": "Turkish"
+      }
+     ]
+    },
+    {
+     "who": "Independent left press (Bianet):",
+     "view": "sets the case beside Erdoğan's year-end attack on the opposition.",
+     "links": [
+      {
+       "outlet": "Bianet",
+       "url": "https://bianet.org/haber/erdogan-2026-yi-kapatti-326523",
+       "title": "Erdoğan closes 2026",
+       "lang": "Turkish"
+      }
+     ]
+    },
+    {
+     "who": "Pro-government press (Daily Sabah):",
+     "view": "has long framed the case as a crime ring run from the municipality.",
+     "links": [
+      {
+       "outlet": "Daily Sabah",
+       "url": "https://www.dailysabah.com/politics/legislation/indictment-completed-in-imamoglu-linked-crime-ring-probe/amp"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Cumhuriyet",
+     "url": "https://www.cumhuriyet.com.tr/siyaset/ibb-davasinda-yeni-gelisme-savci-esas-hakkinda-1234-sayfalik-mutalaayi-dosyaya-sundu-2567001",
+     "lang": "Turkish"
+    }
+   ],
+   "place": {
+    "lon": 28.98,
+    "lat": 41.01,
+    "label": "Istanbul",
+    "span": 14,
+    "highlight": [
+     "Turkey"
+    ]
+   },
+   "stats": [
+    {
+     "value": "377 yrs",
+     "label": "sought after concurrent-sentence rules"
+    },
+    {
+     "value": "436",
+     "label": "defendants, 37 detained"
+    }
+   ]
+  },
+  {
+   "id": "bangladesh-hasina-supporters-clashes-gopalganj",
+   "score": 20,
+   "kicker": "Asia · Bangladesh",
+   "status": "Return vowed by 31 Dec",
+   "title": "Bangladesh gives border guards arrest powers as Hasina vows return",
+   "whats_new": "Dhaka gave Border Guard officers magistrate powers nationwide until June as Hasina repeated that she will return by 31 December.",
+   "facts": [
+    "Bangladesh has given border-guard officers of captain rank and above magistrate powers nationwide until 19 June, letting them disperse gatherings, use force and make arrests. They are deployed in 11 districts, and bamboo poles line 72 km near Benapole to stop helicopter landings. Ousted prime minister Sheikh Hasina, sentenced to death in absentia and in exile in India, says she will return by 31 December; her camp puts last week's toll at 12 dead, officials at nine."
+   ],
+   "views": [
+    {
+     "who": "Bangladeshi press (The Daily Star editorial):",
+     "view": "blames Hasina loyalists for blockades and arson but warns that killings by security forces would create martyrs; urges proportionate force and due process.",
+     "links": [
+      {
+       "outlet": "Dawn (Daily Star via ANN)",
+       "url": "https://www.dawn.com/news/2052713"
+      }
+     ]
+    },
+    {
+     "who": "Pakistani press (Dawn, via Reuters):",
+     "view": "stresses the scale of the security build-up and the dispute over the death toll.",
+     "links": [
+      {
+       "outlet": "Dawn",
+       "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
+       "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return"
+      }
+     ]
+    },
+    {
+     "who": "Hasina's Awami League:",
+     "view": "calls it repression of a party barred from the election and claims a higher toll.",
+     "links": [
+      {
+       "outlet": "Dawn",
+       "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return"
+    }
+   ],
+   "place": {
+    "lon": 89.5,
+    "lat": 23.5,
+    "label": "Benapole–Gopalganj",
+    "span": 7,
+    "highlight": [
+     "Bangladesh"
+    ],
+    "secondary": [
+     "India"
+    ],
+    "extra": [
+     {
+      "lon": 90.41,
+      "lat": 23.81,
+      "label": "Dhaka"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "11",
+     "label": "districts with border guards deployed"
+    },
+    {
+     "value": "72 km",
+     "label": "of anti-landing poles near Benapole"
+    }
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "text": "Iran threatens the UAE; sirens again in Kuwait",
+   "story": 1
+  },
+  {
+   "text": "Merz ties Serbia's Barič blast to the Ukraine war",
+   "story": 2
+  },
+  {
+   "text": "Zaluzhnyi quits London post, plans return",
+   "story": 3
+  },
+  {
+   "text": "Mine collapse kills 35 in eastern Sudan",
+   "story": 4
+  },
+  {
+   "text": "Netanyahu says Eisenkot cancelled Iran strike order",
+   "story": 5
+  },
+  {
+   "text": "Prosecutor seeks up to 2,520 years for İmamoğlu",
+   "story": 6
+  },
+  {
+   "text": "605 hunger deaths reported in Sudan's Nuba Mountains",
+   "tag": "Under-covered"
+  }
+ ],
+ "missing": [
+  {
+   "id": "heiban-605-malnutrition-deaths",
+   "where": "Sudan · Nuba Mountains",
+   "title": "Volunteers count 605 hunger deaths in Heiban",
+   "text": "Local volunteers in Heiban, South Kordofan, recorded 605 deaths they attribute to malnutrition in November and December: 93 pregnant and 60 breastfeeding women, 205 boys and 247 girls. An aid convoy from Nyala could not reach Kaoda, and Otoro areas have had no deliveries for weeks.",
+   "why": "If confirmed, it would be one of the deadliest hunger tolls of Sudan's war in a single locality.",
+   "evidence": "Reported by Sudan Tribune; we found no coverage by Reuters, AP, BBC or Al Jazeera English.",
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322589",
+     "title": "Local volunteers report 605 suspected malnutrition deaths in Heiban"
+    }
+   ],
+   "place": {
+    "lon": 30.7,
+    "lat": 11.2,
+    "label": "Heiban",
+    "span": 10,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "S. Sudan"
+    ]
+   },
+   "image": {
+    "file": "images/nuba.jpg",
+    "caption": "The Nuba Mountains of South Kordofan (archive photo)",
+    "credit": "Photo: Andreas31 / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "myanmar-junta-retakes-kanpetlet",
+   "where": "Myanmar · Chin State",
+   "title": "Junta retakes Kanpetlet after seven-month push",
+   "text": "Myanmar's military entered Kanpetlet in southern Chin State on 14 December after resistance forces, who had held the town since 2024, withdrew following a seven-month offensive with drones, airstrikes and new conscripts. Airstrikes near the town killed two civilians on 17 December, and strikes on nearby Mindat damaged more than 15 houses; resistance groups say they are counter-attacking.",
+   "why": "It is one of the junta's few territorial gains in the west after two years of losses.",
+   "evidence": "Led Myanmar Now's coverage; we found only brief mentions abroad.",
+   "links": [
+    {
+     "outlet": "Myanmar Now",
+     "url": "https://myanmar-now.org/en/news/how-myanmars-junta-recaptured-a-strategic-town-in-southern-chin-state/",
+     "title": "How Myanmar's junta recaptured a strategic town in southern Chin State"
+    }
+   ],
+   "place": {
+    "lon": 94.05,
+    "lat": 21.2,
+    "label": "Kanpetlet",
+    "span": 10,
+    "highlight": [
+     "Myanmar"
+    ],
+    "secondary": [
+     "Bangladesh",
+     "India"
+    ],
+    "extra": [
+     {
+      "lon": 93.96,
+      "lat": 21.38,
+      "label": "Mindat"
+     }
+    ]
+   },
+   "image": {
+    "file": "images/mindat.jpg",
+    "caption": "Mindat, in Chin State, near Kanpetlet (2017)",
+    "credit": "Photo: Khun Kt / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  }
+ ],
+ "roundup": [
+  {
+   "id": "cuba-un-fuel-medicine-shortages",
+   "where": "Cuba",
+   "text": "Citing the UN resident coordinator, teleSUR reports Cuba got about 7% of the fuel it needs this year, faces a GDP fall of over 10% and lacks 76% of essential medicines.",
+   "countries": [
+    "Cuba"
+   ],
+   "links": [
+    {
+     "outlet": "teleSUR",
+     "url": "https://www.telesurtv.net/cuba-lista-dialogo-defensa-integridad/",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Fox News",
+     "url": "https://foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure"
+    }
+   ]
+  },
+  {
+   "id": "brazil-lula-ministers-drip-feed",
+   "where": "Brazil",
+   "text": "Re-elected President Lula will name ministers every other day until his 5 January inauguration, holding back posts to bargain with centrist parties.",
+   "countries": [
+    "Brazil"
+   ],
+   "links": [
+    {
+     "outlet": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-planeja-anuncios-a-conta-gotas-por-pauta-positiva/",
+     "lang": "Portuguese"
+    }
+   ]
+  },
+  {
+   "id": "france-2027-budgets-adopted",
+   "where": "France",
+   "text": "Parliament adopted the 2027 state and social-security budgets on Friday after 14 no-confidence motions failed.",
+   "countries": [
+    "France"
+   ],
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected"
+    }
+   ]
+  },
+  {
+   "id": "georgia-stray-dog-law-protests",
+   "where": "Georgia",
+   "text": "Thousands marched in Tbilisi, Kutaisi and Batumi against a fast-tracked law allowing stray dogs to be put down, with 2,000-lari fines for obstruction; organisers plan another protest on 27 December.",
+   "countries": [
+    "Georgia"
+   ],
+   "links": [
+    {
+     "outlet": "OC Media",
+     "url": "https://oc-media.org/monday-21-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "russia-far-east-heating-failures",
+   "where": "Russia",
+   "text": "About 22,000 people in Vladivostok lost heating and Blagoveshchensk declared an emergency at -30°C as utility failures hit the Far East, exile outlets Meduza and Novaya Gazeta Europe report.",
+   "countries": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "nigeria-closes-niger-border-crossings",
+   "where": "Nigeria",
+   "text": "Nigeria closed some border crossings with Niger and set up a border task force as Yobe state counted 12,998 Mahamid Arabs expelled by Niamey.",
+   "countries": [
+    "Nigeria",
+    "Niger"
+   ],
+   "links": [
+    {
+     "outlet": "Arab News Pakistan (AP)",
+     "url": "https://www.arabnews.pk/world/nigeria-closes-border-crossings-with-niger-after-an-influx-of-arab-nomads-3010711"
+    }
+   ]
+  },
+  {
+   "id": "uganda-drc-mission-creep-icg",
+   "where": "Uganda · DR Congo",
+   "text": "The International Crisis Group warns that Uganda's anti-ADF operation in eastern Congo risks entangling it with militias and a clash with Rwanda.",
+   "countries": [
+    "Uganda",
+    "Dem. Rep. Congo"
+   ],
+   "links": [
+    {
+     "outlet": "Business Daily (The EastAfrican)",
+     "url": "https://www.businessdailyafrica.com/tea/news/east-africa/uganda-military-mission-in-congo-risks-clash-with-rwanda-11257112"
+    }
+   ]
+  },
+  {
+   "id": "south-africa-tzaneen-bus-truck-crash",
+   "where": "South Africa",
+   "text": "A bus and truck collided on the R36 near Tzaneen, Limpopo, on Monday, killing 14 people at the start of the festive travel peak; police say they closed 1,011 illegal taverns in a holiday blitz.",
+   "countries": [
+    "South Africa"
+   ],
+   "links": [
+    {
+     "outlet": "EWN",
+     "url": "https://www.ewn.co.za/2026/12/21/14-people-die-in-horrific-crash-near-tzaneen"
+    }
+   ]
+  },
+  {
+   "id": "algeria-frees-six-chinese-hostages-mali",
+   "where": "Algeria · Mali",
+   "text": "Algeria's army security service freed six Chinese nationals held for over a year in Mali by an Islamic State-linked group and flew them to Boufarik on Sunday.",
+   "countries": [
+    "Algeria",
+    "Mali"
+   ],
+   "links": [
+    {
+     "outlet": "TSA Algérie",
+     "url": "https://www.tsa-algerie.com/lalgerie-recupere-six-chinois-enleves-au-mali/",
+     "title": "Algeria recovers six Chinese kidnapped in Mali",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "id": "libya-boulos-unification-deal-near",
+   "where": "Libya",
+   "text": "US envoy Massad Boulos says a US plan to unify Libya's rival institutions, including phased military integration, is \"nearly complete\" and east and west are almost ready to announce it.",
+   "countries": [
+    "Libya"
+   ],
+   "links": [
+    {
+     "outlet": "Libya Observer",
+     "url": "https://libyaobserver.ly/news/boulos-says-us-initiative-libya-nearly-complete-parties-ready-announce-agreement"
+    }
+   ]
+  },
+  {
+   "id": "west-bengal-chinakuri-coal-mine-blast-dead",
+   "where": "India",
+   "text": "On the ninth day of the Chinakuri mine rescue, 50 bodies had been located and 36 recovered.",
+   "countries": [
+    "India"
+   ],
+   "links": [
+    {
+     "outlet": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/2052814/desperate-families-clash-with-indian-police-as-mine-rescue-drags-into-9th-day"
+    }
+   ]
+  },
+  {
+   "id": "taiwan-china-travel-rule-core-tech",
+   "where": "Taiwan",
+   "text": "The economy ministry wants staff working on ten \"core key technologies\", from sub-14nm chips to drone flight control, to get approval before travelling to China.",
+   "countries": [
+    "Taiwan"
+   ],
+   "links": [
+    {
+     "outlet": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869824"
+    }
+   ]
+  },
+  {
+   "id": "saipan-landfill-fire-disaster",
+   "where": "Northern Mariana Is.",
+   "text": "Saipan declared a disaster over a fire at the island's only landfill, RNZ Pacific reports.",
+   "countries": [
+    "N. Mariana Is."
+   ]
+  }
+ ],
+ "swiss": [
+  {
+   "id": "amaudruz-svp-ticket-row",
+   "where": "Politics",
+   "text": "SVP vice-president Céline Amaudruz told the SonntagsZeitung the leadership rigged the party's Federal Council ticket to secure Thomas Aeschi's election on 9 December; she stays in the party.",
+   "links": [
+    {
+     "outlet": "blue News",
+     "url": "https://www.bluewin.ch/en/news/switzerland/amaudruz-accuses-the-svp-of-deliberately-blocking-her-candidacy-li.3720800"
+    },
+    {
+     "outlet": "swissinfo",
+     "url": "https://www.swissinfo.ch/eng/swiss-abroad-community/switzerland-today/92578825"
+    }
+   ]
+  },
+  {
+   "id": "switzerland-changes-1-january-2027",
+   "where": "1 January",
+   "text": "From New Year, AHV pensions rise about 1.6% (minimum CHF 1,280 a month), the BVG minimum interest rate climbs from 1.25% to 2%, the average basic health premium rises 5% to CHF 412 a month, and pregnancy care is free of deductible from day one.",
+   "links": [
+    {
+     "outlet": "blue News (Keystone-SDA)",
+     "url": "https://www.bluewin.ch/en/news/you-ll-feel-these-changes-in-your-wallet-in-2027-li.3724844"
+    }
+   ]
+  },
+  {
+   "id": "switzerland-covid-flu-cases-week",
+   "where": "Health",
+   "text": "More than 1,300 Covid and about 600 flu cases were reported last week, with Jura highest at 29 Covid cases per 100,000, RTS and RSI report.",
+   "links": [
+    {
+     "outlet": "swissinfo",
+     "url": "https://www.swissinfo.ch/eng/swiss-abroad-community/switzerland-today/92578825"
+    }
+   ]
+  }
+ ],
+ "swiss_chart": null,
+ "local": [
+  {
+   "id": "vaud-budget-final-vote-tuesday",
+   "where": "Grand Conseil",
+   "text": "The Grand Conseil holds its final vote on the 2027 budget today and must finish by 22:00, needing 76 of 150 votes; eight of 15 finance-committee members recommend rejection.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/actualite/articles/budget-2027-vaudois-le-grand-conseil-revient-sur-plusieurs-coupes-l-adoption-reste-incertaine",
+     "lang": "French"
+    },
+    {
+     "outlet": "Le Temps",
+     "url": "https://www.letemps.ch/en/switzerland/vaud/lausanne-to-begin-2027-without-a-budget"
+    }
+   ]
+  },
+  {
+   "id": "lausanne-gen-z-demonstration-riot",
+   "where": "Shopkeepers",
+   "text": "After Saturday's \"Gen Z\" march of 400–550 people smashed about 20 shop windows, the city-centre traders' association has received more than 80 messages from members and wants an urgent meeting with the syndic.",
+   "links": [
+    {
+     "outlet": "Blick",
+     "url": "https://www.blick.ch/fr/suisse/romande/lausanne-les-commercants-en-colere-apres-les-violences/57t2jg7",
+     "lang": "French"
+    }
+   ]
+  },
+  {
+   "id": "vaud-noisy-vehicle-checks-2026",
+   "where": "Roads",
+   "text": "Cantonal police checked 585 noisy or modified vehicles in 19 operations this year (figures released 17 December): 212 were non-compliant, 16 were seized and 43 lost their plates.",
+   "links": [
+    {
+     "outlet": "vd.ch",
+     "url": "https://www.vd.ch/actualites/actualite/news/26942-vehicules-bruyants-et-non-conformes-bilan-des-controles-2026",
+     "lang": "French"
+    }
+   ]
+  }
+ ],
+ "local_chart": null,
+ "colombia": [
+  {
+   "id": "segovia-drone-attack-soldiers",
+   "where": "Security",
+   "text": "Explosive drones wounded two soldiers and a lieutenant in Segovia, Antioquia, on Monday night.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/22/nuevo-ataque-con-drones-explosivos-contra-el-ejercito-en-antioquia-dejo-tres-militares-heridos/",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "El Universal",
+     "url": "https://www.eluniversal.com.co/colombia/2026/12/21/ataque-con-explosivos-contra-el-ejercito-en-arauca-deja-un-soldado-muerto/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "id": "guainia-bombing-dissidents",
+   "where": "Military",
+   "text": "The Air Force bombed the Teófilo Forero dissident faction in Barrancominas, Guainía, on Monday.",
+   "links": [
+    {
+     "outlet": "El Heraldo",
+     "url": "https://www.elheraldo.co/colombia/2026/12/21/de-la-espriella-confirma-bombardeo-contra-disidencias-de-las-farc-en-guainia/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "id": "colombia-ley-de-rescate-plenaries",
+   "where": "Economy",
+   "text": "The Rescue Law still awaits the president's signature, and its expected revenue has shrunk from about COP 95 trillion to some 53 trillion.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/21/cambios-en-la-declaracion-de-renta-iva-y-recorte-del-gasto-no-le-alcanzarian-al-gobierno-para-cuadrar-caja-con-la-ley-de-rescate-hay-tres-opciones/",
+     "lang": "Spanish"
+    }
+   ]
+  },
+  {
+   "id": "unidiplo-career-ambassadors",
+   "where": "Diplomacy",
+   "text": "The diplomats' union Unidiplo says the share of career ambassadors has fallen to 26% under this government and may go to court.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/22/unidiplo-cuestiono-la-reduccion-de-embajadores-de-carrera-durante-el-gobierno-de-abelardo-de-la-espriella-paso-del-38-al-26/",
+     "lang": "Spanish"
+    }
+   ]
+  }
+ ],
+ "colombia_line": {
+  "title": "Official dollar rate, pesos",
+  "unit": "",
+  "points": [
+   {
+    "x": "14 Dec",
+    "y": 3507.07
+   },
+   {
+    "x": "15 Dec",
+    "y": 3502.5
+   },
+   {
+    "x": "16 Dec",
+    "y": 3505.18
+   },
+   {
+    "x": "17 Dec",
+    "y": 3476.11
+   },
+   {
+    "x": "18 Dec",
+    "y": 3459.43
+   },
+   {
+    "x": "21 Dec",
+    "y": 3445.69,
+    "label": "3,446"
+   }
+  ],
+  "source": "Source: TRM via dolar-colombia.com"
+ },
+ "opinion": [
+  {
+   "field": "Serbia · Barič blast",
+   "where": "European press",
+   "title": "Was it Russia?",
+   "text": "Austria's *Salzburger Nachrichten* sees no evidence yet and asks why Moscow would risk its ties with Belgrade. The Russian opposition outlet *Echo* argues it will backfire, with Serbs blaming the old leadership for tolerating Russian agents.",
+   "links": [
+    {
+     "outlet": "eurotopics",
+     "url": "https://www.eurotopics.net/en/369050/explosions-in-serbia-was-it-russia"
+    }
+   ]
+  },
+  {
+   "field": "Italy · Migration",
+   "where": "Italian and Swiss press",
+   "title": "Deaths off Lampedusa",
+   "text": "After 20 people drowned off Lampedusa, *Corriere della Sera* says the route must be closed but lives saved, and that the Albania centres have failed. The left-wing *Il Manifesto* accuses the right of treating deaths as an acceptable price.",
+   "links": [
+    {
+     "outlet": "eurotopics",
+     "url": "https://www.eurotopics.net/en/369051/italy-migrant-boat-hits-rocks-off-lampedusa"
+    }
+   ]
+  },
+  {
+   "field": "Germany · AfD",
+   "where": "German, Danish and Czech press",
+   "title": "A ban on the AfD?",
+   "text": "After the Bundesrat backed a working group on banning the AfD, the *FAZ* says parties should offer better policies instead, while *Die Zeit* backs the push. Denmark's *Jyllands-Posten* focuses on the AfD's plan to end public-broadcasting treaties; the Czech *Reflex* says divisions in the CDU are the real obstacle.",
+   "links": [
+    {
+     "outlet": "eurotopics",
+     "url": "https://www.eurotopics.net/en/369049/bundesrat-votes-to-examine-afd-ban-proposal"
+    }
+   ]
+  },
+  {
+   "field": "Bangladesh · Unrest",
+   "where": "Bangladeshi press",
+   "title": "Lawful firmness",
+   "text": "*The Daily Star* says the way out of the riots is \"lawful firmness\": it blames Hasina loyalists for arson and blockades, but warns that killings by security forces would hand the banned Awami League martyrs, and calls for proportionate force and accountability.",
+   "links": [
+    {
+     "outlet": "Dawn (Daily Star via ANN)",
+     "url": "https://www.dawn.com/news/2052713"
+    }
+   ]
+  },
+  {
+   "field": "Taiwan · China",
+   "where": "Taiwanese press",
+   "title": "Not worth the ID card",
+   "text": "A *Taipei Times* editorial describes a scheme that lent money to financially vulnerable Taiwanese and then pressed them to apply for Chinese identity cards, and argues the cost to them far outweighs any gain.",
+   "links": [
+    {
+     "outlet": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869814"
+    }
+   ]
+  }
+ ],
+ "business": [
+  {
+   "id": "wall-street-up-chip-stocks-fall-export-bill",
+   "field": "Markets",
+   "where": "United States",
+   "title": "Wall Street gains as chip stocks slide on export bill",
+   "text": "The S&P 500 rose 0.66% to 7,349.16 on Monday, but chip-equipment makers fell after Congress passed tighter chip-export controls on China: KLA lost 3.8% and Applied Materials 3.2%. WTI crude settled 1.2% higher at $81.67.",
+   "links": [
+    {
+     "outlet": "investingLive",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
+    }
+   ]
+  },
+  {
+   "id": "abbvie-raynovent-obesity-deal",
+   "field": "Pharma · Deals",
+   "where": "China · United States",
+   "title": "AbbVie licenses a Chinese obesity drug for up to $2.2bn",
+   "text": "AbbVie will pay $150m upfront and up to $2.05bn in milestones for global rights, outside Greater China, to RAY1225 from Raynovent, a unit of Guangdong Zhongsheng; the fortnightly GLP-1/GIP injection cut body weight 22.2% at 52 weeks in a Chinese late-stage trial, against 1.8% on placebo. Zhongsheng shares rose about 10%.",
+   "links": [
+    {
+     "outlet": "MarketScreener (Reuters)",
+     "url": "https://www.marketscreener.com/news/abbvie-strikes-up-to-2-2-billion-obesity-drug-deal-with-china-s-raynovent-ce7850d3db89ff20"
+    }
+   ],
+   "stats": [
+    {
+     "value": "$150m",
+     "label": "upfront"
+    },
+    {
+     "value": "−22.2%",
+     "label": "body weight at 52 weeks (company trial)"
+    }
+   ]
+  },
+  {
+   "id": "imperial-brands-altria-jt-bid",
+   "field": "Deals",
+   "where": "United Kingdom · US · Japan",
+   "title": "Imperial Brands weighs a sweetened $38bn bid",
+   "text": "Imperial Brands is considering a fourth, higher joint proposal from Altria and Japan Tobacco, valued at about $38bn; under UK takeover rules the bidders must make a firm offer or walk away by Thursday.",
+   "links": [
+    {
+     "outlet": "MarketScreener (Reuters)",
+     "url": "https://www.marketscreener.com/news/imperial-brands-mulls-altria-japan-tobacco-s-sweetened-38-billion-bid-ce7850d2d08ff327"
+    }
+   ]
+  },
+  {
+   "id": "singapore-megaspeed-nvidia-chip-inspection",
+   "field": "Trade · Chips",
+   "where": "Singapore",
+   "title": "Singapore sends an inspector into Megaspeed",
+   "text": "The finance ministry appointed an inspector with broad powers over Megaspeed and three other firms suspected of diverting advanced Nvidia AI chips to China; Megaspeed's assets grew from $32.9m in 2023 to $8.8bn in its 2025 financial year.",
+   "links": [
+    {
+     "outlet": "Dawn (AFP)",
+     "url": "https://www.dawn.com/news/2052780/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal"
+    }
+   ]
+  },
+  {
+   "id": "jet-fuel-airfares-2027",
+   "field": "Aviation",
+   "where": "Europe",
+   "title": "Jet fuel at $131 pushes up fares",
+   "text": "Jet fuel costs about $131 a barrel, 45% more than a year ago, according to IATA figures cited by Keystone-SDA; Ryanair plans fare rises of up to 20%, Norse Atlantic has suspended operations and airBaltic is seeking state help.",
+   "links": [
+    {
+     "outlet": "blue News (Keystone-SDA)",
+     "url": "https://www.bluewin.ch/en/news/what-will-make-flying-more-difficult-in-2027-li.3721593"
+    }
+   ]
+  }
+ ],
+ "science": [
+  {
+   "id": "epfl-borate-wood-fractionation",
+   "field": "Chemistry · Materials",
+   "where": "Switzerland · EPFL",
+   "title": "EPFL uses boric acid to get more from wood",
+   "text": "Jeremy Luterbacher's team protected lignin with boric acid during water-based pulping, getting two to three times more aromatic building blocks while still making paper as strong as Kraft pulp. Peer-reviewed in *Nature* (16 December); lab scale only.",
+   "why": "Pulp mills could turn waste lignin into chemicals now made from oil.",
+   "links": [
+    {
+     "outlet": "EPFL",
+     "url": "https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood/"
+    }
+   ]
+  },
+  {
+   "id": "kaist-hydrogen-alloy-impurities",
+   "field": "Energy",
+   "where": "South Korea · KAIST, Japan · AIST",
+   "title": "Coated alloy stores hydrogen from dirty gas",
+   "text": "A titanium-iron storage alloy coated with titanium nitride took up hydrogen about 100 times faster than uncoated alloy in gas with 10% CO2, keeping over 97% of its capacity. Lab study in *Nature Communications*.",
+   "links": [
+    {
+     "outlet": "EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1156877"
+    }
+   ]
+  },
+  {
+   "id": "esa-ozone-hole-2026-large",
+   "field": "Climate · Atmosphere",
+   "where": "Europe · ESA Copernicus",
+   "title": "2026 ozone hole among the largest in 48 years",
+   "text": "Sentinel-5P data show the Antarctic hole reached 27.3m km² on 20 September, 6.5m km² above the 20-year average for that date, driven by a strong, long-lived polar vortex; ESA says recovery remains on track. Agency release, not peer-reviewed.",
+   "links": [
+    {
+     "outlet": "ScienceDaily (ESA)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
+    }
+   ],
+   "stats": [
+    {
+     "value": "27.3m km²",
+     "label": "peak area, 20 Sep"
+    },
+    {
+     "value": "+31%",
+     "label": "vs 20-year average"
+    }
+   ]
+  },
+  {
+   "id": "greenland-camp-century-ice-free",
+   "field": "Climate · Earth science",
+   "where": "United States · University at Buffalo",
+   "title": "Greenland's north-west was ice-free 416,000 years ago",
+   "text": "Sediment from beneath Camp Century shows the site lost its ice when summers were about 4.7°C warmer than today. Peer-reviewed in *Climate of the Past*.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+    }
+   ]
+  },
+  {
+   "id": "exeter-noncoding-genes-neonatal-diabetes",
+   "field": "Health · Genetics",
+   "where": "United Kingdom · University of Exeter",
+   "title": "Two non-coding genes linked to newborn autoimmune diabetes",
+   "text": "Mutations in RNU4ATAC and RNU6ATAC, which do not code for proteins, disrupt about 800 other genes and cause autoimmune diabetes in babies, a study of 19 children finds. Peer-reviewed in the *American Journal of Human Genetics*.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
+    }
+   ]
+  },
+  {
+   "id": "iiasa-ai-data-centres-critical-minerals",
+   "field": "AI · Policy",
+   "where": "Austria · IIASA",
+   "title": "AI data centres compete with the energy transition for minerals",
+   "text": "A comment in *Nature Climate Change* (opinion, not research) warns that some $4.2tn of data-centre spending by 2030 will compete with clean energy for copper and gallium.",
+   "links": [
+    {
+     "outlet": "EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1156288"
+    }
+   ]
+  }
+ ],
+ "week": [
+  {
+   "date": "Tue 22 Dec",
+   "where": "Israel · US",
+   "text": "PM Gadi Eisenkot meets Donald Trump at Mar-a-Lago, late afternoon"
+  },
+  {
+   "date": "Tue 22 Dec",
+   "where": "Vaud",
+   "text": "Grand Conseil's final vote on the 2027 budget; 76 votes needed by 22:00"
+  },
+  {
+   "date": "Tue 22 Dec",
+   "where": "Argentina",
+   "text": "Verdict in the Maradona medical-negligence trial, San Isidro"
+  },
+  {
+   "date": "Tue 22 Dec",
+   "where": "Russia · EAEU",
+   "text": "Supreme Eurasian Economic Council in St Petersburg; Armenia's future in the bloc on the agenda"
+  },
+  {
+   "date": "Wed 23 Dec",
+   "where": "Pakistan",
+   "text": "National Assembly returns to the deferred defence-industry authority bill"
+  },
+  {
+   "date": "Thu 24 Dec",
+   "where": "United Kingdom",
+   "text": "Deadline for Altria and Japan Tobacco to firm up their Imperial Brands bid"
+  },
+  {
+   "date": "24–26 Dec",
+   "where": "Russia · Ukraine",
+   "text": "First holiday truce, from 00:01 Moscow time on 24 Dec; next 31 Dec–2 Jan"
+  },
+  {
+   "date": "Fri 25 Dec",
+   "where": "Libya",
+   "text": "Libyan Airlines resumes flights at Tripoli International"
+  },
+  {
+   "date": "Thu 31 Dec",
+   "where": "Bangladesh",
+   "text": "Date by which Sheikh Hasina says she will return"
+  },
+  {
+   "date": "Fri 1 Jan",
+   "where": "European Union",
+   "text": "EU ban on Russian LNG imports takes effect"
+  },
+  {
+   "date": "Mon 4 Jan",
+   "where": "Turkey",
+   "text": "Defence responses and verdict hearing open in the İmamoğlu case"
+  }
+ ],
+ "markets": [
+  {
+   "name": "S&P 500",
+   "value": "7,349",
+   "change": "+0.7%",
+   "series": [
+    6984.58,
+    6893.46,
+    6974.08,
+    7196.6,
+    7301.33,
+    7349.16
+   ],
+   "asof": "US closes Mon 21 Dec; SMI Fri 18 Dec; COP official rate"
+  },
+  {
+   "name": "Dow",
+   "value": "49,805",
+   "change": "+0.5%"
+  },
+  {
+   "name": "WTI crude",
+   "value": "$81.67",
+   "change": "+1.2%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,618",
+   "change": "-1.1%",
+   "series": [
+    3666.28,
+    3703.8,
+    3694.52,
+    3657.89,
+    3618.44
+   ]
+  },
+  {
+   "name": "SMI",
+   "value": "14,810",
+   "change": "+1.0%",
+   "series": [
+    14667.93,
+    14810.32
+   ]
+  },
+  {
+   "name": "USD/COP",
+   "value": "3,446",
+   "change": "-0.4%",
+   "series": [
+    3507.07,
+    3502.5,
+    3505.18,
+    3476.11,
+    3459.43,
+    3445.69
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "region": "Europe",
+   "items": [
+    {
+     "name": "eurotopics",
+     "url": "https://www.eurotopics.net/en/369050/explosions-in-serbia-was-it-russia"
+    },
+    {
+     "name": "B92 (Serbia)",
+     "url": "https://www.b92.net/english/world/295413/did-russia-send-europe-a-message-through-serbia/vest"
+    },
+    {
+     "name": "SpotMedia (Romania)",
+     "url": "https://spotmedia.ro/stiri/eveniment/nyt-serviciile-americane-cred-ca-rusia-este-in-spatele-exploziilor-devastatoare-din-serbia-un-asemenea-atac-ar-putea-fi-considerat-un-act-de-razboi"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected"
+    }
+   ]
+  },
+  {
+   "region": "Switzerland",
+   "items": [
+    {
+     "name": "blue News / Keystone-SDA",
+     "url": "https://www.bluewin.ch/en/news/you-ll-feel-these-changes-in-your-wallet-in-2027-li.3724844"
+    },
+    {
+     "name": "swissinfo",
+     "url": "https://www.swissinfo.ch/eng/swiss-abroad-community/switzerland-today/92578825"
+    },
+    {
+     "name": "SRF",
+     "url": "https://srf.ch/news/wirtschaft/studie-der-kof-ki-verursacht-zusaetzlich-20-000-arbeitslose-in-der-schweiz"
+    }
+   ]
+  },
+  {
+   "region": "Lausanne & Vaud",
+   "items": [
+    {
+     "name": "La Télé",
+     "url": "https://latele.ch/actualite/articles/budget-2027-vaudois-le-grand-conseil-revient-sur-plusieurs-coupes-l-adoption-reste-incertaine"
+    },
+    {
+     "name": "Blick romand",
+     "url": "https://www.blick.ch/fr/suisse/romande/lausanne-les-commercants-en-colere-apres-les-violences/57t2jg7"
+    },
+    {
+     "name": "Le Temps",
+     "url": "https://www.letemps.ch/en/switzerland/vaud/lausanne-to-begin-2027-without-a-budget"
+    },
+    {
+     "name": "vd.ch",
+     "url": "https://www.vd.ch/actualites/actualite/news/26942-vehicules-bruyants-et-non-conformes-bilan-des-controles-2026"
+    }
+   ]
+  },
+  {
+   "region": "Russia, Ukraine & C. Asia",
+   "items": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zaluzhnyi-plans-to-return-to-ukraine-amid-growing-pressure-adviser-says/"
+    },
+    {
+     "name": "TASS (state)",
+     "url": "https://tass.com/politics/2238855"
+    },
+    {
+     "name": "Novaya Gazeta Europe",
+     "url": "https://novayagazeta.eu/articles/2026/12/20/zelenskii-pytalsia-otgovorit-zaluzhnogo-ot-uchastiia-v-prezidentskikh-vyborakh-ukrainy-byvshii-glavkom-vsu-gotovitsia-brosit-emu-vyzov-bloomberg-news"
+    },
+    {
+     "name": "European Pravda",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/18/7252490/"
+    }
+   ]
+  },
+  {
+   "region": "Middle East & N. Africa",
+   "items": [
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202612227969"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/netanyahu-says-he-was-ready-to-attack-iran-without-us-claims-eisenkot-canceled-strike-yashar-lies/"
+    },
+    {
+     "name": "Israel National News",
+     "url": "https://www.israelnationalnews.com/news/439215"
+    },
+    {
+     "name": "Cumhuriyet (Turkey)",
+     "url": "https://www.cumhuriyet.com.tr/siyaset/ibb-davasinda-yeni-gelisme-savci-esas-hakkinda-1234-sayfalik-mutalaayi-dosyaya-sundu-2567001"
+    }
+   ]
+  },
+  {
+   "region": "Sub-Saharan Africa",
+   "items": [
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322603"
+    },
+    {
+     "name": "EWN (South Africa)",
+     "url": "https://www.ewn.co.za/2026/12/21/14-people-die-in-horrific-crash-near-tzaneen"
+    },
+    {
+     "name": "Business Daily / The EastAfrican",
+     "url": "https://www.businessdailyafrica.com/tea/news/east-africa/uganda-military-mission-in-congo-risks-clash-with-rwanda-11257112"
+    },
+    {
+     "name": "KOACI (Côte d'Ivoire)",
+     "url": "https://www.koaci.com/pays/cote-divoire"
+    }
+   ]
+  },
+  {
+   "region": "South Asia",
+   "items": [
+    {
+     "name": "Dawn (Pakistan)",
+     "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return"
+    },
+    {
+     "name": "The Daily Star (Bangladesh)",
+     "url": "https://www.dawn.com/news/2052713"
+    },
+    {
+     "name": "Afghanistan International",
+     "url": "https://www.afintl.com/en/202612198841"
+    }
+   ]
+  },
+  {
+   "region": "East Asia",
+   "items": [
+    {
+     "name": "Global Times (state)",
+     "url": "https://www.globaltimes.cn/page/202612/1376634.shtml"
+    },
+    {
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869824"
+    },
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/reporter/2021034"
+    }
+   ]
+  },
+  {
+   "region": "Southeast Asia",
+   "items": [
+    {
+     "name": "Myanmar Now",
+     "url": "https://myanmar-now.org/en/news/how-myanmars-junta-recaptured-a-strategic-town-in-southern-chin-state/"
+    },
+    {
+     "name": "Bernama (state)",
+     "url": "https://bernama.com/en/news.php?id=2650700"
+    },
+    {
+     "name": "The Star (Malaysia)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/asean-news-headlines-at-10pm-on-friday-dec-18-2026"
+    }
+   ]
+  },
+  {
+   "region": "Colombia",
+   "items": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/22/nuevo-ataque-con-drones-explosivos-contra-el-ejercito-en-antioquia-dejo-tres-militares-heridos/"
+    },
+    {
+     "name": "El Heraldo",
+     "url": "https://www.elheraldo.co/colombia/2026/12/21/de-la-espriella-confirma-bombardeo-contra-disidencias-de-las-farc-en-guainia/"
+    },
+    {
+     "name": "El Universal (Cartagena)",
+     "url": "https://www.eluniversal.com.co/colombia/2026/12/21/ataque-con-explosivos-contra-el-ejercito-en-arauca-deja-un-soldado-muerto/"
+    },
+    {
+     "name": "El Informador",
+     "url": "https://www.elinformador.com.co/index.php/judiciales/72-judiciales-nacional/363699-nuevo-golpe-a-las-disidencias-bombardeo-en-guainia-eleva-a-13-los-ataques-del-gobierno"
+    }
+   ]
+  },
+  {
+   "region": "Latin America & Caribbean",
+   "items": [
+    {
+     "name": "teleSUR (Venezuelan state-funded)",
+     "url": "https://www.telesurtv.net/cuba-lista-dialogo-defensa-integridad/"
+    },
+    {
+     "name": "Prensa Latina (Cuban state)",
+     "url": "https://www.prensa-latina.cu/2026/12/15/sintesis-de-cuba-625/"
+    },
+    {
+     "name": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-planeja-anuncios-a-conta-gotas-por-pauta-positiva/"
+    },
+    {
+     "name": "El Comercio (Peru)",
+     "url": "https://elcomercio.pe/noticias/delcy-rodriguez/"
+    }
+   ]
+  },
+  {
+   "region": "North America",
+   "items": [
+    {
+     "name": "Fox News",
+     "url": "https://foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure"
+    },
+    {
+     "name": "Newsweek",
+     "url": "https://newsweek.com/cuba-trump-bloodbath-us-invades-american-soldiers-die-12803937"
+    },
+    {
+     "name": "CP24 (Canada)",
+     "url": "https://www.cp24.com/news/canada/2026/12/16/prime-minister-carney-to-address-reporters-in-year-end-news-conference/"
+    }
+   ]
+  },
+  {
+   "region": "Oceania & Pacific",
+   "items": [
+    {
+     "name": "RNZ Pacific",
+     "url": "https://www.rnz.co.nz/international/pacific-news"
+    }
+   ]
+  },
+  {
+   "region": "Business & markets",
+   "items": [
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
+    },
+    {
+     "name": "MarketScreener (Reuters)",
+     "url": "https://www.marketscreener.com/news/abbvie-strikes-up-to-2-2-billion-obesity-drug-deal-with-china-s-raynovent-ce7850d3db89ff20"
+    },
+    {
+     "name": "Euronext (Reuters)",
+     "url": "https://live.euronext.com/en/financial-news/oil-stable-caution-remains-over-middle-east-backdrop"
+    },
+    {
+     "name": "Noticias RCN",
+     "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-hoy-18-de-diciembre-de-2026-1093272"
+    }
+   ]
+  },
+  {
+   "region": "Science & technology",
+   "items": [
+    {
+     "name": "EPFL news",
+     "url": "https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood/"
+    },
+    {
+     "name": "EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1156877"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/digest/2026-12-18-afternoon"
+    }
+   ]
+  }
+ ],
+ "gaps": "Many outlets refused automated access today (among them Le Monde, the Guardian, NZZ, RTS, Haaretz, IRNA, AllAfrica, RFI and AP), so some regions rest on round-ups such as eurotopics, swissinfo and Bernama. Central & Eastern Europe beyond Serbia and Romania, Japan, Korea, the Pacific and lusophone Africa were thin; Iranian state views come second-hand."
+}
