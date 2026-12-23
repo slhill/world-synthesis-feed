@@ -543,6 +543,13 @@ def people(path):
         for s in doc.get('stories') or []:
             if s.get('kind') not in ('life', 'followup'):
                 errs.append(f'{s.get("id")}: "kind" must be "life" or "followup"')
+        # Two runs can pick the same article (one started by hand, or one that had to start over).
+        told = {l.get('url'): o.get('id') for o in live['stories'] if o.get('kind') for l in o.get('links') or []}
+        for s in doc.get('stories') or []:
+            twin = next((told[l.get('url')] for l in s.get('links') or [] if told.get(l.get('url')) not in (None, s.get('id'))), None)
+            if twin:
+                errs.append(f'{s.get("id")}: "{twin}" in the live list already tells this from the same article; '
+                            'leave yours out, or use that id to replace it with a better version')
         items = {it.get('id'): it for k in ['stories'] + ITEM_LISTS for it in live.get(k) or []}
         for i in doc.get('connections') or {}:
             if i not in items:
