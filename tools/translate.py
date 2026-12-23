@@ -42,7 +42,7 @@ CHARTS = ['swiss_chart', 'swiss_line', 'local_chart', 'local_line', 'colombia_ch
 EDITION_KEYS = ['tagline', 'coverage', 'coverage_note', 'ear_left']
 # Not text for readers, or needed unchanged by the app (ids, times, addresses, names
 # of outlets and photo credits, country names the maps look up, map coordinates).
-SKIP = {'id', 'published', 'updated', 'corrected', 'region', 'score', 'url', 'file', 'lang', 'outlet', 'credit', 'countries',
+SKIP = {'no_photo', 'id', 'published', 'updated', 'corrected', 'region', 'score', 'url', 'file', 'lang', 'outlet', 'credit', 'countries',
         'highlight', 'secondary', 'lon', 'lat', 'span', 'color', 'json', 'time', 'source', 'date',
         'kind', 'followup_of', 'to', 'claimed', 'value', 'mark', 'total', 'majority', 'seats', 'y', 'asof', 'change', 'series'}
 # The app picks a region colour from these English fields, so the translated copy keeps them in "_en".

@@ -186,7 +186,7 @@ def main(argv):
     if argv[:1] == ['--missing']:
         n = 0
         for where, s in everything(live):
-            if not (s.get('image') or {}).get('file'):
+            if not (s.get('image') or {}).get('file') and not s.get('no_photo'):
                 n += 1
                 print(f'{n:2}. {s.get("id")}  |  {where}  |  {s.get("kicker") or s.get("where", "")}  |  {s.get("title", "")}')
         return 0
@@ -213,6 +213,9 @@ def main(argv):
     story = next((s for _, s in everything(live) if s.get('id') == sid), None)
     if not story:
         print(f'no live story with id "{sid}"; run with --missing to list them')
+        return 1
+    if story.get('no_photo'):
+        print(f'{sid} is deliberately without a photo: {story["no_photo"]} Leave it as it is.')
         return 1
     os.makedirs(os.path.join(LIVE, 'images'), exist_ok=True)
     # A replacement gets a new file name: phones keep a photo they have already downloaded.

@@ -61,7 +61,7 @@ ITEM_LISTS = ['missing', 'business', 'science', 'roundup', 'swiss', 'local', 'co
 PANELS = {'swiss', 'local', 'colombia'}
 # Not news: changing these does not mark a story as updated (re-ranking, a new photo or map, its region,
 # a mark on words already there, a connection to another story).
-TIME_KEYS = {'published', 'updated', 'updates', 'corrected', 'score', 'image', 'place', 'region', 'kind', 'marks', 'connection', 'contrast', 'trend'}
+TIME_KEYS = {'published', 'updated', 'updates', 'corrected', 'score', 'image', 'place', 'region', 'kind', 'marks', 'connection', 'contrast', 'trend', 'no_photo'}
 MARK_KINDS = {'disputed', 'told', 'unknown'}
 HEADLINES = 6           # the biggest stories open the list; a story about people comes after them
 # The world regions the app balances the big stories across and colours stories by.
