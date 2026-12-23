@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-23",
-  "updated": "2026-12-23T08:11:00Z"
+  "updated": "2026-12-23T09:09:00Z"
  },
  "stories": [
   {
@@ -561,6 +561,84 @@
     "credit": "Wikipedro / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Kiev,_la_maison_aux_Chimères.jpg"
    }
+  },
+  {
+   "id": "drc-bundibugyo-ebola-outbreak-13000-cases",
+   "score": 28,
+   "kicker": "Africa · DR Congo · Ebola",
+   "region": "africa",
+   "status": "Developing",
+   "title": "Ebola outbreak in eastern Congo passes 13,000 cases as WHO blames violence",
+   "facts": [
+    "Congo's Bundibugyo-virus Ebola outbreak, declared in May, has infected more than 13,500 people, and about half have died, according to Congolese government data cited by the Associated Press on 21 December. The European Centre for Disease Prevention and Control counted 13,392 confirmed cases and 6,710 deaths up to 15 December, with 3,782 people recovered and 1,135 in isolation. Ituri (8,647 cases) and North Kivu (3,982) account for most of them; eight provinces are affected.",
+    "WHO director-general Tedros Adhanom Ghebreyesus said violence is the main reason the outbreak is so severe, citing 138 attacks on health workers, and pressed for truces. Tshopo province, home to Kisangani, has 121 confirmed cases, which raises fears of spread towards Kinshasa. Three trials of vaccines and treatments are under way; preliminary vaccine results are expected in early 2027, and Tedros said he does not assume the outbreak ends before those tools are ready. Uganda has reported 20 cases and Kenya nine, and the ECDC says the true size is probably larger than reported."
+   ],
+   "views": [
+    {
+     "who": "WHO (via AP):",
+     "view": "puts insecurity first: every attack on health workers, it says, gives the virus an advantage, and it asks armed groups for truces.",
+     "links": [
+      {
+       "outlet": "The Philadelphia Inquirer (AP)",
+       "url": "https://www.inquirer.com/news/nation-world/congo-ebola-out-break-who-director-tedros-violence-health-workers-vaccine-trials-20261221.html",
+       "title": "WHO chief says violence could prolong Congo's Ebola outbreak until vaccines, treatments are ready"
+      }
+     ]
+    },
+    {
+     "who": "European public-health agency (ECDC):",
+     "view": "counts confirmed cases only, notes that Congo's data are still under review and says the real outbreak is likely larger.",
+     "links": [
+      {
+       "outlet": "ECDC",
+       "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+       "title": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Philadelphia Inquirer (AP)",
+     "url": "https://www.inquirer.com/news/nation-world/congo-ebola-out-break-who-director-tedros-violence-health-workers-vaccine-trials-20261221.html",
+     "title": "WHO chief says violence could prolong Congo's Ebola outbreak until vaccines, treatments are ready"
+    },
+    {
+     "outlet": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "title": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026"
+    }
+   ],
+   "place": {
+    "lon": 28.5,
+    "lat": 1.5,
+    "label": "Ituri and North Kivu",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda",
+     "Kenya"
+    ]
+   },
+   "stats": [
+    {
+     "value": "13,392",
+     "label": "confirmed cases to 15 Dec (ECDC)"
+    },
+    {
+     "value": "6,710",
+     "label": "deaths (ECDC)"
+    },
+    {
+     "value": "138",
+     "label": "attacks on health workers (WHO)"
+    }
+   ],
+   "whats_new": "On Monday, the WHO chief said violence could keep the outbreak going until vaccines and treatments are ready.",
+   "published": "2026-12-23T09:08:00Z",
+   "updated": "2026-12-23T09:08:00Z"
   },
   {
    "id": "beirut-port-blast-indictment-bitar-warrants",
@@ -1511,93 +1589,6 @@
     "caption": "Church, Mission San Carlos Borromeo de Carmelo, Carmel-by-the-Sea, California, USA. Viewed from the northeast. NRHP|66000214 (2013)",
     "credit": "McGhiever / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Carmel_Mission_Church.jpg"
-   }
-  },
-  {
-   "id": "maradona-medical-team-convicted-san-isidro",
-   "kicker": "Americas · Argentina",
-   "status": "Sentenced 22 Dec",
-   "region": "americas",
-   "score": 17,
-   "title": "Argentine court jails Maradona's doctor for 10 years over his death",
-   "facts": [
-    "A three-judge court in San Isidro, near Buenos Aires, convicted six members of Diego Maradona's care team on Tuesday over his death in November 2020. Neurosurgeon Leopoldo Luque got 10 years and psychiatrist Agustina Cosachov 9, both for homicide with conditional intent; Nancy Forlini, who coordinated his home care, got 8 years as an accomplice.",
-    "Psychologist Carlos Díaz received 4 years for negligent homicide, and nursing coordinator Mariano Perroni and nurse Ricardo Almirón 3-year suspended sentences. Doctor Pedro Di Spagna was acquitted, and a nurse faces a separate jury trial. Hundreds waited outside the courthouse; prosecutors had asked for up to 12 years for Luque."
-   ],
-   "views": [
-    {
-     "who": "Prosecution:",
-     "view": "argued the team \"did everything not to do anything\" while Maradona, who had been sent home to recover from brain surgery, was left without proper care.",
-     "links": [
-      {
-       "outlet": "Voz",
-       "url": "https://voz.us/es/mundo/261219/1001479/mataron-a-maradona-la-justicia-argentina-dicta-sentencia-contra-seis-acusados.html",
-       "lang": "Spanish",
-       "title": "Argentine justice to rule on six accused in Maradona's death"
-      }
-     ]
-    },
-    {
-     "who": "Luque's defence:",
-     "view": "told the judges not to \"convict an innocent to honour an idol\" and said it would appeal an adverse verdict.",
-     "links": [
-      {
-       "outlet": "Voz",
-       "url": "https://voz.us/es/mundo/261219/1001479/mataron-a-maradona-la-justicia-argentina-dicta-sentencia-contra-seis-acusados.html",
-       "lang": "Spanish",
-       "title": "Argentine justice to rule on six accused in Maradona's death"
-      }
-     ]
-    },
-    {
-     "who": "Maradona's family:",
-     "view": "daughter Dalma said her father deserved justice like anyone else; his son Diego Jr. attended the reading of the verdict.",
-     "links": [
-      {
-       "outlet": "Goal",
-       "url": "https://www.goal.com/en/news/maradona-s-death-neurosurgeon-luque-given-10-years-psychiatrist-cosachov-nine/blt0a038436fbcd7300",
-       "title": "Maradona's death: Luque given 10 years, Cosachov nine"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Express Tribune",
-     "url": "https://tribune.com.pk/story/2646893/maradonas-doctor-sentenced-to-10-years-in-prison-over-football-legends-death",
-     "title": "Maradona's doctor sentenced to 10 years in prison over football legend's death"
-    },
-    {
-     "outlet": "Goal",
-     "url": "https://www.goal.com/en/news/maradona-s-death-neurosurgeon-luque-given-10-years-psychiatrist-cosachov-nine/blt0a038436fbcd7300",
-     "title": "Maradona's death: Luque given 10 years, Cosachov nine"
-    },
-    {
-     "outlet": "Voz",
-     "url": "https://voz.us/es/mundo/261219/1001479/mataron-a-maradona-la-justicia-argentina-dicta-sentencia-contra-seis-acusados.html",
-     "lang": "Spanish",
-     "title": "Argentine justice to rule on six accused in Maradona's death"
-    }
-   ],
-   "place": {
-    "lon": -58.52,
-    "lat": -34.47,
-    "label": "San Isidro",
-    "span": 8,
-    "highlight": [
-     "Argentina"
-    ],
-    "secondary": [
-     "Uruguay"
-    ]
-   },
-   "published": "2026-12-22T17:08:00Z",
-   "updated": "2026-12-23T01:08:00Z",
-   "image": {
-    "file": "images/maradona-medical-team-convicted-san-isidro-2.jpg",
-    "caption": "Avenida 9 de Julio in Buenos Aires (archive photo)",
-    "credit": "Fernando / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "CABA_-_Avenida_9_de_Julio.jpg"
    }
   },
   {
@@ -3699,6 +3690,86 @@
   }
  ],
  "roundup": [
+  {
+   "id": "nepal-peacekeepers-bodies-returned-syria-strike",
+   "where": "Nepal",
+   "region": "asia",
+   "title": "Nepal receives the bodies of four peacekeepers killed in an Israeli strike in Syria",
+   "text": "The four UN soldiers died on 16 December when Israel struck a peacekeeping position in the Golan buffer zone; 11 were injured. Nepal and Syria want a UN-led investigation and compensation for the families.",
+   "countries": [
+    "Nepal",
+    "Syria",
+    "Israel"
+   ],
+   "links": [
+    {
+     "outlet": "The Kathmandu Post",
+     "url": "https://kathmandupost.com/national/2026/12/19/syria-nepal-seek-un-led-probe-into-israeli-strike-that-killed-four-nepali-peacekeepers",
+     "title": "Syria, Nepal seek UN-led probe into Israeli strike that killed four Nepali peacekeepers"
+    }
+   ],
+   "place": {
+    "lon": 85.32,
+    "lat": 27.7,
+    "label": "Kathmandu",
+    "span": 8,
+    "highlight": [
+     "Nepal"
+    ],
+    "secondary": [
+     "India"
+    ],
+    "extra": [
+     {
+      "lon": 35.9,
+      "lat": 33.0,
+      "label": "UNDOF post, Golan"
+     }
+    ]
+   },
+   "published": "2026-12-23T09:08:00Z",
+   "updated": "2026-12-23T09:08:00Z",
+   "image": {
+    "file": "images/nepal-peacekeepers-bodies-returned-syria-strike-2.jpg",
+    "caption": "Durbar Square, Kathmandu (2007)",
+    "credit": "Gerd Eichmann / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg"
+   }
+  },
+  {
+   "id": "serbia-soskic-prime-minister-designate",
+   "where": "Serbia",
+   "region": "europe",
+   "title": "Serbia's student movement names Dejan Šoškić as prime minister-designate",
+   "text": "Student plenums and the Student List chose Šoškić, an economics professor and former central-bank governor, on Tuesday evening, B92 reports, after weeks of vetoes and rule changes over the candidate.",
+   "countries": [
+    "Serbia"
+   ],
+   "links": [
+    {
+     "outlet": "B92",
+     "url": "https://www.b92.net/english/politics/291649/is-soskic-back-in-the-running-for-prime-minister-designate/vest",
+     "title": "Is Šoškić back in the running for prime minister-designate?"
+    }
+   ],
+   "place": {
+    "lon": 20.46,
+    "lat": 44.82,
+    "label": "Belgrade",
+    "span": 7,
+    "highlight": [
+     "Serbia"
+    ]
+   },
+   "published": "2026-12-23T09:08:00Z",
+   "updated": "2026-12-23T09:08:00Z",
+   "image": {
+    "file": "images/serbia-soskic-prime-minister-designate-2.jpg",
+    "caption": "Panorama of Belgrade",
+    "credit": "ZlatanJovanovic / Wikimedia Commons, CC BY 3.0",
+    "source": "Panorama_Belgrad.jpg"
+   }
+  },
   {
    "id": "red-cross-hq-sale-trump-library",
    "where": "United States",
