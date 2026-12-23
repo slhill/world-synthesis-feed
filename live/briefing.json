@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-22",
-  "updated": "2026-12-23T00:08:00Z"
+  "updated": "2026-12-23T01:12:00Z"
  },
  "stories": [
   {
@@ -474,7 +474,7 @@
    "id": "sudan-kassala-gold-mine-collapse",
    "score": 25,
    "kicker": "Africa · Sudan",
-   "status": "New",
+   "status": "Developing",
    "title": "Gold mine collapse kills 35 in Sudan's Kassala state",
    "facts": [
     "The Karkara gold mine in River Atbara locality, Kassala state, collapsed on Monday, killing 35 miners and injuring nine, the state-owned Sudanese Mineral Resources Company said, blaming a broken ladder in the shaft. It is the second fatal collapse in eastern Sudan in under two months. Artisanal digging, which the company says now yields over 80% of Sudan's gold, has boomed since the war began in April 2023, often without safety gear. Army chief of staff al-Atta vowed on Monday there would be \"fighting only\" until towns from El Geneina to El Fasher are retaken."
@@ -548,7 +548,7 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z",
+   "updated": "2026-12-23T01:08:00Z",
    "image": {
     "file": "images/sudan-kassala-gold-mine-collapse.jpg",
     "caption": "Central Kassala (archive photo)",
@@ -560,11 +560,11 @@
    "id": "netanyahu-eisenkot-iran-strike-order-row",
    "score": 24,
    "kicker": "Middle East · Israel",
-   "status": "Met Trump Tuesday",
+   "status": "Met Trump; no Iran plan",
    "title": "Netanyahu says Eisenkot cancelled his Iran strike order",
    "facts": [
-    "Opposition leader Benjamin Netanyahu said on Monday that on 9 December, before handing over power, he ordered the army to prepare to strike Iran within days \"even without the US\", and that Prime Minister Gadi Eisenkot and Defence Minister Avigdor Liberman cancelled it. Liberman's office confirmed rescinding a written order it called \"illegal\"; Eisenkot's Yashar party said Netanyahu \"lies as easily as he breathes\", and a White House official and US Central Command denied any such plan.",
-    "Eisenkot flew to Florida for his first meeting as prime minister with Donald Trump at Mar-a-Lago, which began on Tuesday evening with Iran high on the agenda; Trump said beforehand that they would discuss US military aid to Israel and that he thought they would \"get along very well\". Eisenkot said he had received no directive from Netanyahu and called for a review by the Knesset intelligence subcommittee. Morocco's king wrote to congratulate him, the first Israeli premier \"from a Moroccan Jewish family\"."
+    "Prime Minister Gadi Eisenkot met Donald Trump at Mar-a-Lago on Tuesday evening, their first meeting since he took office. Afterwards Trump said the US has \"no immediate plan\" for new action against Iran, which he said is \"doing very poorly\", and that what happens with Hamas is Israel's decision: he would not have to support it, he said, but would support Israel \"going in and taking care of Hamas\" if the group does not disarm. He also said he expected Israel to \"get along well\" with Syria and to hand some territory back. Eisenkot has committed his government to Trump's 20-point Gaza plan, which requires Hamas to disarm; reports of the talks did not give his own account of them.",
+    "The meeting followed a row over Iran. Opposition leader Benjamin Netanyahu said on Monday that on 9 December, before handing over power, he ordered the army to prepare to strike Iran within days \"even without the US\", and that Eisenkot and Defence Minister Avigdor Liberman cancelled it. Liberman's office confirmed rescinding a written order it called \"illegal\"; Eisenkot's Yashar party said Netanyahu \"lies as easily as he breathes\", and a White House official and US Central Command denied any such plan. Eisenkot said he had received no directive from Netanyahu and called for a review by the Knesset intelligence subcommittee."
    ],
    "views": [
     {
@@ -606,6 +606,16 @@
     {
      "outlet": "Israel National News",
      "url": "https://www.israelnationalnews.com/news/439226"
+    },
+    {
+     "outlet": "LBC",
+     "url": "https://www.lbc.co.uk/article/iran-hamas-israel-trump-meets-eisenkot-5Hjdppj_2/",
+     "title": "US has 'no immediate plan' for Iran, Trump says after meeting Eisenkot"
+    },
+    {
+     "outlet": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks",
+     "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria"
     }
    ],
    "place": {
@@ -636,17 +646,18 @@
     },
     {
      "date": "22 Dec",
-     "text": "Eisenkot meets Trump at Mar-a-Lago"
+     "text": "Eisenkot meets Trump; Trump: \"no immediate plan\" on Iran"
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T23:07:00Z",
+   "updated": "2026-12-23T01:08:00Z",
    "image": {
     "file": "images/netanyahu-eisenkot-iran-strike-order-row.jpg",
     "caption": "The Dome of the Rock seen from the Mount of Olives, Jerusalem (archive photo)",
     "credit": "askii / Wikimedia Commons, CC BY-SA 2.0",
     "source": "Dome of the Rock seen from the Mount of Olives (12395649153) (cropped).jpg"
-   }
+   },
+   "whats_new": "On Tuesday evening, after meeting Eisenkot at Mar-a-Lago, Trump said the US has no immediate plan for new action against Iran and would back Israel moving on Hamas if it does not disarm."
   },
   {
    "id": "imamoglu-prosecutor-seeks-2520-years",
@@ -819,11 +830,70 @@
    "updated": "2026-12-22T21:09:00Z"
   },
   {
+   "id": "bolivia-la-paz-mine-flood-35-trapped",
+   "kicker": "Americas · Bolivia",
+   "status": "New",
+   "region": "americas",
+   "score": 23,
+   "title": "35 miners trapped, 6 dead as rivers flood northern La Paz in Bolivia",
+   "facts": [
+    "Overflowing rivers in northern La Paz department, in Bolivia's Andean gold-mining belt, have left at least 35 miners trapped inside a mine, after a river blocked its exit. Defence Civil gave a preliminary count of six dead and said roughly 60 people are missing, a figure the vice-minister for civil defence called approximate and unconfirmed.",
+    "The military emergency unit says the miners moved to the highest parts of the mine and climbed through ventilation shafts; its commander said the water may fall if rain eases, but reaching them will need special machinery. The armed forces sent an Air Force helicopter, navy search-and-rescue teams and an altitude diving unit, over 60 people in all, though road cuts block access and the helicopter must cross the mountains on limited fuel. More than 450 families are affected in Tipuani, Mapiri and Sorata, where four bridges were lost.",
+    "The flooding comes as El Niño rains hit Peru and Ecuador, where floods and landslides have killed dozens in recent days."
+   ],
+   "views": [
+    {
+     "who": "Bolivian government and armed forces (via ABI and local media):",
+     "view": "stress that an incident command is active and that saving lives is the priority, while warning that access is limited by cut roads and fuel.",
+     "links": [
+      {
+       "outlet": "Opinión (Bolivia)",
+       "url": "https://www.opinion.com.bo/pais/riada-paz-deja-seis-muertos-alrededor-60-desaparecidos-35-mineros-atrapados/202612221826021000880.html",
+       "lang": "Spanish",
+       "title": "Flood in La Paz leaves six dead, about 60 missing and 35 miners trapped"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Opinión (Bolivia)",
+     "url": "https://www.opinion.com.bo/pais/riada-paz-deja-seis-muertos-alrededor-60-desaparecidos-35-mineros-atrapados/202612221826021000880.html",
+     "lang": "Spanish",
+     "title": "Flood in La Paz leaves six dead, about 60 missing and 35 miners trapped"
+    },
+    {
+     "outlet": "Los Tiempos / chron.com wire",
+     "url": "https://www.chron.com/news/world/article/mueren-seis-personas-y-35-mineros-siguen-22594306.php",
+     "lang": "Spanish",
+     "title": "Six dead and 35 miners still trapped by El Niño rains in Bolivia"
+    }
+   ],
+   "place": {
+    "lon": -68.2,
+    "lat": -15.5,
+    "label": "Tipuani–Mapiri, La Paz",
+    "span": 7,
+    "highlight": [
+     "Bolivia"
+    ]
+   },
+   "whats_new": "On Tuesday, flooding in northern La Paz left 35 miners trapped, six people dead and about 60 missing.",
+   "image": {
+    "file": "images/bolivia-la-paz-mine-flood-35-trapped.jpg",
+    "caption": "Una vista panorámica de la población de Sorata en el departamento de La Paz (2008)",
+    "credit": "mark goble / Wikimedia Commons, CC BY 2.0",
+    "source": "Sorata,_Bolivia.jpg"
+   },
+   "published": "2026-12-23T01:08:00Z",
+   "updated": "2026-12-23T01:08:00Z"
+  },
+  {
    "id": "beirut-port-blast-indictment-bitar-warrants",
    "score": 26,
    "region": "mena",
    "kicker": "Middle East · Lebanon",
-   "status": "New",
+   "status": "Indictment issued",
    "title": "Beirut port blast judge indicts 70 and orders arrests of ex-army chief and ex-officials",
    "whats_new": "On Monday Judge Tarek Bitar issued his indictment in the 2020 Beirut port blast case, with arrests and warrants for former military and political figures.",
    "facts": [
@@ -909,12 +979,12 @@
     "source": "Hafen von Beirut.jpg"
    },
    "published": "2026-12-22T14:08:00Z",
-   "updated": "2026-12-22T14:08:00Z"
+   "updated": "2026-12-23T01:08:00Z"
   },
   {
    "id": "maradona-medical-team-convicted-san-isidro",
    "kicker": "Americas · Argentina",
-   "status": "New",
+   "status": "Sentenced 22 Dec",
    "region": "americas",
    "score": 17,
    "title": "Argentine court jails Maradona's doctor for 10 years over his death",
@@ -990,7 +1060,7 @@
     ]
    },
    "published": "2026-12-22T17:08:00Z",
-   "updated": "2026-12-22T17:08:00Z",
+   "updated": "2026-12-23T01:08:00Z",
    "image": {
     "file": "images/maradona-medical-team-convicted-san-isidro-2.jpg",
     "caption": "Avenida 9 de Julio in Buenos Aires (archive photo)",
@@ -1075,7 +1145,13 @@
     ]
    },
    "published": "2026-12-22T13:09:00Z",
-   "updated": "2026-12-22T13:09:00Z"
+   "updated": "2026-12-22T13:09:00Z",
+   "image": {
+    "file": "images/saudi-houthi-war-sanaa-riyadh-strikes.jpg",
+    "caption": "Sana'a (2008)",
+    "credit": "Dan from Brussels, Europe / Wikimedia Commons, CC BY-SA 2.0",
+    "source": "Sana'a_(2286825748).jpg"
+   }
   },
   {
    "id": "mirtha-legrand-last-lunch",
@@ -3402,86 +3478,6 @@
     ]
    },
    "region": "oceania"
-  },
-  {
-   "id": "pakistan-reko-diq-dossier-envoys",
-   "where": "Pakistan",
-   "region": "asia",
-   "title": "Pakistan briefs envoys on Reko Diq mine attack and blames India",
-   "text": "Pakistan's military spokesman and foreign secretary briefed foreign envoys and defence attachés on the 5 December attack on the Reko Diq gold-and-copper mine in Balochistan, which killed three foreigners among nine dead. Islamabad accuses India's intelligence agency of masterminding it; India and the Taliban reject this.",
-   "countries": [
-    "Pakistan",
-    "India",
-    "Afghanistan"
-   ],
-   "links": [
-    {
-     "outlet": "Arab News Pakistan",
-     "url": "https://www.arabnews.pk/pakistan/pakistan-discusses-mine-attack-with-canadian-eu-envoys-vows-to-combat-militancy-3009248",
-     "title": "Pakistan discusses mine attack with Canadian, EU envoys, vows to combat militancy"
-    }
-   ],
-   "place": {
-    "lon": 62.4,
-    "lat": 28.8,
-    "label": "Reko Diq, Chagai",
-    "span": 9,
-    "highlight": [
-     "Pakistan"
-    ],
-    "secondary": [
-     "Afghanistan",
-     "Iran",
-     "India"
-    ]
-   },
-   "published": "2026-12-21T13:08:00Z",
-   "updated": "2026-12-21T13:08:00Z",
-   "image": {
-    "file": "images/pakistan-reko-diq-dossier-envoys.jpg",
-    "caption": "Saindak Lake in Balochistan (2018)",
-    "credit": "laibaimran003 / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Saindak Lake.jpg"
-   }
-  },
-  {
-   "id": "libya-france-reopens-benghazi-consulate",
-   "where": "Libya",
-   "region": "mena",
-   "title": "France reopens its consulate general in Benghazi after 42 years",
-   "text": "Paris announced on 8 December that it is reopening its consulate general in Libya's second city, closed since 1984, to support what it calls Libya's unity, stability and sovereignty. New consul general Henri d'Aragon was presented to the authorities in Tripoli and is due to travel to Benghazi; Jeune Afrique reported on Monday that the post has now reopened. Benghazi is the base of the eastern authorities rival to the Tripoli government.",
-   "links": [
-    {
-     "outlet": "French Foreign Ministry",
-     "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/libye-reouverture-du-consulat-general-de-france-a-benghazi",
-     "lang": "French",
-     "title": "Libya – Reopening of the Consulate General of France in Benghazi"
-    }
-   ],
-   "place": {
-    "lon": 20.07,
-    "lat": 32.12,
-    "label": "Benghazi",
-    "span": 8,
-    "highlight": [
-     "Libya"
-    ],
-    "secondary": [
-     "France"
-    ]
-   },
-   "countries": [
-    "Libya",
-    "France"
-   ],
-   "image": {
-    "file": "images/libya-france-reopens-benghazi-consulate.jpg",
-    "caption": "The former cathedral in Benghazi (2007)",
-    "credit": "Siculo73 / Wikimedia Commons, CC BY-SA 3.0",
-    "source": "Benghazi 2007 Cattedrale.JPG"
-   },
-   "published": "2026-12-21T12:08:00Z",
-   "updated": "2026-12-21T12:08:00Z"
   },
   {
    "id": "spain-pp-vox-deal-cortes-presidencies",
