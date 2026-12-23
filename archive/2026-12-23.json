@@ -78,6 +78,173 @@
     "source": "Taiwan Photon Source 2013.jpg"
    },
    "region": "asia"
+  },
+  {
+   "id": "sudan-army-gedaref-ethiopia-nyala-drones",
+   "score": 33,
+   "kicker": "Africa · Sudan · Horn of Africa",
+   "status": "Developing",
+   "title": "MSF says drone strikes killed at least 43 in Nyala as Sudan's army reinforces Ethiopian border",
+   "dek": "Khartoum's threat of \"a thousand attacks\" on Ethiopia raises the risk that Africa's deadliest war spills across a 750 km border.",
+   "facts": [
+    "Drone strikes on Saturday evening hit a camp for displaced people at Dereig (Dreij) and adjoining markets in RSF-held Nyala, South Darfur. Doctors Without Borders (MSF) said on Monday that at least 43 people were killed, including 10 children, in strikes on a market and a football pitch. The UN's humanitarian office had spoken of dozens killed and hundreds wounded and named no party. The RSF-aligned Tasis alliance says at least 120 were killed and blames Sudan's army; the Emergency Lawyers group counted 13 dead on the football pitch. None of the tolls can be independently verified, and the army has not commented in the sources reviewed. Radio Dabanga reports a further army drone strike on Abu Karinka in East Darfur on Sunday.",
+    "Separately, Sudan's army sent Sudan Shield Forces reinforcements to Gedaref state on Saturday after reports that RSF fighters were gathering across the border in Ethiopia's Amhara region. Gedaref's governor said any attack \"by the Janjaweed or Ethiopia\" would be met with \"a thousand attacks\"; a drone was shot down over the city on 16 December. Khartoum accuses Ethiopia, and the UAE behind it, of backing the RSF; Addis Ababa denies it."
+   ],
+   "views": [
+    {
+     "who": "Sudanese army-aligned press (Sudan Tribune, Sabq):",
+     "view": "quote commanders' vows and unverified claims of Ethiopian camps; silent on who flew the Nyala drones.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322515",
+       "title": "Army reinforces Gedaref amid border tensions with Ethiopia"
+      },
+      {
+       "outlet": "Sabq",
+       "url": "https://sabq.org/article/l7px2gj",
+       "lang": "Arabic",
+       "title": "Sudanese military official: Ethiopian massing on the border"
+      }
+     ]
+    },
+    {
+     "who": "Ethiopian government (via Al Jazeera, AFP):",
+     "view": "denies hosting the RSF and blames Egypt for stoking tension.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
+      }
+     ]
+    },
+    {
+     "who": "Egyptian press (Ahram Online, AFP):",
+     "view": "foregrounds the G7 call for calm and footage of RSF convoys near Metema.",
+     "links": [
+      {
+       "outlet": "Ahram Online",
+       "url": "https://english.ahram.org.eg/News/586069.aspx",
+       "title": "G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border"
+      }
+     ]
+    },
+    {
+     "who": "Gulf and Qatari view (Al Jazeera):",
+     "view": "sets the stand-off in a contest of patrons: Egypt with the army, the UAE accused of backing the RSF.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+      }
+     ]
+    },
+    {
+     "who": "RSF-aligned Tasis alliance and Sudanese monitors (Radio Dabanga, Emergency Lawyers):",
+     "view": "attribute the Nyala strikes to the army, call them war crimes and give far higher tolls than first reports; Emergency Lawyers hold army leadership responsible.",
+     "links": [
+      {
+       "outlet": "Radio Dabanga",
+       "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm",
+       "title": "More civilians die in Darfur drone strikes, UN raises alarm"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf",
+     "title": "Sudan drone attack kills more than 40 civilians, says MSF"
+    },
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+     "title": "Sudan army drones target refugee camp and market in deadly Darfur attack"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322515"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322526",
+     "title": "Drone strikes hit civilian sites in Nyala"
+    },
+    {
+     "outlet": "Ahram Online",
+     "url": "https://english.ahram.org.eg/News/586069.aspx"
+    }
+   ],
+   "place": {
+    "lon": 35.4,
+    "lat": 14.0,
+    "label": "Gedaref",
+    "span": 18,
+    "highlight": [
+     "Sudan",
+     "Ethiopia"
+    ],
+    "secondary": [
+     "Eritrea",
+     "S. Sudan"
+    ],
+    "extra": [
+     {
+      "lon": 24.88,
+      "lat": 12.05,
+      "label": "Nyala"
+     },
+     {
+      "lon": 36.2,
+      "lat": 12.95,
+      "label": "Metema"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "43+",
+     "label": "killed in Nyala strikes, per MSF"
+    },
+    {
+     "value": "750 km",
+     "label": "Sudan–Ethiopia border"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Early Nov",
+     "text": "Diplomats expelled both ways"
+    },
+    {
+     "date": "14 Dec",
+     "text": "Khartoum warns of RSF build-up"
+    },
+    {
+     "date": "15–16 Dec",
+     "text": "Regional states, G7 and EU urge restraint"
+    },
+    {
+     "date": "19 Dec",
+     "text": "Troops reach Gedaref; drones hit Nyala"
+    }
+   ],
+   "image": {
+    "file": "../live/images/gedaref.jpg",
+    "caption": "Rooftops of Gedaref, the eastern Sudanese city where the army is massing troops (2016)",
+    "credit": "Photo: Mussapedia / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "published": "2026-12-20T05:32:00Z",
+   "updated": "2026-12-21T17:08:00Z",
+   "whats_new": "On Monday, MSF said at least 43 people, including 10 children, were killed in drone strikes on a market and football pitch in Nyala.",
+   "region": "africa",
+   "updates": [
+    {
+     "time": "2026-12-20T17:10:00Z",
+     "text": "On Sunday, Tasis put the Nyala drone-strike toll at 120 and the UN spoke of dozens killed and hundreds wounded, far above the 10 first reported."
+    }
+   ]
   }
  ],
  "missing": []

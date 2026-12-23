@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T05:44:36Z",
+ "updated": "2026-12-23T05:47:23Z",
  "editions": [
+  {
+   "date": "2026-12-23",
+   "date_long": "Wednesday 23 December 2026",
+   "headlines": [
+    "Iran says mines set three tankers ablaze near Hormuz; Brent jumps 3.6%",
+    "El Niño rains kill 23 on a Peruvian highway; 34 miners trapped in Bolivia",
+    "Kinshasa says Rwandan troops crossed into Congo as rebels near Uvira"
+   ],
+   "json": "2026-12-23/briefing.json",
+   "pdf": "2026-12-23/World Synthesis 2026-12-23.pdf"
+  },
   {
    "date": "2026-12-22",
    "date_long": "Tuesday 22 December 2026",
@@ -126,12 +137,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-23T03:08:00Z",
-  "stories": 25,
+  "updated": "2026-12-23T05:48:00Z",
+  "stories": 28,
   "headlines": [
-   "Iran threatens the UAE over an ex-commander's claim of strikes on Tehran",
-   "Western officials suspect drones in Serbia's Barič blasts that killed 20",
-   "Zelensky names replacements for Zaluzhnyi in London and for Washington"
+   "Iran says mines set three tankers ablaze near Hormuz",
+   "El Niño rains kill 23 on a Peruvian highway and trap 34 Bolivian miners",
+   "Kinshasa says Rwandan troops cross into Congo as rebels near Uvira"
   ]
  }
 }
