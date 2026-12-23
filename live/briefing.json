@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-23",
-  "updated": "2026-12-23T09:58:00Z"
+  "updated": "2026-12-23T10:14:00Z"
  },
  "stories": [
   {
@@ -3875,6 +3875,87 @@
   }
  ],
  "roundup": [
+  {
+   "id": "israel-tel-aviv-protest-eisenkot-government-clashes",
+   "where": "Israel",
+   "region": "mena",
+   "title": "Thousands rally in Tel Aviv against Israel's new government; 43 officers hurt, 45 arrested",
+   "text": "On Saturday 20 December, thousands rallied in Tel Aviv against Prime Minister Gadi Eisenkot's government, formed about ten days earlier. Police say 43 officers were hurt and 45 people arrested after protesters blocked the main highway and threw stones. Opposition leader Benjamin Netanyahu, who calls the government illegitimate, spoke by livestream and urged a new rally on Saturday; Eisenkot called for calm.",
+   "countries": [
+    "Israel"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+     "title": "Dozens injured at Israel's biggest protest yet against new government"
+    },
+    {
+     "outlet": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office-230767",
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office"
+    }
+   ],
+   "place": {
+    "lon": 34.78,
+    "lat": 32.08,
+    "label": "Tel Aviv",
+    "span": 6,
+    "highlight": [
+     "Israel"
+    ],
+    "secondary": [
+     "Palestine"
+    ]
+   },
+   "published": "2026-12-23T10:13:00Z",
+   "updated": "2026-12-23T10:13:00Z",
+   "image": {
+    "file": "images/israel-tel-aviv-protest-eisenkot-government-clashes.jpg",
+    "caption": "Sarona CBD, Tel Aviv, Israel",
+    "credit": "Ynhockey / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Sarona_CBD_01_(cropped).jpg"
+   }
+  },
+  {
+   "id": "spain-cortes-constituted-pp-vox-mesa-deal",
+   "where": "Spain",
+   "region": "europe",
+   "title": "Spain's new parliament opens with the PP and Vox sharing control of both chambers",
+   "text": "Spain's Cortes meet on Wednesday 23 December after the 29 November election, with the People's Party set to preside over both Congress and Senate under a first deal with Vox, which gets posts in both governing boards. Feijóo has moved his deadline for a wider government deal to 30 December, and King Felipe VI's consultations on a prime-ministerial candidate are expected after Christmas Eve.",
+   "countries": [
+    "Spain"
+   ],
+   "links": [
+    {
+     "outlet": "elDiario.es",
+     "url": "https://eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
+     "lang": "Spanish",
+     "title": "The PP will preside over Congress and the Senate after its first agreement with Vox"
+    },
+    {
+     "outlet": "Artículo 14",
+     "url": "https://www.articulo14.es/politica/el-rey-propondra-candidato-a-feijoo-despues-de-nochebuena-20261130.html",
+     "lang": "Spanish",
+     "title": "The King will propose a candidate to Feijóo after Christmas Eve"
+    }
+   ],
+   "place": {
+    "lon": -3.7,
+    "lat": 40.42,
+    "label": "Madrid",
+    "span": 9,
+    "highlight": [
+     "Spain"
+    ],
+    "secondary": [
+     "Portugal",
+     "France"
+    ]
+   },
+   "published": "2026-12-23T10:13:00Z",
+   "updated": "2026-12-23T10:13:00Z"
+  },
   {
    "id": "nepal-peacekeepers-bodies-returned-syria-strike",
    "where": "Nepal",
