@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-23",
-  "updated": "2026-12-23T10:40:00Z"
+  "updated": "2026-12-23T11:08:00Z"
  },
  "stories": [
   {
@@ -828,29 +828,14 @@
    "id": "reko-diq-attack-pakistan-blames-india-afghanistan",
    "score": 23,
    "kicker": "Asia · Pakistan",
-   "status": "Mine shut",
-   "title": "Pakistan's army says India and Kabul ran the Reko Diq mine attack",
+   "status": "Developing",
+   "title": "Pakistan strikes Afghanistan's Paktika after Reko Diq attack; Kabul says 12 civilians died",
    "facts": [
-    "Pakistan's military spokesman on Monday played 42 voice notes that he says tie the commander of the 4 December attack on the Reko Diq copper-gold camp to handlers in Zaranj, Afghanistan, and alleged India's spy agency paid the Pakistani Taliban $85 million in 2024. The attack, claimed by the Balochistan Liberation Front, killed eight people.",
-    "Barrick, which owns half the project, has declared force majeure and evacuated staff. Pakistan says its strike in Afghanistan's Nimroz province on 7–8 December killed 37 militants. India and the Taliban rejected the accusations when first made."
+    "Pakistan carried out new air strikes in Afghanistan's eastern Paktika province, and on Wednesday said they killed 19 suspected militants of the Pakistani Taliban (TTP) and allied groups, a preliminary figure, denying any civilian deaths. The Taliban government's deputy spokesman, Hamdullah Fitrat, said at least 12 civilians were killed and 20 wounded, mostly women and children. Neither account could be independently checked.",
+    "The strikes follow the 4 December attack on the Reko Diq copper-gold camp, claimed by the Balochistan Liberation Front, which killed eight people. On Monday Pakistan's military spokesman played 42 voice notes that he says tie the attack's commander to handlers in Zaranj, Afghanistan, and alleged India's spy agency paid the Pakistani Taliban $85 million in 2024. India and the Taliban reject the accusations.",
+    "Barrick, which owns half the project, has declared force majeure and evacuated staff. Pakistan says its earlier strike in Nimroz province on 7–8 December killed 37 militants."
    ],
    "views": [
-    {
-     "who": "Pakistani press (Dawn):",
-     "view": "reports the military's evidence in detail; its editorial page asks \"Reko Diq questions\".",
-     "links": [
-      {
-       "outlet": "Dawn",
-       "url": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
-       "title": "DG ISPR details India-Afghanistan nexus behind Reko Diq attack"
-      },
-      {
-       "outlet": "Dawn",
-       "url": "https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq",
-       "title": "Barrick invokes force majeure at Reko Diq"
-      }
-     ]
-    },
     {
      "who": "Indian government (via Indian press):",
      "view": "\"categorically\" rejected the claims and told Pakistan to stop blaming others.",
@@ -872,6 +857,17 @@
        "title": "India dismisses Pakistan's Reko Diq attack claims"
       }
      ]
+    },
+    {
+     "who": "Afghan Taliban government:",
+     "view": "says the Paktika strikes hit homes and killed at least 12 civilians, mostly women and children; Pakistan denies any civilians died.",
+     "links": [
+      {
+       "outlet": "Arab News Pakistan",
+       "url": "https://www.arabnews.pk/pakistan/pakistan-says-19-militants-killed-in-afghanistan-strikes-denies-civilian-casualties-3010837",
+       "title": "Pakistan says 19 militants killed in Afghanistan strikes, denies civilian casualties"
+      }
+     ]
     }
    ],
    "links": [
@@ -889,6 +885,11 @@
      "outlet": "Indian Defence News",
      "url": "https://www.indiandefensenews.in/2026/12/india-dismisses-pakistans-reko-diq.html",
      "title": "India dismisses Pakistan's Reko Diq attack claims"
+    },
+    {
+     "outlet": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/pakistan/pakistan-says-19-militants-killed-in-afghanistan-strikes-denies-civilian-casualties-3010837",
+     "title": "Pakistan says 19 militants killed in Afghanistan strikes, denies civilian casualties"
     }
    ],
    "place": {
@@ -917,8 +918,8 @@
      "label": "killed in the 4 December attack"
     },
     {
-     "value": "$85m",
-     "label": "payments India made, the army alleges"
+     "value": "19 vs 12",
+     "label": "militants (Pakistan) vs civilians (Kabul) killed in Paktika"
     }
    ],
    "image": {
@@ -927,21 +928,22 @@
     "credit": "Photo: laibaimran003 / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z",
+   "updated": "2026-12-23T11:08:00Z",
    "contrast": [
     {
      "who": "Pakistan's army",
-     "says": "India and Kabul ran the attack, with handlers in Afghanistan"
+     "says": "Paktika strikes killed 19 militants and no civilians"
+    },
+    {
+     "who": "Afghan Taliban",
+     "says": "At least 12 civilians died, mostly women and children"
     },
     {
      "who": "India",
      "says": "Rejects the claim and says Pakistan should stop blaming others"
-    },
-    {
-     "who": "Afghan Taliban",
-     "says": "Ask for respect, not “accusations and futile pressure”"
     }
-   ]
+   ],
+   "whats_new": "On Wednesday, Pakistan struck Paktika province in Afghanistan, saying it killed 19 militants while Kabul says 12 civilians died."
   },
   {
    "id": "belgrade-mayor-sapic-detained",
