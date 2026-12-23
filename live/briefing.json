@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-23",
-  "updated": "2026-12-23T22:07:00Z"
+  "updated": "2026-12-23T23:07:00Z"
  },
  "stories": [
   {
@@ -2767,6 +2767,38 @@
  ],
  "business": [
   {
+   "id": "us-china-busan-truce-extended-july-2027",
+   "field": "Trade",
+   "where": "United States / China",
+   "region": "world",
+   "title": "US and China extend their trade truce by six months, to 10 July 2027",
+   "text": "US trade representative Jamieson Greer and Treasury Secretary Scott Bessent said the Busan agreement, due to lapse on 10 January, now runs to 10 July 2027; Beijing had signalled a further extension on 17 December. Analysts say unresolved chip and rare-earth disputes leave the peace fragile, and Trump warned a House-passed chip export-control bill could bring \"a large-scale trade war\".",
+   "links": [
+    {
+     "outlet": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/bilateral-trade-relations/us-china-agree-to-6-month-extension-of-busan-agreement-until-july-2027",
+     "title": "US, China agree to 6-month extension of Busan Agreement until July 2027"
+    },
+    {
+     "outlet": "SCMP",
+     "url": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
+     "title": "Beijing confirms further extension of US-China trade truce"
+    }
+   ],
+   "place": {
+    "lon": 126.98,
+    "lat": 37.57,
+    "label": "Seoul",
+    "span": 30,
+    "highlight": [
+     "United States of America",
+     "China"
+    ]
+   },
+   "published": "2026-12-23T23:07:00Z",
+   "updated": "2026-12-23T23:07:00Z"
+  },
+  {
    "id": "brent-jumps-gulf-tanker-attacks",
    "field": "Commodities",
    "where": "Global",
@@ -3150,6 +3182,39 @@
   }
  ],
  "roundup": [
+  {
+   "id": "un-pollard-caretaker-secretary-general",
+   "where": "United Nations",
+   "region": "world",
+   "countries": [
+    "United States of America"
+   ],
+   "title": "UN names Catherine Pollard caretaker secretary-general after Council fails to pick a successor",
+   "text": "Catherine Pollard, a 66-year-old Guyanese diplomat who runs the UN's budget and management, was sworn in as interim leader and is due to serve from 1 January to 28 February, after António Guterres steps down on 31 December. The Security Council recommended her unanimously after failing to choose a permanent successor, which has not happened since 1961; the resolution says she cannot be considered for the permanent job.",
+   "links": [
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.com/world/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general-3017332",
+     "title": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general"
+    },
+    {
+     "outlet": "The Star (Malaysia)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader",
+     "title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader"
+    }
+   ],
+   "place": {
+    "lon": -73.97,
+    "lat": 40.75,
+    "label": "New York",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-23T23:07:00Z",
+   "updated": "2026-12-23T23:07:00Z"
+  },
   {
    "id": "kenya-42-days-without-ebola",
    "where": "Kenya",
