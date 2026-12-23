@@ -1,0 +1,328 @@
+{
+ "feeds": [
+  {
+   "outlet": "BBC News Mundo",
+   "lang": "Spanish",
+   "region": "americas",
+   "url": "https://feeds.bbci.co.uk/mundo/rss.xml"
+  },
+  {
+   "outlet": "BBC News Africa",
+   "lang": "English",
+   "region": "africa",
+   "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"
+  },
+  {
+   "outlet": "BBC Afrique",
+   "lang": "French",
+   "region": "africa",
+   "url": "https://feeds.bbci.co.uk/afrique/rss.xml"
+  },
+  {
+   "outlet": "BBC News Brasil",
+   "lang": "Portuguese",
+   "region": "americas",
+   "url": "https://feeds.bbci.co.uk/portuguese/rss.xml"
+  },
+  {
+   "outlet": "Rest of World",
+   "lang": "English",
+   "region": "world",
+   "url": "https://restofworld.org/feed/latest"
+  },
+  {
+   "outlet": "Global Voices",
+   "lang": "English",
+   "region": "world",
+   "url": "https://globalvoices.org/feed/"
+  },
+  {
+   "outlet": "The Continent",
+   "lang": "English",
+   "region": "africa",
+   "url": "https://continent.substack.com/feed"
+  },
+  {
+   "outlet": "New Lines",
+   "lang": "English",
+   "region": "mena",
+   "url": "https://newlinesmag.com/feed/"
+  },
+  {
+   "outlet": "NYT Obituaries",
+   "lang": "English",
+   "region": "world",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Obituaries.xml"
+  },
+  {
+   "outlet": "El País Planeta Futuro",
+   "lang": "Spanish",
+   "region": "world",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/planeta-futuro/portada"
+  },
+  {
+   "outlet": "Le Monde Disparitions",
+   "lang": "French",
+   "region": "europe",
+   "url": "https://www.lemonde.fr/disparitions/rss_full.xml"
+  },
+  {
+   "outlet": "Le Monde Société",
+   "lang": "French",
+   "region": "europe",
+   "url": "https://www.lemonde.fr/societe/rss_full.xml"
+  },
+  {
+   "outlet": "Le Monde Afrique",
+   "lang": "French",
+   "region": "africa",
+   "url": "https://www.lemonde.fr/afrique/rss_full.xml"
+  },
+  {
+   "outlet": "RFI Afrique",
+   "lang": "French",
+   "region": "africa",
+   "url": "https://www.rfi.fr/fr/afrique/rss"
+  },
+  {
+   "outlet": "Spiegel Panorama",
+   "lang": "German",
+   "region": "europe",
+   "url": "https://www.spiegel.de/panorama/index.rss"
+  },
+  {
+   "outlet": "ZEIT Gesellschaft",
+   "lang": "German",
+   "region": "europe",
+   "url": "https://newsfeed.zeit.de/gesellschaft/index"
+  },
+  {
+   "outlet": "Balkan Insight",
+   "lang": "English",
+   "region": "europe",
+   "url": "https://balkaninsight.com/feed/"
+  },
+  {
+   "outlet": "RFE/RL",
+   "lang": "English",
+   "region": "europe",
+   "url": "https://www.rferl.org/api/epiqq"
+  },
+  {
+   "outlet": "ERR News",
+   "lang": "English",
+   "region": "europe",
+   "url": "https://news.err.ee/rss"
+  },
+  {
+   "outlet": "Notes from Poland",
+   "lang": "English",
+   "region": "europe",
+   "url": "https://notesfrompoland.com/feed/"
+  },
+  {
+   "outlet": "Dawn Magazine",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://www.dawn.com/feeds/magazine"
+  },
+  {
+   "outlet": "The Hindu Society",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://www.thehindu.com/society/feeder/default.rss"
+  },
+  {
+   "outlet": "Scroll.in",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://feeds.feedburner.com/ScrollinArticles.rss"
+  },
+  {
+   "outlet": "The Better India",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://thebetterindia.com/feed"
+  },
+  {
+   "outlet": "Kathmandu Post",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://kathmandupost.com/rss"
+  },
+  {
+   "outlet": "Himal Southasian",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://www.himalmag.com/feed"
+  },
+  {
+   "outlet": "Nippon.com",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://www.nippon.com/en/feed/"
+  },
+  {
+   "outlet": "Japan Times",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://www.japantimes.co.jp/feed/"
+  },
+  {
+   "outlet": "SCMP People & Culture",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://www.scmp.com/rss/318202/feed"
+  },
+  {
+   "outlet": "Sixth Tone",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://www.sixthtone.com/rss"
+  },
+  {
+   "outlet": "Korea Herald",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://www.koreaherald.com/rss/newsAll"
+  },
+  {
+   "outlet": "Bangkok Post Life",
+   "lang": "English",
+   "region": "asia",
+   "url": "https://www.bangkokpost.com/rss/data/life.xml"
+  },
+  {
+   "outlet": "Folha Cotidiano",
+   "lang": "Portuguese",
+   "region": "americas",
+   "url": "https://feeds.folha.uol.com.br/cotidiano/rss091.xml"
+  },
+  {
+   "outlet": "Agência Brasil",
+   "lang": "Portuguese",
+   "region": "americas",
+   "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+  },
+  {
+   "outlet": "Mongabay",
+   "lang": "English",
+   "region": "world",
+   "url": "https://news.mongabay.com/feed/"
+  },
+  {
+   "outlet": "Mongabay Latam",
+   "lang": "Spanish",
+   "region": "americas",
+   "url": "https://es.mongabay.com/feed/"
+  },
+  {
+   "outlet": "El Tiempo Cultura",
+   "lang": "Spanish",
+   "region": "americas",
+   "url": "https://www.eltiempo.com/rss/cultura.xml"
+  },
+  {
+   "outlet": "El Tiempo Vida",
+   "lang": "Spanish",
+   "region": "americas",
+   "url": "https://www.eltiempo.com/rss/vida.xml"
+  },
+  {
+   "outlet": "La Tercera",
+   "lang": "Spanish",
+   "region": "americas",
+   "url": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "outlet": "La Nación Sociedad",
+   "lang": "Spanish",
+   "region": "americas",
+   "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/sociedad/?outputType=xml"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "lang": "English",
+   "region": "africa",
+   "url": "https://www.dailymaverick.co.za/dmrss/"
+  },
+  {
+   "outlet": "GroundUp",
+   "lang": "English",
+   "region": "africa",
+   "url": "https://groundup.org.za/sitenews/rss/"
+  },
+  {
+   "outlet": "Premium Times Features",
+   "lang": "English",
+   "region": "africa",
+   "url": "https://www.premiumtimesng.com/category/features-and-interviews/feed"
+  },
+  {
+   "outlet": "Joy Online",
+   "lang": "English",
+   "region": "africa",
+   "url": "https://www.myjoyonline.com/feed/"
+  },
+  {
+   "outlet": "Radio Dabanga",
+   "lang": "English",
+   "region": "africa",
+   "url": "https://www.dabangasudan.org/en/feed"
+  },
+  {
+   "outlet": "Studio Tamani",
+   "lang": "French",
+   "region": "africa",
+   "url": "https://www.studiotamani.org/feed"
+  },
+  {
+   "outlet": "Mada Masr",
+   "lang": "English",
+   "region": "mena",
+   "url": "https://www.madamasr.com/en/feed/"
+  },
+  {
+   "outlet": "Middle East Eye",
+   "lang": "English",
+   "region": "mena",
+   "url": "https://www.middleeasteye.net/rss"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "lang": "English",
+   "region": "mena",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+   "outlet": "RNZ Pacific",
+   "lang": "English",
+   "region": "oceania",
+   "url": "https://www.rnz.co.nz/rss/pacific.xml"
+  },
+  {
+   "outlet": "ABC Regional",
+   "lang": "English",
+   "region": "oceania",
+   "url": "https://www.abc.net.au/news/feed/8057540/rss.xml"
+  },
+  {
+   "outlet": "CBC Indigenous",
+   "lang": "English",
+   "region": "americas",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-Indigenous"
+  },
+  {
+   "outlet": "New York Times",
+   "lang": "English",
+   "region": "world",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+  },
+  {
+   "outlet": "The New Humanitarian",
+   "lang": "English",
+   "region": "world",
+   "url": "https://www.thenewhumanitarian.org/rss/all.xml"
+  }
+ ]
+}

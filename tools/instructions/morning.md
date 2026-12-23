@@ -44,7 +44,8 @@ This paper is the morning snapshot of a live story list. An hourly live desk kee
 - Older live stories follow NO REPEATS as usual.
 - IDs: give every main story, "missing", "Around the world", Switzerland, Lausanne & Vaud, Colombia, business and science item an "id": 3–6 lowercase words joined by hyphens naming the event, e.g. "yemen-saada-prison-strike". When a story or item is the same event as one in live/briefing.json, reuse that id exactly, so the app shows it as the same story with its history. Never give two different events the same id.
 - On a continuing story, set "whats_new" to one sentence on the latest development when it is new since the live version. Do not write "published", "updated" or "updates": tools/live.py fills them in.
-- Keep "kind", "connection" and "marks" from the live version when you reuse its id, and correct them if your reading shows they are wrong.
+- Keep "kind", "connection", "marks" and "contrast" from the live version when you reuse its id, and correct them if your reading shows they are wrong. A connection's or a mark's "words" must still appear exactly once in the facts you write.
+- Follow live.md on CONTRAST (add one to a main story where sides truly answer each other), on views that say what someone claims and never describe the coverage, and on HEADLINES AND LANGUAGE.
 - If live/briefing.json is missing, carry on and say so in "gaps".
 
 SUB-REGION SWEEP (every day, as part of reading all the sources)

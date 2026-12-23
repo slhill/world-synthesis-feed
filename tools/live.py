@@ -8,6 +8,8 @@ The live desk and the morning paper edit live/briefing.json, then run one of:
   python3 tools/live.py adopt <date> [<published>]
                                         merge the morning paper <date>/briefing.json into
                                         the live list (gives its stories ids), then finish
+  python3 tools/live.py people <file>   add the daily people's run (stories about people, a
+                                        follow-up, connections) from a file, then finish
   python3 tools/live.py check           only check; changes nothing
 
 All commands print what they did. On any error they print it, change nothing and exit 1.
@@ -24,7 +26,8 @@ the desk never has to get them right by hand:
   - an item whose content changed gets updated = now;
   - when a story's whats_new changes, the old one moves into "updates" (newest first, 8 at most).
 Stories not updated for RETIRE_HOURS move to archive/<date>.json; short items are dropped
-after ITEM_HOURS (the morning papers keep them).
+after ITEM_HOURS (the morning papers keep them). Stories about people stay LIFE_HOURS, and the
+newest LIFE_KEEP of them up to LIFE_MAX_HOURS, so the list is never without one.
 """
 import copy
 import datetime as dt
@@ -43,9 +46,14 @@ ARCHIVE = os.path.join(ROOT, 'archive')
 INDEX = os.path.join(ROOT, 'index.json')
 
 RETIRE_HOURS = 36       # a story nobody has updated for this long leaves the live list
+LIFE_HOURS = 48         # a story about people, or a follow-up, stays this long…
+LIFE_KEEP = 3           # …and the newest few stay on until others replace them…
+LIFE_MAX_HOURS = 96     # …but never longer than this
+MIN_OPENED = 8          # articles the daily people's run must open and judge before it may publish
 ITEM_HOURS = 36         # short items (roundup, business, science…) are kept this long
 PANEL_HOURS = 72        # Swiss, Lausanne & Vaud and Colombia items move more slowly
-MAX_STORIES = 30
+MAX_STORIES = 30        # news stories; stories about people and follow-ups come on top
+MAX_SPECIAL = 10
 MAX_UPDATES = 8
 IMAGE_DAYS = 14         # photos no longer used are deleted after this many days
 
@@ -53,7 +61,7 @@ ITEM_LISTS = ['missing', 'business', 'science', 'roundup', 'swiss', 'local', 'co
 PANELS = {'swiss', 'local', 'colombia'}
 # Not news: changing these does not mark a story as updated (re-ranking, a new photo or map, its region,
 # a mark on words already there, a connection to another story).
-TIME_KEYS = {'published', 'updated', 'updates', 'corrected', 'score', 'image', 'place', 'region', 'kind', 'marks', 'connection'}
+TIME_KEYS = {'published', 'updated', 'updates', 'corrected', 'score', 'image', 'place', 'region', 'kind', 'marks', 'connection', 'contrast'}
 MARK_KINDS = {'disputed', 'told', 'unknown'}
 HEADLINES = 6           # the biggest stories open the list; a story about people comes after them
 # The world regions the app balances the big stories across and colours stories by.
@@ -154,10 +162,46 @@ def check_notes(it, label, ids):
     return errs
 
 
+def check_contrast(it, label):
+    """Two or three sides that say different things, short enough for one line each on a story's card."""
+    c = it.get('contrast')
+    if c is None:
+        return []
+    if not isinstance(c, list) or not 2 <= len(c) <= 3:
+        return [f'{label}: "contrast" needs two or three sides']
+    errs = []
+    for side in c:
+        who, says = side.get('who') or '', side.get('says') or ''
+        if not who or len(who) > 28:
+            errs.append(f'{label}: a contrast\'s "who" must be 1–28 characters ("{who}")')
+        if not says or len(says) > 90:
+            errs.append(f'{label}: a contrast\'s "says" must be 1–90 characters ("{says}" has {len(says)})')
+    return errs
+
+
+# Openings that describe coverage instead of saying what someone holds.
+EMPTY_VIEW = re.compile(r'^\W*(stress(es)?|reports?|leads?|frames?|headlines?|notes?|highlights?|carries|relies|track|focus(es)?)\b', re.I)
+
+
+def empty_views(live, before):
+    """Views in new or changed stories that seem to describe coverage; printed as a reminder, never an error."""
+    old = {s.get('id'): json.dumps(s.get('views')) for s in before.get('stories') or []}
+    return [f'{s["id"]}: {v.get("who", "")} {v.get("view", "")[:70]}…'
+            for s in live['stories'] if old.get(s.get('id')) != json.dumps(s.get('views'))
+            for v in s.get('views') or [] if EMPTY_VIEW.match(v.get('view') or '')]
+
+
 def big_news_first(live):
-    """The biggest stories open the list: a story about people placed among them moves just below."""
-    news = [s for s in live['stories'] if s.get('kind') != 'life'][:HEADLINES]
-    live['stories'] = news + [s for s in live['stories'] if not any(s is n for n in news)]
+    """The biggest stories open the list; stories about people and follow-ups are spread among the rest,
+    the first one just below the headlines and never two in a row while news is left to part them."""
+    news = [s for s in live['stories'] if not s.get('kind')]
+    special = [s for s in live['stories'] if s.get('kind')]
+    out, rest = news[:HEADLINES], news[HEADLINES:]
+    while special:
+        out.append(special.pop(0))
+        out += rest[:2]
+        rest = rest[2:]
+    live['stories'] = out + rest
 
 
 def drop_dead_connections(live):
@@ -202,13 +246,14 @@ def check(live, strict=True):
                     errs.append(f'{label}: needs "facts"')
                 if not it.get('links'):
                     errs.append(f'{label}: needs at least one entry in "links"')
-                if it.get('kind') not in (None, 'life'):
-                    errs.append(f'{label}: "kind" can only be "life" (a story about people); leave it out otherwise')
-                if it.get('kind') == 'life':
+                errs += check_contrast(it, label)
+                if it.get('kind') not in (None, 'life', 'followup'):
+                    errs.append(f'{label}: "kind" can only be "life" (a story about people) or "followup"; leave it out otherwise')
+                if it.get('kind'):
                     if it.get('score') is not None:
-                        errs.append(f'{label}: a story about people has no "score"')
+                        errs.append(f'{label}: a story about people or a follow-up has no "score"')
                     if strict and not it.get('place'):
-                        errs.append(f'{label}: a story about people needs a "place"')
+                        errs.append(f'{label}: a story about people or a follow-up needs a "place"')
             else:
                 if not it.get('text'):
                     errs.append(f'{label}: needs "text"')
@@ -230,8 +275,11 @@ def check(live, strict=True):
     for where in ['stories'] + ITEM_LISTS:
         for it in live.get(where) or []:
             errs += check_notes(it, f'{where} ({it.get("id")})', ids)
-    if len(live['stories']) > MAX_STORIES:
-        errs.append(f'{len(live["stories"])} stories; keep at most {MAX_STORIES} (drop or merge the weakest)')
+    special = sum(1 for s in live['stories'] if s.get('kind'))
+    if len(live['stories']) - special > MAX_STORIES:
+        errs.append(f'{len(live["stories"]) - special} news stories; keep at most {MAX_STORIES} (drop or merge the weakest)')
+    if special > MAX_SPECIAL:
+        errs.append(f'{special} stories about people and follow-ups; keep at most {MAX_SPECIAL} (drop the oldest)')
     return errs
 
 
@@ -280,9 +328,16 @@ def stamp(live, before, now, log):
 def retire(live, now, log):
     t_now = parse(now)
     keep, gone = [], []
-    for s in live['stories']:
+
+    def age(s):
         t = parse(s.get('updated') or s.get('published') or now)
-        (gone if t and (t_now - t).total_seconds() > RETIRE_HOURS * 3600 else keep).append(s)
+        return (t_now - t).total_seconds() / 3600 if t else 0
+    stay = sorted((s for s in live['stories'] if s.get('kind') == 'life'), key=age)[:LIFE_KEEP]
+    for s in live['stories']:
+        limit = RETIRE_HOURS
+        if s.get('kind'):
+            limit = LIFE_MAX_HOURS if any(s is x for x in stay) else LIFE_HOURS
+        (gone if age(s) > limit else keep).append(s)
     live['stories'] = keep
     retired_missing = []
     for key in ITEM_LISTS:
@@ -384,6 +439,11 @@ def finish(live, now=None, quiet=False, strict=True):
             print(f'  short items dropped (older than {ITEM_HOURS}/{PANEL_HOURS} h): {len(log["dropped"])}')
         if removed:
             print(f'  unused photos deleted: {", ".join(removed)}')
+        weak = empty_views(live, before)
+        if weak:
+            print('  These views seem to describe coverage. Say what each side claims or argues, or drop the view, then finish again:')
+            for w in weak:
+                print('   -', w)
     return live
 
 
@@ -465,6 +525,42 @@ def adopt(date, now=None, at=None):
     finish(live, now, strict=False)
 
 
+# ---------- the daily people's run ----------
+
+def people(path):
+    """Adds {"considered": [...], "stories": [...], "connections": {id: connection}} to the live list."""
+    doc = load(path)
+    live = load(LIVE_JSON)
+    errs = []
+    if not doc or not live:
+        errs.append(f'{path if not doc else LIVE_JSON} not found')
+    else:
+        opened = {c.get('url') for c in doc.get('considered') or []
+                  if str(c.get('url', '')).startswith('http') and c.get('verdict') and c.get('opened') is True}
+        if len(opened) < MIN_OPENED:
+            errs.append(f'"considered" lists {len(opened)} different articles opened and judged; read at least {MIN_OPENED}, '
+                        'whether or not any is good enough to publish')
+        for s in doc.get('stories') or []:
+            if s.get('kind') not in ('life', 'followup'):
+                errs.append(f'{s.get("id")}: "kind" must be "life" or "followup"')
+        items = {it.get('id'): it for k in ['stories'] + ITEM_LISTS for it in live.get(k) or []}
+        for i in doc.get('connections') or {}:
+            if i not in items:
+                errs.append(f'connection on "{i}": no such story in the live list')
+    if errs:
+        print('Not published. Fix these and run it again:')
+        for e in errs:
+            print('  -', e)
+        sys.exit(1)
+    for i, link in (doc.get('connections') or {}).items():
+        items[i]['connection'] = link
+    new = doc.get('stories') or []
+    ids = {s.get('id') for s in new}
+    # Newest first; finish() then spreads them below the headlines.
+    live['stories'] = new + [s for s in live['stories'] if s.get('id') not in ids]
+    finish(live)
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     if cmd == 'check':
@@ -478,6 +574,9 @@ def main():
             print('Not published: live/briefing.json not found')
             sys.exit(1)
         finish(live)
+        return
+    if cmd == 'people' and len(sys.argv) > 2:
+        people(sys.argv[2])
         return
     if cmd == 'adopt' and len(sys.argv) > 2:
         adopt(sys.argv[2], at=sys.argv[3] if len(sys.argv) > 3 else None)

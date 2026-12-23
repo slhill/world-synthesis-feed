@@ -26,17 +26,18 @@ Who writes what:
 
 - **The live desk, hourly around the clock** (a cloud scheduled task, at :06 past each hour except 05 and 06 Zurich, when the morning paper runs): reads the wire and outlets in every region, follows developing stories, adds significant new ones, re-ranks the list and publishes it. No PDF and no email.
 - **The morning paper, 05:36 Zurich** (a cloud scheduled task): the full sweep of every region. It writes the day's paper (`<date>/briefing.json` and the six-page PDF), reusing the ids of live stories it continues, emails the PDF, then merges the paper into the live list with `python3 tools/live.py adopt <date>`.
-- **The wire, every 10 minutes**: the publish workflow polls the outlets in `site/wire-feeds.json` and serves `wire.json`. Nothing is committed for it.
+- **The people's run, 04:20 Zurich** (a cloud scheduled task): the slow part. It reads two days of features, society and obituary headlines (`features.json`), opens at least a dozen articles, adds one to three stories about how people live (`"kind": "life"`) and one follow-up on a story that dropped out of the news (`"kind": "followup"`), and marks connections the reporting itself makes. It publishes with `python3 tools/live.py people <file>`.
+- **The wire, every 10 minutes**: the publish workflow polls the outlets in `site/wire-feeds.json` and serves `wire.json`, and those in `site/features-feeds.json` as `features.json`. Nothing is committed for it.
 
 The live desk gives stories photos with `python3 tools/photo.py <story-id> "<Wikipedia article>" …`, which takes the article's lead photo only if Wikimedia Commons shows it is public domain or Creative Commons, and records the credit. A new photo does not mark a story as updated.
 
 After `finish`, the live desk translates new and changed stories and items with `python3 tools/translate.py todo` / `set` (see its header). A story whose English has changed since it was translated shows in English until it is translated again.
 
-Both tasks finish with `python3 tools/live.py finish` (run by `adopt`), which fills in ids and times by comparing with the last published version, keeps each story's history of developments, retires stories nobody has updated for 36 hours (short items after 36 hours, Swiss, Vaud and Colombia items after 72), deletes unused photos after 14 days, checks every story has sources, and points `index.json` at the new version. It refuses to publish a list with errors.
+Both tasks finish with `python3 tools/live.py finish` (run by `adopt`), which fills in ids and times by comparing with the last published version, keeps each story's history of developments, retires stories nobody has updated for 36 hours (stories about people after 48, the newest three after 96; short items after 36 hours, Swiss, Vaud and Colombia items after 72), deletes unused photos after 14 days, checks every story has sources, and points `index.json` at the new version. It refuses to publish a list with errors.
 
 Each day's folder is that day's morning paper and stays as it was published.
 
-The two cloud tasks' instructions are in `tools/instructions/` (`morning.md`, `live.md`); each task's own prompt only points at its file and adds the private delivery address. Change the instructions here, by commit; the tasks read them fresh on every run. The publish workflow never lets a run change them.
+The two cloud tasks' instructions are in `tools/instructions/` (`morning.md`, `live.md`, `people.md`); each task's own prompt only points at its file and adds the private delivery address. Change the instructions here, by commit; the tasks read them fresh on every run. The publish workflow never lets a run change them.
 
 ### Live fields in briefing.json
 

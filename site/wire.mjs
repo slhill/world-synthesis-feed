@@ -8,7 +8,9 @@
 // The previous wire.json (WIRE_PREV, a URL or a path) is merged in so first-seen
 // times survive between runs; items older than KEEP_HOURS drop out.
 //
-// Usage: node site/wire.mjs <output path>. Never fails the build: a feed that
+// Usage: node site/wire.mjs <output path> [features]. With "features" it reads features-feeds.json
+// instead (features, society, culture and obituary pages) and keeps two days of them, for the
+// daily people's run. Never fails the build: a feed that
 // errors is skipped, and if nothing at all can be fetched the previous wire is kept.
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -18,15 +20,17 @@ import { fileURLToPath } from 'node:url';
 import { XMLParser } from 'fast-xml-parser';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const OUT = process.argv[2] ?? join(HERE, '..', 'wire.json');
-const PREV = process.env.WIRE_PREV ?? 'https://slhill.github.io/world-synthesis-feed/wire.json';
-const KEEP_HOURS = 36;
-const MAX_ITEMS = 500;
-const PER_FEED = 12; // newest items taken from each feed per poll
+const FEATURES = process.argv[3] === 'features';
+const NAME = FEATURES ? 'features' : 'wire';
+const OUT = process.argv[2] ?? join(HERE, '..', `${NAME}.json`);
+const PREV = process.env.WIRE_PREV ?? `https://slhill.github.io/world-synthesis-feed/${NAME}.json`;
+const KEEP_HOURS = FEATURES ? 60 : 36;
+const MAX_ITEMS = FEATURES ? 700 : 500;
+const PER_FEED = FEATURES ? 20 : 12; // newest items taken from each feed per poll
 const TIMEOUT_MS = 12000;
 const UA = 'Mozilla/5.0 (compatible; WorldSynthesisWire/1.0; +https://slhill.github.io/world-synthesis-feed/about/)';
 
-const { feeds } = JSON.parse(readFileSync(join(HERE, 'wire-feeds.json'), 'utf8'));
+const { feeds } = JSON.parse(readFileSync(join(HERE, `${NAME}-feeds.json`), 'utf8'));
 const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@', textNodeName: '#text', trimValues: true });
 
 const now = Date.now();
@@ -154,7 +158,7 @@ results.forEach((r, i) => {
 });
 
 if (!ok && prev) {
-  console.warn('wire: no feed could be fetched; keeping the previous wire');
+  console.warn(NAME + ': no feed could be fetched; keeping the previous wire');
   writeFileSync(OUT, JSON.stringify(prev));
   process.exit(0);
 }
@@ -174,4 +178,4 @@ const items = [...byId.values()]
   .slice(0, MAX_ITEMS);
 
 writeFileSync(OUT, JSON.stringify({ updated: iso(now), feeds: ok, items }));
-console.log(`wire: ${items.length} items from ${ok}/${feeds.length} feeds${failed.length ? `; failed: ${failed.join(', ')}` : ''}`);
+console.log(`${NAME}: ${items.length} items from ${ok}/${feeds.length} feeds${failed.length ? `; failed: ${failed.join(', ')}` : ''}`);

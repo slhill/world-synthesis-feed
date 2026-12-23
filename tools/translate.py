@@ -44,7 +44,7 @@ EDITION_KEYS = ['tagline', 'coverage', 'coverage_note', 'ear_left']
 # of outlets and photo credits, country names the maps look up, map coordinates).
 SKIP = {'id', 'published', 'updated', 'corrected', 'region', 'score', 'url', 'file', 'lang', 'outlet', 'credit', 'countries',
         'highlight', 'secondary', 'lon', 'lat', 'span', 'color', 'json', 'time', 'source', 'date',
-        'kind', 'to', 'claimed', 'value', 'mark', 'total', 'majority', 'seats', 'y', 'asof', 'change', 'series'}
+        'kind', 'followup_of', 'to', 'claimed', 'value', 'mark', 'total', 'majority', 'seats', 'y', 'asof', 'change', 'series'}
 # The app picks a region colour from these English fields, so the translated copy keeps them in "_en".
 REGION_KEYS = ['kicker', 'where', 'who', 'field', 'title']
 
