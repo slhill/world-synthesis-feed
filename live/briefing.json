@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-23",
-  "updated": "2026-12-23T05:48:00Z"
+  "updated": "2026-12-23T06:09:00Z"
  },
  "stories": [
   {
@@ -554,7 +554,13 @@
     }
    ],
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "image": {
+    "file": "images/kyiv-missile-strike-eve-of-holiday-truce.jpg",
+    "caption": "Kiev, la maison aux Chimères (2019)",
+    "credit": "Wikipedro / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Kiev,_la_maison_aux_Chimères.jpg"
+   }
   },
   {
    "id": "beirut-port-blast-indictment-bitar-warrants",
@@ -5388,103 +5394,6 @@
     "credit": "Christian David / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Sion depuis Nax - 2022.jpg"
    }
-  },
-  {
-   "id": "galaxus-customer-data-blackmail",
-   "where": "Cybercrime",
-   "text": "Hackers claim data on 450,000 Digitec Galaxus customers and threaten to publish it at Christmas unless paid.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/galaxus-victime-de-chantage-par-des-cybercriminels",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Hackers threaten to publish data of 450,000 Galaxus customers",
-   "place": {
-    "lon": 8.54,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 5,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "region": "home",
-   "image": {
-    "file": "images/galaxus-customer-data-blackmail.jpg",
-    "caption": "Zürich, where Galaxus is based (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "federal-council-health-cost-targets",
-   "where": "Federal Council",
-   "text": "Bern capped growth in mandatory-insurance spending at 3% a year for 2028–29.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/premiers-objectifs-en-matiere-de-couts-de-la-sante",
-     "lang": "French"
-    },
-    {
-     "outlet": "SRF",
-     "url": "https://www.srf.ch/news/schweiz/steigende-gesundheitskosten-nach-kostenbremsinitiative-bund-legt-kostenziele-bis-2028-fest",
-     "lang": "German"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Federal Council caps health-insurance spending growth at 3% a year",
-   "place": {
-    "lon": 7.45,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 4,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "region": "home",
-   "image": {
-    "file": "images/federal-council-health-cost-targets.jpg",
-    "caption": "Federal Palace, Bern (archive photo)",
-    "credit": "Flooffy / Wikimedia Commons, CC BY 2.0",
-    "source": "Bundeshaus Bern 2009, Flooffy.jpg"
-   }
-  },
-  {
-   "id": "blatten-extra-federal-aid",
-   "where": "Valais",
-   "text": "Bern proposes CHF 59–66m in extra aid for Blatten, buried by a glacier collapse.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/aide-federale-extraordinaire-de-59-a-66-millions-pour-blatten",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Bern proposes CHF 59–66m in extra aid for glacier-hit Blatten",
-   "place": {
-    "lon": 7.82,
-    "lat": 46.42,
-    "label": "Blatten",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "region": "home",
-   "image": {
-    "file": "images/blatten-extra-federal-aid.jpg",
-    "caption": "The Lötschental valley (archive photo)",
-    "credit": "Johnw / Wikimedia Commons, public domain",
-    "source": "Lötschental.jpg"
-   }
   }
  ],
  "local": [
@@ -5778,67 +5687,6 @@
     "caption": "Vevey on Lake Geneva (archive photo)",
     "credit": "Foto-Falk / Wikimedia Commons, CC BY 3.0",
     "source": "Vevey with Lake of Geneva and mountains.jpg"
-   }
-  },
-  {
-   "id": "tl-cyberattack-customer-data-stolen",
-   "where": "Transport",
-   "text": "tl says customer identities and subscription data were stolen in its cyberattack, but no bank data.",
-   "links": [
-    {
-     "outlet": "LFM",
-     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/cyberattaque-au-tl-des-donnees-clients-ont-ete-volees/",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "tl says customer identities were stolen in cyberattack, no bank data",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 2,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "region": "home",
-   "image": {
-    "file": "images/tl-cyberattack-customer-data-stolen.jpg",
-    "caption": "Lausanne (archive photo)",
-    "credit": "Luckydes / Wikimedia Commons, CC BY-SA 3.0",
-    "source": "Man lion's city DD.jpg"
-   }
-  },
-  {
-   "id": "lausanne-renens-tram-50000-passengers",
-   "where": "Tram",
-   "text": "The new Lausanne–Renens tram carried 50,000 passengers in its first three days.",
-   "links": [
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/actualite/articles/tram-lausannois-un-retour-tres-attendu-des-reglages-encore-en-cours",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "New Lausanne–Renens tram carries 50,000 passengers in three days",
-   "place": {
-    "lon": 6.59,
-    "lat": 46.54,
-    "label": "Renens",
-    "span": 2,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "region": "home",
-   "image": {
-    "file": "images/lausanne-renens-tram-50000-passengers.jpg",
-    "caption": "Public transport in the Lausanne area (archive photo)",
-    "credit": "Smiley.toerist / Wikimedia Commons, CC BY-SA 4.0"
    }
   }
  ],
@@ -6249,68 +6097,6 @@
     "file": "images/us-senate-rejects-morris-colombia-ambassador.jpg",
     "caption": "The US Capitol, seat of the Senate (archive photo)",
     "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "de-la-espriella-powers-restructure-state",
-   "where": "Government",
-   "text": "Congress gave President De la Espriella six months to merge or abolish state agencies; a senator will sue.",
-   "links": [
-    {
-     "outlet": "El Colombiano",
-     "url": "https://www.elcolombiano.com/colombia/politica/10-claves-para-entender-que-podra-hacer-de-la-espriella-con-los-poderes-que-le-dio-el-congreso-OD45025308",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "Congress gives De la Espriella six months to merge or abolish state agencies",
-   "place": {
-    "lon": -74.07,
-    "lat": 4.71,
-    "label": "Bogotá",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "region": "americas",
-   "image": {
-    "file": "images/de-la-espriella-powers-restructure-state.jpg",
-    "caption": "A street in Bogotá (archive photo)",
-    "credit": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons, CC BY-SA 2.0",
-    "source": "Bogota, Colombia (36668708290).jpg"
-   }
-  },
-  {
-   "id": "colombia-el-nino-december-heat-records",
-   "where": "Climate",
-   "text": "El Niño heat broke December records: 41.2°C in Natagaima, 33.1°C in Medellín.",
-   "links": [
-    {
-     "outlet": "El Colombiano",
-     "url": "https://www.elcolombiano.com/tendencias/echenle-agua-al-sol-memes-divertidos-calor-colombia-bogota-OG45075812",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-20T06:07:00Z",
-   "title": "El Niño heat breaks December records in Colombia",
-   "place": {
-    "lon": -75.2,
-    "lat": 3.9,
-    "label": "Natagaima",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "region": "americas",
-   "image": {
-    "file": "images/colombia-el-nino-december-heat-records.jpg",
-    "caption": "Barranquilla (archive photo)",
-    "credit": "Jdvillalobos / Wikimedia Commons, CC BY 3.0",
-    "source": "Antigua Aduana de Barranquilla.jpg"
    }
   },
   {
