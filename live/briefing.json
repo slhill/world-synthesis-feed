@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-22",
-  "updated": "2026-12-22T23:07:00Z"
+  "updated": "2026-12-23T00:08:00Z"
  },
  "stories": [
   {
@@ -227,11 +227,11 @@
    "score": 28,
    "kicker": "Europe · Serbia",
    "status": "Developing",
-   "title": "Merz says Serbia's Barič blast is 'practically obviously' tied to Ukraine war",
+   "title": "Western officials suspect drones in Serbia's Barič blasts that killed 20",
    "dek": "If the US intelligence claim holds, a Russian sabotage attack would have hit Moscow's closest partner in Europe.",
-   "whats_new": "Germany's Merz said a link to the war in Ukraine was 'practically obvious', Eurojust experts joined the inquiry and Russia asked to take part.",
+   "whats_new": "On Tuesday the New York Times reported that Western intelligence officials suspect drones were used in the Barič blasts, possibly on Russian orders; the Kremlin called it baseless.",
    "facts": [
-    "German Chancellor Friedrich Merz said on Tuesday that the link between the 12 December explosions at the Prva Iskra explosives plant in Barič and Russia's war in Ukraine was \"practically obvious\", though unconfirmed. The New York Times reported on 19 December that US intelligence believes Russia's GRU caused the blasts; no evidence has been published. The European Commission voiced \"deep concern\" and Eurojust experts have arrived to help Serbian prosecutors, who are examining whether a device was planted. A Serbian emergency official says the plant's director appeared disoriented on the night.",
+    "The New York Times reported on Tuesday that Western intelligence officials suspect drones may have been used in the 12 December explosions at the Prva Iskra explosives plant in Barič, possibly on Russian orders; the officials called the evidence preliminary. The Times had reported on 19 December that US intelligence believes Russia's GRU was behind the blasts, and German Chancellor Friedrich Merz said the link to the war in Ukraine was \"practically obvious\", though unconfirmed. The European Commission voiced \"deep concern\" and Eurojust experts are helping Serbian prosecutors, who are examining whether a device was planted.",
     "The death toll rose to 20 on Tuesday, Interior Minister Ivica Dačić said, with more than 1,700 injured; the EU has pledged €60 million in aid. Romanian media report the plant was due to ship 16 tonnes of explosives to a Czech firm that supplies Ukraine. In Belgrade, Russian minister Maxim Reshetnikov called the claims an \"information attack\" and said Moscow expects to join any probe that includes third countries; Romania's prosecutors are checking a link to a sabotage attempt in Brașov. Serbia, run by a caretaker government, elects a new president on Sunday."
    ],
    "views": [
@@ -287,6 +287,11 @@
    ],
    "links": [
     {
+     "outlet": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/drones-suspected-in-deadly-explosion-at-serbian-arms-factory-on-russias-orders-report/4167914",
+     "title": "Drones suspected in deadly explosion at Serbian arms factory on Russia's orders: Report"
+    },
+    {
      "outlet": "blue News (Keystone-SDA)",
      "url": "https://www.bluewin.ch/en/news/merz-explosion-in-serbia-likely-linked-to-the-war-in-ukraine-li.3724856"
     },
@@ -298,11 +303,6 @@
      "outlet": "B92",
      "url": "https://www.b92.net/english/society/295087/new-york-times-russian-military-intelligence-behind-explosions-in-baric/vest",
      "title": "New York Times: Russian military intelligence behind explosions in Barič"
-    },
-    {
-     "outlet": "Euronews",
-     "url": "https://euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
-     "title": "Death toll from Serbian explosives factory blasts climbs to 20, interior minister says"
     }
    ],
    "place": {
@@ -341,8 +341,12 @@
     "credit": "Photo: Bjoertvedt / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-21T13:08:00Z",
-   "updated": "2026-12-22T11:07:00Z",
+   "updated": "2026-12-23T00:08:00Z",
    "updates": [
+    {
+     "time": "2026-12-22T11:07:00Z",
+     "text": "Germany's Merz said a link to the war in Ukraine was 'practically obvious', Eurojust experts joined the inquiry and Russia asked to take part."
+    },
     {
      "time": "2026-12-21T13:08:00Z",
      "text": "On Monday, European investigators were reported to be joining Serbia's inquiry as a Bloomberg report, relayed by Meduza, said US intelligence suspects Russia's GRU; neither Belgrade nor Moscow has confirmed it."
@@ -2752,21 +2756,22 @@
    "id": "starship-flight-16-scrubbed-china-launch",
    "field": "Space",
    "where": "United States · China",
-   "title": "SpaceX catches Starship booster and sends ship into orbit on Flight 16",
-   "text": "SpaceX launched Starship from Texas on Monday and caught the Super Heavy booster at the tower, the first catch of the V3 booster; the ship reached orbit and began releasing 24 Starlink V3 satellites. A ship catch is planned for Tuesday only if systems check out.",
+   "title": "SpaceX catches both Starship stages at the tower for the first time",
+   "text": "SpaceX's Flight 16 ended with the Super Heavy booster caught at the Texas tower on Monday and the ship, after a night in orbit, caught at the same tower a day later: the first recovery of both stages. SpaceX says the stages are in good shape and will fly again; no reflight date has been given.",
    "links": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+     "title": "SpaceX recovered Starship and its booster together for the first time"
+    },
     {
      "outlet": "Via Satellite",
      "url": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
      "title": "SpaceX catches Super Heavy booster and sends Starship to orbit"
-    },
-    {
-     "outlet": "The Hindu (AP)",
-     "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
     }
    ],
    "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T23:07:00Z",
+   "updated": "2026-12-23T00:08:00Z",
    "place": {
     "lon": -97.2,
     "lat": 25.99,
@@ -3477,110 +3482,6 @@
    },
    "published": "2026-12-21T12:08:00Z",
    "updated": "2026-12-21T12:08:00Z"
-  },
-  {
-   "id": "egypt-mohamed-mounir-dies-72",
-   "where": "Egypt",
-   "region": "mena",
-   "title": "Egyptian singer Mohamed Mounir dies at 72 after two weeks in intensive care",
-   "text": "Mounir, one of Egypt's best-known singers, died on the morning of Monday 21 December, according to Egyptian media, with a funeral set for Monday at the Police Mosque in Sheikh Zayed. He had been moved to intensive care on 6 December with a respiratory crisis; President el-Sisi had asked for regular medical updates.",
-   "links": [
-    {
-     "outlet": "Ahram Online",
-     "url": "https://english.ahram.org.eg/News/585196.aspx",
-     "title": "El-Sisi seeks medical update on Mohamed Mounir, directs best possible care for singer"
-    }
-   ],
-   "place": {
-    "lon": 31.24,
-    "lat": 30.04,
-    "label": "Cairo",
-    "span": 8,
-    "highlight": [
-     "Egypt"
-    ]
-   },
-   "countries": [
-    "Egypt"
-   ],
-   "image": {
-    "file": "images/egypt-mohamed-mounir-dies-72.jpg",
-    "caption": "Cairo seen from the Cairo Tower (2013)",
-    "credit": "Wael El Sisi / Wikimedia Commons, CC BY-SA 3.0",
-    "source": "Cairo From Tower (cropped).jpg"
-   },
-   "published": "2026-12-21T11:08:00Z",
-   "updated": "2026-12-21T11:08:00Z"
-  },
-  {
-   "id": "guinea-first-senate-election-doumbouya",
-   "where": "Guinea",
-   "region": "africa",
-   "title": "Guinea holds its first Senate election, with councillors as the only voters",
-   "text": "On Sunday 20 December regional and communal councillors chose two-thirds of the senators; President Doumbouya appoints the rest. The vote follows regional elections on 29 November and May's legislative elections, which the opposition UFDG and RPG boycotted; rights groups criticise the ban on demonstrations and the suspension of several parties.",
-   "links": [
-    {
-     "outlet": "Afrique sur 7",
-     "url": "https://www.afrique-sur7.fr/elections-senatoriales-guinee-20-decembre",
-     "title": "Élections sénatoriales en Guinée : 20 décembre",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": -13.7,
-    "lat": 9.55,
-    "label": "Conakry",
-    "span": 8,
-    "highlight": [
-     "Guinea"
-    ]
-   },
-   "countries": [
-    "Guinea"
-   ],
-   "image": {
-    "file": "images/guinea-first-senate-election-doumbouya.jpg",
-    "caption": "Conakry (archive photo)",
-    "credit": "Boubacar Bila Diao Balde / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Ville de Conaky.jpg"
-   },
-   "published": "2026-12-21T11:08:00Z",
-   "updated": "2026-12-21T11:08:00Z"
-  },
-  {
-   "id": "turkey-dink-family-new-evidence-prosecutor",
-   "where": "Turkey",
-   "region": "mena",
-   "title": "Hrant Dink's family asks Istanbul prosecutors to open a new inquiry into his 2007 murder",
-   "text": "Lawyers for the Armenian-Turkish editor's family say audio and video analyses show the official account, that the gunman Ogün Samast fired alone, cannot be right, and submitted them to the Istanbul chief prosecutor on 14 December. Reports on Monday say the justice system has taken the file up again; the family says it wants the instigators found.",
-   "links": [
-    {
-     "outlet": "DH (Belgium)",
-     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/16/turquie-la-famille-dun-journaliste-tue-en-2007-veut-rouvrir-lenquete-KQZHSGHFSZAWNDYUJOYYJFGLIQ/",
-     "title": "Turkey: family of journalist killed in 2007 wants the inquiry reopened",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": 28.98,
-    "lat": 41.01,
-    "label": "Istanbul",
-    "span": 6,
-    "highlight": [
-     "Turkey"
-    ]
-   },
-   "countries": [
-    "Turkey"
-   ],
-   "image": {
-    "file": "images/turkey-dink-family-new-evidence-prosecutor.jpg",
-    "caption": "Istanbul (archive photo)",
-    "credit": "Hunanuk / Wikimedia Commons, CC0",
-    "source": "Historical peninsula and modern skyline of Istanbul.jpg"
-   },
-   "published": "2026-12-21T11:08:00Z",
-   "updated": "2026-12-21T11:08:00Z"
   },
   {
    "id": "spain-pp-vox-deal-cortes-presidencies",
@@ -4425,44 +4326,6 @@
     "credit": "Johnw / Wikimedia Commons, public domain",
     "source": "Lötschental.jpg"
    }
-  },
-  {
-   "id": "wawrinka-farewell-geneva-palexpo",
-   "where": "Geneva",
-   "region": "home",
-   "title": "Wawrinka bids farewell at Geneva's Palexpo with Federer, Murray and Monfils",
-   "text": "Stan Wawrinka ended his career on Saturday evening with an exhibition night called \"One Last Backhand\" at Palexpo in Geneva, joined by Roger Federer, Andy Murray and Gaël Monfils for singles and doubles matches. Proceeds go to the Fondation Leman Hope and the Roger Federer Foundation, and the Swiss public broadcaster SSR carried it live.",
-   "links": [
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/articles/wawrinka-tirera-sa-reverence-le-19-decembre-avec-federer",
-     "lang": "French",
-     "title": "Wawrinka to bow out on 19 December with Federer"
-    },
-    {
-     "outlet": "Palexpo",
-     "url": "https://www.palexpo.ch/?p=65188",
-     "title": "One Last Backhand – Stan Wawrinka's farewell night"
-    }
-   ],
-   "place": {
-    "lon": 6.115,
-    "lat": 46.235,
-    "label": "Palexpo, Geneva",
-    "span": 8,
-    "highlight": [
-     "Switzerland"
-    ],
-    "secondary": []
-   },
-   "image": {
-    "file": "images/wawrinka-farewell-geneva-palexpo.jpg",
-    "caption": "Geneva from the air (2005)",
-    "credit": ":fr:Utilisateur:Stéphane_Pecorini / Wikimedia Commons, CC BY-SA 2.0",
-    "source": "Geneve 2005 001 Ork.ch.jpg"
-   },
-   "published": "2026-12-19T23:07:00Z",
-   "updated": "2026-12-19T23:07:00Z"
   }
  ],
  "local": [
