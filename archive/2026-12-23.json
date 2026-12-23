@@ -328,7 +328,265 @@
     "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Midtown Manhattan Skyline 004 (cropped).jpg"
    }
+  },
+  {
+   "id": "imamoglu-prosecutor-seeks-2520-years",
+   "score": 22,
+   "kicker": "Europe · Turkey",
+   "status": "Verdict hearing 4 Jan",
+   "title": "Prosecutor seeks up to 2,520 years for Istanbul's jailed mayor",
+   "facts": [
+    "In a 1,234-page final opinion filed on Monday, the prosecutor asked for up to 2,520 years in prison for Ekrem İmamoğlu, or 377 years once concurrent-sentence rules apply, calling him the leader of a criminal organisation guilty of fraud, bid-rigging, bribery, extortion and money laundering; he denies wrongdoing. The case covers 155 acts and 436 defendants, 37 detained. The prosecutor asked for four journalists to be acquitted. Defence responses and the verdict hearing open on 4 January."
+   ],
+   "views": [
+    {
+     "who": "Turkish opposition press (Cumhuriyet):",
+     "view": "attributes the \"leader\" charge firmly to the prosecution and lists the acquittals sought.",
+     "links": [
+      {
+       "outlet": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/ibb-davasinda-yeni-gelisme-savci-esas-hakkinda-1234-sayfalik-mutalaayi-dosyaya-sundu-2567001",
+       "title": "Prosecutor files 1,234-page opinion in İBB case",
+       "lang": "Turkish"
+      }
+     ]
+    },
+    {
+     "who": "Independent left press (Bianet):",
+     "view": "sets the case beside Erdoğan's year-end attack on the opposition.",
+     "links": [
+      {
+       "outlet": "Bianet",
+       "url": "https://bianet.org/haber/erdogan-2026-yi-kapatti-326523",
+       "title": "Erdoğan closes 2026",
+       "lang": "Turkish"
+      }
+     ]
+    },
+    {
+     "who": "Pro-government press (Daily Sabah):",
+     "view": "has long framed the case as a crime ring run from the municipality.",
+     "links": [
+      {
+       "outlet": "Daily Sabah",
+       "url": "https://www.dailysabah.com/politics/legislation/indictment-completed-in-imamoglu-linked-crime-ring-probe/amp"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Cumhuriyet",
+     "url": "https://www.cumhuriyet.com.tr/siyaset/ibb-davasinda-yeni-gelisme-savci-esas-hakkinda-1234-sayfalik-mutalaayi-dosyaya-sundu-2567001",
+     "lang": "Turkish"
+    }
+   ],
+   "place": {
+    "lon": 28.98,
+    "lat": 41.01,
+    "label": "Istanbul",
+    "span": 14,
+    "highlight": [
+     "Turkey"
+    ]
+   },
+   "stats": [
+    {
+     "value": "377 yrs",
+     "label": "sought after concurrent-sentence rules"
+    },
+    {
+     "value": "436",
+     "label": "defendants, 37 detained"
+    }
+   ],
+   "published": "2026-12-22T05:44:00Z",
+   "updated": "2026-12-22T05:44:00Z",
+   "image": {
+    "file": "../live/images/imamoglu-prosecutor-seeks-2520-years.jpg",
+    "caption": "Istanbul (archive photo)",
+    "credit": "Hunanuk / Wikimedia Commons, CC0",
+    "source": "Historical peninsula and modern skyline of Istanbul.jpg"
+   },
+   "region": "mena"
+  },
+  {
+   "id": "bangladesh-hasina-supporters-clashes-gopalganj",
+   "score": 20,
+   "kicker": "Asia · Bangladesh",
+   "status": "Return vowed by 31 Dec",
+   "title": "Bangladesh gives border guards arrest powers as Hasina vows return",
+   "whats_new": "Dhaka gave Border Guard officers magistrate powers nationwide until June as Hasina repeated that she will return by 31 December.",
+   "facts": [
+    "Bangladesh has given border-guard officers of captain rank and above magistrate powers nationwide until 19 June, letting them disperse gatherings, use force and make arrests. They are deployed in 11 districts, and bamboo poles line 72 km near Benapole to stop helicopter landings. Ousted prime minister Sheikh Hasina, sentenced to death in absentia and in exile in India, says she will return by 31 December; her camp puts last week's toll at 12 dead, officials at nine."
+   ],
+   "views": [
+    {
+     "who": "Bangladeshi press (The Daily Star editorial):",
+     "view": "blames Hasina loyalists for blockades and arson but warns that killings by security forces would create martyrs; urges proportionate force and due process.",
+     "links": [
+      {
+       "outlet": "Dawn (Daily Star via ANN)",
+       "url": "https://www.dawn.com/news/2052713"
+      }
+     ]
+    },
+    {
+     "who": "Pakistani press (Dawn, via Reuters):",
+     "view": "stresses the scale of the security build-up and the dispute over the death toll.",
+     "links": [
+      {
+       "outlet": "Dawn",
+       "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
+       "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return"
+      }
+     ]
+    },
+    {
+     "who": "Hasina's Awami League:",
+     "view": "calls it repression of a party barred from the election and claims a higher toll.",
+     "links": [
+      {
+       "outlet": "Dawn",
+       "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return"
+    }
+   ],
+   "place": {
+    "lon": 89.5,
+    "lat": 23.5,
+    "label": "Benapole–Gopalganj",
+    "span": 7,
+    "highlight": [
+     "Bangladesh"
+    ],
+    "secondary": [
+     "India"
+    ],
+    "extra": [
+     {
+      "lon": 90.41,
+      "lat": 23.81,
+      "label": "Dhaka"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "11",
+     "label": "districts with border guards deployed"
+    },
+    {
+     "value": "72 km",
+     "label": "of anti-landing poles near Benapole"
+    }
+   ],
+   "published": "2026-12-19T16:07:00Z",
+   "updated": "2026-12-22T05:44:00Z",
+   "updates": [
+    {
+     "time": "2026-12-20T17:10:00Z",
+     "text": "The toll rose to eight on Sunday as border guards moved to clear highway blockades and clashes resumed."
+    },
+    {
+     "time": "2026-12-20T01:07:00Z",
+     "text": "On Saturday, the toll in clashes between security forces and Hasina supporters in Gopalganj and Madaripur rose to seven."
+    },
+    {
+     "time": "2026-12-19T21:12:00Z",
+     "text": "On Saturday, five people were killed in clashes between security forces and Hasina supporters in Gopalganj and Madaripur."
+    }
+   ],
+   "image": {
+    "file": "../live/images/bangladesh-hasina-supporters-clashes-gopalganj.jpg",
+    "caption": "Dhaka’s business district from the air (2023)",
+    "credit": "Sifat777 / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Drone view from Kamal Atatürk Avenue.jpg"
+   },
+   "region": "asia"
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "heiban-605-malnutrition-deaths",
+   "where": "Sudan · Nuba Mountains",
+   "title": "Volunteers count 605 hunger deaths in Heiban",
+   "text": "Local volunteers in Heiban, South Kordofan, recorded 605 deaths they attribute to malnutrition in November and December: 93 pregnant and 60 breastfeeding women, 205 boys and 247 girls. An aid convoy from Nyala could not reach Kaoda, and Otoro areas have had no deliveries for weeks.",
+   "why": "If confirmed, it would be one of the deadliest hunger tolls of Sudan's war in a single locality.",
+   "evidence": "Reported by Sudan Tribune; we found no coverage by Reuters, AP, BBC or Al Jazeera English.",
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322589",
+     "title": "Local volunteers report 605 suspected malnutrition deaths in Heiban"
+    }
+   ],
+   "place": {
+    "lon": 30.7,
+    "lat": 11.2,
+    "label": "Heiban",
+    "span": 10,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "S. Sudan"
+    ]
+   },
+   "published": "2026-12-22T05:44:00Z",
+   "updated": "2026-12-22T05:44:00Z",
+   "region": "africa",
+   "no_photo": "No free photo shows Heiban; green hills elsewhere mislead on a story of hunger."
+  },
+  {
+   "id": "myanmar-junta-retakes-kanpetlet",
+   "where": "Myanmar · Chin State",
+   "title": "Junta retakes Kanpetlet after seven-month push",
+   "text": "Myanmar's military entered Kanpetlet in southern Chin State on 14 December after resistance forces, who had held the town since 2024, withdrew following a seven-month offensive with drones, airstrikes and new conscripts. Airstrikes near the town killed two civilians on 17 December, and strikes on nearby Mindat damaged more than 15 houses; resistance groups say they are counter-attacking.",
+   "why": "It is one of the junta's few territorial gains in the west after two years of losses.",
+   "evidence": "Led Myanmar Now's coverage; we found only brief mentions abroad.",
+   "links": [
+    {
+     "outlet": "Myanmar Now",
+     "url": "https://myanmar-now.org/en/news/how-myanmars-junta-recaptured-a-strategic-town-in-southern-chin-state/",
+     "title": "How Myanmar's junta recaptured a strategic town in southern Chin State"
+    }
+   ],
+   "place": {
+    "lon": 94.05,
+    "lat": 21.2,
+    "label": "Kanpetlet",
+    "span": 10,
+    "highlight": [
+     "Myanmar"
+    ],
+    "secondary": [
+     "Bangladesh",
+     "India"
+    ],
+    "extra": [
+     {
+      "lon": 93.96,
+      "lat": 21.38,
+      "label": "Mindat"
+     }
+    ]
+   },
+   "image": {
+    "file": "../live/images/mindat.jpg",
+    "caption": "Mindat, in Chin State, near Kanpetlet (2017)",
+    "credit": "Photo: Khun Kt / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-22T05:44:00Z",
+   "updated": "2026-12-22T05:44:00Z",
+   "region": "asia"
+  }
+ ]
 }
