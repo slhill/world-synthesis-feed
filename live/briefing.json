@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-23",
-  "updated": "2026-12-23T14:07:00Z"
+  "updated": "2026-12-23T16:03:00Z"
  },
  "stories": [
   {
@@ -160,7 +160,8 @@
     }
    ],
    "correction": "An earlier version said the strike in Iraq killed three Iranians; Iran has since raised its count to four.",
-   "corrected": "2026-12-23T10:33:00Z"
+   "corrected": "2026-12-23T10:33:00Z",
+   "region": "mena"
   },
   {
    "id": "peru-san-gaban-landslide-buses-23-dead",
@@ -280,7 +281,8 @@
     ]
    },
    "correction": "An earlier version said Ecuador's 86 deaths were since late November; the official count starts on 29 August.",
-   "corrected": "2026-12-23T10:33:00Z"
+   "corrected": "2026-12-23T10:33:00Z",
+   "region": "americas"
   },
   {
    "id": "drc-frn-uvira-offensive-rwanda-accused",
@@ -424,7 +426,8 @@
      "who": "FRN rebels",
      "says": "It is Burundi that has joined the war, and its troops must leave"
     }
-   ]
+   ],
+   "region": "africa"
   },
   {
    "id": "kyiv-missile-strike-eve-of-holiday-truce",
@@ -554,7 +557,8 @@
    "whats_new": "On Wednesday, the attack on Kyiv went on into the afternoon; the toll rose to two dead and at least 21 injured.",
    "correction": "An earlier headline said the missiles hit hours before the truce; the first struck on Tuesday evening, more than a day before it.",
    "corrected": "2026-12-23T12:50:00Z",
-   "no_photo": "Only archive pictures of Kyiv are free to use, and a postcard view misleads on a story about an attack."
+   "no_photo": "Only archive pictures of Kyiv are free to use, and a postcard view misleads on a story about an attack.",
+   "region": "europe"
   },
   {
    "id": "drc-bundibugyo-ebola-outbreak-13000-cases",
@@ -566,7 +570,7 @@
    "facts": [
     "Congo's Ebola outbreak, declared in May, had reached 13,392 confirmed cases and 6,710 deaths by 15 December, and 3,782 people had recovered, according to the European Centre for Disease Prevention and Control (ECDC). Its updates show between 435 and 472 new cases in each of the last three weeks. The ECDC says the true size is probably larger.",
     "Fewer contacts are being followed: 74.4% on 15 December, against an average of 81% in the three weeks to 2 December, partly because response workers are on strike in North Kivu. WHO's director-general, Tedros Adhanom Ghebreyesus, said violence is the main reason the outbreak is so severe and cited 138 attacks on health workers; a WHO bulletin lists 125 verified by 17 December.",
-    "Elsewhere in the region there is relief. On Wednesday Kenya completed 42 days without a new case; seven of its nine patients recovered. Three trials of vaccines and treatments are under way, and the first vaccine results are expected in early 2027."
+    "Elsewhere in the region there is relief. On Wednesday Kenya declared its outbreak over after 42 days without a new case; seven of its nine patients recovered. Three trials of vaccines and treatments are under way, and the first vaccine results are expected in early 2027."
    ],
    "views": [
     {
@@ -641,9 +645,9 @@
      "label": "recovered (ECDC)"
     }
    ],
-   "whats_new": "On Wednesday, Kenya completed 42 days without a new Ebola case, WHO's Africa office said.",
+   "whats_new": "On Wednesday, Kenya declared its Ebola outbreak over after 42 days without a new case.",
    "published": "2026-12-23T09:08:00Z",
-   "updated": "2026-12-23T10:37:00Z",
+   "updated": "2026-12-23T16:03:00Z",
    "trend": {
     "text": "435 to 472 new cases a week, with no clear sign of slowing",
     "what": "New confirmed Ebola cases in DR Congo, by week",
@@ -666,6 +670,10 @@
     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
    },
    "updates": [
+    {
+     "time": "2026-12-23T10:37:00Z",
+     "text": "On Wednesday, Kenya completed 42 days without a new Ebola case, WHO's Africa office said."
+    },
     {
      "time": "2026-12-23T09:08:00Z",
      "text": "On Monday, the WHO chief said violence could keep the outbreak going until vaccines and treatments are ready."
@@ -800,7 +808,8 @@
      "time": "2026-12-23T01:08:00Z",
      "text": "On Monday Judge Tarek Bitar issued his indictment in the 2020 Beirut port blast case, with arrests and warrants for former military and political figures."
     }
-   ]
+   ],
+   "region": "mena"
   },
   {
    "id": "pune-fisherman-paid-clean-river",
@@ -944,12 +953,6 @@
      "label": "militants (Pakistan) vs civilians (Kabul) killed in Paktika"
     }
    ],
-   "image": {
-    "file": "images/reko-diq-attack-pakistan-blames-india-afghanistan.jpg",
-    "caption": "Spina village in Paktika, Afghanistan (2022, archive photo)",
-    "credit": "Abdul Salam Rahimi / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "سپینۀ کلی.jpg"
-   },
    "published": "2026-12-23T05:48:00Z",
    "updated": "2026-12-23T12:49:00Z",
    "contrast": [
@@ -964,7 +967,9 @@
    ],
    "whats_new": "On Wednesday, Pakistan struck Paktika province in Afghanistan, saying it killed 19 militants while Kabul says 12 civilians died.",
    "correction": "An earlier version set India's reply against the Paktika strikes; India was answering Pakistan's claims about the Reko Diq attack.",
-   "corrected": "2026-12-23T12:50:00Z"
+   "corrected": "2026-12-23T12:50:00Z",
+   "no_photo": "No free photo shows the places struck; another village in the province misleads.",
+   "region": "asia"
   },
   {
    "id": "lebanon-hezbollah-protests-beirut-shooting",
@@ -1042,14 +1047,9 @@
     }
    ],
    "whats_new": "On Sunday 20 December a gunman killed a Hezbollah supporter after a mass rally in Beirut, and the army arrested a suspect.",
-   "image": {
-    "file": "images/lebanon-hezbollah-protests-beirut-shooting-2.jpg",
-    "caption": "The Platinum Tower in Beirut (2018)",
-    "credit": "Richardsaad75 / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg"
-   },
    "published": "2026-12-23T13:07:00Z",
-   "updated": "2026-12-23T13:07:00Z"
+   "updated": "2026-12-23T13:07:00Z",
+   "no_photo": "A luxury tower by the marina misleads on a story of a deadly shooting."
   },
   {
    "id": "mohamed-mounir-last-song-nubian",
@@ -1173,7 +1173,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "europe"
   },
   {
    "id": "serbia-baric-explosives-plant-blast-sabotage-probe",
@@ -1316,7 +1317,8 @@
     }
    ],
    "correction": "An earlier version's figures box gave 16–17 dead; the interior minister put the toll at 20 on Tuesday.",
-   "corrected": "2026-12-23T10:33:00Z"
+   "corrected": "2026-12-23T10:33:00Z",
+   "region": "europe"
   },
   {
    "id": "huining-quake-survivors-cabins-winter",
@@ -1367,12 +1369,7 @@
    },
    "published": "2026-12-23T09:32:00Z",
    "updated": "2026-12-23T09:32:00Z",
-   "image": {
-    "file": "images/huining-quake-survivors-cabins-winter-2.jpg",
-    "caption": "Hoodoos in Binggou Danxia area of Zhangye Danxia National Geological Park (2016)",
-    "credit": "Terry Wu / Wikimedia Commons, CC BY-SA 2.0",
-    "source": "Hoodoos_at_Zhangye_Danxia.jpg"
-   }
+   "no_photo": "No free photo shows the villages; a scenic park in another part of Gansu misleads."
   },
   {
    "id": "zaluzhnyi-quits-london-zelensky-rift",
@@ -1478,7 +1475,8 @@
    },
    "published": "2026-12-22T05:44:00Z",
    "updated": "2026-12-23T10:32:00Z",
-   "whats_new": "On Tuesday, Zelensky named Andrii Yanevskyi to replace Zaluzhnyi in London and Oleksiy Havrysh as ambassador to Washington."
+   "whats_new": "On Tuesday, Zelensky named Andrii Yanevskyi to replace Zaluzhnyi in London and Oleksiy Havrysh as ambassador to Washington.",
+   "region": "europe"
   },
   {
    "id": "sudan-kassala-gold-mine-collapse",
@@ -1559,12 +1557,8 @@
    ],
    "published": "2026-12-22T05:44:00Z",
    "updated": "2026-12-23T01:08:00Z",
-   "image": {
-    "file": "images/sudan-kassala-gold-mine-collapse.jpg",
-    "caption": "Central Kassala (archive photo)",
-    "credit": "Bertramz / Wikimedia Commons, CC BY 3.0",
-    "source": "Kassala center Totil.jpg"
-   }
+   "no_photo": "No free photo shows the mine; the centre of Kassala town misleads.",
+   "region": "africa"
   },
   {
    "id": "godfred-nsiah-cocoa-farms-ghana",
@@ -1712,7 +1706,8 @@
      "who": "Eisenkot",
      "says": "Says he never received such an order from Netanyahu"
     }
-   ]
+   ],
+   "region": "mena"
   },
   {
    "id": "imamoglu-prosecutor-seeks-2520-years",
@@ -1792,7 +1787,8 @@
     "caption": "Istanbul (archive photo)",
     "credit": "Hunanuk / Wikimedia Commons, CC0",
     "source": "Historical peninsula and modern skyline of Istanbul.jpg"
-   }
+   },
+   "region": "mena"
   },
   {
    "id": "mirtha-legrand-last-lunch",
@@ -1895,7 +1891,7 @@
    "whats_new": "On Tuesday night, President Rodrigo Paz said 34 miners were still trapped; the mayor of Sorata said two others in the mine had died.",
    "image": {
     "file": "images/bolivia-la-paz-mine-flood-35-trapped.jpg",
-    "caption": "Una vista panorámica de la población de Sorata en el departamento de La Paz (2008)",
+    "caption": "The town of Sorata, in La Paz department (2008)",
     "credit": "mark goble / Wikimedia Commons, CC BY 2.0",
     "source": "Sorata,_Bolivia.jpg"
    },
@@ -2167,7 +2163,8 @@
     "caption": "Dhaka’s business district from the air (2023)",
     "credit": "Sifat777 / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Drone view from Kamal Atatürk Avenue.jpg"
-   }
+   },
+   "region": "asia"
   },
   {
    "id": "kanlaon-volcano-alert-level-3-evacuation",
@@ -2222,7 +2219,7 @@
    "whats_new": "On Tuesday night, PHIVOLCS raised Kanlaon to Alert Level 3 after an earthquake swarm and urged evacuation within 6 km.",
    "image": {
     "file": "images/kanlaon-volcano-alert-level-3-evacuation.jpg",
-    "caption": "Showing a mansion as foreground, i took the photo of Mt. Kanlaon spewing small amount of smoke (2023)",
+    "caption": "Kanlaon volcano giving off a little smoke, seen from behind a mansion (2023)",
     "credit": "Bien02 / Wikimedia Commons, CC BY 4.0",
     "source": "Drone_Shot_of_Mt._Kanlaon.jpg"
    },
@@ -3001,20 +2998,20 @@
   {
    "id": "krabi-trafficking-camp-rohingya-bangladeshis",
    "where": "Thailand · Krabi",
-   "title": "Police find ransom camp and 122 migrants on Krabi islands",
-   "text": "Thai police found 122 Rohingya, Bangladeshi and Myanmar migrants on islands off Krabi and a barbed-wire camp where traffickers held people promised jobs in Malaysia for ransom; escapees said they were held 75 days.",
+   "title": "240 people rescued from islands off Krabi in trafficking inquiry",
+   "text": "Thai police have found 240 people, among them Rohingya and Bangladeshis, on small islands off Krabi, after two Bangladeshi men swam to a village and said they had been held for ransom for about 75 days. An abandoned camp was fenced with barbed wire and bamboo. A police document seen by Reuters says captives who tried to escape were beaten, and that some of the dead were dumped at sea. Warrants are out for three Thai nationals.",
    "why": "It exposes an active trafficking route across the Andaman Sea.",
-   "evidence": "Led The Nation and Thai and Bangladeshi papers; only brief wire mentions abroad.",
+   "evidence": "Led The Nation and Thai and Bangladeshi papers; Al Jazeera has since covered it.",
    "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network",
+     "title": "Thai authorities rescue 240 people from suspected trafficking network"
+    },
     {
      "outlet": "The Nation (Thailand)",
      "url": "https://www.nationthailand.com/news/general/40074836",
      "title": "Trafficking camp found on Krabi island"
-    },
-    {
-     "outlet": "Taipei Times",
-     "url": "https://taipeitimes.com/News/front/archives/2026/12/21/2003869828",
-     "title": "Migrants found on Thai islands"
     }
    ],
    "place": {
@@ -3030,13 +3027,11 @@
      "Malaysia"
     ]
    },
-   "image": {
-    "file": "images/krabi.jpg",
-    "caption": "Ao Nang beach in Krabi province, Thailand (2012)",
-    "credit": "Photo: kallerna / Wikimedia Commons, CC BY-SA 3.0"
-   },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T16:03:00Z",
+   "region": "asia",
+   "whats_new": "The number of people rescued has risen from 122 to 240.",
+   "no_photo": "Free photos of Krabi show tourist beaches, not the islands where people were held."
   },
   {
    "id": "port-sudan-beja-leader-detained",
@@ -3076,7 +3071,8 @@
     "credit": "Photo: Bertramz / Wikimedia Commons, CC BY 3.0"
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "africa"
   },
   {
    "id": "russia-pharmacy-chains-cyberattack",
@@ -3102,7 +3098,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "europe"
   },
   {
    "id": "heiban-605-malnutrition-deaths",
@@ -3130,14 +3127,10 @@
      "S. Sudan"
     ]
    },
-   "image": {
-    "file": "images/nuba.jpg",
-    "caption": "The Nuba Mountains of South Kordofan (archive photo)",
-    "credit": "Photo: Andreas31 / Wikimedia Commons, CC BY-SA 3.0"
-   },
    "published": "2026-12-22T05:44:00Z",
    "updated": "2026-12-22T05:44:00Z",
-   "region": "africa"
+   "region": "africa",
+   "no_photo": "No free photo shows Heiban; green hills elsewhere mislead on a story of hunger."
   },
   {
    "id": "myanmar-junta-retakes-kanpetlet",
@@ -3239,14 +3232,15 @@
     "source": "Source: Global Oil Shock, Yahoo Finance (settlements)"
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "world"
   },
   {
    "id": "us-chip-curbs-nvidia-downgrade-selloff",
    "field": "Markets · Tech",
    "where": "United States",
    "title": "Chip stocks slide as S&P cuts Nvidia's rating",
-   "text": "Chipmakers fell 5.5% and Nvidia 4.6% after Congress passed China export curbs; S&P cut Nvidia's rating to AA-.",
+   "text": "Chipmakers fell 5.5% and Nvidia 4.6% on Tuesday after Congress passed export curbs on China. S&P Global Ratings also cut Nvidia's credit rating, citing corporate governance and regulatory concerns.",
    "links": [
     {
      "outlet": "Motley Fool",
@@ -3264,7 +3258,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T16:03:00Z",
+   "region": "americas"
   },
   {
    "id": "us-pce-gdp-fed-hike-bets",
@@ -3289,7 +3284,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "commerzbank-board-quits-unicredit",
@@ -3318,7 +3314,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "europe"
   },
   {
    "id": "senegal-imf-2bn-programme-approved",
@@ -3348,7 +3345,8 @@
     "credit": "Photo: mostroneddo / Wikimedia Commons, CC BY 2.0"
    },
    "published": "2026-12-22T12:07:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "africa"
   },
   {
    "id": "hanwha-ocean-raid-samsung-heavy-flng-leak",
@@ -3380,31 +3378,6 @@
    },
    "published": "2026-12-22T06:09:00Z",
    "updated": "2026-12-22T06:09:00Z"
-  },
-  {
-   "id": "wall-street-up-chip-stocks-fall-export-bill",
-   "field": "Markets",
-   "where": "United States",
-   "title": "Wall Street gains as chip stocks slide on export bill",
-   "text": "The S&P 500 rose 0.66% to 7,349.16 on Monday, but chip-equipment makers fell after Congress passed tighter chip-export controls on China: KLA lost 3.8% and Applied Materials 3.2%. WTI crude settled 1.2% higher at $81.67.",
-   "links": [
-    {
-     "outlet": "investingLive",
-     "url": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
-    }
-   ],
-   "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T05:44:00Z",
-   "place": {
-    "lon": -74.01,
-    "lat": 40.71,
-    "label": "New York",
-    "span": 12,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "region": "americas"
   },
   {
    "id": "abbvie-raynovent-obesity-deal",
@@ -3563,7 +3536,8 @@
    },
    "why": "It points to a new way to clear the clumps, but is far from a treatment.",
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "asia"
   },
   {
    "id": "lanzhou-asia-inland-basins-water-loss",
@@ -3601,7 +3575,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "asia"
   },
   {
    "id": "exeter-contrail-predictor-aviation",
@@ -3627,7 +3602,8 @@
    },
    "why": "Rerouting a small share of flights could cut warming faster than new fuels.",
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "europe"
   },
   {
    "id": "mcgill-bacteria-maze-computer",
@@ -3684,7 +3660,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "china-draft-ai-law-npc",
@@ -3710,7 +3687,8 @@
    },
    "why": "It would be one of the first national AI laws outside the EU.",
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "asia"
   },
   {
    "id": "anthropic-self-improving-ai-ft-report",
@@ -3949,9 +3927,14 @@
    "countries": [
     "Kenya"
    ],
-   "title": "Kenya completes 42 days without a new Ebola case",
-   "text": "Kenya reached the mark on Wednesday, 42 days after its last patient left treatment, WHO's Africa office said. It had nine cases from 6 October; two people died and seven recovered. All 135 contacts were watched for 21 days, and everyone who fell ill after the first case was already in quarantine. Ebola is still active in the region.",
+   "title": "Kenya declares its Ebola outbreak over",
+   "text": "Kenya's health ministry declared the outbreak over on Wednesday, 42 days after the last patient left treatment. It had nine cases from 6 October; two people died and seven recovered. All 135 contacts were watched for 21 days, and everyone who fell ill after the first case was already in quarantine. Nigeria declared its own outbreak, a single imported case, over on 8 December. Ebola is still active in the region.",
    "links": [
+    {
+     "outlet": "allAfrica",
+     "url": "https://allafrica.com/stories/202612230378.html",
+     "title": "Kenya declares end to Ebola outbreak after 42 days without new cases"
+    },
     {
      "outlet": "WHO Africa",
      "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
@@ -3968,20 +3951,21 @@
     ]
    },
    "published": "2026-12-23T10:32:00Z",
-   "updated": "2026-12-23T10:32:00Z",
+   "updated": "2026-12-23T16:03:00Z",
    "image": {
     "file": "images/kenya-42-days-without-ebola.jpg",
     "caption": "Nairobi's skyline (2025)",
     "credit": "Daniel Case / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Nairobi_skyline_from_Gem_Hotel.jpg"
-   }
+   },
+   "whats_new": "Kenya's health ministry has formally declared the outbreak over."
   },
   {
    "id": "israel-tel-aviv-protest-eisenkot-government-clashes",
    "where": "Israel",
    "region": "mena",
    "title": "Thousands rally in Tel Aviv against Israel's new government; 43 officers hurt, 45 arrested",
-   "text": "On Saturday 20 December, thousands rallied in Tel Aviv against Prime Minister Gadi Eisenkot's government, formed about ten days earlier. Police say 43 officers were hurt and 45 people arrested after protesters blocked the main highway and threw stones. Opposition leader Benjamin Netanyahu, who calls the government illegitimate, spoke by livestream and urged a new rally on Saturday; Eisenkot called for calm.",
+   "text": "On Saturday 19 December, thousands rallied in Tel Aviv against Prime Minister Gadi Eisenkot's government, formed about ten days earlier. Police say 43 officers were hurt and 45 people arrested after protesters blocked the main highway and threw stones. Opposition leader Benjamin Netanyahu, who calls the government illegitimate, spoke by livestream and urged a new rally on Saturday; Eisenkot called for calm.",
    "countries": [
     "Israel"
    ],
@@ -4010,13 +3994,15 @@
     ]
    },
    "published": "2026-12-23T10:13:00Z",
-   "updated": "2026-12-23T10:13:00Z",
+   "updated": "2026-12-23T16:03:00Z",
    "image": {
     "file": "images/israel-tel-aviv-protest-eisenkot-government-clashes.jpg",
     "caption": "Sarona CBD, Tel Aviv, Israel",
     "credit": "Ynhockey / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Sarona_CBD_01_(cropped).jpg"
-   }
+   },
+   "correction": "An earlier version dated the rally 20 December; it was on Saturday 19 December.",
+   "corrected": "2026-12-23T16:03:00Z"
   },
   {
    "id": "spain-cortes-constituted-pp-vox-mesa-deal",
@@ -4168,7 +4154,8 @@
     "source": "Headquarters_building_of_the_American_Red_Cross,_Washington,_D.C_LCCN2011632232.jpg"
    },
    "published": "2026-12-22T20:07:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "canada-paul-martin-state-funeral",
@@ -4195,7 +4182,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "mexico-ice-custody-deaths-sheinbaum",
@@ -4223,7 +4211,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "cuba-us-drills-guantanamo",
@@ -4251,7 +4240,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "haiti-new-penal-codes-january",
@@ -4278,7 +4268,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "venezuela-repeal-anti-blockade-law",
@@ -4306,7 +4297,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "brazil-flavio-bolsonaro-laundering-raids",
@@ -4334,7 +4326,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "spain-supreme-court-rubiales-kiss-conviction",
@@ -4368,7 +4361,8 @@
     "source": "Madrid_-_Sky_Bar_360º_(Hotel_Riu_Plaza_España),_vistas_19.jpg"
    },
    "published": "2026-12-22T17:08:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "europe"
   },
   {
    "id": "romania-budget-confidence-vote",
@@ -4395,7 +4389,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "europe"
   },
   {
    "id": "georgia-blocks-osce-chair-package",
@@ -4422,12 +4417,13 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "europe"
   },
   {
    "id": "nigeria-gunmen-kill-24-abduct-40",
    "where": "Nigeria",
-   "title": "Gunmen kill 24 in Zamfara and abduct 40 wedding guests",
+   "title": "Gunmen kill 24 in Zamfara and abduct 40 in Niger state, many of them wedding guests",
    "text": "Gunmen killed 24 villagers in Zamfara, and more than 40 people, mostly wedding guests, were abducted in Niger state.",
    "countries": [
     "Nigeria"
@@ -4449,7 +4445,10 @@
     ]
    },
    "published": "2026-12-22T17:08:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T16:03:00Z",
+   "region": "africa",
+   "correction": "An earlier headline placed the abductions in Zamfara; they were in Niger state.",
+   "corrected": "2026-12-23T16:03:00Z"
   },
   {
    "id": "drc-csac-suspends-tv5monde",
@@ -4476,7 +4475,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "africa"
   },
   {
    "id": "mozambique-mondlane-trial-verdict-date",
@@ -4503,7 +4503,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "africa"
   },
   {
    "id": "tunisia-power-shortfall-russia-forum",
@@ -4531,7 +4532,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "mena"
   },
   {
    "id": "yemen-sanaa-muhamasheen-camp-strike",
@@ -4562,7 +4564,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "mena"
   },
   {
    "id": "turkey-erdogan-eu-made-in-europe-threat",
@@ -4589,7 +4592,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "mena"
   },
   {
    "id": "india-bars-foreigners-protests-order",
@@ -4616,7 +4620,8 @@
     ]
    },
    "published": "2026-12-22T17:08:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "asia"
   },
   {
    "id": "china-liuyang-fireworks-blast-accountability",
@@ -4644,7 +4649,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "asia"
   },
   {
    "id": "xiamen-kinmen-bridge-opens",
@@ -4675,7 +4681,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "asia"
   },
   {
    "id": "south-korea-us-opcon-target-year",
@@ -4702,7 +4709,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "asia"
   },
   {
    "id": "thailand-pattaya-death-sentences",
@@ -4729,7 +4737,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "asia"
   },
   {
    "id": "indonesia-yaqut-jailed-hajj-quota",
@@ -4756,7 +4765,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "asia"
   },
   {
    "id": "tonga-man-charged-murder-nz-woman",
@@ -4783,7 +4793,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "oceania"
   },
   {
    "id": "indonesia-sentul-substation-explosion",
@@ -5034,12 +5045,12 @@
   {
    "id": "russia-far-east-heating-failures",
    "where": "Russia",
-   "text": "About 22,000 people in Vladivostok lost heating and Blagoveshchensk declared an emergency at -30°C as utility failures hit the Far East, exile outlets Meduza and Novaya Gazeta Europe report.",
+   "text": "About 22,000 people in Vladivostok lost heating and hot water on Monday after two utility failures, prosecutors say. Blagoveshchensk declared an emergency at -30°C after three days of breakdowns that left more than 130 apartment blocks, schools and kindergartens cold, the exile outlet Meduza reports.",
    "countries": [
     "Russia"
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T06:09:00Z",
+   "updated": "2026-12-23T16:03:00Z",
    "title": "Heating failures leave 22,000 without warmth in Vladivostok as Blagoveshchensk declares emergency",
    "place": {
     "lon": 131.9,
@@ -5050,12 +5061,19 @@
      "Russia"
     ]
    },
-   "region": "europe"
+   "region": "europe",
+   "links": [
+    {
+     "outlet": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/21/thousands-left-without-heating-in-russia-s-far-east-amid-freezing-temperatures-in-one-city-a-detention-center-has-gone-three-days-without-heat-in-30-c-weather",
+     "title": "Thousands left without heating in Russia's Far East"
+    }
+   ]
   },
   {
    "id": "nigeria-closes-niger-border-crossings",
    "where": "Nigeria",
-   "text": "Nigeria closed some border crossings with Niger and set up a border task force as Yobe state counted 12,998 Mahamid Arabs expelled by Niamey.",
+   "text": "Nigeria closed some border crossings with Niger and set up a border task force as Mahamid Arabs expelled by Niamey arrived. Yobe state has now counted at least 27,794 of them.",
    "countries": [
     "Nigeria",
     "Niger"
@@ -5067,7 +5085,7 @@
     }
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T06:09:00Z",
+   "updated": "2026-12-23T16:03:00Z",
    "title": "Nigeria closes Niger border crossings and sets up a task force as expelled Arabs arrive",
    "place": {
     "lon": 11.97,
@@ -5262,13 +5280,13 @@
   {
    "id": "saipan-landfill-fire-disaster",
    "where": "Northern Mariana Is.",
-   "text": "Saipan declared a disaster over a fire at the island's only landfill, RNZ Pacific reports.",
+   "text": "The Northern Marianas' governor, David Apatang, declared an emergency on 18 December, a week after fire was found at the Marpi landfill. It is burning in debris left by two super typhoons, there are no hydrants, and the nearest water is four kilometres away. If it reaches the disposal area, Saipan will have nowhere to put its rubbish.",
    "countries": [
     "N. Mariana Is."
    ],
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-22T06:09:00Z",
-   "title": "Saipan declares a disaster over a fire at the island's only landfill",
+   "updated": "2026-12-23T16:03:00Z",
+   "title": "Saipan declares an emergency over a fire at the island's only landfill",
    "place": {
     "lon": 145.75,
     "lat": 15.19,
@@ -5278,7 +5296,14 @@
      "N. Mariana Is."
     ]
    },
-   "region": "oceania"
+   "region": "oceania",
+   "links": [
+    {
+     "outlet": "Islands Business",
+     "url": "https://islandsbusiness.com/news-break/saipan-declares-emergency-over-landfill-fire/",
+     "title": "Saipan declares emergency over landfill fire"
+    }
+   ]
   },
   {
    "id": "peru-huancavelica-mudslide-ascension",
@@ -5316,13 +5341,9 @@
      "Peru"
     ]
    },
-   "image": {
-    "file": "images/peru-huancavelica-mudslide-ascension.jpg",
-    "caption": "Panorama of the Andes (archive photo)",
-    "credit": "Unknown author / Wikimedia Commons, CC BY-SA 3.0"
-   },
    "published": "2026-12-22T03:08:00Z",
-   "updated": "2026-12-22T06:09:00Z"
+   "updated": "2026-12-22T06:09:00Z",
+   "no_photo": "The photo used before shows the Andes in Chile, not Ascensión."
   },
   {
    "id": "macron-lebanon-multinational-force",
@@ -5479,7 +5500,7 @@
    "id": "chiesa-takes-over-economy-department",
    "where": "Federal Council",
    "title": "Marco Chiesa takes over the economy department",
-   "text": "Marco Chiesa (SVP) takes over the economy department from Guy Parmelin.",
+   "text": "Marco Chiesa (SVP) takes over the economy department from Guy Parmelin, a party colleague who is retiring. The Social Democrat Beat Jans, who had been rumoured to want it, stays at justice, and the other ministers keep their departments.",
    "place": {
     "lon": 7.44,
     "lat": 46.95,
@@ -5490,7 +5511,15 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T16:03:00Z",
+   "region": "home",
+   "links": [
+    {
+     "outlet": "Swissinfo (Bloomberg)",
+     "url": "https://www.swissinfo.ch/eng/new-swiss-minister-marco-chiesa-will-lead-economy-department/92524026",
+     "title": "New Swiss minister Marco Chiesa will lead economy department"
+    }
+   ]
   },
   {
    "id": "swiss-markets-amrize-elliott-bkw-warning",
@@ -5515,7 +5544,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "home"
   },
   {
    "id": "switzerland-2015-arrivals-60-percent-left",
@@ -5539,7 +5569,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "home"
   },
   {
    "id": "weidel-urges-swiss-reject-eu-package",
@@ -5563,7 +5594,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "home"
   },
   {
    "id": "swiss-q3-current-account-surplus",
@@ -5588,7 +5620,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "home"
   },
   {
    "id": "amaudruz-svp-ticket-row",
@@ -5791,8 +5824,7 @@
   {
    "id": "wetzikon-hospital-bankruptcy",
    "where": "Health",
-   "whats_new": "Swiss Medical Network takes over management of the bankrupt hospital from Monday.",
-   "text": "Bankrupt Wetzikon hospital stays open: Swiss Medical Network runs it from Monday, keeping its staff.",
+   "text": "A court opened bankruptcy proceedings on Friday after creditors owed CHF 195 million refused a rescue deal. The bankruptcy office has hired Swiss Medical Network and the property company Infracore to keep the hospital, with about 900 staff, running. Creditors are expected to vote on selling it to them in early February.",
    "links": [
     {
      "outlet": "SRF",
@@ -5800,7 +5832,7 @@
      "lang": "German"
     }
    ],
-   "title": "Court opens bankruptcy proceedings against Wetzikon hospital",
+   "title": "Bankrupt Wetzikon hospital stays open under Swiss Medical Network",
    "place": {
     "lon": 8.8,
     "lat": 47.32,
@@ -5817,7 +5849,7 @@
     "source": "Wetzikon - Oberwetzikon - Bahnhofstrasse 2010-07-01 12-51-36 ShiftN.jpg"
    },
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-21T05:39:00Z",
+   "updated": "2026-12-23T16:03:00Z",
    "region": "home"
   },
   {
@@ -5954,7 +5986,8 @@
     "source": "Château Saint-Maire Lausanne 2020.jpg"
    },
    "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "home"
   },
   {
    "id": "pomy-neolithic-village-discovered",
@@ -5979,7 +6012,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "home"
   },
   {
    "id": "lausanne-new-tram-first-collision",
@@ -6004,7 +6038,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "home"
   },
   {
    "id": "vaud-cybersecurity-strategy-after-tl-attack",
@@ -6029,7 +6064,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "home"
   },
   {
    "id": "lausanne-gen-z-demonstration-riot",
@@ -6055,7 +6091,7 @@
    "image": {
     "file": "images/lausanne-gen-z-demonstration-riot.jpg",
     "caption": "Lausanne waterfront at Ouchy (archive photo)",
-    "credit": "references = / Wikimedia Commons, public domain",
+    "credit": "ETH Library Zurich / Wikimedia Commons, public domain",
     "source": "ETH-BIB-Lausanne-Ouchy v. O. aus 300 m-Inlandflüge-LBS MH01-000233.tif"
    },
    "published": "2026-12-19T21:12:00Z",
@@ -6236,7 +6272,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "jep-arrest-order-mines-minister-arboleda",
@@ -6261,7 +6298,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "eln-leaders-weigh-nicaragua-refuge",
@@ -6286,7 +6324,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "arenal-bolivar-drone-attack-police",
@@ -6311,7 +6350,8 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "americas"
   },
   {
    "id": "de-la-espriella-expels-80-venezuelans",
@@ -6512,13 +6552,8 @@
      "Colombia"
     ]
    },
-   "image": {
-    "file": "images/cumbal-narino-truck-bomb-defused.jpg",
-    "caption": "Galeras volcano above Pasto, the capital of Nariño (2016)",
-    "credit": "Luis Eduardo White Patiño / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "VolcanGaleras.jpg"
-   },
-   "region": "americas"
+   "region": "americas",
+   "no_photo": "No free photo shows the site; a volcano above another town misleads."
   },
   {
    "id": "quinchia-irra-massacre-eight-dead",
@@ -6545,12 +6580,7 @@
    },
    "published": "2026-12-20T17:10:00Z",
    "updated": "2026-12-20T17:10:00Z",
-   "image": {
-    "file": "images/quinchia-irra-massacre-eight-dead.jpg",
-    "caption": "Pereira, capital of Risaralda (archive photo)",
-    "credit": "SebastianJPereira / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Skyline Pereira.jpg"
-   }
+   "no_photo": "No free photo shows Irra; the skyline of another city misleads."
   },
   {
    "id": "catatumbo-drone-explosions-tibu-el-tarra",
@@ -6580,12 +6610,7 @@
    },
    "published": "2026-12-20T17:10:00Z",
    "updated": "2026-12-20T17:10:00Z",
-   "image": {
-    "file": "images/catatumbo-drone-explosions-tibu-el-tarra.jpg",
-    "caption": "Los Estoraques, rock formations in Norte de Santander (2013)",
-    "credit": "Julianruizp / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Estoraques (6).jpg"
-   }
+   "no_photo": "No free photo shows Tibú or El Tarra; a rock landmark elsewhere misleads."
   },
   {
    "id": "us-senate-rejects-morris-colombia-ambassador",
@@ -6646,12 +6671,7 @@
    },
    "published": "2026-12-21T19:07:00Z",
    "updated": "2026-12-21T19:07:00Z",
-   "image": {
-    "file": "images/carabali-son-kidnapped-cauca-jep.jpg",
-    "caption": "Cauca region, Colombia (archive photo)",
-    "credit": "Junior Segura fotografía / Wikimedia Commons, CC0",
-    "source": "Atardecer en Popayán, Cauca.jpg"
-   }
+   "no_photo": "No free photo shows the road; a sunset elsewhere in Cauca misleads."
   }
  ],
  "markets": [

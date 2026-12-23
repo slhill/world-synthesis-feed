@@ -66,6 +66,31 @@ MARK_KINDS = {'disputed', 'told', 'unknown'}
 HEADLINES = 6           # the biggest stories open the list; a story about people comes after them
 # The world regions the app balances the big stories across and colours stories by.
 REGIONS = {'europe', 'mena', 'africa', 'asia', 'americas', 'oceania', 'home', 'world'}
+# The region of a story that carries none, from the first country its map highlights (Natural Earth names).
+REGION_OF = {c.strip(): r for r, names in {
+    'home': 'Switzerland',
+    'europe': 'Albania, Andorra, Armenia, Austria, Azerbaijan, Belarus, Belgium, Bosnia and Herz., Bulgaria, Croatia, Cyprus, Czechia, Denmark, '
+              'Estonia, Finland, France, Georgia, Germany, Greece, Hungary, Iceland, Ireland, Italy, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, '
+              'Macedonia, North Macedonia, Malta, Moldova, Monaco, Montenegro, N. Cyprus, Netherlands, Norway, Poland, Portugal, Romania, Russia, San Marino, '
+              'Serbia, Slovakia, Slovenia, Spain, Sweden, Ukraine, United Kingdom, Vatican',
+    'mena': 'Algeria, Bahrain, Egypt, Iran, Iraq, Israel, Jordan, Kuwait, Lebanon, Libya, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Syria, Tunisia, '
+            'Turkey, United Arab Emirates, W. Sahara, Yemen',
+    'africa': "Angola, Benin, Botswana, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Rep., Chad, Comoros, Congo, Côte d'Ivoire, "
+              'Dem. Rep. Congo, Djibouti, Eq. Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Madagascar, '
+              'Malawi, Mali, Mauritania, Mauritius, Mozambique, Namibia, Niger, Nigeria, Rwanda, S. Sudan, São Tomé and Principe, Senegal, Seychelles, '
+              'Sierra Leone, Somalia, Somaliland, South Africa, Sudan, Tanzania, Togo, Uganda, Zambia, Zimbabwe, eSwatini',
+    'asia': 'Afghanistan, Bangladesh, Bhutan, Brunei, Cambodia, China, Hong Kong, India, Indonesia, Japan, Kazakhstan, Kyrgyzstan, Laos, Macao, Malaysia, '
+            'Maldives, Mongolia, Myanmar, Nepal, North Korea, Pakistan, Philippines, Singapore, South Korea, Sri Lanka, Taiwan, Tajikistan, Thailand, '
+            'Timor-Leste, Turkmenistan, Uzbekistan, Vietnam',
+    'americas': 'Antigua and Barb., Argentina, Bahamas, Barbados, Belize, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, Cuba, Dominica, '
+                'Dominican Rep., Ecuador, El Salvador, Greenland, Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, '
+                'Peru, Puerto Rico, Saint Lucia, St. Kitts and Nevis, St. Vin. and Gren., Suriname, Trinidad and Tobago, United States of America, Uruguay, Venezuela',
+    'oceania': 'Australia, Cook Is., Fiji, Fr. Polynesia, Guam, Kiribati, Marshall Is., Micronesia, N. Mariana Is., Nauru, New Caledonia, New Zealand, '
+               'Niue, Palau, Papua New Guinea, Samoa, American Samoa, Solomon Is., Tonga, Tuvalu, Vanuatu',
+}.items() for c in names.split(', ')}
+WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+MONTHS = 'January February March April May June July August September October November December'.split()
+DATED = re.compile(r'\b(' + '|'.join(WEEKDAYS) + r'),? (\d{1,2}) (' + '|'.join(MONTHS) + r')\b(?: (\d{4}))?')
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 ISO_RE = re.compile(r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$')
 STOP = set('a an the of in on at to for and or but as by with from after over into is are was were be '
@@ -257,6 +282,42 @@ def drop_dead_connections(live):
         live.pop('closing')
 
 
+def fill_regions(live):
+    """Gives a region to stories and items that carry none (the morning paper's don't)."""
+    for key in ['stories'] + ITEM_LISTS:
+        for it in live.get(key) or []:
+            if it.get('region'):
+                continue
+            names = (it.get('place') or {}).get('highlight') or it.get('countries') or []
+            r = 'home' if key in ('swiss', 'local') else 'americas' if key == 'colombia' else \
+                'world' if it.get('where') == 'Global' else next((REGION_OF[n] for n in names if n in REGION_OF), None)
+            if r:
+                it['region'] = r
+
+
+def wrong_weekdays(it, label, now=None):
+    """'Saturday 20 December' when the 20th was a Sunday: one of the two is wrong."""
+    today = (parse(now) if now else dt.datetime.now(dt.timezone.utc)).date()
+    errs = []
+    words = [it.get(k) for k in ('title', 'dek', 'text', 'whats_new')] + list(it.get('facts') or [])
+    for text in words:
+        for m in DATED.finditer(text or ''):
+            month = MONTHS.index(m[3]) + 1
+            years = [int(m[4])] if m[4] else [today.year - 1, today.year, today.year + 1]
+            days = []
+            for y in years:
+                try:
+                    days.append(dt.date(y, month, int(m[2])))
+                except ValueError:
+                    pass
+            # Without a year, the one nearest today is meant.
+            day = min(days, key=lambda x: abs((x - today).days)) if days else None
+            if not day or day.weekday() != WEEKDAYS.index(m[1]):
+                right = f'it was a {WEEKDAYS[day.weekday()]}' if day else 'there is no such day'
+                errs.append(f'{label}: "{m[0]}" is wrong ({right}); check the article and correct the day or the date')
+    return errs
+
+
 def check(live, strict=True):
     errs = []
     if not isinstance(live.get('stories'), list):
@@ -273,6 +334,10 @@ def check(live, strict=True):
             ids.add(sid)
             if it.get('region') and it['region'] not in REGIONS:
                 errs.append(f'{label}: "region" must be one of {", ".join(sorted(REGIONS))}')
+            if strict and not it.get('region'):
+                errs.append(f'{label}: needs a "region" (see REGIONS)')
+            if strict:
+                errs += wrong_weekdays(it, label)
             for k in ('published', 'updated'):
                 if it.get(k) and not ISO_RE.match(it[k]):
                     errs.append(f'{label}: "{k}" must look like 2026-12-15T09:36:00Z')
@@ -301,6 +366,8 @@ def check(live, strict=True):
                     errs.append(f'{label}: needs a "title" (a headline)')
                 if strict and not it.get('place'):
                     errs.append(f'{label}: needs a "place" (the map on its page)')
+                if strict and not it.get('links'):
+                    errs.append(f'{label}: needs a source in "links": open an article that reports it and link that, or drop the item')
             img = it.get('image')
             if img:
                 f = img.get('file', '')
@@ -453,6 +520,7 @@ def finish(live, now=None, quiet=False, strict=True):
     stamp(live, before, now, log)
     retire(live, now, log)
     drop_dead_connections(live)
+    fill_regions(live)
     big_news_first(live)
     errs = check(live, strict)
     if errs:
@@ -570,7 +638,7 @@ def adopt(date, now=None, at=None):
     if paper_changed:
         save(paper_path, paper)
         print(f'{date}/briefing.json: gave its stories and items ids')
-    # Items still without a headline or map get them in the next hourly run, whose check requires them.
+    # Items still without a headline, map or source link get them in the next hourly run, whose check requires them.
     finish(live, now, strict=False)
 
 

@@ -5,9 +5,10 @@
   python3 tools/photo.py --missing      list live stories and items that have no photo yet
   python3 tools/photo.py --check        check the caption of every photo set by this tool again
 
-Every story the readers see has a photo: the ranked stories and the short items alike
-(under the radar, Switzerland, Vaud, Colombia, the round-up, business, science), since
-the app and the website show them all the same way.
+A photo has to be true to its story: the place, institution or thing it is about, never a
+stand-in from elsewhere. Where people were killed, hurt, starved, abducted or driven out,
+only the exact site, town or object will do. If nothing fits, set "no_photo" on the story to
+one sentence saying why: the map shows where it is. (See PHOTOS in tools/instructions/live.md.)
 
 For each English Wikipedia article in turn (name the place, institution or kind of thing
 the story is about, most specific first), it takes the article's lead photo and checks on
