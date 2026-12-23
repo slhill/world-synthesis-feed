@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-23",
-  "updated": "2026-12-23T10:14:00Z"
+  "updated": "2026-12-23T10:33:00Z"
  },
  "stories": [
   {
@@ -18,7 +18,7 @@
    "whats_new": "Late on Tuesday and early on Wednesday Iran said three tankers caught fire after hitting mines east of Hormuz; a Qatari gas carrier was also hit and Brent rose 3.6%.",
    "facts": [
     "Iran's navy said three tankers caught fire after hitting mines east of the Strait of Hormuz late on Tuesday and early on Wednesday, calling them \"non-compliant\" ships. Qatar's *Al Shamal* gas carrier was damaged in the Gulf, and a tanker was hit off Iraq's Al Faw.",
-    "The US disabled a cargo ship it said was running its blockade and warned hostilities could \"escalate rapidly\"; Tehran promised \"painful revenge\" for Monday's strike in Iraq that killed three Iranians. Brent settled at $93.90. Trump told Israel's Gadi Eisenkot he had \"no immediate plan\" to strike Iran."
+    "The US disabled a cargo ship it said was running its blockade and warned hostilities could \"escalate rapidly\"; Tehran promised \"painful revenge\" for Monday's strike in Iraq, in which Iran now says four Iranians died. Brent settled at $93.90. Trump told Israel's Gadi Eisenkot he had \"no immediate plan\" to strike Iran."
    ],
    "views": [
     {
@@ -30,17 +30,6 @@
        "url": "https://www.aljazeera.net/news/liveblog/2026/12/23/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%87%D9%85-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0",
        "title": "Iran live: Tehran accuses Washington",
        "lang": "Arabic"
-      }
-     ]
-    },
-    {
-     "who": "Israeli press (Times of Israel):",
-     "view": "stresses the warmth of Trump's first meeting with Eisenkot.",
-     "links": [
-      {
-       "outlet": "Times of Israel",
-       "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran",
-       "title": "In first meeting, Trump lauds Eisenkot's 'tremendous victory', says no immediate plan to attack Iran"
       }
      ]
     },
@@ -127,7 +116,7 @@
     },
     {
      "date": "21 Dec",
-     "text": "Drone strike in Iraq kills three Iranians"
+     "text": "Drone strike in Iraq; Iran later counts four Iranians dead"
     },
     {
      "date": "22–23 Dec",
@@ -135,7 +124,7 @@
     }
    ],
    "published": "2026-12-20T19:08:00Z",
-   "updated": "2026-12-23T05:48:00Z",
+   "updated": "2026-12-23T10:32:00Z",
    "updates": [
     {
      "time": "2026-12-23T02:08:00Z",
@@ -169,7 +158,9 @@
      "time": "2026-12-21T05:39:00Z",
      "text": "Late on Sunday a bulk carrier and a tanker caught fire after being hit in Hormuz, and Iran's president said the country would seek alternative export routes."
     }
-   ]
+   ],
+   "correction": "An earlier version said the strike in Iraq killed three Iranians; Iran has since raised its count to four.",
+   "corrected": "2026-12-23T10:33:00Z"
   },
   {
    "id": "peru-san-gaban-landslide-buses-23-dead",
@@ -181,7 +172,7 @@
    "whats_new": "Peru's toll stands at 23 dead and about 120 injured.",
    "facts": [
     "A slide of mud and rock buried two buses and several cars on the Interoceánica Sur highway at San Gabán, in Peru's Puno region, on Monday night. The state agency Andina counts 23 dead and about 120 injured, with 2.4 km of road damaged; the worst hurt are being flown to Juliaca. It is Peru's second deadly slide in a week, after 25 died in Huancavelica.",
-    "Heavy rain is hitting Peru's neighbours too. In Bolivia, flooded rivers have trapped 34 miners near Sorata and killed six people. In Ecuador, the season's rains have killed 86 since late November."
+    "Heavy rain is hitting Peru's neighbours too. In Bolivia, flooded rivers have trapped 34 miners near Sorata and killed six people. In Ecuador, the season's rains have killed 86 since late August."
    ],
    "views": [
     {
@@ -249,29 +240,6 @@
      }
     ]
    },
-   "chart": {
-    "title": "Deaths in recent El Niño rains",
-    "bars": [
-     {
-      "label": "Ecuador (since 29 Nov)",
-      "value": 86
-     },
-     {
-      "label": "Huancavelica, Peru",
-      "value": 25
-     },
-     {
-      "label": "San Gabán, Peru",
-      "value": 23,
-      "highlight": true
-     },
-     {
-      "label": "La Paz, Bolivia",
-      "value": 6
-     }
-    ],
-    "source": "Source: SNGR via EFE, Andina, Bolivian civil defence via Opinión"
-   },
    "image": {
     "file": "images/peru-san-gaban-landslide-buses-23-dead.jpg",
     "caption": "The Lechemayo bridge in San Gabán, Peru (2011)",
@@ -279,7 +247,7 @@
     "source": "Puente_Lechemayo,_San_Gabán.jpg"
    },
    "published": "2026-12-22T21:09:00Z",
-   "updated": "2026-12-23T09:18:00Z",
+   "updated": "2026-12-23T10:32:00Z",
    "updates": [
     {
      "time": "2026-12-23T05:48:00Z",
@@ -310,7 +278,9 @@
       "title": "El Niño rains leave 86 dead and more than 310,000 affected in Ecuador"
      }
     ]
-   }
+   },
+   "correction": "An earlier version said Ecuador's 86 deaths were since late November; the official count starts on 29 August.",
+   "corrected": "2026-12-23T10:33:00Z"
   },
   {
    "id": "drc-frn-uvira-offensive-rwanda-accused",
@@ -574,10 +544,11 @@
    "kicker": "Africa · DR Congo · Ebola",
    "region": "africa",
    "status": "Developing",
-   "title": "Ebola outbreak in eastern Congo passes 13,000 cases as WHO blames violence",
+   "title": "Ebola still spreads in Congo at more than 400 new cases a week",
    "facts": [
-    "Congo's Bundibugyo-virus Ebola outbreak, declared in May, has infected more than 13,500 people, and about half have died, according to Congolese government data cited by the Associated Press on 21 December. The European Centre for Disease Prevention and Control counted 13,392 confirmed cases and 6,710 deaths up to 15 December, with 3,782 people recovered and 1,135 in isolation. Ituri (8,647 cases) and North Kivu (3,982) account for most of them; eight provinces are affected.",
-    "WHO director-general Tedros Adhanom Ghebreyesus said violence is the main reason the outbreak is so severe, citing 138 attacks on health workers, and pressed for truces. Tshopo province, home to Kisangani, has 121 confirmed cases, which raises fears of spread towards Kinshasa. Three trials of vaccines and treatments are under way; preliminary vaccine results are expected in early 2027, and Tedros said he does not assume the outbreak ends before those tools are ready. Uganda has reported 20 cases and Kenya nine, and the ECDC says the true size is probably larger than reported."
+    "Congo has confirmed between 435 and 472 new Ebola cases in each of the three weeks to 15 December, figures from the European Centre for Disease Prevention and Control (ECDC) show: no clear sign of slowing. The outbreak, declared in May, had reached 13,392 confirmed cases and 6,710 deaths by then, with 3,782 people recovered. The ECDC says the true size is probably larger.",
+    "Fewer contacts are being followed: 74.4% on 15 December, against an average of 81% in the three weeks to 2 December, partly because response workers are on strike in North Kivu. WHO's director-general, Tedros Adhanom Ghebreyesus, said violence is the main reason the outbreak is so severe and cited 138 attacks on health workers; a WHO bulletin lists 125 verified by 17 December.",
+    "Elsewhere in the region there is relief. On Wednesday Kenya completed 42 days without a new case; seven of its nine patients recovered. Three trials of vaccines and treatments are under way, and the first vaccine results are expected in early 2027."
    ],
    "views": [
     {
@@ -613,6 +584,16 @@
      "outlet": "ECDC",
      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
      "title": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026"
+    },
+    {
+     "outlet": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+     "title": "Disease Outbreak News: Bundibugyo virus disease"
+    },
+    {
+     "outlet": "WHO Africa",
+     "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
+     "title": "Kenya completes 42 days with no new Ebola cases"
     }
    ],
    "place": {
@@ -638,13 +619,46 @@
      "label": "deaths (ECDC)"
     },
     {
-     "value": "138",
-     "label": "attacks on health workers (WHO)"
+     "value": "3,782",
+     "label": "recovered (ECDC)"
     }
    ],
-   "whats_new": "On Monday, the WHO chief said violence could keep the outbreak going until vaccines and treatments are ready.",
+   "whats_new": "On Wednesday, Kenya completed 42 days without a new Ebola case, WHO's Africa office said.",
    "published": "2026-12-23T09:08:00Z",
-   "updated": "2026-12-23T09:08:00Z"
+   "updated": "2026-12-23T10:32:00Z",
+   "trend": {
+    "text": "435 to 472 new cases in each of the past three weeks: no clear sign of slowing",
+    "what": "New confirmed Ebola cases in DR Congo, by week",
+    "kind": "count",
+    "points": [
+     {
+      "date": "2026-12-01",
+      "y": 463
+     },
+     {
+      "date": "2026-12-08",
+      "y": 472
+     },
+     {
+      "date": "2026-12-15",
+      "y": 435
+     }
+    ],
+    "source": "ECDC, weekly updates to 17 December",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+   },
+   "updates": [
+    {
+     "time": "2026-12-23T09:08:00Z",
+     "text": "On Monday, the WHO chief said violence could keep the outbreak going until vaccines and treatments are ready."
+    }
+   ],
+   "image": {
+    "file": "images/drc-bundibugyo-ebola-outbreak-13000-cases.jpg",
+    "caption": "Bunia DRC from the air, looking north toward the Nyakasanza district (2006)",
+    "credit": "HokieRNB / Wikimedia Commons, public domain",
+    "source": "Bunia.JPG"
+   }
   },
   {
    "id": "beirut-port-blast-indictment-bitar-warrants",
@@ -1158,8 +1172,8 @@
    },
    "stats": [
     {
-     "value": "16–17",
-     "label": "dead, by different counts"
+     "value": "20",
+     "label": "dead, Serbia's interior minister says"
     },
     {
      "value": "1,700+",
@@ -1172,7 +1186,7 @@
     "credit": "Photo: Bjoertvedt / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-21T13:08:00Z",
-   "updated": "2026-12-23T00:08:00Z",
+   "updated": "2026-12-23T10:32:00Z",
    "updates": [
     {
      "time": "2026-12-22T11:07:00Z",
@@ -1192,7 +1206,9 @@
      "who": "Russia",
      "says": "Calls it an “information attack” meant to divide it from Belgrade"
     }
-   ]
+   ],
+   "correction": "An earlier version's figures box gave 16–17 dead; the interior minister put the toll at 20 on Tuesday.",
+   "corrected": "2026-12-23T10:33:00Z"
   },
   {
    "id": "zaluzhnyi-quits-london-zelensky-rift",
@@ -1206,19 +1222,8 @@
    ],
    "views": [
     {
-     "who": "Ukrainian press (Kyiv Independent):",
-     "view": "reports the split straight, quoting Torop and noting the president's office has not commented.",
-     "links": [
-      {
-       "outlet": "Kyiv Independent",
-       "url": "https://kyivindependent.com/zaluzhnyi-plans-to-return-to-ukraine-amid-growing-pressure-adviser-says/",
-       "title": "Zaluzhnyi to return to Ukraine amid mounting pressure, adviser says"
-      }
-     ]
-    },
-    {
      "who": "Russian exile press (Meduza, Novaya Gazeta Europe):",
-     "view": "frame it as the opening of a presidential rivalry and link the ambassador firings to it.",
+     "view": "the move opens a presidential rivalry with Zelensky, and the ambassadors' dismissals are part of it.",
      "links": [
       {
        "outlet": "Novaya Gazeta Europe",
@@ -1308,7 +1313,7 @@
     "credit": "Photo: Roman Naumov / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-23T09:18:00Z",
+   "updated": "2026-12-23T10:32:00Z",
    "whats_new": "On Tuesday, Zelensky named Andrii Yanevskyi to replace Zaluzhnyi in London and Oleksiy Havrysh as ambassador to Washington."
   },
   {
@@ -2116,7 +2121,7 @@
    "region": "americas",
    "title": "El Niño rains kill 86 in Ecuador as more than 310,000 people are affected",
    "facts": [
-    "Ecuador's risk-management agency (SNGR) reported 86 dead, 86 injured and more than 310,000 people affected, 150,383 of them displaced, in its Monday bulletin; about 80,000 homes have been damaged since 29 November. Twenty of Manabí province's 33 deaths followed the mudflow at San Vicente, which has been declared a disaster zone. Earlier bulletins listed 19 bridges down and 82 damaged, with Guayas, Los Ríos, Esmeraldas, Manabí, El Oro, Santa Elena and Bolívar worst hit.",
+    "Ecuador's risk-management agency (SNGR) reported 86 dead, 86 injured and more than 310,000 people affected in its Monday bulletin. Of those, 150,383 suffered direct losses, and about 80,000 homes have been damaged since 29 November. The death count runs from 29 August. Twenty of Manabí province's 33 deaths followed the mudflow at San Vicente, which has been declared a disaster zone. Earlier bulletins listed 19 bridges down and 82 damaged, with Guayas, Los Ríos, Esmeraldas, Manabí, El Oro, Santa Elena and Bolívar worst hit.",
     "A mudflow on the morning of 18 December in San Vicente, Manabí, killed nine and left some 14 people missing, the second major flow there in 13 days; the canton has counted 17 deaths in three events since late November. Roads including Guayaquil–Santa Elena are cut and classes stay suspended in Manabí and Santa Elena."
    ],
    "views": [
@@ -2186,13 +2191,15 @@
    },
    "whats_new": "On Monday, the risk-management agency raised the toll to 86 dead, from 74 on Friday.",
    "published": "2026-12-22T01:09:00Z",
-   "updated": "2026-12-23T09:18:00Z",
+   "updated": "2026-12-23T10:32:00Z",
    "updates": [
     {
      "time": "2026-12-22T06:09:00Z",
      "text": "On Friday, the SNGR raised the toll to 74 dead after a second deadly mudflow in San Vicente on 18 December."
     }
-   ]
+   ],
+   "correction": "An earlier version said 150,383 people were displaced; the agency's figure is for people who suffered losses.",
+   "corrected": "2026-12-23T10:33:00Z"
   },
   {
    "id": "lago-grande-manatees-rescued",
@@ -3573,8 +3580,8 @@
    "id": "mcgill-bacteria-maze-computer",
    "field": "Computing",
    "where": "Canada · McGill University",
-   "title": "Bacteria in mazes solve a maths problem in parallel",
-   "text": "Bacteria spreading through microfluidic mazes solved a maths problem in a peer-reviewed lab test.",
+   "title": "Bacteria in a maze solve a maths problem",
+   "text": "Researchers led by McGill University in Montreal drew a classic maths problem as a maze of microscopic channels, each path a possible answer, and let bacteria loose in it. As the bacteria multiplied they explored many paths at once, and a camera followed those that got through. \"With bacterial division, we have one million chips working at the same time,\" said Dan Nicolau, the study's senior author. The team sees it as a helper for ordinary computers, not a replacement.",
    "links": [
     {
      "outlet": "ScienceDaily",
@@ -3592,7 +3599,14 @@
     ]
    },
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z"
+   "updated": "2026-12-23T10:33:00Z",
+   "region": "americas",
+   "image": {
+    "file": "images/mcgill-bacteria-maze-computer-2.jpg",
+    "caption": "A microfluidic device made of glass, plastic sheets and tape (2010)",
+    "credit": "National Institute of Standards and Technology / Wikimedia Commons, public domain",
+    "source": "Microfluidic_Device_(6842746147).jpg"
+   }
   },
   {
    "id": "jwst-little-red-dots-globular-clusters",
@@ -3875,6 +3889,40 @@
   }
  ],
  "roundup": [
+  {
+   "id": "kenya-42-days-without-ebola",
+   "where": "Kenya",
+   "region": "africa",
+   "countries": [
+    "Kenya"
+   ],
+   "title": "Kenya completes 42 days without a new Ebola case",
+   "text": "Kenya reached the mark on Wednesday, 42 days after its last patient left treatment, WHO's Africa office said. It had nine cases from 6 October; two people died and seven recovered. All 135 contacts were watched for 21 days, and everyone who fell ill after the first case was already in quarantine. Ebola is still active in the region.",
+   "links": [
+    {
+     "outlet": "WHO Africa",
+     "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
+     "title": "Kenya completes 42 days with no new Ebola cases"
+    }
+   ],
+   "place": {
+    "lon": 36.82,
+    "lat": -1.29,
+    "label": "Nairobi",
+    "span": 12,
+    "highlight": [
+     "Kenya"
+    ]
+   },
+   "published": "2026-12-23T10:32:00Z",
+   "updated": "2026-12-23T10:32:00Z",
+   "image": {
+    "file": "images/kenya-42-days-without-ebola.jpg",
+    "caption": "Nairobi's skyline (2025)",
+    "credit": "Daniel Case / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Nairobi_skyline_from_Gem_Hotel.jpg"
+   }
+  },
   {
    "id": "israel-tel-aviv-protest-eisenkot-government-clashes",
    "where": "Israel",
@@ -6796,19 +6844,23 @@
   "source": "Source: Keystone-ATS via RFJ"
  },
  "colombia_chart": {
-  "title": "Minimum wage 2027: positions, %",
+  "title": "Minimum wage rise for 2027, %",
   "bars": [
    {
-    "label": "Unions",
-    "value": 14.4,
+    "label": "Unions asked",
+    "value": 14.4
+   },
+   {
+    "label": "Agreed on 15 Dec",
+    "value": 10.1,
     "highlight": true
    },
    {
-    "label": "Employers",
+    "label": "Employers offered",
     "value": 8.86
    }
   ],
-  "source": "Source: Infobae, 14 Dec"
+  "source": "Source: Infobae, 14 and 15 Dec"
  },
  "colombia_line": {
   "title": "Dollar in pesos, official rate (TRM)",
@@ -6852,5 +6904,6 @@
    }
   ],
   "source": "Source: Keystone-SDA, swissinfo"
- }
+ },
+ "closing": "mcgill-bacteria-maze-computer"
 }

@@ -61,7 +61,7 @@ ITEM_LISTS = ['missing', 'business', 'science', 'roundup', 'swiss', 'local', 'co
 PANELS = {'swiss', 'local', 'colombia'}
 # Not news: changing these does not mark a story as updated (re-ranking, a new photo or map, its region,
 # a mark on words already there, a connection to another story).
-TIME_KEYS = {'published', 'updated', 'updates', 'corrected', 'score', 'image', 'place', 'region', 'kind', 'marks', 'connection', 'contrast'}
+TIME_KEYS = {'published', 'updated', 'updates', 'corrected', 'score', 'image', 'place', 'region', 'kind', 'marks', 'connection', 'contrast', 'trend'}
 MARK_KINDS = {'disputed', 'told', 'unknown'}
 HEADLINES = 6           # the biggest stories open the list; a story about people comes after them
 # The world regions the app balances the big stories across and colours stories by.
@@ -179,6 +179,42 @@ def check_contrast(it, label):
     return errs
 
 
+def check_trend(it, label):
+    """Which way something is moving: one sentence, and the dated figures it rests on. The app draws the chart."""
+    tr = it.get('trend')
+    if tr is None:
+        return []
+    errs = []
+    for k, most in (('text', 110), ('what', 70), ('source', 80)):
+        if not tr.get(k) or len(tr[k]) > most:
+            errs.append(f'{label}: the trend\'s "{k}" must be 1–{most} characters')
+    if not str(tr.get('url', '')).startswith('http'):
+        errs.append(f'{label}: the trend needs the "url" of the source its figures come from')
+    if tr.get('kind') not in ('count', 'level'):
+        errs.append(f'{label}: the trend\'s "kind" must be "count" (new cases, deaths or arrivals in each period) or "level" (a price, a rate, a stock)')
+    pts = tr.get('points') or []
+    days = []
+    for p in pts:
+        t = parse(str(p.get('date', '')) + 'T00:00')
+        if t is None or not isinstance(p.get('y'), (int, float)) or isinstance(p.get('y'), bool):
+            errs.append(f'{label}: each trend point needs a "date" like 2026-12-15 (the last day its figure covers) and a number "y"')
+            return errs
+        days.append(t)
+    if len(pts) < 3:
+        errs.append(f'{label}: a trend needs at least three dated figures; this has {len(pts)}')
+        return errs
+    gaps = [(b - a).days for a, b in zip(days, days[1:])]
+    if min(gaps) <= 0:
+        errs.append(f'{label}: the trend\'s points must be in date order, one per date')
+    elif tr.get('kind') == 'count':
+        if max(gaps) > 1.25 * min(gaps):
+            errs.append(f'{label}: counts can only be compared over periods of the same length; these are {gaps} days apart')
+        ys = [p['y'] for p in pts]
+        if len(ys) > 3 and all(b > a for a, b in zip(ys, ys[1:])) and re.search(r'\b(total|cumulative|so far|since)\b', tr.get('what') or '', re.I):
+            errs.append(f'{label}: a running total only ever rises; give what is new in each period')
+    return errs
+
+
 # Openings that describe coverage instead of saying what someone holds.
 EMPTY_VIEW = re.compile(r'^\W*(stress(es)?|reports?|leads?|frames?|headlines?|notes?|highlights?|carries|relies|track|focus(es)?)\b', re.I)
 
@@ -217,6 +253,8 @@ def drop_dead_connections(live):
                 link.pop('to')
                 if not link.get('at'):
                     it.pop('connection')
+    if live.get('closing') and live['closing'] not in ids:
+        live.pop('closing')
 
 
 def check(live, strict=True):
@@ -247,6 +285,7 @@ def check(live, strict=True):
                 if not it.get('links'):
                     errs.append(f'{label}: needs at least one entry in "links"')
                 errs += check_contrast(it, label)
+                errs += check_trend(it, label)
                 if it.get('kind') not in (None, 'life', 'followup'):
                     errs.append(f'{label}: "kind" can only be "life" (a story about people) or "followup"; leave it out otherwise')
                 if it.get('kind'):
@@ -275,6 +314,10 @@ def check(live, strict=True):
     for where in ['stories'] + ITEM_LISTS:
         for it in live.get(where) or []:
             errs += check_notes(it, f'{where} ({it.get("id")})', ids)
+    if live.get('closing') and live['closing'] not in ids:
+        errs.append(f'"closing" names "{live["closing"]}", which is not in the live list')
+    elif live.get('closing') and any(s.get('id') == live['closing'] for s in live['stories'] if not s.get('kind')):
+        errs.append('"closing" must be a short item or a story about people, never one of the scored news stories')
     special = sum(1 for s in live['stories'] if s.get('kind'))
     if len(live['stories']) - special > MAX_STORIES:
         errs.append(f'{len(live["stories"]) - special} news stories; keep at most {MAX_STORIES} (drop or merge the weakest)')
@@ -449,7 +492,7 @@ def finish(live, now=None, quiet=False, strict=True):
 
 def content_of(doc):
     return json.dumps({k: [content(i, VERSION_IGNORE) for i in doc.get(k) or []] if isinstance(doc.get(k), list) else doc.get(k)
-                       for k in ['stories', 'markets', 'opinion', 'week'] + ITEM_LISTS}, sort_keys=True, ensure_ascii=False)
+                       for k in ['stories', 'closing', 'markets', 'opinion', 'week'] + ITEM_LISTS}, sort_keys=True, ensure_ascii=False)
 
 
 # ---------- adopting the morning paper ----------
@@ -495,8 +538,14 @@ def adopt(date, now=None, at=None):
     for s in paper.get('stories', []):
         s = copy.deepcopy(s)
         bring_image(s)
-        if old.pop(s['id'], None) is None:
+        had_story = old.pop(s['id'], None)
+        if had_story is None:
             s.setdefault('published', at)  # finish() keeps a continuing story's first-published time
+        else:
+            # The paper doesn't write these; they still hold for the same story.
+            for k in ('trend', 'contrast'):
+                if not s.get(k) and had_story.get(k):
+                    s[k] = had_story[k]
         stories.append(s)
     live['stories'] = stories + [s for s in live.get('stories', []) if s['id'] in old]
     for key in ITEM_LISTS:
@@ -528,7 +577,7 @@ def adopt(date, now=None, at=None):
 # ---------- the daily people's run ----------
 
 def people(path):
-    """Adds {"considered": [...], "stories": [...], "connections": {id: connection}} to the live list."""
+    """Adds {"considered": [...], "stories": [...], "connections": {id: connection}, "closing": id or null} to the live list."""
     doc = load(path)
     live = load(LIVE_JSON)
     errs = []
@@ -565,6 +614,10 @@ def people(path):
     ids = {s.get('id') for s in new}
     # Newest first; finish() then spreads them below the headlines.
     live['stories'] = new + [s for s in live['stories'] if s.get('id') not in ids]
+    if 'closing' in doc:
+        live.pop('closing', None)
+        if doc['closing']:
+            live['closing'] = doc['closing']
     finish(live)
 
 
