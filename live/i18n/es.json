@@ -200,12 +200,13 @@
   }
  },
  "vaud-budget-final-vote-tuesday": {
-  "src": "6255b0c4be42de37",
+  "src": "fe9ed6d0af7a02a2",
   "text": {
-   "where": "Gran Consejo",
-   "text": "El Gran Consejo dio al presupuesto de 2027, con un déficit de 354 millones de francos, 74 votos a favor y 72 en contra, dos menos de los 76 necesarios, después de que los Verdes Liberales no respaldaran al PLR y a la UDC y la izquierda votara en contra. El presupuesto de 2026 regirá en 2027: los salarios seguirán indexados, se cumplirán las obligaciones legales y el nuevo gasto se congelará o se compensará, según el Gobierno, que no prevé un nuevo proyecto.",
-   "links.0.title": "Primera histórica: se rechaza el presupuesto 2027 de Vaud",
-   "title": "El Gran Consejo de Vaud rechaza por dos votos el presupuesto de 2027, un hecho inédito",
+   "where": "Cantón",
+   "title": "Vaud entra en 2027 sin presupuesto",
+   "text": "Rechazado el presupuesto de 2027 por 74 a 72, a dos votos de lo necesario, el cantón gastará con arreglo al presupuesto de 2026; el Consejo de Estado dice que no habrá un nuevo presupuesto para 2027.",
+   "links.0.title": "El Estado de Vaud se queda sin presupuesto para 2027",
+   "links.1.title": "Histórico: el presupuesto de Vaud, rechazado por la mínima",
    "place.label": "Lausana",
    "image.caption": "Castillo de Saint-Maire, sede del gobierno de Vaud en Lausana (foto de archivo)"
   }
@@ -322,7 +323,7 @@
   }
  },
  "niger-mahamid-arabs-expelled-nigeria-yobe": {
-  "src": "da5417cc7724575f",
+  "src": "a87fc4ae04af9ac2",
   "text": {
    "kicker": "África · Níger · Expulsiones",
    "status": "En desarrollo",
@@ -352,7 +353,11 @@
    "whats_new": "El martes, el presidente de Nigeria, Tinubu, creó un grupo de trabajo del servicio de inmigración, coordinado por el asesor de seguridad Nuhu Ribadu, mientras el gobernador de Yobe contabilizaba 12.998 llegadas.",
    "image.caption": "El lago Chad (foto de archivo)",
    "updates.0.text": "El lunes, Nigeria cerró algunos pasos fronterizos con Níger y creó un grupo de trabajo de seguridad fronteriza en respuesta a la llegada a Yobe de casi 13.000 árabes mahamid expulsados.",
-   "updates.1.text": "El domingo, ACNUR cifró en casi 15.000 las personas que han huido a Nigeria y Chad por la orden de expulsión de Níger, con un plazo que vence el 31 de diciembre."
+   "updates.1.text": "El domingo, ACNUR cifró en casi 15.000 las personas que han huido a Nigeria y Chad por la orden de expulsión de Níger, con un plazo que vence el 31 de diciembre.",
+   "contrast.0.who": "El Gobierno de Níger",
+   "contrast.0.says": "La orden apunta a traficantes y milicianos, no a todo un pueblo",
+   "contrast.1.who": "Human Rights Watch",
+   "contrast.1.says": "Es una expulsión masiva que incumple las obligaciones de Níger"
   }
  },
  "malaysia-bn-quits-unity-government-anwar": {
@@ -488,36 +493,40 @@
   }
  },
  "serbia-baric-explosives-plant-blast-sabotage-probe": {
-  "src": "d77d95560b0fa2d7",
+  "src": "13473f8a3523aa65",
   "text": {
-   "kicker": "Europe · Serbia",
-   "status": "Developing",
+   "kicker": "Europa · Serbia",
+   "status": "En desarrollo",
    "title": "Funcionarios occidentales sospechan que se usaron drones en las explosiones de Barič, que mataron a 20 personas",
-   "dek": "If the US intelligence claim holds, a Russian sabotage attack would have hit Moscow's closest partner in Europe.",
+   "dek": "Si la afirmación de la inteligencia estadounidense se confirma, un sabotaje ruso habría golpeado al socio más cercano de Moscú en Europa.",
    "whats_new": "El martes, el New York Times informó de que funcionarios de inteligencia occidentales sospechan que se usaron drones en las explosiones de Barič, posiblemente por orden de Rusia; el Kremlin lo calificó de infundado.",
    "facts.0": "El New York Times informó el martes de que funcionarios de inteligencia occidentales sospechan que pudieron usarse drones en las explosiones del 12 de diciembre en la planta de explosivos Prva Iskra, en Barič, posiblemente por orden de Rusia; los funcionarios calificaron las pruebas de preliminares. El Times había informado el 19 de diciembre de que la inteligencia estadounidense cree que el GRU ruso estuvo detrás de las explosiones, y el canciller alemán Friedrich Merz dijo que el vínculo con la guerra de Ucrania era «prácticamente evidente», aunque sin confirmar. La Comisión Europea expresó «profunda preocupación» y expertos de Eurojust ayudan a los fiscales serbios, que examinan si se colocó un artefacto.",
-   "facts.1": "The death toll rose to 20 on Tuesday, Interior Minister Ivica Dačić said, with more than 1,700 injured; the EU has pledged €60 million in aid. Romanian media report the plant was due to ship 16 tonnes of explosives to a Czech firm that supplies Ukraine. In Belgrade, Russian minister Maxim Reshetnikov called the claims an \"information attack\" and said Moscow expects to join any probe that includes third countries; Romania's prosecutors are checking a link to a sabotage attempt in Brașov. Serbia, run by a caretaker government, elects a new president on Sunday.",
-   "views.0.who": "Serbian press (B92, pro-government):",
-   "views.0.view": "quotes ex-president Vučić that the blast \"could not have happened just like that\" and an official who says the public will be \"shocked\" by the findings; carries a Ukrainian op-ed calling it a message to Europe.",
-   "views.0.links.0.title": "Did Russia send Europe a message through Serbia?",
-   "views.1.who": "Russian officials (via B92 and Kyiv Independent):",
-   "views.1.view": "call the US claim a lie meant to drive a wedge between Belgrade and Moscow; a senator suggests Ukrainian intelligence instead.",
-   "views.1.links.0.title": "Moscow rejects CIA allegations over Barič explosion",
-   "views.1.links.1.title": "Russia expects invitation to Serbia blast probe",
-   "views.2.who": "Romanian press (SpotMedia, independent):",
-   "views.2.view": "stresses the pending shipment to a Ukraine supplier and says a confirmed attack could count as an act of war.",
-   "views.2.links.0.title": "US services believe Russia is behind the Serbian blasts",
-   "views.3.who": "Swiss agency (Keystone-SDA via blue News):",
-   "views.3.view": "leads on Merz's caveat that nothing is confirmed, and on the EU's \"deep concern\".",
-   "links.0.title": "Drones suspected in deadly explosion at Serbian arms factory on Russia's orders: Report",
-   "links.3.title": "New York Times: Russian military intelligence behind explosions in Barič",
+   "facts.1": "La cifra de muertos subió a 20 el martes, dijo el ministro del Interior, Ivica Dačić, con más de 1.700 heridos; la UE ha comprometido 60 millones de euros en ayuda. Medios rumanos informan de que la planta tenía previsto enviar 16 toneladas de explosivos a una empresa checa que abastece a Ucrania. En Belgrado, el ministro ruso Maxim Reshetnikov calificó las acusaciones de «ataque informativo» y dijo que Moscú espera sumarse a cualquier investigación que incluya a terceros países; los fiscales de Rumanía investigan un vínculo con un intento de sabotaje en Brașov. Serbia, dirigida por un gobierno en funciones, elige nuevo presidente el domingo.",
+   "views.0.who": "Prensa serbia (B92, progubernamental):",
+   "views.0.view": "cita al expresidente Vučić, según el cual la explosión «no pudo ocurrir así sin más», y a un funcionario que asegura que la opinión pública quedará «conmocionada» por las conclusiones; publica una columna ucraniana que la califica de mensaje a Europa.",
+   "views.0.links.0.title": "¿Envió Rusia un mensaje a Europa a través de Serbia?",
+   "views.1.who": "Funcionarios rusos (vía B92 y Kyiv Independent):",
+   "views.1.view": "tachan la acusación estadounidense de mentira destinada a abrir una brecha entre Belgrado y Moscú; un senador apunta en cambio a la inteligencia ucraniana.",
+   "views.1.links.0.title": "Moscú rechaza las acusaciones de la CIA sobre la explosión de Barič",
+   "views.1.links.1.title": "Rusia espera ser invitada a la investigación de la explosión en Serbia",
+   "views.2.who": "Prensa rumana (SpotMedia, independiente):",
+   "views.2.view": "subraya el envío pendiente a un proveedor de Ucrania y sostiene que un ataque confirmado podría considerarse un acto de guerra.",
+   "views.2.links.0.title": "Los servicios de EE. UU. creen que Rusia está detrás de las explosiones en Serbia",
+   "views.3.who": "Agencia suiza (Keystone-SDA vía blue News):",
+   "views.3.view": "destaca la salvedad de Merz de que nada está confirmado y la «profunda preocupación» de la UE.",
+   "links.0.title": "Sospechan que drones causaron, por orden de Rusia, la explosión mortal en una fábrica de armas serbia: informe",
+   "links.3.title": "New York Times: la inteligencia militar rusa, detrás de las explosiones en Barič",
    "place.label": "Barič",
-   "place.extra.0.label": "Belgrade",
-   "stats.0.label": "dead, by different counts",
-   "stats.1.label": "injured",
-   "image.caption": "The Sava river at Barič, with the explosives plant on its bank (2015)",
+   "place.extra.0.label": "Belgrado",
+   "stats.0.label": "muertos, según distintos recuentos",
+   "stats.1.label": "heridos",
+   "image.caption": "El río Sava a su paso por Barič, con la planta de explosivos en su orilla (2015)",
    "updates.0.text": "El canciller alemán Merz dijo que un vínculo con la guerra de Ucrania era «prácticamente evidente», expertos de Eurojust se sumaron a la investigación y Rusia pidió participar.",
-   "updates.1.text": "On Monday, European investigators were reported to be joining Serbia's inquiry as a Bloomberg report, relayed by Meduza, said US intelligence suspects Russia's GRU; neither Belgrade nor Moscow has confirmed it."
+   "updates.1.text": "El lunes se informó de que investigadores europeos se sumaban a la pesquisa de Serbia, mientras una información de Bloomberg, recogida por Meduza, señalaba que la inteligencia estadounidense sospecha del GRU ruso; ni Belgrado ni Moscú lo han confirmado.",
+   "contrast.0.who": "Funcionarios occidentales",
+   "contrast.0.says": "Sospechan de drones, posiblemente enviados por orden de Rusia",
+   "contrast.1.who": "Rusia",
+   "contrast.1.says": "Lo llama un «ataque informativo» para enfrentarla con Belgrado"
   }
  },
  "migros-eisele-named-ceo-2027": {
@@ -555,36 +564,11 @@
    "image.caption": "Región del Cauca, Colombia (foto de archivo)"
   }
  },
- "un-no-secretary-general-pollard-caretaker": {
-  "src": "3877c1612c1ab539",
-  "text": {
-   "kicker": "Mundo · Naciones Unidas",
-   "status": "Interino pendiente",
-   "title": "El Consejo de Seguridad de la ONU no logra elegir secretario general y recurre a un interino",
-   "facts.0": "Tras una undécima votación fallida el 17 de diciembre, los miembros del Consejo de Seguridad han propuesto a Catherine Pollard, alta funcionaria de la ONU originaria de Guyana, como interina para suceder al secretario general António Guterres cuando termine su mandato el 31 de diciembre, según Reuters y AP. Los miembros debían consultar a sus capitales y volver a reunirse el lunes; la Asamblea General tiene la última palabra y el nombramiento aún no es formal.",
-   "facts.1": "Ningún candidato reunió los nueve votos y la ausencia de veto necesarios. Rebeca Grynspan, Lana Nusseibeh y Rafael Grossi recibieron al menos un voto de «desaconsejar» de un miembro permanente. Según se informa, EE. UU. y Rusia respaldan a Nusseibeh, de los Emiratos Árabes Unidos; el Reino Unido se opone por el supuesto papel de los Emiratos en la guerra de Sudán, que estos niegan. El interino serviría, según se informa, unos dos meses, prorrogables, y nunca un secretario general ha dejado el cargo sin sucesor.",
-   "views.0.who": "Embajador de Panamá ante la ONU:",
-   "views.0.view": "dice que el proceso fallido debilita la imagen de la organización.",
-   "views.0.links.0.title": "El Consejo de Seguridad de la ONU acepta a un alto funcionario como interino tras no elegir a un nuevo líder",
-   "views.1.who": "Al Jazeera (Catar):",
-   "views.1.view": "atribuye el bloqueo a los vetos contra el candidato de los Emiratos y a la reivindicación latinoamericana de que es el turno de la región.",
-   "views.1.links.0.title": "Bloqueo en el Consejo de Seguridad: por qué la ONU no ha nombrado a su próximo líder",
-   "views.2.who": "Al-Ahram (Egipto, de propiedad estatal):",
-   "views.2.view": "expone opciones, entre ellas un nombramiento en funciones por la Asamblea General, y advierte de que un interino podría carecer de autoridad ante los líderes mundiales.",
-   "views.2.links.0.title": "Análisis: la ONU no logra acordar un nuevo secretario general. ¿Qué pasa ahora?",
-   "links.0.title": "La ONU elegirá un jefe interino tras no lograr acuerdo sobre el secretario general, dice un diplomático",
-   "links.1.title": "Bloqueo en el Consejo de Seguridad: por qué la ONU no ha nombrado a su próximo líder",
-   "links.2.title": "La ONU no logra acordar un nuevo secretario general. ¿Qué pasa ahora?",
-   "place.label": "Sede de la ONU, Nueva York",
-   "whats_new": "El lunes, miembros del Consejo de Seguridad propusieron a Catherine Pollard como interina tras no acordar un sucesor de Guterres.",
-   "image.caption": "Midtown Manhattan, con la sede de la ONU junto al río (2021)"
-  }
- },
  "ecuador-el-nino-rains-74-dead-san-vicente": {
-  "src": "e4a51c1b9aab3734",
+  "src": "96ab72f8e3ca5adb",
   "text": {
-   "kicker": "América · Ecuador",
-   "status": "Cuarto día de alerta",
+   "kicker": "Américas · Ecuador",
+   "status": "Estado de emergencia",
    "title": "Las lluvias de El Niño matan a 86 personas en Ecuador y afectan a más de 310.000",
    "facts.0": "La Secretaría Nacional de Gestión de Riesgos de Ecuador (SNGR) informó en su boletín del lunes de 86 muertos, 86 heridos y más de 310.000 personas afectadas, 150.383 de ellas desplazadas; unas 80.000 viviendas han resultado dañadas desde el 29 de noviembre. Veinte de las 33 muertes de la provincia de Manabí se produjeron tras el aluvión de San Vicente, declarado zona de desastre. Boletines anteriores registraban 19 puentes caídos y 82 dañados, con Guayas, Los Ríos, Esmeraldas, Manabí, El Oro, Santa Elena y Bolívar como las provincias más afectadas.",
    "facts.1": "Un aluvión en la mañana del 18 de diciembre en San Vicente, Manabí, mató a nueve personas y dejó unos 14 desaparecidos, el segundo gran aluvión allí en 13 días; el cantón contabiliza 17 muertes en tres episodios desde finales de noviembre. Hay carreteras cortadas, entre ellas la de Guayaquil-Santa Elena, y las clases siguen suspendidas en Manabí y Santa Elena.",
@@ -599,7 +583,8 @@
    "links.1.title": "Ecuador registra 74 muertos por lluvias vinculadas a El Niño",
    "links.2.title": "Los aluviones de San Vicente y el impacto económico de El Niño",
    "place.label": "Manabí y Guayas",
-   "whats_new": "El viernes, la SNGR elevó el balance a 74 muertos tras un segundo aluvión mortal en San Vicente el 18 de diciembre."
+   "whats_new": "El lunes, la agencia de gestión de riesgos elevó el balance a 86 muertos, frente a los 74 del viernes.",
+   "updates.0.text": "El viernes, la SNGR elevó el balance a 74 muertos tras un segundo aluvión mortal en San Vicente el 18 de diciembre."
   }
  },
  "anglo-los-bronces-halt-mapocho-spill": {
@@ -628,12 +613,12 @@
   }
  },
  "zaluzhnyi-quits-london-zelensky-rift": {
-  "src": "a3047344cdc94a4f",
+  "src": "752bb740c68603fb",
   "text": {
    "kicker": "Europa · Ucrania",
    "status": "En desarrollo",
-   "title": "Zelenski nombra sustitutos de Zaluzhni en Londres y para Washington",
-   "facts.0": "Zelenski nombró el martes a Andrii Yanevskyi, embajador en Dinamarca, para sustituir a Valerii Zaluzhni en Londres, y a Oleksiy Havrysh, embajador en Noruega, como enviado a Estados Unidos, un puesto vacante desde agosto. Zaluzhni, excomandante del ejército ucraniano, dimitió la semana pasada y volverá a su país pese a las advertencias británicas sobre amenazas contra él, dijo su asesora Oksana Torop. Según ella, la relación con Zelenski llevaba tiempo tensa y empeoró después de que Zaluzhni \"rechazara un proyecto político conjunto\". Una encuesta de Rating Group de finales de noviembre daba a Zelenski un 31 % y a Zaluzhni un 18,6 % en una primera vuelta.",
+   "title": "El exjefe del ejército ucraniano deja Londres para volver a su país pese a advertencias de amenazas",
+   "facts.0": "Valerii Zaluzhni, excomandante del ejército ucraniano y embajador en Londres, dimitió la semana pasada y volverá a su país pese a las advertencias británicas sobre amenazas contra él, dijo su asesora Oksana Torop. Según ella, su relación con el presidente Zelenski llevaba tiempo tensa y empeoró después de que Zaluzhni «rechazara un proyecto político conjunto». Una encuesta de Rating Group de finales de noviembre daba a Zelenski un 31 % y a Zaluzhni un 18,6 % en una primera vuelta. El martes, Zelenski nombró a Andrii Yanevskyi, embajador en Dinamarca, para sustituirlo, y a Oleksiy Havrysh, embajador en Noruega, como enviado a Estados Unidos, un puesto vacante desde agosto.",
    "facts.1": "Zelenski aprobó además nuevos ataques de largo alcance contra bases de lanzamiento e instalaciones petroleras en Rusia. Los ataques rusos mataron a seis personas el lunes, y el Kremlin dice que no tiene constancia de ninguna petición ucraniana para prorrogar la tregua navideña que comienza el 24 de diciembre.",
    "views.0.who": "Prensa ucraniana (Kyiv Independent):",
    "views.0.view": "informa de la ruptura sin adornos, cita a Torop y señala que la oficina del presidente no ha hecho comentarios.",
@@ -681,7 +666,7 @@
   }
  },
  "netanyahu-eisenkot-iran-strike-order-row": {
-  "src": "c2454db0a4767396",
+  "src": "c8bb0bd407795cdd",
   "text": {
    "kicker": "Oriente Medio · Israel",
    "status": "Reunión con Trump; sin plan para Irán",
@@ -702,7 +687,11 @@
    "timeline.2.text": "Netanyahu lo hace público; Liberman llama ilegal a la orden",
    "timeline.3.text": "Eisenkot se reúne con Trump; Trump: \"ningún plan inmediato\" sobre Irán",
    "image.caption": "La Cúpula de la Roca vista desde el Monte de los Olivos, Jerusalén (foto de archivo)",
-   "whats_new": "El martes por la tarde, tras reunirse con Eisenkot en Mar-a-Lago, Trump dijo que EE. UU. no tiene ningún plan inmediato de nueva acción contra Irán y que respaldaría a Israel si actúa contra Hamás en caso de que no se desarme."
+   "whats_new": "El martes por la tarde, tras reunirse con Eisenkot en Mar-a-Lago, Trump dijo que EE. UU. no tiene ningún plan inmediato de nueva acción contra Irán y que respaldaría a Israel si actúa contra Hamás en caso de que no se desarme.",
+   "contrast.0.who": "Netanyahu",
+   "contrast.0.says": "Ordenó un ataque contra Irán y el gobierno de Eisenkot lo canceló",
+   "contrast.1.who": "Eisenkot",
+   "contrast.1.says": "Dice que nunca recibió tal orden de Netanyahu"
   }
  },
  "imamoglu-prosecutor-seeks-2520-years": {
@@ -1095,12 +1084,13 @@
   }
  },
  "opinion.0": {
-  "src": "1b6687e426794055",
+  "src": "2463e34433166633",
   "text": {
-   "field": "Serbia · Explosión de Barič",
-   "where": "Prensa europea",
-   "title": "¿Fue Rusia?",
-   "text": "El austriaco *Salzburger Nachrichten* no ve pruebas por ahora y se pregunta por qué Moscú arriesgaría sus lazos con Belgrado. El medio de la oposición rusa *Eho* sostiene que saldrá mal, porque los serbios culparán a la anterior dirigencia por tolerar a agentes rusos."
+   "field": "Países Bajos · Fuegos artificiales",
+   "where": "Prensa neerlandesa",
+   "title": "¿Una prohibición que se pueda hacer cumplir?",
+   "text": "Ante la inminente primera prohibición de la pirotecnia particular en los Países Bajos, el diario de tendencia derechista *De Telegraaf* advierte de que una norma que la policía no puede hacer cumplir de forma creíble genera frustración y debilita la autoridad; *De Volkskrant*, de centroizquierda, afirma que no hay motivo para el pánico y la compara con la prohibición de fumar de 2008, el inicio de un cambio cultural.",
+   "links.0.title": "Nochevieja: ¿pueden los neerlandeses prescindir de los fuegos artificiales?"
   }
  },
  "opinion.1": {
@@ -1215,11 +1205,11 @@
   }
  },
  "iran-women-motorcycle-licence-tests": {
-  "src": "9bdac27c3ea84871",
+  "src": "8ad79edd966d69ce",
   "text": {
    "kicker": "Oriente Medio · Irán",
    "title": "Las motociclistas de Irán ya pueden presentarse al examen",
-   "facts.0": "Las mujeres llevan años conduciendo motocicletas entre el tráfico de Teherán sin permiso, porque solo los hombres podían obtenerlo. Desde hoy pueden presentarse al examen, con mujeres como profesoras y examinadoras. Marzieh Rahmati aprobó el suyo antes, el 6 de diciembre, ante la mirada del jefe de la policía nacional.",
+   "facts.0": "Las mujeres llevan años conduciendo motocicletas entre el tráfico de Teherán sin permiso, porque solo los hombres podían obtenerlo. Desde el 22 de diciembre pueden presentarse al examen, con mujeres como profesoras y examinadoras. Marzieh Rahmati aprobó el suyo antes, el 6 de diciembre, ante la mirada del jefe de la policía nacional.",
    "facts.1": "Las conductoras deben llevar hiyab, y la mayoría estará limitada a motores pequeños. El Gobierno aprobó el cambio en enero. Después lo retrasaron las discusiones con la policía de tráfico y la guerra que empezó el 28 de febrero.",
    "marks.0.words": "pueden presentarse al examen",
    "marks.0.note": "El jefe de la policía lo presenta como una cuestión de seguridad vial. El medio kurdo Rudaw lo llama una lucha que ganaron las mujeres.",
@@ -1382,28 +1372,21 @@
   }
  },
  "peru-san-gaban-landslide-buses-23-dead": {
-  "src": "ed991c0228b4fb3a",
+  "src": "2966d92f8825f79e",
   "text": {
    "kicker": "Américas · Perú · Bolivia",
    "status": "Rescate en curso",
-   "title": "Las lluvias de El Niño matan a 23 personas en una carretera peruana y atrapan a 34 mineros bolivianos",
-   "dek": "Un El Niño récord castiga los Andes desde Ecuador hasta Bolivia, corta carreteras y aísla pueblos mineros antes de que la temporada de lluvias alcance su punto álgido.",
-   "whats_new": "El balance en Perú es de 23 muertos y unos 120 heridos; en Bolivia se cree que 34 mineros siguen con vida dentro de una mina inundada cerca de Sorata.",
+   "title": "Un alud sepulta autobuses en una carretera de Perú y deja 23 muertos",
+   "dek": "Los heridos más graves son evacuados por aire desde San Gabán, donde el lodo y las rocas arrasaron dos autobuses y varios automóviles en medio de fuertes lluvias.",
+   "whats_new": "El balance en Perú es de 23 muertos y unos 120 heridos.",
    "facts.0": "Un deslizamiento de lodo y rocas sepultó dos autobuses y varios automóviles en la carretera Interoceánica Sur, en San Gabán, en la región peruana de Puno, la noche del lunes. La agencia estatal Andina contabiliza 23 muertos y unos 120 heridos, con 2,4 km de carretera dañados; los más graves son trasladados por aire a Juliaca. Es el segundo deslizamiento mortal en una semana en Perú, después de que murieran 25 personas en Huancavelica.",
-   "facts.1": "En Bolivia, el desbordamiento de los ríos bloqueó la salida de la mina San Lorenzo, cerca de Sorata. El alcalde de la localidad dice que se cree que 34 mineros siguen con vida tras trepar por los pozos por encima del agua y que dos han muerto; Defensa Civil contabiliza seis muertos y unos 60 desaparecidos en la zona. Los equipos de rescate y un helicóptero debían llegar el miércoles. En Ecuador, las lluvias de la temporada han matado a 86 personas desde finales de noviembre.",
+   "facts.1": "Las fuertes lluvias golpean también a los vecinos de Perú. En Bolivia, el desbordamiento de los ríos ha dejado atrapados a 34 mineros cerca de Sorata y ha matado a seis personas. En Ecuador, las lluvias de la temporada han causado 86 muertos desde finales de noviembre.",
    "views.0.who": "Medios estatales peruanos (Andina):",
-   "views.0.view": "destaca los traslados aéreos y la afirmación del ministro de que no hay ningún desaparecido confirmado.",
+   "views.0.view": "no hay ningún desaparecido confirmado, dice el ministro, y los heridos más graves son evacuados por aire a Juliaca.",
    "views.0.links.0.title": "El huaico de San Gabán deja 23 muertos y 120 heridos",
    "views.1.who": "Prensa peruana (La República):",
-   "views.1.view": "informa también de pasajeros desaparecidos, algo que las autoridades no han confirmado.",
+   "views.1.view": "hay pasajeros desaparecidos; las autoridades no lo han confirmado.",
    "views.1.links.0.title": "Un huaico en Puno arrastra dos autobuses",
-   "views.2.who": "Prensa boliviana (El Deber, Opinión):",
-   "views.2.view": "El Deber abre con la promesa del presidente; Opinión cuenta 450 familias afectadas y cuatro puentes perdidos.",
-   "views.2.links.0.title": "Paz declara prioridad el rescate de los 34 mineros atrapados",
-   "views.2.links.1.title": "Una inundación en La Paz deja seis muertos y 35 mineros atrapados",
-   "views.3.who": "Agencia de noticias española EFE (a través de Infobae):",
-   "views.3.view": "vincula las inundaciones de Ecuador, Perú y Bolivia a un mismo El Niño.",
-   "views.3.links.0.title": "Las lluvias de El Niño dejan 86 muertos en Ecuador",
    "links.0.title": "El huaico de San Gabán deja 23 muertos",
    "links.1.title": "Declaran prioridad el rescate de 34 mineros atrapados",
    "links.2.title": "Al menos seis muertos y 35 atrapados en una mina de Bolivia",
@@ -1415,7 +1398,8 @@
    "chart.bars.2.label": "San Gabán, Perú",
    "chart.bars.3.label": "La Paz, Bolivia",
    "image.caption": "Sorata, en el departamento boliviano de La Paz (2008)",
-   "updates.0.text": "En la noche del lunes, un alud alcanzó autobuses y automóviles en una carretera de San Gabán y mató al menos a 23 personas."
+   "updates.0.text": "El balance en Perú es de 23 muertos y unos 120 heridos; en Bolivia se cree que 34 mineros siguen con vida dentro de una mina inundada cerca de Sorata.",
+   "updates.1.text": "En la noche del lunes, un alud alcanzó autobuses y automóviles en una carretera de San Gabán y mató al menos a 23 personas."
   }
  },
  "kanlaon-volcano-alert-level-3-evacuation": {
@@ -1460,45 +1444,51 @@
   }
  },
  "bolivia-la-paz-mine-flood-35-trapped": {
-  "src": "55b3f779be979f06",
+  "src": "2c5d22de4f906d3e",
   "text": {
    "kicker": "Américas · Bolivia",
-   "status": "Nuevo",
-   "title": "35 mineros atrapados y 6 muertos por las inundaciones en el norte de La Paz, en Bolivia",
-   "facts.0": "El desborde de ríos en el norte del departamento de La Paz, en la franja minera aurífera andina de Bolivia, ha dejado al menos 35 mineros atrapados dentro de una mina, después de que un río bloqueara su salida. Defensa Civil dio una cifra preliminar de seis muertos y dijo que unas 60 personas están desaparecidas, una cifra que el viceministro de Defensa Civil calificó de aproximada y no confirmada.",
-   "facts.1": "La unidad militar de emergencias dice que los mineros subieron a las partes más altas de la mina y trepan por los conductos de ventilación; su comandante dijo que el agua podría bajar si amaina la lluvia, pero que llegar hasta ellos requerirá maquinaria especial. Las Fuerzas Armadas enviaron un helicóptero de la Fuerza Aérea, equipos de búsqueda y rescate de la Armada y una unidad de buceo de altura, más de 60 personas en total, aunque los cortes de carretera impiden el acceso y el helicóptero debe cruzar las montañas con combustible limitado. Más de 450 familias están afectadas en Tipuani, Mapiri y Sorata, donde se perdieron cuatro puentes.",
-   "facts.2": "Las inundaciones coinciden con las lluvias de El Niño en Perú y Ecuador, donde las crecidas y los deslizamientos han matado a decenas de personas en los últimos días.",
+   "status": "Rescate en curso",
+   "title": "Intentan llegar a 34 mineros atrapados por inundaciones en el norte de Bolivia",
+   "facts.0": "El desbordamiento de ríos en el norte del departamento de La Paz, en la franja minera aurífera andina de Bolivia, ha dejado a 34 mineros atrapados dentro de la mina San Lorenzo, cerca de Sorata, dice el presidente Rodrigo Paz. El alcalde de Sorata afirma que 36 quedaron atrapados y que dos de ellos han muerto; Defensa Civil había contabilizado antes 35 atrapados. Seis personas han muerto en la zona y unas 60 están desaparecidas, una cifra que las autoridades consideran no confirmada.",
+   "facts.1": "La unidad militar de emergencias dice que los mineros se desplazaron a las partes más altas de la mina y treparon por los conductos de ventilación; su comandante dijo que el agua podría bajar si amaina la lluvia, pero que llegar hasta ellos requerirá maquinaria especial. Las Fuerzas Armadas enviaron un helicóptero de la Fuerza Aérea, equipos de búsqueda y rescate de la Armada y una unidad de buceo de altura, más de 60 personas en total, aunque los cortes de carretera impiden el acceso y el helicóptero debe cruzar las montañas con combustible limitado. Más de 910 familias están afectadas en Tipuani, Mapiri y Sorata, donde se perdieron cuatro puentes.",
+   "facts.2": "Las autoridades y las agencias de noticias vinculan las lluvias con El Niño, el calentamiento del Pacífico que también provocó las inundaciones en Ecuador.",
    "views.0.who": "Gobierno boliviano y Fuerzas Armadas (vía ABI y medios locales):",
    "views.0.view": "subrayan que hay un comando de incidentes activado y que salvar vidas es la prioridad, y advierten de que el acceso está limitado por los cortes de carretera y el combustible.",
    "views.0.links.0.title": "Riada en La Paz deja seis muertos, unos 60 desaparecidos y 35 mineros atrapados",
-   "links.0.title": "Riada en La Paz deja seis muertos, unos 60 desaparecidos y 35 mineros atrapados",
-   "links.1.title": "Seis muertos y 35 mineros siguen atrapados por las lluvias de El Niño en Bolivia",
+   "links.0.title": "Declaran prioridad el rescate de 34 mineros atrapados",
+   "links.1.title": "Riada en La Paz deja seis muertos, unos 60 desaparecidos y 35 mineros atrapados",
+   "links.2.title": "Seis muertos y 35 mineros siguen atrapados por las lluvias de El Niño en Bolivia",
    "place.label": "Tipuani–Mapiri, La Paz",
-   "whats_new": "El martes, las inundaciones en el norte de La Paz dejaron 35 mineros atrapados, seis muertos y unos 60 desaparecidos.",
-   "image.caption": "Vista panorámica de la localidad de Sorata, en el departamento de La Paz (2008)"
+   "whats_new": "El martes por la noche, el presidente Rodrigo Paz dijo que 34 mineros seguían atrapados; el alcalde de Sorata afirmó que otros dos que estaban en la mina habían muerto.",
+   "image.caption": "Vista panorámica de la localidad de Sorata, en el departamento de La Paz (2008)",
+   "connection.words": "El Niño",
+   "connection.note": "AP vincula las lluvias de Bolivia con El Niño; EFE dice lo mismo de las que han matado a 86 personas en Ecuador desde finales de noviembre.",
+   "connection.links.0.title": "Seis muertos y 35 mineros siguen atrapados por las lluvias de El Niño en Bolivia",
+   "connection.links.1.title": "Las lluvias de El Niño dejan 86 muertos y más de 310.000 afectados en Ecuador",
+   "updates.0.text": "El martes, las inundaciones en el norte de La Paz dejaron 35 mineros atrapados, seis muertos y unos 60 desaparecidos."
   }
  },
  "clint-eastwood-dies-carmel": {
-  "src": "d5e53984e4df42fd",
+  "src": "ca83f30c585d22a7",
   "text": {
-   "kicker": "América · Estados Unidos",
-   "title": "Muere Clint Eastwood, actor y director de Harry el Sucio y Los imperdonables, a los 96 años",
+   "kicker": "Américas · Estados Unidos",
+   "title": "Muere Clint Eastwood a los 96 años",
    "facts.0": "Clint Eastwood murió el martes en su casa de Carmel, California, a los 96 años, según dijo a The New York Times Susie Arons, portavoz de la familia. Los informes no indican la causa.",
    "facts.1": "Nacido en San Francisco en 1930, se hizo conocido como el Hombre sin Nombre de los westerns de los años sesenta y como el policía de *Harry el Sucio*. Después pasó a la dirección, ganó el Óscar al mejor director por *Los imperdonables* (1992) y *Million Dollar Baby* (2004), y fue alcalde de Carmel-by-the-Sea. Su última película fue *Juror #2*, en 2024.",
    "links.0.title": "Muere Clint Eastwood a los 96 años",
    "links.1.title": "Muere Clint Eastwood a los 96 años",
    "place.label": "Carmel-by-the-Sea",
-   "image.caption": "Iglesia de la misión San Carlos Borromeo de Carmelo, en Carmel-by-the-Sea, California, EE. UU., vista desde el noreste (2013)"
+   "image.caption": "Iglesia de la misión San Carlos Borromeo de Carmelo, en Carmel-by-the-Sea, California, EE. UU., vista desde el noreste. NRHP|66000214 (2013)"
   }
  },
  "drc-frn-uvira-offensive-rwanda-accused": {
-  "src": "0912a091aa500e12",
+  "src": "4d211ddc1a817aa8",
   "text": {
    "kicker": "África · RD del Congo",
    "status": "En desarrollo",
    "title": "Kinshasa dice que tropas ruandesas han cruzado a territorio congoleño mientras los rebeldes se acercan a Uvira",
    "facts.0": "El portavoz del ejército congoleño, el general Sylvain Ekenge, dijo el martes que soldados, fuerzas especiales y mercenarios ruandeses habían cruzado a Kivu del Sur por Bugarama para respaldar con drones y tanques a los rebeldes del FRN, el antiguo M23. El FRN controla Luvungi y Lemera y, según el relato de AP, Sange, a 35 km al norte de Uvira, algo que Kinshasa niega. Los residentes huyen hacia Burundi.",
-   "facts.1": "Los rebeldes acusan a Burundi de permitir que drones congoleños despeguen desde Bujumbura, algo que su ejército niega. El M23 controló brevemente Uvira en diciembre de 2025, antes de un acuerdo mediado por EE. UU. En las informaciones consultadas no figuraba ninguna respuesta de Ruanda.",
+   "facts.1": "Los rebeldes acusan a Burundi de permitir que drones congoleños despeguen desde Bujumbura, algo que su ejército niega. El M23 controló brevemente Uvira en diciembre de 2025, antes de un acuerdo mediado por EE. UU.",
    "views.0.who": "Ejército congoleño (a través de Africanews):",
    "views.0.view": "lo describe como una intervención ruandesa directa y acusa a los rebeldes de matar a civiles.",
    "views.0.links.0.title": "Kinshasa acusa a Ruanda de usar mercenarios mientras los rebeldes se acercan a una ciudad clave",
@@ -1519,7 +1509,11 @@
    "timeline.1.text": "El FRN avanza hacia el sur por la llanura del Ruzizi",
    "timeline.2.text": "AP: los rebeldes toman Sange, a 35 km de Uvira",
    "timeline.3.text": "Kinshasa dice que tropas ruandesas cruzaron por Bugarama",
-   "image.caption": "Uvira, a orillas del lago Tanganica, Kivu del Sur (2023)"
+   "image.caption": "Uvira, a orillas del lago Tanganica, Kivu del Sur (2023)",
+   "contrast.0.who": "El ejército del Congo",
+   "contrast.0.says": "Soldados ruandeses han cruzado la frontera para respaldar a los rebeldes",
+   "contrast.1.who": "Rebeldes del FRN",
+   "contrast.1.says": "Es Burundi quien ha entrado en la guerra, y sus tropas deben marcharse"
   }
  },
  "kyiv-missile-strike-eve-of-holiday-truce": {
@@ -1557,7 +1551,7 @@
   }
  },
  "reko-diq-attack-pakistan-blames-india-afghanistan": {
-  "src": "c73d7332e1fd4a9d",
+  "src": "43966b2fa43fd5ee",
   "text": {
    "kicker": "Asia · Pakistán",
    "status": "Mina cerrada",
@@ -1581,7 +1575,13 @@
    "place.extra.0.label": "Zaranj",
    "stats.0.label": "muertos en el ataque del 4 de diciembre",
    "stats.1.label": "en pagos de la India, según alega el ejército",
-   "image.caption": "El lago Saindak, en el distrito de Chagai, Baluchistán (2018)"
+   "image.caption": "El lago Saindak, en el distrito de Chagai, Baluchistán (2018)",
+   "contrast.0.who": "El ejército de Pakistán",
+   "contrast.0.says": "India y Kabul orquestaron el ataque, con controladores en Afganistán",
+   "contrast.1.who": "India",
+   "contrast.1.says": "Rechaza la acusación y pide a Pakistán que deje de culpar a otros",
+   "contrast.2.who": "Talibanes afganos",
+   "contrast.2.says": "Piden respeto, no «acusaciones y presiones inútiles»"
   }
  },
  "belgrade-mayor-sapic-detained": {
@@ -1606,26 +1606,29 @@
   }
  },
  "philippines-sotto-vice-president-after-duterte-ouster": {
-  "src": "d9ee4e3d4918f5bf",
+  "src": "c88144f96884f4e3",
   "text": {
    "kicker": "Asia · Filipinas",
    "status": "Novedad",
-   "title": "La Cámara filipina confirma a Tito Sotto como vicepresidente tras la destitución de Sara Duterte",
-   "whats_new": "El miércoles, la Cámara de Representantes confirmó la propuesta del presidente Marcos del senador Vicente «Tito» Sotto como vicepresidente.",
-   "facts.0": "La Cámara de Representantes de Filipinas confirmó el miércoles al senador Vicente «Tito» Sotto III, de 78 años, como vicepresidente, según GMA News. El presidente Ferdinand Marcos había propuesto días antes al antiguo cómico y presentador de televisión, senador desde 1992; el nombramiento requiere la confirmación de ambas cámaras del Congreso, y la agencia solo informa del paso en la Cámara.",
-   "facts.1": "El cargo quedó vacante después de que el Senado, reunido como tribunal de destitución, declarara culpable a Sara Duterte el 17 de diciembre de enriquecimiento injustificado y la inhabilitara de por vida para ejercer cargos públicos. Duterte dice que acepta el veredicto, pero lo considera politizado. Si ambas cámaras lo confirman, Sotto ejercerá hasta 2028.",
-   "views.0.who": "Prensa filipina (GMA News, Manila Bulletin):",
-   "views.0.view": "informan de la votación en la Cámara y del calendario de la confirmación en el Senado, y recuerdan que Sotto perdió ante Duterte la carrera a la vicepresidencia de 2022.",
-   "views.0.links.0.title": "El próximo vicepresidente podría ser confirmado el miércoles, dice el líder de la Cámara",
+   "title": "El Congreso filipino confirma al excómico Tito Sotto como vicepresidente",
+   "whats_new": "El miércoles, tanto la Cámara de Representantes como el Senado confirmaron a Vicente «Tito» Sotto como vicepresidente, seis días después de la destitución de Sara Duterte.",
+   "facts.0": "Las dos cámaras del Congreso de Filipinas confirmaron el miércoles al senador Vicente «Tito» Sotto III, de 78 años, como vicepresidente, sin oposición. Tiene previsto jurar el cargo el 24 de diciembre. El presidente Ferdinand Marcos lo había propuesto el lunes. Sotto se hizo famoso como parte de un trío de humor físico en el programa de televisión Eat Bulaga! y llegó por primera vez al Senado en 1992.",
+   "facts.1": "El cargo quedó vacante después de que el Senado, reunido como tribunal de destitución, declarara culpable a Sara Duterte el 17 de diciembre de enriquecimiento injustificado y la inhabilitara de por vida para ejercer cargos públicos. Sotto estuvo entre los 15 senadores que votaron a favor de la condena. Duterte dijo que acepta el veredicto, pero lo considera políticamente motivado. Dos senadores aliados suyos pidieron el martes al Tribunal Supremo que detuviera la votación; no lo hizo. Sotto ejercerá hasta 2028.",
+   "views.0.who": "Aliados de Marcos (vía GMA News):",
+   "views.0.view": "dicen que Sotto es un artífice de consensos que ayudará al presidente a gobernar en lugar de trabajar en su contra.",
    "views.1.who": "Sara Duterte (a través de The Star):",
    "views.1.view": "dice que acepta su condena y que no hizo campaña para conseguir votos; su entorno califica el proceso de político.",
    "views.1.links.0.title": "La vicepresidenta filipina destituida, Duterte, dice que acepta su condena y que no buscó votos",
    "views.2.who": "Analistas regionales (The Star):",
    "views.2.view": "sostienen que la base de Duterte «no se puede hacer desaparecer» y podría volver en 2028 si los opositores no se unen en torno a un solo candidato.",
    "views.2.links.0.title": "Pese a su destitución, la base de Duterte no se puede «hacer desaparecer»",
-   "links.0.title": "Marcos propone al veterano senador Vicente Sotto como vicepresidente de Filipinas",
-   "links.1.title": "El próximo vicepresidente podría ser confirmado el miércoles, dice el líder de la Cámara",
-   "place.label": "Ciudad Quezon"
+   "links.0.title": "El Congreso confirma a Tito Sotto como vicepresidente",
+   "links.1.title": "Filipinas confirma al excómico Sotto como nuevo vicepresidente",
+   "links.2.title": "Marcos propone al veterano senador Vicente Sotto como vicepresidente de Filipinas",
+   "links.3.title": "El próximo vicepresidente podría ser confirmado el miércoles, dice el líder de la Cámara",
+   "place.label": "Ciudad Quezon",
+   "correction": "Una versión anterior decía que solo la Cámara de Representantes había confirmado a Sotto; el Senado lo confirmó el mismo día.",
+   "updates.0.text": "El miércoles, la Cámara de Representantes confirmó la propuesta del presidente Marcos del senador Vicente «Tito» Sotto como vicepresidente."
   }
  },
  "south-korea-chief-justice-jo-impeachment-campus-protests": {
@@ -2060,6 +2063,116 @@
    "title": "Marco Chiesa asume el departamento de Economía",
    "text": "Marco Chiesa (UDC) releva a Guy Parmelin al frente del departamento de Economía.",
    "place.label": "Berna"
+  }
+ },
+ "swiss-markets-amrize-elliott-bkw-warning": {
+  "src": "27846a21430eccff",
+  "text": {
+   "where": "Mercados",
+   "title": "Elliott entra en Amrize mientras BKW alerta sobre sus beneficios",
+   "text": "Elliott tomó una participación en Amrize (+3,5 %); BKW cayó un 11 % tras una advertencia sobre sus beneficios, y el SMI subió un 0,8 %.",
+   "links.0.title": "El SMI prolonga el repunte navideño",
+   "place.label": "Zúrich"
+  }
+ },
+ "switzerland-2015-arrivals-60-percent-left": {
+  "src": "a16aaef55a7d9ac1",
+  "text": {
+   "where": "Migración",
+   "title": "La mayoría de quienes llegaron en 2015 se ha vuelto a marchar",
+   "text": "Alrededor del 60 % de las personas que llegaron en 2015 se habían marchado en 2024, según la oficina de estadística.",
+   "links.0.title": "Hoy en Suiza, martes",
+   "place.label": "Berna"
+  }
+ },
+ "weidel-urges-swiss-reject-eu-package": {
+  "src": "fc8b2bbe3cdcee9a",
+  "text": {
+   "where": "Europa",
+   "title": "Weidel, de AfD, insta a los suizos a rechazar el paquete con la UE",
+   "text": "La colíder de AfD, Alice Weidel, instó a los suizos a rechazar el paquete de tratados con la UE, al afirmar que la UE «solo busca el dinero suizo».",
+   "links.0.title": "Hoy en Suiza, martes",
+   "place.label": "Berna"
+  }
+ },
+ "swiss-q3-current-account-surplus": {
+  "src": "97769271c39e85fb",
+  "text": {
+   "where": "Economía",
+   "title": "El superávit por cuenta corriente suizo supera las previsiones",
+   "text": "El superávit por cuenta corriente de Suiza alcanzó los 20.300 millones de francos en el tercer trimestre, por encima de lo previsto, mientras el franco seguía fortaleciéndose frente al euro.",
+   "links.0.title": "Análisis del día del SMI",
+   "place.label": "Berna"
+  }
+ },
+ "pomy-neolithic-village-discovered": {
+  "src": "c2b5c031a012e0fa",
+  "text": {
+   "where": "Arqueología",
+   "title": "Hallan en Pomy una aldea de 6.400 años",
+   "text": "En Pomy, cerca de Yverdon, se ha descubierto una aldea neolítica en tierra firme de alrededor del 4300 a. C.",
+   "links.0.title": "Descubierto en Pomy un importante yacimiento neolítico",
+   "place.label": "Pomy"
+  }
+ },
+ "lausanne-new-tram-first-collision": {
+  "src": "67238c71e0aa9787",
+  "text": {
+   "where": "Transporte",
+   "title": "El nuevo tranvía de Lausana sufre su primer choque",
+   "text": "El nuevo tranvía chocó con un automóvil el lunes; no hubo heridos, pero quedará varios días fuera de servicio.",
+   "links.0.title": "El nuevo tranvía de Lausana colisiona con un automóvil",
+   "place.label": "Lausana"
+  }
+ },
+ "vaud-cybersecurity-strategy-after-tl-attack": {
+  "src": "25bd56bbb02b0904",
+  "text": {
+   "where": "Ciberseguridad",
+   "title": "Vaud adopta una ciberestrategia tras el ataque informático a tl",
+   "text": "Tras el ciberataque contra la empresa de transporte tl, el cantón adoptó una ciberestrategia; las estafas en línea costaron a los habitantes de Vaud 28,6 millones de francos en 2025.",
+   "links.0.title": "Ciberseguridad: Vaud adopta una estrategia cantonal",
+   "place.label": "Lausana"
+  }
+ },
+ "segunda-marquetalia-oscar-barreto-killed": {
+  "src": "a23d6641dbdb4b50",
+  "text": {
+   "where": "Seguridad",
+   "title": "El Ejército abate a un jefe de la Segunda Marquetalia en el Valle",
+   "text": "Las tropas abatieron el martes en el Valle del Cauca a alias «Óscar Barreto», un jefe de la Segunda Marquetalia por quien se ofrecía una recompensa de 4.000 millones de pesos colombianos.",
+   "links.0.title": "De la Espriella confirma la muerte de alias Óscar Barreto",
+   "place.label": "Pradera"
+  }
+ },
+ "jep-arrest-order-mines-minister-arboleda": {
+  "src": "fc7b58cfe98fee0f",
+  "text": {
+   "where": "Justicia",
+   "title": "El Gobierno arremete contra una orden de arresto de la JEP a un ministro",
+   "text": "El Gobierno calificó de «absurda» la orden de arresto de un día dictada por el tribunal de paz contra el ministro de Minas.",
+   "links.0.title": "El Gobierno tacha de precedente absurdo la orden de arresto de la JEP",
+   "place.label": "Bogotá"
+  }
+ },
+ "eln-leaders-weigh-nicaragua-refuge": {
+  "src": "ea4d6b833c1e1329",
+  "text": {
+   "where": "ELN",
+   "title": "Jefes del ELN estudiarían refugiarse en Nicaragua",
+   "text": "Los jefes del ELN sopesan trasladarse a Nicaragua ante la creciente presión de EE. UU. sobre Cuba y Venezuela, informa El Tiempo.",
+   "links.0.title": "Los jefes del ELN podrían buscar refugio en Nicaragua",
+   "place.label": "Bogotá"
+  }
+ },
+ "arenal-bolivar-drone-attack-police": {
+  "src": "d0a8a4b746b7c92f",
+  "text": {
+   "where": "Bolívar",
+   "title": "Bombas con drones golpean de nuevo la policía de Arenal",
+   "text": "Bombas lanzadas con drones volvieron a golpear la estación de policía de Arenal, en el sur de Bolívar, y un autobús fue quemado en la carretera La Unión-Sonsón, en Antioquia.",
+   "links.0.title": "Arenal sufre un nuevo ataque con drones contra la estación de policía",
+   "place.label": "Arenal"
   }
  }
 }

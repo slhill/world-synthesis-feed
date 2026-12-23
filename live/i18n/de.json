@@ -200,12 +200,13 @@
   }
  },
  "vaud-budget-final-vote-tuesday": {
-  "src": "6255b0c4be42de37",
+  "src": "fe9ed6d0af7a02a2",
   "text": {
-   "where": "Grosser Rat",
-   "text": "Der Grosse Rat gab dem Budget 2027 mit einem Defizit von 354 Millionen Franken 74 Ja- und 72 Nein-Stimmen, zwei weniger als die nötigen 76, nachdem die Grünliberalen FDP und SVP nicht unterstützten und die Linke Nein stimmte. Das Budget 2026 gilt auch 2027: Die Löhne bleiben indexiert, gesetzliche Pflichten werden erfüllt, neue Ausgaben werden eingefroren oder kompensiert, so die Regierung, die keinen neuen Entwurf plant.",
-   "links.0.title": "Historische Premiere: Waadtländer Budget 2027 abgelehnt",
-   "title": "Waadtländer Grosser Rat lehnt Budget 2027 mit zwei Stimmen Differenz ab, ein Novum",
+   "where": "Kanton",
+   "title": "Waadt geht ohne Budget ins Jahr 2027",
+   "text": "Nachdem das Budget 2027 mit 74 zu 72 Stimmen, zwei zu wenig, abgelehnt worden ist, wirtschaftet der Kanton auf Basis des Budgets 2026; laut Staatsrat wird es kein neues Budget 2027 geben.",
+   "links.0.title": "Der Kanton Waadt steht ohne Budget für 2027 da",
+   "links.1.title": "Historisch: Waadtländer Budget knapp abgelehnt",
    "place.label": "Lausanne",
    "image.caption": "Schloss Saint-Maire, Sitz der Waadtländer Regierung in Lausanne (Archivfoto)"
   }
@@ -322,7 +323,7 @@
   }
  },
  "niger-mahamid-arabs-expelled-nigeria-yobe": {
-  "src": "da5417cc7724575f",
+  "src": "a87fc4ae04af9ac2",
   "text": {
    "kicker": "Afrika · Niger · Ausweisungen",
    "status": "Lage im Fluss",
@@ -352,7 +353,11 @@
    "whats_new": "Am Dienstag richtete Nigerias Präsident Tinubu eine Einsatzgruppe des Einwanderungsdienstes ein, koordiniert von Sicherheitsberater Nuhu Ribadu, während Yobes Gouverneur 12.998 Ankömmlinge zählte.",
    "image.caption": "Tschadsee (Archivfoto)",
    "updates.0.text": "Am Montag schloss Nigeria einige Grenzübergänge zu Niger und richtete eine Grenzsicherungseinheit ein, nachdem fast 13.000 ausgewiesene Mahamid-Araber in Yobe eingetroffen waren.",
-   "updates.1.text": "Am Sonntag bezifferte das UNHCR die Zahl derer, die vor Nigers Ausweisungsanordnung nach Nigeria und in den Tschad geflohen sind, auf fast 15.000; die Frist am 31. Dezember steht bevor."
+   "updates.1.text": "Am Sonntag bezifferte das UNHCR die Zahl derer, die vor Nigers Ausweisungsanordnung nach Nigeria und in den Tschad geflohen sind, auf fast 15.000; die Frist am 31. Dezember steht bevor.",
+   "contrast.0.who": "Nigers Regierung",
+   "contrast.0.says": "Die Anordnung gilt Schmugglern und Militanten, nicht einem ganzen Volk",
+   "contrast.1.who": "Human Rights Watch",
+   "contrast.1.says": "Es ist eine Massenausweisung, die gegen Nigers Verpflichtungen verstößt"
   }
  },
  "malaysia-bn-quits-unity-government-anwar": {
@@ -488,36 +493,40 @@
   }
  },
  "serbia-baric-explosives-plant-blast-sabotage-probe": {
-  "src": "d77d95560b0fa2d7",
+  "src": "13473f8a3523aa65",
   "text": {
-   "kicker": "Europe · Serbia",
-   "status": "Developing",
+   "kicker": "Europa · Serbien",
+   "status": "Lage in Entwicklung",
    "title": "Westliche Beamte vermuten Drohnen hinter den Explosionen in Barič mit 20 Toten",
-   "dek": "If the US intelligence claim holds, a Russian sabotage attack would have hit Moscow's closest partner in Europe.",
+   "dek": "Sollte die Behauptung der US-Geheimdienste zutreffen, hätte ein russischer Sabotageangriff Moskaus engsten Partner in Europa getroffen.",
    "whats_new": "Am Dienstag berichtete die New York Times, westliche Geheimdienstvertreter vermuteten Drohnen hinter den Explosionen in Barič, möglicherweise auf russischen Befehl; der Kreml nannte das unbegründet.",
    "facts.0": "Die New York Times berichtete am Dienstag, westliche Geheimdienstvertreter vermuteten, bei den Explosionen vom 12. Dezember in der Sprengstofffabrik Prva Iskra in Barič könnten Drohnen eingesetzt worden sein, möglicherweise auf russischen Befehl; die Beamten nannten die Beweise vorläufig. Die Times hatte am 19. Dezember berichtet, der US-Geheimdienst halte Russlands GRU für verantwortlich, und Bundeskanzler Friedrich Merz sagte, der Zusammenhang mit dem Krieg in der Ukraine sei „praktisch offensichtlich“, aber unbestätigt. Die Europäische Kommission äußerte „tiefe Besorgnis“, und Eurojust-Experten unterstützen die serbischen Staatsanwälte, die prüfen, ob ein Sprengsatz platziert wurde.",
-   "facts.1": "The death toll rose to 20 on Tuesday, Interior Minister Ivica Dačić said, with more than 1,700 injured; the EU has pledged €60 million in aid. Romanian media report the plant was due to ship 16 tonnes of explosives to a Czech firm that supplies Ukraine. In Belgrade, Russian minister Maxim Reshetnikov called the claims an \"information attack\" and said Moscow expects to join any probe that includes third countries; Romania's prosecutors are checking a link to a sabotage attempt in Brașov. Serbia, run by a caretaker government, elects a new president on Sunday.",
-   "views.0.who": "Serbian press (B92, pro-government):",
-   "views.0.view": "quotes ex-president Vučić that the blast \"could not have happened just like that\" and an official who says the public will be \"shocked\" by the findings; carries a Ukrainian op-ed calling it a message to Europe.",
-   "views.0.links.0.title": "Did Russia send Europe a message through Serbia?",
-   "views.1.who": "Russian officials (via B92 and Kyiv Independent):",
-   "views.1.view": "call the US claim a lie meant to drive a wedge between Belgrade and Moscow; a senator suggests Ukrainian intelligence instead.",
-   "views.1.links.0.title": "Moscow rejects CIA allegations over Barič explosion",
-   "views.1.links.1.title": "Russia expects invitation to Serbia blast probe",
-   "views.2.who": "Romanian press (SpotMedia, independent):",
-   "views.2.view": "stresses the pending shipment to a Ukraine supplier and says a confirmed attack could count as an act of war.",
-   "views.2.links.0.title": "US services believe Russia is behind the Serbian blasts",
-   "views.3.who": "Swiss agency (Keystone-SDA via blue News):",
-   "views.3.view": "leads on Merz's caveat that nothing is confirmed, and on the EU's \"deep concern\".",
-   "links.0.title": "Drones suspected in deadly explosion at Serbian arms factory on Russia's orders: Report",
-   "links.3.title": "New York Times: Russian military intelligence behind explosions in Barič",
+   "facts.1": "Die Zahl der Toten stieg am Dienstag auf 20, wie Innenminister Ivica Dačić sagte; mehr als 1.700 Menschen wurden verletzt. Die EU hat 60 Millionen Euro Hilfe zugesagt. Rumänische Medien berichten, das Werk habe 16 Tonnen Sprengstoff an ein tschechisches Unternehmen liefern sollen, das die Ukraine beliefert. In Belgrad nannte der russische Minister Maxim Reschetnikow die Vorwürfe eine „Informationsattacke“ und sagte, Moskau erwarte, sich an jeder Untersuchung zu beteiligen, die Drittstaaten einbezieht; Rumäniens Staatsanwaltschaft prüft eine Verbindung zu einem Sabotageversuch in Brașov. Serbien, das von einer geschäftsführenden Regierung geführt wird, wählt am Sonntag einen neuen Präsidenten.",
+   "views.0.who": "Serbische Presse (B92, regierungsnah):",
+   "views.0.view": "zitiert Ex-Präsident Vučić, die Explosion habe „nicht einfach so passieren können“, sowie einen Beamten, der sagt, die Öffentlichkeit werde von den Erkenntnissen „schockiert“ sein; druckt einen ukrainischen Gastbeitrag, der von einer Botschaft an Europa spricht.",
+   "views.0.links.0.title": "Hat Russland Europa über Serbien eine Botschaft geschickt?",
+   "views.1.who": "Russische Vertreter (über B92 und Kyiv Independent):",
+   "views.1.view": "nennen die US-Behauptung eine Lüge, die einen Keil zwischen Belgrad und Moskau treiben solle; ein Senator verweist stattdessen auf den ukrainischen Geheimdienst.",
+   "views.1.links.0.title": "Moskau weist CIA-Vorwürfe zur Explosion in Barič zurück",
+   "views.1.links.1.title": "Russland erwartet Einladung zur Untersuchung der Explosion in Serbien",
+   "views.2.who": "Rumänische Presse (SpotMedia, unabhängig):",
+   "views.2.view": "hebt die anstehende Lieferung an einen Zulieferer der Ukraine hervor und schreibt, ein bestätigter Angriff könne als Kriegshandlung gelten.",
+   "views.2.links.0.title": "US-Dienste sehen Russland hinter den Explosionen in Serbien",
+   "views.3.who": "Schweizer Agentur (Keystone-SDA über blue News):",
+   "views.3.view": "stellt Merz’ Einschränkung voran, dass nichts bestätigt sei, sowie die „tiefe Besorgnis“ der EU.",
+   "links.0.title": "Drohnen hinter tödlicher Explosion in serbischer Waffenfabrik auf Russlands Befehl vermutet: Bericht",
+   "links.3.title": "New York Times: Russischer Militärgeheimdienst hinter Explosionen in Barič",
    "place.label": "Barič",
-   "place.extra.0.label": "Belgrade",
-   "stats.0.label": "dead, by different counts",
-   "stats.1.label": "injured",
-   "image.caption": "The Sava river at Barič, with the explosives plant on its bank (2015)",
+   "place.extra.0.label": "Belgrad",
+   "stats.0.label": "Tote, je nach Zählung",
+   "stats.1.label": "Verletzte",
+   "image.caption": "Die Save bei Barič, mit der Sprengstofffabrik am Ufer (2015)",
    "updates.0.text": "Bundeskanzler Merz nannte einen Zusammenhang mit dem Krieg in der Ukraine „praktisch offensichtlich“, Eurojust-Experten schlossen sich den Ermittlungen an, und Russland bat um Beteiligung.",
-   "updates.1.text": "On Monday, European investigators were reported to be joining Serbia's inquiry as a Bloomberg report, relayed by Meduza, said US intelligence suspects Russia's GRU; neither Belgrade nor Moscow has confirmed it."
+   "updates.1.text": "Am Montag wurde berichtet, europäische Ermittler schlössen sich der serbischen Untersuchung an, während laut einem von Meduza wiedergegebenen Bloomberg-Bericht die US-Geheimdienste Russlands GRU verdächtigen; weder Belgrad noch Moskau haben dies bestätigt.",
+   "contrast.0.who": "Westliche Beamte",
+   "contrast.0.says": "Vermuten Drohnen, möglicherweise auf russischen Befehl eingesetzt",
+   "contrast.1.who": "Russland",
+   "contrast.1.says": "Spricht von „Informationsattacke“, die es von Belgrad entzweien solle"
   }
  },
  "migros-eisele-named-ceo-2027": {
@@ -555,36 +564,11 @@
    "image.caption": "Region Cauca, Kolumbien (Archivfoto)"
   }
  },
- "un-no-secretary-general-pollard-caretaker": {
-  "src": "3877c1612c1ab539",
-  "text": {
-   "kicker": "Welt · Vereinte Nationen",
-   "status": "Interimslösung ausstehend",
-   "title": "UN-Sicherheitsrat einigt sich nicht auf Generalsekretär und setzt auf Übergangslösung",
-   "facts.0": "Nach einer 11. gescheiterten Abstimmung am 17. Dezember haben Mitglieder des Sicherheitsrats Catherine Pollard, eine hochrangige UN-Beamtin aus Guyana, als Übergangschefin vorgeschlagen, die Generalsekretär António Guterres nach Ende seiner Amtszeit am 31. Dezember nachfolgen soll, berichten Reuters und AP. Die Mitglieder wollten sich mit ihren Hauptstädten abstimmen und am Montag erneut treffen; die Generalversammlung hat das letzte Wort, die Ernennung ist noch nicht formell.",
-   "facts.1": "Kein Kandidat erreichte die erforderlichen neun Stimmen ohne Veto. Rebeca Grynspan, Lana Nusseibeh und Rafael Grossi erhielten jeweils mindestens eine «Abraten»-Stimme eines ständigen Mitglieds. Die USA und Russland unterstützen Berichten zufolge Nusseibeh aus den Vereinigten Arabischen Emiraten; Großbritannien lehnt sie wegen der mutmaßlichen Rolle der Emirate im Sudan-Krieg ab, was diese bestreiten. Die Übergangslösung würde Berichten zufolge etwa zwei Monate dauern, mit Verlängerungsoption, und noch nie ist ein Generalsekretär ohne Nachfolger aus dem Amt geschieden.",
-   "views.0.who": "Panamas UN-Botschafter:",
-   "views.0.view": "sagt, der gescheiterte Prozess schwäche das Ansehen der Organisation.",
-   "views.0.links.0.title": "UN-Sicherheitsrat einigt sich auf hochrangige UN-Beamtin als Übergangschefin, nachdem er keinen neuen Chef bestimmen konnte",
-   "views.1.who": "Al Jazeera (Katar):",
-   "views.1.view": "führt die Blockade auf Vetos gegen den Kandidaten der Emirate und auf den lateinamerikanischen Anspruch zurück, dass die Region an der Reihe sei.",
-   "views.1.links.0.title": "Blockade im Sicherheitsrat: Warum die UNO ihren nächsten Chef nicht ernennen konnte",
-   "views.2.who": "Al-Ahram (Ägypten, staatlich):",
-   "views.2.view": "zeigt Optionen auf, darunter eine kommissarische Ernennung durch die Generalversammlung, und warnt, eine Übergangslösung könnte bei Staats- und Regierungschefs an Autorität fehlen.",
-   "views.2.links.0.title": "Analyse: Die UNO findet keinen neuen Generalsekretär. Was passiert jetzt?",
-   "links.0.title": "UNO wählt Übergangschef, nachdem keine Einigung über Generalsekretär erzielt wurde, sagt ein Diplomat",
-   "links.1.title": "Blockade im Sicherheitsrat: Warum die UNO ihren nächsten Chef nicht ernennen konnte",
-   "links.2.title": "Die UNO findet keinen neuen Generalsekretär. Was passiert jetzt?",
-   "place.label": "UN-Hauptquartier, New York",
-   "whats_new": "Am Montag schlugen Mitglieder des Sicherheitsrats Catherine Pollard als Übergangschefin vor, nachdem sie sich nicht auf einen Nachfolger Guterres' einigen konnten.",
-   "image.caption": "Midtown Manhattan mit dem UNO-Hauptsitz am Fluss (2021)"
-  }
- },
  "ecuador-el-nino-rains-74-dead-san-vicente": {
-  "src": "e4a51c1b9aab3734",
+  "src": "96ab72f8e3ca5adb",
   "text": {
    "kicker": "Amerika · Ecuador",
-   "status": "Vierter Tag der Alarmstufe",
+   "status": "Ausnahmezustand",
    "title": "El-Niño-Regen fordert in Ecuador 86 Tote, mehr als 310.000 Menschen betroffen",
    "facts.0": "Ecuadors Katastrophenschutzbehörde (SNGR) meldete in ihrem Bulletin vom Montag 86 Tote, 86 Verletzte und mehr als 310.000 betroffene Menschen, 150.383 davon vertrieben; seit dem 29. November wurden rund 80.000 Häuser beschädigt. Zwanzig der 33 Todesopfer in der Provinz Manabí gehen auf die Schlammlawine von San Vicente zurück, das zum Katastrophengebiet erklärt wurde. Frühere Bulletins führten 19 eingestürzte und 82 beschädigte Brücken auf; am schwersten betroffen sind Guayas, Los Ríos, Esmeraldas, Manabí, El Oro, Santa Elena und Bolívar.",
    "facts.1": "Eine Schlammlawine tötete am Morgen des 18. Dezember in San Vicente in Manabí neun Menschen und ließ rund 14 vermisst zurück, die zweite große dort binnen 13 Tagen; der Kanton zählt seit Ende November 17 Tote bei drei Ereignissen. Straßen, darunter Guayaquil–Santa Elena, sind unterbrochen, und der Unterricht bleibt in Manabí und Santa Elena ausgesetzt.",
@@ -599,7 +583,8 @@
    "links.1.title": "Ecuador verzeichnet 74 Tote bei El-Niño-bedingtem Regen",
    "links.2.title": "Schlammlawinen in San Vicente und die wirtschaftlichen Folgen von El Niño",
    "place.label": "Manabí und Guayas",
-   "whats_new": "Am Freitag hob die SNGR die Zahl der Toten nach einer zweiten tödlichen Schlammlawine in San Vicente am 18. Dezember auf 74 an."
+   "whats_new": "Am Montag hob die Katastrophenschutzbehörde die Zahl der Toten auf 86 an, nach 74 am Freitag.",
+   "updates.0.text": "Am Freitag hob die SNGR die Zahl der Toten nach einer zweiten tödlichen Schlammlawine in San Vicente am 18. Dezember auf 74 an."
   }
  },
  "anglo-los-bronces-halt-mapocho-spill": {
@@ -628,12 +613,12 @@
   }
  },
  "zaluzhnyi-quits-london-zelensky-rift": {
-  "src": "a3047344cdc94a4f",
+  "src": "752bb740c68603fb",
   "text": {
    "kicker": "Europa · Ukraine",
-   "status": "Entwicklung",
-   "title": "Selenskyj benennt Nachfolger für Saluschnyj in London und für Washington",
-   "facts.0": "Selenskyj benannte am Dienstag Andrii Yanevskyi, Botschafter in Dänemark, als Nachfolger von Waleri Saluschnyj in London sowie Oleksiy Havrysh, Botschafter in Norwegen, als Gesandten in den USA, ein seit August unbesetzter Posten. Saluschnyj, der frühere Armeechef der Ukraine, trat vergangene Woche zurück und will trotz britischer Warnungen vor Drohungen gegen ihn in die Heimat zurückkehren, sagte seine Beraterin Oksana Torop. Die Beziehungen zu Selenskyj seien lange angespannt gewesen und hätten sich verschlechtert, nachdem Saluschnyj ein „gemeinsames politisches Projekt abgelehnt“ habe. Eine Umfrage von Rating Group von Ende November sah Selenskyj in einer ersten Runde bei 31 % und Saluschnyj bei 18,6 %.",
+   "status": "Lage in Entwicklung",
+   "title": "Ukraines früherer Armeechef gibt Posten in London auf und will trotz Warnungen vor Drohungen heimkehren",
+   "facts.0": "Waleri Saluschnyj, der frühere Armeechef der Ukraine und Botschafter in London, ist vergangene Woche zurückgetreten und will trotz britischer Warnungen vor Drohungen gegen ihn in die Heimat zurückkehren, sagte seine Beraterin Oksana Torop. Seine Beziehungen zu Präsident Selenskyj seien lange angespannt gewesen und hätten sich verschlechtert, nachdem er „ein gemeinsames politisches Projekt abgelehnt“ habe. Eine Umfrage der Rating Group von Ende November sah Selenskyj in einer ersten Runde bei 31 % und Saluschnyj bei 18,6 %. Am Dienstag ernannte Selenskyj Andrii Yanevskyi, Botschafter in Dänemark, zu seinem Nachfolger sowie Oleksiy Havrysh, Botschafter in Norwegen, zum Gesandten in den Vereinigten Staaten, ein seit August unbesetzter Posten.",
    "facts.1": "Selenskyj genehmigte zudem neue Langstreckenangriffe auf Abschussplätze und Ölanlagen in Russland. Russische Angriffe töteten am Montag sechs Menschen, und der Kreml sagt, ihm sei keine ukrainische Bitte um Verlängerung der Feiertagswaffenruhe bekannt, die am 24. Dezember beginnt.",
    "views.0.who": "Ukrainische Presse (Kyiv Independent):",
    "views.0.view": "berichtet über den Bruch nüchtern, zitiert Torop und vermerkt, dass das Präsidialamt sich nicht geäußert hat.",
@@ -681,7 +666,7 @@
   }
  },
  "netanyahu-eisenkot-iran-strike-order-row": {
-  "src": "c2454db0a4767396",
+  "src": "c8bb0bd407795cdd",
   "text": {
    "kicker": "Naher Osten · Israel",
    "status": "Treffen mit Trump; kein Iran-Plan",
@@ -702,7 +687,11 @@
    "timeline.2.text": "Netanjahu geht an die Öffentlichkeit; Liberman nennt Befehl illegal",
    "timeline.3.text": "Eisenkot trifft Trump; Trump: „kein unmittelbarer Plan“ für Iran",
    "image.caption": "Der Felsendom, vom Ölberg in Jerusalem aus gesehen (Archivfoto)",
-   "whats_new": "Am Dienstagabend sagte Trump nach dem Treffen mit Eisenkot in Mar-a-Lago, die USA hätten keinen unmittelbaren Plan für neue Schritte gegen Iran und würden Israel unterstützen, falls es gegen die Hamas vorgeht, wenn diese nicht entwaffnet."
+   "whats_new": "Am Dienstagabend sagte Trump nach dem Treffen mit Eisenkot in Mar-a-Lago, die USA hätten keinen unmittelbaren Plan für neue Schritte gegen Iran und würden Israel unterstützen, falls es gegen die Hamas vorgeht, wenn diese nicht entwaffnet.",
+   "contrast.0.who": "Netanjahu",
+   "contrast.0.says": "Er befahl einen Angriff auf Iran, und Eisenkots Regierung stoppte ihn",
+   "contrast.1.who": "Eisenkot",
+   "contrast.1.says": "Sagt, er habe nie einen solchen Befehl von Netanjahu erhalten"
   }
  },
  "imamoglu-prosecutor-seeks-2520-years": {
@@ -1095,12 +1084,13 @@
   }
  },
  "opinion.0": {
-  "src": "1b6687e426794055",
+  "src": "2463e34433166633",
   "text": {
-   "field": "Serbien · Explosion in Barič",
-   "where": "Europäische Presse",
-   "title": "War es Russland?",
-   "text": "Die österreichischen *Salzburger Nachrichten* sehen bislang keine Belege und fragen, warum Moskau seine Beziehungen zu Belgrad aufs Spiel setzen sollte. Das russische Oppositionsmedium *Echo* meint, der Schuss gehe nach hinten los, da die Serben der früheren Führung vorwerfen würden, russische Agenten geduldet zu haben."
+   "field": "Niederlande · Feuerwerk",
+   "where": "Niederländische Presse",
+   "title": "Ein Verbot, das sich durchsetzen lässt?",
+   "text": "Kurz vor dem ersten Verbot privaten Feuerwerks in den Niederlanden warnt der rechtsgerichtete *De Telegraaf*, eine Regel, die die Polizei nicht glaubhaft durchsetzen könne, erzeuge Frust und schwäche die Autorität; die Mitte-links-Zeitung *De Volkskrant* sieht keinen Grund zur Panik und vergleicht das Verbot mit dem Rauchverbot von 2008, dem Beginn eines Kulturwandels.",
+   "links.0.title": "Silvester: Kommen die Niederländer ohne Feuerwerk aus?"
   }
  },
  "opinion.1": {
@@ -1215,11 +1205,11 @@
   }
  },
  "iran-women-motorcycle-licence-tests": {
-  "src": "9bdac27c3ea84871",
+  "src": "8ad79edd966d69ce",
   "text": {
    "kicker": "Naher Osten · Iran",
    "title": "Irans Motorradfahrerinnen dürfen zur Prüfung",
-   "facts.0": "Seit Jahren fahren Frauen ohne Führerschein mit dem Motorrad durch den Verkehr von Teheran, weil nur Männer einen bekommen konnten. Ab heute können sie die Prüfung ablegen, mit Frauen als Lehrerinnen und Prüferinnen. Marzieh Rahmati bestand ihre schon früher, am 6. Dezember, vor den Augen des nationalen Polizeichefs.",
+   "facts.0": "Seit Jahren fahren Frauen ohne Führerschein mit dem Motorrad durch den Verkehr von Teheran, weil nur Männer einen bekommen konnten. Seit dem 22. Dezember können sie die Prüfung ablegen, mit Frauen als Lehrerinnen und Prüferinnen. Marzieh Rahmati bestand ihre schon früher, am 6. Dezember, vor den Augen des nationalen Polizeichefs.",
    "facts.1": "Die Fahrerinnen müssen einen Hidschab tragen, und die meisten werden auf kleine Motoren beschränkt. Die Regierung billigte die Änderung im Januar. Danach verzögerten sie Streitigkeiten mit der Verkehrspolizei und der Krieg, der am 28. Februar begann.",
    "marks.0.words": "können sie die Prüfung ablegen",
    "marks.0.note": "Der Polizeichef stellt es als Frage der Verkehrssicherheit dar. Das kurdische Medium Rudaw nennt es einen Kampf, den die Frauen gewonnen haben.",
@@ -1382,28 +1372,21 @@
   }
  },
  "peru-san-gaban-landslide-buses-23-dead": {
-  "src": "ed991c0228b4fb3a",
+  "src": "2966d92f8825f79e",
   "text": {
    "kicker": "Amerika · Peru · Bolivien",
    "status": "Rettungseinsatz läuft",
-   "title": "El-Niño-Regen tötet 23 Menschen auf einer peruanischen Fernstraße und schließt 34 bolivianische Bergleute ein",
-   "dek": "Ein Rekord-El-Niño setzt den Anden von Ecuador bis Bolivien zu, kappt Straßen und schneidet Bergbaustädte ab, noch bevor die Regenzeit ihren Höhepunkt erreicht.",
-   "whats_new": "In Peru stehen 23 Tote und rund 120 Verletzte zu Buche; in Bolivien sollen 34 Bergleute in einer überfluteten Mine bei Sorata noch leben.",
+   "title": "Schlammlawine verschüttet Busse auf peruanischer Fernstraße – 23 Tote",
+   "dek": "Die Schwerverletzten werden aus San Gabán ausgeflogen, wo bei starkem Regen Schlamm und Geröll zwei Busse und mehrere Autos erfassten.",
+   "whats_new": "In Peru liegt die Bilanz bei 23 Toten und rund 120 Verletzten.",
    "facts.0": "Eine Schlammlawine mit Geröll verschüttete am Montagabend zwei Busse und mehrere Autos auf der Fernstraße Interoceánica Sur bei San Gabán in Perus Region Puno. Die staatliche Agentur Andina zählt 23 Tote und rund 120 Verletzte; 2,4 Kilometer Straße wurden beschädigt, die Schwerverletzten werden nach Juliaca ausgeflogen. Es ist binnen einer Woche Perus zweiter tödlicher Erdrutsch, nachdem in Huancavelica 25 Menschen ums Leben gekommen waren.",
-   "facts.1": "In Bolivien blockierten angeschwollene Flüsse den Ausgang der Mine San Lorenzo bei Sorata. Der Bürgermeister der Stadt sagt, 34 Bergleute seien nach dem Aufstieg in Schächte über dem Wasser vermutlich am Leben, zwei seien gestorben; der Zivilschutz zählt in der Region sechs Tote und etwa 60 Vermisste. Retter und ein Hubschrauber wurden am Mittwoch erwartet. In Ecuador haben die Regenfälle der Saison seit Ende November 86 Menschen das Leben gekostet.",
+   "facts.1": "Starker Regen trifft auch Perus Nachbarn. In Bolivien haben über die Ufer getretene Flüsse 34 Bergleute bei Sorata eingeschlossen und sechs Menschen das Leben gekostet. In Ecuador haben die Regenfälle der Saison seit Ende November 86 Menschen getötet.",
    "views.0.who": "Peruanische Staatsmedien (Andina):",
-   "views.0.view": "betonen die Lufttransporte und die Aussage des Ministers, es werde niemand offiziell vermisst.",
+   "views.0.view": "niemand sei nachweislich vermisst, sagt der Minister, und die Schwerverletzten würden per Luftbrücke nach Juliaca gebracht.",
    "views.0.links.0.title": "Erdrutsch bei San Gabán fordert 23 Tote und 120 Verletzte",
    "views.1.who": "Peruanische Presse (La República):",
-   "views.1.view": "berichtet auch von vermissten Fahrgästen, was die Behörden nicht bestätigt haben.",
+   "views.1.view": "einige Fahrgäste würden vermisst; die Behörden haben dies nicht bestätigt.",
    "views.1.links.0.title": "Erdrutsch in Puno reißt zwei Busse mit",
-   "views.2.who": "Bolivianische Presse (El Deber, Opinión):",
-   "views.2.view": "El Deber stellt das Versprechen des Präsidenten an den Anfang; Opinión zählt 450 betroffene Familien und vier zerstörte Brücken.",
-   "views.2.links.0.title": "Paz erklärt die Rettung von 34 eingeschlossenen Bergleuten zur Priorität",
-   "views.2.links.1.title": "Überschwemmung in La Paz fordert sechs Tote, 35 Bergleute eingeschlossen",
-   "views.3.who": "Spanische Nachrichtenagentur EFE (über Infobae):",
-   "views.3.view": "führt die Überschwemmungen in Ecuador, Peru und Bolivien auf ein einziges El-Niño-Ereignis zurück.",
-   "views.3.links.0.title": "El-Niño-Regen fordert in Ecuador 86 Tote",
    "links.0.title": "Erdrutsch bei San Gabán fordert 23 Tote",
    "links.1.title": "Rettung von 34 eingeschlossenen Bergleuten zur Priorität erklärt",
    "links.2.title": "Mindestens sechs Tote und 35 Eingeschlossene in einer Mine in Bolivien",
@@ -1415,7 +1398,8 @@
    "chart.bars.2.label": "San Gabán, Peru",
    "chart.bars.3.label": "La Paz, Bolivien",
    "image.caption": "Sorata im bolivianischen Departamento La Paz (2008)",
-   "updates.0.text": "Am Montagabend traf ein Erdrutsch Busse und Autos auf einer Straße bei San Gabán und tötete mindestens 23 Menschen."
+   "updates.0.text": "In Peru liegt die Bilanz bei 23 Toten und rund 120 Verletzten; in Bolivien sollen 34 Bergleute in einer überfluteten Mine bei Sorata noch leben.",
+   "updates.1.text": "Am Montagabend traf ein Erdrutsch Busse und Autos auf einer Straße bei San Gabán und tötete mindestens 23 Menschen."
   }
  },
  "kanlaon-volcano-alert-level-3-evacuation": {
@@ -1460,45 +1444,51 @@
   }
  },
  "bolivia-la-paz-mine-flood-35-trapped": {
-  "src": "55b3f779be979f06",
+  "src": "2c5d22de4f906d3e",
   "text": {
    "kicker": "Amerika · Bolivien",
-   "status": "Neu",
-   "title": "35 Bergleute eingeschlossen, 6 Tote nach Überschwemmungen im Norden von La Paz in Bolivien",
-   "facts.0": "Über die Ufer getretene Flüsse im Norden des Departements La Paz, im Goldbergbaugürtel der bolivianischen Anden, haben mindestens 35 Bergleute in einer Mine eingeschlossen, nachdem ein Fluss ihren Ausgang versperrt hat. Der Zivilschutz nannte eine vorläufige Zahl von sechs Toten und sagte, etwa 60 Menschen würden vermisst, eine Zahl, die der Vizeminister für Zivilschutz als ungefähr und unbestätigt bezeichnete.",
-   "facts.1": "Die militärische Notfalleinheit sagt, die Bergleute seien in die höchsten Teile der Mine geflüchtet und kletterten durch Lüftungsschächte; ihr Kommandeur sagte, das Wasser könne sinken, wenn der Regen nachlässt, doch für die Rettung brauche es Spezialgerät. Die Streitkräfte entsandten einen Hubschrauber der Luftwaffe, Such- und Rettungsteams der Marine und eine Höhentauchereinheit, insgesamt über 60 Personen; doch gesperrte Straßen verhindern den Zugang, und der Hubschrauber muss die Berge mit begrenztem Treibstoff überqueren. Mehr als 450 Familien sind in Tipuani, Mapiri und Sorata betroffen, wo vier Brücken verloren gingen.",
-   "facts.2": "Die Überschwemmungen fallen mit den El-Niño-Regenfällen in Peru und Ecuador zusammen, wo Fluten und Erdrutsche in den vergangenen Tagen Dutzende Menschen das Leben gekostet haben.",
+   "status": "Rettungseinsatz läuft",
+   "title": "Retter versuchen, 34 vom Hochwasser eingeschlossene Bergleute im Norden Boliviens zu erreichen",
+   "facts.0": "Über die Ufer getretene Flüsse im Norden des Departements La Paz, im Goldbergbaugürtel der bolivianischen Anden, haben 34 Bergleute in der Mine San Lorenzo bei Sorata eingeschlossen, sagt Präsident Rodrigo Paz. Soratas Bürgermeister sagt, 36 seien von den Fluten überrascht worden, zwei von ihnen seien gestorben; der Zivilschutz hatte zuvor 35 Eingeschlossene gezählt. In der Region sind sechs Menschen ums Leben gekommen, und etwa 60 werden vermisst, eine Zahl, die die Behörden als unbestätigt bezeichnen.",
+   "facts.1": "Die militärische Notfalleinheit sagt, die Bergleute hätten sich in die höchsten Teile der Mine begeben und seien durch Lüftungsschächte nach oben geklettert; ihr Kommandeur sagte, das Wasser könne sinken, wenn der Regen nachlasse, doch um sie zu erreichen, brauche es Spezialgerät. Die Streitkräfte entsandten einen Hubschrauber der Luftwaffe, Such- und Rettungsteams der Marine und eine Höhentauchereinheit, insgesamt über 60 Personen; allerdings versperren unterbrochene Straßen den Zugang, und der Hubschrauber muss die Berge mit begrenztem Treibstoff überqueren. Mehr als 910 Familien sind in Tipuani, Mapiri und Sorata betroffen, wo vier Brücken verloren gingen.",
+   "facts.2": "Behörden und Nachrichtenagenturen bringen die Regenfälle mit El Niño in Verbindung, der Erwärmung des Pazifiks, die auch die Überschwemmungen in Ecuador ausgelöst hat.",
    "views.0.who": "Bolivianische Regierung und Streitkräfte (über ABI und lokale Medien):",
    "views.0.view": "betonen, ein Einsatzkommando sei aktiviert und die Rettung von Leben habe Vorrang, und warnen, der Zugang sei durch gesperrte Straßen und Treibstoffmangel begrenzt.",
    "views.0.links.0.title": "Hochwasser in La Paz fordert sechs Tote, rund 60 Vermisste und 35 eingeschlossene Bergleute",
-   "links.0.title": "Hochwasser in La Paz fordert sechs Tote, rund 60 Vermisste und 35 eingeschlossene Bergleute",
-   "links.1.title": "Sechs Tote und 35 Bergleute weiter eingeschlossen durch El-Niño-Regen in Bolivien",
+   "links.0.title": "Rettung von 34 eingeschlossenen Bergleuten zur Priorität erklärt",
+   "links.1.title": "Hochwasser in La Paz fordert sechs Tote, rund 60 Vermisste und 35 eingeschlossene Bergleute",
+   "links.2.title": "Sechs Tote und 35 Bergleute weiter eingeschlossen durch El-Niño-Regen in Bolivien",
    "place.label": "Tipuani–Mapiri, La Paz",
-   "whats_new": "Am Dienstag ließen Überschwemmungen im Norden von La Paz 35 Bergleute eingeschlossen, sechs Menschen tot und etwa 60 vermisst zurück.",
-   "image.caption": "Panoramablick auf den Ort Sorata im Departement La Paz (2008)"
+   "whats_new": "Am Dienstagabend sagte Präsident Rodrigo Paz, 34 Bergleute seien noch eingeschlossen; der Bürgermeister von Sorata sagte, zwei weitere in der Mine seien gestorben.",
+   "image.caption": "Panoramablick auf den Ort Sorata im Departement La Paz (2008)",
+   "connection.words": "El Niño",
+   "connection.note": "AP bringt die Regenfälle in Bolivien mit El Niño in Verbindung; EFE sagt dasselbe über den Regen, der in Ecuador seit Ende November 86 Menschen getötet hat.",
+   "connection.links.0.title": "Sechs Tote und 35 Bergleute weiter eingeschlossen durch El-Niño-Regen in Bolivien",
+   "connection.links.1.title": "El-Niño-Regen hinterlässt in Ecuador 86 Tote und mehr als 310.000 Betroffene",
+   "updates.0.text": "Am Dienstag ließen Überschwemmungen im Norden von La Paz 35 Bergleute eingeschlossen, sechs Menschen tot und etwa 60 vermisst zurück."
   }
  },
  "clint-eastwood-dies-carmel": {
-  "src": "d5e53984e4df42fd",
+  "src": "ca83f30c585d22a7",
   "text": {
    "kicker": "Amerika · Vereinigte Staaten",
-   "title": "Clint Eastwood, Schauspieler und Regisseur von Dirty Harry und Erbarmungslos, stirbt mit 96",
+   "title": "Clint Eastwood stirbt mit 96",
    "facts.0": "Clint Eastwood ist am Dienstag in seinem Haus in Carmel, Kalifornien, im Alter von 96 Jahren gestorben, wie Susie Arons, eine Sprecherin der Familie, der New York Times sagte. Die Berichte nennen keine Todesursache.",
    "facts.1": "Geboren 1930 in San Francisco, wurde er als „Mann ohne Namen“ in den Western der 1960er Jahre und als Kommissar in *Dirty Harry* bekannt. Später wandte er sich der Regie zu, gewann den Regie-Oscar für *Erbarmungslos* (1992) und *Million Dollar Baby* (2004) und war Bürgermeister von Carmel-by-the-Sea. Sein letzter Film war 2024 *Juror #2*.",
    "links.0.title": "Clint Eastwood stirbt mit 96",
    "links.1.title": "Clint Eastwood stirbt mit 96",
    "place.label": "Carmel-by-the-Sea",
-   "image.caption": "Kirche der Mission San Carlos Borromeo de Carmelo in Carmel-by-the-Sea, Kalifornien, USA, von Nordosten gesehen (2013)"
+   "image.caption": "Kirche der Mission San Carlos Borromeo de Carmelo in Carmel-by-the-Sea, Kalifornien, USA. Ansicht von Nordosten. NRHP|66000214 (2013)"
   }
  },
  "drc-frn-uvira-offensive-rwanda-accused": {
-  "src": "0912a091aa500e12",
+  "src": "4d211ddc1a817aa8",
   "text": {
    "kicker": "Afrika · DR Kongo",
    "status": "Lage in Entwicklung",
    "title": "Kinshasa: Ruandische Truppen dringen in den Kongo ein, Rebellen nähern sich Uvira",
    "facts.0": "Der Sprecher der kongolesischen Armee, Gen. Sylvain Ekenge, erklärte am Dienstag, ruandische Soldaten, Spezialkräfte und Söldner seien bei Bugarama nach Süd-Kivu eingedrungen, um die FRN-Rebellen, die frühere M23, mit Drohnen und Panzern zu unterstützen. Die FRN hält Luvungi und Lemera sowie nach Darstellung von AP auch Sange, 35 Kilometer nördlich von Uvira, was Kinshasa bestreitet. Einwohner fliehen in Richtung Burundi.",
-   "facts.1": "Die Rebellen werfen Burundi vor, kongolesische Drohnen von Bujumbura aus starten zu lassen, was die burundische Armee zurückweist. Die M23 hatte Uvira im Dezember 2025 kurzzeitig besetzt, bevor es zu einer von den USA vermittelten Vereinbarung kam. In den ausgewerteten Berichten fand sich keine Reaktion Ruandas.",
+   "facts.1": "Die Rebellen werfen Burundi vor, kongolesische Drohnen von Bujumbura aus starten zu lassen, was die burundische Armee zurückweist. Die M23 hatte Uvira im Dezember 2025 kurzzeitig besetzt, bevor es zu einer von den USA vermittelten Vereinbarung kam.",
    "views.0.who": "Kongolesische Armee (über Africanews):",
    "views.0.view": "spricht von einem direkten Eingreifen Ruandas und beschuldigt die Rebellen, Zivilisten zu töten.",
    "views.0.links.0.title": "Kinshasa wirft Ruanda den Einsatz von Söldnern vor, während sich Rebellen einer Schlüsselstadt nähern",
@@ -1519,7 +1509,11 @@
    "timeline.1.text": "FRN stößt über die Ruzizi-Ebene nach Süden vor",
    "timeline.2.text": "AP: Rebellen nehmen Sange ein, 35 Kilometer von Uvira entfernt",
    "timeline.3.text": "Kinshasa: Ruandische Truppen sind bei Bugarama eingedrungen",
-   "image.caption": "Uvira am Ufer des Tanganjikasees, Süd-Kivu (2023)"
+   "image.caption": "Uvira am Ufer des Tanganjikasees, Süd-Kivu (2023)",
+   "contrast.0.who": "Kongos Armee",
+   "contrast.0.says": "Ruandische Soldaten haben die Grenze überschritten, um die Rebellen zu unterstützen",
+   "contrast.1.who": "FRN-Rebellen",
+   "contrast.1.says": "Burundi ist in den Krieg eingetreten, und seine Truppen müssen abziehen"
   }
  },
  "kyiv-missile-strike-eve-of-holiday-truce": {
@@ -1557,7 +1551,7 @@
   }
  },
  "reko-diq-attack-pakistan-blames-india-afghanistan": {
-  "src": "c73d7332e1fd4a9d",
+  "src": "43966b2fa43fd5ee",
   "text": {
    "kicker": "Asien · Pakistan",
    "status": "Mine geschlossen",
@@ -1581,7 +1575,13 @@
    "place.extra.0.label": "Zaranj",
    "stats.0.label": "Tote beim Angriff vom 4. Dezember",
    "stats.1.label": "Zahlungen Indiens, behauptet die Armee",
-   "image.caption": "Saindak-See im Distrikt Chagai, Belutschistan (2018)"
+   "image.caption": "Saindak-See im Distrikt Chagai, Belutschistan (2018)",
+   "contrast.0.who": "Pakistans Armee",
+   "contrast.0.says": "Indien und Kabul lenkten den Angriff, mit Hintermännern in Afghanistan",
+   "contrast.1.who": "Indien",
+   "contrast.1.says": "Weist den Vorwurf zurück: Pakistan solle nicht länger anderen die Schuld geben",
+   "contrast.2.who": "Afghanische Taliban",
+   "contrast.2.says": "Verlangen Respekt statt „Anschuldigungen und vergeblichem Druck“"
   }
  },
  "belgrade-mayor-sapic-detained": {
@@ -1606,26 +1606,29 @@
   }
  },
  "philippines-sotto-vice-president-after-duterte-ouster": {
-  "src": "d9ee4e3d4918f5bf",
+  "src": "c88144f96884f4e3",
   "text": {
    "kicker": "Asien · Philippinen",
    "status": "Neu",
-   "title": "Philippinisches Repräsentantenhaus bestätigt Tito Sotto nach Sara Dutertes Absetzung als Vizepräsidenten",
-   "whats_new": "Am Mittwoch bestätigte das Repräsentantenhaus die Nominierung von Senator Vicente „Tito“ Sotto zum Vizepräsidenten durch Präsident Marcos.",
-   "facts.0": "Das philippinische Repräsentantenhaus bestätigte am Mittwoch Senator Vicente „Tito“ Sotto III, 78, als Vizepräsidenten, wie GMA News berichtet. Präsident Ferdinand Marcos hatte den früheren Komiker und Fernsehmoderator, seit 1992 Senator, Tage zuvor nominiert; die Nominierung bedarf der Bestätigung beider Kammern des Kongresses, und die Agentur berichtet nur über den Schritt des Repräsentantenhauses.",
-   "facts.1": "Das Amt wurde frei, nachdem der Senat als Amtsenthebungsgericht Sara Duterte am 17. Dezember schuldig gesprochen hatte, ungeklärtes Vermögen angehäuft zu haben, und sie lebenslang von öffentlichen Ämtern ausschloss. Duterte sagte, sie akzeptiere das Urteil, nennt es aber politisch aufgeladen. Bei Bestätigung durch beide Kammern amtiert Sotto bis 2028.",
-   "views.0.who": "Philippinische Presse (GMA News, Manila Bulletin):",
-   "views.0.view": "berichten über die Abstimmung im Repräsentantenhaus und den Zeitplan für die Bestätigung im Senat und erinnern daran, dass Sotto das Rennen um die Vizepräsidentschaft 2022 gegen Duterte verlor.",
-   "views.0.links.0.title": "Nächster Vizepräsident könnte bis Mittwoch bestätigt werden, sagt Anführer des Repräsentantenhauses",
+   "title": "Philippinischer Kongress bestätigt Ex-Komiker Tito Sotto als Vizepräsidenten",
+   "whats_new": "Am Mittwoch bestätigten sowohl das Repräsentantenhaus als auch der Senat Vicente „Tito“ Sotto als Vizepräsidenten, sechs Tage nach Sara Dutertes Absetzung.",
+   "facts.0": "Beide Kammern des philippinischen Kongresses haben am Mittwoch Senator Vicente „Tito“ Sotto III, 78, ohne Gegenstimmen als Vizepräsidenten bestätigt. Er soll am 24. Dezember den Amtseid ablegen. Präsident Ferdinand Marcos hatte ihn am Montag nominiert. Sotto wurde in einem Slapstick-Trio der Fernsehsendung Eat Bulaga! berühmt und zog 1992 erstmals in den Senat ein.",
+   "facts.1": "Das Amt war frei geworden, nachdem der Senat als Amtsenthebungsgericht Sara Duterte am 17. Dezember schuldig gesprochen hatte, ungeklärtes Vermögen angehäuft zu haben, und sie lebenslang von öffentlichen Ämtern ausschloss. Sotto gehörte zu den 15 Senatoren, die für die Verurteilung stimmten. Duterte sagte, sie akzeptiere das Urteil, nennt es aber politisch aufgeladen. Zwei mit ihr verbündete Senatoren baten am Dienstag den Obersten Gerichtshof, die Abstimmung zu stoppen; er tat es nicht. Sotto amtiert bis 2028.",
+   "views.0.who": "Marcos-Verbündete (über GMA News):",
+   "views.0.view": "sagen, Sotto sei ein Konsensstifter, der dem Präsidenten beim Regieren helfen werde, statt gegen ihn zu arbeiten.",
    "views.1.who": "Sara Duterte (über The Star):",
    "views.1.view": "sagt, sie akzeptiere ihre Verurteilung und habe nicht um Stimmen geworben; ihr Lager nennt das Verfahren politisch.",
    "views.1.links.0.title": "Abgesetzte philippinische Vizepräsidentin Duterte sagt, sie akzeptiere ihre Verurteilung und habe nicht um Stimmen geworben",
    "views.2.who": "Regionale Analysten (The Star):",
    "views.2.view": "argumentieren, die Duterte-Basis lasse sich „nicht wegwünschen“ und könne 2028 zurückkehren, falls sich die Gegner nicht auf einen Kandidaten einigen.",
    "views.2.links.0.title": "Trotz ihrer Absetzung lässt sich die Duterte-Basis nicht „wegwünschen“",
-   "links.0.title": "Philippinens Marcos nominiert den erfahrenen Senator Vicente Sotto zum Vizepräsidenten",
-   "links.1.title": "Nächster Vizepräsident könnte bis Mittwoch bestätigt werden, sagt Anführer des Repräsentantenhauses",
-   "place.label": "Quezon City"
+   "links.0.title": "Tito Sotto vom Kongress als Vizepräsident bestätigt",
+   "links.1.title": "Philippinen bestätigen Ex-Komiker Sotto als neuen Vizepräsidenten",
+   "links.2.title": "Philippinens Marcos nominiert den erfahrenen Senator Vicente Sotto zum Vizepräsidenten",
+   "links.3.title": "Nächster Vizepräsident könnte bis Mittwoch bestätigt werden, sagt Anführer des Repräsentantenhauses",
+   "place.label": "Quezon City",
+   "correction": "In einer früheren Fassung hieß es, nur das Repräsentantenhaus habe Sotto bestätigt; der Senat bestätigte ihn am selben Tag.",
+   "updates.0.text": "Am Mittwoch bestätigte das Repräsentantenhaus die Nominierung von Senator Vicente „Tito“ Sotto zum Vizepräsidenten durch Präsident Marcos."
   }
  },
  "south-korea-chief-justice-jo-impeachment-campus-protests": {
@@ -2060,6 +2063,116 @@
    "title": "Marco Chiesa übernimmt das Wirtschaftsdepartement",
    "text": "Marco Chiesa (SVP) übernimmt das Wirtschaftsdepartement von Guy Parmelin.",
    "place.label": "Bern"
+  }
+ },
+ "swiss-markets-amrize-elliott-bkw-warning": {
+  "src": "27846a21430eccff",
+  "text": {
+   "where": "Börse",
+   "title": "Elliott steigt bei Amrize ein, BKW warnt beim Gewinn",
+   "text": "Elliott hat eine Beteiligung an Amrize erworben (+3,5 %); BKW brach nach einer Gewinnwarnung um 11 % ein, und der SMI stieg um 0,8 %.",
+   "links.0.title": "SMI setzt Weihnachtsrally fort",
+   "place.label": "Zürich"
+  }
+ },
+ "switzerland-2015-arrivals-60-percent-left": {
+  "src": "a16aaef55a7d9ac1",
+  "text": {
+   "where": "Migration",
+   "title": "Die meisten 2015 Zugezogenen sind wieder weg",
+   "text": "Rund 60 % der 2015 Zugezogenen hatten das Land bis 2024 wieder verlassen, teilt das Bundesamt für Statistik mit.",
+   "links.0.title": "Heute in der Schweiz, Dienstag",
+   "place.label": "Bern"
+  }
+ },
+ "weidel-urges-swiss-reject-eu-package": {
+  "src": "fc8b2bbe3cdcee9a",
+  "text": {
+   "where": "Europa",
+   "title": "AfD-Chefin Weidel rät Schweizern zum Nein zum EU-Paket",
+   "text": "AfD-Co-Chefin Alice Weidel hat die Schweizer aufgerufen, das EU-Vertragspaket abzulehnen, und behauptet, die EU sei „nur auf Schweizer Geld aus“.",
+   "links.0.title": "Heute in der Schweiz, Dienstag",
+   "place.label": "Bern"
+  }
+ },
+ "swiss-q3-current-account-surplus": {
+  "src": "97769271c39e85fb",
+  "text": {
+   "where": "Wirtschaft",
+   "title": "Schweizer Leistungsbilanzüberschuss übertrifft Prognosen",
+   "text": "Der Schweizer Leistungsbilanzüberschuss erreichte im dritten Quartal 20,3 Milliarden Franken und lag damit über den Prognosen, während der Franken gegenüber dem Euro weiter erstarkte.",
+   "links.0.title": "SMI-Tagesanalyse",
+   "place.label": "Bern"
+  }
+ },
+ "pomy-neolithic-village-discovered": {
+  "src": "c2b5c031a012e0fa",
+  "text": {
+   "where": "Archäologie",
+   "title": "6400 Jahre altes Dorf in Pomy gefunden",
+   "text": "In Pomy bei Yverdon wurde ein auf trockenem Boden errichtetes Dorf aus der Jungsteinzeit aus der Zeit um 4300 v. Chr. entdeckt.",
+   "links.0.title": "Bedeutende jungsteinzeitliche Fundstätte in Pomy entdeckt",
+   "place.label": "Pomy"
+  }
+ },
+ "lausanne-new-tram-first-collision": {
+  "src": "67238c71e0aa9787",
+  "text": {
+   "where": "Verkehr",
+   "title": "Neues Lausanner Tram hat seinen ersten Unfall",
+   "text": "Das neue Tram stieß am Montag mit einem Auto zusammen; verletzt wurde niemand, doch es fällt für Tage aus.",
+   "links.0.title": "Das neue Lausanner Tram ist mit einem Auto zusammengestoßen",
+   "place.label": "Lausanne"
+  }
+ },
+ "vaud-cybersecurity-strategy-after-tl-attack": {
+  "src": "25bd56bbb02b0904",
+  "text": {
+   "where": "Cybersicherheit",
+   "title": "Waadt beschließt Cyberstrategie nach Hackerangriff auf tl",
+   "text": "Nach dem Cyberangriff auf die Verkehrsbetriebe tl hat der Kanton eine Cyberstrategie beschlossen; Onlinebetrug kostete die Waadtländer Bevölkerung 2025 28,6 Millionen Franken.",
+   "links.0.title": "Cybersicherheit: Waadt beschließt kantonale Strategie",
+   "place.label": "Lausanne"
+  }
+ },
+ "segunda-marquetalia-oscar-barreto-killed": {
+  "src": "a23d6641dbdb4b50",
+  "text": {
+   "where": "Sicherheit",
+   "title": "Armee tötet Kommandeur der Segunda Marquetalia in Valle",
+   "text": "Soldaten haben am Dienstag im Departement Valle del Cauca den unter dem Alias „Óscar Barreto“ bekannten Kommandeur der Segunda Marquetalia getötet, auf den ein Kopfgeld von 4 Milliarden kolumbianischen Pesos ausgesetzt war.",
+   "links.0.title": "De la Espriella bestätigt Tod von Alias Óscar Barreto",
+   "place.label": "Pradera"
+  }
+ },
+ "jep-arrest-order-mines-minister-arboleda": {
+  "src": "fc7b58cfe98fee0f",
+  "text": {
+   "where": "Justiz",
+   "title": "Regierung attackiert JEP-Haftbefehl gegen Minister",
+   "text": "Die Regierung hat die vom Friedenstribunal angeordnete eintägige Haft für den Bergbauminister als „absurd“ bezeichnet.",
+   "links.0.title": "Regierung nennt Haftanordnung der JEP einen absurden Präzedenzfall",
+   "place.label": "Bogotá"
+  }
+ },
+ "eln-leaders-weigh-nicaragua-refuge": {
+  "src": "ea4d6b833c1e1329",
+  "text": {
+   "where": "ELN",
+   "title": "ELN-Führung soll Zuflucht in Nicaragua erwägen",
+   "text": "Die Führung der ELN erwägt angesichts des wachsenden Drucks der USA auf Kuba und Venezuela einen Wechsel nach Nicaragua, berichtet El Tiempo.",
+   "links.0.title": "ELN-Anführer könnten Zuflucht in Nicaragua suchen",
+   "place.label": "Bogotá"
+  }
+ },
+ "arenal-bolivar-drone-attack-police": {
+  "src": "d0a8a4b746b7c92f",
+  "text": {
+   "where": "Bolívar",
+   "title": "Drohnenbomben treffen erneut Polizeiposten in Arenal",
+   "text": "Drohnenbomben haben erneut den Polizeiposten in Arenal im Süden von Bolívar getroffen, und auf der Straße La Unión–Sonsón in Antioquia wurde ein Bus in Brand gesetzt.",
+   "links.0.title": "Arenal erlebt neuen Drohnenangriff auf Polizeiposten",
+   "place.label": "Arenal"
   }
  }
 }
