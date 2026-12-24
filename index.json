@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T05:47:23Z",
+ "updated": "2026-12-24T05:42:43Z",
  "editions": [
+  {
+   "date": "2026-12-24",
+   "date_long": "Thursday 24 December 2026",
+   "headlines": [
+    "Ukraine's first 48-hour holiday truce begins after a barrage kills at least 12",
+    "Kabul says it hit a Pakistani site in reply to Paktika raids that the UN says killed 8 civilians",
+    "Iran says four tankers burn near Hormuz; Brent falls 3.5% as Trump waits"
+   ],
+   "json": "2026-12-24/briefing.json",
+   "pdf": "2026-12-24/World Synthesis 2026-12-24.pdf"
+  },
   {
    "date": "2026-12-23",
    "date_long": "Wednesday 23 December 2026",
@@ -137,12 +148,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-24T03:32:00Z",
-  "stories": 29,
+  "updated": "2026-12-24T05:44:00Z",
+  "stories": 33,
   "headlines": [
-   "Iran says mines set tankers ablaze near Hormuz, and drones hit three off Iraq's Basra",
-   "Mudslide buries buses on a Peruvian highway, killing 32",
-   "Kinshasa says Rwandan troops cross into Congo as rebels near Uvira"
+   "Ukraine's first holiday truce takes hold after a Russian barrage kills at least 12",
+   "Kabul says it struck a Pakistani base in reply to deadly Paktika raids",
+   "Iran says four tankers burn as Trump says he is in 'no hurry'"
   ]
  }
 }
