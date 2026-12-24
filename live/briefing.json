@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-23",
-  "updated": "2026-12-23T23:07:00Z"
+  "updated": "2026-12-24T01:08:00Z"
  },
  "stories": [
   {
@@ -2968,6 +2968,38 @@
    "published": "2026-12-22T12:07:00Z",
    "updated": "2026-12-23T05:48:00Z",
    "region": "africa"
+  },
+  {
+   "id": "chile-los-bronces-anglo-suspended-spills",
+   "field": "Mining",
+   "where": "Chile",
+   "region": "americas",
+   "title": "Chile halts Anglo American's Los Bronces copper mine for 10 days after spills into a river above Santiago",
+   "text": "Regulators ordered the stop after repeated discharges of contaminated water into a tributary of the Mapocho; Anglo blames Andean snowmelt that overloaded its reservoirs, and Santiago's governor called it the city's worst environmental crisis. Authorities declared a health alert for the region of about 7.8 million people, while the deputy health minister said household water was safe.",
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river",
+     "title": "Copper mine in Chile still spilling contaminated water into river"
+    },
+    {
+     "outlet": "El Mostrador",
+     "url": "https://elmostrador.cl/noticias/pais/2026/12/19/anglo-american-no-logra-frenar-derrames-al-mapocho-sma-ordena-paralizar-los-bronces-por-10-dias",
+     "title": "Anglo American fails to stop spills into the Mapocho; regulator orders Los Bronces halted for 10 days",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -70.27,
+    "lat": -33.15,
+    "label": "Los Bronces mine",
+    "span": 8,
+    "highlight": [
+     "Chile"
+    ]
+   },
+   "published": "2026-12-24T01:07:00Z",
+   "updated": "2026-12-24T01:07:00Z"
   }
  ],
  "science": [
@@ -4393,6 +4425,101 @@
    },
    "published": "2026-12-22T22:08:00Z",
    "updated": "2026-12-22T22:08:00Z"
+  },
+  {
+   "id": "india-chinakuri-coal-mine-blast-toll-36",
+   "where": "India",
+   "region": "asia",
+   "countries": [
+    "India"
+   ],
+   "title": "Death toll reaches 36 in West Bengal's Chinakuri coal mine blast, with miners still unaccounted for",
+   "text": "Rescuers have recovered at least 36 bodies since the explosion at the Chinakuri mine in Kulti on 14 December, working through toxic gas and damaged ventilation. Police have arrested three people, including two officials of the private operator, and seven, among them the owner, are named in the complaint.",
+   "links": [
+    {
+     "outlet": "Siasat",
+     "url": "https://www.siasat.com/bengal-mine-blast-third-accused-held-44-workers-still-trapped-3602805/",
+     "title": "Bengal mine blast: third accused held, 44 workers still trapped"
+    },
+    {
+     "outlet": "Deccan Herald",
+     "url": "https://deccanherald.com/india/west-bengal/bengal-one-more-body-recovered-from-blast-hit-chinakuri-mine-36-brought-to-surface-so-far-4261878",
+     "title": "Bengal: one more body recovered from blast-hit Chinakuri mine, 36 brought to surface so far"
+    }
+   ],
+   "place": {
+    "lon": 86.85,
+    "lat": 23.73,
+    "label": "Kulti, West Bengal",
+    "span": 7,
+    "highlight": [
+     "India"
+    ]
+   },
+   "published": "2026-12-24T01:07:00Z",
+   "updated": "2026-12-24T01:07:00Z"
+  },
+  {
+   "id": "india-lakshadweep-cargo-curbs-food-shortage",
+   "where": "India",
+   "region": "asia",
+   "countries": [
+    "India"
+   ],
+   "title": "Cargo curbs leave Lakshadweep's islands short of supplies, sparking a hartal",
+   "text": "Shipping agents say no supplies have reached the islands for over a fortnight since the administration restricted private construction cargo, leaving boats stranded at Beypore and Mangaluru and about 200 port workers short of work. The administration says essential goods are unaffected and that 18 vessels were cleared to sail from 15 December; dhow owners plan to go to the High Court.",
+   "links": [
+    {
+     "outlet": "Onmanorama",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/20/food-crunch-in-lakshadweep-sparks-hartal-dhow-owners-plan-court-battle.html",
+     "title": "Food crunch in Lakshadweep sparks hartal, dhow owners plan court battle"
+    }
+   ],
+   "place": {
+    "lon": 72.64,
+    "lat": 10.57,
+    "label": "Lakshadweep",
+    "span": 8,
+    "highlight": [
+     "India"
+    ]
+   },
+   "published": "2026-12-24T01:07:00Z",
+   "updated": "2026-12-24T01:07:00Z"
+  },
+  {
+   "id": "south-korea-chief-justice-impeached-students-protest",
+   "where": "South Korea",
+   "region": "asia",
+   "countries": [
+    "South Korea"
+   ],
+   "title": "South Korean students protest the impeachment of the chief justice",
+   "text": "The Democratic Party-led National Assembly impeached Chief Justice Jo Hee-de, the first such vote in the country's history, over his handling of cases tied to the 2024 martial-law bid; he is suspended while the Constitutional Court reviews it. Critics call it payback for a 2025 ruling against President Lee Jae Myung, and student groups at more than 30 universities have joined protests.",
+   "links": [
+    {
+     "outlet": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/society/20261212/college-students-rise-up-against-chief-justices-impeachment",
+     "title": "College students rise up against chief justice's impeachment"
+    },
+    {
+     "outlet": "CNA Taiwan",
+     "url": "https://www.cna.com.tw/news/aopl/202612210286.aspx",
+     "title": "Korean university students protest impeachment of chief justice; students from over 30 schools to march",
+     "lang": "Chinese"
+    }
+   ],
+   "place": {
+    "lon": 126.98,
+    "lat": 37.57,
+    "label": "Seoul",
+    "span": 9,
+    "highlight": [
+     "South Korea"
+    ]
+   },
+   "published": "2026-12-24T01:07:00Z",
+   "updated": "2026-12-24T01:07:00Z"
   }
  ],
  "swiss": [
