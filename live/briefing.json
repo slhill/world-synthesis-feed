@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-24",
-  "updated": "2026-12-24T05:44:00Z"
+  "updated": "2026-12-24T06:09:00Z"
  },
  "stories": [
   {
@@ -743,12 +743,12 @@
    "id": "peru-san-gaban-landslide-buses-23-dead",
    "score": 29,
    "kicker": "Americas · Peru",
-   "status": "Rescue under way",
-   "title": "Mudslide buries buses on a Peruvian highway, killing 32",
+   "status": "Day 4",
+   "title": "Peru's San Gabán mudslide toll rises to 56 dead, 60 missing",
    "dek": "Rescuers dig through mud and rock at San Gabán for more victims, six of the dead are children, and three days of mourning have been declared.",
-   "whats_new": "On Wednesday, Peru's count of the dead from the San Gabán mudslide rose from 23 to 32.",
+   "whats_new": "On Wednesday evening, Puno's regional emergency centre raised the count of dead from 32 to 56 and said at least 60 people are missing.",
    "facts": [
-    "A slide of mud and rock buried at least five vehicles, among them two interprovincial buses carrying more than 100 passengers, on the Interoceánica Sur highway at San Gabán, in Peru's Puno region, at about 23:00 on Monday. San Gabán's mayor and the state agency Andina put the dead at 32 on Wednesday: 17 men, nine women and six children. Earlier counts were 23 dead; the regional emergency centre has reported 34. Rescuers are working in rain, falling rock and a rising river to find more victims, and the army has airlifted injured people out. San Gabán has declared three days of mourning. It is Peru's second deadly slide in a week, after 25 died in Huancavelica.",
+    "A slide of mud and rock buried more than ten vehicles, among them buses of the Mendivil and Reyna companies, two vans, two minibuses and private cars, on the Interoceánica Sur highway at San Gabán, in Peru's Puno region, at about 23:00 on Monday. By Wednesday evening the head of Puno's regional emergency centre, Jhon Nilton Ccama, put the dead at 56 and the missing at at least 60, and said the toll could keep rising as the debris is cleared; about 60 people are injured. Counts differ: the mayor and the state agency Andina gave 32 dead earlier on Wednesday, and no single official list had been published. About 80 firefighters, police and soldiers are digging with little heavy machinery, in rain and falling rock, and bodies are being taken to Macusani. San Gabán has declared three days of mourning. It is Peru's second deadly slide in a week, after 25 died in Huancavelica.",
     "Heavy rain is hitting Peru's neighbours too. In Bolivia, 26 of 27 miners trapped by flooded rivers near Sorata were brought out alive on Wednesday; one died. In Ecuador, the season's rains have killed 88 since late August."
    ],
    "views": [
@@ -766,6 +766,18 @@
     }
    ],
    "links": [
+    {
+     "outlet": "HBA Noticias",
+     "url": "https://hbanoticias.pe/tragedia-en-san-gaban-sube-a-56-el-numero-de-fallecidos-tras-huaico-en-la-via-interoceanica/",
+     "lang": "Spanish",
+     "title": "Tragedy in San Gabán: toll rises to 56 after mudslide on the Interoceánica"
+    },
+    {
+     "outlet": "El Comercio (Peru)",
+     "url": "https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/",
+     "lang": "Spanish",
+     "title": "Mudslide in Puno: toll rises as excavation continues"
+    },
     {
      "outlet": "Andina (state)",
      "url": "https://andina.pe/agencia/noticia-puno-sube-a-32-cifra-victimas-mortales-por-devastador-huaico-san-gaban-1104796.aspx",
@@ -812,8 +824,12 @@
     "source": "Puente_Lechemayo,_San_Gabán.jpg"
    },
    "published": "2026-12-22T21:09:00Z",
-   "updated": "2026-12-24T02:08:00Z",
+   "updated": "2026-12-24T06:08:00Z",
    "updates": [
+    {
+     "time": "2026-12-24T02:08:00Z",
+     "text": "On Wednesday, Peru's count of the dead from the San Gabán mudslide rose from 23 to 32."
+    },
     {
      "time": "2026-12-23T12:59:00Z",
      "text": "Peru's toll stands at 23 dead and about 120 injured."
@@ -850,7 +866,14 @@
    },
    "correction": "An earlier version said Ecuador's 86 deaths were since late November; the official count starts on 29 August.",
    "corrected": "2026-12-23T10:33:00Z",
-   "region": "americas"
+   "region": "americas",
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "put the dead at 56",
+     "note": "Andina and the mayor counted 32 earlier on Wednesday and Indeci's figure was 34; the regional centre's 56 and 60 missing could not be checked against a published list."
+    }
+   ]
   },
   {
    "id": "mukalla-grocer-customers-credit",
@@ -2814,6 +2837,71 @@
    "no_photo": "No photo of Carrefour itself under a free licence; the only one found shows Port-au-Prince in 2010."
   },
   {
+   "id": "south-sudan-famine-projected-jonglei-three-counties",
+   "kicker": "Africa · South Sudan",
+   "status": "New",
+   "region": "africa",
+   "score": 31,
+   "title": "UN-backed experts project famine in three South Sudan counties by March",
+   "facts": [
+    "The Famine Review Committee of the UN-backed IPC food-security system projected on Monday that famine will occur by the end of March in Nyirol, Uror and Akobo West, three largely opposition-held counties of Jonglei state, and warned of a risk of famine in Akobo East. FAO, UNICEF and WFP said 8.7 million people, a record, face crisis-level hunger or worse into 2027, and about 2.2 million children under five are or will become acutely malnourished by June.",
+    "The agencies blame renewed fighting since the peace deal broke down, rainfall up to 60% below average in the east in an El Niño-linked dry spell, and aid cuts: the 2026 response plan is 41% funded, 42 aid workers have been killed and 777 access incidents recorded. The UN says about 465,000 people are displaced and more than 1,000 killed since January. WFP has reached 63,500 people in Nyirol and UNICEF has treated about 20,000 children for severe malnutrition. Reuters sources say the government endorsed the finding but some officials were reluctant to see famine declared in opposition areas; the agencies welcomed a presidential order on access and say it must reach people on the ground. Famine is projected, not yet declared."
+   ],
+   "views": [
+    {
+     "who": "UN agencies (FAO, UNICEF, WFP):",
+     "view": "say funding and access have fallen far short, that costlier air transport limits how much food WFP can deliver, and that the presidential access order must be felt on the ground.",
+     "links": [
+      {
+       "outlet": "WFP",
+       "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+       "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action"
+      }
+     ]
+    },
+    {
+     "who": "South Sudan government (via Reuters):",
+     "view": "an agriculture undersecretary said on 10 December that it respected the famine committee's work and would help communities at risk; Reuters' sources say some officials resisted a famine finding in opposition-held areas.",
+     "links": [
+      {
+       "outlet": "Reuters (via IBTimes)",
+       "url": "https://www.ibtimes.sg/A000PRn",
+       "title": "South Sudan Government Backs Famine Warning as Three Opposition Strongholds Face Hunger Crisis"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera (Qatar)",
+     "url": "https://aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+     "title": "Famine to hit several areas of South Sudan imminently, experts warn"
+    },
+    {
+     "outlet": "WFP",
+     "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+     "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action"
+    },
+    {
+     "outlet": "Reuters (via IBTimes)",
+     "url": "https://www.ibtimes.sg/A000PRn",
+     "title": "South Sudan Government Backs Famine Warning as Three Opposition Strongholds Face Hunger Crisis"
+    }
+   ],
+   "place": {
+    "lon": 32.0,
+    "lat": 7.7,
+    "label": "Jonglei state",
+    "span": 9,
+    "highlight": [
+     "S. Sudan"
+    ]
+   },
+   "whats_new": "On Monday, the Famine Review Committee projected famine by the end of March in Nyirol, Uror and Akobo West.",
+   "published": "2026-12-24T06:08:00Z",
+   "updated": "2026-12-24T06:08:00Z"
+  },
+  {
    "id": "clint-eastwood-dies-carmel",
    "kicker": "Americas · United States",
    "region": "americas",
@@ -3039,7 +3127,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": 56.3,
+    "lat": 26.6,
+    "label": "Strait of Hormuz",
+    "span": 12,
+    "highlight": [
+     "Iran"
+    ]
+   }
   },
   {
    "id": "us-core-pce-three-year-high-fed-hike",
@@ -3071,7 +3168,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": -77.04,
+    "lat": 38.9,
+    "label": "Washington",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "japan-record-budget-fy2027-takaichi",
@@ -3109,7 +3215,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": 139.7,
+    "lat": 35.7,
+    "label": "Tokyo",
+    "span": 14,
+    "highlight": [
+     "Japan"
+    ]
+   }
   },
   {
    "id": "bank-of-thailand-holds-one-percent",
@@ -3136,7 +3251,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": 100.5,
+    "lat": 13.75,
+    "label": "Bangkok",
+    "span": 14,
+    "highlight": [
+     "Thailand"
+    ]
+   }
   },
   {
    "id": "toyota-nissan-hybrid-talks",
@@ -3153,7 +3277,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": 137.15,
+    "lat": 35.08,
+    "label": "Toyota City",
+    "span": 10,
+    "highlight": [
+     "Japan"
+    ]
+   }
   },
   {
    "id": "smi-above-15000-klingelnberg-offer",
@@ -3171,7 +3304,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": 8.54,
+    "lat": 47.37,
+    "label": "Zurich",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "chile-los-bronces-anglo-suspended-spills",
@@ -3441,7 +3583,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": -122.42,
+    "lat": 37.77,
+    "label": "San Francisco",
+    "span": 14,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "curiosity-longest-surface-mission",
@@ -3469,7 +3620,14 @@
     "credit": "NASA/JPL-Caltech/MSSS, public domain"
    },
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": 137.4,
+    "lat": -4.6,
+    "label": "Gale crater, Mars",
+    "span": 8,
+    "highlight": []
+   }
   },
   {
    "id": "heps-synchrotron-beijing-opens",
@@ -3486,7 +3644,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": 116.4,
+    "lat": 39.9,
+    "label": "Beijing",
+    "span": 12,
+    "highlight": [
+     "China"
+    ]
+   }
   },
   {
    "id": "epfl-directed-connectome-bicommunities",
@@ -3503,7 +3670,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": 6.57,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "goettingen-cacao-climate-genes",
@@ -3521,7 +3697,16 @@
     }
    ],
    "published": "2026-12-24T05:44:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "place": {
+    "lon": 9.93,
+    "lat": 51.53,
+    "label": "Göttingen",
+    "span": 8,
+    "highlight": [
+     "Germany"
+    ]
+   }
   },
   {
    "id": "hms-calcutta-convict-letters-1803",
