@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-24",
-  "updated": "2026-12-24T06:09:00Z"
+  "updated": "2026-12-24T08:09:00Z"
  },
  "stories": [
   {
@@ -2940,6 +2940,77 @@
     "credit": "McGhiever / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Carmel_Mission_Church.jpg"
    }
+  },
+  {
+   "id": "nigeria-appeal-court-voids-atiku-adc-ticket",
+   "region": "africa",
+   "score": 22,
+   "kicker": "Africa · Nigeria",
+   "status": "New",
+   "title": "Nigeria's appeal court voids Atiku's ticket as main opposition candidate before January vote",
+   "facts": [
+    "Nigeria's Court of Appeal in Abuja on Wednesday upheld a 5 November ruling that invalidated Atiku Abubakar's nomination as presidential candidate of the opposition African Democratic Congress (ADC). It also upheld the order barring the electoral commission, INEC, from recognising candidates picked by the party leadership under David Mark. The panel said Mark's emergence at a July 2025 party meeting was unlawful and that the court \"must not be seen to validate an illegal outcome\".",
+    "The presidential election is set for 16 January 2027. The reports read give no word yet from Atiku's camp or INEC on what comes next; after the November ruling, the ADC's spokesman said the party would appeal and called it \"another desperate attempt\" to weaken the opposition. The court set aside one part of the earlier judgment, which had recognised Nafiu Bala Gombe as the party's rightful leader, saying his term expired on 11 October."
+   ],
+   "views": [
+    {
+     "who": "ADC (after the November ruling, via Africanews):",
+     "view": "calls the case a \"desperate attempt\" to weaken the opposition and said it would appeal.",
+     "links": [
+      {
+       "outlet": "Africanews",
+       "url": "https://www.africanews.com/2026/11/05/nigerian-court-nullifies-atiku-abubakars-presidential-candidacy/",
+       "title": "Nigerian court nullifies Atiku Abubakar's presidential candidacy"
+      }
+     ]
+    },
+    {
+     "who": "Court of Appeal panel (via Nigeria Info FM):",
+     "view": "says INEC's presence at the party meeting could not cure a failure to follow the party's own rules, and that the dispute was not merely internal party business.",
+     "links": [
+      {
+       "outlet": "Nigeria Info FM",
+       "url": "https://www.nigeriainfo.fm/port-harcourt/news/2027-elections/appeal-court-upholds-decision-nullifying-atikus-adc-presidential-ticket/",
+       "title": "Appeal Court upholds decision nullifying Atiku's ADC presidential ticket"
+      },
+      {
+       "outlet": "Afreeque",
+       "url": "https://afreeque.com/en/news/abuja-appeal-court-upholds-ruling-voiding-atiku-abubakar-s-candidacy",
+       "title": "Abuja appeal court upholds ruling voiding Atiku Abubakar's candidacy"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Nigeria Info FM",
+     "url": "https://www.nigeriainfo.fm/port-harcourt/news/2027-elections/appeal-court-upholds-decision-nullifying-atikus-adc-presidential-ticket/",
+     "title": "Appeal Court upholds decision nullifying Atiku's ADC presidential ticket"
+    },
+    {
+     "outlet": "Afreeque",
+     "url": "https://afreeque.com/en/news/abuja-appeal-court-upholds-ruling-voiding-atiku-abubakar-s-candidacy",
+     "title": "Abuja appeal court upholds ruling voiding Atiku Abubakar's candidacy"
+    },
+    {
+     "outlet": "Africanews",
+     "url": "https://www.africanews.com/2026/11/05/nigerian-court-nullifies-atiku-abubakars-presidential-candidacy/",
+     "title": "Nigerian court nullifies Atiku Abubakar's presidential candidacy"
+    }
+   ],
+   "whats_new": "On Wednesday evening, Nigeria's Court of Appeal upheld the ruling that voids Atiku's ADC nomination.",
+   "place": {
+    "lon": 7.49,
+    "lat": 9.06,
+    "label": "Abuja",
+    "span": 9,
+    "highlight": [
+     "Nigeria"
+    ]
+   },
+   "no_photo": "No photo of the court or the case fits without showing a person.",
+   "published": "2026-12-24T08:07:00Z",
+   "updated": "2026-12-24T08:07:00Z"
   }
  ],
  "missing": [
@@ -5445,84 +5516,6 @@
    ]
   },
   {
-   "id": "macron-lebanon-multinational-force",
-   "where": "Lebanon",
-   "region": "mena",
-   "countries": [
-    "Lebanon",
-    "France"
-   ],
-   "title": "Macron offers a new multinational force for south Lebanon as UN peacekeepers wind down",
-   "text": "Visiting French UNIFIL troops on Monday and President Aoun on Tuesday, Macron said France is ready to lead a new mission to support the Lebanese army, but only if the framework is clear. UNIFIL's mandate ends this month and its withdrawal is set for 2027; Hezbollah says it would treat any such force as an occupier, and Israel has reservations about French troops.",
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon",
-     "title": "France's Macron proposes new multinational force in Lebanon"
-    },
-    {
-     "outlet": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
-     "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit"
-    }
-   ],
-   "place": {
-    "lon": 35.5,
-    "lat": 33.3,
-    "label": "South Lebanon",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ],
-    "secondary": [
-     "Israel"
-    ]
-   },
-   "published": "2026-12-22T20:07:00Z",
-   "updated": "2026-12-22T20:07:00Z"
-  },
-  {
-   "id": "mexico-vampire-novelist-arrested-jalisco",
-   "where": "Mexico",
-   "region": "americas",
-   "countries": [
-    "Mexico"
-   ],
-   "title": "Jalisco arrests a novelist over a murder said to echo his vampire book; Sheinbaum asks for the evidence",
-   "text": "State prosecutors arrested Sergio Jesús Rodríguez, 59, on Monday, accusing him of glorifying crime after a man charged with killing a 24-year-old woman in Zapopan in September allegedly reproduced scenes from his 2013 novel. Jalisco's governor said no one can be prosecuted for writing a novel, and President Sheinbaum said prosecutors must explain their evidence; they have not said which passages are at issue.",
-   "links": [
-    {
-     "outlet": "Telemundo",
-     "url": "https://telemundo.com/noticias/noticias-telemundo/internacional/sergio-rodriguez-escrito-mexico-novela-vampiros-asesinato-jalisco-rcna615960",
-     "lang": "Spanish",
-     "title": "Author of a vampire novel arrested in Mexico, accused of inspiring a woman's murder"
-    },
-    {
-     "outlet": "Primicias",
-     "url": "https://www.primicias.ec/internacional/mexico-detencion-escritor-novela-vampiros-inspiro-asesinato-mujer-140027/",
-     "lang": "Spanish",
-     "title": "Vampire-novel writer detained in Mexico over alleged inspiration of a murder"
-    }
-   ],
-   "place": {
-    "lon": -103.35,
-    "lat": 20.67,
-    "label": "Guadalajara, Jalisco",
-    "span": 8,
-    "highlight": [
-     "Mexico"
-    ]
-   },
-   "published": "2026-12-22T20:07:00Z",
-   "updated": "2026-12-22T20:07:00Z",
-   "image": {
-    "file": "images/mexico-vampire-novelist-arrested-jalisco-3.jpg",
-    "caption": "Panorama of Guadalajara looking north from the Bansi building (2010s)",
-    "credit": "Isacdaavid / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Panorámica_Guadalajara_desde_edificio_Bansi_hacia_norte_(cropped).jpg"
-   }
-  },
-  {
    "id": "zaporizhzhia-strikes-six-dead-dnipro-bridges",
    "where": "Ukraine",
    "region": "europe",
@@ -5687,6 +5680,34 @@
    },
    "published": "2026-12-24T01:07:00Z",
    "updated": "2026-12-24T01:07:00Z"
+  },
+  {
+   "id": "mozambique-chapo-pardons-2958-prisoners",
+   "region": "africa",
+   "where": "Mozambique",
+   "title": "Mozambique's president pardons 2,958 prisoners for Family Day",
+   "text": "President Daniel Chapo pardoned 2,958 inmates with effect from Tuesday, citing family reunion and national reconciliation. The report does not say who was excluded.",
+   "countries": [
+    "Mozambique"
+   ],
+   "links": [
+    {
+     "outlet": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/mozambique-president-of-the-republic-pardons-more-than-2900-inmates/",
+     "title": "Mozambique: President of the Republic pardons more than 2,900 inmates"
+    }
+   ],
+   "place": {
+    "lon": 32.57,
+    "lat": -25.97,
+    "label": "Maputo",
+    "span": 10,
+    "highlight": [
+     "Mozambique"
+    ]
+   },
+   "published": "2026-12-24T08:07:00Z",
+   "updated": "2026-12-24T08:07:00Z"
   }
  ],
  "swiss": [
@@ -6058,42 +6079,6 @@
    }
   },
   {
-   "id": "seco-budliger-secrecy-prosecutor",
-   "where": "Federal administration",
-   "text": "The Federal Chancellery referred SECO chief Helene Budliger to the federal prosecutor over confidential tariff papers she passed to business leaders.",
-   "links": [
-    {
-     "outlet": "RTS",
-     "url": "https://www.rts.ch/info/suisse/2026/article/seco-la-cheffe-visee-par-des-soupcons-de-violation-du-secret-29454160.html",
-     "lang": "French"
-    },
-    {
-     "outlet": "NZZ",
-     "url": "https://www.nzz.ch/schweiz/bauernopfer-helene-budliger-die-staatssekretaerin-hat-die-kastanien-aus-dem-feuer-geholt-jetzt-laesst-sie-der-bundesrat-fallen-ld.10096620",
-     "lang": "German"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T06:12:00Z",
-   "title": "Federal Chancellery refers SECO chief Budliger to prosecutor over tariff papers",
-   "place": {
-    "lon": 7.44,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/seco-budliger-secrecy-prosecutor.jpg",
-    "caption": "Bern, seat of the federal administration (archive photo)",
-    "credit": "Flooffy / Wikimedia Commons, CC BY 2.0",
-    "source": "Bundeshaus Bern 2009, Flooffy.jpg"
-   },
-   "region": "home"
-  },
-  {
    "id": "wetzikon-hospital-bankruptcy",
    "where": "Health",
    "text": "A court opened bankruptcy proceedings on Friday after creditors owed CHF 195 million refused a rescue deal. The bankruptcy office has hired Swiss Medical Network and the property company Infracore to keep the hospital, with about 900 staff, running. Creditors are expected to vote on selling it to them in early February.",
@@ -6122,68 +6107,6 @@
    },
    "published": "2026-12-20T05:32:00Z",
    "updated": "2026-12-23T16:03:00Z",
-   "region": "home"
-  },
-  {
-   "id": "switzerland-fertility-record-low-1-28",
-   "where": "Demography",
-   "text": "Fertility hit a record low of 1.28 children per woman; births fell 9.3% from 2019 to 78,153.",
-   "links": [
-    {
-     "outlet": "RTS",
-     "url": "https://www.rts.ch/info/suisse/2026/article/natalite-en-suisse-la-fecondite-tombe-a-1-28-enfant-par-femme-29450206.html",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T06:12:00Z",
-   "title": "Swiss fertility hits record low of 1.28 children per woman",
-   "place": {
-    "lon": 8.2,
-    "lat": 46.8,
-    "label": "Switzerland",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/switzerland-fertility-record-low-1-28.jpg",
-    "caption": "Bern (archive photo)",
-    "credit": "Flooffy / Wikimedia Commons, CC BY 2.0",
-    "source": "Bundeshaus Bern 2009, Flooffy.jpg"
-   },
-   "region": "home"
-  },
-  {
-   "id": "swiss-fuel-importers-overcharged-270m",
-   "where": "Fuel prices",
-   "text": "A federal study says fuel importers overcharged drivers by up to CHF 270m over two years.",
-   "links": [
-    {
-     "outlet": "NZZ",
-     "url": "https://www.nzz.ch/wirtschaft/neue-studie-des-bundes-enthuellt-schweizer-autofahrer-zahlten-zuletzt-bis-zu-270-millionen-franken-zu-viel-fuers-tanken-ld.10095818",
-     "lang": "German"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T06:12:00Z",
-   "title": "Federal study finds fuel importers overcharged Swiss drivers up to CHF 270m",
-   "place": {
-    "lon": 8.2,
-    "lat": 46.8,
-    "label": "Switzerland",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/swiss-fuel-importers-overcharged-270m.jpg",
-    "caption": "Crude oil samples in laboratory glassware (archive photo)",
-    "credit": "Nefronus / Wikimedia Commons, CC0",
-    "source": "Petroleum sample.jpg"
-   },
    "region": "home"
   }
  ],
@@ -6457,98 +6380,6 @@
     "highlight": [
      "Switzerland"
     ]
-   },
-   "region": "home"
-  },
-  {
-   "id": "leclanche-yverdon-debt-moratorium",
-   "where": "Industry",
-   "text": "Yverdon battery maker Leclanché sought a debt moratorium; its 161 local staff have not been paid since November.",
-   "links": [
-    {
-     "outlet": "RTS",
-     "url": "https://www.rts.ch/info/regions/vaud/2026/article/leclanche-une-riche-famille-chinoise-controle-le-groupe-dans-l-ombre-29451939.html",
-     "lang": "French"
-    },
-    {
-     "outlet": "RTS",
-     "url": "https://www.rts.ch/info/economie/2026/article/leclanche-demande-un-sursis-concordataire-provisoire-29451018.html",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T06:12:00Z",
-   "title": "Yverdon battery maker Leclanché seeks debt moratorium as staff go unpaid",
-   "place": {
-    "lon": 6.64,
-    "lat": 46.78,
-    "label": "Yverdon-les-Bains",
-    "span": 1.5,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/leclanche-yverdon-debt-moratorium.jpg",
-    "caption": "A lithium-ion battery from a laptop (2010)",
-    "credit": "Kristoferb / Wikimedia Commons, CC BY-SA 3.0",
-    "source": "Li ion laptop battery.jpg"
-   },
-   "region": "home"
-  },
-  {
-   "id": "lausanne-cites-ghi-close",
-   "where": "Media",
-   "text": "The free weeklies Lausanne Cités and GHI have closed after 40 and 56 years; about 30 jobs go.",
-   "links": [
-    {
-     "outlet": "RTS",
-     "url": "https://www.rts.ch/info/economie/2026/article/ghi-et-lausanne-cites-arret-definitif-de-deux-journaux-gratuits-29451229.html",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T06:12:00Z",
-   "title": "Free weeklies Lausanne Cités and GHI close, with about 30 jobs lost",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 1.2,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "region": "home"
-  },
-  {
-   "id": "lausanne-geneva-rail-bursins-fault",
-   "where": "Transport",
-   "text": "A power-line fault at Bursins stopped all Renens–Geneva trains on Sunday morning.",
-   "links": [
-    {
-     "outlet": "RTS",
-     "url": "https://www.rts.ch/info/regions/geneve/2026/article/cff-le-trafic-interrompu-entre-lausanne-et-geneve-29453864.html",
-     "lang": "French"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T06:12:00Z",
-   "title": "Power-line fault at Bursins halts Renens–Geneva trains",
-   "place": {
-    "lon": 6.25,
-    "lat": 46.45,
-    "label": "Bursins",
-    "span": 1.5,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/lausanne-geneva-rail-bursins-fault.jpg",
-    "caption": "Renens railway station (archive photo)",
-    "credit": "Nursangaion / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Renens gare 20230311 b.jpg"
    },
    "region": "home"
   }
@@ -6907,63 +6738,6 @@
     ]
    },
    "region": "americas"
-  },
-  {
-   "id": "pasto-attack-fifth-suspect-crosty",
-   "where": "Security",
-   "text": "A fifth suspect in the Pasto attack on President De La Espriella, alias \"Crosty\", is held in La Picota.",
-   "links": [
-    {
-     "outlet": "El Tiempo",
-     "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/alias-crosty-senalado-por-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-ya-esta-recluido-la-picota-es-el-quinto-capturado-3610821",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T06:12:00Z",
-   "title": "Fifth suspect held over Pasto attack on President De La Espriella",
-   "place": {
-    "lon": -77.28,
-    "lat": 1.21,
-    "label": "Pasto",
-    "span": 6,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "image": {
-    "file": "images/pasto-attack-fifth-suspect-crosty.jpg",
-    "caption": "Pasto (archive photo)",
-    "credit": "Luis Eduardo White Patiño / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "VolcanGaleras.jpg"
-   },
-   "region": "americas"
-  },
-  {
-   "id": "cumbal-narino-truck-bomb-defused",
-   "where": "Nariño",
-   "text": "Troops defused a truck bomb in Cumbal, Nariño; the president called it \"a tragedy avoided\".",
-   "links": [
-    {
-     "outlet": "El Tiempo",
-     "url": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
-     "lang": "Spanish"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-21T06:12:00Z",
-   "title": "Troops defuse truck bomb in Cumbal, Nariño",
-   "place": {
-    "lon": -77.79,
-    "lat": 0.9,
-    "label": "Cumbal",
-    "span": 5,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "region": "americas",
-   "no_photo": "No free photo shows the site; a volcano above another town misleads."
   },
   {
    "id": "carabali-son-kidnapped-cauca-jep",
