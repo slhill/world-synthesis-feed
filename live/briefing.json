@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-24",
-  "updated": "2026-12-24T13:07:00Z"
+  "updated": "2026-12-24T14:08:00Z"
  },
  "stories": [
   {
@@ -16,9 +16,9 @@
    "status": "Truce under way",
    "title": "Ukraine's first holiday truce takes hold after a Russian barrage kills at least 12",
    "dek": "The first of three 48-hour pauses tests whether Washington's peace push can halt long-range strikes, even for two days.",
-   "whats_new": "The truce began at 23:01 Kyiv time on Wednesday; by early Thursday neither side had reported a major breach.",
+   "whats_new": "On Thursday 24 December Zelensky proposed extending the holiday truces to 7 January, while Russia accused Ukraine of hundreds of breaches.",
    "facts": [
-    "The first of three 48-hour holiday truces began at 23:01 Kyiv time on Wednesday and runs to the end of Friday. By early Thursday neither army had reported a major breach; Ukrainian monitors said they saw several Russian attack drones over the front, but no strikes were confirmed.",
+    "The first of three US-brokered holiday truces began at 23:01 Kyiv time on Wednesday and runs to the end of Friday 25 December; the others are planned around the New Year and for 5–7 January. On Thursday Zelensky proposed extending them into one pause until 7 January; the Kremlin's spokesman said no extension had been discussed. Russia's defence ministry accused Ukraine of hundreds of breaches (337 drone launches, it said), which Kyiv had not answered; Ukrainian monitors reported some Russian drones over the front and a strike on Kramatorsk was reported.",
     "The pause followed almost a day of strikes: more than 80 missiles and 200 drones, Zelensky said. At least 12 people were killed, AFP reported, six of them in Kyiv and a mother and her two daughters in Zaporizhzhia; the Red Cross's Kyiv offices burned. Just before midnight Ukrainian drones hit Rostov-on-Don, where the governor reported casualties.",
     "Moscow says Putin ordered all fire stopped; the Kremlin promises a \"massive\" reply to any breach, and Zelensky vows to answer in kind."
    ],
@@ -100,6 +100,11 @@
      "outlet": "Hamer Intel",
      "url": "https://hamerintel.com/data/articles/27460",
      "title": "Drone sightings after the truce began"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+     "title": "Zelenskyy calls for truce extension as Russia reports violations"
     }
    ],
    "place": {
@@ -164,8 +169,12 @@
     }
    ],
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-24T05:44:00Z",
+   "updated": "2026-12-24T14:08:00Z",
    "updates": [
+    {
+     "time": "2026-12-24T05:44:00Z",
+     "text": "The truce began at 23:01 Kyiv time on Wednesday; by early Thursday neither side had reported a major breach."
+    },
     {
      "time": "2026-12-24T02:08:00Z",
      "text": "At 23:01 Kyiv time on Wednesday the first holiday truce began, and no violations had been reported by Thursday morning."
@@ -1879,253 +1888,6 @@
    "region": "europe"
   },
   {
-   "id": "sudan-kassala-gold-mine-collapse",
-   "score": 25,
-   "kicker": "Africa · Sudan",
-   "status": "Developing",
-   "title": "Gold mine collapse kills 35 in Sudan's Kassala state",
-   "facts": [
-    "The Karkara gold mine in River Atbara locality, Kassala state, collapsed on Monday, killing 35 miners and injuring nine, the state-owned Sudanese Mineral Resources Company said, blaming a broken ladder in the shaft. It is the second fatal collapse in eastern Sudan in under two months. Artisanal digging, which the company says now yields over 80% of Sudan's gold, has boomed since the war began in April 2023, often without safety gear. Army chief of staff al-Atta vowed on Monday there would be \"fighting only\" until towns from El Geneina to El Fasher are retaken."
-   ],
-   "views": [
-    {
-     "who": "Sudanese state company (via Sudan Tribune):",
-     "view": "blames equipment failure and says all trapped miners were brought out; sends an inspection team.",
-     "links": [
-      {
-       "outlet": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322603",
-       "title": "35 miners killed in Kassala gold mine collapse"
-      }
-     ]
-    },
-    {
-     "who": "Sudan Tribune (independent, Paris):",
-     "view": "notes the army has lost ground near Ed Damazin to the RSF and SPLM-N this year, tempering al-Atta's vow.",
-     "links": [
-      {
-       "outlet": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322621"
-      }
-     ]
-    },
-    {
-     "who": "European Council members (via Sudan Tribune):",
-     "view": "press for a delayed UN report on arms reaching Darfur that reportedly touches on the UAE, which denies backing the RSF.",
-     "links": [
-      {
-       "outlet": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322623"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322603",
-     "title": "35 miners killed in Kassala gold mine collapse"
-    },
-    {
-     "outlet": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322612",
-     "title": "World Bank approves $240m for Sudan"
-    }
-   ],
-   "place": {
-    "lon": 36.4,
-    "lat": 15.45,
-    "label": "Kassala",
-    "span": 14,
-    "highlight": [
-     "Sudan"
-    ],
-    "secondary": [
-     "Eritrea",
-     "Ethiopia"
-    ]
-   },
-   "stats": [
-    {
-     "value": "35",
-     "label": "miners killed at Karkara"
-    },
-    {
-     "value": "80%+",
-     "label": "of Sudan's gold from artisanal mines"
-    }
-   ],
-   "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-23T01:08:00Z",
-   "no_photo": "No free photo shows the mine; the centre of Kassala town misleads.",
-   "region": "africa"
-  },
-  {
-   "id": "huining-quake-survivors-cabins-winter",
-   "kind": "followup",
-   "followup_of": "earthquake-kills-62-snowbound-villages-gansu",
-   "kicker": "East Asia · China",
-   "region": "asia",
-   "title": "4,760 survivors of Gansu's earthquake are in cabins for the winter",
-   "facts": [
-    "By the evening of 22 December, 4,760 people in China's Huining county had moved into prefabricated cabins, state media say, up from 2,608 two days earlier. The earthquake of 14 December killed 62 people and damaged or destroyed more than 6,300 houses in snowbound villages. Families first slept in tents, on nights near −15°C.",
-    "All 2,200 cabins are now up. In Qinglong village, 180 people share 70 of them, 18 square metres each. In another village Li Le, back from his job in Jiangsu province, pasted the character for good fortune on his door. Damage is still being assessed, and the latest state report gives no date for rebuilding."
-   ],
-   "marks": [
-    {
-     "kind": "unknown",
-     "words": "Damage is still being assessed",
-     "note": "State reports do not say how many homes are beyond repair, or whether anyone is still in a tent. All the figures come from Chinese officials and state media."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "People's Daily (state, via STCN)",
-     "url": "https://www.stcn.com/article/detail/4392175.html",
-     "lang": "Chinese",
-     "title": "Resettlement after the Huining earthquake moves ahead as losses are assessed"
-    },
-    {
-     "outlet": "Gansu Daily (state)",
-     "url": "https://gansu.gansudaily.com.cn/system/2026/12/21/031476063.shtml",
-     "lang": "Chinese",
-     "title": "Huining earthquake: daily life returns in the cabins"
-    },
-    {
-     "outlet": "Guangming Online (state)",
-     "url": "https://life.gmw.cn/2026-12/22/content_39166195.htm",
-     "lang": "Chinese",
-     "title": "Qinglong villagers move into cabins for the winter"
-    }
-   ],
-   "place": {
-    "lon": 105.05,
-    "lat": 35.69,
-    "label": "Huining",
-    "span": 30,
-    "highlight": [
-     "China"
-    ]
-   },
-   "published": "2026-12-23T09:32:00Z",
-   "updated": "2026-12-23T09:32:00Z",
-   "no_photo": "No free photo shows the villages; a scenic park in another part of Gansu misleads."
-  },
-  {
-   "id": "netanyahu-eisenkot-iran-strike-order-row",
-   "score": 24,
-   "kicker": "Middle East · Israel",
-   "status": "Met Trump; no Iran plan",
-   "title": "Netanyahu says Eisenkot cancelled his Iran strike order",
-   "facts": [
-    "Prime Minister Gadi Eisenkot met Donald Trump at Mar-a-Lago on Tuesday evening, their first meeting since he took office. Afterwards Trump said the US has \"no immediate plan\" for new action against Iran, which he said is \"doing very poorly\", and that what happens with Hamas is Israel's decision: he would not have to support it, he said, but would support Israel \"going in and taking care of Hamas\" if the group does not disarm. He also said he expected Israel to \"get along well\" with Syria and to hand some territory back. Eisenkot has committed his government to Trump's 20-point Gaza plan, which requires Hamas to disarm; reports of the talks did not give his own account of them.",
-    "The meeting followed a row over Iran. Opposition leader Benjamin Netanyahu said on Monday that on 9 December, before handing over power, he ordered the army to prepare to strike Iran within days \"even without the US\", and that Eisenkot and Defence Minister Avigdor Liberman cancelled it. Liberman's office confirmed rescinding a written order it called \"illegal\"; Eisenkot's Yashar party said Netanyahu \"lies as easily as he breathes\", and a White House official and US Central Command denied any such plan. Eisenkot said he had received no directive from Netanyahu and called for a review by the Knesset intelligence subcommittee."
-   ],
-   "views": [
-    {
-     "who": "Times of Israel (centrist):",
-     "view": "leads with the American and Yashar denials and the timing on the eve of the Trump meeting.",
-     "links": [
-      {
-       "outlet": "Times of Israel",
-       "url": "https://www.timesofisrael.com/netanyahu-says-he-was-ready-to-attack-iran-without-us-claims-eisenkot-canceled-strike-yashar-lies/",
-       "title": "Netanyahu says he was ready to attack Iran without US"
-      }
-     ]
-    },
-    {
-     "who": "Arutz Sheva (right, settler):",
-     "view": "headlines Liberman's admission that he cancelled an \"illegal\" order, echoing Netanyahu, then Eisenkot's rebuke.",
-     "links": [
-      {
-       "outlet": "Israel National News",
-       "url": "https://www.israelnationalnews.com/news/439215"
-      },
-      {
-       "outlet": "Israel National News",
-       "url": "https://www.israelnationalnews.com/news/439226"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/netanyahu-says-he-was-ready-to-attack-iran-without-us-claims-eisenkot-canceled-strike-yashar-lies/"
-    },
-    {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-december-21-2026/",
-     "title": "Live blog, 21 December"
-    },
-    {
-     "outlet": "Israel National News",
-     "url": "https://www.israelnationalnews.com/news/439226"
-    },
-    {
-     "outlet": "LBC",
-     "url": "https://www.lbc.co.uk/article/iran-hamas-israel-trump-meets-eisenkot-5Hjdppj_2/",
-     "title": "US has 'no immediate plan' for Iran, Trump says after meeting Eisenkot"
-    },
-    {
-     "outlet": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks",
-     "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria"
-    }
-   ],
-   "place": {
-    "lon": 35.0,
-    "lat": 31.8,
-    "label": "Israel",
-    "span": 14,
-    "highlight": [
-     "Israel"
-    ],
-    "secondary": [
-     "Iran",
-     "Morocco"
-    ]
-   },
-   "timeline": [
-    {
-     "date": "9 Dec",
-     "text": "Netanyahu says he ordered strike preparations"
-    },
-    {
-     "date": "10 Dec",
-     "text": "Eisenkot government sworn in"
-    },
-    {
-     "date": "21 Dec",
-     "text": "Netanyahu goes public; Liberman calls order illegal"
-    },
-    {
-     "date": "22 Dec",
-     "text": "Eisenkot meets Trump; Trump: \"no immediate plan\" on Iran"
-    }
-   ],
-   "published": "2026-12-22T05:44:00Z",
-   "updated": "2026-12-23T01:08:00Z",
-   "image": {
-    "file": "images/netanyahu-eisenkot-iran-strike-order-row.jpg",
-    "caption": "The Dome of the Rock seen from the Mount of Olives, Jerusalem (archive photo)",
-    "credit": "askii / Wikimedia Commons, CC BY-SA 2.0",
-    "source": "Dome of the Rock seen from the Mount of Olives (12395649153) (cropped).jpg"
-   },
-   "whats_new": "On Tuesday evening, after meeting Eisenkot at Mar-a-Lago, Trump said the US has no immediate plan for new action against Iran and would back Israel moving on Hamas if it does not disarm.",
-   "contrast": [
-    {
-     "who": "Netanyahu",
-     "says": "Ordered a strike on Iran, and Eisenkot's government cancelled it"
-    },
-    {
-     "who": "Eisenkot",
-     "says": "Says he never received such an order from Netanyahu"
-    }
-   ],
-   "region": "mena"
-  },
-  {
    "id": "bolivia-la-paz-mine-flood-35-trapped",
    "kicker": "Americas · Bolivia",
    "status": "Rescued",
@@ -2224,39 +1986,55 @@
    "corrected": "2026-12-23T12:50:00Z"
   },
   {
-   "id": "godfred-nsiah-cocoa-farms-ghana",
-   "kicker": "Africa · Ghana",
-   "region": "africa",
-   "title": "At 11 he was taken to work on the cocoa farms",
+   "id": "huining-quake-survivors-cabins-winter",
+   "kind": "followup",
+   "followup_of": "earthquake-kills-62-snowbound-villages-gansu",
+   "kicker": "East Asia · China",
+   "region": "asia",
+   "title": "4,760 survivors of Gansu's earthquake are in cabins for the winter",
    "facts": [
-    "Godfred Nsiah was 11 when he was taken from northern Ghana to work on other men’s cocoa farms. Every dawn he walked 7.5 km to weed and cut, and at the end of the day he carried the load home on his head. He is 39 now. He once wanted to be a journalist, and he has no job.",
-    "He gives his time to a volunteer group that goes from village to village in the Asutifi North district, asking parents to keep their children at home and share the little they have. About 770,000 children work in Ghana’s cocoa-growing areas, most of them on their own family’s farm."
+    "By the evening of 22 December, 4,760 people in China's Huining county had moved into prefabricated cabins, state media say, up from 2,608 two days earlier. The earthquake of 14 December killed 62 people and damaged or destroyed more than 6,300 houses in snowbound villages. Families first slept in tents, on nights near −15°C.",
+    "All 2,200 cabins are now up. In Qinglong village, 180 people share 70 of them, 18 square metres each. In another village Li Le, back from his job in Jiangsu province, pasted the character for good fortune on his door. Damage is still being assessed, and the latest state report gives no date for rebuilding."
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "Damage is still being assessed",
+     "note": "State reports do not say how many homes are beyond repair, or whether anyone is still in a tent. All the figures come from Chinese officials and state media."
+    }
    ],
    "links": [
     {
-     "outlet": "Joy Online (Ghana)",
-     "url": "https://www.myjoyonline.com/from-victim-to-advocate-survivor-godfred-nsiah-is-fighting-child-labour-in-ghanas-cocoa-belt/",
-     "title": "Survivor Godfred Nsiah is fighting child labour in Ghana’s cocoa belt"
+     "outlet": "People's Daily (state, via STCN)",
+     "url": "https://www.stcn.com/article/detail/4392175.html",
+     "lang": "Chinese",
+     "title": "Resettlement after the Huining earthquake moves ahead as losses are assessed"
+    },
+    {
+     "outlet": "Gansu Daily (state)",
+     "url": "https://gansu.gansudaily.com.cn/system/2026/12/21/031476063.shtml",
+     "lang": "Chinese",
+     "title": "Huining earthquake: daily life returns in the cabins"
+    },
+    {
+     "outlet": "Guangming Online (state)",
+     "url": "https://life.gmw.cn/2026-12/22/content_39166195.htm",
+     "lang": "Chinese",
+     "title": "Qinglong villagers move into cabins for the winter"
     }
    ],
    "place": {
-    "lon": -2.52,
-    "lat": 6.8,
-    "label": "Goaso",
-    "span": 9,
+    "lon": 105.05,
+    "lat": 35.69,
+    "label": "Huining",
+    "span": 30,
     "highlight": [
-     "Ghana"
+     "China"
     ]
    },
-   "kind": "life",
-   "published": "2026-12-22T13:17:00Z",
-   "updated": "2026-12-22T13:17:00Z",
-   "image": {
-    "file": "images/godfred-nsiah-cocoa-farms-ghana.jpg",
-    "caption": "Cocoa beans drying in Mpenkro - near Kakum National Park (Central Region, Ghana) (2014)",
-    "credit": "Francesco Veronesi (on Flickr) / Wikimedia Commons, CC BY-SA 2.0",
-    "source": "Cocoa_beans_drying_Mpenkro_2014_B002a.jpg"
-   }
+   "published": "2026-12-23T09:32:00Z",
+   "updated": "2026-12-23T09:32:00Z",
+   "no_photo": "No free photo shows the villages; a scenic park in another part of Gansu misleads."
   },
   {
    "id": "ecuador-el-nino-rains-74-dead-san-vicente",
@@ -2488,60 +2266,43 @@
    ]
   },
   {
-   "id": "lago-grande-manatees-rescued",
-   "kicker": "Americas · Brazil",
+   "id": "clint-eastwood-dies-carmel",
+   "kicker": "Americas · United States",
    "region": "americas",
-   "title": "Three manatees in the back of a pickup",
+   "kind": "life",
+   "title": "Clint Eastwood dies at 96",
    "facts": [
-    "When the water at Jaquara grew too shallow, people from four river communities caught the three manatees stranded there. They drove them, in the back of a pickup, to a part of Lago Grande that was still deep and cool enough, with food to eat.",
-    "The volunteers have looked after these lakes for ten years. This year Lago Grande has shrunk by more than 70% in a drought brought on by El Niño, and so many fish have died that families who live from them are short of food. In 2023 it took 14 rescues, and one manatee died."
+    "Clint Eastwood died on Tuesday at his home in Carmel, California, at 96, a family spokesperson, Susie Arons, told The New York Times. No cause was given in the reports.",
+    "Born in San Francisco in 1930, he became known as the Man with No Name in the Westerns of the 1960s and as the detective in *Dirty Harry*. He then turned to directing, won the best-director Oscar for *Unforgiven* (1992) and *Million Dollar Baby* (2004), and was once mayor of Carmel-by-the-Sea. His last film was *Juror #2* in 2024."
    ],
    "links": [
     {
-     "outlet": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-obriga-resgate-de-peixes-boi-na-amazonia-central-onde-66-dos-lagos-encolheram-pela-metade.shtml",
-     "lang": "Portuguese",
-     "title": "El Niño forces manatee rescue in the central Amazon, where 66% of lakes shrank by half"
+     "outlet": "Screen Rant",
+     "url": "https://screenrant.com/clint-eastwood-death-obituary/",
+     "title": "Clint Eastwood dies at 96"
+    },
+    {
+     "outlet": "USA Today (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-dies-96-015114260.html",
+     "title": "Clint Eastwood dies at 96"
     }
    ],
    "place": {
-    "lon": -54.9,
-    "lat": -2.2,
-    "label": "Lago Grande",
-    "span": 22,
+    "lon": -121.92,
+    "lat": 36.56,
+    "label": "Carmel-by-the-Sea",
+    "span": 8,
     "highlight": [
-     "Brazil"
+     "United States of America"
     ]
    },
-   "connection": {
-    "words": "El Niño",
-    "note": "The same warming of the Pacific is blamed for the floods that have killed 88 people in Ecuador, on the other side of the Andes.",
-    "to": [
-     "ecuador-el-nino-rains-74-dead-san-vicente"
-    ],
-    "links": [
-     {
-      "outlet": "Folha de S.Paulo",
-      "url": "https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-obriga-resgate-de-peixes-boi-na-amazonia-central-onde-66-dos-lagos-encolheram-pela-metade.shtml",
-      "lang": "Portuguese",
-      "title": "El Niño forces manatee rescue in the central Amazon, where 66% of lakes shrank by half"
-     },
-     {
-      "outlet": "Infobae (EFE)",
-      "url": "https://www.infobae.com/america/agencias/2026/12/22/asciende-a-88-la-cifra-de-fallecidos-por-las-lluvias-asociadas-a-el-nino-en-ecuador/",
-      "lang": "Spanish",
-      "title": "Death toll from El Niño rains in Ecuador rises to 88"
-     }
-    ]
-   },
-   "kind": "life",
-   "published": "2026-12-22T13:17:00Z",
-   "updated": "2026-12-22T13:17:00Z",
+   "published": "2026-12-23T03:07:00Z",
+   "updated": "2026-12-23T09:18:00Z",
    "image": {
-    "file": "images/lago-grande-manatees-rescued.jpg",
-    "caption": "Two manatees at Iquitos, Peru (2016)",
-    "credit": "Alan Kotok / Wikimedia Commons, CC BY 2.0",
-    "source": "Manati_amazonico_en_Iquitos.jpg"
+    "file": "images/clint-eastwood-dies-carmel.jpg",
+    "caption": "The Carmel Mission church in Carmel-by-the-Sea, California (2013)",
+    "credit": "McGhiever / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Carmel_Mission_Church.jpg"
    }
   },
   {
@@ -2727,56 +2488,6 @@
    "no_photo": "No photo of Carrefour itself under a free licence; the only one found shows Port-au-Prince in 2010."
   },
   {
-   "id": "narva-photographer-grandmother-border",
-   "kicker": "Europe · Estonia",
-   "region": "europe",
-   "title": "A grandmother on the other side of the bridge",
-   "facts": [
-    "All her life, a 36-year-old photographer in Narva has crossed the bridge into Russia twice a month to see her grandmother in St Petersburg. They would sit and talk for ages. The grandmother is 93, has had trouble with her heart and has nobody else. On 1 December Estonia closed the border.",
-    "The way round through Kaliningrad would cost about €300 each way. She understands the reasons for closing it, the photographer told reporters, and would accept any check to get through. For now she is looking for a carer."
-   ],
-   "marks": [
-    {
-     "kind": "told",
-     "words": "Estonia closed the border",
-     "note": "Estonia blames a series of alleged Russian plots. Narva’s city council wants local people exempted, and the Kremlin calls the closure unfriendly."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Meduza (Bereg)",
-     "url": "https://meduza.io/en/feature/2026/12/04/by-closing-its-border-with-russia-estonia-has-split-up-many-families-journalists-spoke-to-people-who-don-t-know-when-they-ll-see-their-loved-ones-again",
-     "title": "By closing its border with Russia, Estonia has split up many families"
-    },
-    {
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/world/estonia-russia-border-closing-9.7438481",
-     "title": "Estonia closes its border with Russia"
-    }
-   ],
-   "place": {
-    "lon": 28.19,
-    "lat": 59.38,
-    "label": "Narva",
-    "span": 8,
-    "highlight": [
-     "Estonia"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   },
-   "kind": "life",
-   "published": "2026-12-22T13:17:00Z",
-   "updated": "2026-12-22T13:17:00Z",
-   "image": {
-    "file": "images/narva-photographer-grandmother-border.jpg",
-    "caption": "The Narva river, with Estonia on the left and Russia on the right (1999)",
-    "credit": "LHOON / Wikimedia Commons, CC BY-SA 2.0",
-    "source": "Narva_jõgi_1999.jpg"
-   }
-  },
-  {
    "id": "south-sudan-famine-projected-jonglei-three-counties",
    "kicker": "Africa · South Sudan",
    "status": "New",
@@ -2913,62 +2624,17 @@
    "updated": "2026-12-24T08:07:00Z"
   },
   {
-   "id": "clint-eastwood-dies-carmel",
-   "kicker": "Americas · United States",
-   "region": "americas",
-   "kind": "life",
-   "title": "Clint Eastwood dies at 96",
-   "facts": [
-    "Clint Eastwood died on Tuesday at his home in Carmel, California, at 96, a family spokesperson, Susie Arons, told The New York Times. No cause was given in the reports.",
-    "Born in San Francisco in 1930, he became known as the Man with No Name in the Westerns of the 1960s and as the detective in *Dirty Harry*. He then turned to directing, won the best-director Oscar for *Unforgiven* (1992) and *Million Dollar Baby* (2004), and was once mayor of Carmel-by-the-Sea. His last film was *Juror #2* in 2024."
-   ],
-   "links": [
-    {
-     "outlet": "Screen Rant",
-     "url": "https://screenrant.com/clint-eastwood-death-obituary/",
-     "title": "Clint Eastwood dies at 96"
-    },
-    {
-     "outlet": "USA Today (via Yahoo)",
-     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-dies-96-015114260.html",
-     "title": "Clint Eastwood dies at 96"
-    }
-   ],
-   "place": {
-    "lon": -121.92,
-    "lat": 36.56,
-    "label": "Carmel-by-the-Sea",
-    "span": 8,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "published": "2026-12-23T03:07:00Z",
-   "updated": "2026-12-23T09:18:00Z",
-   "image": {
-    "file": "images/clint-eastwood-dies-carmel.jpg",
-    "caption": "The Carmel Mission church in Carmel-by-the-Sea, California (2013)",
-    "credit": "McGhiever / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Carmel_Mission_Church.jpg"
-   }
-  },
-  {
    "id": "khyber-bara-funeral-suicide-attack",
    "region": "asia",
    "score": 22,
    "kicker": "Asia · Pakistan",
-   "status": "New",
-   "title": "Suicide bomber kills at least 21 mourners at a funeral in Pakistan's Khyber district",
+   "status": "Developing",
+   "title": "Suicide bomber kills at least 27 mourners at a funeral in Pakistan's Khyber district",
    "facts": [
-    "A suicide attacker struck during funeral prayers in Qambar Khel, in Bara tehsil of Khyber district, Khyber Pakhtunkhwa, on Thursday. Dawn's updated count is at least 21 dead and 32 wounded, up from 14 in its first report; Geo TV had quoted the local assistant commissioner at 17 dead, and Indian outlets citing officials put the toll at 27. The dead man being prayed for has not been named in the reports.",
-    "Khyber Pakhtunkhwa police blamed \"Fitna al Khawarij\", the state's term for the banned Pakistani Taliban (TTP); no group had claimed the attack in the reports read. Hospitals in Bara went on emergency footing and the district health department cancelled staff leave. Prime Minister Shehbaz Sharif ordered a full investigation."
+    "A suicide attacker struck during funeral prayers in Qambar Khel, in Bara tehsil of Khyber district, Khyber Pakhtunkhwa, on Thursday 24 December. Dawn's latest count is at least 27 dead and 37 wounded, up from 14 in its first report; Geo TV had quoted a local official at 17 dead. The dead man being prayed for has not been named in the reports.",
+    "Khyber Pakhtunkhwa police blamed \"Fitna al Khawarij\", the state's term for the banned Pakistani Taliban (TTP); no group had claimed the attack. President Asif Ali Zardari condemned it, and Prime Minister Shehbaz Sharif ordered care for the injured and a full investigation. Hospitals in Bara went on emergency footing and the district health department cancelled staff leave."
    ],
    "marks": [
-    {
-     "kind": "disputed",
-     "words": "at least 21 dead and 32 wounded",
-     "note": "Counts differ: Geo TV quoted 17 dead earlier, and Indian outlets citing officials say 27. The toll was still being revised."
-    },
     {
      "kind": "unknown",
      "words": "no group had claimed the attack",
@@ -3002,8 +2668,8 @@
    "links": [
     {
      "outlet": "Dawn",
-     "url": "https://www.dawn.com/news/2053455/at-least-14-dead-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
-     "title": "At least 21 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber"
+     "url": "https://www.dawn.com/news/2053455/at-least-27-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+     "title": "At least 27 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber"
     },
     {
      "outlet": "Geo TV",
@@ -3025,7 +2691,7 @@
    },
    "no_photo": "No photo of the exact site is available; the attack killed civilians, so only a picture of the place itself would do.",
    "published": "2026-12-24T09:08:00Z",
-   "updated": "2026-12-24T12:08:00Z"
+   "updated": "2026-12-24T14:08:00Z"
   },
   {
    "id": "malaysia-umno-quits-anwar-government",
@@ -4078,6 +3744,67 @@
   }
  ],
  "roundup": [
+  {
+   "id": "turkey-imamoglu-prosecutor-377-years",
+   "region": "mena",
+   "where": "Turkey",
+   "title": "Turkish prosecutor asks up to 377 years in prison for jailed Istanbul mayor Imamoğlu",
+   "text": "In a 1,234-page opinion filed on Monday 21 December, the prosecutor in the Istanbul municipality corruption trial asked for between 126 and 377 years for Ekrem İmamoğlu, accused of leading a criminal organisation, among 436 defendants. It seeks acquittal for four journalists; hearings resume on 4 January.",
+   "countries": [
+    "Turkey"
+   ],
+   "links": [
+    {
+     "outlet": "Diken",
+     "url": "https://www.diken.com.tr/ibb-davasinda-savcilik-mutalaasi-imamogluna-377-yil-dokuz-aya-kadar-hapis-talebi/",
+     "lang": "Turkish",
+     "title": "Prosecutor's opinion in the IBB case: up to 377 years 9 months sought for İmamoğlu"
+    }
+   ],
+   "place": {
+    "lon": 28.98,
+    "lat": 41.01,
+    "label": "Istanbul (Silivri court)",
+    "span": 9,
+    "highlight": [
+     "Turkey"
+    ]
+   },
+   "published": "2026-12-24T14:08:00Z",
+   "updated": "2026-12-24T14:08:00Z"
+  },
+  {
+   "id": "bangladesh-hasina-return-announced-dhaka-dismisses",
+   "region": "asia",
+   "where": "Bangladesh",
+   "title": "Hasina says she may return to Bangladesh between 25 and 27 December; Dhaka dismisses it",
+   "text": "Bangladesh's ousted ex-prime minister Sheikh Hasina, who lives in India and has been sentenced to death in absentia, said she could come home on any day from 25 to 27 December. Home Minister Salahuddin Ahmed said the government does not take it seriously and wants India to extradite her.",
+   "countries": [
+    "Bangladesh",
+    "India"
+   ],
+   "links": [
+    {
+     "outlet": "OneIndia",
+     "url": "https://www.oneindia.com/international/bangladesh-dismisses-sheikh-hasinas-return-announcement-seeks-extradition-8296385.html",
+     "title": "Bangladesh dismisses Sheikh Hasina's return announcement, seeks extradition"
+    }
+   ],
+   "place": {
+    "lon": 90.41,
+    "lat": 23.81,
+    "label": "Dhaka",
+    "span": 8,
+    "highlight": [
+     "Bangladesh"
+    ],
+    "secondary": [
+     "India"
+    ]
+   },
+   "published": "2026-12-24T14:08:00Z",
+   "updated": "2026-12-24T14:08:00Z"
+  },
   {
    "id": "kinshasa-mont-ngafula-landslides-20-dead",
    "region": "africa",
