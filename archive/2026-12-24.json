@@ -483,7 +483,273 @@
     "credit": "LHOON / Wikimedia Commons, CC BY-SA 2.0",
     "source": "Narva_jõgi_1999.jpg"
    }
+  },
+  {
+   "id": "beirut-port-blast-indictment-bitar-warrants",
+   "score": 26,
+   "kicker": "Middle East · Lebanon",
+   "status": "Indictment issued",
+   "title": "Beirut port blast judge indicts 70 and orders ex-army chief's arrest",
+   "facts": [
+    "Judge Tarek Bitar indicted 70 people on Monday over the August 2020 port explosion that killed at least 220. Former army chief Jean Kahwaji was detained, and ex-General Security chief Abbas Ibrahim was ordered arrested after missing a hearing.",
+    "Warrants were issued in absentia for former prime minister Hassan Diab, in the US, and ex-prosecutor Ghassan Oueidat; former president Michel Aoun was referred to parliament. Some accused have immunity, and the Court of Cassation must approve the warrants."
+   ],
+   "views": [
+    {
+     "who": "Lebanese government (Prime Minister Nawaf Salam):",
+     "view": "welcomed the warrants as \"an essential step toward truth and justice\".",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+       "title": "Arrest warrant issued for Lebanese ex-president in Beirut explosion probe"
+      }
+     ]
+    },
+    {
+     "who": "Victims' families (via their lawyer, Arab News, Saudi):",
+     "view": "call it a \"historic\" day after years of delay; Lebanese media speak of an \"earthquake\".",
+     "links": [
+      {
+       "outlet": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders-3017251",
+       "title": "Beirut port blast judge issues indictment, orders arrests"
+      }
+     ]
+    },
+    {
+     "who": "Hezbollah and allied officials (as reported by Al Jazeera, Qatar):",
+     "view": "have long accused Bitar of bias and sought his removal.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast",
+       "title": "Lebanon judge summons former PM, dozens others over Beirut port blast"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders-3017251",
+     "title": "Beirut port blast judge issues indictment"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+     "title": "Arrest warrant issued in Beirut explosion probe"
+    },
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
+     "title": "Lebanon arrests former army chief"
+    }
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "former president Michel Aoun was referred to parliament",
+     "note": "Al Jazeera's judicial source says a warrant was issued for Aoun; Arab News says he was only referred to parliament. Reports differ on the exact measures."
+    }
+   ],
+   "place": {
+    "lon": 35.52,
+    "lat": 33.9,
+    "label": "Port of Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Syria",
+     "Israel"
+    ]
+   },
+   "stats": [
+    {
+     "value": "70",
+     "label": "people indicted"
+    },
+    {
+     "value": "220+",
+     "label": "killed in the 2020 blast"
+    }
+   ],
+   "image": {
+    "file": "../live/images/2026-12-23-beirut.jpg",
+    "caption": "The Port of Beirut (2003)",
+    "credit": "Photo: Ismail Küpeli / Wikimedia Commons, CC BY 2.0"
+   },
+   "timeline": [
+    {
+     "date": "4 Aug 2020",
+     "text": "Ammonium nitrate explodes at the port"
+    },
+    {
+     "date": "Feb 2021",
+     "text": "Bitar takes over the inquiry"
+    },
+    {
+     "date": "14 Dec 2026",
+     "text": "Bitar summons a former PM and dozens more"
+    },
+    {
+     "date": "21 Dec 2026",
+     "text": "Indictment; ex-army chief detained"
+    }
+   ],
+   "published": "2026-12-22T14:08:00Z",
+   "updated": "2026-12-23T05:48:00Z",
+   "updates": [
+    {
+     "time": "2026-12-23T01:08:00Z",
+     "text": "On Monday Judge Tarek Bitar issued his indictment in the 2020 Beirut port blast case, with arrests and warrants for former military and political figures."
+    }
+   ],
+   "region": "mena"
+  },
+  {
+   "id": "belgrade-mayor-sapic-detained",
+   "score": 22,
+   "kicker": "Europe · Serbia",
+   "status": "Vote Sunday",
+   "title": "Belgrade's mayor is detained as graft cases hit Vučić's party",
+   "facts": [
+    "Prosecutors detained Belgrade mayor Aleksandar Šapić on Tuesday for up to 48 hours on suspicion of hiding assets, including a Trieste property bought for €820,000 and a flat declared at 150 m² that land records put at 399 m². A day earlier ex-prime minister Miloš Vučević was held over Novi Sad land deals. Both lead Aleksandar Vučić's Progressive Party (SNS), which lost October's election to a student-led list. Serbia elects a president on Sunday: the students back chemistry professor Radomir Saičić, and the SNS fields no candidate."
+   ],
+   "views": [
+    {
+     "who": "Progressive Party (SNS):",
+     "view": "calls the case the student list's bid to seize the capital; Vučić calls the Vučević case political.",
+     "links": [
+      {
+       "outlet": "EUalive",
+       "url": "https://eualive.net/belgrade-mayor-detained-in-corruption-probe-as-arrests-of-serbian-ex-ruling-party-figures-mount/",
+       "title": "Belgrade mayor detained in corruption probe as arrests of ex-ruling party figures mount"
+      }
+     ]
+    },
+    {
+     "who": "Independent Serbian press (Vreme, BIRN):",
+     "view": "first exposed the undeclared villa in 2023.",
+     "links": [
+      {
+       "outlet": "Vreme",
+       "url": "https://www.vreme.com/vesti/psg-odakle-sapicu-vila-od-820-000-evra-u-trstu/",
+       "title": "Where does Šapić's €820,000 villa in Trieste come from?",
+       "lang": "Serbian"
+      }
+     ]
+    },
+    {
+     "who": "EU press (EUalive):",
+     "view": "notes no link between the two cases has been shown.",
+     "links": [
+      {
+       "outlet": "EUalive",
+       "url": "https://eualive.net/belgrade-mayor-detained-in-corruption-probe-as-arrests-of-serbian-ex-ruling-party-figures-mount/",
+       "title": "Belgrade mayor detained in corruption probe as arrests of ex-ruling party figures mount"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "EUalive",
+     "url": "https://eualive.net/belgrade-mayor-detained-in-corruption-probe-as-arrests-of-serbian-ex-ruling-party-figures-mount/",
+     "title": "Belgrade mayor detained in corruption probe as arrests of ex-ruling party figures mount"
+    }
+   ],
+   "place": {
+    "lon": 20.46,
+    "lat": 44.8,
+    "label": "Belgrade",
+    "span": 8,
+    "highlight": [
+     "Serbia"
+    ],
+    "extra": [
+     {
+      "lon": 19.84,
+      "lat": 45.25,
+      "label": "Novi Sad"
+     }
+    ]
+   },
+   "published": "2026-12-23T05:48:00Z",
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "europe"
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "port-sudan-beja-leader-detained",
+   "where": "Sudan · Port Sudan",
+   "title": "Army detains Beja leader in Sudan's wartime capital",
+   "text": "Military intelligence detained Beja leader Shaiba Dirar in Port Sudan, seat of the army-backed government, and hundreds rallied on Tuesday as Beja leaders warned of unrest.",
+   "why": "Unrest on the Red Sea coast could shake Sudan's last secure hub for aid.",
+   "evidence": "Reported by Sudan Tribune; absent from major international outlets.",
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322646",
+     "title": "Beja leader detained in Port Sudan"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322656",
+     "title": "Somoud coalition approves truce plan"
+    }
+   ],
+   "place": {
+    "lon": 37.22,
+    "lat": 19.6,
+    "label": "Port Sudan",
+    "span": 14,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "Eritrea",
+     "Egypt"
+    ]
+   },
+   "image": {
+    "file": "../live/images/portsudan.jpg",
+    "caption": "Port Sudan, looking east from the town centre (2008)",
+    "credit": "Photo: Bertramz / Wikimedia Commons, CC BY 3.0"
+   },
+   "published": "2026-12-23T05:48:00Z",
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "africa"
+  },
+  {
+   "id": "russia-pharmacy-chains-cyberattack",
+   "where": "Russia",
+   "title": "Suspected cyberattack shuts 1,000 Russian pharmacies",
+   "text": "More than 1,000 pharmacies in the Ozerki, Doktor Stoletov, Samson-Pharma and Superapteka chains stayed shut for a second day on Tuesday after a suspected cyberattack, with Moscow and St Petersburg worst hit, Meduza reports. All four belong to the Erkafarm group, part of the drug distributor Katren. The cause has not been officially confirmed.",
+   "why": "It cuts access to medicines in mid-winter, and follows a wave of cyberattacks on banks, transport and agencies from Spain to Bangladesh.",
+   "evidence": "Covered by Russian and exile outlets; little in Western or Asian media.",
+   "links": [
+    {
+     "outlet": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day",
+     "title": "More than 1,000 pharmacies across Russia affected by suspected cyberattack"
+    }
+   ],
+   "place": {
+    "lon": 37.62,
+    "lat": 55.75,
+    "label": "Moscow",
+    "span": 20,
+    "highlight": [
+     "Russia"
+    ]
+   },
+   "published": "2026-12-23T05:48:00Z",
+   "updated": "2026-12-23T05:48:00Z",
+   "region": "europe"
+  }
+ ]
 }
