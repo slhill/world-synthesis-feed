@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-24",
-  "updated": "2026-12-24T08:09:00Z"
+  "updated": "2026-12-24T09:09:00Z"
  },
  "stories": [
   {
@@ -3011,6 +3011,148 @@
    "no_photo": "No photo of the court or the case fits without showing a person.",
    "published": "2026-12-24T08:07:00Z",
    "updated": "2026-12-24T08:07:00Z"
+  },
+  {
+   "id": "khyber-bara-funeral-suicide-attack",
+   "region": "asia",
+   "score": 22,
+   "kicker": "Asia · Pakistan",
+   "status": "New",
+   "title": "Suicide bomber kills at least 14 mourners at a funeral in Pakistan's Khyber district",
+   "facts": [
+    "A suicide attacker struck during funeral prayers in Qambar Khel, in Bara tehsil of Khyber district, Khyber Pakhtunkhwa, on Thursday. Officials told Dawn that 14 people died and 32 were wounded; Geo TV quoted the local assistant commissioner as saying at least 17 were killed and 23 hurt. The dead man being prayed for has not been named in the reports.",
+    "Khyber Pakhtunkhwa police blamed \"Fitna al Khawarij\", the state's term for the banned Pakistani Taliban (TTP); no group had claimed the attack in the reports read. Hospitals in Bara went on emergency footing and the district health department cancelled staff leave. Prime Minister Shehbaz Sharif ordered a full investigation."
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "no group had claimed the attack",
+     "note": "Police name the Pakistani Taliban, but no claim of responsibility had been reported and no one had been independently identified."
+    }
+   ],
+   "views": [
+    {
+     "who": "Pakistani officials:",
+     "view": "President Zardari called it a crime against humanity and Interior Minister Naqvi a \"beastly\" act; police attribute it to the Pakistani Taliban, which Islamabad says operates from Afghanistan.",
+     "links": [
+      {
+       "outlet": "Dawn",
+       "url": "https://www.dawn.com/news/2053455/at-least-14-dead-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+       "title": "At least 14 dead, 32 injured in suicide attack during funeral prayers in KP's Khyber"
+      }
+     ]
+    },
+    {
+     "who": "Geo TV (Pakistan):",
+     "view": "quotes the local administrator's higher toll of 17 dead, showing that counts were still being revised.",
+     "links": [
+      {
+       "outlet": "Geo TV",
+       "url": "https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber",
+       "title": "At least 17 killed in suspected suicide blast in KP's Khyber"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2053455/at-least-14-dead-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+     "title": "At least 14 dead, 32 injured in suicide attack during funeral prayers in KP's Khyber"
+    },
+    {
+     "outlet": "Geo TV",
+     "url": "https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber",
+     "title": "At least 17 killed, several injured in suspected suicide blast in KP's Khyber"
+    }
+   ],
+   "place": {
+    "lon": 71.35,
+    "lat": 33.93,
+    "label": "Bara, Khyber district",
+    "span": 8,
+    "highlight": [
+     "Pakistan"
+    ],
+    "secondary": [
+     "Afghanistan"
+    ]
+   },
+   "no_photo": "No photo of the exact site is available; the attack killed civilians, so only a picture of the place itself would do.",
+   "published": "2026-12-24T09:08:00Z",
+   "updated": "2026-12-24T09:08:00Z"
+  },
+  {
+   "id": "malaysia-umno-quits-anwar-government",
+   "region": "asia",
+   "score": 17,
+   "kicker": "Asia · Malaysia",
+   "status": "Developing",
+   "title": "Malaysia's biggest government partner says it quit Anwar's coalition; the king asks for resignation letters",
+   "facts": [
+    "Barisan Nasional, led by Umno and Zahid Hamidi, announced on Monday 21 December that it had lost confidence in Prime Minister Anwar Ibrahim and that its ministers and deputies would resign. Umno wants parliament dissolved for a fresh vote. The announcement came hours after Anwar replaced Zahid as deputy prime minister with Umno's Mohamed Khaled Nordin.",
+    "Anwar says he keeps a comfortable majority, backed by 13 opposition and independent MPs, but without BN he lacks the two-thirds needed to amend the constitution. After seeing King Sultan Ibrahim on Tuesday he put cabinet changes on hold: the king advised waiting for written resignations, because some ministers told him they would stay. By Wednesday BN said all had gone, but the government said no letters had arrived. The next election is due by February 2028."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "keeps a comfortable majority",
+     "note": "Anwar says his majority is secure; Umno says it has withdrawn confidence and wants a fresh election. The reports gave no confirmed seat count."
+    }
+   ],
+   "views": [
+    {
+     "who": "Umno / Barisan Nasional:",
+     "view": "say the withdrawal is final and call on Anwar to dissolve parliament; Zahid says Anwar's talk of a plot to topple the government diverts attention.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
+       "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim"
+      }
+     ]
+    },
+    {
+     "who": "Anwar government (The Star):",
+     "view": "says the unity agreement bound BN to the full five-year term and that the break lets it speed up reforms on corruption and financial crime.",
+     "links": [
+      {
+       "outlet": "The Star (Malaysia)",
+       "url": "https://www.thestar.com.my/news/nation/2026/12/23/pm-no-resignation-letters-yet",
+       "title": "PM: No resignation letters yet"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
+     "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim"
+    },
+    {
+     "outlet": "The Star (Malaysia)",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/23/pm-no-resignation-letters-yet",
+     "title": "PM: No resignation letters yet"
+    },
+    {
+     "outlet": "Malaysiakini",
+     "url": "https://www.malaysiakini.com/news/917003",
+     "title": "PM: Cabinet reshuffle on hold, some Umno ministers agreed to continue service"
+    }
+   ],
+   "place": {
+    "lon": 101.69,
+    "lat": 3.14,
+    "label": "Kuala Lumpur",
+    "span": 9,
+    "highlight": [
+     "Malaysia"
+    ]
+   },
+   "no_photo": "No photo of the exact subject was sought; the story is a coalition dispute with no single site.",
+   "published": "2026-12-24T09:08:00Z",
+   "updated": "2026-12-24T09:08:00Z"
   }
  ],
  "missing": [

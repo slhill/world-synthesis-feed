@@ -6,80 +6,80 @@
   }
  },
  "week.0": {
-  "src": "60dd1ec0384e8829",
+  "src": "393efb4380f03b5f",
   "text": {
-   "where": "Estados Unidos",
-   "text": "Inflación PCE de noviembre y PIB del tercer trimestre, a las 08:30, hora de Nueva York"
+   "where": "Japón",
+   "text": "El Gabinete aprobará el presupuesto récord de 151,7 billones de yenes"
   }
  },
  "week.1": {
-  "src": "73893cc11a090b05",
+  "src": "64bc48e5ad01a469",
   "text": {
-   "where": "Rumanía",
-   "text": "Voto de confianza al Gobierno sobre el presupuesto de 2027"
+   "where": "Rusia · Ucrania",
+   "text": "La primera tregua de 48 horas termina a medianoche, hora de Kiev"
   }
  },
  "week.2": {
-  "src": "3fa213f92929fced",
+  "src": "4df0a0a5457c3b50",
   "text": {
-   "where": "Burkina Faso",
-   "text": "Tercera cumbre de la Alianza de Estados del Sahel en Uagadugú"
+   "where": "Bangladés · India",
+   "text": "Fecha que da el asesor de Hasina para su regreso por Petrapole; Daca dice que necesita visado"
   }
  },
  "week.3": {
-  "src": "7e4ac90ebf1bc5b5",
+  "src": "95d79d0a7d4008b9",
   "text": {
-   "where": "Rusia · Ucrania",
-   "text": "Primera pausa en los ataques de largo alcance desde las 00:01, hora de Moscú"
+   "where": "Libia",
+   "text": "Saddam Haftar jura como jefe del ejército del este"
   }
  },
  "week.4": {
-  "src": "9ac21db5ec3bcbb6",
+  "src": "35c81336adc0d49a",
   "text": {
-   "where": "Estados Unidos",
-   "text": "La Bolsa de Nueva York cierra antes, a las 13:00"
+   "where": "Myanmar",
+   "text": "Conferencia de paz del Estado Shan"
   }
  },
  "week.5": {
-  "src": "00170794964e28b5",
+  "src": "a0d783f27ba1a553",
   "text": {
-   "where": "Libia",
-   "text": "Libyan Airlines reanuda los vuelos desde el aeropuerto internacional de Trípoli"
+   "where": "España",
+   "text": "Plazo de Feijóo para un acuerdo de gobierno con Vox"
   }
  },
  "week.6": {
-  "src": "f368c7b6e0c8707f",
+  "src": "18acf71c07874c13",
   "text": {
-   "where": "Serbia",
-   "text": "Elecciones presidenciales; se presenta Radomir Saičić, respaldado por los estudiantes"
+   "where": "Sudáfrica",
+   "text": "Audiencia de fianza en Pretoria para el colaborador de Kémi Séba"
   }
  },
  "week.7": {
-  "src": "de592fbe5583aa49",
+  "src": "afdeaa6ec76d8b94",
   "text": {
-   "where": "China",
-   "text": "Sesión del Comité Permanente de la APN para examinar el proyecto de ley de IA"
+   "where": "Naciones Unidas",
+   "text": "Guterres deja el cargo; Catherine Pollard asume el 1 de enero"
   }
  },
  "week.8": {
-  "src": "795d77633f5f3b9f",
+  "src": "963506965b583902",
   "text": {
-   "where": "OSCE · Líbano",
-   "text": "Fin del plazo para acordar la presidencia de la OSCE en 2027; termina el mandato de la FPNUL"
+   "where": "Turquía · Vietnam",
+   "text": "El salario mínimo turco sube a 36.521 liras; Hanói amplía su zona de bajas emisiones"
   }
  },
  "week.9": {
-  "src": "ebdffc6c3ecd30b2",
+  "src": "173498e30e897a60",
   "text": {
-   "where": "Vaud · Haití",
-   "text": "Vaud empieza a gastar con su presupuesto de 2026; entran en vigor los nuevos códigos penales de Haití"
+   "where": "Tailandia",
+   "text": "El Banco de Tailandia publica las actas de su reunión de tipos"
   }
  },
  "week.10": {
-  "src": "037680c857ba8690",
+  "src": "048a102e6774e3a0",
   "text": {
-   "where": "Brasil",
-   "text": "Lula toma posesión de su nuevo mandato"
+   "where": "Estados Unidos",
+   "text": "Vence la suspensión judicial de la deportación de 4.400 refugiados somalíes"
   }
  },
  "swiss_line": {
@@ -135,12 +135,11 @@
   }
  },
  "swiss_chart": {
-  "src": "a1604973e40f38f9",
+  "src": "9c525288f874cafb",
   "text": {
-   "title": "Presupuesto 2027, ampliaciones en millones de CHF",
-   "bars.0.label": "Agricultura",
-   "bars.1.label": "Defensa",
-   "bars.2.label": "Ayuda bilateral"
+   "title": "Casos notificados la semana pasada",
+   "bars.0.label": "Covid-19",
+   "bars.1.label": "Gripe"
   }
  },
  "lausanne-gen-z-demonstration-riot": {
@@ -543,53 +542,48 @@
   }
  },
  "opinion.0": {
-  "src": "2463e34433166633",
+  "src": "9a4e562e531c8c9f",
   "text": {
-   "field": "Países Bajos · Fuegos artificiales",
-   "where": "Prensa neerlandesa",
-   "title": "¿Una prohibición que se pueda hacer cumplir?",
-   "text": "Ante la inminente primera prohibición de la pirotecnia particular en los Países Bajos, el diario de tendencia derechista *De Telegraaf* advierte de que una norma que la policía no puede hacer cumplir de forma creíble genera frustración y debilita la autoridad; *De Volkskrant*, de centroizquierda, afirma que no hay motivo para el pánico y la compara con la prohibición de fumar de 2008, el inicio de un cambio cultural.",
-   "links.0.title": "Nochevieja: ¿pueden los neerlandeses prescindir de los fuegos artificiales?"
+   "field": "RD Congo · Tregua",
+   "where": "Prensa congoleña",
+   "title": "Una pausa que no debe congelar el frente",
+   "text": "Los diarios de Kinshasa debaten una posible tregua humanitaria de un mes en Kivu del Sur. *Infos 27* advierte de que no debe congelar la ocupación de Ruanda ni anular la resolución de la ONU que exige su retirada; *Le Quotidien* teme que los rebeldes la aprovechen para reagruparse; *Forum des As* dice que el Gobierno sólo la aceptará si Ruanda se compromete."
   }
  },
  "opinion.1": {
-  "src": "47301b93193bbaba",
+  "src": "d65f2d7083126184",
   "text": {
-   "field": "Portugal · Libertad de prensa",
-   "where": "Prensa portuguesa",
-   "title": "Un periodista esposado",
-   "text": "Después de que la policía detuviera a un periodista en Cascais, Ana Sá Lopes, de *Público*, sostiene que las libertades se están erosionando y pregunta si a alguien le importa todavía, mientras que el tabloide *Correio da Manhã* califica la detención de abuso de poder.",
-   "links.0.title": "¿Es demasiado autoritaria la policía en Portugal?"
+   "field": "Argentina · Economía",
+   "where": "Prensa argentina",
+   "title": "La campaña ha empezado",
+   "text": "En *La Nación*, Joaquín Morales Solá lee el mensaje de fin de año de Milei, en el que admitió que 2026 fue un año duro, con una inflación del 31,9 %, como el lanzamiento de su campaña de reelección, basada en la promesa de crecimiento en 2027."
   }
  },
  "opinion.2": {
-  "src": "c73df2e3f22831ce",
+  "src": "7abee129048d5012",
   "text": {
-   "field": "Israel · Irán",
-   "where": "Prensa israelí y árabe",
-   "title": "Una cara nueva en Mar-a-Lago",
-   "text": "El editorial de *Haaretz* insta a Eisenkot a romper con las guerras de Netanyahu para reconstruir la alianza con Estados Unidos. Analistas citados por *Al Jazeera* (Catar) dicen que Teherán solo ve un cambio de dirigente, prevén que Israel apunte a las infraestructuras de Irán y consideran la economía iraní su punto débil.",
-   "links.0.title": "Irán en directo: Teherán acusa a Washington"
+   "field": "Libia · Sucesión",
+   "where": "Comentaristas libios",
+   "title": "Un hijo toma el mando",
+   "text": "En BBC Arabic, analistas libios se dividen sobre el nombramiento de Saddam Haftar como jefe del ejército del este: uno lo ve como preparación para un papel político mayor según los planes de EE. UU., otro dice que simplemente estabiliza el este durante las negociaciones, y un tercero lo llama un traspaso familiar del poder."
   }
  },
  "opinion.3": {
-  "src": "3d8218afa9d31374",
+  "src": "e63a5479affb3fab",
   "text": {
-   "field": "Ucrania · Conversaciones de paz",
-   "where": "Prensa ucraniana",
-   "title": "Impulso de paz, guerra más larga",
-   "text": "Un análisis del *Kyiv Independent* sostiene que la iniciativa de paz de Washington ha dado a Moscú más margen y más motivos para seguir combatiendo, ya que la presión sobre Rusia bajó en lugar de subir.",
-   "links.0.title": "Cómo el impulso de paz de Trump en Ucrania dio a Rusia más margen para hacer la guerra"
+   "field": "Colombia · Seguridad",
+   "where": "Prensa colombiana",
+   "title": "Quién domina el cielo",
+   "text": "Un análisis de *Infobae* sostiene que los drones explosivos baratos de los grupos armados han arrebatado al Estado el control del aire y que los bombardeos por sí solos no lo recuperarán; medios más pequeños defienden lo mismo frente al enfoque puramente militar del presidente De la Espriella."
   }
  },
  "opinion.4": {
-  "src": "f66d78601256dd6f",
+  "src": "15e65731bc83e887",
   "text": {
-   "field": "Haití · Seguridad",
-   "where": "Prensa haitiana",
-   "title": "Buenas noticias que deben durar",
-   "text": "En *Le Nouvelliste*, Frantz Duval celebra el regreso de las oficinas del Estado al centro de Puerto Príncipe, pero advierte de que sin patrullas duraderas, presupuestos y coordinación entre ejército y policía después de las fiestas se repetirán los fracasos del pasado.",
-   "links.0.title": "Que las buenas noticias de diciembre generen más"
+   "field": "Ucrania · Política",
+   "where": "Prensa del exilio ruso",
+   "title": "¿«Yermak 2.0»?",
+   "text": "En un análisis publicado por *Meduza*, Carnegie Politika se pregunta si el jefe parlamentario del partido gobernante, David Arajamia, ahora bajo investigación anticorrupción, se ha vuelto tan poderoso en el entorno de Zelenski como el antiguo jefe de gabinete, y si eso amenaza al presidente."
   }
  },
  "senegal-imf-2bn-programme-approved": {
@@ -721,29 +715,6 @@
    "links.0.title": "La sede de la Cruz Roja en Washington D. C. y el Gobierno de Trump",
    "place.label": "Washington",
    "image.caption": "El edificio de la sede de la Cruz Roja Americana en Washington D. C. (fotografía de archivo)"
-  }
- },
- "macron-lebanon-multinational-force": {
-  "src": "a249e27baf197bf4",
-  "text": {
-   "where": "Líbano",
-   "title": "Macron ofrece una nueva fuerza multinacional para el sur del Líbano mientras los cascos azules de la ONU se retiran",
-   "text": "En visitas a las tropas francesas de la FINUL el lunes y al presidente Aoun el martes, Macron dijo que Francia está dispuesta a liderar una nueva misión de apoyo al ejército libanés, pero solo si el marco es claro. El mandato de la FINUL termina este mes y su retirada está prevista para 2027; Hezbolá afirma que trataría a cualquier fuerza de ese tipo como ocupante e Israel tiene reservas sobre las tropas francesas.",
-   "links.0.title": "Macron propone una nueva fuerza multinacional en el Líbano",
-   "links.1.title": "Macron pide una nueva fuerza y la retirada israelí del Líbano durante su visita a los cascos azules",
-   "place.label": "Sur del Líbano"
-  }
- },
- "mexico-vampire-novelist-arrested-jalisco": {
-  "src": "646f11be72bd6efa",
-  "text": {
-   "where": "México",
-   "title": "Jalisco detiene a un novelista por un asesinato que habría imitado su libro de vampiros; Sheinbaum pide ver las pruebas",
-   "text": "La fiscalía estatal detuvo el lunes a Sergio Jesús Rodríguez, de 59 años, acusado de apología del delito, después de que un hombre imputado por matar en septiembre a una mujer de 24 años en Zapopan presuntamente reprodujera escenas de su novela de 2013. El gobernador de Jalisco dijo que nadie puede ser procesado por escribir una novela, y la presidenta Sheinbaum afirmó que los fiscales deben explicar sus pruebas; no han precisado qué pasajes están en cuestión.",
-   "links.0.title": "Detienen en México al autor de una novela de vampiros acusado de inspirar el asesinato de una mujer",
-   "links.1.title": "Detienen en México a un escritor de novela de vampiros por presunta inspiración de un asesinato",
-   "place.label": "Guadalajara, Jalisco",
-   "image.caption": "Panorámica de Guadalajara hacia el norte desde el edificio Bansi (años 2010)"
   }
  },
  "peru-san-gaban-landslide-buses-23-dead": {
@@ -1604,10 +1575,10 @@
   }
  },
  "week.11": {
-  "src": "07b43de3a5e2ff5d",
+  "src": "56e002c71a3aad92",
   "text": {
-   "where": "Nigeria",
-   "text": "Elecciones presidenciales y a la Asamblea Nacional"
+   "where": "Vaud",
+   "text": "Termina el plazo de 30 días para recurrir los planes de la zona de esquí de Isenau"
   }
  },
  "israel-tel-aviv-protest-eisenkot-government-clashes": {
@@ -1808,12 +1779,11 @@
   }
  },
  "buenaventura-lopez-de-micay-boat-sinking": {
-  "src": "9d39b8ad2adec8f1",
+  "src": "52c664a369cc669a",
   "text": {
    "where": "Costa del Pacífico",
-   "title": "Mueren cinco personas al hundirse una embarcación en la ruta Buenaventura-López de Micay",
-   "text": "Cinco personas murieron al hundirse una embarcación que viajaba de Buenaventura a López de Micay frente a la costa del Pacífico; la alcaldía de López de Micay trabaja para identificarlas y pide a los habitantes que no compartan informes sin confirmar. No se indicó el número de ocupantes ni la causa.",
-   "links.0.title": "Cinco muertos en un naufragio en la ruta Buenaventura-López de Micay",
+   "title": "Cinco muertos al hundirse una embarcación en la costa del Pacífico",
+   "text": "Cinco personas murieron al hundirse una embarcación en la ruta Buenaventura–López de Micay; no se informó de la causa ni de cuántos viajaban.",
    "place.label": "López de Micay"
   }
  },
@@ -2323,6 +2293,85 @@
    "title": "La verde Valérie Zonca gana la elección parcial de Vevey",
    "text": "Zonca (Los Verdes) obtuvo el 49,1 % frente al 38,7 % de Anna Iamartino-Sica (PLR) el domingo, con una participación del 28 %, con lo que la izquierda conserva el escaño; asumirá el cargo en enero.",
    "place.label": "Vevey"
+  }
+ },
+ "khyber-bara-funeral-suicide-attack": {
+  "src": "2f7ef0472d654935",
+  "text": {
+   "kicker": "Asia · Pakistán",
+   "status": "Nuevo",
+   "title": "Un suicida mata al menos a 14 asistentes a un funeral en el distrito pakistaní de Khyber",
+   "facts.0": "Un suicida atacó durante la oración fúnebre en Qambar Khel, en el tehsil de Bara, distrito de Khyber (Khyber Pakhtunkhwa), el jueves. Funcionarios dijeron a Dawn que murieron 14 personas y 32 resultaron heridas; Geo TV citó al subcomisionado local, que habló de al menos 17 muertos y 23 heridos. Las informaciones no nombran al difunto por el que se rezaba.",
+   "facts.1": "La policía de Khyber Pakhtunkhwa culpó a «Fitna al Khawarij», el término del Estado para los talibanes paquistaníes prohibidos (TTP); en las informaciones consultadas ningún grupo había reivindicado el atentado. Los hospitales de Bara se pusieron en emergencia y el departamento de salud del distrito canceló los permisos del personal. El primer ministro Shehbaz Sharif ordenó una investigación completa.",
+   "marks.0.words": "ningún grupo había reivindicado el atentado",
+   "marks.0.note": "La policía señala a los talibanes paquistaníes, pero no se ha informado de ninguna reivindicación ni se ha identificado a nadie de forma independiente.",
+   "views.0.who": "Autoridades paquistaníes:",
+   "views.0.view": "El presidente Zardari lo calificó de crimen de lesa humanidad y el ministro del Interior, Naqvi, de acto «bestial»; la policía lo atribuye a los talibanes paquistaníes, que según Islamabad operan desde Afganistán.",
+   "views.0.links.0.title": "At least 14 dead, 32 injured in suicide attack during funeral prayers in KP's Khyber",
+   "views.1.who": "Geo TV (Pakistán):",
+   "views.1.view": "cita la cifra más alta de la autoridad local, 17 muertos, lo que indica que el recuento seguía revisándose.",
+   "views.1.links.0.title": "At least 17 killed in suspected suicide blast in KP's Khyber",
+   "links.0.title": "At least 14 dead, 32 injured in suicide attack during funeral prayers in KP's Khyber",
+   "links.1.title": "At least 17 killed, several injured in suspected suicide blast in KP's Khyber",
+   "place.label": "Bara, distrito de Khyber"
+  }
+ },
+ "malaysia-umno-quits-anwar-government": {
+  "src": "145a57db807e2350",
+  "text": {
+   "kicker": "Asia · Malasia",
+   "status": "En desarrollo",
+   "title": "El mayor socio del Gobierno de Malasia dice que deja la coalición de Anwar; el rey pide cartas de dimisión",
+   "facts.0": "El Barisan Nasional, liderado por la UMNO y Zahid Hamidi, anunció el lunes 21 de diciembre que había perdido la confianza en el primer ministro Anwar Ibrahim y que sus ministros y viceministros dimitirían. La UMNO quiere que se disuelva el Parlamento para convocar nuevas elecciones. El anuncio llegó horas después de que Anwar sustituyera a Zahid como viceprimer ministro por Mohamed Khaled Nordin, de la UMNO.",
+   "facts.1": "Anwar afirma que conserva una cómoda mayoría, con el apoyo de 13 diputados de la oposición e independientes, pero sin el BN no alcanza los dos tercios necesarios para reformar la Constitución. Tras reunirse el martes con el rey Sultán Ibrahim, dejó en suspenso los cambios en el gabinete: el rey le aconsejó esperar a las dimisiones por escrito, porque algunos ministros le dijeron que seguirían. El miércoles el BN aseguró que todos se habían marchado, pero el Gobierno dijo no haber recibido ninguna carta. Las próximas elecciones deben celebrarse antes de febrero de 2028.",
+   "marks.0.words": "conserva una cómoda mayoría",
+   "marks.0.note": "Anwar dice que su mayoría es sólida; la UMNO dice que le ha retirado la confianza y quiere nuevas elecciones. Las informaciones no daban un recuento de escaños confirmado.",
+   "views.0.who": "UMNO / Barisan Nasional:",
+   "views.0.view": "dicen que la retirada es definitiva y piden a Anwar que disuelva el Parlamento; Zahid sostiene que la tesis de Anwar de un complot para derribar al Gobierno desvía la atención.",
+   "views.0.links.0.title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+   "views.1.who": "Gobierno de Anwar (The Star):",
+   "views.1.view": "dice que el pacto de unidad obligaba al BN a apoyar al Gobierno los cinco años y que la ruptura permite acelerar reformas contra la corrupción y los delitos financieros.",
+   "views.1.links.0.title": "PM: No resignation letters yet",
+   "links.0.title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+   "links.1.title": "PM: No resignation letters yet",
+   "links.2.title": "PM: Cabinet reshuffle on hold, some Umno ministers agreed to continue service",
+   "place.label": "Kuala Lumpur"
+  }
+ },
+ "lausanne-villa-demolition-appeal": {
+  "src": "8a14028f8eaac183",
+  "text": {
+   "where": "Vivienda",
+   "title": "Vecinos recurren la demolición de una villa de Lausana",
+   "text": "Los vecinos han llevado ante el tribunal cantonal el permiso municipal para derribar una villa centenaria y construir viviendas, uno de varios litigios similares en el cantón.",
+   "place.label": "Lausana"
+  }
+ },
+ "el-tambo-cauca-two-police-killed": {
+  "src": "983bbb8ffb717bb1",
+  "text": {
+   "where": "Cauca",
+   "title": "Dos policías muertos a tiros en El Tambo",
+   "text": "Hombres armados mataron el miércoles por la mañana a los patrulleros Ingrid Daza y Sebastián Espitia cuando retiraban las barreras nocturnas frente a la estación; los atacantes no han sido identificados.",
+   "place.label": "El Tambo"
+  }
+ },
+ "petro-hair-test-medicina-legal": {
+  "src": "7d7e88cfd7c7cc2a",
+  "text": {
+   "where": "Congreso",
+   "title": "Medicina Legal estudia una prueba de cabello a Petro",
+   "text": "La comisión de acusaciones de la Cámara preguntó al instituto forense si una prueba de cabello podría demostrar consumo de drogas del expresidente Petro, tras el testimonio jurado de un antiguo colaborador; el instituto dice que sólo actúa por orden de un juez. Petro no ha comentado.",
+   "place.label": "Bogotá"
+  }
+ },
+ "sincelejo-mayor-acuna-not-guilty": {
+  "src": "504f0655a1a22a4d",
+  "text": {
+   "where": "Sucre",
+   "title": "El alcalde de Sincelejo niega los cargos de corrupción",
+   "text": "El alcalde Yahir Acuña, detenido el 16 de diciembre por contratos de bomberos por 6.100 millones de pesos, se declaró inocente; el Gobierno pidió a la Fiscalía revisar las denuncias de presiones en el caso.",
+   "place.label": "Sincelejo"
   }
  }
 }
