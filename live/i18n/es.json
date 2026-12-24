@@ -347,7 +347,7 @@
   }
  },
  "serbia-baric-explosives-plant-blast-sabotage-probe": {
-  "src": "f484d6113c4ef23d",
+  "src": "f77f96fd624e2e0b",
   "text": {
    "kicker": "Europa · Serbia",
    "status": "En desarrollo",
@@ -381,7 +381,10 @@
    "contrast.0.says": "Sospechan de drones, posiblemente enviados por orden de Rusia",
    "contrast.1.who": "Rusia",
    "contrast.1.says": "Lo llama «ataque informativo» destinado a separarla de Belgrado",
-   "correction": "El recuadro de cifras de una versión anterior daba 16-17 muertos; el ministro del Interior cifró el balance en 20 el martes."
+   "correction": "El recuadro de cifras de una versión anterior daba 16-17 muertos; el ministro del Interior cifró el balance en 20 el martes.",
+   "connection.words": "la guerra en Ucrania",
+   "connection.note": "El canciller alemán, Friedrich Merz, dice que es prácticamente obvio que la explosión tiene que ver con la guerra. Nada está confirmado oficialmente, y los responsables rusos niegan toda participación.",
+   "connection.links.0.title": "Merz: la explosión en Serbia está probablemente vinculada a la guerra en Ucrania"
   }
  },
  "migros-eisele-named-ceo-2027": {
@@ -712,36 +715,6 @@
    "image.caption": "Granos de cacao secándose en Mpenkro, cerca del Parque Nacional Kakum (Región Central, Ghana) (2014)"
   }
  },
- "mirtha-legrand-last-lunch": {
-  "src": "eecd9bf15a15095c",
-  "text": {
-   "kicker": "Américas · Argentina",
-   "title": "El último almuerzo con Mirtha",
-   "facts.0": "Durante más de medio siglo, los argentinos han visto a Mirtha Legrand almorzar y cenar con famosos. El lunes por la noche, a los 99 años, condujo su despedida. Dos cantantes interpretaron «Honrar la vida», las pantallas a su espalda se abrieron y más de cien invitados salieron coreando que Mirtha no se iba.",
-   "facts.1": "Cumple 100 años el 23 de febrero, les dijo, y eso ya son muchos años. El programa se cerró con un cartel que decía «Fin». Luego apareció otro, con signos de interrogación.",
-   "marks.0.words": "su despedida",
-   "marks.0.note": "Si de verdad lo es. En directo dijo que no sabía cuánto tiempo más seguiría.",
-   "links.0.title": "Mirtha Legrand se despide de la televisión, minuto a minuto",
-   "place.label": "Buenos Aires",
-   "image.caption": "Avenida 9 de Julio en Buenos Aires, Argentina (2018)"
-  }
- },
- "iran-women-motorcycle-licence-tests": {
-  "src": "8ad79edd966d69ce",
-  "text": {
-   "kicker": "Oriente Medio · Irán",
-   "title": "Las motociclistas de Irán ya pueden presentarse al examen",
-   "facts.0": "Las mujeres llevan años conduciendo motocicletas entre el tráfico de Teherán sin permiso, porque solo los hombres podían obtenerlo. Desde el 22 de diciembre pueden presentarse al examen, con mujeres como profesoras y examinadoras. Marzieh Rahmati aprobó el suyo antes, el 6 de diciembre, ante la mirada del jefe de la policía nacional.",
-   "facts.1": "Las conductoras deben llevar hiyab, y la mayoría estará limitada a motores pequeños. El Gobierno aprobó el cambio en enero. Después lo retrasaron las discusiones con la policía de tráfico y la guerra que empezó el 28 de febrero.",
-   "marks.0.words": "pueden presentarse al examen",
-   "marks.0.note": "El jefe de la policía lo presenta como una cuestión de seguridad vial. El medio kurdo Rudaw lo llama una lucha que ganaron las mujeres.",
-   "links.0.title": "Irán concede permisos de motocicleta a las mujeres y exige el hiyab",
-   "links.1.title": "Las iraníes obtienen permisos de motocicleta, pero les dicen que deben llevar hiyab",
-   "links.2.title": "Tras décadas de desafío, las iraníes ganan la lucha por el permiso de motocicleta",
-   "place.label": "Teherán",
-   "image.caption": "El distrito de Abbasabad, en Teherán (foto de archivo)"
-  }
- },
  "lago-grande-manatees-rescued": {
   "src": "5c172f7f371c33c7",
   "text": {
@@ -771,18 +744,6 @@
    "links.1.title": "Estonia cierra su frontera con Rusia",
    "place.label": "Narva",
    "image.caption": "El río Narva, con Estonia a la izquierda y Rusia a la derecha (1999)"
-  }
- },
- "sanseido-word-2026-gyurareru": {
-  "src": "c0ef196d2387d79b",
-  "text": {
-   "kicker": "Asia · Japón",
-   "title": "Una palabra para decir que te han reemplazado",
-   "facts.0": "Los editores de la editorial de diccionarios Sanseidō eligieron *gyurareru* como su palabra de 2026. Se forma a partir de «singularidad» y significa verse desplazado por la IA. El comité también debatió si los redactores de diccionarios serán los siguientes.",
-   "facts.1": "Un editor veterano cree que no. A los veintitantos años escribió la definición de una palabra antigua que significa «esposa», y puso en ella un cariño que duda que una máquina pudiera captar.",
-   "links.0.title": "¿Superados por la IA? «Gyurareru», elegida como una de las palabras de 2026 en Japón",
-   "place.label": "Tokio",
-   "image.caption": "Jimbocho, el barrio de las librerías de Tokio (2021)"
   }
  },
  "beirut-port-blast-indictment-bitar-warrants": {
@@ -1210,7 +1171,7 @@
   }
  },
  "brent-jumps-gulf-tanker-attacks": {
-  "src": "9b8b537dc56c073b",
+  "src": "63e69c396c694754",
   "text": {
    "field": "Materias primas",
    "where": "Mundial",
@@ -1226,7 +1187,10 @@
    "line.points.3.x": "18 dic.",
    "line.points.4.x": "21 dic.",
    "line.points.5.x": "22 dic.",
-   "line.points.5.label": "93,90 $"
+   "line.points.5.label": "93,90 $",
+   "connection.words": "ser alcanzados buques frente a Basora y a los Emiratos Árabes Unidos",
+   "connection.note": "The Nation informa de que los ataques a petroleros en el Golfo, incluidos incendios cerca del estrecho de Ormuz e impactos frente a Basora, impulsaron la subida del 22 de diciembre.",
+   "connection.links.0.title": "El petróleo sube más de un 3 % el 22 de diciembre al multiplicarse los ataques a petroleros en el Golfo"
   }
  },
  "us-chip-curbs-nvidia-downgrade-selloff": {
@@ -1774,16 +1738,19 @@
   }
  },
  "kenya-42-days-without-ebola": {
-  "src": "9eccbdaa8ac8adce",
+  "src": "cc9f1e7b6ac83f45",
   "text": {
    "where": "Kenia",
-   "place.label": "Nairobi",
-   "image.caption": "El horizonte urbano de Nairobi (2025)",
    "title": "Kenia declara terminado su brote de ébola",
    "text": "El Ministerio de Salud de Kenia declaró terminado el brote el miércoles, 42 días después de que el último paciente dejara el tratamiento. Hubo nueve casos desde el 6 de octubre; dos personas murieron y siete se recuperaron. Los 135 contactos fueron vigilados durante 21 días, y todos los que enfermaron después del primer caso ya estaban en cuarentena. Nigeria declaró terminado su propio brote, un único caso importado, el 8 de diciembre. El ébola sigue activo en la región.",
    "links.0.title": "Kenia declara el fin del brote de ébola tras 42 días sin casos nuevos",
    "links.1.title": "Kenia completa 42 días sin nuevos casos de ébola",
-   "whats_new": "El Ministerio de Salud de Kenia ha declarado formalmente terminado el brote."
+   "place.label": "Nairobi",
+   "image.caption": "El horizonte urbano de Nairobi (2025)",
+   "whats_new": "El Ministerio de Salud de Kenia ha declarado formalmente terminado el brote.",
+   "connection.words": "El ébola sigue activo en la región",
+   "connection.note": "Se cree que el primer paciente de Kenia se contagió en el Congo y viajó a Nairobi, según los CDC, la agencia sanitaria de Estados Unidos. El ministro de Salud de Kenia advierte de que aún podrían llegar nuevos casos mientras dure el brote del Congo.",
+   "connection.links.0.title": "Kenia declara terminado su brote de ébola mientras continúa la mortífera epidemia del Congo"
   }
  },
  "lebanon-hezbollah-protests-beirut-shooting": {
@@ -1963,6 +1930,61 @@
    "text": "Cinco personas murieron al hundirse una embarcación que viajaba de Buenaventura a López de Micay frente a la costa del Pacífico; la alcaldía de López de Micay trabaja para identificarlas y pide a los habitantes que no compartan informes sin confirmar. No se indicó el número de ocupantes ni la causa.",
    "links.0.title": "Cinco muertos en un naufragio en la ruta Buenaventura-López de Micay",
    "place.label": "López de Micay"
+  }
+ },
+ "mount-isa-pickleball-tennis-club": {
+  "src": "15279eb637b76d1c",
+  "text": {
+   "kicker": "Oceanía · Australia",
+   "title": "Noches de pickleball en el club de tenis de Mount Isa",
+   "facts.0": "Alex Fisher vio el pickleball en TikTok y quiso jugar, pero su marido no. Así que lo llevó al club de tenis de Mount Isa, en el interior remoto de Queensland.",
+   "facts.1": "Eso fue en 2024. Fisher, secretaria del club, tiene dificultades para moverse y una pista de tenis es demasiado grande para ella; la de este juego es más pequeña. Ahora más de 40 personas, la mayoría filipinas, juegan durante horas las noches de martes y jueves. «Es como el karaoke», dice Phil Ibardolaza, que empezó este año.",
+   "facts.2": "Al club le quedan unos diez jugadores habituales de tenis, y los trofeos acumulan polvo en la antigua sede. Una cuarta parte del espacio de pistas se ha dedicado al pickleball. Sin el dinero que aporta, dijo Fisher a la cadena australiana ABC, duda de que el club durara mucho más. John Boyle, miembro del comité, ha ayudado a crecer al nuevo juego. El tenis fue su primer amor.",
+   "links.0.title": "Jugadores filipinos de pickleball dan nueva vida al club de tenis de Mount Isa",
+   "place.label": "Mount Isa"
+  }
+ },
+ "mukalla-grocer-customers-credit": {
+  "src": "0e772f2891a3cd77",
+  "text": {
+   "kicker": "Oriente Medio · Yemen",
+   "title": "Un tendero de Mukalla y los clientes que le deben",
+   "facts.0": "Ahmed Omer lleva 20 años con una tienda de comestibles en el puerto yemení de Mukalla. Casi la mitad de sus clientes no le han pagado lo que le deben.",
+   "facts.1": "Los ha llamado y ha ido a verlos. La mayoría de los que no han saldado su cuenta ya no reciben nada más a crédito; hace excepciones con algunos que esperan recibir limosna en Ramadán o a quienes les queda algo que vender. Él no puede pagar por completo a sus propios proveedores. Faisal Baanter, de 65 años, que sigue trabajando para el Estado, le debe más de 80.000 riales, unos 53 dólares.",
+   "facts.2": "Mukalla está lejos de los frentes, pero los precios han subido y los sueldos no. Un viernes de diciembre, una mujer cuyo marido estaba enfermo le pidió arroz y una lata de atún. Omer primero dijo que no y luego se los dio. Ha rechazado a muchos otros, contó a Al Jazeera.",
+   "links.0.title": "Pedir prestado para comer: cómo sobreviven a crédito las familias yemeníes",
+   "place.label": "Mukalla",
+   "image.caption": "Khor al-Mukalla, la ría de la ciudad (2024)"
+  }
+ },
+ "taiz-siege-aid-trucks-waiting": {
+  "src": "7fc0c82ffa30a1fd",
+  "text": {
+   "kicker": "Oriente Medio · Yemen",
+   "title": "Taiz sigue sitiada, con la ayuda retenida fuera",
+   "facts.0": "Los bombardeos y los disparos de francotiradores mataron al menos a cinco civiles en Taiz y sus alrededores el 20 y el 21 de diciembre, según el Observatorio Euromediterráneo de Derechos Humanos, con sede en Ginebra. Las autoridades de la tercera ciudad de Yemen culpan a los hutíes, que la tienen cercada desde principios de octubre. Los convoyes de ayuda de la ONU están parados desde el 4 de diciembre, y el Gobierno contó 1.631 camiones retenidos en los accesos el 14 de diciembre.",
+   "facts.1": "La ONU dice que el tráfico de camiones hacia Taiz ha caído un 80 % desde principios de octubre y que los alimentos básicos cuestan un 75 % más. Rashad al-Alimi, que preside el consejo presidencial de Yemen, ha prometido romper el cerco. Una fuente militar dijo al medio digital Al-Modon que la coalición encabezada por Arabia Saudí aún no ha aprobado el plan.",
+   "marks.0.words": "la tienen cercada",
+   "marks.0.note": "En octubre, el gobernador nombrado por los hutíes para Taiz dijo que varias carreteras estaban abiertas y pidió a la otra parte que abriera las suyas. Las autoridades de la ciudad lo calificaron de propaganda.",
+   "links.0.title": "La sitiada Taiz espera las promesas del presidente",
+   "links.1.title": "Observatorio Euromediterráneo: el asedio hutí amenaza la vida de cientos de miles de personas en Taiz",
+   "links.2.title": "El jefe de derechos humanos de la ONU advierte de una catástrofe humanitaria en la sitiada Taiz",
+   "links.3.title": "Las autoridades de Taiz rechazan que los hutíes hayan abierto carreteras",
+   "place.label": "Taiz",
+   "image.caption": "Taiz (foto de archivo)"
+  }
+ },
+ "hms-calcutta-convict-letters-1803": {
+  "src": "ffe040fb51843185",
+  "text": {
+   "field": "Historia",
+   "where": "Reino Unido · Archivos Nacionales",
+   "title": "Las cartas de unos presidiarios de 1803 se leen por fin",
+   "text": "En agosto de 1803, el HMS Calcutta, que llevaba presidiarios a Australia, hizo escala en el cabo de Buena Esperanza, y quienes iban a bordo escribieron a casa. Sus 98 cartas partieron en un barco neerlandés que los británicos capturaron. Durante dos siglos permanecieron sin abrir en una saca de correo, hoy en los Archivos Nacionales, en Londres. El historiador Lucas Haasis las está estudiando. Los autores envían buenos deseos a sus familias y mencionan la fruta de Río de Janeiro. Diez familias de Tasmania, descendientes de los presidiarios y los infantes de marina del barco, han visto las cartas. Una seguirá sellada.",
+   "links.0.title": "Cartas incautadas en el mar revelan las historias personales de los primeros presidiarios de Australia",
+   "links.1.title": "De la saca de correo al portal: narración digital con las cartas de presidiarios del HMS Calcutta, 1803",
+   "place.label": "Archivos Nacionales, Londres",
+   "image.caption": "El HMS Calcutta en combate cerca de las islas Sorlingas, 1805 (cuadro)"
   }
  }
 }
