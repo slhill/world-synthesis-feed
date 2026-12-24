@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-24",
-  "updated": "2026-12-24T11:07:00Z"
+  "updated": "2026-12-24T12:08:00Z"
  },
  "stories": [
   {
@@ -2958,12 +2958,17 @@
    "score": 22,
    "kicker": "Asia · Pakistan",
    "status": "New",
-   "title": "Suicide bomber kills at least 14 mourners at a funeral in Pakistan's Khyber district",
+   "title": "Suicide bomber kills at least 21 mourners at a funeral in Pakistan's Khyber district",
    "facts": [
-    "A suicide attacker struck during funeral prayers in Qambar Khel, in Bara tehsil of Khyber district, Khyber Pakhtunkhwa, on Thursday. Officials told Dawn that 14 people died and 32 were wounded; Geo TV quoted the local assistant commissioner as saying at least 17 were killed and 23 hurt. The dead man being prayed for has not been named in the reports.",
+    "A suicide attacker struck during funeral prayers in Qambar Khel, in Bara tehsil of Khyber district, Khyber Pakhtunkhwa, on Thursday. Dawn's updated count is at least 21 dead and 32 wounded, up from 14 in its first report; Geo TV had quoted the local assistant commissioner at 17 dead, and Indian outlets citing officials put the toll at 27. The dead man being prayed for has not been named in the reports.",
     "Khyber Pakhtunkhwa police blamed \"Fitna al Khawarij\", the state's term for the banned Pakistani Taliban (TTP); no group had claimed the attack in the reports read. Hospitals in Bara went on emergency footing and the district health department cancelled staff leave. Prime Minister Shehbaz Sharif ordered a full investigation."
    ],
    "marks": [
+    {
+     "kind": "disputed",
+     "words": "at least 21 dead and 32 wounded",
+     "note": "Counts differ: Geo TV quoted 17 dead earlier, and Indian outlets citing officials say 27. The toll was still being revised."
+    },
     {
      "kind": "unknown",
      "words": "no group had claimed the attack",
@@ -2978,13 +2983,13 @@
       {
        "outlet": "Dawn",
        "url": "https://www.dawn.com/news/2053455/at-least-14-dead-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
-       "title": "At least 14 dead, 32 injured in suicide attack during funeral prayers in KP's Khyber"
+       "title": "At least 21 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber"
       }
      ]
     },
     {
      "who": "Geo TV (Pakistan):",
-     "view": "quotes the local administrator's higher toll of 17 dead, showing that counts were still being revised.",
+     "view": "Geo TV (Pakistan) quoted the local administrator at 17 dead earlier in the day; counts rose through the morning and differ between outlets.",
      "links": [
       {
        "outlet": "Geo TV",
@@ -2998,7 +3003,7 @@
     {
      "outlet": "Dawn",
      "url": "https://www.dawn.com/news/2053455/at-least-14-dead-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
-     "title": "At least 14 dead, 32 injured in suicide attack during funeral prayers in KP's Khyber"
+     "title": "At least 21 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber"
     },
     {
      "outlet": "Geo TV",
@@ -3020,7 +3025,7 @@
    },
    "no_photo": "No photo of the exact site is available; the attack killed civilians, so only a picture of the place itself would do.",
    "published": "2026-12-24T09:08:00Z",
-   "updated": "2026-12-24T09:08:00Z"
+   "updated": "2026-12-24T12:08:00Z"
   },
   {
    "id": "malaysia-umno-quits-anwar-government",
