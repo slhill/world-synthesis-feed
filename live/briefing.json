@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-24",
-  "updated": "2026-12-24T12:08:00Z"
+  "updated": "2026-12-24T13:07:00Z"
  },
  "stories": [
   {
@@ -4075,37 +4075,6 @@
    "published": "2026-12-23T05:48:00Z",
    "updated": "2026-12-23T05:48:00Z",
    "region": "asia"
-  },
-  {
-   "id": "starship-flight-16-scrubbed-china-launch",
-   "field": "Space",
-   "where": "United States · China",
-   "title": "SpaceX catches both Starship stages at the tower for the first time",
-   "text": "SpaceX's Flight 16 ended with the Super Heavy booster caught at the Texas tower on Monday and the ship, after a night in orbit, caught at the same tower a day later: the first recovery of both stages. SpaceX says the stages are in good shape and will fly again; no reflight date has been given.",
-   "links": [
-    {
-     "outlet": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-     "title": "SpaceX recovered Starship and its booster together for the first time"
-    },
-    {
-     "outlet": "Via Satellite",
-     "url": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
-     "title": "SpaceX catches Super Heavy booster and sends Starship to orbit"
-    }
-   ],
-   "published": "2026-12-21T05:39:00Z",
-   "updated": "2026-12-23T00:08:00Z",
-   "place": {
-    "lon": -97.2,
-    "lat": 25.99,
-    "label": "Starbase, Texas",
-    "span": 20,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "region": "americas"
   }
  ],
  "roundup": [
@@ -5782,6 +5751,39 @@
    },
    "published": "2026-12-24T11:07:00Z",
    "updated": "2026-12-24T11:07:00Z"
+  },
+  {
+   "id": "turkey-s400-ownership-handover-begins",
+   "region": "mena",
+   "where": "Türkiye",
+   "title": "Türkiye's defence ministry starts the process of giving up its Russian S-400 missile systems",
+   "text": "The ministry said on Thursday it had launched the process of relinquishing ownership of the S-400 air-defence systems, which block Türkiye's return to the US F-35 programme. Who takes them is not confirmed: Bloomberg's unnamed sources said Indonesia, which has said it has no plans to buy them, and Ankara declined to comment.",
+   "countries": [
+    "Turkey"
+   ],
+   "links": [
+    {
+     "outlet": "APA (Bloomberg report)",
+     "url": "https://en.apa.az/asia/bloomberg-turkiye-begins-transferring-russian-s-400-systems-to-indonesia-542282",
+     "title": "Bloomberg: Türkiye begins transferring Russian S-400 systems to Indonesia"
+    },
+    {
+     "outlet": "Al-Monitor",
+     "url": "https://al-monitor.com/originals/2026/12/turkey-wants-dispose-russian-s-400s-defence-minister-says",
+     "title": "Turkey wants to dispose of Russian S-400s, defence minister says"
+    }
+   ],
+   "place": {
+    "lon": 32.85,
+    "lat": 39.93,
+    "label": "Ankara",
+    "span": 9,
+    "highlight": [
+     "Turkey"
+    ]
+   },
+   "published": "2026-12-24T13:07:00Z",
+   "updated": "2026-12-24T13:07:00Z"
   }
  ],
  "swiss": [
