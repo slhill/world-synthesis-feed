@@ -95,22 +95,20 @@
   }
  },
  "local_chart": {
-  "src": "104243bb4fa39b24",
+  "src": "f0b5c7c87725d617",
   "text": {
-   "title": "Vote du budget vaudois 2027, Grand Conseil",
-   "bars.0.label": "Pour",
-   "bars.1.label": "Contre",
-   "bars.2.label": "Abstentions",
-   "mark_label": "76 nécessaires"
+   "title": "Élection complémentaire de Vevey, % des voix",
+   "bars.0.label": "Zonca (Verte)",
+   "bars.1.label": "Iamartino-Sica (PLR)",
+   "bars.2.label": "Römer (Vevey Libre)"
   }
  },
  "colombia_chart": {
-  "src": "94a6a936946722f8",
+  "src": "fb9f5c27cb03bf66",
   "text": {
-   "title": "Hausse du salaire minimum pour 2027, %",
-   "bars.0.label": "Demande syndicale",
-   "bars.1.label": "Accord du 15 déc.",
-   "bars.2.label": "Offre patronale"
+   "title": "Attaques de drones de groupes armés",
+   "bars.0.label": "2023",
+   "bars.1.label": "2026 (au 14 déc.)"
   }
  },
  "colombia_line": {
@@ -749,25 +747,6 @@
    "correction": "Une version précédente indiquait que les 86 morts de l'Équateur datent de fin novembre ; le décompte officiel commence le 29 août.",
    "marks.0.words": "fait état de 56 morts",
    "marks.0.note": "Andina et le maire avaient compté 32 morts plus tôt mercredi et le chiffre de l'Indeci était de 34 ; les 56 morts et 60 disparus du centre régional n'ont pu être vérifiés au regard d'une liste publiée."
-  }
- },
- "kanlaon-volcano-alert-level-3-evacuation": {
-  "src": "305c05f8e182673c",
-  "text": {
-   "kicker": "Asie · Philippines",
-   "status": "Nouveau",
-   "title": "Les Philippines placent le volcan Kanlaon en alerte de niveau 3 et appellent à évacuer dans un rayon de 6 km",
-   "facts.0": "L'agence volcanologique philippine PHIVOLCS a relevé le Kanlaon, sur l'île de Negros, du niveau d'alerte 2 au niveau 3 mardi à 23 h, en raison d'un essaim de séismes volcaniques de plus en plus intense, signe d'une « agitation magmatique croissante ». L'essaim a commencé à 21 h 24 sous le flanc oriental, avec des magnitudes de 2,5 à 4,3 ; les secousses les plus fortes ont été ressenties à Canlaon City et dans le barangay de Malaiba (Negros oriental), ainsi qu'à La Carlota City et La Castellana (Negros occidental), où des odeurs de soufre ont été signalées.",
-   "facts.1": "PHIVOLCS recommande d'évacuer les communautés situées à moins de 6 km du cratère sommital, en raison de possibles coulées de lave, chutes de roches et courants de densité pyroclastiques. Le bureau de la protection civile de la région de l'île de Negros a ordonné l'évacuation préventive des habitants de la zone de danger, et les pilotes ont reçu pour consigne d'éviter le sommet. Les émissions de dioxyde de soufre restent élevées depuis l'éruption de juin 2024, à environ 2 504 tonnes par jour le 5 décembre. Les informations ne donnent aucun chiffre sur le nombre d'habitants concernés.",
-   "views.0.who": "Presse philippine (GMA News, Daily Tribune) :",
-   "views.0.view": "rapporte le changement d'alerte et l'ordre d'évacuation, et insiste sur le risque de lahars déclenchés par la pluie dans les prochains jours ; aucune ne donne le nombre de personnes déjà déplacées.",
-   "views.0.links.0.title": "PHIVOLCS relève l'alerte du volcan Kanlaon au niveau 3",
-   "views.0.links.1.title": "Le Kanlaon passe en alerte de niveau 3 ; évacuation demandée dans un rayon de 6 km",
-   "links.0.title": "PHIVOLCS relève l'alerte du volcan Kanlaon au niveau 3",
-   "links.1.title": "Le Kanlaon passe en alerte de niveau 3 ; évacuation demandée dans un rayon de 6 km",
-   "place.label": "Volcan Kanlaon, Negros",
-   "whats_new": "Mardi soir, PHIVOLCS a placé le Kanlaon en alerte de niveau 3 après un essaim sismique et appelé à évacuer dans un rayon de 6 km.",
-   "image.caption": "Le volcan Kanlaon laissant échapper un peu de fumée, vu de derrière un manoir (2023)"
   }
  },
  "zaporizhzhia-strikes-six-dead-dnipro-bridges": {
@@ -2372,6 +2351,16 @@
    "title": "Le maire de Sincelejo nie les accusations de corruption",
    "text": "Le maire Yahir Acuña, arrêté le 16 décembre pour des contrats de pompiers de 6,1 milliards de pesos, a plaidé non coupable ; le gouvernement a demandé au parquet d'examiner des signalements de pressions sur l'affaire.",
    "place.label": "Sincelejo"
+  }
+ },
+ "kinshasa-mont-ngafula-landslides-20-dead": {
+  "src": "631bc165c5a50e37",
+  "text": {
+   "where": "RD Congo",
+   "title": "Des glissements de terrain après de fortes pluies tuent 20 personnes dans l'ouest de Kinshasa, dont huit enfants",
+   "text": "Des glissements de terrain survenus dans la nuit de dimanche à lundi ont tué 20 personnes, dont huit enfants, dans la commune de Mont-Ngafula, à l'ouest de Kinshasa. Le bourgmestre adjoint de la commune a indiqué que la plupart des victimes ont été touchées ou ensevelies par l'effondrement de murs de parcelles voisines, et a mis en cause les constructions anarchiques.",
+   "links.0.title": "RDC : vingt personnes, dont huit enfants, meurent dans des éboulements près de Kinshasa",
+   "place.label": "Mont-Ngafula, Kinshasa"
   }
  }
 }

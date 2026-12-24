@@ -95,22 +95,20 @@
   }
  },
  "local_chart": {
-  "src": "104243bb4fa39b24",
+  "src": "f0b5c7c87725d617",
   "text": {
-   "title": "Votación del presupuesto 2027 de Vaud, Grand Conseil",
-   "bars.0.label": "A favor",
-   "bars.1.label": "En contra",
-   "bars.2.label": "Abstenciones",
-   "mark_label": "Se necesitan 76"
+   "title": "Elección parcial de Vevey, % de votos",
+   "bars.0.label": "Zonca (Verdes)",
+   "bars.1.label": "Iamartino-Sica (PLR)",
+   "bars.2.label": "Römer (Vevey Libre)"
   }
  },
  "colombia_chart": {
-  "src": "94a6a936946722f8",
+  "src": "fb9f5c27cb03bf66",
   "text": {
-   "title": "Alza del salario mínimo para 2027, %",
-   "bars.0.label": "Pedían sindicatos",
-   "bars.1.label": "Pactado el 15 dic.",
-   "bars.2.label": "Ofrecían patronales"
+   "title": "Ataques con drones de grupos armados",
+   "bars.0.label": "2023",
+   "bars.1.label": "2026 (hasta el 14 dic.)"
   }
  },
  "colombia_line": {
@@ -749,25 +747,6 @@
    "correction": "Una versión anterior decía que las 86 muertes en Ecuador databan de finales de noviembre; el recuento oficial comienza el 29 de agosto.",
    "marks.0.words": "situó los muertos en 56",
    "marks.0.note": "Andina y el alcalde contaron 32 antes ese miércoles y la cifra de Indeci era 34; los 56 muertos y 60 desaparecidos del centro regional no pudieron contrastarse con una lista publicada."
-  }
- },
- "kanlaon-volcano-alert-level-3-evacuation": {
-  "src": "305c05f8e182673c",
-  "text": {
-   "kicker": "Asia · Filipinas",
-   "status": "Nuevo",
-   "title": "Filipinas eleva el volcán Kanlaon a Alerta Nivel 3 e insta a evacuar en un radio de 6 km",
-   "facts.0": "El organismo volcanológico filipino, PHIVOLCS, elevó el volcán Kanlaon, en la isla de Negros, del Nivel de Alerta 2 al 3 a las 23:00 del martes, por un enjambre cada vez más intenso de sismos volcánicos que indica un \"creciente desasosiego magmático\". El enjambre comenzó a las 21:24 bajo el flanco oriental, con magnitudes entre 2,5 y 4,3; los temblores más fuertes se sintieron en Canlaon City y el barangay Malaiba (Negros Oriental) y en La Carlota City y La Castellana (Negros Occidental), donde se reportó olor a azufre.",
-   "facts.1": "PHIVOLCS recomendó evacuar las comunidades situadas a menos de 6 km del cráter de la cumbre por posibles flujos de lava, caídas de rocas y corrientes de densidad piroclástica. La oficina de defensa civil de la Región de la Isla de Negros ordenó la evacuación preventiva de los residentes en la zona de peligro y se pidió a los pilotos evitar la cumbre. Las emisiones de dióxido de azufre se mantienen altas desde la erupción de junio de 2024, con unas 2.504 toneladas diarias el 5 de diciembre. Los reportes no dan una cifra de residentes afectados.",
-   "views.0.who": "Prensa filipina (GMA News, Daily Tribune):",
-   "views.0.view": "informa del cambio de alerta y de la orden de evacuación y subraya el riesgo de lahares provocados por la lluvia en los próximos días; ninguno indica cuántas personas han sido trasladadas hasta ahora.",
-   "views.0.links.0.title": "PHIVOLCS eleva la alerta del volcán Kanlaon al Nivel 3",
-   "views.0.links.1.title": "Kanlaon eleva a Alerta Nivel 3; piden evacuar en un radio de 6 km",
-   "links.0.title": "PHIVOLCS eleva la alerta del volcán Kanlaon al Nivel 3",
-   "links.1.title": "Kanlaon eleva a Alerta Nivel 3; piden evacuar en un radio de 6 km",
-   "place.label": "Volcán Kanlaon, Negros",
-   "whats_new": "El martes por la noche, PHIVOLCS elevó el Kanlaon a Alerta Nivel 3 tras un enjambre sísmico e instó a evacuar en un radio de 6 km.",
-   "image.caption": "El volcán Kanlaon emite un poco de humo, visto desde detrás de una mansión (2023)"
   }
  },
  "zaporizhzhia-strikes-six-dead-dnipro-bridges": {
@@ -2372,6 +2351,16 @@
    "title": "El alcalde de Sincelejo niega los cargos de corrupción",
    "text": "El alcalde Yahir Acuña, detenido el 16 de diciembre por contratos de bomberos por 6.100 millones de pesos, se declaró inocente; el Gobierno pidió a la Fiscalía revisar las denuncias de presiones en el caso.",
    "place.label": "Sincelejo"
+  }
+ },
+ "kinshasa-mont-ngafula-landslides-20-dead": {
+  "src": "631bc165c5a50e37",
+  "text": {
+   "where": "RD del Congo",
+   "title": "Deslizamientos tras fuertes lluvias matan a 20 personas en el oeste de Kinshasa, ocho de ellas niños",
+   "text": "Deslizamientos de tierra en la noche del domingo al lunes mataron a 20 personas, ocho de ellas niños, en la comuna de Mont-Ngafula, en el extremo occidental de Kinshasa. El vicealcalde de la comuna dijo que la mayoría de las víctimas fueron golpeadas o sepultadas por el derrumbe de muros de parcelas vecinas, y culpó a la construcción sin planificación.",
+   "links.0.title": "RDC: veinte personas, ocho de ellas niños, mueren en deslizamientos cerca de Kinshasa",
+   "place.label": "Mont-Ngafula, Kinshasa"
   }
  }
 }

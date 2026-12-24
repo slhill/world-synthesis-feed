@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-24",
-  "updated": "2026-12-24T09:09:00Z"
+  "updated": "2026-12-24T10:07:00Z"
  },
  "stories": [
   {
@@ -2259,66 +2259,6 @@
    }
   },
   {
-   "id": "kanlaon-volcano-alert-level-3-evacuation",
-   "kicker": "Asia · Philippines",
-   "status": "New",
-   "region": "asia",
-   "score": 21,
-   "title": "Philippines raises Kanlaon volcano to Alert Level 3 and urges evacuation within 6 km",
-   "facts": [
-    "The Philippine volcano agency PHIVOLCS raised Kanlaon, on Negros island, from Alert Level 2 to Level 3 at 11 p.m. on Tuesday, citing an intensifying swarm of volcanic earthquakes that signals \"increasing magmatic unrest\". The swarm began at 9:24 p.m. beneath the eastern flank, with magnitudes between 2.5 and 4.3; the strongest shaking was felt in Canlaon City and Barangay Malaiba (Negros Oriental) and in La Carlota City and La Castellana (Negros Occidental), where sulfur fumes were reported.",
-    "PHIVOLCS recommended that communities within 6 km of the summit crater leave because of possible lava flows, rockfalls and pyroclastic density currents. The civil defence office for the Negros Island Region ordered pre-emptive evacuation of residents in the danger zone, and pilots were told to avoid the summit. Sulfur dioxide output has stayed high since the volcano's June 2024 eruption, at about 2,504 tonnes a day on 5 December. The reports give no figure for the number of residents affected."
-   ],
-   "views": [
-    {
-     "who": "Philippine press (GMA News, Daily Tribune):",
-     "view": "report the alert change and the evacuation order, and stress the risk of rain-triggered lahars in the coming days; neither gives a count of people moved so far.",
-     "links": [
-      {
-       "outlet": "GMA News",
-       "url": "https://www.gmanetwork.com/news/topstories/regions/1013458/phivolcs-raises-kanlaon-volcano-alert-to-level-3/story/",
-       "title": "PHIVOLCS raises Kanlaon Volcano alert to Level 3"
-      },
-      {
-       "outlet": "Daily Tribune",
-       "url": "https://tribune.net.ph/2026/12/22/kanlaon-volcano-raised-to-alert-level-3-evacuation-urged-within-6km-zone",
-       "title": "Kanlaon Volcano raised to Alert Level 3; evacuation urged within 6km zone"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "GMA News",
-     "url": "https://www.gmanetwork.com/news/topstories/regions/1013458/phivolcs-raises-kanlaon-volcano-alert-to-level-3/story/",
-     "title": "PHIVOLCS raises Kanlaon Volcano alert to Level 3"
-    },
-    {
-     "outlet": "Daily Tribune",
-     "url": "https://tribune.net.ph/2026/12/22/kanlaon-volcano-raised-to-alert-level-3-evacuation-urged-within-6km-zone",
-     "title": "Kanlaon Volcano raised to Alert Level 3; evacuation urged within 6km zone"
-    }
-   ],
-   "place": {
-    "lon": 123.13,
-    "lat": 10.41,
-    "label": "Kanlaon Volcano, Negros",
-    "span": 6,
-    "highlight": [
-     "Philippines"
-    ]
-   },
-   "whats_new": "On Tuesday night, PHIVOLCS raised Kanlaon to Alert Level 3 after an earthquake swarm and urged evacuation within 6 km.",
-   "image": {
-    "file": "images/kanlaon-volcano-alert-level-3-evacuation.jpg",
-    "caption": "Kanlaon volcano giving off a little smoke, seen from behind a mansion (2023)",
-    "credit": "Bien02 / Wikimedia Commons, CC BY 4.0",
-    "source": "Drone_Shot_of_Mt._Kanlaon.jpg"
-   },
-   "published": "2026-12-22T21:09:00Z",
-   "updated": "2026-12-22T21:09:00Z"
-  },
-  {
    "id": "ecuador-el-nino-rains-74-dead-san-vicente",
    "score": 27,
    "kicker": "Americas · Ecuador",
@@ -2409,63 +2349,6 @@
    ],
    "correction": "An earlier version said 150,383 people were displaced, but that was the number who suffered losses, and dated the damage to homes from 29 November; the count starts on 29 August.",
    "corrected": "2026-12-23T12:59:00Z"
-  },
-  {
-   "id": "lago-grande-manatees-rescued",
-   "kicker": "Americas · Brazil",
-   "region": "americas",
-   "title": "Three manatees in the back of a pickup",
-   "facts": [
-    "When the water at Jaquara grew too shallow, people from four river communities caught the three manatees stranded there. They drove them, in the back of a pickup, to a part of Lago Grande that was still deep and cool enough, with food to eat.",
-    "The volunteers have looked after these lakes for ten years. This year Lago Grande has shrunk by more than 70% in a drought brought on by El Niño, and so many fish have died that families who live from them are short of food. In 2023 it took 14 rescues, and one manatee died."
-   ],
-   "links": [
-    {
-     "outlet": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-obriga-resgate-de-peixes-boi-na-amazonia-central-onde-66-dos-lagos-encolheram-pela-metade.shtml",
-     "lang": "Portuguese",
-     "title": "El Niño forces manatee rescue in the central Amazon, where 66% of lakes shrank by half"
-    }
-   ],
-   "place": {
-    "lon": -54.9,
-    "lat": -2.2,
-    "label": "Lago Grande",
-    "span": 22,
-    "highlight": [
-     "Brazil"
-    ]
-   },
-   "connection": {
-    "words": "El Niño",
-    "note": "The same warming of the Pacific is blamed for the floods that have killed 88 people in Ecuador, on the other side of the Andes.",
-    "to": [
-     "ecuador-el-nino-rains-74-dead-san-vicente"
-    ],
-    "links": [
-     {
-      "outlet": "Folha de S.Paulo",
-      "url": "https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-obriga-resgate-de-peixes-boi-na-amazonia-central-onde-66-dos-lagos-encolheram-pela-metade.shtml",
-      "lang": "Portuguese",
-      "title": "El Niño forces manatee rescue in the central Amazon, where 66% of lakes shrank by half"
-     },
-     {
-      "outlet": "Infobae (EFE)",
-      "url": "https://www.infobae.com/america/agencias/2026/12/22/asciende-a-88-la-cifra-de-fallecidos-por-las-lluvias-asociadas-a-el-nino-en-ecuador/",
-      "lang": "Spanish",
-      "title": "Death toll from El Niño rains in Ecuador rises to 88"
-     }
-    ]
-   },
-   "kind": "life",
-   "published": "2026-12-22T13:17:00Z",
-   "updated": "2026-12-22T13:17:00Z",
-   "image": {
-    "file": "images/lago-grande-manatees-rescued.jpg",
-    "caption": "Two manatees at Iquitos, Peru (2016)",
-    "credit": "Alan Kotok / Wikimedia Commons, CC BY 2.0",
-    "source": "Manati_amazonico_en_Iquitos.jpg"
-   }
   },
   {
    "id": "niger-mahamid-arabs-expelled-nigeria-yobe",
@@ -2605,6 +2488,63 @@
    ]
   },
   {
+   "id": "lago-grande-manatees-rescued",
+   "kicker": "Americas · Brazil",
+   "region": "americas",
+   "title": "Three manatees in the back of a pickup",
+   "facts": [
+    "When the water at Jaquara grew too shallow, people from four river communities caught the three manatees stranded there. They drove them, in the back of a pickup, to a part of Lago Grande that was still deep and cool enough, with food to eat.",
+    "The volunteers have looked after these lakes for ten years. This year Lago Grande has shrunk by more than 70% in a drought brought on by El Niño, and so many fish have died that families who live from them are short of food. In 2023 it took 14 rescues, and one manatee died."
+   ],
+   "links": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-obriga-resgate-de-peixes-boi-na-amazonia-central-onde-66-dos-lagos-encolheram-pela-metade.shtml",
+     "lang": "Portuguese",
+     "title": "El Niño forces manatee rescue in the central Amazon, where 66% of lakes shrank by half"
+    }
+   ],
+   "place": {
+    "lon": -54.9,
+    "lat": -2.2,
+    "label": "Lago Grande",
+    "span": 22,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "connection": {
+    "words": "El Niño",
+    "note": "The same warming of the Pacific is blamed for the floods that have killed 88 people in Ecuador, on the other side of the Andes.",
+    "to": [
+     "ecuador-el-nino-rains-74-dead-san-vicente"
+    ],
+    "links": [
+     {
+      "outlet": "Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-obriga-resgate-de-peixes-boi-na-amazonia-central-onde-66-dos-lagos-encolheram-pela-metade.shtml",
+      "lang": "Portuguese",
+      "title": "El Niño forces manatee rescue in the central Amazon, where 66% of lakes shrank by half"
+     },
+     {
+      "outlet": "Infobae (EFE)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/22/asciende-a-88-la-cifra-de-fallecidos-por-las-lluvias-asociadas-a-el-nino-en-ecuador/",
+      "lang": "Spanish",
+      "title": "Death toll from El Niño rains in Ecuador rises to 88"
+     }
+    ]
+   },
+   "kind": "life",
+   "published": "2026-12-22T13:17:00Z",
+   "updated": "2026-12-22T13:17:00Z",
+   "image": {
+    "file": "images/lago-grande-manatees-rescued.jpg",
+    "caption": "Two manatees at Iquitos, Peru (2016)",
+    "credit": "Alan Kotok / Wikimedia Commons, CC BY 2.0",
+    "source": "Manati_amazonico_en_Iquitos.jpg"
+   }
+  },
+  {
    "id": "philippines-sotto-vice-president-after-duterte-ouster",
    "score": 17,
    "kicker": "Asia · Philippines",
@@ -2691,56 +2631,6 @@
      "text": "On Wednesday, the House of Representatives confirmed President Marcos's nomination of Senator Vicente 'Tito' Sotto as vice president."
     }
    ]
-  },
-  {
-   "id": "narva-photographer-grandmother-border",
-   "kicker": "Europe · Estonia",
-   "region": "europe",
-   "title": "A grandmother on the other side of the bridge",
-   "facts": [
-    "All her life, a 36-year-old photographer in Narva has crossed the bridge into Russia twice a month to see her grandmother in St Petersburg. They would sit and talk for ages. The grandmother is 93, has had trouble with her heart and has nobody else. On 1 December Estonia closed the border.",
-    "The way round through Kaliningrad would cost about €300 each way. She understands the reasons for closing it, the photographer told reporters, and would accept any check to get through. For now she is looking for a carer."
-   ],
-   "marks": [
-    {
-     "kind": "told",
-     "words": "Estonia closed the border",
-     "note": "Estonia blames a series of alleged Russian plots. Narva’s city council wants local people exempted, and the Kremlin calls the closure unfriendly."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Meduza (Bereg)",
-     "url": "https://meduza.io/en/feature/2026/12/04/by-closing-its-border-with-russia-estonia-has-split-up-many-families-journalists-spoke-to-people-who-don-t-know-when-they-ll-see-their-loved-ones-again",
-     "title": "By closing its border with Russia, Estonia has split up many families"
-    },
-    {
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/world/estonia-russia-border-closing-9.7438481",
-     "title": "Estonia closes its border with Russia"
-    }
-   ],
-   "place": {
-    "lon": 28.19,
-    "lat": 59.38,
-    "label": "Narva",
-    "span": 8,
-    "highlight": [
-     "Estonia"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   },
-   "kind": "life",
-   "published": "2026-12-22T13:17:00Z",
-   "updated": "2026-12-22T13:17:00Z",
-   "image": {
-    "file": "images/narva-photographer-grandmother-border.jpg",
-    "caption": "The Narva river, with Estonia on the left and Russia on the right (1999)",
-    "credit": "LHOON / Wikimedia Commons, CC BY-SA 2.0",
-    "source": "Narva_jõgi_1999.jpg"
-   }
   },
   {
    "id": "haiti-carrefour-offensive-297-dead-16000-flee",
@@ -2837,6 +2727,56 @@
    "no_photo": "No photo of Carrefour itself under a free licence; the only one found shows Port-au-Prince in 2010."
   },
   {
+   "id": "narva-photographer-grandmother-border",
+   "kicker": "Europe · Estonia",
+   "region": "europe",
+   "title": "A grandmother on the other side of the bridge",
+   "facts": [
+    "All her life, a 36-year-old photographer in Narva has crossed the bridge into Russia twice a month to see her grandmother in St Petersburg. They would sit and talk for ages. The grandmother is 93, has had trouble with her heart and has nobody else. On 1 December Estonia closed the border.",
+    "The way round through Kaliningrad would cost about €300 each way. She understands the reasons for closing it, the photographer told reporters, and would accept any check to get through. For now she is looking for a carer."
+   ],
+   "marks": [
+    {
+     "kind": "told",
+     "words": "Estonia closed the border",
+     "note": "Estonia blames a series of alleged Russian plots. Narva’s city council wants local people exempted, and the Kremlin calls the closure unfriendly."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Meduza (Bereg)",
+     "url": "https://meduza.io/en/feature/2026/12/04/by-closing-its-border-with-russia-estonia-has-split-up-many-families-journalists-spoke-to-people-who-don-t-know-when-they-ll-see-their-loved-ones-again",
+     "title": "By closing its border with Russia, Estonia has split up many families"
+    },
+    {
+     "outlet": "CBC News",
+     "url": "https://www.cbc.ca/news/world/estonia-russia-border-closing-9.7438481",
+     "title": "Estonia closes its border with Russia"
+    }
+   ],
+   "place": {
+    "lon": 28.19,
+    "lat": 59.38,
+    "label": "Narva",
+    "span": 8,
+    "highlight": [
+     "Estonia"
+    ],
+    "secondary": [
+     "Russia"
+    ]
+   },
+   "kind": "life",
+   "published": "2026-12-22T13:17:00Z",
+   "updated": "2026-12-22T13:17:00Z",
+   "image": {
+    "file": "images/narva-photographer-grandmother-border.jpg",
+    "caption": "The Narva river, with Estonia on the left and Russia on the right (1999)",
+    "credit": "LHOON / Wikimedia Commons, CC BY-SA 2.0",
+    "source": "Narva_jõgi_1999.jpg"
+   }
+  },
+  {
    "id": "south-sudan-famine-projected-jonglei-three-counties",
    "kicker": "Africa · South Sudan",
    "status": "New",
@@ -2900,46 +2840,6 @@
    "whats_new": "On Monday, the Famine Review Committee projected famine by the end of March in Nyirol, Uror and Akobo West.",
    "published": "2026-12-24T06:08:00Z",
    "updated": "2026-12-24T06:08:00Z"
-  },
-  {
-   "id": "clint-eastwood-dies-carmel",
-   "kicker": "Americas · United States",
-   "region": "americas",
-   "kind": "life",
-   "title": "Clint Eastwood dies at 96",
-   "facts": [
-    "Clint Eastwood died on Tuesday at his home in Carmel, California, at 96, a family spokesperson, Susie Arons, told The New York Times. No cause was given in the reports.",
-    "Born in San Francisco in 1930, he became known as the Man with No Name in the Westerns of the 1960s and as the detective in *Dirty Harry*. He then turned to directing, won the best-director Oscar for *Unforgiven* (1992) and *Million Dollar Baby* (2004), and was once mayor of Carmel-by-the-Sea. His last film was *Juror #2* in 2024."
-   ],
-   "links": [
-    {
-     "outlet": "Screen Rant",
-     "url": "https://screenrant.com/clint-eastwood-death-obituary/",
-     "title": "Clint Eastwood dies at 96"
-    },
-    {
-     "outlet": "USA Today (via Yahoo)",
-     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-dies-96-015114260.html",
-     "title": "Clint Eastwood dies at 96"
-    }
-   ],
-   "place": {
-    "lon": -121.92,
-    "lat": 36.56,
-    "label": "Carmel-by-the-Sea",
-    "span": 8,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "published": "2026-12-23T03:07:00Z",
-   "updated": "2026-12-23T09:18:00Z",
-   "image": {
-    "file": "images/clint-eastwood-dies-carmel.jpg",
-    "caption": "The Carmel Mission church in Carmel-by-the-Sea, California (2013)",
-    "credit": "McGhiever / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Carmel_Mission_Church.jpg"
-   }
   },
   {
    "id": "nigeria-appeal-court-voids-atiku-adc-ticket",
@@ -3011,6 +2911,46 @@
    "no_photo": "No photo of the court or the case fits without showing a person.",
    "published": "2026-12-24T08:07:00Z",
    "updated": "2026-12-24T08:07:00Z"
+  },
+  {
+   "id": "clint-eastwood-dies-carmel",
+   "kicker": "Americas · United States",
+   "region": "americas",
+   "kind": "life",
+   "title": "Clint Eastwood dies at 96",
+   "facts": [
+    "Clint Eastwood died on Tuesday at his home in Carmel, California, at 96, a family spokesperson, Susie Arons, told The New York Times. No cause was given in the reports.",
+    "Born in San Francisco in 1930, he became known as the Man with No Name in the Westerns of the 1960s and as the detective in *Dirty Harry*. He then turned to directing, won the best-director Oscar for *Unforgiven* (1992) and *Million Dollar Baby* (2004), and was once mayor of Carmel-by-the-Sea. His last film was *Juror #2* in 2024."
+   ],
+   "links": [
+    {
+     "outlet": "Screen Rant",
+     "url": "https://screenrant.com/clint-eastwood-death-obituary/",
+     "title": "Clint Eastwood dies at 96"
+    },
+    {
+     "outlet": "USA Today (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-dies-96-015114260.html",
+     "title": "Clint Eastwood dies at 96"
+    }
+   ],
+   "place": {
+    "lon": -121.92,
+    "lat": 36.56,
+    "label": "Carmel-by-the-Sea",
+    "span": 8,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-23T03:07:00Z",
+   "updated": "2026-12-23T09:18:00Z",
+   "image": {
+    "file": "images/clint-eastwood-dies-carmel.jpg",
+    "caption": "The Carmel Mission church in Carmel-by-the-Sea, California (2013)",
+    "credit": "McGhiever / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Carmel_Mission_Church.jpg"
+   }
   },
   {
    "id": "khyber-bara-funeral-suicide-attack",
@@ -4164,6 +4104,35 @@
   }
  ],
  "roundup": [
+  {
+   "id": "kinshasa-mont-ngafula-landslides-20-dead",
+   "region": "africa",
+   "where": "DR Congo",
+   "title": "Landslides after heavy rain kill 20 in western Kinshasa, eight of them children",
+   "text": "Landslides in the night to Monday killed 20 people, eight of them children, in Mont-Ngafula commune on the western edge of Kinshasa. The commune's deputy mayor said most victims were hit or buried when walls of neighbouring plots collapsed, and blamed unplanned building.",
+   "countries": [
+    "Dem. Rep. Congo"
+   ],
+   "links": [
+    {
+     "outlet": "La Libre (Belga)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/intemperies-rdc-vingt-personnes-dont-huit-enfants-decedent-dans-des-eboulements-pres-de-kinshasa-7UWZHZW56NC2PGHAMKUDTCBPSM/",
+     "lang": "French",
+     "title": "RDC: twenty people, including eight children, die in landslides near Kinshasa"
+    }
+   ],
+   "place": {
+    "lon": 15.28,
+    "lat": -4.45,
+    "label": "Mont-Ngafula, Kinshasa",
+    "span": 8,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ]
+   },
+   "published": "2026-12-24T10:07:00Z",
+   "updated": "2026-12-24T10:07:00Z"
+  },
   {
    "id": "us-judge-halts-somali-refugee-deportations",
    "region": "americas",
