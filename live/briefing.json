@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-25",
-  "updated": "2026-12-25T13:08:00Z"
+  "updated": "2026-12-25T14:08:00Z"
  },
  "stories": [
   {
@@ -2299,6 +2299,105 @@
    "no_photo": "No freely licensed photo of the village exists.",
    "published": "2026-12-24T19:07:00Z",
    "updated": "2026-12-24T19:07:00Z"
+  },
+  {
+   "id": "paraguay-climate-catastrophe-river-record",
+   "score": 27,
+   "kicker": "Americas · Paraguay",
+   "status": "New",
+   "title": "Paraguay declares nationwide climate catastrophe as 26 die and 210,000 are hit by floods",
+   "facts": [
+    "President Pedro Alliana announced on Wednesday 23 December a 120-day, extendable \"climate catastrophe\" across the whole country. Floods that began with a storm on 8 December and weeks of rain since have killed at least 26 people; the government puts the number affected at about 210,000, and the emergency secretariat counts more than 42,000 families affected or displaced, with 11,777 families in 161 shelters in the capital area. Flooding reached 16 of the 17 departments, and nearly half the country was without power for about two days.",
+    "The decree lets the armed forces join rescues, evacuations, aid transport and health care, and a command centre under General Manuel Rodríguez is running the response. The government says it is not a state of exception and does not limit citizens' rights. The Paraguay River stood at about 8.8–8.9 m in Asunción on 23–24 December, close to the 9.01 m record of 1983, and is forecast to reach 9.5 m between 26 December and 5 January, with high water possibly lasting into mid-2027. Families from Asunción's riverside districts are not expected to go home before the middle of next year. Aid has come from the UAE, Taiwan, Germany, Luxembourg and South America's football confederation, Conmebol.",
+    "It is one of several South American countries hit by El Niño rains: Ecuador has declared a 90-day emergency, Peru a health emergency, and PAHO counts about 208 deaths from weather events across eight countries."
+   ],
+   "views": [
+    {
+     "who": "Paraguay's government (President Alliana):",
+     "view": "says the storm of 8 December \"took the lives\" of Paraguayans, that rivers keep rising, and that the state cannot stay indifferent; it stresses the decree is not a state of exception.",
+     "links": [
+      {
+       "outlet": "RTVC Noticias",
+       "url": "https://www.rtvcnoticias.com/internacional/inundaciones-en-paraguay-dejan-24-fallecidos-y-mas-de-160000-afectados",
+       "title": "Floods in Paraguay leave 24 dead and more than 160,000 affected",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Paraguayan commentators (ABC Color, TuNota):",
+     "view": "journalist Aldo Benítez calls the situation unsustainable, says the declaration is meant to attract international aid and faults the government for weak prevention and response; ABC notes military properties are already full of displaced families.",
+     "links": [
+      {
+       "outlet": "ABC Color",
+       "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
+       "title": "Government declares climate catastrophe over storm and Paraguay River rise",
+       "lang": "Spanish"
+      },
+      {
+       "outlet": "TuNota",
+       "url": "https://www.tunota.com/mundo/paraguay-declara-catastrofe-reacciones-y-temor-por-lo-que-viene-2026-12-23",
+       "title": "Paraguay declares catastrophe: reactions and fear of what is coming",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "PAHO and regional forecasters:",
+     "view": "expect El Niño to strengthen from December to February, with the largest health effects in 2027, mainly malnutrition, malaria and mosquito-borne disease.",
+     "links": [
+      {
+       "outlet": "PAHO",
+       "url": "https://www.paho.org/sites/default/files/2026/12/sitrep-4-elnino-es.pdf",
+       "title": "El Niño situation report no. 4",
+       "lang": "Spanish"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "ABC Color",
+     "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
+     "title": "Government declares climate catastrophe over storm and Paraguay River rise",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "RTVC Noticias",
+     "url": "https://www.rtvcnoticias.com/internacional/inundaciones-en-paraguay-dejan-24-fallecidos-y-mas-de-160000-afectados",
+     "title": "Floods in Paraguay leave 24 dead and more than 160,000 affected",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "TuNota",
+     "url": "https://www.tunota.com/mundo/paraguay-declara-catastrofe-reacciones-y-temor-por-lo-que-viene-2026-12-23",
+     "title": "Paraguay declares catastrophe: reactions and fear of what is coming",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/el-nino-golpea-a-america-latina-al-cierre-de-2026-estos-cinco-paises-ya-suman-mas-de-200-muertos/",
+     "title": "El Niño hits Latin America: five countries pass 200 deaths",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -57.6,
+    "lat": -25.3,
+    "label": "Asunción",
+    "span": 9,
+    "highlight": [
+     "Paraguay"
+    ],
+    "secondary": [
+     "Argentina",
+     "Brazil"
+    ]
+   },
+   "region": "americas",
+   "no_photo": "No photo of the flooded river or shelters in Paraguay with a free licence was found.",
+   "published": "2026-12-25T14:08:00Z",
+   "updated": "2026-12-25T14:08:00Z"
   }
  ],
  "missing": [
@@ -3233,6 +3332,36 @@
    },
    "published": "2026-12-25T03:25:00Z",
    "updated": "2026-12-25T03:25:00Z"
+  },
+  {
+   "id": "paho-el-nino-dengue-malaria-2027-warning",
+   "region": "americas",
+   "field": "Health",
+   "where": "Americas · PAHO",
+   "title": "PAHO: El Niño is spreading dengue, chikungunya and malaria, with the worst expected in 2027",
+   "text": "The Pan American Health Organization's latest preliminary report counts 2.2 million dengue cases in the Americas to early December, 49% fewer than in 2025 but rising since October; Costa Rica has 1,542 chikungunya cases against 8 suspected last year, and Peru has 15,518 leptospirosis cases, up 109%. Ecuador reports 141 health centres affected, and PAHO expects the largest health effects in 2027.",
+   "links": [
+    {
+     "outlet": "PAHO",
+     "url": "https://www.paho.org/sites/default/files/2026/12/sitrep-4-elnino-es.pdf",
+     "title": "El Niño situation report no. 4",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -77.0,
+    "lat": -12.0,
+    "label": "Lima",
+    "span": 40,
+    "highlight": [
+     "Peru",
+     "Ecuador",
+     "Costa Rica",
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-25T14:08:00Z",
+   "updated": "2026-12-25T14:08:00Z"
   }
  ],
  "roundup": [
