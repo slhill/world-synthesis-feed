@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-25",
-  "updated": "2026-12-25T05:43:00Z"
+  "updated": "2026-12-25T06:07:00Z"
  },
  "stories": [
   {
@@ -2179,7 +2179,7 @@
    "score": 17,
    "kicker": "Asia · Malaysia",
    "status": "Developing",
-   "title": "Malaysia's biggest government partner says it quit Anwar's coalition; the king asks for resignation letters",
+   "title": "Malaysia's biggest government partner says it quit Anwar's coalition; the king advises waiting for written resignations",
    "facts": [
     "Barisan Nasional, led by Umno and Zahid Hamidi, announced on Monday 21 December that it had lost confidence in Prime Minister Anwar Ibrahim and that its ministers and deputies would resign. Umno wants parliament dissolved for a fresh vote. The announcement came hours after Anwar replaced Zahid as deputy prime minister with Umno's Mohamed Khaled Nordin.",
     "Anwar says he keeps a comfortable majority, backed by 13 opposition and independent MPs, but without BN he lacks the two-thirds needed to amend the constitution. After seeing King Sultan Ibrahim on Tuesday he put cabinet changes on hold: the king advised waiting for written resignations, because some ministers told him they would stay. By Wednesday BN said all had gone, but the government said no letters had arrived. The next election is due by February 2028."
@@ -2243,7 +2243,9 @@
    },
    "no_photo": "No photo of the exact subject was sought; the story is a coalition dispute with no single site.",
    "published": "2026-12-24T09:08:00Z",
-   "updated": "2026-12-24T09:08:00Z"
+   "updated": "2026-12-25T06:07:00Z",
+   "correction": "An earlier headline said the king asked for resignation letters; Anwar said the king advised waiting for formal letters, which had not arrived.",
+   "corrected": "2026-12-25T06:07:00Z"
   },
   {
    "id": "pune-fisherman-paid-clean-river",
@@ -5748,37 +5750,6 @@
    "region": "home"
   },
   {
-   "id": "lausanne-gen-z-demonstration-riot",
-   "where": "Shopkeepers",
-   "text": "After Saturday's \"Gen Z\" march of 400–550 people smashed about 20 shop windows, the city-centre traders' association has received more than 80 messages from members and wants an urgent meeting with the syndic.",
-   "links": [
-    {
-     "outlet": "Blick",
-     "url": "https://www.blick.ch/fr/suisse/romande/lausanne-les-commercants-en-colere-apres-les-violences/57t2jg7",
-     "lang": "French"
-    }
-   ],
-   "title": "Police fire rubber bullets as unauthorised 'Gen Z' march turns violent in Lausanne",
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/lausanne-gen-z-demonstration-riot.jpg",
-    "caption": "Lausanne waterfront at Ouchy (archive photo)",
-    "credit": "ETH Library Zurich / Wikimedia Commons, public domain",
-    "source": "ETH-BIB-Lausanne-Ouchy v. O. aus 300 m-Inlandflüge-LBS MH01-000233.tif"
-   },
-   "published": "2026-12-19T21:12:00Z",
-   "updated": "2026-12-22T05:44:00Z",
-   "region": "home"
-  },
-  {
    "id": "vaud-noisy-vehicle-checks-2026",
    "where": "Roads",
    "text": "Cantonal police checked 585 noisy or modified vehicles in 19 operations this year (figures released 17 December): 212 were non-compliant, 16 were seized and 43 lost their plates.",
@@ -6192,36 +6163,6 @@
      "Colombia"
     ]
    },
-   "region": "americas"
-  },
-  {
-   "id": "colombia-ley-de-rescate-plenaries",
-   "where": "Economy",
-   "text": "The Rescue Law still awaits the president's signature, and its expected revenue has shrunk from about COP 95 trillion to some 53 trillion.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/21/cambios-en-la-declaracion-de-renta-iva-y-recorte-del-gasto-no-le-alcanzarian-al-gobierno-para-cuadrar-caja-con-la-ley-de-rescate-hay-tres-opciones/",
-     "lang": "Spanish"
-    }
-   ],
-   "title": "Colombia's Congress passes the Rescue Law without a wealth tax",
-   "place": {
-    "lon": -74.07,
-    "lat": 4.71,
-    "label": "Bogotá",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "image": {
-    "file": "images/colombia-ley-de-rescate-plenaries.jpg",
-    "caption": "Capitolio Nacional on Plaza de Bolívar, Bogotá (archive photo)",
-    "credit": "Jilgam569 / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-18T05:22:00Z",
-   "updated": "2026-12-22T05:44:00Z",
    "region": "americas"
   },
   {

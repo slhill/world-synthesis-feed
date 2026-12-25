@@ -122,32 +122,12 @@
    "points.3.label": "3406"
   }
  },
- "colombia-ley-de-rescate-plenaries": {
-  "src": "7abc7e06952d68db",
-  "text": {
-   "where": "Économie",
-   "text": "La loi de sauvetage attend encore la signature du président, et les recettes attendues sont passées d’environ 95 000 milliards de pesos à quelque 53 000 milliards.",
-   "title": "Le Congrès colombien adopte la loi de sauvetage sans impôt sur la fortune",
-   "place.label": "Bogotá",
-   "image.caption": "Capitole national sur la place Bolívar, Bogotá (photo d’archives)"
-  }
- },
  "swiss_chart": {
   "src": "9c525288f874cafb",
   "text": {
    "title": "Cas déclarés la semaine dernière",
    "bars.0.label": "Covid-19",
    "bars.1.label": "Grippe"
-  }
- },
- "lausanne-gen-z-demonstration-riot": {
-  "src": "304a44509889099f",
-  "text": {
-   "where": "Commerçants",
-   "text": "Après la marche « Gen Z » de samedi, où 400 à 550 personnes ont brisé une vingtaine de vitrines, l'association des commerçants du centre-ville a reçu plus de 80 messages de ses membres et demande une rencontre urgente avec le syndic.",
-   "title": "La police tire des balles en caoutchouc alors qu'une marche « Gen Z » non autorisée dégénère à Lausanne",
-   "place.label": "Lausanne",
-   "image.caption": "Le front de lac d'Ouchy à Lausanne (photo d'archive)"
   }
  },
  "wetzikon-hospital-bankruptcy": {
@@ -173,65 +153,46 @@
   }
  },
  "gulf-tanker-attacks-iraq-halts-basra-pumping": {
-  "src": "a61de5a56e4f0cfa",
+  "src": "dcc18ddf76908b6f",
   "text": {
    "kicker": "Moyen-Orient · Guerre en Iran",
-   "status": "Situation évolutive",
-   "title": "L'Iran dit que quatre pétroliers brûlent, tandis que Trump se dit « pas pressé »",
-   "whats_new": "Jeudi, les Gardiens de la révolution iraniens ont porté à quatre le nombre de pétroliers en feu près d'Ormuz ; le Qatar a qualifié d'hostile la frappe contre son méthanier.",
-   "facts.0": "Les Gardiens de la révolution iraniens ont déclaré jeudi que quatre pétroliers étaient en feu après avoir heurté des mines navales près du détroit d'Ormuz, et affirmé avoir capturé un drone américain au-dessus de l'île de Qeshm. Le ministère qatari des Affaires étrangères a qualifié d'« hostile » la frappe contre son méthanier *Al Shamal*, cinquième attaque contre des navires gaziers qataris cette année, et s'est réservé le droit de riposter. Le Commandement central américain a indiqué avoir neutralisé dans le golfe d'Oman le *Ken G*, battant pavillon panaméen, qui tentait de forcer son blocus, huitième navire neutralisé depuis juillet.",
-   "facts.1": "Donald Trump a dit n'être « pas pressé » de reprendre les frappes ; la télévision israélienne a rapporté que lui et le Premier ministre Gadi Eisenkot s'étaient entendus sur trois lignes rouges pour l'Iran : les armes chimiques, les ogives et un enrichissement à 90 %. Le Brent a reculé de 3,5 % à 90,65 dollars. Les Houthis ont revendiqué des frappes contre des sites électriques et des raffineries saoudiens ; un habitant a été tué à Jazan.",
-   "views.0.who": "Médias d'État iraniens (communiqués des Gardiens de la révolution, via Al Jazeera en arabe) :",
-   "views.0.view": "présentent les pétroliers en feu comme des navires « non conformes » entrés dans la zone interdite de l'Iran.",
-   "views.0.links.0.title": "L'Iran en direct : Eisenkot et Trump fixent des limites",
-   "views.1.who": "Presse appartenant à des intérêts qataris (Al-Araby Al-Jadeed) :",
-   "views.1.view": "recense cinq frappes contre des navires de Nakilat depuis juillet et souligne l'avertissement de Doha, qui pourrait prendre les « mesures nécessaires ».",
-   "views.1.links.0.title": "Doha condamne le ciblage de l'Al Shamal, cinquième attaque contre ses navires",
-   "links.0.title": "L'Iran en direct, 24 décembre",
-   "links.1.title": "Le pétrole clôture en baisse de 3 % après que Trump a écarté une action militaire immédiate contre l'Iran",
-   "links.2.title": "Point sur l'Iran, 23 décembre 2026",
+   "status": "En cours",
+   "title": "Washington accuse Téhéran de mentir sur les mines, tandis qu'Israël préparerait des cibles en Iran",
+   "dek": "Un second front ouvert par Israël mettrait fin à la pause précaire où c'est un blocus naval américain, et non des frappes aériennes, qui porte la guerre.",
+   "whats_new": "Jeudi, le secrétaire américain au Trésor Bessent a qualifié de mensonges les affirmations de l'Iran sur les mines, et la Chaîne 12 israélienne a indiqué qu'Israël préparait une campagne pour appuyer le blocus américain.",
+   "facts.0": "L'armée iranienne affirme que des pétroliers ont heurté des mines à 14 reprises en deux jours autour du détroit d'Ormuz, dont trois sous escorte aérienne américaine. Le secrétaire américain au Trésor, Scott Bessent, dit que l'Iran ment, et le Commandement central américain affirme que les couloirs maritimes sont dégagés ; l'AFP n'a trouvé aucune preuve de mines dans quelque 200 attaques contre des navires depuis février. L'Inde indique que deux de ses marins sont portés disparus après qu'un pétrolier a été touché au large d'Oman.",
+   "facts.1": "La Chaîne 12 israélienne rapporte qu'Israël prépare des cibles en vue d'une éventuelle campagne aérienne pour appuyer le blocus américain, après la rencontre du Premier ministre Gadi Eisenkot avec Trump ; il affirme que les sanctions seules n'arrêteront pas l'Iran tant qu'il détient 440 kg d'uranium hautement enrichi.",
+   "marks.0.words": "prépare des cibles en vue d'une éventuelle campagne aérienne",
+   "marks.0.note": "Rapporté uniquement par la Chaîne 12 israélienne ; le gouvernement israélien ne l'a pas confirmé.",
+   "contrast.0.who": "Gardiens iraniens",
+   "contrast.0.says": "Des pétroliers, certains sous escorte américaine, heurtent des mines près d'Ormuz",
+   "contrast.1.who": "États-Unis",
+   "contrast.1.says": "L'Iran ment ; les couloirs sont dégagés et aucune mine n'a été trouvée",
+   "views.0.who": "Presse de l'opposition iranienne (Iran International, Londres) :",
+   "views.0.view": "Israël prépare des pressions militaires, économiques et diplomatiques pour appuyer le blocus, selon le conseiller d'Eisenkot.",
+   "views.0.links.0.title": "Israël prépare une campagne pour appuyer le blocus américain de l'Iran, selon un reportage",
+   "views.1.who": "Presse israélienne de droite (JNS) :",
+   "views.1.view": "estime que le stock d'uranium rend une option militaire inévitable et présente Eisenkot comme aligné sur Trump.",
+   "views.1.links.0.title": "Eisenkot informe le cabinet de sécurité d'une éventuelle campagne contre l'Iran",
+   "views.2.who": "Presse du Golfe (Gulf News, Émirats) :",
+   "views.2.view": "le danger pour la navigation dans le Golfe est réel, quel que soit le responsable désigné ; les affirmations des Gardiens s'opposent à un démenti américain catégorique.",
+   "views.2.links.0.title": "La marine des Gardiens de la révolution affirme que trois pétroliers ont heurté des mines navales à Ormuz",
+   "links.0.title": "Guerre en Iran en direct : les États-Unis disent que l'Iran ment sur des pétroliers heurtant des mines à Ormuz",
+   "links.1.title": "Israël prépare une campagne pour appuyer le blocus américain de l'Iran, selon un reportage",
+   "links.2.title": "La marine des Gardiens de la révolution affirme que trois pétroliers ont heurté des mines navales à Ormuz",
    "place.label": "Détroit d'Ormuz",
-   "place.extra.0.label": "Ras Laffan",
-   "image.caption": "Un méthanier au terminal de GNL de Ras Laffan, au Qatar (2012)",
-   "stats.0.label": "Brent, −3,5 % le 23 décembre",
-   "stats.1.label": "pétroliers que l'Iran dit en feu",
-   "updates.0.text": "Mercredi, des drones ont touché trois pétroliers au large de Bassora, en Irak, et la version irakienne sur un éventuel arrêt de ses exportations de pétrole est contestée.",
-   "updates.1.text": "Tard mardi et tôt mercredi, l'Iran a déclaré que trois pétroliers avaient pris feu après avoir heurté des mines à l'est d'Ormuz ; un méthanier qatari a également été touché et le Brent a gagné 3,6 %.",
-   "updates.2.text": "Tôt mercredi, les Gardiens de la révolution ont porté à quatre Iraniens le bilan de la frappe en Irak et promis une « réponse décisive et dure », tandis qu'un pétrolier heurtait une mine près d'Ormuz et que les États-Unis neutralisaient un navire qui, selon eux, tentait de forcer leur blocus.",
-   "updates.3.text": "Mardi, l'Iran a imputé aux États-Unis la frappe de drone de Dhi Qar, des responsables américains l'auraient confirmée à Axios, et le chef de la sécurité de Téhéran a juré une « vengeance douloureuse ».",
-   "updates.4.text": "Lundi soir, une frappe de drone dans le sud de l'Irak a tué un commandant des Kataeb Hezbollah et trois Iraniens ; Bagdad a ordonné une enquête et Téhéran mène la sienne.",
-   "updates.5.text": "Lundi, les Gardiens de la révolution iraniens ont menacé les Émirats arabes unis de représailles après qu'un ancien commandant de l'armée de l'air émiratie a affirmé que ses appareils avaient frappé des cibles jusqu'à Téhéran pendant la guerre.",
-   "updates.6.text": "Lundi soir, les Gardiens de la révolution iraniens ont dit avoir tiré des missiles sur une batterie américaine Patriot de la base aérienne koweïtienne d'Ali Al Salem, et des sirènes ont retenti dans tout le Koweït.",
-   "updates.7.text": "Lundi soir, le gouvernement irakien a qualifié de « violation flagrante » la frappe sur l'autoroute qui a fait quatre morts, dont trois Iraniens, et ordonné une enquête, tandis que le consul d'Iran à Bassora confirmait la mort des Iraniens."
-  }
- },
- "russia-far-east-heating-failures": {
-  "src": "8926ce3b2fb5be4b",
-  "text": {
-   "where": "Russie",
-   "title": "Des pannes de chauffage privent 22 000 personnes de chaleur à Vladivostok, Blagovechtchensk déclare l'urgence",
-   "place.label": "Vladivostok",
-   "text": "Environ 22 000 personnes ont été privées de chauffage et d’eau chaude lundi à Vladivostok après deux pannes, selon le parquet. Blagovechtchensk a déclaré l’état d’urgence par -30 °C après trois jours d’avaries qui ont laissé sans chauffage plus de 130 immeubles, écoles et jardins d’enfants, rapporte le média en exil Meduza.",
-   "links.0.title": "Des milliers de personnes sans chauffage dans l’Extrême-Orient russe"
-  }
- },
- "nigeria-closes-niger-border-crossings": {
-  "src": "457925cb386fbcb2",
-  "text": {
-   "where": "Nigeria",
-   "title": "Le Nigeria ferme des postes frontaliers avec le Niger et crée une force opérationnelle à l'arrivée des Arabes expulsés",
-   "place.label": "Geidam, Yobe",
-   "text": "Le Nigeria a fermé certains postes-frontières avec le Niger et créé un groupe de travail frontalier face à l’arrivée des Arabes mahamid expulsés par Niamey. L’État de Yobe en a désormais recensé au moins 27 794."
-  }
- },
- "saipan-landfill-fire-disaster": {
-  "src": "9e7a254bb2993dcc",
-  "text": {
-   "where": "Îles Mariannes du Nord",
-   "place.label": "Saipan",
-   "text": "Le gouverneur des Mariannes du Nord, David Apatang, a déclaré l’état d’urgence le 18 décembre, une semaine après la découverte d’un feu à la décharge de Marpi. Il brûle dans les débris laissés par deux supertyphons, il n’y a pas de bouches d’incendie et le point d’eau le plus proche est à quatre kilomètres. S’il atteint la zone d’enfouissement, Saipan n’aura plus d’endroit où mettre ses déchets.",
-   "title": "Saipan déclare l’état d’urgence après un incendie dans la seule décharge de l’île",
-   "links.0.title": "Saipan déclare l’état d’urgence après l’incendie d’une décharge"
+   "place.extra.0.label": "Shinas",
+   "stats.0.label": "incidents de mines selon l'armée iranienne en deux jours",
+   "stats.1.label": "attaques contre des navires depuis le 28 févr. (AFP)",
+   "image.caption": "Vue satellite du détroit d'Ormuz et de la péninsule omanaise de Musandam (2018)",
+   "updates.0.text": "Jeudi, les Gardiens de la révolution iraniens ont porté à quatre le nombre de pétroliers en feu près d'Ormuz ; le Qatar a qualifié d'hostile la frappe contre son méthanier.",
+   "updates.1.text": "Mercredi, des drones ont touché trois pétroliers au large de Bassora, en Irak, et la version de l'Irak sur un éventuel arrêt de ses exportations de pétrole est contestée.",
+   "updates.2.text": "Mardi tard et mercredi tôt, l'Iran a dit que trois pétroliers avaient pris feu après avoir heurté des mines à l'est d'Ormuz ; un méthanier qatari a aussi été touché et le Brent a gagné 3,6 %.",
+   "updates.3.text": "Tôt mercredi, les Gardiens de la révolution ont porté à quatre Iraniens le bilan de la frappe en Irak et promis une « riposte décisive et sévère », tandis qu'un pétrolier heurtait une mine près d'Ormuz et que les États-Unis immobilisaient un navire qui, selon eux, forçait leur blocus.",
+   "updates.4.text": "Mardi, l'Iran a imputé aux États-Unis la frappe de drone de Dhi Qar, des responsables américains l'auraient confirmée à Axios, et le chef de la sécurité de Téhéran a juré une « vengeance douloureuse ».",
+   "updates.5.text": "Lundi soir, une frappe de drone dans le sud de l'Irak a tué un commandant du Kataeb Hezbollah et trois Iraniens ; Bagdad a ordonné une enquête et Téhéran mène la sienne.",
+   "updates.6.text": "Lundi, les Gardiens de la révolution iraniens ont menacé les Émirats de représailles après qu'un ancien commandant de l'armée de l'air émiratie a dit que ses avions avaient frappé des cibles jusqu'à Téhéran pendant la guerre.",
+   "updates.7.text": "Lundi soir, les Gardiens de la révolution iraniens ont dit avoir tiré des missiles sur une batterie Patriot américaine de la base aérienne d'Ali Al Salem, au Koweït, et les sirènes ont retenti dans tout le pays."
   }
  },
  "amaudruz-svp-ticket-row": {
@@ -344,26 +305,6 @@
    "where": "Presse colombienne",
    "title": "Qui règne dans le ciel",
    "text": "Une analyse d'*Infobae* soutient que les drones explosifs bon marché des groupes armés ont ravi à l'État la maîtrise de l'air et que les seuls bombardements ne la lui rendront pas ; de plus petits médias défendent la même thèse contre l'approche purement militaire du président De la Espriella."
-  }
- },
- "opinion.4": {
-  "src": "15e65731bc83e887",
-  "text": {
-   "field": "Ukraine · Politique",
-   "where": "Presse russe en exil",
-   "title": "« Iermak 2.0 » ?",
-   "text": "Dans une analyse relayée par *Meduza*, Carnegie Politika se demande si le chef du groupe parlementaire du parti au pouvoir, David Arakhamia, aujourd'hui visé par une enquête anticorruption, est devenu aussi puissant dans l'entourage de Zelensky que l'ancien chef de cabinet, et si cela menace le président."
-  }
- },
- "nigeria-gunmen-kill-24-abduct-40": {
-  "src": "c4833c55891de7b5",
-  "text": {
-   "where": "Nigeria",
-   "text": "Des hommes armés ont tué 24 villageois dans l'État de Zamfara, et plus de 40 personnes, pour la plupart des invités à un mariage, ont été enlevées dans l'État du Niger.",
-   "links.0.title": "Des hommes armés tuent au moins 24 personnes et en enlèvent des dizaines dans le nord-ouest du Nigeria",
-   "place.label": "Zamfara",
-   "title": "Des hommes armés tuent 24 personnes au Zamfara et en enlèvent 40 dans l’État du Niger, dont de nombreux invités d’un mariage",
-   "correction": "Un titre précédent situait les enlèvements au Zamfara ; ils ont eu lieu dans l’État du Niger."
   }
  },
  "peru-san-gaban-landslide-buses-23-dead": {
@@ -502,62 +443,6 @@
    "stats.0.label": "civils tués dans le Paktika, selon l'ONU",
    "stats.1.label": "personnes sur le site pakistanais, selon Kaboul",
    "updates.0.text": "Mercredi, le Pakistan a frappé la province afghane du Paktika, affirmant avoir tué 19 militants, tandis que Kaboul assure que 12 civils sont morts."
-  }
- },
- "krabi-trafficking-camp-rohingya-bangladeshis": {
-  "src": "44e703be9d130e31",
-  "text": {
-   "where": "Thaïlande · Krabi",
-   "why": "L'affaire révèle l'existence d'une filière de traite active à travers la mer d'Andaman.",
-   "place.label": "Krabi",
-   "title": "240 personnes secourues sur des îles au large de Krabi dans une enquête pour traite",
-   "text": "La police thaïlandaise a trouvé 240 personnes, dont des Rohingyas et des Bangladais, sur de petites îles au large de Krabi, après que deux Bangladais ont rejoint un village à la nage et dit avoir été détenus contre rançon pendant environ 75 jours. Un camp abandonné était clôturé de barbelés et de bambous. Selon un document de police consulté par Reuters, les captifs qui tentaient de s’enfuir étaient battus et certains des morts ont été jetés à la mer. Trois Thaïlandais sont visés par des mandats d’arrêt.",
-   "evidence": "À la une de The Nation et de journaux thaïlandais et bangladais ; Al Jazeera en a parlé depuis.",
-   "links.0.title": "Les autorités thaïlandaises secourent 240 personnes d’un réseau de traite présumé",
-   "links.1.title": "Un camp de trafiquants découvert sur une île de Krabi",
-   "whats_new": "Le nombre de personnes secourues est passé de 122 à 240."
-  }
- },
- "us-chip-curbs-nvidia-downgrade-selloff": {
-  "src": "9f8ca5334a4a29d3",
-  "text": {
-   "field": "Marchés · Technologie",
-   "where": "États-Unis",
-   "title": "Les valeurs des puces s'effondrent après la dégradation de la note de Nvidia par S&P",
-   "links.0.title": "Les valeurs de l'IA s'effondrent après l'adoption par le Congrès de vastes restrictions sur les puces destinées à la Chine",
-   "place.label": "New York",
-   "text": "Les fabricants de puces ont perdu 5,5 % et Nvidia 4,6 % mardi, après l’adoption par le Congrès de restrictions à l’exportation vers la Chine. S&P Global Ratings a aussi abaissé la note de crédit de Nvidia, invoquant des préoccupations de gouvernance et de réglementation."
-  }
- },
- "drc-bundibugyo-ebola-outbreak-13000-cases": {
-  "src": "1da054598b03be4e",
-  "text": {
-   "kicker": "Afrique · RD Congo · Ebola",
-   "status": "En cours",
-   "title": "Ebola se propage toujours au Congo, à raison de plus de 400 nouveaux cas par semaine",
-   "facts.0": "L’épidémie d’Ebola au Congo, déclarée en mai, avait atteint 13 392 cas confirmés et 6 710 décès au 15 décembre, et 3 782 personnes étaient guéries, selon le Centre européen de prévention et de contrôle des maladies (ECDC). Ses bulletins font état de 435 à 472 nouveaux cas lors de chacune des trois dernières semaines. L’ECDC estime que l’ampleur réelle est probablement plus grande.",
-   "facts.1": "Les contacts sont moins bien suivis : 74,4 % le 15 décembre, contre une moyenne de 81 % au cours des trois semaines précédant le 2 décembre, en partie parce que des agents de la riposte sont en grève au Nord-Kivu. Le directeur général de l’OMS, Tedros Adhanom Ghebreyesus, a déclaré que la violence est la principale raison de la gravité de l’épidémie et a fait état de 138 attaques contre des soignants ; un bulletin de l’OMS en recense 125 vérifiées au 17 décembre.",
-   "views.0.who": "OMS (via AP) :",
-   "views.0.view": "place l’insécurité au premier plan : chaque attaque contre des soignants, dit-elle, donne l’avantage au virus, et elle demande des trêves aux groupes armés.",
-   "views.0.links.0.title": "Le chef de l’OMS avertit que la violence pourrait prolonger l’épidémie d’Ebola au Congo jusqu’à ce que vaccins et traitements soient prêts",
-   "views.1.who": "Agence sanitaire européenne (ECDC) :",
-   "views.1.view": "ne compte que les cas confirmés, note que les données congolaises sont encore en cours d’examen et estime que l’épidémie réelle est probablement plus vaste.",
-   "views.1.links.0.title": "Épidémie de maladie à virus Ebola due au virus Bundibugyo – Plusieurs pays – 2026",
-   "links.0.title": "Le chef de l’OMS avertit que la violence pourrait prolonger l’épidémie d’Ebola au Congo jusqu’à ce que vaccins et traitements soient prêts",
-   "links.1.title": "Épidémie de maladie à virus Ebola due au virus Bundibugyo – Plusieurs pays – 2026",
-   "links.2.title": "Bulletin d’information sur les flambées épidémiques : maladie à virus Bundibugyo",
-   "links.3.title": "Le Kenya achève 42 jours sans nouveau cas d’Ebola",
-   "place.label": "Ituri et Nord-Kivu",
-   "stats.0.label": "cas confirmés au 15 déc. (ECDC)",
-   "stats.1.label": "morts (ECDC)",
-   "stats.2.label": "guéris (ECDC)",
-   "trend.text": "435 à 472 nouveaux cas par semaine, sans net ralentissement",
-   "trend.what": "Nouveaux cas confirmés d’Ebola en RD Congo, par semaine",
-   "image.caption": "Bunia, en RDC, vue du ciel, en regardant au nord vers le quartier de Nyakasanza (2006)",
-   "facts.2": "Ailleurs dans la région, le soulagement est là. Mercredi, le Kenya a déclaré son épidémie terminée après 42 jours sans nouveau cas ; sept de ses neuf patients ont guéri. Trois essais de vaccins et de traitements sont en cours, et les premiers résultats sur les vaccins sont attendus début 2027.",
-   "whats_new": "Mercredi, le Kenya a déclaré terminée son épidémie d’Ebola après 42 jours sans nouveau cas.",
-   "updates.0.text": "Mercredi, le Kenya a achevé 42 jours sans nouveau cas d’Ebola, a annoncé le bureau Afrique de l’OMS.",
-   "updates.1.text": "Lundi, le chef de l’OMS a déclaré que la violence pourrait prolonger l’épidémie jusqu’à ce que vaccins et traitements soient prêts."
   }
  },
  "cuba-us-drills-guantanamo": {
@@ -732,26 +617,6 @@
    "links.1.title": "Séisme de Huining : la vie quotidienne reprend dans les préfabriqués",
    "links.2.title": "Les habitants de Qinglong s'installent dans des préfabriqués pour l'hiver",
    "place.label": "Huining"
-  }
- },
- "week.11": {
-  "src": "56e002c71a3aad92",
-  "text": {
-   "where": "Vaud",
-   "text": "Fin du délai de 30 jours pour recourir contre les plans du domaine skiable d'Isenau"
-  }
- },
- "israel-tel-aviv-protest-eisenkot-government-clashes": {
-  "src": "b462bd31f09aecd6",
-  "text": {
-   "where": "Israël",
-   "title": "Des milliers de manifestants à Tel-Aviv contre le nouveau gouvernement israélien ; 43 policiers blessés, 45 arrestations",
-   "links.0.title": "Des dizaines de blessés lors de la plus grande manifestation à ce jour en Israël contre le nouveau gouvernement",
-   "links.1.title": "Des milliers de personnes réunies pour la plus grande manifestation en Israël depuis l’entrée en fonction du premier ministre Eisenkot",
-   "place.label": "Tel-Aviv",
-   "image.caption": "Le quartier d’affaires de Sarona, à Tel-Aviv, en Israël",
-   "text": "Samedi 19 décembre, des milliers de personnes ont manifesté à Tel-Aviv contre le gouvernement du premier ministre Gadi Eisenkot, formé une dizaine de jours plus tôt. Selon la police, 43 agents ont été blessés et 45 personnes arrêtées après que des manifestants ont bloqué la principale autoroute et jeté des pierres. Le chef de l’opposition, Benyamin Nétanyahou, qui juge le gouvernement illégitime, s’est exprimé en direct par vidéo et a appelé à un nouveau rassemblement samedi ; Eisenkot a appelé au calme.",
-   "correction": "Une version précédente datait le rassemblement du 20 décembre ; il a eu lieu le samedi 19 décembre."
   }
  },
  "spain-cortes-constituted-pp-vox-mesa-deal": {
@@ -1459,25 +1324,26 @@
   }
  },
  "malaysia-umno-quits-anwar-government": {
-  "src": "145a57db807e2350",
+  "src": "7a6d22b2421c316f",
   "text": {
    "kicker": "Asie · Malaisie",
    "status": "En cours",
-   "title": "Le principal partenaire du gouvernement malaisien dit quitter la coalition d'Anwar ; le roi demande des lettres de démission",
-   "facts.0": "Le Barisan Nasional, dirigé par l'UMNO et Zahid Hamidi, a annoncé le lundi 21 décembre qu'il avait perdu confiance dans le Premier ministre Anwar Ibrahim et que ses ministres et vice-ministres démissionneraient. L'UMNO veut la dissolution du Parlement et de nouvelles élections. L'annonce est tombée quelques heures après qu'Anwar a remplacé Zahid au poste de vice-Premier ministre par Mohamed Khaled Nordin, de l'UMNO.",
-   "facts.1": "Anwar affirme qu'il garde une confortable majorité, avec l'appui de 13 députés de l'opposition et indépendants, mais sans le BN il n'a pas les deux tiers requis pour modifier la Constitution. Reçu mardi par le roi Sultan Ibrahim, il a suspendu les changements au gouvernement : le roi lui a conseillé d'attendre des démissions écrites, certains ministres lui ayant dit qu'ils resteraient. Mercredi, le BN a assuré que tous étaient partis, mais le gouvernement disait n'avoir reçu aucune lettre. Les prochaines élections doivent avoir lieu d'ici février 2028.",
-   "marks.0.words": "garde une confortable majorité",
-   "marks.0.note": "Anwar dit que sa majorité est solide ; l'UMNO dit lui avoir retiré sa confiance et veut de nouvelles élections. Les articles ne donnaient aucun décompte de sièges confirmé.",
-   "views.0.who": "UMNO / Barisan Nasional :",
-   "views.0.view": "disent que le retrait est définitif et demandent à Anwar de dissoudre le Parlement ; Zahid estime que les accusations d'Anwar sur un complot visant à renverser le gouvernement détournent l'attention.",
-   "views.0.links.0.title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-   "views.1.who": "Gouvernement d'Anwar (The Star) :",
-   "views.1.view": "dit que l'accord d'union obligeait le BN à soutenir le gouvernement pendant les cinq ans et que la rupture permet d'accélérer les réformes contre la corruption et la criminalité financière.",
-   "views.1.links.0.title": "PM: No resignation letters yet",
-   "links.0.title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-   "links.1.title": "PM: No resignation letters yet",
-   "links.2.title": "PM: Cabinet reshuffle on hold, some Umno ministers agreed to continue service",
-   "place.label": "Kuala Lumpur"
+   "title": "Le principal partenaire du gouvernement malaisien dit avoir quitté la coalition d'Anwar ; le roi conseille d'attendre des démissions écrites",
+   "facts.0": "Barisan Nasional, mené par l'Umno et Zahid Hamidi, a annoncé le lundi 21 décembre avoir perdu confiance dans le Premier ministre Anwar Ibrahim et que ses ministres et vice-ministres démissionneraient. L'Umno veut la dissolution du Parlement pour de nouvelles élections. L'annonce est intervenue quelques heures après qu'Anwar a remplacé Zahid au poste de vice-Premier ministre par Mohamed Khaled Nordin, de l'Umno.",
+   "facts.1": "Anwar affirme qu'il conserve une confortable majorité, soutenue par 13 députés de l'opposition et indépendants, mais sans le BN il n'a pas les deux tiers requis pour amender la Constitution. Après avoir vu le roi Sultan Ibrahim mardi, il a suspendu les changements au sein du cabinet : le roi lui a conseillé d'attendre des démissions écrites, car certains ministres lui avaient dit qu'ils resteraient. Mercredi, le BN a dit que tous étaient partis, mais le gouvernement a déclaré qu'aucune lettre n'était arrivée. Les prochaines élections doivent avoir lieu d'ici février 2028.",
+   "marks.0.words": "conserve une confortable majorité",
+   "marks.0.note": "Anwar dit que sa majorité est solide ; l'Umno dit avoir retiré sa confiance et veut de nouvelles élections. Les reportages n'ont pas fourni de décompte confirmé des sièges.",
+   "views.0.who": "Umno / Barisan Nasional :",
+   "views.0.view": "disent que le retrait est définitif et appellent Anwar à dissoudre le Parlement ; Zahid dit que les propos d'Anwar sur un complot visant à renverser le gouvernement détournent l'attention.",
+   "views.0.links.0.title": "Une coalition politique clé retire son soutien au Premier ministre malaisien Anwar Ibrahim",
+   "views.1.who": "Gouvernement Anwar (The Star) :",
+   "views.1.view": "dit que l'accord d'union liait le BN pour tout le mandat de cinq ans et que la rupture lui permet d'accélérer les réformes contre la corruption et la criminalité financière.",
+   "views.1.links.0.title": "Le Premier ministre : pas encore de lettres de démission",
+   "links.0.title": "Une coalition politique clé retire son soutien au Premier ministre malaisien Anwar Ibrahim",
+   "links.1.title": "Le Premier ministre : pas encore de lettres de démission",
+   "links.2.title": "Le Premier ministre : le remaniement est suspendu, certains ministres de l'Umno ont accepté de continuer à servir",
+   "place.label": "Kuala Lumpur",
+   "correction": "Un titre précédent disait que le roi avait demandé des lettres de démission ; Anwar a dit que le roi avait conseillé d'attendre les lettres officielles, qui n'étaient pas arrivées."
   }
  },
  "lausanne-villa-demolition-appeal": {
@@ -1702,14 +1568,14 @@
   }
  },
  "nairobi-roundabout-fifty-churches": {
-  "src": "124fc7f04ebda9f1",
+  "src": "209b2a0d80399dc0",
   "text": {
    "kicker": "Afrique de l'Est · Kenya",
-   "title": "Cinquante églises sur un rond-point de Nairobi",
-   "facts.0": "Evelyne Mwende vend des légumes sur un rond-point de Nairobi qui abrite une cinquantaine d'églises. Beaucoup sont des cabanes peintes en tôle ondulée, sur un îlot de Waiyaki Way, l'un des axes les plus fréquentés de la ville. « Chaque église a sa propre musique, mais cela ne dérange personne », a-t-elle dit à la BBC.",
-   "facts.1": "Près de 60 foyers vivent entre elles. Morris Bright, un catholique qui tient un commerce sur place, paie 2 000 shillings de loyer. Aller aux toilettes coûte dix shillings ; Geoffrey Lugaka, un pasteur qui a été agent de sécurité, en a construit qui sont gratuites. Aujourd'hui, la route est en cours d'élargissement. Des églises ont déjà été abattues, et ses toilettes pourraient disparaître aussi. Le rond-point est fermé à la circulation jusqu'en février. « Nous n'avons nulle part où aller », dit Alfred Lunganyi, qui y a fondé son église il y a cinq ans.",
+   "title": "Cinquante églises sur un seul rond-point de Nairobi",
+   "facts.0": "Evelyne Mwende vend des légumes sur un rond-point de Nairobi qui abrite une cinquantaine d'églises, souvent des cabanes de tôle peintes sur un îlot de la très fréquentée Waiyaki Way. « Chaque église a sa propre musique, mais personne n'y trouve à redire », a-t-elle dit à la BBC.",
+   "facts.1": "Près de 60 foyers vivent entre elles. Aujourd'hui, la route est élargie et certaines églises ont déjà été démolies. « Nous n'avons nulle part où aller », dit Alfred Lunganyi, qui y a fondé son église il y a cinq ans.",
    "links.0.title": "Le rond-point de Nairobi qui abrite 50 églises",
-   "links.1.title": "Au rond-point « Kosovo » d'Uthiru, où églises et maisons se disputent l'espace",
+   "links.1.title": "Au rond-point « Kosovo » d'Uthiru, églises et logements se disputent l'espace",
    "place.label": "Uthiru, Nairobi"
   }
  },
@@ -1750,6 +1616,364 @@
    "links.0.title": "Les jaguars ne sont pas aussi solitaires qu'on le croyait, révèle une étude dans le Pantanal",
    "links.1.title": "Dans le Pantanal brésilien, riche en proies, les jaguars révèlent un côté étonnamment social",
    "place.label": "Nord du Pantanal"
+  }
+ },
+ "sudan-ethiopia-border-drones-gedaref": {
+  "src": "cbff32322bed5383",
+  "text": {
+   "kicker": "Afrique de l'Est · Guerre au Soudan",
+   "status": "En cours",
+   "title": "Le Soudan affirme que des drones venus d'Éthiopie ont frappé le Gedaref, tandis qu'Abiy met en garde les FSR à la frontière",
+   "dek": "Une guerre qui a fait plus de 200 000 morts risque d'entraîner le deuxième pays le plus peuplé d'Afrique.",
+   "facts.0": "L'armée soudanaise affirme que des drones lancés depuis l'Éthiopie ont tiré des missiles sur Basinda et Doka, dans l'État du Gedaref, les 22 et 23 décembre, après des frappes antérieures sur la ville de Gedaref, et qu'un autre a touché l'État du Nil Bleu. Elle « se réserve le droit de riposter ».",
+   "facts.1": "Jeudi, le Premier ministre éthiopien, Abiy Ahmed, a déclaré que son pays était neutre, qu'il ne laisserait pas son territoire servir à des attaques et a averti les paramilitaires des Forces de soutien rapide (FSR) de rester à distance de la frontière ; il a proposé d'accueillir des pourparlers. Son conseiller a accusé l'armée soudanaise d'attaquer l'Éthiopie. L'agence des Nations unies pour les migrations indique que 378 000 personnes ont été déracinées dans le Nil Bleu cette année, soit 51 % de plus en deux semaines.",
+   "contrast.0.who": "L'armée soudanaise",
+   "contrast.0.says": "Des drones lancés depuis l'Éthiopie ont frappé le Gedaref et le Nil Bleu ; elle pourrait riposter",
+   "contrast.1.who": "L'Éthiopie",
+   "contrast.1.says": "Elle est neutre, interdit toute attaque depuis son sol et dit être attaquée par l'armée soudanaise",
+   "views.0.who": "Presse soudanaise (Sudan Tribune, indépendante) :",
+   "views.0.view": "le conseiller de Burhan affirme que l'Éthiopie héberge des combattants des FSR, mais que le Soudan « ne cherche pas la guerre ».",
+   "views.0.links.0.title": "Le Soudan affirme que des drones venus d'Éthiopie ont frappé le Gedaref et se réserve le droit de riposter",
+   "views.1.who": "Presse financée par l'État qatari (Al Jazeera English) :",
+   "views.1.view": "Abiy propose une médiation et dit que l'Éthiopie est neutre ; son camp qualifie l'armée soudanaise d'agresseur.",
+   "views.1.links.0.title": "Abiy, le Premier ministre éthiopien, met en garde les paramilitaires des FSR : qu'ils restent loin de la frontière",
+   "views.2.who": "Presse égyptienne (Ahram Online, propriété de l'État) :",
+   "views.2.view": "la montée en puissance militaire menace la sécurité de l'Égypte elle-même, et les voisins du Soudan ne doivent pas y armer des milices, avertit Le Caire.",
+   "views.2.links.0.title": "Le renforcement militaire à la frontière entre le Soudan et l'Éthiopie fait craindre une guerre élargie",
+   "links.0.title": "Le Soudan affirme que des drones venus d'Éthiopie ont frappé le Gedaref et se réserve le droit de riposter",
+   "links.1.title": "Abiy, le Premier ministre éthiopien, met en garde les paramilitaires des FSR : qu'ils restent loin de la frontière",
+   "links.2.title": "Le renforcement militaire à la frontière entre le Soudan et l'Éthiopie fait craindre une guerre élargie",
+   "place.label": "Gedaref",
+   "place.extra.0.label": "Nil Bleu",
+   "stats.0.label": "déracinés dans l'État du Nil Bleu en 2026 (OIM)",
+   "stats.1.label": "missiles tirés sur Basinda et Doka, 22-23 déc. (armée)",
+   "timeline.0.text": "Khartoum rappelle son ambassadeur à Addis-Abeba après les attaques de drones",
+   "timeline.1.text": "Le Soudan affirme que des combattants des FSR se massent sur le sol éthiopien",
+   "timeline.2.text": "Des drones frappent Basinda et Doka, dans l'État du Gedaref",
+   "timeline.3.text": "Abiy met en garde les FSR à la frontière et propose des pourparlers"
+  }
+ },
+ "bangladesh-fortifies-border-hasina-window": {
+  "src": "0f1de1843ba8a0f3",
+  "text": {
+   "kicker": "Asie du Sud · Bangladesh",
+   "status": "Fenêtre du 25 au 27 déc.",
+   "title": "Le Bangladesh fortifie sa frontière avec l'Inde alors que s'ouvre la fenêtre de retour de Hasina",
+   "facts.0": "Les gardes-frontières du Bangladesh ont renforcé la frontière indienne alors que s'ouvre la fenêtre du 25 au 27 décembre dans laquelle l'ex-Première ministre exilée Sheikh Hasina a dit pouvoir rentrer ; ils ont tiré deux salves sur un drone indien près de Mujibnagar mercredi. Des milliers de partisans du BNP, au pouvoir, certains armés de bâtons, ont défilé à Benapole, et un ministre a annoncé des « opérations de ratissage » contre quiconque dirait qu'elle arrive.",
+   "facts.1": "Hasina, condamnée à mort par contumace, vit en Inde depuis 2024 ; Dacca lui refuse un passeport, et l'Inde dit que seul le Bangladesh peut lui délivrer des documents de voyage.",
+   "views.0.who": "Gouvernement bangladais et BNP (TBS) :",
+   "views.0.view": "Rizvi, du BNP, dit qu'elle ne peut s'attendre à un « accueil en grande pompe » et doit purger sa peine ; le ministre de l'Information qualifie la campagne de bluff politique.",
+   "views.0.links.0.title": "Hasina ne peut s'attendre à un accueil en grande pompe si elle rentre : Rizvi",
+   "views.1.who": "Presse indépendante bangladaise (The Daily Star) :",
+   "views.1.view": "les défilés armés de bâtons et les patrouilles de miliciens risquent de provoquer des violences ; l'ampleur du déploiement n'est pas vérifiée.",
+   "views.1.links.0.title": "Les BGB fortifient la frontière",
+   "views.2.who": "Presse indienne (ThePrint) :",
+   "views.2.view": "la Ligue Awami dit que la répression contre ses partisans a forcé le plan de retour, après l'échec d'un come-back promis en décembre.",
+   "views.2.links.0.title": "Le retour du Jour de la Victoire ne s'est pas concrétisé ; Hasina vise désormais la fenêtre du 25 au 27 décembre",
+   "views.3.who": "Gouvernement indien (via Prothom Alo) :",
+   "views.3.view": "dit que seule Dacca peut lui délivrer un document de voyage et appelle à la retenue après des tirs meurtriers lors de manifestations à Gopalganj et Madaripur.",
+   "views.3.links.0.title": "Le ministère indien des Affaires étrangères sur le document de voyage de Hasina",
+   "links.0.title": "Les BGB fortifient la frontière",
+   "links.1.title": "L'Inde ne voudrait pas que son sol serve à déstabiliser le Bangladesh",
+   "links.2.title": "Le retour du Jour de la Victoire ne s'est pas concrétisé ; Hasina vise désormais la fenêtre du 25 au 27 décembre",
+   "place.label": "Benapole",
+   "stats.0.label": "de frontière sous la garde d'environ 23 bataillons des BGB",
+   "stats.1.label": "salves tirées sur un drone indien, 23 déc.",
+   "image.caption": "Camions garés dans une rue de Benapole, ville frontalière du Bangladesh"
+  }
+ },
+ "us-chip-export-bill-china-countermeasures": {
+  "src": "4697831f70ffee76",
+  "text": {
+   "kicker": "Monde · États-Unis–Chine",
+   "status": "Décision d'ici le 2 janv. environ",
+   "title": "Trump hésite sur des restrictions sur les puces adoptées 331 voix contre 0 par le Congrès, alors que Pékin menace de représailles",
+   "facts.0": "Des contrôles à l'exportation adoptés à l'unanimité par le Sénat et par 331 voix contre 0 à la Chambre interdiraient à la Chine les puces d'IA les plus avancées et obligeraient des alliés comme les Pays-Bas et le Japon à limiter les ventes d'outils de fabrication de puces. Interrogé sur sa signature, Trump a répondu « on verra » et averti que le texte pourrait nuire aux fabricants américains de puces ; les valeurs des puces ont reculé mardi.",
+   "facts.1": "Le ministère chinois du Commerce affirme que Pékin prendra des contre-mesures si le projet va à son terme. Le Congrès s'achève le 3 janvier, si bien que Trump pourrait laisser le texte mourir sans le signer. L'UE et le Japon l'ont eux aussi critiqué.",
+   "views.0.who": "Presse d'État chinoise (Global Times) :",
+   "views.0.view": "qualifie le projet d'hégémonie déguisée en sécurité et dit que la Chine protégera ses entreprises.",
+   "views.0.links.0.title": "La Chine s'oppose au projet de loi américain sur le contrôle des exportations de puces",
+   "views.1.who": "Presse néerlandaise (De Telegraaf, conservatrice) :",
+   "views.1.view": "estime que Washington va trop loin en décidant ce que l'Europe peut vendre à la Chine ; ASML est un leader mondial, pas un partenaire subalterne.",
+   "views.1.links.0.title": "Éditorial : la restriction américaine visant ASML va un cran trop loin",
+   "views.2.who": "Presse allemande (FAZ, conservatrice) :",
+   "views.2.view": "dit que les contrôles violent le droit international et coûtent des milliards aux entreprises européennes, et que Bruxelles doit répondre de manière unie.",
+   "views.2.links.0.title": "Les États-Unis forcent l'Europe à des contrôles à l'exportation contre la Chine : Bruxelles doit agir",
+   "views.3.who": "Presse américaine (Reuters) :",
+   "views.3.view": "Trump a défendu Nvidia et son patron, et le projet figurait parmi les derniers actes d'un Congrès que les démocrates reprennent en janvier.",
+   "views.3.links.0.title": "Trump répond « on verra » quand on lui demande s'il signera le projet de loi sur les exportations de puces d'IA",
+   "links.0.title": "Trump répond « on verra » quand on lui demande s'il signera le projet de loi sur les exportations de puces d'IA",
+   "links.1.title": "Le projet de loi sur les exportations de puces, adopté 331 voix contre 0, peut mourir sans signature si Trump le reçoit après mardi",
+   "links.2.title": "La Chine menace de contre-mesures face aux restrictions américaines sur les puces essentielles",
+   "place.label": "Pékin",
+   "chart.title": "Valeurs des puces, 22 déc.",
+   "chart.bars.0.label": "AMD",
+   "chart.bars.1.label": "Nvidia",
+   "chart.bars.2.label": "Indice des puces",
+   "chart.bars.3.label": "Broadcom"
+  }
+ },
+ "gaza-aid-trucks-below-quota": {
+  "src": "3eaee6ff45dc49db",
+  "text": {
+   "kicker": "Moyen-Orient · Gaza",
+   "status": "Nouveau",
+   "title": "Selon des chiffres israéliens, l'aide à Gaza est inférieure d'un tiers au quota convenu",
+   "facts.0": "Moins de 400 camions d'aide par jour entrent à Gaza, contre 600 requis par le plan de cessez-le-feu négocié par les États-Unis, et les livraisons sont restées sous les deux tiers de l'objectif pendant la plus grande partie de mai à novembre, selon des données de l'armée israélienne rapportées par Haaretz. Israël tient environ 70 % du territoire, contre 53 % autorisés par le plan.",
+   "facts.1": "Plus de 1 700 Palestiniens, dont 387 enfants, ont été tués depuis le cessez-le-feu d'octobre 2025, et des nourrissons sont morts de froid dans les camps de tentes ce mois-ci. Le Premier ministre Gadi Eisenkot s'est réengagé en faveur du plan en 20 points mais dit qu'Israël reprendra sa campagne si le Hamas ne désarme pas.",
+   "views.0.who": "Presse saoudienne (Arab News) :",
+   "views.0.view": "Israël étrangle l'aide en violation du plan négocié par Washington.",
+   "views.0.links.0.title": "Gaza face à une crise de l'aide alors qu'Israël limite les livraisons à moins de 400 camions par jour",
+   "views.1.who": "Presse israélienne (Times of Israel) :",
+   "views.1.view": "Eisenkot s'en tient au plan, mais seulement si le Hamas désarme, tout en apaisant les manifestations nocturnes dans son pays.",
+   "views.1.links.0.title": "Liveblog, 24 décembre 2026",
+   "links.0.title": "Gaza face à une crise de l'aide alors qu'Israël limite les livraisons à moins de 400 camions par jour",
+   "links.1.title": "Liveblog, 24 décembre 2026",
+   "place.label": "Gaza",
+   "chart.title": "Camions d'aide par jour",
+   "chart.bars.0.label": "Requis",
+   "chart.bars.1.label": "Entrés"
+  }
+ },
+ "us-cuba-strike-planning-warnings": {
+  "src": "aca532914a03c1d1",
+  "text": {
+   "kicker": "Caraïbes · Cuba",
+   "status": "En cours",
+   "title": "Les États-Unis intensifient la planification de frappes contre Cuba ; Moscou met en garde contre des « mesures hâtives »",
+   "facts.0": "Des responsables américains intensifient la planification de frappes possibles contre Cuba, peut-être visant sa flotte de drones, rapporte le New York Times, tandis que des centaines de Marines et de forces spéciales se dirigent vers Guantánamo ; le jour de l'An a été évoqué comme date. Trump n'a pris aucune décision.",
+   "facts.1": "Le vice-ministre russe des Affaires étrangères a mis Washington en garde contre des « mesures hâtives », et le secrétaire général de l'ONU, António Guterres, s'est dit profondément préoccupé par la dégradation des soins de santé sur l'île. La Havane dit qu'elle défendra sa souveraineté mais reste ouverte au dialogue.",
+   "views.0.who": "Presse de gauche mexicaine (La Jornada) :",
+   "views.0.view": "la planification est une agression illégitime visant un changement de régime.",
+   "views.0.links.0.title": "Le Pentagone et Mar-a-Lago planifient en secret une attaque contre Cuba",
+   "views.1.who": "Presse américaine (New York Times) :",
+   "views.1.view": "des frappes aériennes sont jugées plus probables qu'un raid comme la capture de Maduro en janvier.",
+   "views.1.links.0.title": "Les États-Unis intensifient la planification de frappes possibles contre Cuba",
+   "views.2.who": "Gouvernement cubain (via EFE, Hürriyet) :",
+   "views.2.view": "dit que Cuba ne renoncera pas à sa souveraineté et accuse Washington d'une « obsession malsaine ».",
+   "views.2.links.0.title": "Trump pourrait approuver une action militaire à Cuba ce mois-ci, selon un reportage",
+   "views.3.who": "Presse américaine centriste (Newsweek) :",
+   "views.3.view": "les démocrates, qui prennent le Congrès en janvier, s'opposent à une attaque, ce qui, selon certains responsables, pourrait hâter une décision.",
+   "views.3.links.0.title": "Frappe américaine sur Cuba ? Les tensions montent",
+   "links.0.title": "Les États-Unis intensifient la planification de frappes possibles contre Cuba",
+   "links.1.title": "La Russie met en garde les États-Unis contre des mesures hâtives sur Cuba",
+   "links.2.title": "Frappe américaine sur Cuba ? Les tensions montent",
+   "place.label": "Cuba",
+   "place.extra.0.label": "Guantánamo",
+   "timeline.0.text": "The Atlantic : l'opération contre Cuba attend l'approbation de Trump",
+   "timeline.1.text": "NYT : la planification des frappes s'intensifie",
+   "timeline.2.text": "La Russie met en garde les États-Unis ; Guterres exprime sa préoccupation",
+   "image.caption": "Vue aérienne du Bulkeley Hall, quartier général de la base navale de Guantánamo Bay, Cuba (2010)"
+  }
+ },
+ "putin-patriotic-upbringing-all-ages": {
+  "src": "5ee1cf09ef5cbad9",
+  "text": {
+   "kicker": "Europe · Russie",
+   "status": "Nouveau",
+   "title": "Poutine ordonne une éducation patriotique pour les Russes de tous âges",
+   "facts.0": "Vladimir Poutine a exhorté jeudi le Parlement à adopter une loi sur « l'éducation et l'instruction civique ». Un projet du Kremlin consulté par Vedomosti étend l'éducation patriotique à tous les âges, dès la maternelle, oblige les employeurs à inculquer le patriotisme à leur personnel et fixe pour 2030 un objectif de 95 % pour un indice d'« éducation patriotique ». La Douma examine aussi un projet de loi permettant à Poutine de réglementer par décret l'informatique et les communications.",
+   "views.0.who": "Presse russe en exil (The Moscow Times) :",
+   "views.0.view": "voit dans cette campagne l'État s'immisçant dans les lieux de travail et la vie privée, parallèlement à des pouvoirs « totaux » par décret sur internet.",
+   "views.0.links.0.title": "Poutine exige une éducation patriotique pour les Russes de tous âges",
+   "views.1.who": "Presse économique russe (Vedomosti) :",
+   "views.1.view": "le projet est un programme administratif assorti d'objectifs chiffrés à mesurer et à rapporter.",
+   "views.1.links.0.title": "Comment Pachinian et Loukachenko se sont opposés",
+   "links.0.title": "Poutine exige une éducation patriotique pour les Russes de tous âges",
+   "links.1.title": "La Douma décide de donner à Poutine des pouvoirs totaux pour réglementer l'informatique et les communications",
+   "place.label": "Moscou",
+   "stats.0.label": "objectif de l'indice d'« éducation patriotique » pour 2030",
+   "stats.1.label": "de projets culturels pour promouvoir les « valeurs traditionnelles »"
+  }
+ },
+ "santarem-amazon-smoke-emergency": {
+  "src": "9f10716f3b7f205d",
+  "text": {
+   "where": "Brésil · Pará",
+   "title": "La fumée des incendies d'Amazonie place 148 communes en état d'urgence",
+   "text": "Les autorités fédérales reconnaissent des situations d'urgence liées aux incendies ou à la sécheresse dans 148 communes de l'Amazonas, du Pará et de l'Amapá. La fumée a recouvert Santarém, qui a déclaré une urgence sanitaire et annulé ses festivités de fin d'année ; plus de 1 100 pompiers et 17 aéronefs sont déployés.",
+   "why": "Des incendies liés à la sécheresse étouffent une ville de 330 000 habitants durant le mois de saison des pluies où ils devraient être éteints.",
+   "evidence": "En tête des médias régionaux brésiliens et de Folha les 22-24 décembre ; aucun reportage de Reuters, AP, BBC ou Al Jazeera English trouvé.",
+   "links.0.title": "Avec 148 communes en état d'urgence dans le Nord, le gouvernement poursuit la lutte contre les incendies",
+   "place.label": "Santarém",
+   "image.caption": "La cathédrale de Santarém, Pará (2007)"
+  }
+ },
+ "chad-lake-chad-force-general-arrested": {
+  "src": "9be9bd3a4e86498e",
+  "text": {
+   "where": "Tchad",
+   "title": "Le Tchad arrête le commandant adjoint de la force du lac Tchad",
+   "text": "Les renseignements militaires ont arrêté le général Brahim Oki Dagache, commandant adjoint de la Force multinationale mixte qui combat Boko Haram, le 22 décembre, sans donner de motif. Alwihda Info, citant des sources sécuritaires, dit qu'il avait critiqué des frappes aériennes et de drones tchadiennes qui pourraient avoir touché des civils à Miski, dans le Tibesti, où l'armée combat depuis octobre un groupe local d'autodéfense à propos de l'or ; le gouvernement n'a pas répondu à RFI.",
+   "why": "L'arrestation touche la force régionale contre Boko Haram et une guerre peu rapportée dans l'extrême nord du Tchad.",
+   "evidence": "Relayé par Alwihda Info et RFI le 24 décembre ; aucun reportage de Reuters, AP, BBC ou Al Jazeera English trouvé.",
+   "links.0.title": "Tchad : le commandant adjoint de la FMM arrêté",
+   "place.label": "Miski, Tibesti",
+   "place.extra.0.label": "Lac Tchad"
+  }
+ },
+ "algeria-tebboune-national-dialogue-parties": {
+  "src": "f4b1a1404c905899",
+  "text": {
+   "where": "Algérie",
+   "title": "Tebboune ouvre un dialogue à huis clos avec 13 partis",
+   "text": "Le président algérien a reçu 13 dirigeants de partis jeudi 24 décembre, dont ceux du RCD d'opposition, qui avait boycotté le dernier cycle en 2024, du FFS, du MSP islamiste et du Parti des travailleurs de Louisa Hanoune, pour discuter des pouvoirs des assemblées locales, du financement public des partis et de la situation nationale. Rien n'a été annoncé. Le même jour, le ministre israélien des Affaires étrangères a dit à des médias marocains que l'Algérie était devenue « une zone d'influence iranienne », ce que la presse algérienne a lu comme un front israélo-marocain contre Alger.",
+   "why": "C'est la première ouverture de ce type à l'opposition depuis plus de deux ans, dans un contexte de tension avec le Maroc.",
+   "evidence": "En tête de TSA Algérie le 24 décembre ; introuvable chez Reuters, l'AFP, la BBC ou Le Monde.",
+   "links.0.title": "Tebboune lance un dialogue politique pour consolider le front intérieur",
+   "links.1.title": "Israël : Yair Lapid attaque l'Algérie et soutient le Maroc",
+   "place.label": "Alger"
+  }
+ },
+ "japan-cabinet-record-budget-2027": {
+  "src": "b7859f69d2a2eb95",
+  "text": {
+   "field": "Finances publiques",
+   "where": "Japon",
+   "title": "Le Japon adopte un budget record de 151 700 milliards de yens",
+   "text": "Le cabinet a approuvé vendredi un budget de 937 milliards de dollars pour l'exercice débutant en avril, avec des sommes record pour la défense (13 400 milliards de yens) et le service de la dette (34 700 milliards de yens) à mesure que les taux montent ; les nouvelles émissions d'obligations restent juste sous 40 000 milliards de yens. Le Parlement doit encore l'adopter.",
+   "links.0.title": "Le gouvernement japonais approuve un budget record pour l'exercice 2027",
+   "image.caption": "Le bâtiment de la Diète nationale à Tokyo (2019)",
+   "place.label": "Tokyo"
+  }
+ },
+ "brent-steady-oman-tanker-hit": {
+  "src": "23ee83bdb752da62",
+  "text": {
+   "field": "Matières premières",
+   "where": "Monde",
+   "title": "Le Brent reste proche de 91 dollars alors que les attaques atteignent les eaux omanaises",
+   "text": "Le Brent a gagné 0,2 % à 90,80 dollars dans la courte séance de jeudi après une baisse de 3,5 %, alors qu'un projectile a touché un pétrolier au large de Sohar et que le Koweït a tiré sur des drones.",
+   "links.0.title": "Le Brent stable alors qu'un pétrolier est touché au large d'Oman et que le Koweït intercepte des drones",
+   "line.title": "Brut Brent, dollars le baril",
+   "line.unit": "$",
+   "line.points.0.x": "18 déc.",
+   "line.points.1.x": "21 déc.",
+   "line.points.2.x": "22 déc.",
+   "line.points.3.x": "23 déc.",
+   "line.points.4.x": "24 déc.",
+   "line.points.4.label": "90,80 $",
+   "place.label": "Sohar"
+  }
+ },
+ "colombian-peso-dollar-below-3400": {
+  "src": "bd452d3db8b38307",
+  "text": {
+   "field": "Marchés émergents",
+   "where": "Colombie",
+   "title": "Le dollar passe sous les 3 400 pesos colombiens",
+   "text": "Le dollar a clôturé à 3 387 pesos jeudi, en baisse de 7,7 % cette année ; les analystes citent parmi les risques les inquiétudes budgétaires, une possible dégradation de la note et les élections de 2027.",
+   "links.0.title": "Le dollar aujourd'hui en Colombie : forte baisse sous les 3 400",
+   "links.1.title": "Cours du dollar en Colombie : taux de clôture du 24 décembre",
+   "place.label": "Bogotá"
+  }
+ },
+ "klingelnberg-take-private-bid": {
+  "src": "eb8fb5187ee266b1",
+  "text": {
+   "field": "Entreprises",
+   "where": "Suisse",
+   "title": "Klingelnberg bondit de 21 % sur une offre de retrait de la cote",
+   "text": "Les actions du fabricant de machines à engrenages ont bondi après une offre à 12,50 francs l'action de ses actionnaires de référence ; le SMI a clos la séance d'avant-Noël à 15 090,84 points.",
+   "links.0.title": "Clôture des actions suisses : fin de séance d'avant-Noël vigoureuse",
+   "place.label": "Zurich"
+  }
+ },
+ "netherlands-court-bans-meta-glasses": {
+  "src": "4588ce5d4ff16d82",
+  "text": {
+   "field": "Politique numérique",
+   "where": "Pays-Bas · tribunal d'Amsterdam",
+   "title": "Un tribunal néerlandais interdit la vente des lunettes connectées de Meta",
+   "text": "Un tribunal d'Amsterdam a jugé mercredi que les lunettes à caméra de Meta portent atteinte à la vie privée parce que des personnes peuvent être filmées à leur insu, et a ordonné l'arrêt des ventes ; des astreintes de 100 000 € par jour commencent le 18 janvier. Meta fera appel.",
+   "links.0.title": "Un tribunal néerlandais ordonne l'interdiction immédiate de la vente des lunettes de Meta",
+   "image.caption": "Ray-Ban Stories, les premières lunettes à caméra de Meta, sur une table (2021)",
+   "place.label": "Amsterdam"
+  }
+ },
+ "global-lakes-degrading-faster-since-2015": {
+  "src": "b8ddc014c06d16f9",
+  "text": {
+   "field": "Environnement",
+   "where": "Chine · Académie chinoise des sciences",
+   "title": "Selon des satellites, les grands lacs du monde se dégradent plus vite depuis 2015",
+   "text": "Sur 962 grands lacs suivis par satellite de 2000 à 2024, 348 ont changé sensiblement d'état nutritif, et 61 % d'entre eux se sont détériorés plus vite après 2015. Étude observationnelle évaluée par des pairs, dirigée par l'Académie chinoise des sciences, dans *Environmental Science and Ecotechnology*.",
+   "links.0.title": "Les lacs du monde montrent une dégradation accélérée depuis 2015",
+   "place.label": "Pékin"
+  }
+ },
+ "perovskite-light-pulse-annealing-modules": {
+  "src": "2fda28d0ee634ec0",
+  "text": {
+   "field": "Énergie",
+   "where": "Chine · NIMTE-CAS",
+   "title": "Un flash lumineux de 15 secondes cuit les modules solaires en pérovskite",
+   "text": "Des chercheurs chinois ont recuit des cellules solaires en pérovskite avec 15 secondes d'impulsions lumineuses au lieu de 10 à 30 minutes au four, atteignant un rendement de 21,51 % sur un module de 10 cm². Résultat de laboratoire évalué par des pairs dans *Matter & Light* ; la durabilité n'a pas été testée.",
+   "links.0.title": "Recuit par impulsions lumineuses pour des modules en pérovskite à grande échelle",
+   "place.label": "Ningbo"
+  }
+ },
+ "statins-young-high-risk-adults-hong-kong": {
+  "src": "a8863d25f02f2b10",
+  "text": {
+   "field": "Santé",
+   "where": "Hong Kong · Université de Hong Kong",
+   "title": "Les statines associées à moins d'événements cardiaques chez les adultes à haut risque de moins de 40 ans",
+   "text": "Les dossiers de 19 900 adultes de Hong Kong âgés de 18 à 39 ans montrent moins d'événements cardiaques et d'accidents vasculaires cérébraux sur cinq ans chez ceux sous statines, avec un peu plus de troubles musculaires. Étude observationnelle, non randomisée ; *Annals of Internal Medicine*.",
+   "links.0.title": "Les statines pourraient protéger les jeunes adultes à haut risque",
+   "place.label": "Hong Kong"
+  }
+ },
+ "chatbot-dislodges-false-beliefs-29-percent": {
+  "src": "15ea7c289603e45d",
+  "text": {
+   "field": "IA",
+   "where": "États-Unis · PNAS Nexus",
+   "title": "Cinq minutes avec un agent conversationnel ébranlent de fausses croyances chez 29 % des personnes",
+   "text": "Une conversation de cinq minutes avec un agent conversationnel GPT-4o a délogé une fausse croyance chez 29 % de 1 730 adultes américains, quoi qu'on leur ait dit sur sa source. Expérience en ligne évaluée par des pairs dans *PNAS Nexus* ; la durabilité n'a pas été mesurée.",
+   "links.0.title": "Les conversations avec des agents d'IA réduisent les fausses croyances",
+   "place.label": "États-Unis"
+  }
+ },
+ "jalisco-writer-freed-novel-case": {
+  "src": "cc6bea879d8928c3",
+  "text": {
+   "where": "Mexique",
+   "title": "Le Jalisco libère un romancier poursuivi pour son livre d'horreur de 2013",
+   "text": "Le parquet du Jalisco a libéré Sergio Jesús Rodríguez, poursuivi après que des enquêteurs ont relié son roman *Expediente Is 34:14* à un féminicide à Zapopan ; le gouverneur Pablo Lemus a déclaré que nul ne peut être poursuivi pour avoir écrit un roman.",
+   "links.0.title": "Pourquoi le parquet du Jalisco a-t-il libéré l'écrivain Sergio Jesús Rodríguez ?",
+   "place.label": "Guadalajara"
+  }
+ },
+ "poland-intercepts-russian-su24-baltic": {
+  "src": "926269cb5572cd6c",
+  "text": {
+   "where": "Pologne · Baltique",
+   "title": "Des avions polonais interceptent un avion espion russe au-dessus de la Baltique",
+   "text": "Deux chasseurs polonais ont intercepté jeudi un avion de reconnaissance russe Su-24MR volant transpondeur éteint, à environ 70 km au nord de Koszalin ; la Pologne dit que son espace aérien n'a pas été violé.",
+   "links.0.title": "Des chasseurs polonais interceptent un avion de reconnaissance russe au-dessus de la Baltique",
+   "place.label": "Koszalin"
+  }
+ },
+ "kremlin-rejects-truce-extension": {
+  "src": "3e56bbf99f3bf0a2",
+  "text": {
+   "where": "Ukraine · Russie",
+   "title": "Le Kremlin exclut de prolonger la trêve, qui prend fin à minuit",
+   "text": "Moscou dit qu'elle ne maintiendra que ses trois pauses de 48 heures, la première prenant fin à 00 h 01 heure de Moscou samedi, rejetant l'appel de Kiev et de l'Europe à une trêve jusqu'au 8 janvier ; chaque camp accuse l'autre de centaines de violations. Une poussée blindée russe près d'Orikhiv a échoué quelques heures avant la pause, ont indiqué les forces ukrainiennes et une chaîne russe pro-guerre.",
+   "links.0.title": "Kiev et l'Europe pressent la Russie de prolonger la trêve ; des Russes signalent déjà des violations",
+   "links.1.title": "La Russie a perdu 70 véhicules dans une poussée manquée à Zaporijjia",
+   "place.label": "Orikhiv"
+  }
+ },
+ "armenia-eu-referendum-2027": {
+  "src": "a49fb52bd9fe88bd",
+  "text": {
+   "where": "Arménie",
+   "title": "L'Arménie soumettra son adhésion à l'UE à un référendum en 2027",
+   "text": "Nikol Pachinian a déclaré au sommet de l'Union économique eurasiatique à Saint-Pétersbourg, le 22 décembre, que les Arméniens voteront sur une nouvelle Constitution et sur l'adhésion à l'UE d'ici le 1er décembre 2027, après un vif échange avec le Biélorusse Loukachenko.",
+   "links.0.title": "Comment Pachinian et Loukachenko se sont opposés",
+   "place.label": "Erevan"
   }
  }
 }
