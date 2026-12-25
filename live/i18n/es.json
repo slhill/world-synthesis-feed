@@ -6,80 +6,80 @@
   }
  },
  "week.0": {
-  "src": "393efb4380f03b5f",
+  "src": "de8a7170580e3c67",
   "text": {
-   "where": "Japón",
-   "text": "El Gabinete aprobará el presupuesto récord de 151,7 billones de yenes"
+   "where": "Rusia · Ucrania",
+   "text": "Termina la primera tregua festiva de 48 horas a las 00:01, hora de Moscú"
   }
  },
  "week.1": {
-  "src": "64bc48e5ad01a469",
+  "src": "a0a933aec24d94b4",
   "text": {
-   "where": "Rusia · Ucrania",
-   "text": "La primera tregua de 48 horas termina a medianoche, hora de Kiev"
+   "where": "Bangladés",
+   "text": "Ventana fijada para el regreso de Sheikh Hasina desde la India"
   }
  },
  "week.2": {
-  "src": "4df0a0a5457c3b50",
+  "src": "f368c7b6e0c8707f",
   "text": {
-   "where": "Bangladés · India",
-   "text": "Fecha que da el asesor de Hasina para su regreso por Petrapole; Daca dice que necesita visado"
+   "where": "Serbia",
+   "text": "Elección presidencial; se presenta Radomir Saičić, respaldado por los estudiantes"
   }
  },
  "week.3": {
-  "src": "95d79d0a7d4008b9",
+  "src": "0e7efbe495fa0fac",
   "text": {
-   "where": "Libia",
-   "text": "Saddam Haftar jura como jefe del ejército del este"
+   "where": "Guayana Francesa",
+   "text": "Vega-C lanzará desde Kourou los satélites italianos de observación de la Tierra IRIDE"
   }
  },
  "week.4": {
-  "src": "35c81336adc0d49a",
+  "src": "1f18bec6c97b77bd",
   "text": {
-   "where": "Myanmar",
-   "text": "Conferencia de paz del Estado Shan"
+   "where": "Rusia · Ucrania",
+   "text": "Comienza la segunda tregua de 48 horas a las 00:01, hora de Moscú, hasta el 2 de enero"
   }
  },
  "week.5": {
-  "src": "a0d783f27ba1a553",
+  "src": "827c44f6f2d288f9",
   "text": {
-   "where": "España",
-   "text": "Plazo de Feijóo para un acuerdo de gobierno con Vox"
+   "where": "Vaud",
+   "text": "Terminan las fiestas de Navidad de Vevey en la Place Scanavin"
   }
  },
  "week.6": {
-  "src": "18acf71c07874c13",
+  "src": "6d367c32c6b2943b",
   "text": {
-   "where": "Sudáfrica",
-   "text": "Audiencia de fianza en Pretoria para el colaborador de Kémi Séba"
+   "where": "Cuba",
+   "text": "Aniversario de la Revolución, citado por funcionarios estadounidenses como posible fecha de ataque"
   }
  },
  "week.7": {
-  "src": "afdeaa6ec76d8b94",
+  "src": "634bb0aef1fe6b1c",
   "text": {
-   "where": "Naciones Unidas",
-   "text": "Guterres deja el cargo; Catherine Pollard asume el 1 de enero"
+   "where": "Estados Unidos",
+   "text": "Plazo para que Trump firme o vete el proyecto de ley de exportación de chips; el Congreso termina el 3 de enero"
   }
  },
  "week.8": {
-  "src": "963506965b583902",
+  "src": "40e837caa662fa6f",
   "text": {
-   "where": "Turquía · Vietnam",
-   "text": "El salario mínimo turco sube a 36.521 liras; Hanói amplía su zona de bajas emisiones"
+   "where": "Suiza · Eurozona · EE. UU.",
+   "text": "Actas del BNS de diciembre, inflación adelantada de la eurozona, informe de empleo de diciembre en EE. UU."
   }
  },
  "week.9": {
-  "src": "173498e30e897a60",
+  "src": "afb74cc22de2cc28",
   "text": {
-   "where": "Tailandia",
-   "text": "El Banco de Tailandia publica las actas de su reunión de tipos"
+   "where": "Rusia · Ucrania",
+   "text": "Tregua de la Navidad ortodoxa, la última de las tres pausas"
   }
  },
  "week.10": {
-  "src": "048a102e6774e3a0",
+  "src": "d3259f12f6195376",
   "text": {
-   "where": "Estados Unidos",
-   "text": "Vence la suspensión judicial de la deportación de 4.400 refugiados somalíes"
+   "where": "Países Bajos",
+   "text": "Empiezan las multas diarias a Meta si sus gafas siguen a la venta"
   }
  },
  "swiss_line": {
@@ -95,12 +95,14 @@
   }
  },
  "local_chart": {
-  "src": "f0b5c7c87725d617",
+  "src": "60a53c16b39b72b5",
   "text": {
-   "title": "Elección parcial de Vevey, % de votos",
-   "bars.0.label": "Zonca (Verdes)",
-   "bars.1.label": "Iamartino-Sica (PLR)",
-   "bars.2.label": "Römer (Vevey Libre)"
+   "title": "Doble nacionalidad, % de ciudadanos suizos",
+   "bars.0.label": "Ginebra",
+   "bars.1.label": "Vaud",
+   "bars.2.label": "Tesino",
+   "bars.3.label": "Suiza",
+   "bars.4.label": "Uri"
   }
  },
  "colombia_chart": {
@@ -112,14 +114,16 @@
   }
  },
  "colombia_line": {
-  "src": "c20287c8b3844639",
+  "src": "e69cedbba5a2970a",
   "text": {
-   "title": "Dólar en pesos, tasa oficial (TRM)",
+   "title": "Tasa oficial del dólar (TRM), pesos",
    "points.0.x": "17 dic",
    "points.1.x": "18 dic",
-   "points.2.x": "21 dic",
+   "points.2.x": "19 dic",
    "points.3.x": "22 dic",
-   "points.3.label": "3.406"
+   "points.4.x": "23 dic",
+   "points.5.x": "24 dic",
+   "points.5.label": "3.450,90"
   }
  },
  "swiss_chart": {
@@ -217,21 +221,23 @@
   }
  },
  "opinion.2": {
-  "src": "7abee129048d5012",
+  "src": "f319f00f1000de74",
   "text": {
-   "field": "Libia · Sucesión",
-   "where": "Comentaristas libios",
-   "title": "Un hijo toma el mando",
-   "text": "En BBC Arabic, analistas libios se dividen sobre el nombramiento de Saddam Haftar como jefe del ejército del este: uno lo ve como preparación para un papel político mayor según los planes de EE. UU., otro dice que simplemente estabiliza el este durante las negociaciones, y un tercero lo llama un traspaso familiar del poder."
+   "field": "Naciones Unidas",
+   "where": "Prensa mexicana",
+   "title": "Una latinoamericana para la ONU",
+   "text": "*La Jornada*, diario mexicano de izquierda, respalda a Alicia Bárcena como secretaria general de la ONU frente a la costarricense Rebeca Grynspan y la emiratí Lana Nusseibeh, por ser defensora del multilateralismo.",
+   "links.0.title": "Editorial: México en la ONU"
   }
  },
  "opinion.3": {
-  "src": "e63a5479affb3fab",
+  "src": "275b16069851952b",
   "text": {
-   "field": "Colombia · Seguridad",
-   "where": "Prensa colombiana",
-   "title": "Quién domina el cielo",
-   "text": "Un análisis de *Infobae* sostiene que los drones explosivos baratos de los grupos armados han arrebatado al Estado el control del aire y que los bombardeos por sí solos no lo recuperarán; medios más pequeños defienden lo mismo frente al enfoque puramente militar del presidente De la Espriella."
+   "field": "Sahel · AES",
+   "where": "Prensa maliense",
+   "title": "Una confederación que se sostiene",
+   "text": "En una entrevista publicada por *Maliweb* a partir de Sputnik Afrique, un miembro del parlamento de transición de Malí sostiene que la confederación del Sahel ha durado porque sus dirigentes dejaron de lado la ambición personal, una opinión compartida por las juntas.",
+   "links.0.title": "AES: presidentes maduros al servicio del pueblo"
   }
  },
  "peru-san-gaban-landslide-buses-23-dead": {
@@ -503,49 +509,6 @@
    "place.label": "Arenal"
   }
  },
- "pune-fisherman-paid-clean-river": {
-  "src": "8daf3667639167be",
-  "text": {
-   "kicker": "Asia meridional · India",
-   "title": "Le pagan por limpiar el río donde pescaba",
-   "facts.0": "Rajesh Kanse pasa su jornada, de nueve a seis, metido en un río de Pune, sacando jacintos de agua y basura. Aprendió a pescar de su padre, y recuerda cuando la gente bebía de esta agua. Pescando ganaba antes entre 1.500 y 2.000 rupias al día, unos 16 a 22 dólares.",
-   "facts.1": "Luego llegaron los desagües, contó al sitio de noticias Mongabay, y los peces se fueron. Solo quedan tilapias, y nadie las compra. La limpieza se paga a unas 700 rupias al día, 600 después del autobús y el almuerzo, y la suciedad le da picor en la piel. Conoce a unas 40 personas que han hecho lo mismo. Otro pescador, Kailas, recuerda haber sacado hasta 100 kg en dos o tres horas. Durante el monzón, cuando el agua está demasiado alta para limpiar, algunos cargan muebles.",
-   "links.0.title": "De pescar a limpiar ríos: cómo la contaminación cambió la vida de los pescadores de Pune",
-   "links.1.title": "El proyecto de la ribera del Mula-Mutha deja fuera a las comunidades nativas de Pune",
-   "place.label": "Aundh, Pune",
-   "image.caption": "El río Mula desde el puente Harris (2014)"
-  }
- },
- "mohamed-mounir-last-song-nubian": {
-  "src": "8e9a7fab20a323c9",
-  "text": {
-   "kicker": "Norte de África · Egipto",
-   "title": "La última canción de Mohamed Mounir fue en nubio",
-   "facts.0": "Asuán ha cancelado sus fiestas anuales en señal de duelo por Mohamed Mounir, el cantante nacido allí en 1954, que murió el 21 de diciembre a los 72 años. De niño pequeño cantaba en bodas. Después la Presa Alta anegó la antigua Nubia, su familia fue desplazada y se mudó a El Cairo.",
-   "facts.1": "Unió los ritmos nubios al jazz, el reggae y el rock, y tras una obra de teatro de 1988 los egipcios lo llamaron el Rey. Su última canción, publicada en noviembre, está en nubio; la dedicó a Roman Bunka, el músico alemán que había tocado a su lado durante años. Los nubios han discutido lo que hizo con su música: en un pequeño estudio, 16 de 22 hablantes consideraron decisivo su papel para mantener viva la lengua, mientras que otros se preguntaban si la había simplificado para todos los demás. A sus críticos tampoco les gustaba su cercanía a un gobierno tras otro. Una vez dijo que quizá pertenecía a la última generación que habla nubio.",
-   "links.0.title": "Mohamed Mounir: 48 horas para la noche de despedida en El Cairo y Asuán",
-   "links.1.title": "Nubia en la voz de Mohamed Mounir: un relato de identidad que no termina",
-   "links.2.title": "El Rey y Nubia: cómo Mounir convirtió en música la memoria del desplazamiento",
-   "links.3.title": "Egipto llora la pérdida del cantante Mohamed Mounir",
-   "place.label": "Asuán",
-   "image.caption": "El templo de Isis en File (2025)"
-  }
- },
- "huining-quake-survivors-cabins-winter": {
-  "src": "8e01a16fc2b6ea02",
-  "text": {
-   "kicker": "Asia oriental · China",
-   "title": "4.760 supervivientes del terremoto de Gansu pasan el invierno en casetas",
-   "facts.0": "Al anochecer del 22 de diciembre, 4.760 personas del distrito chino de Huining se habían instalado en casetas prefabricadas, según medios estatales, frente a 2.608 dos días antes. El terremoto del 14 de diciembre mató a 62 personas y dañó o destruyó más de 6.300 casas en aldeas cubiertas de nieve. Las familias durmieron primero en tiendas de campaña, en noches cercanas a los −15 °C.",
-   "facts.1": "Las 2.200 casetas ya están montadas. En la aldea de Qinglong, 180 personas comparten 70 de ellas, de 18 metros cuadrados cada una. En otra aldea, Li Le, que volvió de su trabajo en la provincia de Jiangsu, pegó en su puerta el carácter de la buena fortuna. Los daños aún se están evaluando, y el último informe estatal no da fecha para la reconstrucción.",
-   "marks.0.words": "Los daños aún se están evaluando",
-   "marks.0.note": "Los informes estatales no dicen cuántas viviendas son irreparables ni si queda alguien en tiendas de campaña. Todas las cifras proceden de autoridades y medios estatales chinos.",
-   "links.0.title": "Avanza el realojo tras el terremoto de Huining mientras se evalúan las pérdidas",
-   "links.1.title": "Terremoto de Huining: la vida cotidiana vuelve en las casetas",
-   "links.2.title": "Los vecinos de Qinglong se mudan a casetas para pasar el invierno",
-   "place.label": "Huining"
-  }
- },
  "spain-cortes-constituted-pp-vox-mesa-deal": {
   "src": "8673af5670f332af",
   "text": {
@@ -563,29 +526,6 @@
    "text": "Kenia declaró el fin de su brote de ébola tras 42 días sin casos: nueve casos y dos muertes desde octubre.",
    "place.label": "Nairobi",
    "image.caption": "Panorámica de Nairobi (2025)"
-  }
- },
- "us-china-busan-truce-extended-july-2027": {
-  "src": "ec4706e562101084",
-  "text": {
-   "field": "Comercio",
-   "where": "Estados Unidos / China",
-   "title": "EE. UU. y China prorrogan seis meses su tregua comercial, hasta el 10 de julio de 2027",
-   "text": "El representante comercial de EE. UU., Jamieson Greer, y el secretario del Tesoro, Scott Bessent, anunciaron que el acuerdo de Busan, que vencía el 10 de enero, se extiende ahora hasta el 10 de julio de 2027; Pekín había adelantado el 17 de diciembre una nueva prórroga. Los analistas señalan que las disputas sin resolver sobre chips y tierras raras mantienen frágil la paz, y Trump advirtió de que un proyecto de ley de control de exportaciones de chips aprobado por la Cámara podría provocar «una guerra comercial a gran escala».",
-   "links.0.title": "EE. UU. y China acuerdan prorrogar seis meses el Acuerdo de Busan hasta julio de 2027",
-   "links.1.title": "Pekín confirma una nueva prórroga de la tregua comercial con EE. UU.",
-   "place.label": "Seúl"
-  }
- },
- "un-pollard-caretaker-secretary-general": {
-  "src": "f92c9c98d255394a",
-  "text": {
-   "where": "Naciones Unidas",
-   "title": "La ONU nombra a Catherine Pollard secretaria general interina tras fracasar el Consejo en elegir sucesor",
-   "text": "Catherine Pollard, diplomática guyanesa de 66 años que dirige el presupuesto y la gestión de la ONU, prestó juramento como líder interina y ejercerá del 1 de enero al 28 de febrero, después de que António Guterres deje el cargo el 31 de diciembre. El Consejo de Seguridad la recomendó por unanimidad tras no lograr elegir a un sucesor permanente, algo que no ocurría desde 1961; la resolución establece que no puede ser considerada para el cargo definitivo.",
-   "links.0.title": "El Consejo de Seguridad recomienda a la alta funcionaria Catherine Pollard como secretaria general interina",
-   "links.1.title": "El Consejo de Seguridad de la ONU acuerda un alto funcionario como interino tras no elegir a un nuevo líder",
-   "place.label": "Nueva York"
   }
  },
  "chile-los-bronces-anglo-suspended-spills": {
@@ -2079,6 +2019,17 @@
    "text": "Petro calificó de «secuestro político» la detención de la exfiscal Angélica Monsalve, presa desde el 9 de diciembre por una notificación roja venezolana; ella dice que Caracas no ha presentado ninguna acusación.",
    "links.0.title": "Petro dice que la captura de Angélica Monsalve es un secuestro político",
    "place.label": "Ibagué"
+  }
+ },
+ "libya-tripoli-airport-reopens-after-12-years": {
+  "src": "4ab084a7c1bc7377",
+  "text": {
+   "where": "Libia",
+   "title": "El aeropuerto internacional de Trípoli reabre tras 12 años cerrado",
+   "text": "El principal aeropuerto de Trípoli, cerrado desde los combates de julio de 2014, iba a reabrir el 24 de diciembre, aniversario de la independencia de Libia, y Asharq Al-Awsat lo daba por abierto el 25 de diciembre. Se informó de que Libyan Airlines reanudaría allí sus operaciones el 25 de diciembre; no se ha confirmado qué rutas volarán primero.",
+   "links.0.title": "Libia: el Aeropuerto Internacional de Trípoli reanudará operaciones tras 12 años",
+   "links.1.title": "Libyan Airlines reanudará operaciones en el aeropuerto Idris de Trípoli el 25-dic-2026",
+   "place.label": "Trípoli"
   }
  }
 }

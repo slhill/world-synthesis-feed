@@ -6,80 +6,80 @@
   }
  },
  "week.0": {
-  "src": "393efb4380f03b5f",
+  "src": "de8a7170580e3c67",
   "text": {
-   "where": "Japan",
-   "text": "Kabinett soll den Rekordhaushalt von 151,7 Billionen Yen beschließen"
+   "where": "Russland · Ukraine",
+   "text": "Erste 48-stündige Feiertagswaffenruhe endet um 00:01 Uhr Moskauer Zeit"
   }
  },
  "week.1": {
-  "src": "64bc48e5ad01a469",
+  "src": "a0a933aec24d94b4",
   "text": {
-   "where": "Russland · Ukraine",
-   "text": "Erste 48-stündige Waffenruhe endet um Mitternacht Kiewer Zeit"
+   "where": "Bangladesch",
+   "text": "Zeitfenster für die Rückkehr von Sheikh Hasina aus Indien genannt"
   }
  },
  "week.2": {
-  "src": "4df0a0a5457c3b50",
+  "src": "f368c7b6e0c8707f",
   "text": {
-   "where": "Bangladesch · Indien",
-   "text": "Von Hasinas Berater genanntes Rückkehrdatum über Petrapole; Dhaka sagt, sie brauche ein Visum"
+   "where": "Serbien",
+   "text": "Präsidentschaftswahl; der studentisch unterstützte Radomir Saičić tritt an"
   }
  },
  "week.3": {
-  "src": "95d79d0a7d4008b9",
+  "src": "0e7efbe495fa0fac",
   "text": {
-   "where": "Libyen",
-   "text": "Saddam Haftar wird als Befehlshaber der Ostarmee vereidigt"
+   "where": "Französisch-Guayana",
+   "text": "Vega-C startet in Kourou Italiens IRIDE-Erdbeobachtungssatelliten"
   }
  },
  "week.4": {
-  "src": "35c81336adc0d49a",
+  "src": "1f18bec6c97b77bd",
   "text": {
-   "where": "Myanmar",
-   "text": "Friedenskonferenz im Shan-Staat"
+   "where": "Russland · Ukraine",
+   "text": "Zweite 48-stündige Waffenruhe beginnt um 00:01 Uhr Moskauer Zeit, bis 2. Januar"
   }
  },
  "week.5": {
-  "src": "a0d783f27ba1a553",
+  "src": "827c44f6f2d288f9",
   "text": {
-   "where": "Spanien",
-   "text": "Feijóos Frist für eine Regierungsvereinbarung mit Vox"
+   "where": "Waadt",
+   "text": "Veveys Weihnachtsfest auf der Place Scanavin endet"
   }
  },
  "week.6": {
-  "src": "18acf71c07874c13",
+  "src": "6d367c32c6b2943b",
   "text": {
-   "where": "Südafrika",
-   "text": "Kautionsanhörung in Pretoria für Kémi Sébas Mitstreiter"
+   "where": "Kuba",
+   "text": "Jahrestag der Revolution, von US-Beamten als mögliches Angriffsdatum genannt"
   }
  },
  "week.7": {
-  "src": "afdeaa6ec76d8b94",
+  "src": "634bb0aef1fe6b1c",
   "text": {
-   "where": "Vereinte Nationen",
-   "text": "Guterres tritt ab; Catherine Pollard übernimmt am 1. Januar"
+   "where": "Vereinigte Staaten",
+   "text": "Frist für Trump, das Chip-Exportgesetz zu unterzeichnen oder zu blockieren; der Kongress endet am 3. Januar"
   }
  },
  "week.8": {
-  "src": "963506965b583902",
+  "src": "40e837caa662fa6f",
   "text": {
-   "where": "Türkei · Vietnam",
-   "text": "Türkischer Mindestlohn steigt auf 36.521 Lira; Hanoi weitet seine Niedrigemissionszone aus"
+   "where": "Schweiz · Euroraum · USA",
+   "text": "SNB-Protokoll vom Dezember, Euroraum-Schnellschätzung zur Inflation, US-Arbeitsmarktbericht für Dezember"
   }
  },
  "week.9": {
-  "src": "173498e30e897a60",
+  "src": "afb74cc22de2cc28",
   "text": {
-   "where": "Thailand",
-   "text": "Bank of Thailand veröffentlicht das Protokoll ihrer Zinssitzung"
+   "where": "Russland · Ukraine",
+   "text": "Waffenruhe zu Orthodoxen Weihnachten, die letzte der drei Pausen"
   }
  },
  "week.10": {
-  "src": "048a102e6774e3a0",
+  "src": "d3259f12f6195376",
   "text": {
-   "where": "Vereinigte Staaten",
-   "text": "Gerichtlicher Abschiebestopp für 4.400 somalische Flüchtlinge läuft aus"
+   "where": "Niederlande",
+   "text": "Tägliche Bußgelder gegen Meta beginnen, falls die Brille im Handel bleibt"
   }
  },
  "swiss_line": {
@@ -95,12 +95,14 @@
   }
  },
  "local_chart": {
-  "src": "f0b5c7c87725d617",
+  "src": "60a53c16b39b72b5",
   "text": {
-   "title": "Nachwahl in Vevey, % der Stimmen",
-   "bars.0.label": "Zonca (Grüne)",
-   "bars.1.label": "Iamartino-Sica (FDP)",
-   "bars.2.label": "Römer (Vevey Libre)"
+   "title": "Doppelbürger, % der Schweizer Bürger",
+   "bars.0.label": "Genf",
+   "bars.1.label": "Waadt",
+   "bars.2.label": "Tessin",
+   "bars.3.label": "Schweiz",
+   "bars.4.label": "Uri"
   }
  },
  "colombia_chart": {
@@ -112,14 +114,16 @@
   }
  },
  "colombia_line": {
-  "src": "c20287c8b3844639",
+  "src": "e69cedbba5a2970a",
   "text": {
-   "title": "Dollar in Pesos, offizieller Kurs (TRM)",
+   "title": "Offizieller Dollarkurs (TRM), Pesos",
    "points.0.x": "17. Dez.",
    "points.1.x": "18. Dez.",
-   "points.2.x": "21. Dez.",
+   "points.2.x": "19. Dez.",
    "points.3.x": "22. Dez.",
-   "points.3.label": "3406"
+   "points.4.x": "23. Dez.",
+   "points.5.x": "24. Dez.",
+   "points.5.label": "3.450,90"
   }
  },
  "swiss_chart": {
@@ -217,21 +221,23 @@
   }
  },
  "opinion.2": {
-  "src": "7abee129048d5012",
+  "src": "f319f00f1000de74",
   "text": {
-   "field": "Libyen · Nachfolge",
-   "where": "Libysche Kommentatoren",
-   "title": "Ein Sohn übernimmt das Kommando",
-   "text": "Bei BBC Arabic sind sich libysche Analysten uneins über Saddam Haftars Ernennung zum Befehlshaber der Ostarmee: Einer sieht darin die Vorbereitung auf eine größere politische Rolle nach US-Plänen, ein anderer sagt, sie stabilisiere den Osten während der Gespräche, ein dritter nennt sie eine familiäre Machtübergabe."
+   "field": "Vereinte Nationen",
+   "where": "Mexikanische Presse",
+   "title": "Eine Lateinamerikanerin für die UNO",
+   "text": "Die linke mexikanische *La Jornada* unterstützt Alicia Bárcena als UN-Generalsekretärin gegenüber der Costa-Ricanerin Rebeca Grynspan und der Emiratin Lana Nusseibeh, als Verfechterin des Multilateralismus.",
+   "links.0.title": "Leitartikel: Mexiko bei der UNO"
   }
  },
  "opinion.3": {
-  "src": "e63a5479affb3fab",
+  "src": "275b16069851952b",
   "text": {
-   "field": "Kolumbien · Sicherheit",
-   "where": "Kolumbianische Presse",
-   "title": "Wer den Himmel beherrscht",
-   "text": "Eine Analyse von *Infobae* argumentiert, billige Sprengstoffdrohnen bewaffneter Gruppen hätten dem Staat die Lufthoheit genommen, und Bombardierungen allein würden sie nicht zurückholen; kleinere Medien vertreten dies gegen den rein militärischen Ansatz von Präsident De la Espriella."
+   "field": "Sahel · AES",
+   "where": "Malische Presse",
+   "title": "Eine Konföderation, die hält",
+   "text": "In einem von *Maliweb* aus Sputnik Afrique übernommenen Interview argumentiert ein Mitglied des malischen Übergangsparlaments, die Sahel-Konföderation habe gehalten, weil ihre Führer persönlichen Ehrgeiz zurückgestellt hätten – eine Sicht, die die Juntas teilen.",
+   "links.0.title": "AES: reife Präsidenten im Dienst des Volkes"
   }
  },
  "peru-san-gaban-landslide-buses-23-dead": {
@@ -503,49 +509,6 @@
    "place.label": "Arenal"
   }
  },
- "pune-fisherman-paid-clean-river": {
-  "src": "8daf3667639167be",
-  "text": {
-   "kicker": "Südasien · Indien",
-   "title": "Bezahlt, um den Fluss zu säubern, in dem er fischte",
-   "facts.0": "Rajesh Kanse watet an seinen Arbeitstagen von neun bis sechs durch einen Fluss in Pune und zieht Wasserhyazinthen und Müll heraus. Das Fischen lernte er von seinem Vater, und er erinnert sich an die Zeit, als die Menschen dieses Wasser tranken. Mit dem Fischen verdiente er früher 1500 bis 2000 Rupien am Tag, etwa 16 bis 22 Dollar.",
-   "facts.1": "Dann kamen die Abwasserleitungen, erzählte er dem Nachrichtenportal Mongabay, und die Fische verschwanden. Nur Tilapien sind geblieben, und niemand kauft sie. Das Säubern bringt rund 700 Rupien am Tag, 600 nach Abzug von Bus und Mittagessen, und vom Schmutz juckt ihm die Haut. Er kennt rund 40 Menschen, die es ebenso gemacht haben. Ein anderer Fischer, Kailas, erinnert sich an Fänge von bis zu 100 Kilo in zwei oder drei Stunden. Im Monsun, wenn das Wasser zum Säubern zu hoch steht, schleppen einige von ihnen Möbel.",
-   "links.0.title": "Vom Fischen zum Flussreinigen: wie die Verschmutzung das Leben der Fischer von Pune veränderte",
-   "links.1.title": "Die Umgestaltung des Mula-Mutha-Ufers lässt Punes alteingesessene Gemeinschaften außen vor",
-   "place.label": "Aundh, Pune",
-   "image.caption": "Der Fluss Mula von der Harris Bridge aus (2014)"
-  }
- },
- "mohamed-mounir-last-song-nubian": {
-  "src": "8e9a7fab20a323c9",
-  "text": {
-   "kicker": "Nordafrika · Ägypten",
-   "title": "Mohamed Mounirs letztes Lied war auf Nubisch",
-   "facts.0": "Assuan hat seine jährlichen Feiern abgesagt, aus Trauer um Mohamed Mounir, den 1954 dort geborenen Sänger, der am 21. Dezember mit 72 Jahren starb. Als kleiner Junge sang er auf Hochzeiten. Dann versank das alte Nubien im Stausee des Hochdamms, seine Familie wurde vertrieben und zog nach Kairo.",
-   "facts.1": "Er verband nubische Rhythmen mit Jazz, Reggae und Rock, und nach einem Theaterstück von 1988 nannten ihn die Ägypter den König. Sein letztes Lied, im November erschienen, ist auf Nubisch; er widmete es Roman Bunka, dem deutschen Musiker, der jahrelang an seiner Seite gespielt hatte. Nubier haben darüber gestritten, was er aus ihrer Musik machte: In einer kleinen Studie nannten 16 von 22 Sprechern seinen Anteil am Überleben der Sprache entscheidend, andere fragten sich, ob er sie für alle anderen vereinfacht habe. Kritikern missfiel auch, wie nah er einer Regierung nach der anderen stand. Er sagte einmal, er gehöre vielleicht zur letzten Generation, die Nubisch spricht.",
-   "links.0.title": "Mohamed Mounir: 48 Stunden bis zum Abschiedsabend in Kairo und Assuan",
-   "links.1.title": "Nubien in der Stimme von Mohamed Mounir: eine nie endende Geschichte der Identität",
-   "links.2.title": "Der König und Nubien: wie Mounir die Erinnerung an die Vertreibung in Musik verwandelte",
-   "links.3.title": "Ägypten trauert um den Sänger Mohamed Mounir",
-   "place.label": "Assuan",
-   "image.caption": "Der Isis-Tempel in Philae (2025)"
-  }
- },
- "huining-quake-survivors-cabins-winter": {
-  "src": "8e01a16fc2b6ea02",
-  "text": {
-   "kicker": "Ostasien · China",
-   "title": "4.760 Überlebende des Erdbebens in Gansu verbringen den Winter in Holzhütten",
-   "facts.0": "Bis zum Abend des 22. Dezember waren nach Angaben staatlicher Medien 4.760 Menschen im chinesischen Landkreis Huining in vorgefertigte Hütten gezogen, zwei Tage zuvor waren es 2.608. Das Erdbeben vom 14. Dezember tötete 62 Menschen und beschädigte oder zerstörte mehr als 6.300 Häuser in eingeschneiten Dörfern. Die Familien schliefen zunächst in Zelten, bei Nachttemperaturen um −15 °C.",
-   "facts.1": "Alle 2.200 Hütten stehen inzwischen. Im Dorf Qinglong teilen sich 180 Menschen 70 davon, jede 18 Quadratmeter groß. In einem anderen Dorf klebte Li Le, der von seiner Arbeit in der Provinz Jiangsu zurückgekehrt ist, das Schriftzeichen für Glück an seine Tür. Die Schäden werden noch erfasst, und der jüngste Bericht der Staatsmedien nennt keinen Termin für den Wiederaufbau.",
-   "marks.0.words": "Die Schäden werden noch erfasst",
-   "marks.0.note": "Die staatlichen Berichte sagen nicht, wie viele Häuser nicht mehr zu retten sind oder ob noch jemand in einem Zelt lebt. Alle Zahlen stammen von chinesischen Behörden und staatlichen Medien.",
-   "links.0.title": "Umsiedlung nach dem Erdbeben in Huining geht voran, während die Schäden erfasst werden",
-   "links.1.title": "Erdbeben in Huining: Der Alltag kehrt in den Hütten ein",
-   "links.2.title": "Dorfbewohner von Qinglong ziehen für den Winter in Hütten",
-   "place.label": "Huining"
-  }
- },
  "spain-cortes-constituted-pp-vox-mesa-deal": {
   "src": "8673af5670f332af",
   "text": {
@@ -563,29 +526,6 @@
    "text": "Kenia erklärte seinen Ebola-Ausbruch nach 42 Tagen ohne Fälle für beendet: neun Fälle und zwei Tote seit Oktober.",
    "place.label": "Nairobi",
    "image.caption": "Skyline von Nairobi (2025)"
-  }
- },
- "us-china-busan-truce-extended-july-2027": {
-  "src": "ec4706e562101084",
-  "text": {
-   "field": "Handel",
-   "where": "USA / China",
-   "title": "USA und China verlängern ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027",
-   "text": "Der US-Handelsbeauftragte Jamieson Greer und Finanzminister Scott Bessent teilten mit, das Abkommen von Busan, das am 10. Januar auslaufen sollte, gelte nun bis zum 10. Juli 2027; Peking hatte am 17. Dezember eine weitere Verlängerung signalisiert. Analysten zufolge halten ungelöste Streitigkeiten um Chips und Seltene Erden den Frieden brüchig; Trump warnte, ein vom Repräsentantenhaus verabschiedetes Gesetz zur Chip-Exportkontrolle könne einen „Handelskrieg großen Ausmaßes“ auslösen.",
-   "links.0.title": "USA und China einigen sich auf sechsmonatige Verlängerung des Busan-Abkommens bis Juli 2027",
-   "links.1.title": "Peking bestätigt weitere Verlängerung des Handelsfriedens mit den USA",
-   "place.label": "Seoul"
-  }
- },
- "un-pollard-caretaker-secretary-general": {
-  "src": "f92c9c98d255394a",
-  "text": {
-   "where": "Vereinte Nationen",
-   "title": "UNO ernennt Catherine Pollard zur kommissarischen Generalsekretärin, nachdem der Rat keinen Nachfolger wählt",
-   "text": "Catherine Pollard, eine 66-jährige guyanische Diplomatin, die das Budget und das Management der UNO leitet, wurde als Übergangschefin vereidigt und soll vom 1. Januar bis zum 28. Februar amtieren, nachdem António Guterres am 31. Dezember zurücktritt. Der Sicherheitsrat empfahl sie einstimmig, nachdem er keinen dauerhaften Nachfolger gefunden hatte, was seit 1961 nicht vorgekommen ist; laut Resolution kommt sie für das dauerhafte Amt nicht infrage.",
-   "links.0.title": "Sicherheitsrat empfiehlt hohe UN-Beamtin Catherine Pollard als kommissarische Generalsekretärin",
-   "links.1.title": "UN-Sicherheitsrat einigt sich auf hohe Beamtin als Übergangslösung, nachdem keine Wahl gelang",
-   "place.label": "New York"
   }
  },
  "chile-los-bronces-anglo-suspended-spills": {
@@ -2079,6 +2019,17 @@
    "text": "Petro bezeichnete die Festnahme der früheren Staatsanwältin Angélica Monsalve, die seit dem 9. Dezember aufgrund einer venezolanischen Red Notice in Haft ist, als «politische Entführung»; sie sagt, Caracas habe keine Anklage vorgelegt.",
    "links.0.title": "Petro sagt, die Festnahme von Angélica Monsalve sei eine politische Entführung",
    "place.label": "Ibagué"
+  }
+ },
+ "libya-tripoli-airport-reopens-after-12-years": {
+  "src": "4ab084a7c1bc7377",
+  "text": {
+   "where": "Libyen",
+   "title": "Tripolis' internationaler Flughafen öffnet nach 12 Jahren wieder",
+   "text": "Libyens wichtigster Flughafen in Tripolis, seit den Kämpfen im Juli 2014 geschlossen, sollte am 24. Dezember, dem Jahrestag der Unabhängigkeit, wieder öffnen; Asharq Al-Awsat meldete ihn am 25. Dezember als geöffnet. Libyan Airlines soll dort am 25. Dezember den Betrieb wieder aufnehmen; welche Strecken zuerst bedient werden, ist nicht bestätigt.",
+   "links.0.title": "Libyen: Internationaler Flughafen Tripolis nimmt Betrieb nach 12 Jahren wieder auf",
+   "links.1.title": "Libyan Airlines nimmt am 25.12.2026 den Betrieb am Flughafen Tripolis-Idris wieder auf",
+   "place.label": "Tripolis"
   }
  }
 }
