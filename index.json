@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T05:42:43Z",
+ "updated": "2026-12-25T05:42:59Z",
  "editions": [
+  {
+   "date": "2026-12-25",
+   "date_long": "Friday 25 December 2026",
+   "headlines": [
+    "Sudan says drones from Ethiopia hit Gedaref; Abiy warns the RSF off the border",
+    "US calls Iran's Hormuz mine claims lies as Israel reportedly readies targets",
+    "Bangladesh fortifies its Indian border as Hasina's return window opens"
+   ],
+   "json": "2026-12-25/briefing.json",
+   "pdf": "2026-12-25/World Synthesis 2026-12-25.pdf"
+  },
   {
    "date": "2026-12-24",
    "date_long": "Thursday 24 December 2026",
@@ -148,12 +159,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-25T03:34:00Z",
-  "stories": 27,
+  "updated": "2026-12-25T05:43:00Z",
+  "stories": 32,
   "headlines": [
-   "Ukraine's first holiday truce takes hold after a Russian barrage kills at least 23",
-   "Kabul says it struck a Pakistani base in reply to deadly Paktika raids",
-   "Iran says four tankers burn as Trump says he is in 'no hurry'"
+   "Sudan says drones from Ethiopia hit Gedaref as Abiy warns the RSF off the border",
+   "Washington says Tehran is lying about mines as Israel reportedly readies Iran targets",
+   "Bangladesh fortifies its Indian border as Hasina's return window opens"
   ]
  }
 }

@@ -494,7 +494,172 @@
     "credit": "McGhiever / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Carmel_Mission_Church.jpg"
    }
+  },
+  {
+   "id": "drc-bundibugyo-ebola-outbreak-13000-cases",
+   "score": 28,
+   "kicker": "Africa · DR Congo · Ebola",
+   "region": "africa",
+   "status": "Developing",
+   "title": "Ebola still spreads in Congo at more than 400 new cases a week",
+   "facts": [
+    "Congo's Ebola outbreak, declared in May, had reached 13,392 confirmed cases and 6,710 deaths by 15 December, and 3,782 people had recovered, according to the European Centre for Disease Prevention and Control (ECDC). Its updates show between 435 and 472 new cases in each of the last three weeks. The ECDC says the true size is probably larger.",
+    "Fewer contacts are being followed: 74.4% on 15 December, against an average of 81% in the three weeks to 2 December, partly because response workers are on strike in North Kivu. WHO's director-general, Tedros Adhanom Ghebreyesus, said violence is the main reason the outbreak is so severe and cited 138 attacks on health workers; a WHO bulletin lists 125 verified by 17 December.",
+    "Elsewhere in the region there is relief. On Wednesday Kenya declared its outbreak over after 42 days without a new case; seven of its nine patients recovered. Three trials of vaccines and treatments are under way, and the first vaccine results are expected in early 2027."
+   ],
+   "views": [
+    {
+     "who": "WHO (via AP):",
+     "view": "puts insecurity first: every attack on health workers, it says, gives the virus an advantage, and it asks armed groups for truces.",
+     "links": [
+      {
+       "outlet": "The Philadelphia Inquirer (AP)",
+       "url": "https://www.inquirer.com/news/nation-world/congo-ebola-out-break-who-director-tedros-violence-health-workers-vaccine-trials-20261221.html",
+       "title": "WHO chief says violence could prolong Congo's Ebola outbreak until vaccines, treatments are ready"
+      }
+     ]
+    },
+    {
+     "who": "European public-health agency (ECDC):",
+     "view": "counts confirmed cases only, notes that Congo's data are still under review and says the real outbreak is likely larger.",
+     "links": [
+      {
+       "outlet": "ECDC",
+       "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+       "title": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Philadelphia Inquirer (AP)",
+     "url": "https://www.inquirer.com/news/nation-world/congo-ebola-out-break-who-director-tedros-violence-health-workers-vaccine-trials-20261221.html",
+     "title": "WHO chief says violence could prolong Congo's Ebola outbreak until vaccines, treatments are ready"
+    },
+    {
+     "outlet": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "title": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026"
+    },
+    {
+     "outlet": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+     "title": "Disease Outbreak News: Bundibugyo virus disease"
+    },
+    {
+     "outlet": "WHO Africa",
+     "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
+     "title": "Kenya completes 42 days with no new Ebola cases"
+    }
+   ],
+   "place": {
+    "lon": 28.5,
+    "lat": 1.5,
+    "label": "Ituri and North Kivu",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda",
+     "Kenya"
+    ]
+   },
+   "stats": [
+    {
+     "value": "13,392",
+     "label": "confirmed cases to 15 Dec (ECDC)"
+    },
+    {
+     "value": "6,710",
+     "label": "deaths (ECDC)"
+    },
+    {
+     "value": "3,782",
+     "label": "recovered (ECDC)"
+    }
+   ],
+   "whats_new": "On Wednesday, Kenya declared its Ebola outbreak over after 42 days without a new case.",
+   "published": "2026-12-23T09:08:00Z",
+   "updated": "2026-12-23T16:03:00Z",
+   "trend": {
+    "text": "435 to 472 new cases a week, with no clear sign of slowing",
+    "what": "New confirmed Ebola cases in DR Congo, by week",
+    "kind": "count",
+    "points": [
+     {
+      "date": "2026-12-01",
+      "y": 463
+     },
+     {
+      "date": "2026-12-08",
+      "y": 472
+     },
+     {
+      "date": "2026-12-15",
+      "y": 435
+     }
+    ],
+    "source": "ECDC, weekly updates to 17 December",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+   },
+   "updates": [
+    {
+     "time": "2026-12-23T10:37:00Z",
+     "text": "On Wednesday, Kenya completed 42 days without a new Ebola case, WHO's Africa office said."
+    },
+    {
+     "time": "2026-12-23T09:08:00Z",
+     "text": "On Monday, the WHO chief said violence could keep the outbreak going until vaccines and treatments are ready."
+    }
+   ],
+   "image": {
+    "file": "../live/images/drc-bundibugyo-ebola-outbreak-13000-cases.jpg",
+    "caption": "Bunia DRC from the air, looking north toward the Nyakasanza district (2006)",
+    "credit": "HokieRNB / Wikimedia Commons, public domain",
+    "source": "Bunia.JPG"
+   }
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "krabi-trafficking-camp-rohingya-bangladeshis",
+   "where": "Thailand · Krabi",
+   "title": "240 people rescued from islands off Krabi in trafficking inquiry",
+   "text": "Thai police have found 240 people, among them Rohingya and Bangladeshis, on small islands off Krabi, after two Bangladeshi men swam to a village and said they had been held for ransom for about 75 days. An abandoned camp was fenced with barbed wire and bamboo. A police document seen by Reuters says captives who tried to escape were beaten, and that some of the dead were dumped at sea. Warrants are out for three Thai nationals.",
+   "why": "It exposes an active trafficking route across the Andaman Sea.",
+   "evidence": "Led The Nation and Thai and Bangladeshi papers; Al Jazeera has since covered it.",
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network",
+     "title": "Thai authorities rescue 240 people from suspected trafficking network"
+    },
+    {
+     "outlet": "The Nation (Thailand)",
+     "url": "https://www.nationthailand.com/news/general/40074836",
+     "title": "Trafficking camp found on Krabi island"
+    }
+   ],
+   "place": {
+    "lon": 98.9,
+    "lat": 8.0,
+    "label": "Krabi",
+    "span": 10,
+    "highlight": [
+     "Thailand"
+    ],
+    "secondary": [
+     "Myanmar",
+     "Malaysia"
+    ]
+   },
+   "published": "2026-12-23T05:48:00Z",
+   "updated": "2026-12-23T16:03:00Z",
+   "region": "asia",
+   "whats_new": "The number of people rescued has risen from 122 to 240.",
+   "no_photo": "Free photos of Krabi show tourist beaches, not the islands where people were held."
+  }
+ ]
 }
