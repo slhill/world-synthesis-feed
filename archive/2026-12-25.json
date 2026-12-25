@@ -935,6 +935,599 @@
    ],
    "correction": "An earlier version said Ecuador's 86 deaths were since late November; the official count starts on 29 August.",
    "corrected": "2026-12-23T12:50:00Z"
+  },
+  {
+   "id": "reko-diq-attack-pakistan-blames-india-afghanistan",
+   "region": "asia",
+   "score": 27,
+   "kicker": "Asia · Afghanistan–Pakistan",
+   "status": "Escalating",
+   "title": "Kabul says it struck a Pakistani base in reply to deadly Paktika raids",
+   "dek": "Former allies now trade air strikes across a closed border, each counting the dead its own way.",
+   "whats_new": "On Wednesday Afghanistan said its forces struck a Pakistani site in North Waziristan, saying about 60 people were there.",
+   "facts": [
+    "Afghanistan's defence ministry said on Wednesday that its forces had carried out air strikes on a site in Pakistan's North Waziristan district, calling it a joint centre of Pakistani intelligence and Islamic State militants used to locate Afghan homes for Pakistani raids. It said about 60 people were there, most believed killed or wounded; Reuters could not verify the claim, and Islamabad has not commented on it.",
+    "The strike answers Pakistani raids on Barmal district in Paktika overnight on Tuesday. The Taliban government says at least 12 people died, mostly women and children; the UN mission counts at least eight civilians killed and 19 wounded. Pakistan's information minister says 19 militants were killed with \"zero collateral damage\". Islamabad blames the 4 December attack on the Reko Diq mine, which killed eight, on fighters based in Afghanistan; Kabul denies it."
+   ],
+   "contrast": [
+    {
+     "who": "Pakistan's government",
+     "says": "The Paktika strikes killed 19 militants and no civilians"
+    },
+    {
+     "who": "Afghan Taliban",
+     "says": "At least 12 civilians died, mostly women and children"
+    }
+   ],
+   "views": [
+    {
+     "who": "Afghan Taliban government:",
+     "view": "deputy spokesman Hamdullah Fitra calls the Paktika raids an aggression against \"all humanitarian principles\" and vows accountability.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+       "title": "Afghan Taliban says 12 killed in Pakistani air strike"
+      }
+     ]
+    },
+    {
+     "who": "Pakistani government and press (Arab News Pakistan, Dawn):",
+     "view": "say the strikes hit wanted commanders, and the army ties the Reko Diq attack to an India–Afghanistan \"nexus\".",
+     "links": [
+      {
+       "outlet": "Arab News Pakistan",
+       "url": "https://www.arabnews.pk/pakistan/pakistan-says-19-militants-killed-in-afghanistan-strikes-denies-civilian-casualties-3010837",
+       "title": "Pakistan says 19 militants killed in Afghanistan strikes, denies civilian casualties"
+      },
+      {
+       "outlet": "Dawn",
+       "url": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
+       "title": "DG ISPR details India-Afghanistan nexus behind Reko Diq attack"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Reuters (via AOL)",
+     "url": "https://www.aol.com/articles/afghanistan-says-carried-airstrikes-northern-200147000.html",
+     "title": "Afghanistan says it carried out airstrikes in northern Pakistan"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+     "title": "Afghan Taliban says 12 killed in Pakistani air strike"
+    },
+    {
+     "outlet": "Long War Journal",
+     "url": "https://www.longwarjournal.org/archives/2026/12/taliban-and-pakistan-exchange-airstrikes-following-militant-attack-in-southwest-pakistan.php",
+     "title": "Taliban and Pakistan exchange airstrikes following militant attack in southwest Pakistan"
+    }
+   ],
+   "place": {
+    "lon": 69.9,
+    "lat": 32.9,
+    "label": "North Waziristan",
+    "span": 14,
+    "highlight": [
+     "Pakistan",
+     "Afghanistan"
+    ],
+    "extra": [
+     {
+      "lon": 62.2,
+      "lat": 29.0,
+      "label": "Reko Diq"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "8",
+     "label": "civilians killed in Paktika, UN count"
+    },
+    {
+     "value": "~60",
+     "label": "people at the Pakistani site, Kabul claims"
+    }
+   ],
+   "published": "2026-12-23T05:48:00Z",
+   "updated": "2026-12-24T05:44:00Z",
+   "updates": [
+    {
+     "time": "2026-12-23T12:49:00Z",
+     "text": "On Wednesday, Pakistan struck Paktika province in Afghanistan, saying it killed 19 militants while Kabul says 12 civilians died."
+    }
+   ]
+  },
+  {
+   "id": "brazil-plot-lula-inauguration-raids",
+   "region": "americas",
+   "score": 23,
+   "kicker": "Americas · Brazil",
+   "status": "Inauguration 5 Jan",
+   "title": "Brazilian police raid eight states over alleged plot against Lula's inauguration",
+   "facts": [
+    "Police in Brazil carried out raids in eight states on Wednesday against a network suspected of planning attacks during President Lula's swearing-in on 5 January. Investigators say chat messages named Congress, the Senate, the Planalto palace, airports, Brasília's metro and Supreme Court justices and their families as targets. Pipe bombs packed with gunpowder and nails were seized in Diadema, near São Paulo; a man was caught making a home-made gun in Pernambuco, and one suspect was held in front of the Supreme Court.",
+    "Terra counted 15 search warrants and two arrests in the act; other outlets report 15 people held. Supreme Court president Edson Fachin spoke of threats to \"destroy\" the court and stir up civil war."
+   ],
+   "views": [
+    {
+     "who": "Brazilian press (Terra):",
+     "view": "says intelligence from Abin and the Justice Ministry's cyber lab exposed a network whose chats listed targets from airports to judges' families.",
+     "links": [
+      {
+       "outlet": "Terra",
+       "url": "https://www.terra.com.br/noticias/brasil/operacao-em-8-estados-mira-rede-suspeita-de-planejar-ataques-na-posse-de-lula,a372f404684378775a23c102db3c92f97m3a1cpy.html",
+       "lang": "Portuguese",
+       "title": "Operation in 8 states targets network suspected of planning attacks at Lula's inauguration"
+      }
+     ]
+    },
+    {
+     "who": "Brazilian press (Diário Carioca):",
+     "view": "says 15 were arrested; a pro-Bolsonaro lawyer who urged an attack on Lula faces a separate inquiry.",
+     "links": [
+      {
+       "outlet": "Diário Carioca",
+       "url": "https://www.diariocarioca.com/2026/12/23/politica/policia-prende-15-plano-atentado-posse/",
+       "lang": "Portuguese",
+       "title": "Police arrest 15 over plan for attack at inauguration"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Terra",
+     "url": "https://www.terra.com.br/noticias/brasil/operacao-em-8-estados-mira-rede-suspeita-de-planejar-ataques-na-posse-de-lula,a372f404684378775a23c102db3c92f97m3a1cpy.html",
+     "lang": "Portuguese",
+     "title": "Operation in 8 states targets network suspected of planning attacks at Lula's inauguration"
+    },
+    {
+     "outlet": "Diário Carioca",
+     "url": "https://www.diariocarioca.com/2026/12/23/politica/policia-prende-15-plano-atentado-posse/",
+     "lang": "Portuguese",
+     "title": "Police arrest 15 over plan for attack at inauguration"
+    }
+   ],
+   "place": {
+    "lon": -47.88,
+    "lat": -15.79,
+    "label": "Brasília",
+    "span": 30,
+    "highlight": [
+     "Brazil"
+    ],
+    "extra": [
+     {
+      "lon": -46.62,
+      "lat": -23.69,
+      "label": "Diadema"
+     }
+    ]
+   },
+   "published": "2026-12-24T05:44:00Z",
+   "updated": "2026-12-24T05:44:00Z"
+  },
+  {
+   "id": "zambia-parliament-term-limits-motion",
+   "region": "africa",
+   "score": 22,
+   "kicker": "Africa · Zambia",
+   "status": "New",
+   "title": "Zambia's parliament backs ending presidential term limits as opposition walks out",
+   "facts": [
+    "Zambia's National Assembly adopted by acclamation on Tuesday a motion asking the government to draft a constitutional bill scrapping the two-term limit on the presidency. Opposition MPs walked out and Speaker Nelly Mutti carried on with the vote. President Hakainde Hichilema was re-elected in August with about 60% of the vote.",
+    "The motion changes nothing yet: a bill must be published 30 days before its first reading and needs a two-thirds majority, so it cannot come before 2027. The government denies that Hichilema or his party is behind the petitions that prompted it."
+   ],
+   "views": [
+    {
+     "who": "Zambian opposition (via Africanews):",
+     "view": "MP Francis Kapyanga calls the motion \"an assault on the Zambian people\".",
+     "links": [
+      {
+       "outlet": "Africanews",
+       "url": "https://www.africanews.com/2026/12/23/zambian-parliament-calls-for-end-to-presidential-term-limits/",
+       "title": "Zambian parliament calls for end to presidential term limits"
+      }
+     ]
+    },
+    {
+     "who": "Zambian civil society (Chapter One Foundation, LCK Freedom Foundation):",
+     "view": "cite an Afrobarometer survey in which 70% of Zambians back a two-term limit.",
+     "links": [
+      {
+       "outlet": "Maravi Post",
+       "url": "https://www.maravipost.com/zambia-governing-legislators-vote-to-scrap-presidential-term-limits-opposition-walks-out/",
+       "title": "Zambia governing legislators vote to scrap presidential term limits"
+      }
+     ]
+    },
+    {
+     "who": "Zambian government (via Maravi Post):",
+     "view": "denies that Hichilema or the governing UPND is behind the petitions against term limits.",
+     "links": [
+      {
+       "outlet": "Maravi Post",
+       "url": "https://www.maravipost.com/zambia-governing-legislators-vote-to-scrap-presidential-term-limits-opposition-walks-out/"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Africanews",
+     "url": "https://www.africanews.com/2026/12/23/zambian-parliament-calls-for-end-to-presidential-term-limits/",
+     "title": "Zambian parliament calls for end to presidential term limits"
+    },
+    {
+     "outlet": "Maravi Post",
+     "url": "https://www.maravipost.com/zambia-governing-legislators-vote-to-scrap-presidential-term-limits-opposition-walks-out/",
+     "title": "Zambia governing legislators vote to scrap presidential term limits"
+    }
+   ],
+   "place": {
+    "lon": 28.28,
+    "lat": -15.42,
+    "label": "Lusaka",
+    "span": 16,
+    "highlight": [
+     "Zambia"
+    ]
+   },
+   "stats": [
+    {
+     "value": "70%",
+     "label": "of Zambians back a two-term limit (Afrobarometer, 2025)"
+    }
+   ],
+   "image": {
+    "file": "../live/images/zambia.jpg",
+    "caption": "The National Assembly building in Lusaka (2016)",
+    "credit": "Photo: Lighton Phiri / Wikimedia Commons, CC BY 2.0"
+   },
+   "published": "2026-12-24T05:44:00Z",
+   "updated": "2026-12-24T05:44:00Z"
+  },
+  {
+   "id": "guatemala-us-visas-20-politicians",
+   "region": "americas",
+   "score": 21,
+   "kicker": "Americas · Guatemala",
+   "status": "New",
+   "title": "US pulls visas of 20 Guatemalan politicians, four of them presidential hopefuls",
+   "facts": [
+    "The US State Department said on Wednesday it had revoked or denied visas for 20 Guatemalan politicians, framing it as action against \"narcoterrorism\" and drug-financed campaigns. Those named include four would-be presidential candidates, Sandra Torres (UNE), Carlos Pineda (Servir), Nery Ramos (Firmes) and Roberto Arzú (Fuerza), as well as eight deputies and eight mayors.",
+    "No individual reasons were given, and Washington described it as a first list. Guatemala's electoral tribunal is expected to call the 2027 elections on 22 January, with the vote around 27 June."
+   ],
+   "views": [
+    {
+     "who": "Guatemalan coverage (Infobae Guatemala):",
+     "view": "says four 2027 contenders are among the 20, and none had commented.",
+     "links": [
+      {
+       "outlet": "Infobae",
+       "url": "https://www.infobae.com/guatemala/2026/12/24/quienes-son-los-20-politicos-guatemaltecos-sancionados-por-estados-unidos-por-narcoterrorismo-entre-ellos-cuatro-candidatos-a-la-presidencia/",
+       "lang": "Spanish",
+       "title": "Who are the 20 Guatemalan politicians sanctioned by the United States"
+      }
+     ]
+    },
+    {
+     "who": "US government (statement by Deputy Secretary Christopher Landau):",
+     "view": "says it targets politicians funded by drug traffickers.",
+     "links": [
+      {
+       "outlet": "El Imparcial",
+       "url": "https://www.elimparcial.com/mundo/2026/12/23/eeuu-revoca-o-niega-visas-a-20-politicos-de-guatemala-incluidos-cuatro-aspirantes-presidenciales-para-2027/",
+       "lang": "Spanish"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/guatemala/2026/12/24/quienes-son-los-20-politicos-guatemaltecos-sancionados-por-estados-unidos-por-narcoterrorismo-entre-ellos-cuatro-candidatos-a-la-presidencia/",
+     "lang": "Spanish",
+     "title": "Who are the 20 Guatemalan politicians sanctioned by the United States"
+    },
+    {
+     "outlet": "El Imparcial",
+     "url": "https://www.elimparcial.com/mundo/2026/12/23/eeuu-revoca-o-niega-visas-a-20-politicos-de-guatemala-incluidos-cuatro-aspirantes-presidenciales-para-2027/",
+     "lang": "Spanish",
+     "title": "US revokes or denies visas to 20 Guatemalan politicians"
+    }
+   ],
+   "place": {
+    "lon": -90.51,
+    "lat": 14.63,
+    "label": "Guatemala City",
+    "span": 9,
+    "highlight": [
+     "Guatemala"
+    ],
+    "secondary": [
+     "Mexico"
+    ]
+   },
+   "published": "2026-12-24T05:44:00Z",
+   "updated": "2026-12-24T05:44:00Z"
+  },
+  {
+   "id": "shanxi-xinjiang-county-chemical-plant-blast",
+   "region": "asia",
+   "score": 20,
+   "kicker": "Asia · China",
+   "status": "New",
+   "title": "Blast at a Shanxi chemical plant kills two; five missing",
+   "facts": [
+    "An explosion tore through the Dexin chemical plant in Xinjiang county, Yuncheng, in China's Shanxi province, at about 22:10 on Wednesday. At least two people died and five were missing; 15 workers were on shift and nine were rescued, state broadcaster CCTV said. More than 1,000 residents were moved away for fear of a second explosion; windows shattered in nearby buildings and people tens of kilometres away felt the shock."
+   ],
+   "views": [
+    {
+     "who": "Chinese state media (Xinhua, CCTV):",
+     "view": "say a major fire broke out and nine of 15 workers were rescued; no cause given.",
+     "links": [
+      {
+       "outlet": "Xinhua (state)",
+       "url": "https://english.news.cn/20261223/ec9d88890f3e4b39849de493406a1450/c.html",
+       "title": "Explosion at chemical plant in Shanxi"
+      },
+      {
+       "outlet": "voc.com.cn (CCTV, state)",
+       "url": "https://m.voc.com.cn/xhn/news/202612/34597008.html",
+       "lang": "Chinese",
+       "title": "Shanxi Xinjiang county chemical plant blast"
+      }
+     ]
+    },
+    {
+     "who": "Residents (via CCTV and social media):",
+     "view": "describe a fireball and tremors felt far from the plant.",
+     "links": [
+      {
+       "outlet": "voc.com.cn (CCTV, state)",
+       "url": "https://m.voc.com.cn/xhn/news/202612/34597008.html",
+       "lang": "Chinese"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Xinhua (state)",
+     "url": "https://english.news.cn/20261223/ec9d88890f3e4b39849de493406a1450/c.html",
+     "title": "Explosion at chemical plant in Shanxi"
+    },
+    {
+     "outlet": "Gulf News (AFP)",
+     "url": "https://gulfnews.com/world/asia/at-least-two-dead-in-china-chemical-plant-blast-state-media-1.500794371",
+     "title": "At least two dead in China chemical plant blast"
+    }
+   ],
+   "place": {
+    "lon": 111.22,
+    "lat": 35.62,
+    "label": "Xinjiang county, Shanxi",
+    "span": 14,
+    "highlight": [
+     "China"
+    ]
+   },
+   "stats": [
+    {
+     "value": "2",
+     "label": "dead, 5 missing"
+    },
+    {
+     "value": "1,000+",
+     "label": "residents evacuated"
+    }
+   ],
+   "published": "2026-12-24T05:44:00Z",
+   "updated": "2026-12-24T05:44:00Z"
+  },
+  {
+   "id": "peru-san-gaban-landslide-buses-23-dead",
+   "score": 29,
+   "kicker": "Americas · Peru",
+   "status": "Day 4",
+   "title": "Peru's San Gabán mudslide toll rises to 56 dead, 60 missing",
+   "dek": "Rescuers dig through mud and rock at San Gabán for more victims, six of the dead are children, and three days of mourning have been declared.",
+   "whats_new": "On Wednesday evening, Puno's regional emergency centre raised the count of dead from 32 to 56 and said at least 60 people are missing.",
+   "facts": [
+    "A slide of mud and rock buried more than ten vehicles, among them buses of the Mendivil and Reyna companies, two vans, two minibuses and private cars, on the Interoceánica Sur highway at San Gabán, in Peru's Puno region, at about 23:00 on Monday. By Wednesday evening the head of Puno's regional emergency centre, Jhon Nilton Ccama, put the dead at 56 and the missing at at least 60, and said the toll could keep rising as the debris is cleared; about 60 people are injured. Counts differ: the mayor and the state agency Andina gave 32 dead earlier on Wednesday, and no single official list had been published. About 80 firefighters, police and soldiers are digging with little heavy machinery, in rain and falling rock, and bodies are being taken to Macusani. San Gabán has declared three days of mourning. It is Peru's second deadly slide in a week, after 25 died in Huancavelica.",
+    "Heavy rain is hitting Peru's neighbours too. In Bolivia, 26 of 27 miners trapped by flooded rivers near Sorata were brought out alive on Wednesday; one died. In Ecuador, the season's rains have killed 88 since late August."
+   ],
+   "views": [
+    {
+     "who": "Peruvian press (La República):",
+     "view": "said passengers were missing while officials had not confirmed it.",
+     "links": [
+      {
+       "outlet": "La República",
+       "url": "https://larepublica.pe/sociedad/2026/12/22/huaico-en-puno-arrastra-dos-buses-interprovinciales-y-deja-pasajeros-fallecidos-y-desaparecidos-en-san-gaban-1943920",
+       "title": "Mudslide in Puno sweeps away two buses",
+       "lang": "Spanish"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "HBA Noticias",
+     "url": "https://hbanoticias.pe/tragedia-en-san-gaban-sube-a-56-el-numero-de-fallecidos-tras-huaico-en-la-via-interoceanica/",
+     "lang": "Spanish",
+     "title": "Tragedy in San Gabán: toll rises to 56 after mudslide on the Interoceánica"
+    },
+    {
+     "outlet": "El Comercio (Peru)",
+     "url": "https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/",
+     "lang": "Spanish",
+     "title": "Mudslide in Puno: toll rises as excavation continues"
+    },
+    {
+     "outlet": "Andina (state)",
+     "url": "https://andina.pe/agencia/noticia-puno-sube-a-32-cifra-victimas-mortales-por-devastador-huaico-san-gaban-1104796.aspx",
+     "title": "Death toll in San Gabán mudslide rises to 32",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Exitosa",
+     "url": "https://www.exitosanoticias.pe/exitosa-peru/tragedia-puno-confirman-32-fallecidos-tras-huaico-sepulto-vehiculos-san-gaban-n190941",
+     "title": "Puno tragedy: 32 dead confirmed",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/america/america-latina/2026/12/24/militares-y-policias-rescataron-a-26-mineros-atrapados-en-la-mina-inundada-por-una-riada-en-bolivia/",
+     "title": "Soldiers and police rescue 26 miners from flooded Bolivian mine",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -70.4,
+    "lat": -13.5,
+    "label": "San Gabán",
+    "span": 12,
+    "highlight": [
+     "Peru",
+     "Bolivia"
+    ],
+    "secondary": [
+     "Ecuador"
+    ],
+    "extra": [
+     {
+      "lon": -68.65,
+      "lat": -15.78,
+      "label": "Sorata"
+     }
+    ]
+   },
+   "image": {
+    "file": "../live/images/peru-san-gaban-landslide-buses-23-dead.jpg",
+    "caption": "The Lechemayo bridge in San Gabán, Peru (2011)",
+    "credit": "Amazonía Puno - Madre de Dios / Wikimedia Commons, CC BY 2.0 (cropped)",
+    "source": "Puente_Lechemayo,_San_Gabán.jpg"
+   },
+   "published": "2026-12-22T21:09:00Z",
+   "updated": "2026-12-24T06:08:00Z",
+   "updates": [
+    {
+     "time": "2026-12-24T02:08:00Z",
+     "text": "On Wednesday, Peru's count of the dead from the San Gabán mudslide rose from 23 to 32."
+    },
+    {
+     "time": "2026-12-23T12:59:00Z",
+     "text": "Peru's toll stands at 23 dead and about 120 injured."
+    },
+    {
+     "time": "2026-12-23T05:48:00Z",
+     "text": "Peru's toll stands at 23 dead and about 120 injured; in Bolivia 34 miners are thought alive inside a flooded mine near Sorata."
+    },
+    {
+     "time": "2026-12-22T21:09:00Z",
+     "text": "On Monday night, a landslide hit buses and cars on a road in San Gabán, killing at least 23."
+    }
+   ],
+   "correction": "An earlier version said Ecuador's 86 deaths were since late November; the official count starts on 29 August.",
+   "corrected": "2026-12-23T10:33:00Z",
+   "region": "americas",
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "put the dead at 56",
+     "note": "Andina and the mayor counted 32 earlier on Wednesday and Indeci's figure was 34; the regional centre's 56 and 60 missing could not be checked against a published list."
+    }
+   ]
+  },
+  {
+   "id": "south-sudan-famine-projected-jonglei-three-counties",
+   "kicker": "Africa · South Sudan",
+   "status": "New",
+   "region": "africa",
+   "score": 31,
+   "title": "UN-backed experts project famine in three South Sudan counties by March",
+   "facts": [
+    "The Famine Review Committee of the UN-backed IPC food-security system projected on Monday that famine will occur by the end of March in Nyirol, Uror and Akobo West, three largely opposition-held counties of Jonglei state, and warned of a risk of famine in Akobo East. FAO, UNICEF and WFP said 8.7 million people, a record, face crisis-level hunger or worse into 2027, and about 2.2 million children under five are or will become acutely malnourished by June.",
+    "The agencies blame renewed fighting since the peace deal broke down, rainfall up to 60% below average in the east in an El Niño-linked dry spell, and aid cuts: the 2026 response plan is 41% funded, 42 aid workers have been killed and 777 access incidents recorded. The UN says about 465,000 people are displaced and more than 1,000 killed since January. WFP has reached 63,500 people in Nyirol and UNICEF has treated about 20,000 children for severe malnutrition. Reuters sources say the government endorsed the finding but some officials were reluctant to see famine declared in opposition areas; the agencies welcomed a presidential order on access and say it must reach people on the ground. Famine is projected, not yet declared."
+   ],
+   "views": [
+    {
+     "who": "UN agencies (FAO, UNICEF, WFP):",
+     "view": "say funding and access have fallen far short, that costlier air transport limits how much food WFP can deliver, and that the presidential access order must be felt on the ground.",
+     "links": [
+      {
+       "outlet": "WFP",
+       "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+       "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action"
+      }
+     ]
+    },
+    {
+     "who": "South Sudan government (via Reuters):",
+     "view": "an agriculture undersecretary said on 10 December that it respected the famine committee's work and would help communities at risk; Reuters' sources say some officials resisted a famine finding in opposition-held areas.",
+     "links": [
+      {
+       "outlet": "Reuters (via IBTimes)",
+       "url": "https://www.ibtimes.sg/A000PRn",
+       "title": "South Sudan Government Backs Famine Warning as Three Opposition Strongholds Face Hunger Crisis"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera (Qatar)",
+     "url": "https://aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+     "title": "Famine to hit several areas of South Sudan imminently, experts warn"
+    },
+    {
+     "outlet": "WFP",
+     "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+     "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action"
+    },
+    {
+     "outlet": "Reuters (via IBTimes)",
+     "url": "https://www.ibtimes.sg/A000PRn",
+     "title": "South Sudan Government Backs Famine Warning as Three Opposition Strongholds Face Hunger Crisis"
+    }
+   ],
+   "place": {
+    "lon": 32.0,
+    "lat": 7.7,
+    "label": "Jonglei state",
+    "span": 9,
+    "highlight": [
+     "S. Sudan"
+    ]
+   },
+   "whats_new": "On Monday, the Famine Review Committee projected famine by the end of March in Nyirol, Uror and Akobo West.",
+   "published": "2026-12-24T06:08:00Z",
+   "updated": "2026-12-24T06:08:00Z",
+   "connection": {
+    "words": "El Niño-linked dry spell",
+    "note": "UN agencies tie South Sudan's failed rains to El Niño, and Fiji's drought is put down to the same El Niño. In South Sudan it is one cause among several: the agencies also blame fighting, displacement and aid cuts.",
+    "to": [
+     "fiji-drought-disaster-extended"
+    ],
+    "links": [
+     {
+      "outlet": "UNICEF USA",
+      "url": "https://www.unicefusa.org/press/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+      "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action"
+     },
+     {
+      "outlet": "BBC News (via ASEAN NOW)",
+      "url": "https://aseannow.com/worldnews/fiji-extends-state-of-disaster-as-el-nino-drought-grips-the-pacific-r3102",
+      "title": "Fiji extends state of disaster as El Niño drought grips the Pacific"
+     }
+    ]
+   }
   }
  ],
  "missing": [
@@ -975,6 +1568,67 @@
    "region": "asia",
    "whats_new": "The number of people rescued has risen from 122 to 240.",
    "no_photo": "Free photos of Krabi show tourist beaches, not the islands where people were held."
+  },
+  {
+   "id": "sudan-north-darfur-drone-trucks-16-dead",
+   "region": "africa",
+   "where": "Sudan · North Darfur",
+   "title": "Drone strike on two trucks kills 16 civilians in North Darfur",
+   "text": "A drone hit two trucks at Shaq al-Naam, Um Kaddada, on Wednesday, killing 16 civilians and wounding more than ten, says the health ministry of the RSF-aligned administration, which blames the army. The army, which has stepped up air operations, has not commented, and the toll cannot be independently confirmed.",
+   "why": "The army is stepping up air operations in Darfur and Kordofan; 21.2 million Sudanese face acute hunger.",
+   "evidence": "Led Sudan Tribune's coverage on 24 December; no Reuters, AP, AFP or BBC report found.",
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322681",
+     "title": "Drone strike kills 16 civilians in North Darfur"
+    }
+   ],
+   "place": {
+    "lon": 26.69,
+    "lat": 13.6,
+    "label": "Um Kaddada",
+    "span": 18,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "Chad"
+    ]
+   },
+   "published": "2026-12-24T05:44:00Z",
+   "updated": "2026-12-24T05:44:00Z"
+  },
+  {
+   "id": "azerbaijan-meydan-tv-javadli-custody-death",
+   "region": "europe",
+   "where": "Azerbaijan",
+   "title": "Baku blames a 'campaign' after a journalist dies in custody",
+   "text": "Meydan TV journalist Natig Javadli, 55, died in pre-trial detention on 21 December; officials cite heart failure. On Wednesday the Press Council accused RSF and CPJ of a \"coordinated\" campaign; RSF and IPI want an independent inquiry. Protesters gathered at Azerbaijan's embassy in Berlin.",
+   "why": "Financier Bill Browder calls it \"a textbook case for Magnitsky sanctions\".",
+   "evidence": "Led OC Media and Caucasus outlets; absent from the main wires and broadcasters checked.",
+   "links": [
+    {
+     "outlet": "OC Media",
+     "url": "https://oc-media.org/azerbaijan-claims-uproar-over-detained-journalists-death-from-coordinated-information-campaign/",
+     "title": "Azerbaijan claims uproar over detained journalist's death is a coordinated information campaign"
+    }
+   ],
+   "place": {
+    "lon": 49.87,
+    "lat": 40.41,
+    "label": "Baku",
+    "span": 8,
+    "highlight": [
+     "Azerbaijan"
+    ],
+    "secondary": [
+     "Armenia",
+     "Georgia"
+    ]
+   },
+   "published": "2026-12-24T05:44:00Z",
+   "updated": "2026-12-24T05:44:00Z"
   }
  ]
 }
