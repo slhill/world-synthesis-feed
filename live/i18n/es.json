@@ -367,7 +367,7 @@
   }
  },
  "peru-san-gaban-landslide-buses-23-dead": {
-  "src": "f5bacc15e4bd1a53",
+  "src": "79d3680ee201d970",
   "text": {
    "kicker": "Américas · Perú",
    "status": "Día 4",
@@ -393,7 +393,11 @@
    "updates.3.text": "El lunes por la noche, un deslizamiento golpeó autobuses y autos en una carretera de San Gabán y mató al menos a 23 personas.",
    "correction": "Una versión anterior decía que los 86 muertos de Ecuador databan de finales de noviembre; el recuento oficial comienza el 29 de agosto.",
    "marks.0.words": "cifró los muertos en 56",
-   "marks.0.note": "Andina y el alcalde contaban 32 horas antes el miércoles y la cifra de Indeci era 34; los 56 muertos y 60 desaparecidos del centro regional no pudieron contrastarse con una lista publicada."
+   "marks.0.note": "Andina y el alcalde contaban 32 horas antes el miércoles y la cifra de Indeci era 34; los 56 muertos y 60 desaparecidos del centro regional no pudieron contrastarse con una lista publicada.",
+   "connection.words": "fuertes lluvias",
+   "connection.note": "Las informaciones sobre ambos desastres señalan al mismo fenómeno de El Niño como origen de la lluvia que derribó la ladera en San Gabán e inundó la mina cerca de Sorata.",
+   "connection.links.0.title": "El Niño: el balance del deslizamiento de tierra en Perú sube a 54 muertos",
+   "connection.links.1.title": "Inundación por El Niño en Bolivia: 26 mineros son rescatados"
   }
  },
  "bolivia-la-paz-mine-flood-35-trapped": {
@@ -417,19 +421,6 @@
    "updates.0.text": "El martes por la noche, el presidente Rodrigo Paz dijo que 34 mineros seguían atrapados; el alcalde de Sorata dijo que otros dos habían muerto en la mina.",
    "updates.1.text": "El martes, las inundaciones en el norte de La Paz dejaron 35 mineros atrapados, seis muertos y unos 60 desaparecidos.",
    "correction": "Una versión anterior decía que los 86 muertos de Ecuador databan de finales de noviembre; el recuento oficial comienza el 29 de agosto."
-  }
- },
- "clint-eastwood-dies-carmel": {
-  "src": "c306ea0b331e4d02",
-  "text": {
-   "kicker": "Américas · Estados Unidos",
-   "title": "Muere Clint Eastwood a los 96 años",
-   "facts.0": "Clint Eastwood murió el martes en su casa de Carmel, California, a los 96 años, según dijo a The New York Times Susie Arons, portavoz de la familia. Los informes no indican la causa.",
-   "facts.1": "Nacido en San Francisco en 1930, se hizo conocido como el Hombre sin Nombre de los westerns de los años sesenta y como el policía de *Harry el Sucio*. Después pasó a la dirección, ganó el Óscar al mejor director por *Los imperdonables* (1992) y *Million Dollar Baby* (2004), y fue alcalde de Carmel-by-the-Sea. Su última película fue *Juror #2*, en 2024.",
-   "links.0.title": "Muere Clint Eastwood a los 96 años",
-   "links.1.title": "Muere Clint Eastwood a los 96 años",
-   "place.label": "Carmel-by-the-Sea",
-   "image.caption": "La iglesia de la misión de Carmel, en Carmel-by-the-Sea, California (2013)"
   }
  },
  "kyiv-missile-strike-eve-of-holiday-truce": {
@@ -773,13 +764,16 @@
   }
  },
  "kenya-42-days-without-ebola": {
-  "src": "b0f62fa22d517fec",
+  "src": "98a38b0e894906fd",
   "text": {
    "where": "Kenia",
    "title": "Kenia declara el fin de su brote de ébola",
    "text": "Kenia dio por terminado su brote de ébola tras 42 días sin casos: nueve casos y dos muertes desde octubre.",
    "place.label": "Nairobi",
-   "image.caption": "Panorama de Nairobi (2025)"
+   "image.caption": "Panorama de Nairobi (2025)",
+   "connection.words": "su brote de ébola",
+   "connection.note": "Los CDC de Estados Unidos dicen que se cree que el virus llegó a Kenia con un hombre infectado que viajó del Congo a Nairobi. El ministro de Salud de Kenia dice que aún podrían importarse nuevos casos.",
+   "connection.links.0.title": "Kenia da por terminado el brote de ébola mientras continúa la mortífera epidemia del Congo"
   }
  },
  "haiti-carrefour-offensive-297-dead-16000-flee": {
@@ -1067,7 +1061,7 @@
   }
  },
  "south-sudan-famine-projected-jonglei-three-counties": {
-  "src": "e61d78f5b515570d",
+  "src": "8deffc2dd5c07812",
   "text": {
    "kicker": "África · Sudán del Sur",
    "status": "Nuevo",
@@ -1084,7 +1078,11 @@
    "links.1.title": "Se proyecta hambruna en tres zonas de Sudán del Sur mientras los organismos de la ONU piden medidas urgentes",
    "links.2.title": "El gobierno de Sudán del Sur respalda la alerta de hambruna mientras tres bastiones de la oposición afrontan una crisis de hambre",
    "place.label": "Estado de Jonglei",
-   "whats_new": "El lunes, el Comité de Examen de Hambruna proyectó hambruna a finales de marzo en Nyirol, Uror y Akobo Oeste."
+   "whats_new": "El lunes, el Comité de Examen de Hambruna proyectó hambruna a finales de marzo en Nyirol, Uror y Akobo Oeste.",
+   "connection.words": "sequía vinculada a El Niño",
+   "connection.note": "Las agencias de la ONU vinculan la falta de lluvias en Sudán del Sur con El Niño, y la sequía de Fiyi se atribuye al mismo El Niño. En Sudán del Sur es una causa entre varias: las agencias también culpan a los combates, los desplazamientos y los recortes de ayuda.",
+   "connection.links.0.title": "Hambruna proyectada en tres zonas de Sudán del Sur; las agencias de la ONU piden medidas urgentes",
+   "connection.links.1.title": "Fiyi prorroga el estado de desastre mientras la sequía de El Niño atenaza el Pacífico"
   }
  },
  "sudan-north-darfur-drone-trucks-16-dead": {
@@ -1689,6 +1687,69 @@
    "why": "Primeros hallazgos de tres casos; el origen de los contagios sigue sin conocerse.",
    "links.0.title": "China comparte hallazgos de laboratorio sobre los casos de MERS: se examina a contactos y personal sanitario, según la OMS",
    "place.label": "Urumqi"
+  }
+ },
+ "bogota-jail-cook-best-ajiaco": {
+  "src": "542640be26d8ae30",
+  "text": {
+   "kicker": "América · Colombia",
+   "title": "El mejor ajiaco de Bogotá sale de la cárcel de la ciudad",
+   "facts.0": "Rosember Ávila empieza a trabajar hacia las cuatro de la mañana y cocina para más de 1.000 personas en la Cárcel Distrital de Bogotá. Tiene 54 años y fue topógrafo, obrero de construcción y taxista. En octubre, tras cuatro años dentro, seguía a la espera de sentencia.",
+   "facts.1": "Empezó limpiando baños y corredores y luego pasó a la cocina. Este año se presentó a Sabor Bogotá, el concurso gastronómico de la ciudad, con ajiaco, la sopa de papa que de niño ayudaba a preparar a su madre en el altiplano. Usó solo tres papas, sin arveja ni zanahoria, y le prestaron la vajilla. Una persona del jurado olió la mazorca y le preguntó si le recordaba a su casa. Él dijo que sí, y los ojos se le llenaron de lágrimas. Ganó el primer premio. Si uno conoce las cantidades para diez personas, dice, basta con multiplicar por cien.",
+   "links.0.title": "Taxista recluido en la Cárcel Distrital gana el concurso al mejor ajiaco de Bogotá",
+   "links.1.title": "El mejor ajiaco está en la Cárcel Distrital de Bogotá",
+   "place.label": "Bogotá"
+  }
+ },
+ "nairobi-roundabout-fifty-churches": {
+  "src": "124fc7f04ebda9f1",
+  "text": {
+   "kicker": "África Oriental · Kenia",
+   "title": "Cincuenta iglesias en una rotonda de Nairobi",
+   "facts.0": "Evelyne Mwende vende verduras en una rotonda de Nairobi que alberga unas 50 iglesias. Muchas son cobertizos pintados de chapa ondulada, en una isleta de Waiyaki Way, una de las vías más transitadas de la ciudad. «Cada iglesia tiene su propia música, pero a nadie le molesta», dijo a la BBC.",
+   "facts.1": "Entre ellas viven casi 60 hogares. Morris Bright, un católico que tiene allí un negocio, paga 2.000 chelines de alquiler. Usar un baño cuesta diez chelines; Geoffrey Lugaka, un pastor que antes fue guardia de seguridad, construyó uno gratuito. Ahora están ensanchando la vía. Algunas iglesias ya han sido derribadas, y su baño podría desaparecer también. La rotonda está cerrada al tráfico hasta febrero. «No tenemos adónde ir», dice Alfred Lunganyi, que fundó allí su iglesia hace cinco años.",
+   "links.0.title": "La rotonda de Nairobi que alberga 50 iglesias",
+   "links.1.title": "Dentro de la rotonda «Kosovo» de Uthiru, donde iglesias y viviendas se disputan el espacio",
+   "place.label": "Uthiru, Nairobi"
+  }
+ },
+ "saaremaa-gravestones-register-pille-magi": {
+  "src": "53872921f0526d7c",
+  "text": {
+   "kicker": "Norte de Europa · Estonia",
+   "title": "Leer las lápidas de Saaremaa, letra por letra",
+   "facts.0": "Pille Mägi fotografió miles de tumbas en la isla estonia de Saaremaa, siempre con el sol a la espalda. Tomaba hasta cinco fotos de una misma parcela y luego las ampliaba para leer las lápidas, cotejándolas con los libros de los cementerios.",
+   "facts.1": "Los nombres podían engañar. Antes las familias ahorraban dinero en cada letra, contó a la radiotelevisión pública ERR, así que la mayoría de las mujeres registradas como Iida eran en realidad Sinaida. Tras seis años de trabajo, los 32 cementerios de la isla figuran en un registro público, y se puede buscar por su nombre a más de 50.000 personas. Unas 6.000 tumbas antiguas siguen sin nombre. Cuando alcanzaba a leer aunque fuera una sola letra de un apellido, la anotaba, por si alguien puede identificarlo. También faltan algunos fallecidos recientes: la urna puede estar en casa, o las cenizas en el mar.",
+   "links.0.title": "La base de datos de los cementerios de Saaremaa registra las sepulturas de 50.000 isleños",
+   "links.1.title": "Un lugar donde se encuentran las generaciones, por Pille Mägi",
+   "place.label": "Saaremaa"
+  }
+ },
+ "baric-homes-damage-water-after-blasts": {
+  "src": "9502e235a66d5074",
+  "text": {
+   "kicker": "Balcanes · Serbia",
+   "title": "La mitad de los edificios revisados en torno a Barič están destrozados o muy dañados",
+   "facts.0": "Hasta el 24 de diciembre, los inspectores habían revisado 1.701 edificios en torno a Barič, en Serbia. Cerca de la mitad están destruidos o gravemente dañados y cuatro de cada diez necesitan reparaciones importantes, dijo Darko Glavaš, secretario de Emergencias de Belgrado. Las explosiones en la planta Prva Iskra el 12 de diciembre mataron a 20 personas e hirieron a unas 1.700.",
+   "facts.1": "La zona junto a la planta sigue cerrada, con un gran depósito de petróleo en su interior. Parte de Barič debería volver a tener agua en la semana del 28 de diciembre, pero la mayor parte del centro esperará mucho más. Los voluntarios reparan tejados. Miroslav Kovačević, un albañil que ayuda allí, dijo a Nova.rs que no había llegado dinero ni material después de 12 días.",
+   "marks.0.words": "no había llegado dinero ni material",
+   "marks.0.note": "Nova.rs dice que la Cruz Roja ha recaudado casi 2.000 millones de dinares para los afectados. El municipio de Obrenovac dice que se repartirán materiales de construcción a los vecinos que necesiten ayuda para empezar las reparaciones.",
+   "links.0.title": "Aún no hay regreso a parte de Barič: la «zona roja» sigue en vigor",
+   "links.1.title": "Equipos de expertos siguen inspeccionando casas en Barič; vecinos y voluntarios ayudan en las reparaciones",
+   "links.2.title": "Miroslav es de Obrenovac y lleva días ayudando a los vecinos de Barič a reparar sus casas",
+   "place.label": "Barič"
+  }
+ },
+ "pantanal-jaguars-groom-play-together": {
+  "src": "d53cfa04aacd9d8e",
+  "text": {
+   "field": "Naturaleza",
+   "where": "Brasil · Pantanal",
+   "title": "Los jaguares se acicalan, juegan y cazan juntos en el Pantanal de Brasil",
+   "text": "Dos hermanas jaguar de camadas distintas se acicalaban la una a la otra. Dos machos emparentados viajaban juntos y patrullaban el mismo terreno. En 13 años de fotos y videos del norte del Pantanal brasileño, los investigadores distinguieron a 459 jaguares por sus manchas y hallaron 167 encuentros entre dos de ellos. Cerca del 39 % fueron amistosos, con juegos, acicalamiento o una caza compartida; alrededor de una cuarta parte fueron agresivos. Todos se observaron en riberas donde abundan las presas, así que los jaguares de otros lugares quizá sean más solitarios, advierte un biólogo ajeno al estudio.",
+   "links.0.title": "Los jaguares no son tan solitarios como se creía, revela un estudio en el Pantanal",
+   "links.1.title": "En el Pantanal brasileño, rico en presas, los jaguares muestran un lado sorprendentemente social",
+   "place.label": "Norte del Pantanal"
   }
  }
 }

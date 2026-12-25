@@ -367,7 +367,7 @@
   }
  },
  "peru-san-gaban-landslide-buses-23-dead": {
-  "src": "f5bacc15e4bd1a53",
+  "src": "79d3680ee201d970",
   "text": {
    "kicker": "Amériques · Pérou",
    "status": "Jour 4",
@@ -393,7 +393,11 @@
    "updates.3.text": "Lundi soir, un glissement de terrain a frappé des bus et des voitures sur une route de San Gabán, faisant au moins 23 morts.",
    "correction": "Une version antérieure indiquait que les 86 morts d'Équateur datent de fin novembre ; le décompte officiel commence le 29 août.",
    "marks.0.words": "a évalué le bilan à 56 morts",
-   "marks.0.note": "Andina et le maire comptaient 32 morts plus tôt mercredi et le chiffre d'Indeci était de 34 ; les 56 morts et 60 disparus du centre régional n'ont pu être vérifiés sur une liste publiée."
+   "marks.0.note": "Andina et le maire comptaient 32 morts plus tôt mercredi et le chiffre d'Indeci était de 34 ; les 56 morts et 60 disparus du centre régional n'ont pu être vérifiés sur une liste publiée.",
+   "connection.words": "fortes pluies",
+   "connection.note": "Les articles sur les deux catastrophes désignent le même phénomène El Niño comme l'origine des pluies qui ont fait céder la pente à San Gabán et inondé la mine près de Sorata.",
+   "connection.links.0.title": "El Niño : le bilan du glissement de terrain au Pérou monte à 54 morts",
+   "connection.links.1.title": "Inondation due à El Niño en Bolivie : 26 mineurs sont secourus"
   }
  },
  "bolivia-la-paz-mine-flood-35-trapped": {
@@ -417,19 +421,6 @@
    "updates.0.text": "Mardi soir, le président Rodrigo Paz a dit que 34 mineurs étaient encore piégés ; le maire de Sorata a indiqué que deux autres étaient morts dans la mine.",
    "updates.1.text": "Mardi, des inondations dans le nord de La Paz ont laissé 35 mineurs piégés, six morts et une soixantaine de disparus.",
    "correction": "Une version antérieure indiquait que les 86 morts d'Équateur datent de fin novembre ; le décompte officiel commence le 29 août."
-  }
- },
- "clint-eastwood-dies-carmel": {
-  "src": "c306ea0b331e4d02",
-  "text": {
-   "kicker": "Amériques · États-Unis",
-   "title": "Clint Eastwood meurt à 96 ans",
-   "facts.0": "Clint Eastwood est mort mardi à son domicile de Carmel, en Californie, à 96 ans, a déclaré au New York Times Susie Arons, porte-parole de la famille. Les articles ne donnent pas la cause du décès.",
-   "facts.1": "Né à San Francisco en 1930, il s'est fait connaître comme l'Homme sans nom dans les westerns des années 1960 et comme l'inspecteur de *L'Inspecteur Harry*. Il est ensuite passé à la réalisation, a reçu l'Oscar du meilleur réalisateur pour *Impitoyable* (1992) et *Million Dollar Baby* (2004), et a été maire de Carmel-by-the-Sea. Son dernier film est *Juror #2*, sorti en 2024.",
-   "links.0.title": "Clint Eastwood meurt à 96 ans",
-   "links.1.title": "Clint Eastwood meurt à 96 ans",
-   "place.label": "Carmel-by-the-Sea",
-   "image.caption": "L'église de la mission de Carmel, à Carmel-by-the-Sea, en Californie (2013)"
   }
  },
  "kyiv-missile-strike-eve-of-holiday-truce": {
@@ -773,13 +764,16 @@
   }
  },
  "kenya-42-days-without-ebola": {
-  "src": "b0f62fa22d517fec",
+  "src": "98a38b0e894906fd",
   "text": {
    "where": "Kenya",
    "title": "Le Kenya déclare la fin de son épidémie d'Ebola",
    "text": "Le Kenya a déclaré son épidémie d'Ebola terminée après 42 jours sans nouveau cas : neuf cas et deux décès depuis octobre.",
    "place.label": "Nairobi",
-   "image.caption": "Les gratte-ciel de Nairobi (2025)"
+   "image.caption": "Les gratte-ciel de Nairobi (2025)",
+   "connection.words": "son épidémie d'Ebola",
+   "connection.note": "Selon les CDC américains, le virus serait arrivé au Kenya avec un homme infecté qui a voyagé du Congo à Nairobi. Le ministre kényan de la Santé dit que de nouveaux cas pourraient encore être importés.",
+   "connection.links.0.title": "Le Kenya déclare la fin de l'épidémie d'Ebola alors que la meurtrière épidémie du Congo se poursuit"
   }
  },
  "haiti-carrefour-offensive-297-dead-16000-flee": {
@@ -1067,7 +1061,7 @@
   }
  },
  "south-sudan-famine-projected-jonglei-three-counties": {
-  "src": "e61d78f5b515570d",
+  "src": "8deffc2dd5c07812",
   "text": {
    "kicker": "Afrique · Soudan du Sud",
    "status": "Nouveau",
@@ -1084,7 +1078,11 @@
    "links.1.title": "Famine annoncée dans trois zones du Soudan du Sud, les agences de l'ONU appellent à agir d'urgence",
    "links.2.title": "Le gouvernement du Soudan du Sud appuie l'alerte à la famine alors que trois bastions de l'opposition font face à une crise de la faim",
    "place.label": "État de Jonglei",
-   "whats_new": "Lundi, le Comité d'examen de la famine a prévu une famine d'ici fin mars à Nyirol, Uror et Akobo Ouest."
+   "whats_new": "Lundi, le Comité d'examen de la famine a prévu une famine d'ici fin mars à Nyirol, Uror et Akobo Ouest.",
+   "connection.words": "sécheresse liée à El Niño",
+   "connection.note": "Les agences de l'ONU lient le manque de pluie au Soudan du Sud à El Niño, et la sécheresse aux Fidji est attribuée au même El Niño. Au Soudan du Sud, c'est une cause parmi d'autres : les agences incriminent aussi les combats, les déplacements et les coupes dans l'aide.",
+   "connection.links.0.title": "Famine prévue dans trois zones du Soudan du Sud : les agences de l'ONU appellent à agir d'urgence",
+   "connection.links.1.title": "Les Fidji prolongent l'état de catastrophe alors que la sécheresse d'El Niño étreint le Pacifique"
   }
  },
  "sudan-north-darfur-drone-trucks-16-dead": {
@@ -1689,6 +1687,69 @@
    "why": "Premiers résultats portant sur trois cas ; l'origine des infections reste inconnue.",
    "links.0.title": "La Chine partage ses résultats de laboratoire sur les cas de MERS : contacts et soignants testés, selon l'OMS",
    "place.label": "Urumqi"
+  }
+ },
+ "bogota-jail-cook-best-ajiaco": {
+  "src": "542640be26d8ae30",
+  "text": {
+   "kicker": "Amériques · Colombie",
+   "title": "Le meilleur ajiaco de Bogotá vient de la prison de la ville",
+   "facts.0": "Rosember Ávila commence à travailler vers quatre heures du matin et cuisine pour plus de 1 000 personnes à la prison de district de Bogotá. Il a 54 ans et a été topographe, ouvrier du bâtiment et chauffeur de taxi. En octobre, après quatre ans derrière les murs, il attendait toujours son jugement.",
+   "facts.1": "Il a commencé par nettoyer les toilettes et les couloirs, puis il est passé en cuisine. Cette année, il a participé à Sabor Bogotá, le concours culinaire de la ville, avec un ajiaco, la soupe de pommes de terre qu'enfant il aidait sa mère à préparer sur les hauts plateaux. Il n'a utilisé que trois pommes de terre, sans petits pois ni carottes, et on lui a prêté la vaisselle. Un membre du jury a senti le maïs et lui a demandé si cela lui rappelait la maison. Il a dit oui, et ses yeux se sont remplis de larmes. Le plat a remporté le premier prix. Quand on connaît les quantités pour dix personnes, dit-il, il suffit de multiplier par cent.",
+   "links.0.title": "Un chauffeur de taxi détenu à la prison de district remporte le concours du meilleur ajiaco de Bogotá",
+   "links.1.title": "Le meilleur ajiaco se trouve à la prison de district de Bogotá",
+   "place.label": "Bogotá"
+  }
+ },
+ "nairobi-roundabout-fifty-churches": {
+  "src": "124fc7f04ebda9f1",
+  "text": {
+   "kicker": "Afrique de l'Est · Kenya",
+   "title": "Cinquante églises sur un rond-point de Nairobi",
+   "facts.0": "Evelyne Mwende vend des légumes sur un rond-point de Nairobi qui abrite une cinquantaine d'églises. Beaucoup sont des cabanes peintes en tôle ondulée, sur un îlot de Waiyaki Way, l'un des axes les plus fréquentés de la ville. « Chaque église a sa propre musique, mais cela ne dérange personne », a-t-elle dit à la BBC.",
+   "facts.1": "Près de 60 foyers vivent entre elles. Morris Bright, un catholique qui tient un commerce sur place, paie 2 000 shillings de loyer. Aller aux toilettes coûte dix shillings ; Geoffrey Lugaka, un pasteur qui a été agent de sécurité, en a construit qui sont gratuites. Aujourd'hui, la route est en cours d'élargissement. Des églises ont déjà été abattues, et ses toilettes pourraient disparaître aussi. Le rond-point est fermé à la circulation jusqu'en février. « Nous n'avons nulle part où aller », dit Alfred Lunganyi, qui y a fondé son église il y a cinq ans.",
+   "links.0.title": "Le rond-point de Nairobi qui abrite 50 églises",
+   "links.1.title": "Au rond-point « Kosovo » d'Uthiru, où églises et maisons se disputent l'espace",
+   "place.label": "Uthiru, Nairobi"
+  }
+ },
+ "saaremaa-gravestones-register-pille-magi": {
+  "src": "53872921f0526d7c",
+  "text": {
+   "kicker": "Europe du Nord · Estonie",
+   "title": "Lire les pierres tombales de Saaremaa, lettre par lettre",
+   "facts.0": "Pille Mägi a photographié des milliers de tombes sur l'île estonienne de Saaremaa, toujours avec le soleil dans le dos. Elle prenait jusqu'à cinq photos d'une même concession, puis les agrandissait pour lire les pierres, en les comparant aux registres des cimetières.",
+   "facts.1": "Les noms pouvaient tromper. Autrefois, les familles économisaient sur chaque lettre, a-t-elle raconté à la radiotélévision publique ERR, si bien que la plupart des femmes inscrites sous le nom d'Iida s'appelaient en réalité Sinaida. Après six ans de travail, les 32 cimetières de l'île figurent dans un registre public, et plus de 50 000 personnes peuvent y être recherchées par leur nom. Environ 6 000 tombes anciennes n'ont toujours pas de nom. Quand elle pouvait lire ne serait-ce qu'une lettre d'un nom de famille, elle la saisissait, au cas où quelqu'un pourrait l'identifier. Certains morts récents manquent aussi : l'urne est peut-être à la maison, ou les cendres dans la mer.",
+   "links.0.title": "La base de données des cimetières de Saaremaa recense les sépultures de 50 000 insulaires",
+   "links.1.title": "Un lieu où les générations se rencontrent, par Pille Mägi",
+   "place.label": "Saaremaa"
+  }
+ },
+ "baric-homes-damage-water-after-blasts": {
+  "src": "9502e235a66d5074",
+  "text": {
+   "kicker": "Balkans · Serbie",
+   "title": "La moitié des bâtiments contrôlés autour de Barič sont détruits ou gravement endommagés",
+   "facts.0": "Au 24 décembre, les inspecteurs avaient contrôlé 1 701 bâtiments autour de Barič, en Serbie. Environ la moitié sont détruits ou lourdement endommagés et quatre sur dix nécessitent de grosses réparations, a déclaré Darko Glavaš, secrétaire aux situations d'urgence de Belgrade. Les explosions à l'usine Prva Iskra, le 12 décembre, ont tué 20 personnes et en ont blessé environ 1 700.",
+   "facts.1": "La zone qui borde l'usine reste fermée, avec un important stock de pétrole à l'intérieur. Une partie de Barič devrait retrouver l'eau dans la semaine du 28 décembre, mais l'essentiel du centre attendra bien plus longtemps. Des bénévoles réparent les toits. Miroslav Kovačević, un artisan du bâtiment venu aider, a dit à Nova.rs que ni argent ni matériaux n'étaient arrivés après 12 jours.",
+   "marks.0.words": "ni argent ni matériaux n'étaient arrivés",
+   "marks.0.note": "Selon Nova.rs, la Croix-Rouge a collecté près de 2 milliards de dinars pour les sinistrés. La municipalité d'Obrenovac dit que des matériaux de construction seront distribués aux habitants qui ont besoin d'aide pour commencer les réparations.",
+   "links.0.title": "Toujours pas de retour dans une partie de Barič : la « zone rouge » reste en vigueur",
+   "links.1.title": "Les équipes d'experts continuent d'inspecter les maisons à Barič ; habitants et bénévoles aident aux réparations",
+   "links.2.title": "Miroslav est d'Obrenovac et aide depuis des jours les habitants de Barič à réparer leurs maisons",
+   "place.label": "Barič"
+  }
+ },
+ "pantanal-jaguars-groom-play-together": {
+  "src": "d53cfa04aacd9d8e",
+  "text": {
+   "field": "Nature",
+   "where": "Brésil · Pantanal",
+   "title": "Les jaguars se toilettent, jouent et chassent ensemble dans le Pantanal brésilien",
+   "text": "Deux sœurs jaguars de portées différentes se toilettaient mutuellement. Deux mâles apparentés se déplaçaient ensemble et patrouillaient sur le même terrain. Dans 13 années de photos et de vidéos du nord du Pantanal brésilien, des chercheurs ont distingué 459 jaguars à leurs taches et relevé 167 rencontres entre deux d'entre eux. Environ 39 % étaient amicales, avec jeu, toilettage ou chasse commune ; environ un quart étaient agressives. Toutes ont été observées sur des berges où les proies abondent ; ailleurs, les jaguars sont donc peut-être plus solitaires, prévient un biologiste extérieur à l'étude.",
+   "links.0.title": "Les jaguars ne sont pas aussi solitaires qu'on le croyait, révèle une étude dans le Pantanal",
+   "links.1.title": "Dans le Pantanal brésilien, riche en proies, les jaguars révèlent un côté étonnamment social",
+   "place.label": "Nord du Pantanal"
   }
  }
 }

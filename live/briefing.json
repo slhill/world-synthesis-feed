@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-24",
-  "updated": "2026-12-25T03:08:00Z"
+  "updated": "2026-12-25T03:34:00Z"
  },
  "stories": [
   {
@@ -649,35 +649,40 @@
    "updated": "2026-12-24T05:44:00Z"
   },
   {
-   "id": "mount-isa-pickleball-tennis-club",
+   "id": "bogota-jail-cook-best-ajiaco",
    "kind": "life",
-   "kicker": "Oceania · Australia",
-   "region": "oceania",
-   "title": "Pickleball nights at Mount Isa's tennis club",
+   "kicker": "Americas · Colombia",
+   "region": "americas",
+   "title": "Bogotá's best ajiaco comes from the city jail",
    "facts": [
-    "Alex Fisher saw pickleball on TikTok and wanted to play, but her husband didn't. So she took it to the tennis club in Mount Isa, in outback Queensland.",
-    "That was in 2024. Fisher, the club's secretary, has trouble moving around, and a tennis court is too large for her; this game's court is smaller. Now more than 40 people, most of them Filipino, play for hours on Tuesday and Thursday nights. “It's like karaoke,” says Phil Ibardolaza, who started this year.",
-    "The club has about ten regular tennis players left, and the trophies gather dust in the old clubhouse. A quarter of its court space has gone to pickleball. Without the money that brings in, Fisher told Australia's ABC, she doubts the club would last much longer. John Boyle, on the committee, has helped the new game grow. Tennis was his first love."
+    "Rosember Ávila starts work at about four in the morning, cooking for more than 1,000 people in Bogotá's district jail. He is 54 and was a surveyor, a builder and a taxi driver. In October, after four years inside, he was still waiting for a verdict.",
+    "He began by cleaning toilets and corridors, then moved to the kitchen. This year he entered Sabor Bogotá, the city's cooking contest, with ajiaco, the potato soup he helped his mother make as a boy in the highlands. He used only three potatoes, with no peas or carrots, and borrowed the plates. A judge smelled the corn and asked if it reminded him of home. He said yes, and his eyes filled with tears. It won first prize. If you know the quantities for ten people, he says, you just multiply by a hundred."
    ],
    "links": [
     {
-     "outlet": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
-     "title": "Filipino pickleballers breathe life into Mount Isa tennis club"
+     "outlet": "El Tiempo",
+     "url": "https://www.eltiempo.com/cultura/gente/taxista-boyacense-recluido-en-la-carcel-distrital-gano-el-concurso-al-mejor-ajiaco-de-bogota-tengo-esta-pasion-por-cocinar-3611718",
+     "lang": "Spanish",
+     "title": "Taxi driver held in the district jail wins the contest for Bogotá's best ajiaco"
+    },
+    {
+     "outlet": "El Espectador",
+     "url": "https://www.elespectador.com/gastronomia-y-recetas/el-mejor-ajiaco-esta-en-la-carcel-distrital-de-bogota/",
+     "lang": "Spanish",
+     "title": "The best ajiaco is in Bogotá's district jail"
     }
    ],
    "place": {
-    "lon": 139.49,
-    "lat": -20.73,
-    "label": "Mount Isa",
-    "span": 28,
+    "lon": -74.09,
+    "lat": 4.59,
+    "label": "Bogotá",
+    "span": 14,
     "highlight": [
-     "Australia"
+     "Colombia"
     ]
    },
-   "published": "2026-12-24T03:30:00Z",
-   "updated": "2026-12-24T03:30:00Z",
-   "no_photo": "The free photo found under the town's name shows a lake outside it, not the town or the club."
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "shanxi-xinjiang-county-chemical-plant-blast",
@@ -866,43 +871,62 @@
      "words": "put the dead at 56",
      "note": "Andina and the mayor counted 32 earlier on Wednesday and Indeci's figure was 34; the regional centre's 56 and 60 missing could not be checked against a published list."
     }
-   ]
+   ],
+   "connection": {
+    "words": "Heavy rain",
+    "note": "Reports on both disasters name the same El Niño as the source of the rain that brought down the slope at San Gabán and flooded the mine near Sorata.",
+    "to": [
+     "bolivia-la-paz-mine-flood-35-trapped"
+    ],
+    "links": [
+     {
+      "outlet": "Primicias (Ecuador), on Peru",
+      "url": "https://www.primicias.ec/internacional/deslizamiento-tierra-peru-muertos-desaparecidos-fenomeno-elnino-140115/",
+      "lang": "Spanish",
+      "title": "El Niño: toll from the landslide in Peru rises to 54"
+     },
+     {
+      "outlet": "Primicias (Ecuador), on Bolivia",
+      "url": "https://www.primicias.ec/internacional/rescate-mineros-bolivia-inundacion-fenomeno-elnino-muerto-140212/",
+      "lang": "Spanish",
+      "title": "El Niño flooding in Bolivia: 26 miners are rescued"
+     }
+    ]
+   }
   },
   {
-   "id": "mukalla-grocer-customers-credit",
+   "id": "nairobi-roundabout-fifty-churches",
    "kind": "life",
-   "kicker": "Middle East · Yemen",
-   "region": "mena",
-   "title": "A grocer in Mukalla and the customers who owe him",
+   "kicker": "East Africa · Kenya",
+   "region": "africa",
+   "title": "Fifty churches on one Nairobi roundabout",
    "facts": [
-    "Ahmed Omer has kept a grocery in the Yemeni port of Mukalla for 20 years. Nearly half his customers have not paid him what they owe.",
-    "He has called them and gone to see them. Most who have not settled get nothing more on credit; he makes exceptions for some who hope for charity at Ramadan or have something left to sell. He cannot pay his own suppliers in full. Faisal Baanter, 65, who still works for the government, owes him more than 80,000 rials, about $53.",
-    "Mukalla is far from the front lines, but prices have gone up and salaries have not. One Friday in December a woman whose husband was sick asked for rice and a can of tuna. Omer said no at first, then gave them to her. He has turned many others away, he told Al Jazeera."
+    "Evelyne Mwende sells vegetables on a roundabout in Nairobi that is home to about 50 churches. Many are painted sheds of corrugated iron, on an island in Waiyaki Way, one of the city's busiest roads. “Every church has its own music, but nobody has issues with that,” she told the BBC.",
+    "Almost 60 households live in between. Morris Bright, a Catholic who runs a business there, pays 2,000 shillings in rent. Using a toilet costs ten shillings; Geoffrey Lugaka, a pastor who used to be a security guard, built one that is free. Now the road is being widened. Some churches have already been knocked down, and his toilet may go too. The roundabout is closed to traffic until February. “We don't have anywhere to go,” says Alfred Lunganyi, who started his church there five years ago."
    ],
    "links": [
     {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
-     "title": "Borrowing to eat: How Yemeni families are surviving on credit"
+     "outlet": "BBC News (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/nairobi-roundabout-home-50-churches-000921760.html",
+     "title": "The Nairobi roundabout home to 50 churches"
+    },
+    {
+     "outlet": "Nation (Kenya)",
+     "url": "https://nation.africa/kenya/counties/nairobi/inside-uthiru-kosovo-roundabout-where-churches-and-homes-jostle-for-space--5671908",
+     "title": "Inside Uthiru 'Kosovo' roundabout where churches and homes jostle for space"
     }
    ],
    "place": {
-    "lon": 49.13,
-    "lat": 14.54,
-    "label": "Mukalla",
-    "span": 14,
+    "lon": 36.7,
+    "lat": -1.265,
+    "label": "Uthiru, Nairobi",
+    "span": 12,
     "highlight": [
-     "Yemen"
+     "Kenya"
     ]
    },
-   "published": "2026-12-24T03:30:00Z",
-   "updated": "2026-12-24T03:30:00Z",
-   "image": {
-    "file": "images/mukalla-grocer-customers-credit-2.jpg",
-    "caption": "Khor al-Mukalla, the inlet in the city (2024)",
-    "credit": "Mohammed Omar Al-Aidaroos / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Khor_al-Mukalla.jpg"
-   }
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "drc-bundibugyo-ebola-outbreak-13000-cases",
@@ -1108,64 +1132,39 @@
    "corrected": "2026-12-23T12:50:00Z"
   },
   {
-   "id": "taiz-siege-aid-trucks-waiting",
-   "kind": "followup",
-   "followup_of": "yemen-houthi-siege-taiz",
-   "kicker": "Middle East · Yemen",
-   "region": "mena",
-   "title": "Taiz is still under siege, with aid held outside",
+   "id": "saaremaa-gravestones-register-pille-magi",
+   "kind": "life",
+   "kicker": "Northern Europe · Estonia",
+   "region": "europe",
+   "title": "Reading the gravestones of Saaremaa, letter by letter",
    "facts": [
-    "Shelling and sniper fire killed at least five civilians in and around Taiz on 20 and 21 December, the Geneva-based Euro-Med Human Rights Monitor says. Officials in Yemen's third city blame the Houthis, who have encircled it since early October. UN aid convoys have been stuck since 4 December, and the government counted 1,631 trucks held at the entrances on 14 December.",
-    "The UN says truck traffic into Taiz has fallen by 80% since early October and basic food costs 75% more. Rashad al-Alimi, who chairs Yemen's presidential council, has promised to break the siege. A military source told the news site Al-Modon that the Saudi-led coalition has not yet approved the plan."
-   ],
-   "marks": [
-    {
-     "kind": "disputed",
-     "words": "have encircled it",
-     "note": "In October the governor the Houthis appointed for Taiz said several roads were open and told the other side to open its own. The city's authorities called that propaganda."
-    }
+    "Pille Mägi photographed thousands of graves on the Estonian island of Saaremaa, always keeping the sun behind her. She took up to five pictures of one plot, then zoomed in to read the stones, checking them against the cemetery books.",
+    "The names could mislead. Families once saved money by the letter, she told the broadcaster ERR, so most of the women recorded as Iida were really Sinaida. After six years' work, all 32 of the island's cemeteries are in a public register, and more than 50,000 people can be looked up by name. About 6,000 old graves still have no name. Where she could read even one letter of a surname, she typed it in, in case somebody can match it. Some recent dead are missing too: the urn may be at home, or the ashes in the sea."
    ],
    "links": [
     {
-     "outlet": "Al-Modon",
-     "url": "https://www.almodon.com/arabworld/2026/12/24/%D8%AA%D8%B9%D8%B2-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D8%A9-%D8%AA%D8%AA%D8%B1%D9%82%D8%A8-%D9%88%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3",
-     "lang": "Arabic",
-     "title": "Besieged Taiz awaits the president's promises"
+     "outlet": "ERR News",
+     "url": "https://news.err.ee/1610233276/saaremaa-cemetery-database-records-burial-sites-of-50-000-islanders",
+     "title": "Saaremaa cemetery database records burial sites of 50,000 islanders"
     },
     {
-     "outlet": "Yemen Monitor",
-     "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/191927",
-     "title": "Euro-Mediterranean Monitor: Houthi siege threatens the lives of hundreds of thousands in Taiz"
-    },
-    {
-     "outlet": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1169020",
-     "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz"
-    },
-    {
-     "outlet": "Al-Mashhad Al-Yemeni",
-     "url": "https://www.almashhad.news/news/498950",
-     "lang": "Arabic",
-     "title": "Taiz authorities reject Houthi claims to have opened roads"
+     "outlet": "Räägime Surmast",
+     "url": "https://surmast.ee/paik-kus-kohtuvad-polvkonnad-pille-magi/",
+     "lang": "Estonian",
+     "title": "A place where generations meet, by Pille Mägi"
     }
    ],
    "place": {
-    "lon": 44.02,
-    "lat": 13.58,
-    "label": "Taiz",
-    "span": 10,
+    "lon": 22.5,
+    "lat": 58.4,
+    "label": "Saaremaa",
+    "span": 8,
     "highlight": [
-     "Yemen"
+     "Estonia"
     ]
    },
-   "published": "2026-12-24T03:30:00Z",
-   "updated": "2026-12-24T03:30:00Z",
-   "image": {
-    "file": "images/taiz-siege-aid-trucks-waiting-2.jpg",
-    "caption": "Taiz (archive photo)",
-    "credit": "المصور أنس الحاج / Wikimedia Commons, CC BY-SA 2.0",
-    "source": "Taiz_(15182373707)_(retouched).jpg"
-   }
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "haiti-carrefour-offensive-297-dead-16000-flee",
@@ -1324,47 +1323,76 @@
    },
    "whats_new": "On Monday, the Famine Review Committee projected famine by the end of March in Nyirol, Uror and Akobo West.",
    "published": "2026-12-24T06:08:00Z",
-   "updated": "2026-12-24T06:08:00Z"
+   "updated": "2026-12-24T06:08:00Z",
+   "connection": {
+    "words": "El Niño-linked dry spell",
+    "note": "UN agencies tie South Sudan's failed rains to El Niño, and Fiji's drought is put down to the same El Niño. In South Sudan it is one cause among several: the agencies also blame fighting, displacement and aid cuts.",
+    "to": [
+     "fiji-drought-disaster-extended"
+    ],
+    "links": [
+     {
+      "outlet": "UNICEF USA",
+      "url": "https://www.unicefusa.org/press/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+      "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action"
+     },
+     {
+      "outlet": "BBC News (via ASEAN NOW)",
+      "url": "https://aseannow.com/worldnews/fiji-extends-state-of-disaster-as-el-nino-drought-grips-the-pacific-r3102",
+      "title": "Fiji extends state of disaster as El Niño drought grips the Pacific"
+     }
+    ]
+   }
   },
   {
-   "id": "pune-fisherman-paid-clean-river",
-   "kind": "life",
-   "kicker": "South Asia · India",
-   "region": "asia",
-   "title": "Paid to clean the river he used to fish",
+   "id": "baric-homes-damage-water-after-blasts",
+   "kind": "followup",
+   "followup_of": "serbia-baric-explosives-plant-blast-sabotage-probe",
+   "kicker": "Balkans · Serbia",
+   "region": "europe",
+   "title": "Half the buildings checked around Barič are wrecked or badly damaged",
    "facts": [
-    "Rajesh Kanse spends his working day, nine to six, wading in a river in Pune, pulling out water hyacinth and rubbish. He learned to fish from his father, and he remembers when people drank this water. Fishing used to earn him 1,500 to 2,000 rupees a day, about $16 to $22.",
-    "Then the drains came, he told the news site Mongabay, and the fish went. Only tilapia are left, and nobody buys them. Cleaning pays about 700 rupees a day, 600 after the bus and lunch, and the dirt makes his skin itch. He knows about 40 people who have done the same. Another fisherman, Kailas, remembers landing up to 100 kg in two or three hours. In the monsoon, when the water is too high to clean, some of them carry furniture."
+    "Inspectors had checked 1,701 buildings around Barič, in Serbia, by 24 December. About half are destroyed or heavily damaged and four in ten need major repairs, said Darko Glavaš, Belgrade's emergencies secretary. The explosions at the Prva Iskra plant on 12 December killed 20 people and injured about 1,700.",
+    "The zone beside the plant is still closed, with a large store of oil inside it. Part of Barič should get water again in the week of 28 December, but most of its centre will wait much longer. Volunteers are mending roofs. Miroslav Kovačević, a builder helping there, told Nova.rs that no money or materials had come after 12 days."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "no money or materials had come",
+     "note": "Nova.rs says the Red Cross has collected almost 2 billion dinars for those affected. The municipality of Obrenovac says building materials will be handed out to residents who need help starting repairs."
+    }
    ],
    "links": [
     {
-     "outlet": "Mongabay",
-     "url": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
-     "title": "From fishing to cleaning rivers: how pollution changed the lives of Pune's fisherfolk"
+     "outlet": "B92",
+     "url": "https://www.b92.net/info/drustvo/296291/pregledan-1701-objekat-u-baricu/vest",
+     "lang": "Serbian",
+     "title": "Still no return to part of Barič: the 'red zone' remains in force"
     },
     {
-     "outlet": "Citizen Matters (India)",
-     "url": "https://citizenmatters.in/mula-mutha-riverfront-development-pune-impact-on-ecology-livelihoods-communities/",
-     "title": "Mula-Mutha riverfront development leaves Pune's native communities out of the picture"
+     "outlet": "Politika",
+     "url": "https://www.politika.rs/scc/clanak/813864/strucni-timovi-nastavljaju-pregled-kuca-u-baricu-mestani-i-volonteri-pomazu-u-obnovi",
+     "lang": "Serbian",
+     "title": "Expert teams continue inspecting houses in Barič; residents and volunteers help with repairs"
+    },
+    {
+     "outlet": "Nova.rs",
+     "url": "https://nova.rs/vesti/drustvo/miroslav-je-iz-obrenovca-a-danima-pomaze-mestanima-barica",
+     "lang": "Serbian",
+     "title": "Miroslav is from Obrenovac and has spent days helping Barič's residents repair their homes"
     }
    ],
    "place": {
-    "lon": 73.81,
-    "lat": 18.56,
-    "label": "Aundh, Pune",
-    "span": 12,
+    "lon": 20.26,
+    "lat": 44.65,
+    "label": "Barič",
+    "span": 8,
     "highlight": [
-     "India"
+     "Serbia"
     ]
    },
-   "published": "2026-12-23T09:32:00Z",
-   "updated": "2026-12-23T09:58:00Z",
-   "image": {
-    "file": "images/pune-fisherman-paid-clean-river.jpg",
-    "caption": "Mula River from Harris Bridge (2014)",
-    "credit": "Rsrikanth05 / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Mula-River-At-Harris-Bridge.jpg"
-   }
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "nigeria-appeal-court-voids-atiku-adc-ticket",
@@ -1508,57 +1536,35 @@
    "updated": "2026-12-24T14:08:00Z"
   },
   {
-   "id": "mohamed-mounir-last-song-nubian",
+   "id": "mount-isa-pickleball-tennis-club",
    "kind": "life",
-   "kicker": "North Africa · Egypt",
-   "region": "mena",
-   "title": "Mohamed Mounir's last song was in Nubian",
+   "kicker": "Oceania · Australia",
+   "region": "oceania",
+   "title": "Pickleball nights at Mount Isa's tennis club",
    "facts": [
-    "Aswan has called off its annual festivities to mourn Mohamed Mounir, the singer born there in 1954, who died on 21 December at 72. As a small boy he sang at weddings. Then the High Dam drowned old Nubia, his family was displaced, and they moved to Cairo.",
-    "He set Nubian rhythms to jazz, reggae and rock, and after a play in 1988 Egyptians called him the King. His last song, released in November, is in Nubian; he dedicated it to Roman Bunka, the German musician who had played beside him for years. Nubians have argued over what he did with their music: in one small study, 16 of 22 speakers called his part in keeping the language alive decisive, while others wondered if he had simplified it for everyone else. Critics also disliked how close he stood to one government after another. He once said he might belong to the last generation that speaks Nubian."
+    "Alex Fisher saw pickleball on TikTok and wanted to play, but her husband didn't. So she took it to the tennis club in Mount Isa, in outback Queensland.",
+    "That was in 2024. Fisher, the club's secretary, has trouble moving around, and a tennis court is too large for her; this game's court is smaller. Now more than 40 people, most of them Filipino, play for hours on Tuesday and Thursday nights. “It's like karaoke,” says Phil Ibardolaza, who started this year.",
+    "The club has about ten regular tennis players left, and the trophies gather dust in the old clubhouse. A quarter of its court space has gone to pickleball. Without the money that brings in, Fisher told Australia's ABC, she doubts the club would last much longer. John Boyle, on the committee, has helped the new game grow. Tennis was his first love."
    ],
    "links": [
     {
-     "outlet": "Al Wafd (Egypt)",
-     "url": "https://www.alwafd.news/6031087",
-     "lang": "Arabic",
-     "title": "Mohamed Mounir: 48 hours to the night of farewell in Cairo and Aswan"
-    },
-    {
-     "outlet": "Bab Masr (Egypt)",
-     "url": "https://babmsr.com/nubia-in-the-voice-of-mohamed-mounir-a-never-ending-tale-of-identity",
-     "lang": "Arabic",
-     "title": "Nubia in the voice of Mohamed Mounir: a never-ending tale of identity"
-    },
-    {
-     "outlet": "Al Jazeera Arabic",
-     "url": "https://www.ajnet.me/culture/2026/12/22/%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%BA-%D9%88%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9-%D9%83%D9%8A%D9%81-%D8%AD%D9%88%D9%84-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1",
-     "lang": "Arabic",
-     "title": "The King and Nubia: how Mounir turned the memory of displacement into music"
-    },
-    {
-     "outlet": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/trending/egypt-mourns-loss-artist-mohamed-mounir",
-     "title": "Egypt mourns the loss of singer Mohamed Mounir"
+     "outlet": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
+     "title": "Filipino pickleballers breathe life into Mount Isa tennis club"
     }
    ],
    "place": {
-    "lon": 32.9,
-    "lat": 24.09,
-    "label": "Aswan",
-    "span": 14,
+    "lon": 139.49,
+    "lat": -20.73,
+    "label": "Mount Isa",
+    "span": 28,
     "highlight": [
-     "Egypt"
+     "Australia"
     ]
    },
-   "published": "2026-12-23T09:32:00Z",
-   "updated": "2026-12-23T09:58:00Z",
-   "image": {
-    "file": "images/mohamed-mounir-last-song-nubian-2.jpg",
-    "caption": "The Temple of Isis at Philae (2025)",
-    "credit": "Holger Uwe Schmitt / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_höher_gelegene_Insel_Agilka_versetzt._01.jpg"
-   }
+   "published": "2026-12-24T03:30:00Z",
+   "updated": "2026-12-24T03:30:00Z",
+   "no_photo": "The free photo found under the town's name shows a lake outside it, not the town or the club."
   },
   {
    "id": "malaysia-umno-quits-anwar-government",
@@ -1703,55 +1709,40 @@
    "updated": "2026-12-24T18:07:00Z"
   },
   {
-   "id": "huining-quake-survivors-cabins-winter",
-   "kind": "followup",
-   "followup_of": "earthquake-kills-62-snowbound-villages-gansu",
-   "kicker": "East Asia · China",
-   "region": "asia",
-   "title": "4,760 survivors of Gansu's earthquake are in cabins for the winter",
+   "id": "mukalla-grocer-customers-credit",
+   "kind": "life",
+   "kicker": "Middle East · Yemen",
+   "region": "mena",
+   "title": "A grocer in Mukalla and the customers who owe him",
    "facts": [
-    "By the evening of 22 December, 4,760 people in China's Huining county had moved into prefabricated cabins, state media say, up from 2,608 two days earlier. The earthquake of 14 December killed 62 people and damaged or destroyed more than 6,300 houses in snowbound villages. Families first slept in tents, on nights near −15°C.",
-    "All 2,200 cabins are now up. In Qinglong village, 180 people share 70 of them, 18 square metres each. In another village Li Le, back from his job in Jiangsu province, pasted the character for good fortune on his door. Damage is still being assessed, and the latest state report gives no date for rebuilding."
-   ],
-   "marks": [
-    {
-     "kind": "unknown",
-     "words": "Damage is still being assessed",
-     "note": "State reports do not say how many homes are beyond repair, or whether anyone is still in a tent. All the figures come from Chinese officials and state media."
-    }
+    "Ahmed Omer has kept a grocery in the Yemeni port of Mukalla for 20 years. Nearly half his customers have not paid him what they owe.",
+    "He has called them and gone to see them. Most who have not settled get nothing more on credit; he makes exceptions for some who hope for charity at Ramadan or have something left to sell. He cannot pay his own suppliers in full. Faisal Baanter, 65, who still works for the government, owes him more than 80,000 rials, about $53.",
+    "Mukalla is far from the front lines, but prices have gone up and salaries have not. One Friday in December a woman whose husband was sick asked for rice and a can of tuna. Omer said no at first, then gave them to her. He has turned many others away, he told Al Jazeera."
    ],
    "links": [
     {
-     "outlet": "People's Daily (state, via STCN)",
-     "url": "https://www.stcn.com/article/detail/4392175.html",
-     "lang": "Chinese",
-     "title": "Resettlement after the Huining earthquake moves ahead as losses are assessed"
-    },
-    {
-     "outlet": "Gansu Daily (state)",
-     "url": "https://gansu.gansudaily.com.cn/system/2026/12/21/031476063.shtml",
-     "lang": "Chinese",
-     "title": "Huining earthquake: daily life returns in the cabins"
-    },
-    {
-     "outlet": "Guangming Online (state)",
-     "url": "https://life.gmw.cn/2026-12/22/content_39166195.htm",
-     "lang": "Chinese",
-     "title": "Qinglong villagers move into cabins for the winter"
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
+     "title": "Borrowing to eat: How Yemeni families are surviving on credit"
     }
    ],
    "place": {
-    "lon": 105.05,
-    "lat": 35.69,
-    "label": "Huining",
-    "span": 30,
+    "lon": 49.13,
+    "lat": 14.54,
+    "label": "Mukalla",
+    "span": 14,
     "highlight": [
-     "China"
+     "Yemen"
     ]
    },
-   "published": "2026-12-23T09:32:00Z",
-   "updated": "2026-12-23T09:32:00Z",
-   "no_photo": "No free photo shows the villages; a scenic park in another part of Gansu misleads."
+   "published": "2026-12-24T03:30:00Z",
+   "updated": "2026-12-24T03:30:00Z",
+   "image": {
+    "file": "images/mukalla-grocer-customers-credit-2.jpg",
+    "caption": "Khor al-Mukalla, the inlet in the city (2024)",
+    "credit": "Mohammed Omar Al-Aidaroos / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Khor_al-Mukalla.jpg"
+   }
   },
   {
    "id": "burkina-faso-madeni-30-civilians-killed",
@@ -1831,44 +1822,208 @@
    "updated": "2026-12-24T19:07:00Z"
   },
   {
-   "id": "clint-eastwood-dies-carmel",
-   "kicker": "Americas · United States",
-   "region": "americas",
-   "kind": "life",
-   "title": "Clint Eastwood dies at 96",
+   "id": "taiz-siege-aid-trucks-waiting",
+   "kind": "followup",
+   "followup_of": "yemen-houthi-siege-taiz",
+   "kicker": "Middle East · Yemen",
+   "region": "mena",
+   "title": "Taiz is still under siege, with aid held outside",
    "facts": [
-    "Clint Eastwood died on Tuesday at his home in Carmel, California, at 96, a family spokesperson, Susie Arons, told The New York Times. No cause was given in the reports.",
-    "Born in San Francisco in 1930, he became known as the Man with No Name in the Westerns of the 1960s and as the detective in *Dirty Harry*. He then turned to directing, won the best-director Oscar for *Unforgiven* (1992) and *Million Dollar Baby* (2004), and was once mayor of Carmel-by-the-Sea. His last film was *Juror #2* in 2024."
+    "Shelling and sniper fire killed at least five civilians in and around Taiz on 20 and 21 December, the Geneva-based Euro-Med Human Rights Monitor says. Officials in Yemen's third city blame the Houthis, who have encircled it since early October. UN aid convoys have been stuck since 4 December, and the government counted 1,631 trucks held at the entrances on 14 December.",
+    "The UN says truck traffic into Taiz has fallen by 80% since early October and basic food costs 75% more. Rashad al-Alimi, who chairs Yemen's presidential council, has promised to break the siege. A military source told the news site Al-Modon that the Saudi-led coalition has not yet approved the plan."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "have encircled it",
+     "note": "In October the governor the Houthis appointed for Taiz said several roads were open and told the other side to open its own. The city's authorities called that propaganda."
+    }
    ],
    "links": [
     {
-     "outlet": "Screen Rant",
-     "url": "https://screenrant.com/clint-eastwood-death-obituary/",
-     "title": "Clint Eastwood dies at 96"
+     "outlet": "Al-Modon",
+     "url": "https://www.almodon.com/arabworld/2026/12/24/%D8%AA%D8%B9%D8%B2-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D8%A9-%D8%AA%D8%AA%D8%B1%D9%82%D8%A8-%D9%88%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3",
+     "lang": "Arabic",
+     "title": "Besieged Taiz awaits the president's promises"
     },
     {
-     "outlet": "USA Today (via Yahoo)",
-     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-dies-96-015114260.html",
-     "title": "Clint Eastwood dies at 96"
+     "outlet": "Yemen Monitor",
+     "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/191927",
+     "title": "Euro-Mediterranean Monitor: Houthi siege threatens the lives of hundreds of thousands in Taiz"
+    },
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169020",
+     "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz"
+    },
+    {
+     "outlet": "Al-Mashhad Al-Yemeni",
+     "url": "https://www.almashhad.news/news/498950",
+     "lang": "Arabic",
+     "title": "Taiz authorities reject Houthi claims to have opened roads"
     }
    ],
    "place": {
-    "lon": -121.92,
-    "lat": 36.56,
-    "label": "Carmel-by-the-Sea",
-    "span": 8,
+    "lon": 44.02,
+    "lat": 13.58,
+    "label": "Taiz",
+    "span": 10,
     "highlight": [
-     "United States of America"
+     "Yemen"
     ]
    },
-   "published": "2026-12-23T03:07:00Z",
-   "updated": "2026-12-23T09:18:00Z",
+   "published": "2026-12-24T03:30:00Z",
+   "updated": "2026-12-24T03:30:00Z",
    "image": {
-    "file": "images/clint-eastwood-dies-carmel.jpg",
-    "caption": "The Carmel Mission church in Carmel-by-the-Sea, California (2013)",
-    "credit": "McGhiever / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Carmel_Mission_Church.jpg"
+    "file": "images/taiz-siege-aid-trucks-waiting-2.jpg",
+    "caption": "Taiz (archive photo)",
+    "credit": "المصور أنس الحاج / Wikimedia Commons, CC BY-SA 2.0",
+    "source": "Taiz_(15182373707)_(retouched).jpg"
    }
+  },
+  {
+   "id": "pune-fisherman-paid-clean-river",
+   "kind": "life",
+   "kicker": "South Asia · India",
+   "region": "asia",
+   "title": "Paid to clean the river he used to fish",
+   "facts": [
+    "Rajesh Kanse spends his working day, nine to six, wading in a river in Pune, pulling out water hyacinth and rubbish. He learned to fish from his father, and he remembers when people drank this water. Fishing used to earn him 1,500 to 2,000 rupees a day, about $16 to $22.",
+    "Then the drains came, he told the news site Mongabay, and the fish went. Only tilapia are left, and nobody buys them. Cleaning pays about 700 rupees a day, 600 after the bus and lunch, and the dirt makes his skin itch. He knows about 40 people who have done the same. Another fisherman, Kailas, remembers landing up to 100 kg in two or three hours. In the monsoon, when the water is too high to clean, some of them carry furniture."
+   ],
+   "links": [
+    {
+     "outlet": "Mongabay",
+     "url": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
+     "title": "From fishing to cleaning rivers: how pollution changed the lives of Pune's fisherfolk"
+    },
+    {
+     "outlet": "Citizen Matters (India)",
+     "url": "https://citizenmatters.in/mula-mutha-riverfront-development-pune-impact-on-ecology-livelihoods-communities/",
+     "title": "Mula-Mutha riverfront development leaves Pune's native communities out of the picture"
+    }
+   ],
+   "place": {
+    "lon": 73.81,
+    "lat": 18.56,
+    "label": "Aundh, Pune",
+    "span": 12,
+    "highlight": [
+     "India"
+    ]
+   },
+   "published": "2026-12-23T09:32:00Z",
+   "updated": "2026-12-23T09:58:00Z",
+   "image": {
+    "file": "images/pune-fisherman-paid-clean-river.jpg",
+    "caption": "Mula River from Harris Bridge (2014)",
+    "credit": "Rsrikanth05 / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Mula-River-At-Harris-Bridge.jpg"
+   }
+  },
+  {
+   "id": "mohamed-mounir-last-song-nubian",
+   "kind": "life",
+   "kicker": "North Africa · Egypt",
+   "region": "mena",
+   "title": "Mohamed Mounir's last song was in Nubian",
+   "facts": [
+    "Aswan has called off its annual festivities to mourn Mohamed Mounir, the singer born there in 1954, who died on 21 December at 72. As a small boy he sang at weddings. Then the High Dam drowned old Nubia, his family was displaced, and they moved to Cairo.",
+    "He set Nubian rhythms to jazz, reggae and rock, and after a play in 1988 Egyptians called him the King. His last song, released in November, is in Nubian; he dedicated it to Roman Bunka, the German musician who had played beside him for years. Nubians have argued over what he did with their music: in one small study, 16 of 22 speakers called his part in keeping the language alive decisive, while others wondered if he had simplified it for everyone else. Critics also disliked how close he stood to one government after another. He once said he might belong to the last generation that speaks Nubian."
+   ],
+   "links": [
+    {
+     "outlet": "Al Wafd (Egypt)",
+     "url": "https://www.alwafd.news/6031087",
+     "lang": "Arabic",
+     "title": "Mohamed Mounir: 48 hours to the night of farewell in Cairo and Aswan"
+    },
+    {
+     "outlet": "Bab Masr (Egypt)",
+     "url": "https://babmsr.com/nubia-in-the-voice-of-mohamed-mounir-a-never-ending-tale-of-identity",
+     "lang": "Arabic",
+     "title": "Nubia in the voice of Mohamed Mounir: a never-ending tale of identity"
+    },
+    {
+     "outlet": "Al Jazeera Arabic",
+     "url": "https://www.ajnet.me/culture/2026/12/22/%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%BA-%D9%88%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9-%D9%83%D9%8A%D9%81-%D8%AD%D9%88%D9%84-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1",
+     "lang": "Arabic",
+     "title": "The King and Nubia: how Mounir turned the memory of displacement into music"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/trending/egypt-mourns-loss-artist-mohamed-mounir",
+     "title": "Egypt mourns the loss of singer Mohamed Mounir"
+    }
+   ],
+   "place": {
+    "lon": 32.9,
+    "lat": 24.09,
+    "label": "Aswan",
+    "span": 14,
+    "highlight": [
+     "Egypt"
+    ]
+   },
+   "published": "2026-12-23T09:32:00Z",
+   "updated": "2026-12-23T09:58:00Z",
+   "image": {
+    "file": "images/mohamed-mounir-last-song-nubian-2.jpg",
+    "caption": "The Temple of Isis at Philae (2025)",
+    "credit": "Holger Uwe Schmitt / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_höher_gelegene_Insel_Agilka_versetzt._01.jpg"
+   }
+  },
+  {
+   "id": "huining-quake-survivors-cabins-winter",
+   "kind": "followup",
+   "followup_of": "earthquake-kills-62-snowbound-villages-gansu",
+   "kicker": "East Asia · China",
+   "region": "asia",
+   "title": "4,760 survivors of Gansu's earthquake are in cabins for the winter",
+   "facts": [
+    "By the evening of 22 December, 4,760 people in China's Huining county had moved into prefabricated cabins, state media say, up from 2,608 two days earlier. The earthquake of 14 December killed 62 people and damaged or destroyed more than 6,300 houses in snowbound villages. Families first slept in tents, on nights near −15°C.",
+    "All 2,200 cabins are now up. In Qinglong village, 180 people share 70 of them, 18 square metres each. In another village Li Le, back from his job in Jiangsu province, pasted the character for good fortune on his door. Damage is still being assessed, and the latest state report gives no date for rebuilding."
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "Damage is still being assessed",
+     "note": "State reports do not say how many homes are beyond repair, or whether anyone is still in a tent. All the figures come from Chinese officials and state media."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "People's Daily (state, via STCN)",
+     "url": "https://www.stcn.com/article/detail/4392175.html",
+     "lang": "Chinese",
+     "title": "Resettlement after the Huining earthquake moves ahead as losses are assessed"
+    },
+    {
+     "outlet": "Gansu Daily (state)",
+     "url": "https://gansu.gansudaily.com.cn/system/2026/12/21/031476063.shtml",
+     "lang": "Chinese",
+     "title": "Huining earthquake: daily life returns in the cabins"
+    },
+    {
+     "outlet": "Guangming Online (state)",
+     "url": "https://life.gmw.cn/2026-12/22/content_39166195.htm",
+     "lang": "Chinese",
+     "title": "Qinglong villagers move into cabins for the winter"
+    }
+   ],
+   "place": {
+    "lon": 105.05,
+    "lat": 35.69,
+    "label": "Huining",
+    "span": 30,
+    "highlight": [
+     "China"
+    ]
+   },
+   "published": "2026-12-23T09:32:00Z",
+   "updated": "2026-12-23T09:32:00Z",
+   "no_photo": "No free photo shows the villages; a scenic park in another part of Gansu misleads."
   }
  ],
  "missing": [
@@ -2471,6 +2626,38 @@
    },
    "published": "2026-12-24T03:30:00Z",
    "updated": "2026-12-24T05:44:00Z"
+  },
+  {
+   "id": "pantanal-jaguars-groom-play-together",
+   "region": "americas",
+   "field": "Nature",
+   "where": "Brazil · Pantanal",
+   "title": "Jaguars groom, play and hunt together in Brazil's Pantanal",
+   "text": "Two jaguar sisters from different litters groomed each other. Two related males travelled together and patrolled the same ground. In 13 years of photos and videos from Brazil's northern Pantanal, researchers told 459 jaguars apart by their spots and found 167 meetings between two of them. About 39% were friendly, with play, grooming or a shared hunt; about a quarter were aggressive. All were seen on riverbanks where prey is plentiful, so jaguars elsewhere may keep more to themselves, a biologist outside the study cautions.",
+   "links": [
+    {
+     "outlet": "Mongabay Latam",
+     "url": "https://es.mongabay.com/short-article/2026/12/jaguares-pantanal-comportamiento-social-estudio/",
+     "lang": "Spanish",
+     "title": "Jaguars are not as solitary as was thought, a Pantanal study reveals"
+    },
+    {
+     "outlet": "Mongabay",
+     "url": "https://news.mongabay.com/short-article/2026/11/in-brazils-prey-rich-pantanal-jaguars-reveal-a-surprisingly-social-side/",
+     "title": "In Brazil's prey-rich Pantanal, jaguars reveal a surprisingly social side"
+    }
+   ],
+   "place": {
+    "lon": -56.8,
+    "lat": -17.3,
+    "label": "Northern Pantanal",
+    "span": 22,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
   }
  ],
  "roundup": [
@@ -2892,7 +3079,21 @@
     "source": "Nairobi_skyline_from_Gem_Hotel.jpg"
    },
    "published": "2026-12-23T10:32:00Z",
-   "updated": "2026-12-24T05:44:00Z"
+   "updated": "2026-12-24T05:44:00Z",
+   "connection": {
+    "words": "its Ebola outbreak",
+    "note": "The US CDC says the virus is believed to have reached Kenya with an infected man who travelled from Congo to Nairobi. Kenya's health secretary says new cases could still be imported.",
+    "to": [
+     "drc-bundibugyo-ebola-outbreak-13000-cases"
+    ],
+    "links": [
+     {
+      "outlet": "Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/kenya-declares-ebola-outbreak-over-140545567.html",
+      "title": "Kenya declares Ebola outbreak over as Congo's deadly epidemic continues"
+     }
+    ]
+   }
   },
   {
    "id": "libya-saddam-haftar-army-commander",
@@ -4988,5 +5189,5 @@
   ],
   "source": "Source: Federal Office of Public Health, via LFM"
  },
- "closing": "hms-calcutta-convict-letters-1803"
+ "closing": "pantanal-jaguars-groom-play-together"
 }
