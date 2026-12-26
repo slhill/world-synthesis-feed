@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-26",
-  "updated": "2026-12-26T14:13:00Z"
+  "updated": "2026-12-26T15:07:00Z"
  },
  "stories": [
   {
@@ -2058,9 +2058,10 @@
    "kicker": "Africa · Nigeria",
    "region": "africa",
    "score": 22,
-   "status": "New",
-   "title": "Crowd crush kills 19 at a Christmas rice handout in Calabar, Nigeria",
+   "status": "Developing",
+   "title": "Second Nigerian Christmas handout ends in a crush: 20 women die in Bauchi, a day after 19 in Calabar",
    "facts": [
+    "At least 20 women died on Saturday 26 December in a crowd crush at the Government House in Bauchi, north-eastern Nigeria, during a Christmas food distribution. Governor Bala Mohammed said the crowd was too large and that the gate broke; police said some people fell and were trampled. No injury count was given.",
     "At least 19 people died and 12 were hurt in a stampede on Friday 25 December at the City Boy Movement Secretariat in Calabar, capital of Cross River State, southern Nigeria. Police say the dead were 15 women and four men, one of them a minor, and that the injured are being treated.",
     "The cause is not settled. Premium Times, citing the Nigerian news agency, says Senator Asuquo Ekpenyong was running a rice and relief distribution under his empowerment programme and that residents had gathered near his home days earlier. Reuters, as carried by the Express Tribune, says crowds formed after false word of a handout and police say no distribution was under way. Police have sent more officers, dispersed the crowds and say the senator, who held similar giveaways in earlier years, is being questioned."
    ],
@@ -2071,7 +2072,7 @@
      "note": "Premium Times says the senator ran a distribution; Reuters reports police saying none was taking place and that the crowd acted on false information."
     }
    ],
-   "whats_new": "On Friday 25 December a crowd crush at a rice giveaway in Calabar killed at least 19 people.",
+   "whats_new": "On Saturday 26 December at least 20 women died in a second Christmas food-handout crush, in Bauchi, a day after the Calabar tragedy.",
    "views": [
     {
      "who": "Nigerian press (Premium Times):",
@@ -2094,9 +2095,25 @@
        "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout"
       }
      ]
+    },
+    {
+     "who": "Bauchi authorities:",
+     "view": "Governor Bala Mohammed blames the size of the crowd and a gate that gave way; police say people were trampled when they fell in the surge.",
+     "links": [
+      {
+       "outlet": "Arab News (AP)",
+       "url": "https://www.arabnews.com/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-3017853",
+       "title": "20 women killed in second Nigeria stampede during Christmas food distribution"
+      }
+     ]
     }
    ],
    "links": [
+    {
+     "outlet": "Arab News (AP)",
+     "url": "https://www.arabnews.com/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-3017853",
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution"
+    },
     {
      "outlet": "Premium Times",
      "url": "https://www.premiumtimesng.com/regional/south-south-regional/934737-christmas-day-tragedy-19-dead-12-injured-in-stampede-at-rice-distribution-event.html",
@@ -2114,17 +2131,23 @@
     }
    ],
    "place": {
-    "lon": 8.32,
-    "lat": 4.96,
-    "label": "Calabar",
-    "span": 8,
+    "lon": 9.84,
+    "lat": 10.31,
+    "label": "Bauchi and Calabar",
+    "span": 14,
     "highlight": [
      "Nigeria"
     ]
    },
    "no_photo": "People died at the site, and no freely licensed photo of the secretariat exists.",
    "published": "2026-12-25T15:07:00Z",
-   "updated": "2026-12-25T15:07:00Z"
+   "updated": "2026-12-26T15:07:00Z",
+   "updates": [
+    {
+     "time": "2026-12-25T15:07:00Z",
+     "text": "On Friday 25 December a crowd crush at a rice giveaway in Calabar killed at least 19 people."
+    }
+   ]
   },
   {
    "id": "baric-homes-damage-water-after-blasts",
@@ -3033,6 +3056,90 @@
  ],
  "roundup": [
   {
+   "id": "serbia-presidential-election-sunday-students",
+   "where": "Serbia",
+   "title": "Serbia elects a president on Sunday 27 December, three months after Vučić resigned",
+   "text": "The vote follows Aleksandar Vučić's resignation on 27 September to run for prime minister; in the 25 October parliamentary election the student-backed Students' List won 140 of 250 seats against 103 for his party. Vučić cannot stand again and his party may boycott; a runoff follows if no one wins a majority.",
+   "countries": [
+    "Serbia"
+   ],
+   "links": [
+    {
+     "outlet": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/serbia-sets-dec-27-presidential-election-after-vucics-historic-defeat-3233268",
+     "title": "Serbia sets Dec 27 presidential election after Vucic's historic defeat"
+    }
+   ],
+   "place": {
+    "lon": 20.46,
+    "lat": 44.8,
+    "label": "Belgrade",
+    "span": 9,
+    "highlight": [
+     "Serbia"
+    ]
+   },
+   "region": "europe",
+   "published": "2026-12-26T15:07:00Z",
+   "updated": "2026-12-26T15:07:00Z"
+  },
+  {
+   "id": "kenya-declares-ebola-outbreak-over",
+   "where": "Kenya",
+   "title": "Kenya declares its Ebola outbreak over after nine cases and two deaths",
+   "text": "Kenya's health ministry announced the end of its Bundibugyo outbreak on Wednesday 23 December, 42 days after the last patient left hospital; the infections stayed in one cluster that began with a traveller from DR Congo via Uganda. The WHO says transmission in Congo, which has reported more than 13,000 confirmed cases, remains high.",
+   "countries": [
+    "Kenya"
+   ],
+   "links": [
+    {
+     "outlet": "CP24 (Reuters)",
+     "url": "https://www.cp24.com/news/world/2026/12/23/kenya-declares-end-of-ebola-outbreak-after-42-day-countdown/",
+     "title": "Kenya declares end of Ebola outbreak after 42-day countdown"
+    }
+   ],
+   "place": {
+    "lon": 37.9,
+    "lat": 0.0,
+    "label": "Kenya",
+    "span": 14,
+    "highlight": [
+     "Kenya"
+    ]
+   },
+   "region": "africa",
+   "published": "2026-12-26T15:07:00Z",
+   "updated": "2026-12-26T15:07:00Z"
+  },
+  {
+   "id": "kataib-hezbollah-threatens-us-embassy-baghdad",
+   "where": "Iraq",
+   "title": "Iraqi militia threatens the US embassy in Baghdad after its commanders are arrested",
+   "text": "Kataib Hezbollah told residents within 250 metres of the embassy to leave from 6pm on Saturday 26 December, after Iraqi forces detained several of its commanders and fighters overnight; a security official said the operation continues. The Interior Ministry deployed units across Baghdad and the Counter-Terrorism Service said it would act against anyone threatening security.",
+   "countries": [
+    "Iraq"
+   ],
+   "links": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
+     "title": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested"
+    }
+   ],
+   "place": {
+    "lon": 44.37,
+    "lat": 33.31,
+    "label": "Baghdad",
+    "span": 8,
+    "highlight": [
+     "Iraq"
+    ]
+   },
+   "region": "mena",
+   "published": "2026-12-26T15:07:00Z",
+   "updated": "2026-12-26T15:07:00Z"
+  },
+  {
    "id": "us-ice-christmas-deportation-video",
    "where": "United States",
    "title": "ICE's Christmas deportation video draws outrage",
@@ -3155,39 +3262,6 @@
     "span": 8,
     "highlight": [
      "Burkina Faso"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "africa"
-  },
-  {
-   "id": "calabar-stampede-brief",
-   "where": "Nigeria",
-   "title": "Crowd crush kills 19 at a Christmas rice handout in Calabar",
-   "text": "Fifteen women and four men died and 12 were hurt in a stampede at a politician's secretariat in Calabar on Christmas Day; Premium Times says a senator was handing out rice, while police told Reuters no distribution was under way and are questioning him.",
-   "countries": [
-    "Nigeria"
-   ],
-   "links": [
-    {
-     "outlet": "Premium Times",
-     "url": "https://www.premiumtimesng.com/regional/south-south-regional/934737-christmas-day-tragedy-19-dead-12-injured-in-stampede-at-rice-distribution-event.html",
-     "title": "Christmas Day tragedy: 19 dead, 12 injured in stampede at rice distribution event"
-    },
-    {
-     "outlet": "The Express Tribune (Reuters)",
-     "url": "https://tribune.com.pk/story/2647397/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
-     "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout"
-    }
-   ],
-   "place": {
-    "lon": 8.32,
-    "lat": 4.96,
-    "label": "Calabar",
-    "span": 8,
-    "highlight": [
-     "Nigeria"
     ]
    },
    "published": "2026-12-26T05:41:00Z",
