@@ -274,7 +274,509 @@
    "no_photo": "No freely licensed photo of the village exists.",
    "published": "2026-12-24T19:07:00Z",
    "updated": "2026-12-24T19:07:00Z"
+  },
+  {
+   "id": "sudan-ethiopia-border-drones-gedaref",
+   "region": "africa",
+   "score": 31,
+   "kicker": "East Africa · Sudan war",
+   "status": "Developing",
+   "title": "Sudan says drones from Ethiopia hit Gedaref as Abiy warns the RSF off the border",
+   "dek": "A war that has killed more than 200,000 people risks drawing in Africa's second most populous nation.",
+   "facts": [
+    "Sudan's army says drones launched from Ethiopia fired missiles at Basinda and Doka, in Gedaref state, on 22 and 23 December, after earlier strikes on Gedaref city, and that another hit Blue Nile state. It \"reserves the right to respond\".",
+    "On Thursday Ethiopia's prime minister, Abiy Ahmed, said his country is neutral, will not let its soil be used for attacks and warned the paramilitary Rapid Support Forces (RSF) to stay off the border; he offered to host talks. His adviser accused Sudan's army of attacking Ethiopia. The UN migration agency says 378,000 people have been uprooted in Blue Nile this year, up 51% in two weeks."
+   ],
+   "contrast": [
+    {
+     "who": "Sudan's army",
+     "says": "Drones launched from Ethiopia struck Gedaref and Blue Nile; it may respond"
+    },
+    {
+     "who": "Ethiopia",
+     "says": "It is neutral, bars attacks from its soil and says Sudan's army attacks it"
+    }
+   ],
+   "views": [
+    {
+     "who": "Sudanese press (Sudan Tribune, independent):",
+     "view": "Burhan's adviser says Ethiopia hosts RSF fighters but Sudan \"seeks no war\".",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322695",
+       "title": "Sudan says drones from Ethiopia hit Gedaref, reserves right to respond"
+      }
+     ]
+    },
+    {
+     "who": "Qatari state-funded press (Al Jazeera English):",
+     "view": "Abiy offers mediation and says Ethiopia is neutral; his camp calls Sudan's army the aggressor.",
+     "links": [
+      {
+       "outlet": "Al Jazeera English",
+       "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+       "title": "Ethiopia's Abiy warns Sudan's paramilitary RSF to stay away from border"
+      }
+     ]
+    },
+    {
+     "who": "Egyptian press (Ahram Online, state-owned):",
+     "view": "the build-up threatens Egypt's own security, and Sudan's neighbours must not arm militias there, Cairo warns.",
+     "links": [
+      {
+       "outlet": "Ahram Online",
+       "url": "https://english.ahram.org.eg/News/586111.aspx",
+       "title": "Military buildup along Sudan-Ethiopia border raises fears of wider war"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322695",
+     "title": "Sudan says drones from Ethiopia hit Gedaref, reserves right to respond"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+     "title": "Ethiopia's Abiy warns Sudan's paramilitary RSF to stay away from border"
+    },
+    {
+     "outlet": "Ahram Online",
+     "url": "https://english.ahram.org.eg/News/586111.aspx",
+     "title": "Military buildup along Sudan-Ethiopia border raises fears of wider war"
+    }
+   ],
+   "place": {
+    "lon": 35.38,
+    "lat": 14.03,
+    "label": "Gedaref",
+    "span": 14,
+    "highlight": [
+     "Sudan",
+     "Ethiopia"
+    ],
+    "secondary": [
+     "Eritrea",
+     "S. Sudan"
+    ],
+    "extra": [
+     {
+      "lon": 34.36,
+      "lat": 11.8,
+      "label": "Blue Nile"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "378,000",
+     "label": "uprooted in Blue Nile state in 2026 (IOM)"
+    },
+    {
+     "value": "7",
+     "label": "missiles fired at Basinda and Doka, 22–23 Dec (army)"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "May 2026",
+     "text": "Khartoum recalls its ambassador to Addis Ababa over drone attacks"
+    },
+    {
+     "date": "14 Dec",
+     "text": "Sudan says RSF fighters are massing on Ethiopian soil"
+    },
+    {
+     "date": "22–23 Dec",
+     "text": "Drones hit Basinda and Doka in Gedaref state"
+    },
+    {
+     "date": "24 Dec",
+     "text": "Abiy warns the RSF off the border and offers talks"
+    }
+   ],
+   "published": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-25T05:42:00Z"
+  },
+  {
+   "id": "us-chip-export-bill-china-countermeasures",
+   "region": "asia",
+   "score": 26,
+   "kicker": "World · US–China",
+   "status": "Decision by ~2 Jan",
+   "title": "Trump weighs chip curbs Congress passed 331–0 as Beijing threatens reprisals",
+   "facts": [
+    "Export controls passed unanimously by the Senate and 331–0 by the House would bar the most advanced AI chips from China and force allies such as the Netherlands and Japan to curb sales of chipmaking tools. Asked if he would sign, Trump said \"we'll see\" and warned it could hurt US chipmakers; chip stocks fell on Tuesday.",
+    "China's commerce ministry says Beijing will take countermeasures if the bill goes ahead. Congress ends on 3 January, so Trump could let it die unsigned. The EU and Japan have criticised it too."
+   ],
+   "views": [
+    {
+     "who": "Chinese state press (Global Times):",
+     "view": "calls the bill hegemony dressed as security and says China will protect its firms.",
+     "links": [
+      {
+       "outlet": "Global Times (state)",
+       "url": "https://www.globaltimes.cn/page/202612/1376690.shtml",
+       "title": "China opposes US chip export control bill"
+      }
+     ]
+    },
+    {
+     "who": "Dutch press (De Telegraaf, conservative):",
+     "view": "argues Washington goes too far in deciding what Europe may sell China; ASML is a world leader, not a junior partner.",
+     "links": [
+      {
+       "outlet": "De Telegraaf",
+       "url": "https://www.telegraaf.nl/opinie/hoofdredactie-amerikaanse-beperking-voor-asml-gaat-stap-te-ver/166633061.html",
+       "lang": "Dutch",
+       "title": "Editorial: American restriction on ASML goes a step too far"
+      }
+     ]
+    },
+    {
+     "who": "German press (FAZ, conservative):",
+     "view": "says the controls breach international law and cost European firms billions, and Brussels must answer together.",
+     "links": [
+      {
+       "outlet": "Frankfurter Allgemeine Zeitung",
+       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/usa-zwingen-europa-zu-exportkontrollen-gegen-china-bruessel-muss-handeln-201799231.html",
+       "lang": "German",
+       "title": "US forces Europe into export controls against China: Brussels must act"
+      }
+     ]
+    },
+    {
+     "who": "US reporting (Reuters):",
+     "view": "Trump has defended Nvidia and its chief, and the bill was among the last acts of a Congress Democrats take over in January.",
+     "links": [
+      {
+       "outlet": "Reuters (via Devdiscourse)",
+       "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
+       "title": "Trump says 'We'll see' when asked if he will sign AI chips export control bill"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Reuters (via Devdiscourse)",
+     "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
+     "title": "Trump says 'We'll see' when asked if he will sign AI chips export control bill"
+    },
+    {
+     "outlet": "Tech Times",
+     "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
+     "title": "Chip export bill passed 331-0 can die unsigned if Trump gets it after Tuesday"
+    },
+    {
+     "outlet": "Kuwait Times (AFP)",
+     "url": "https://kuwaittimes.com/article/55991/business/china-threatens-countermeasures-over-us-restrictions-on-crucial-chips/",
+     "title": "China threatens countermeasures over US restrictions on crucial chips"
+    }
+   ],
+   "place": {
+    "lon": 116.4,
+    "lat": 39.9,
+    "label": "Beijing",
+    "span": 40,
+    "highlight": [
+     "China"
+    ],
+    "secondary": [
+     "Japan",
+     "Taiwan",
+     "South Korea"
+    ]
+   },
+   "chart": {
+    "title": "Chip stocks, 22 Dec",
+    "bars": [
+     {
+      "label": "AMD",
+      "value": -5.8,
+      "highlight": true
+     },
+     {
+      "label": "Nvidia",
+      "value": -4.6
+     },
+     {
+      "label": "Chip index",
+      "value": -4.6
+     },
+     {
+      "label": "Broadcom",
+      "value": -2.7
+     }
+    ],
+    "source": "Source: Reuters, % change on the day"
+   },
+   "published": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-25T05:42:00Z"
+  },
+  {
+   "id": "gaza-aid-trucks-below-quota",
+   "region": "mena",
+   "score": 26,
+   "kicker": "Middle East · Gaza",
+   "status": "New",
+   "title": "Israeli figures show Gaza aid running a third below the agreed quota",
+   "facts": [
+    "Fewer than 400 aid trucks a day are entering Gaza, against 600 required under the US-brokered ceasefire plan, and deliveries stayed below two-thirds of the target for most of May to November, Israeli military data reported by Haaretz show. Israel holds about 70% of the strip, against the 53% the plan allows.",
+    "More than 1,700 Palestinians, 387 of them children, have been killed since the October 2025 ceasefire, and infants have died of cold in tent camps this month. Prime Minister Gadi Eisenkot has recommitted to the 20-point plan but says Israel will resume its campaign if Hamas does not disarm."
+   ],
+   "views": [
+    {
+     "who": "Saudi press (Arab News):",
+     "view": "Israel is choking aid in breach of the plan Washington brokered.",
+     "links": [
+      {
+       "outlet": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/gaza-faces-aid-crisis-as-israel-restricts-truck-deliveries-to-fewer-than-400-daily-3017674",
+       "title": "Gaza faces aid crisis as Israel restricts truck deliveries to fewer than 400 daily"
+      }
+     ]
+    },
+    {
+     "who": "Israeli press (Times of Israel):",
+     "view": "Eisenkot keeps to the plan but only if Hamas disarms, while calming nightly protests at home.",
+     "links": [
+      {
+       "outlet": "Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog-december-24-2026/",
+       "title": "Liveblog, 24 December 2026"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/gaza-faces-aid-crisis-as-israel-restricts-truck-deliveries-to-fewer-than-400-daily-3017674",
+     "title": "Gaza faces aid crisis as Israel restricts truck deliveries to fewer than 400 daily"
+    },
+    {
+     "outlet": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-24-2026/",
+     "title": "Liveblog, 24 December 2026"
+    }
+   ],
+   "place": {
+    "lon": 34.45,
+    "lat": 31.45,
+    "label": "Gaza",
+    "span": 6,
+    "highlight": [
+     "Palestine"
+    ],
+    "secondary": [
+     "Israel",
+     "Egypt"
+    ]
+   },
+   "chart": {
+    "title": "Aid trucks a day",
+    "bars": [
+     {
+      "label": "Required",
+      "value": 600
+     },
+     {
+      "label": "Entering",
+      "value": 400,
+      "highlight": true
+     }
+    ],
+    "source": "Source: Israeli military data via Haaretz, Arab News (entering: under 400)"
+   },
+   "published": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-25T05:42:00Z"
+  },
+  {
+   "id": "putin-patriotic-upbringing-all-ages",
+   "region": "europe",
+   "score": 21,
+   "kicker": "Europe · Russia",
+   "status": "New",
+   "title": "Putin orders patriotic education for Russians of every age",
+   "facts": [
+    "Vladimir Putin on Thursday urged parliament to pass a law on \"upbringing and civic education\". A Kremlin draft seen by Vedomosti extends patriotic education to all ages, from kindergarten, makes employers instil patriotism in staff and sets a 95% \"patriotic upbringing\" index target for 2030. The Duma is also moving a bill letting Putin regulate IT and communications by decree."
+   ],
+   "views": [
+    {
+     "who": "Russian exile press (The Moscow Times):",
+     "view": "sees the drive as the state reaching into workplaces and private life, alongside \"total\" decree powers over the internet.",
+     "links": [
+      {
+       "outlet": "The Moscow Times",
+       "url": "https://ru.themoscowtimes.com/2026/12/24/putin-potreboval-vvesti-patrioticheskoe-vospitanie-dlya-rossiyan-vseh-vozrastov-a814966",
+       "lang": "Russian",
+       "title": "Putin demands patriotic upbringing for Russians of all ages"
+      }
+     ]
+    },
+    {
+     "who": "Russian business press (Vedomosti):",
+     "view": "the draft is an administrative programme with numerical targets to be measured and reported.",
+     "links": [
+      {
+       "outlet": "Vedomosti",
+       "url": "https://www.vedomosti.ru/politics/articles/2026/12/23/1423102-kak-pashinyan-i-lukashenko-sporili",
+       "lang": "Russian",
+       "title": "How Pashinyan and Lukashenko argued"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://ru.themoscowtimes.com/2026/12/24/putin-potreboval-vvesti-patrioticheskoe-vospitanie-dlya-rossiyan-vseh-vozrastov-a814966",
+     "lang": "Russian",
+     "title": "Putin demands patriotic upbringing for Russians of all ages"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://ru.themoscowtimes.com/2026/12/21/duma-reshila-predostavit-putinu-totalnye-polnomochiya-po-regulirovaniyu-a814744",
+     "lang": "Russian",
+     "title": "Duma decides to give Putin total powers to regulate IT and communications"
+    }
+   ],
+   "place": {
+    "lon": 37.62,
+    "lat": 55.75,
+    "label": "Moscow",
+    "span": 30,
+    "highlight": [
+     "Russia"
+    ]
+   },
+   "stats": [
+    {
+     "value": "95%",
+     "label": "\"patriotic upbringing\" index target for 2030"
+    },
+    {
+     "value": "70%",
+     "label": "of cultural projects to promote \"traditional values\""
+    }
+   ],
+   "published": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-25T05:42:00Z"
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "santarem-amazon-smoke-emergency",
+   "region": "americas",
+   "where": "Brazil · Pará",
+   "title": "Smoke from Amazon fires puts 148 towns under emergency",
+   "text": "Federal authorities recognise fire or drought emergencies in 148 towns of Amazonas, Pará and Amapá. Smoke has covered Santarém, which declared a health emergency and cancelled its year-end festivities; more than 1,100 firefighters and 17 aircraft are deployed.",
+   "why": "Drought fires are choking a city of 330,000 in the rainy-season month when they should be out.",
+   "evidence": "Led regional Brazilian outlets and Folha on 22–24 December; no Reuters, AP, BBC or Al Jazeera English report found.",
+   "links": [
+    {
+     "outlet": "Conexão Tocantins",
+     "url": "https://conexaoto.com.br/2026/12/22/com-148-municipios-em-emergencia-na-regiao-norte-governo-mantem-operacoes-contra-incendios",
+     "lang": "Portuguese",
+     "title": "With 148 municipalities in emergency in the North, government keeps up firefighting"
+    }
+   ],
+   "place": {
+    "lon": -54.71,
+    "lat": -2.44,
+    "label": "Santarém",
+    "span": 16,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "image": {
+    "file": "../live/images/santarem-amazon-smoke-emergency.jpg",
+    "caption": "The cathedral of Santarém, Pará (2007)",
+    "credit": "Lopmed / Wikimedia Commons, public domain"
+   },
+   "published": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-25T05:42:00Z"
+  },
+  {
+   "id": "chad-lake-chad-force-general-arrested",
+   "region": "africa",
+   "where": "Chad",
+   "title": "Chad arrests the deputy commander of the Lake Chad force",
+   "text": "Military intelligence arrested General Brahim Oki Dagache, deputy commander of the Multinational Joint Task Force fighting Boko Haram, on 22 December, without giving a reason. Alwihda Info, citing security sources, says he had criticised Chadian air and drone strikes that may have hit civilians in Miski, in Tibesti, where the army has fought a local self-defence group over gold since October; the government did not answer RFI.",
+   "why": "The arrest touches the regional force against Boko Haram and a little-reported war in Chad's far north.",
+   "evidence": "Carried by Alwihda Info and RFI on 24 December; no Reuters, AP, BBC or Al Jazeera English report found.",
+   "links": [
+    {
+     "outlet": "allAfrica (Alwihda Info, RFI)",
+     "url": "https://fr.allafrica.com/stories/202612240568.html",
+     "lang": "French",
+     "title": "Chad: deputy commander of the MNJTF arrested"
+    }
+   ],
+   "place": {
+    "lon": 17.0,
+    "lat": 20.5,
+    "label": "Miski, Tibesti",
+    "span": 20,
+    "highlight": [
+     "Chad"
+    ],
+    "secondary": [
+     "Libya",
+     "Niger"
+    ],
+    "extra": [
+     {
+      "lon": 14.1,
+      "lat": 13.3,
+      "label": "Lake Chad"
+     }
+    ]
+   },
+   "published": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-25T05:42:00Z"
+  },
+  {
+   "id": "algeria-tebboune-national-dialogue-parties",
+   "region": "mena",
+   "where": "Algeria",
+   "title": "Tebboune opens a closed-door dialogue with 13 parties",
+   "text": "Algeria's president received 13 party leaders on Thursday 24 December, including the opposition RCD, which boycotted the last round in 2024, the FFS, the Islamist MSP and Louisa Hanoune's Workers' Party, to discuss local assemblies' powers, public funding of parties and the national situation. Nothing was announced. The same day Israel's foreign minister told Moroccan media Algeria had become \"an Iranian zone of influence\", which Algerian press read as an Israeli–Moroccan front against Algiers.",
+   "why": "It is the first such opening to the opposition in more than two years, amid tension with Morocco.",
+   "evidence": "Led TSA Algérie on 24 December; not found in Reuters, AFP, BBC or Le Monde.",
+   "links": [
+    {
+     "outlet": "TSA Algérie",
+     "url": "https://www.tsa-algerie.com/tebboune-entame-un-dialogue-politique-pour-consolider-le-front-interieur/",
+     "lang": "French",
+     "title": "Tebboune begins a political dialogue to consolidate the home front"
+    },
+    {
+     "outlet": "TSA Algérie",
+     "url": "https://www.tsa-algerie.com/israel-yair-lapid-sen-prend-a-lalgerie-et-affiche-son-soutien-au-maroc/",
+     "lang": "French",
+     "title": "Israel: Yair Lapid attacks Algeria and backs Morocco"
+    }
+   ],
+   "place": {
+    "lon": 3.06,
+    "lat": 36.75,
+    "label": "Algiers",
+    "span": 20,
+    "highlight": [
+     "Algeria"
+    ],
+    "secondary": [
+     "Morocco"
+    ]
+   },
+   "published": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-25T05:42:00Z"
+  }
+ ]
 }

@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-26",
-  "updated": "2026-12-26T17:07:00Z"
+  "updated": "2026-12-26T18:09:00Z"
  },
  "stories": [
   {
@@ -1129,193 +1129,18 @@
    "region": "americas"
   },
   {
-   "id": "sudan-ethiopia-border-drones-gedaref",
-   "region": "africa",
-   "score": 31,
-   "kicker": "East Africa · Sudan war",
-   "status": "Developing",
-   "title": "Sudan says drones from Ethiopia hit Gedaref as Abiy warns the RSF off the border",
-   "dek": "A war that has killed more than 200,000 people risks drawing in Africa's second most populous nation.",
-   "facts": [
-    "Sudan's army says drones launched from Ethiopia fired missiles at Basinda and Doka, in Gedaref state, on 22 and 23 December, after earlier strikes on Gedaref city, and that another hit Blue Nile state. It \"reserves the right to respond\".",
-    "On Thursday Ethiopia's prime minister, Abiy Ahmed, said his country is neutral, will not let its soil be used for attacks and warned the paramilitary Rapid Support Forces (RSF) to stay off the border; he offered to host talks. His adviser accused Sudan's army of attacking Ethiopia. The UN migration agency says 378,000 people have been uprooted in Blue Nile this year, up 51% in two weeks."
-   ],
-   "contrast": [
-    {
-     "who": "Sudan's army",
-     "says": "Drones launched from Ethiopia struck Gedaref and Blue Nile; it may respond"
-    },
-    {
-     "who": "Ethiopia",
-     "says": "It is neutral, bars attacks from its soil and says Sudan's army attacks it"
-    }
-   ],
-   "views": [
-    {
-     "who": "Sudanese press (Sudan Tribune, independent):",
-     "view": "Burhan's adviser says Ethiopia hosts RSF fighters but Sudan \"seeks no war\".",
-     "links": [
-      {
-       "outlet": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322695",
-       "title": "Sudan says drones from Ethiopia hit Gedaref, reserves right to respond"
-      }
-     ]
-    },
-    {
-     "who": "Qatari state-funded press (Al Jazeera English):",
-     "view": "Abiy offers mediation and says Ethiopia is neutral; his camp calls Sudan's army the aggressor.",
-     "links": [
-      {
-       "outlet": "Al Jazeera English",
-       "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
-       "title": "Ethiopia's Abiy warns Sudan's paramilitary RSF to stay away from border"
-      }
-     ]
-    },
-    {
-     "who": "Egyptian press (Ahram Online, state-owned):",
-     "view": "the build-up threatens Egypt's own security, and Sudan's neighbours must not arm militias there, Cairo warns.",
-     "links": [
-      {
-       "outlet": "Ahram Online",
-       "url": "https://english.ahram.org.eg/News/586111.aspx",
-       "title": "Military buildup along Sudan-Ethiopia border raises fears of wider war"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322695",
-     "title": "Sudan says drones from Ethiopia hit Gedaref, reserves right to respond"
-    },
-    {
-     "outlet": "Al Jazeera English",
-     "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
-     "title": "Ethiopia's Abiy warns Sudan's paramilitary RSF to stay away from border"
-    },
-    {
-     "outlet": "Ahram Online",
-     "url": "https://english.ahram.org.eg/News/586111.aspx",
-     "title": "Military buildup along Sudan-Ethiopia border raises fears of wider war"
-    }
-   ],
-   "place": {
-    "lon": 35.38,
-    "lat": 14.03,
-    "label": "Gedaref",
-    "span": 14,
-    "highlight": [
-     "Sudan",
-     "Ethiopia"
-    ],
-    "secondary": [
-     "Eritrea",
-     "S. Sudan"
-    ],
-    "extra": [
-     {
-      "lon": 34.36,
-      "lat": 11.8,
-      "label": "Blue Nile"
-     }
-    ]
-   },
-   "stats": [
-    {
-     "value": "378,000",
-     "label": "uprooted in Blue Nile state in 2026 (IOM)"
-    },
-    {
-     "value": "7",
-     "label": "missiles fired at Basinda and Doka, 22–23 Dec (army)"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "May 2026",
-     "text": "Khartoum recalls its ambassador to Addis Ababa over drone attacks"
-    },
-    {
-     "date": "14 Dec",
-     "text": "Sudan says RSF fighters are massing on Ethiopian soil"
-    },
-    {
-     "date": "22–23 Dec",
-     "text": "Drones hit Basinda and Doka in Gedaref state"
-    },
-    {
-     "date": "24 Dec",
-     "text": "Abiy warns the RSF off the border and offers talks"
-    }
-   ],
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "chinakuri-mine-miners-still-underground",
-   "kind": "followup",
-   "followup_of": "west-bengal-chinakuri-coal-mine-blast-dead",
-   "region": "asia",
-   "kicker": "South Asia · India",
-   "title": "About 20 miners are still missing in the flooded Chinakuri mine",
-   "facts": [
-    "By Friday 25 December all 36 bodies brought out of the Chinakuri No. 3 coal mine in West Bengal had been identified by DNA and handed to their families. The explosion there on 13 December killed at least 42 miners. Six of the dead still lie in the flooded deepest part, and about 20 more men are missing. A pump started on Thursday night broke down.",
-    "Several families had refused to take the bodies until Eastern Coalfields, the state company that owns the mine, promised in writing a job for one dependant of each. How many men were below is still in dispute: the official list has 58 names."
-   ],
-   "marks": [
-    {
-     "kind": "disputed",
-     "words": "the official list has 58 names",
-     "note": "A miner who survived says about 100 were inside. India's coal minister told parliament there were no more than 58. Families have filed at least three missing-person reports."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Outlook India",
-     "url": "https://www.outlookindia.com/national/bengal-mine-blast-dna-tests-identify-all-36-severely-decomposed-bodies-remains-handed-over-to-families",
-     "title": "DNA tests identify all 36 bodies, remains handed over to families"
-    },
-    {
-     "outlet": "The Wall",
-     "url": "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772",
-     "lang": "Bengali",
-     "title": "Bodies of 36 handed to families after Chinakuri; state pays 2 million rupees in compensation"
-    },
-    {
-     "outlet": "ETV Bharat",
-     "url": "https://etvbharat.com/bn/state/bodies-of-36-workers-identified-through-dna-test-in-chinakuri-coal-mine-disaster-wbs26122505509",
-     "lang": "Bengali",
-     "title": "36 workers identified by DNA; mystery deepens over gaps in the attendance register"
-    }
-   ],
-   "place": {
-    "lon": 86.88,
-    "lat": 23.7,
-    "label": "Chinakuri, near Asansol",
-    "span": 9,
-    "highlight": [
-     "India"
-    ]
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T03:31:00Z",
-   "no_photo": "No free photo of the Chinakuri mine itself was found."
-  },
-  {
    "id": "gulf-tanker-attacks-iraq-halts-basra-pumping",
    "region": "mena",
    "score": 29,
    "kicker": "Middle East · Iran war",
    "status": "Developing",
-   "title": "Washington says Tehran is lying about mines as Israel reportedly readies Iran targets",
+   "title": "Iraq on highest alert as Kataib Hezbollah threatens US embassy, while Iran and Washington trade mine claims",
    "dek": "A second front from Israel would end the uneasy pause in which a US naval blockade, not air strikes, has carried the war.",
-   "whats_new": "On Thursday US Treasury Secretary Bessent called Iran's mine claims lies, and Israel's Channel 12 said Israel is preparing a campaign to back the US blockade.",
+   "whats_new": "On Saturday 26 December Iraq put its security forces on highest alert after the Iran-backed Kataib Hezbollah told residents to leave the area around the US embassy in Baghdad.",
    "facts": [
+    "Iraq put its security forces on its highest alert on Saturday 26 December after Kataib Hezbollah, an Iran-backed militia, told residents to move at least 250 metres from the US embassy in Baghdad from 6pm. The threat followed overnight arrests of several of its commanders and fighters. The group also claimed a drone attack on a US base in Kuwait on Thursday, which it called retaliation for a Monday strike that killed four Iranian Revolutionary Guard members; Kuwait has urged Baghdad to stop such attacks.",
     "Iran's army says tankers struck mines 14 times in two days around the Strait of Hormuz, three of them under US air escort. US Treasury Secretary Scott Bessent says Iran is lying and US Central Command says the lanes are clear; AFP found no evidence of mines in about 200 attacks on ships since February. India says two of its sailors are missing after a tanker was hit off Oman.",
-    "Israel's Channel 12 reports that Israel is drawing up targets for a possible air campaign to back the US blockade, after Prime Minister Gadi Eisenkot met Trump; he says sanctions alone will not stop Iran while it holds 440 kg of highly enriched uranium."
+    "Israel's Channel 12 reports that Israel is drawing up targets for a possible air campaign to back the US blockade, after Prime Minister Gadi Eisenkot met Trump."
    ],
    "marks": [
     {
@@ -1371,6 +1196,11 @@
    ],
    "links": [
     {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
+     "title": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested"
+    },
+    {
      "outlet": "Al Jazeera English",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
      "title": "Iran war live: US says Iran lying about tankers hitting mines in Hormuz"
@@ -1422,8 +1252,12 @@
     "credit": "NASA GSFC, MODIS Land Rapid Response Team, public domain"
    },
    "published": "2026-12-20T19:08:00Z",
-   "updated": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-26T18:07:00Z",
    "updates": [
+    {
+     "time": "2026-12-25T05:42:00Z",
+     "text": "On Thursday US Treasury Secretary Bessent called Iran's mine claims lies, and Israel's Channel 12 said Israel is preparing a campaign to back the US blockade."
+    },
     {
      "time": "2026-12-24T05:44:00Z",
      "text": "On Thursday Iran's Revolutionary Guards put at four the tankers burning near Hormuz; Qatar called the strike on its gas carrier hostile."
@@ -1451,240 +1285,58 @@
     {
      "time": "2026-12-22T05:44:00Z",
      "text": "On Monday Iran's Revolutionary Guards threatened retaliation against the UAE after a retired Emirati air force commander said its jets had struck targets as far as Tehran during the war."
-    },
-    {
-     "time": "2026-12-22T02:08:00Z",
-     "text": "On Monday night, Iran's Revolutionary Guards said they fired missiles at a US Patriot battery at Kuwait's Ali Al Salem air base, and sirens sounded across Kuwait."
     }
    ]
   },
   {
-   "id": "us-chip-export-bill-china-countermeasures",
+   "id": "chinakuri-mine-miners-still-underground",
+   "kind": "followup",
+   "followup_of": "west-bengal-chinakuri-coal-mine-blast-dead",
    "region": "asia",
-   "score": 26,
-   "kicker": "World · US–China",
-   "status": "Decision by ~2 Jan",
-   "title": "Trump weighs chip curbs Congress passed 331–0 as Beijing threatens reprisals",
+   "kicker": "South Asia · India",
+   "title": "About 20 miners are still missing in the flooded Chinakuri mine",
    "facts": [
-    "Export controls passed unanimously by the Senate and 331–0 by the House would bar the most advanced AI chips from China and force allies such as the Netherlands and Japan to curb sales of chipmaking tools. Asked if he would sign, Trump said \"we'll see\" and warned it could hurt US chipmakers; chip stocks fell on Tuesday.",
-    "China's commerce ministry says Beijing will take countermeasures if the bill goes ahead. Congress ends on 3 January, so Trump could let it die unsigned. The EU and Japan have criticised it too."
+    "By Friday 25 December all 36 bodies brought out of the Chinakuri No. 3 coal mine in West Bengal had been identified by DNA and handed to their families. The explosion there on 13 December killed at least 42 miners. Six of the dead still lie in the flooded deepest part, and about 20 more men are missing. A pump started on Thursday night broke down.",
+    "Several families had refused to take the bodies until Eastern Coalfields, the state company that owns the mine, promised in writing a job for one dependant of each. How many men were below is still in dispute: the official list has 58 names."
    ],
-   "views": [
+   "marks": [
     {
-     "who": "Chinese state press (Global Times):",
-     "view": "calls the bill hegemony dressed as security and says China will protect its firms.",
-     "links": [
-      {
-       "outlet": "Global Times (state)",
-       "url": "https://www.globaltimes.cn/page/202612/1376690.shtml",
-       "title": "China opposes US chip export control bill"
-      }
-     ]
-    },
-    {
-     "who": "Dutch press (De Telegraaf, conservative):",
-     "view": "argues Washington goes too far in deciding what Europe may sell China; ASML is a world leader, not a junior partner.",
-     "links": [
-      {
-       "outlet": "De Telegraaf",
-       "url": "https://www.telegraaf.nl/opinie/hoofdredactie-amerikaanse-beperking-voor-asml-gaat-stap-te-ver/166633061.html",
-       "lang": "Dutch",
-       "title": "Editorial: American restriction on ASML goes a step too far"
-      }
-     ]
-    },
-    {
-     "who": "German press (FAZ, conservative):",
-     "view": "says the controls breach international law and cost European firms billions, and Brussels must answer together.",
-     "links": [
-      {
-       "outlet": "Frankfurter Allgemeine Zeitung",
-       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/usa-zwingen-europa-zu-exportkontrollen-gegen-china-bruessel-muss-handeln-201799231.html",
-       "lang": "German",
-       "title": "US forces Europe into export controls against China: Brussels must act"
-      }
-     ]
-    },
-    {
-     "who": "US reporting (Reuters):",
-     "view": "Trump has defended Nvidia and its chief, and the bill was among the last acts of a Congress Democrats take over in January.",
-     "links": [
-      {
-       "outlet": "Reuters (via Devdiscourse)",
-       "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
-       "title": "Trump says 'We'll see' when asked if he will sign AI chips export control bill"
-      }
-     ]
+     "kind": "disputed",
+     "words": "the official list has 58 names",
+     "note": "A miner who survived says about 100 were inside. India's coal minister told parliament there were no more than 58. Families have filed at least three missing-person reports."
     }
    ],
    "links": [
     {
-     "outlet": "Reuters (via Devdiscourse)",
-     "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
-     "title": "Trump says 'We'll see' when asked if he will sign AI chips export control bill"
+     "outlet": "Outlook India",
+     "url": "https://www.outlookindia.com/national/bengal-mine-blast-dna-tests-identify-all-36-severely-decomposed-bodies-remains-handed-over-to-families",
+     "title": "DNA tests identify all 36 bodies, remains handed over to families"
     },
     {
-     "outlet": "Tech Times",
-     "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
-     "title": "Chip export bill passed 331-0 can die unsigned if Trump gets it after Tuesday"
+     "outlet": "The Wall",
+     "url": "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772",
+     "lang": "Bengali",
+     "title": "Bodies of 36 handed to families after Chinakuri; state pays 2 million rupees in compensation"
     },
     {
-     "outlet": "Kuwait Times (AFP)",
-     "url": "https://kuwaittimes.com/article/55991/business/china-threatens-countermeasures-over-us-restrictions-on-crucial-chips/",
-     "title": "China threatens countermeasures over US restrictions on crucial chips"
+     "outlet": "ETV Bharat",
+     "url": "https://etvbharat.com/bn/state/bodies-of-36-workers-identified-through-dna-test-in-chinakuri-coal-mine-disaster-wbs26122505509",
+     "lang": "Bengali",
+     "title": "36 workers identified by DNA; mystery deepens over gaps in the attendance register"
     }
    ],
    "place": {
-    "lon": 116.4,
-    "lat": 39.9,
-    "label": "Beijing",
-    "span": 40,
+    "lon": 86.88,
+    "lat": 23.7,
+    "label": "Chinakuri, near Asansol",
+    "span": 9,
     "highlight": [
-     "China"
-    ],
-    "secondary": [
-     "Japan",
-     "Taiwan",
-     "South Korea"
+     "India"
     ]
    },
-   "chart": {
-    "title": "Chip stocks, 22 Dec",
-    "bars": [
-     {
-      "label": "AMD",
-      "value": -5.8,
-      "highlight": true
-     },
-     {
-      "label": "Nvidia",
-      "value": -4.6
-     },
-     {
-      "label": "Chip index",
-      "value": -4.6
-     },
-     {
-      "label": "Broadcom",
-      "value": -2.7
-     }
-    ],
-    "source": "Source: Reuters, % change on the day"
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "nairobi-roundabout-fifty-churches",
-   "kind": "life",
-   "region": "africa",
-   "kicker": "East Africa · Kenya",
-   "title": "Fifty churches on one Nairobi roundabout",
-   "facts": [
-    "Evelyne Mwende sells vegetables on a roundabout in Nairobi that is home to about 50 churches, many of them painted iron sheds on an island in busy Waiyaki Way. \"Every church has its own music, but nobody has issues with that,\" she told the BBC.",
-    "Almost 60 households live in between. Now the road is being widened and some churches have already been knocked down. \"We don't have anywhere to go,\" says Alfred Lunganyi, who started his church there five years ago."
-   ],
-   "links": [
-    {
-     "outlet": "BBC News (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/nairobi-roundabout-home-50-churches-000921760.html",
-     "title": "The Nairobi roundabout home to 50 churches"
-    },
-    {
-     "outlet": "Nation (Kenya)",
-     "url": "https://nation.africa/kenya/counties/nairobi/inside-uthiru-kosovo-roundabout-where-churches-and-homes-jostle-for-space--5671908",
-     "title": "Inside Uthiru 'Kosovo' roundabout where churches and homes jostle for space"
-    }
-   ],
-   "place": {
-    "lon": 36.7,
-    "lat": -1.265,
-    "label": "Uthiru, Nairobi",
-    "span": 12,
-    "highlight": [
-     "Kenya"
-    ]
-   },
-   "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "gaza-aid-trucks-below-quota",
-   "region": "mena",
-   "score": 26,
-   "kicker": "Middle East · Gaza",
-   "status": "New",
-   "title": "Israeli figures show Gaza aid running a third below the agreed quota",
-   "facts": [
-    "Fewer than 400 aid trucks a day are entering Gaza, against 600 required under the US-brokered ceasefire plan, and deliveries stayed below two-thirds of the target for most of May to November, Israeli military data reported by Haaretz show. Israel holds about 70% of the strip, against the 53% the plan allows.",
-    "More than 1,700 Palestinians, 387 of them children, have been killed since the October 2025 ceasefire, and infants have died of cold in tent camps this month. Prime Minister Gadi Eisenkot has recommitted to the 20-point plan but says Israel will resume its campaign if Hamas does not disarm."
-   ],
-   "views": [
-    {
-     "who": "Saudi press (Arab News):",
-     "view": "Israel is choking aid in breach of the plan Washington brokered.",
-     "links": [
-      {
-       "outlet": "Arab News",
-       "url": "https://www.arabnews.com/middle-east/gaza-faces-aid-crisis-as-israel-restricts-truck-deliveries-to-fewer-than-400-daily-3017674",
-       "title": "Gaza faces aid crisis as Israel restricts truck deliveries to fewer than 400 daily"
-      }
-     ]
-    },
-    {
-     "who": "Israeli press (Times of Israel):",
-     "view": "Eisenkot keeps to the plan but only if Hamas disarms, while calming nightly protests at home.",
-     "links": [
-      {
-       "outlet": "Times of Israel",
-       "url": "https://www.timesofisrael.com/liveblog-december-24-2026/",
-       "title": "Liveblog, 24 December 2026"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/gaza-faces-aid-crisis-as-israel-restricts-truck-deliveries-to-fewer-than-400-daily-3017674",
-     "title": "Gaza faces aid crisis as Israel restricts truck deliveries to fewer than 400 daily"
-    },
-    {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-december-24-2026/",
-     "title": "Liveblog, 24 December 2026"
-    }
-   ],
-   "place": {
-    "lon": 34.45,
-    "lat": 31.45,
-    "label": "Gaza",
-    "span": 6,
-    "highlight": [
-     "Palestine"
-    ],
-    "secondary": [
-     "Israel",
-     "Egypt"
-    ]
-   },
-   "chart": {
-    "title": "Aid trucks a day",
-    "bars": [
-     {
-      "label": "Required",
-      "value": 600
-     },
-     {
-      "label": "Entering",
-      "value": 400,
-      "highlight": true
-     }
-    ],
-    "source": "Source: Israeli military data via Haaretz, Arab News (entering: under 400)"
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T03:31:00Z",
+   "no_photo": "No free photo of the Chinakuri mine itself was found."
   },
   {
    "id": "us-cuba-strike-planning-warnings",
@@ -1810,114 +1462,6 @@
    "whats_new": "On Thursday 24 December evening Trinidad and Tobago said it was withdrawing its diplomats from Havana over fears of a US military intervention."
   },
   {
-   "id": "bogota-jail-cook-best-ajiaco",
-   "kind": "life",
-   "kicker": "Americas · Colombia",
-   "region": "americas",
-   "title": "Bogotá's best ajiaco comes from the city jail",
-   "facts": [
-    "Rosember Ávila starts work at about four in the morning, cooking for more than 1,000 people in Bogotá's district jail. He is 54 and was a surveyor, a builder and a taxi driver. In October, after four years inside, he was still waiting for a verdict.",
-    "He began by cleaning toilets and corridors, then moved to the kitchen. This year he entered Sabor Bogotá, the city's cooking contest, with ajiaco, the potato soup he helped his mother make as a boy in the highlands. He used only three potatoes, with no peas or carrots, and borrowed the plates. A judge smelled the corn and asked if it reminded him of home. He said yes, and his eyes filled with tears. It won first prize. If you know the quantities for ten people, he says, you just multiply by a hundred."
-   ],
-   "links": [
-    {
-     "outlet": "El Tiempo",
-     "url": "https://www.eltiempo.com/cultura/gente/taxista-boyacense-recluido-en-la-carcel-distrital-gano-el-concurso-al-mejor-ajiaco-de-bogota-tengo-esta-pasion-por-cocinar-3611718",
-     "lang": "Spanish",
-     "title": "Taxi driver held in the district jail wins the contest for Bogotá's best ajiaco"
-    },
-    {
-     "outlet": "El Espectador",
-     "url": "https://www.elespectador.com/gastronomia-y-recetas/el-mejor-ajiaco-esta-en-la-carcel-distrital-de-bogota/",
-     "lang": "Spanish",
-     "title": "The best ajiaco is in Bogotá's district jail"
-    }
-   ],
-   "place": {
-    "lon": -74.09,
-    "lat": 4.59,
-    "label": "Bogotá",
-    "span": 14,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T03:25:00Z"
-  },
-  {
-   "id": "putin-patriotic-upbringing-all-ages",
-   "region": "europe",
-   "score": 21,
-   "kicker": "Europe · Russia",
-   "status": "New",
-   "title": "Putin orders patriotic education for Russians of every age",
-   "facts": [
-    "Vladimir Putin on Thursday urged parliament to pass a law on \"upbringing and civic education\". A Kremlin draft seen by Vedomosti extends patriotic education to all ages, from kindergarten, makes employers instil patriotism in staff and sets a 95% \"patriotic upbringing\" index target for 2030. The Duma is also moving a bill letting Putin regulate IT and communications by decree."
-   ],
-   "views": [
-    {
-     "who": "Russian exile press (The Moscow Times):",
-     "view": "sees the drive as the state reaching into workplaces and private life, alongside \"total\" decree powers over the internet.",
-     "links": [
-      {
-       "outlet": "The Moscow Times",
-       "url": "https://ru.themoscowtimes.com/2026/12/24/putin-potreboval-vvesti-patrioticheskoe-vospitanie-dlya-rossiyan-vseh-vozrastov-a814966",
-       "lang": "Russian",
-       "title": "Putin demands patriotic upbringing for Russians of all ages"
-      }
-     ]
-    },
-    {
-     "who": "Russian business press (Vedomosti):",
-     "view": "the draft is an administrative programme with numerical targets to be measured and reported.",
-     "links": [
-      {
-       "outlet": "Vedomosti",
-       "url": "https://www.vedomosti.ru/politics/articles/2026/12/23/1423102-kak-pashinyan-i-lukashenko-sporili",
-       "lang": "Russian",
-       "title": "How Pashinyan and Lukashenko argued"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The Moscow Times",
-     "url": "https://ru.themoscowtimes.com/2026/12/24/putin-potreboval-vvesti-patrioticheskoe-vospitanie-dlya-rossiyan-vseh-vozrastov-a814966",
-     "lang": "Russian",
-     "title": "Putin demands patriotic upbringing for Russians of all ages"
-    },
-    {
-     "outlet": "The Moscow Times",
-     "url": "https://ru.themoscowtimes.com/2026/12/21/duma-reshila-predostavit-putinu-totalnye-polnomochiya-po-regulirovaniyu-a814744",
-     "lang": "Russian",
-     "title": "Duma decides to give Putin total powers to regulate IT and communications"
-    }
-   ],
-   "place": {
-    "lon": 37.62,
-    "lat": 55.75,
-    "label": "Moscow",
-    "span": 30,
-    "highlight": [
-     "Russia"
-    ]
-   },
-   "stats": [
-    {
-     "value": "95%",
-     "label": "\"patriotic upbringing\" index target for 2030"
-    },
-    {
-     "value": "70%",
-     "label": "of cultural projects to promote \"traditional values\""
-    }
-   ],
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
    "id": "malaysia-umno-quits-anwar-government",
    "region": "asia",
    "score": 17,
@@ -2019,39 +1563,38 @@
    ]
   },
   {
-   "id": "saaremaa-gravestones-register-pille-magi",
+   "id": "nairobi-roundabout-fifty-churches",
    "kind": "life",
-   "kicker": "Northern Europe · Estonia",
-   "region": "europe",
-   "title": "Reading the gravestones of Saaremaa, letter by letter",
+   "region": "africa",
+   "kicker": "East Africa · Kenya",
+   "title": "Fifty churches on one Nairobi roundabout",
    "facts": [
-    "Pille Mägi photographed thousands of graves on the Estonian island of Saaremaa, always keeping the sun behind her. She took up to five pictures of one plot, then zoomed in to read the stones, checking them against the cemetery books.",
-    "The names could mislead. Families once saved money by the letter, she told the broadcaster ERR, so most of the women recorded as Iida were really Sinaida. After six years' work, all 32 of the island's cemeteries are in a public register, and more than 50,000 people can be looked up by name. About 6,000 old graves still have no name. Where she could read even one letter of a surname, she typed it in, in case somebody can match it. Some recent dead are missing too: the urn may be at home, or the ashes in the sea."
+    "Evelyne Mwende sells vegetables on a roundabout in Nairobi that is home to about 50 churches, many of them painted iron sheds on an island in busy Waiyaki Way. \"Every church has its own music, but nobody has issues with that,\" she told the BBC.",
+    "Almost 60 households live in between. Now the road is being widened and some churches have already been knocked down. \"We don't have anywhere to go,\" says Alfred Lunganyi, who started his church there five years ago."
    ],
    "links": [
     {
-     "outlet": "ERR News",
-     "url": "https://news.err.ee/1610233276/saaremaa-cemetery-database-records-burial-sites-of-50-000-islanders",
-     "title": "Saaremaa cemetery database records burial sites of 50,000 islanders"
+     "outlet": "BBC News (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/nairobi-roundabout-home-50-churches-000921760.html",
+     "title": "The Nairobi roundabout home to 50 churches"
     },
     {
-     "outlet": "Räägime Surmast",
-     "url": "https://surmast.ee/paik-kus-kohtuvad-polvkonnad-pille-magi/",
-     "lang": "Estonian",
-     "title": "A place where generations meet, by Pille Mägi"
+     "outlet": "Nation (Kenya)",
+     "url": "https://nation.africa/kenya/counties/nairobi/inside-uthiru-kosovo-roundabout-where-churches-and-homes-jostle-for-space--5671908",
+     "title": "Inside Uthiru 'Kosovo' roundabout where churches and homes jostle for space"
     }
    ],
    "place": {
-    "lon": 22.5,
-    "lat": 58.4,
-    "label": "Saaremaa",
-    "span": 8,
+    "lon": 36.7,
+    "lat": -1.265,
+    "label": "Uthiru, Nairobi",
+    "span": 12,
     "highlight": [
-     "Estonia"
+     "Kenya"
     ]
    },
    "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T03:25:00Z"
+   "updated": "2026-12-25T05:42:00Z"
   },
   {
    "id": "calabar-christmas-rice-stampede-19-dead",
@@ -2148,6 +1691,77 @@
      "text": "On Friday 25 December a crowd crush at a rice giveaway in Calabar killed at least 19 people."
     }
    ]
+  },
+  {
+   "id": "bogota-jail-cook-best-ajiaco",
+   "kind": "life",
+   "kicker": "Americas · Colombia",
+   "region": "americas",
+   "title": "Bogotá's best ajiaco comes from the city jail",
+   "facts": [
+    "Rosember Ávila starts work at about four in the morning, cooking for more than 1,000 people in Bogotá's district jail. He is 54 and was a surveyor, a builder and a taxi driver. In October, after four years inside, he was still waiting for a verdict.",
+    "He began by cleaning toilets and corridors, then moved to the kitchen. This year he entered Sabor Bogotá, the city's cooking contest, with ajiaco, the potato soup he helped his mother make as a boy in the highlands. He used only three potatoes, with no peas or carrots, and borrowed the plates. A judge smelled the corn and asked if it reminded him of home. He said yes, and his eyes filled with tears. It won first prize. If you know the quantities for ten people, he says, you just multiply by a hundred."
+   ],
+   "links": [
+    {
+     "outlet": "El Tiempo",
+     "url": "https://www.eltiempo.com/cultura/gente/taxista-boyacense-recluido-en-la-carcel-distrital-gano-el-concurso-al-mejor-ajiaco-de-bogota-tengo-esta-pasion-por-cocinar-3611718",
+     "lang": "Spanish",
+     "title": "Taxi driver held in the district jail wins the contest for Bogotá's best ajiaco"
+    },
+    {
+     "outlet": "El Espectador",
+     "url": "https://www.elespectador.com/gastronomia-y-recetas/el-mejor-ajiaco-esta-en-la-carcel-distrital-de-bogota/",
+     "lang": "Spanish",
+     "title": "The best ajiaco is in Bogotá's district jail"
+    }
+   ],
+   "place": {
+    "lon": -74.09,
+    "lat": 4.59,
+    "label": "Bogotá",
+    "span": 14,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
+  },
+  {
+   "id": "saaremaa-gravestones-register-pille-magi",
+   "kind": "life",
+   "kicker": "Northern Europe · Estonia",
+   "region": "europe",
+   "title": "Reading the gravestones of Saaremaa, letter by letter",
+   "facts": [
+    "Pille Mägi photographed thousands of graves on the Estonian island of Saaremaa, always keeping the sun behind her. She took up to five pictures of one plot, then zoomed in to read the stones, checking them against the cemetery books.",
+    "The names could mislead. Families once saved money by the letter, she told the broadcaster ERR, so most of the women recorded as Iida were really Sinaida. After six years' work, all 32 of the island's cemeteries are in a public register, and more than 50,000 people can be looked up by name. About 6,000 old graves still have no name. Where she could read even one letter of a surname, she typed it in, in case somebody can match it. Some recent dead are missing too: the urn may be at home, or the ashes in the sea."
+   ],
+   "links": [
+    {
+     "outlet": "ERR News",
+     "url": "https://news.err.ee/1610233276/saaremaa-cemetery-database-records-burial-sites-of-50-000-islanders",
+     "title": "Saaremaa cemetery database records burial sites of 50,000 islanders"
+    },
+    {
+     "outlet": "Räägime Surmast",
+     "url": "https://surmast.ee/paik-kus-kohtuvad-polvkonnad-pille-magi/",
+     "lang": "Estonian",
+     "title": "A place where generations meet, by Pille Mägi"
+    }
+   ],
+   "place": {
+    "lon": 22.5,
+    "lat": 58.4,
+    "label": "Saaremaa",
+    "span": 8,
+    "highlight": [
+     "Estonia"
+    ]
+   },
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "baric-homes-damage-water-after-blasts",
@@ -2278,115 +1892,6 @@
    "published": "2026-12-26T05:41:00Z",
    "updated": "2026-12-26T05:41:00Z",
    "region": "mena"
-  },
-  {
-   "id": "santarem-amazon-smoke-emergency",
-   "region": "americas",
-   "where": "Brazil · Pará",
-   "title": "Smoke from Amazon fires puts 148 towns under emergency",
-   "text": "Federal authorities recognise fire or drought emergencies in 148 towns of Amazonas, Pará and Amapá. Smoke has covered Santarém, which declared a health emergency and cancelled its year-end festivities; more than 1,100 firefighters and 17 aircraft are deployed.",
-   "why": "Drought fires are choking a city of 330,000 in the rainy-season month when they should be out.",
-   "evidence": "Led regional Brazilian outlets and Folha on 22–24 December; no Reuters, AP, BBC or Al Jazeera English report found.",
-   "links": [
-    {
-     "outlet": "Conexão Tocantins",
-     "url": "https://conexaoto.com.br/2026/12/22/com-148-municipios-em-emergencia-na-regiao-norte-governo-mantem-operacoes-contra-incendios",
-     "lang": "Portuguese",
-     "title": "With 148 municipalities in emergency in the North, government keeps up firefighting"
-    }
-   ],
-   "place": {
-    "lon": -54.71,
-    "lat": -2.44,
-    "label": "Santarém",
-    "span": 16,
-    "highlight": [
-     "Brazil"
-    ]
-   },
-   "image": {
-    "file": "images/santarem-amazon-smoke-emergency.jpg",
-    "caption": "The cathedral of Santarém, Pará (2007)",
-    "credit": "Lopmed / Wikimedia Commons, public domain"
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "chad-lake-chad-force-general-arrested",
-   "region": "africa",
-   "where": "Chad",
-   "title": "Chad arrests the deputy commander of the Lake Chad force",
-   "text": "Military intelligence arrested General Brahim Oki Dagache, deputy commander of the Multinational Joint Task Force fighting Boko Haram, on 22 December, without giving a reason. Alwihda Info, citing security sources, says he had criticised Chadian air and drone strikes that may have hit civilians in Miski, in Tibesti, where the army has fought a local self-defence group over gold since October; the government did not answer RFI.",
-   "why": "The arrest touches the regional force against Boko Haram and a little-reported war in Chad's far north.",
-   "evidence": "Carried by Alwihda Info and RFI on 24 December; no Reuters, AP, BBC or Al Jazeera English report found.",
-   "links": [
-    {
-     "outlet": "allAfrica (Alwihda Info, RFI)",
-     "url": "https://fr.allafrica.com/stories/202612240568.html",
-     "lang": "French",
-     "title": "Chad: deputy commander of the MNJTF arrested"
-    }
-   ],
-   "place": {
-    "lon": 17.0,
-    "lat": 20.5,
-    "label": "Miski, Tibesti",
-    "span": 20,
-    "highlight": [
-     "Chad"
-    ],
-    "secondary": [
-     "Libya",
-     "Niger"
-    ],
-    "extra": [
-     {
-      "lon": 14.1,
-      "lat": 13.3,
-      "label": "Lake Chad"
-     }
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "algeria-tebboune-national-dialogue-parties",
-   "region": "mena",
-   "where": "Algeria",
-   "title": "Tebboune opens a closed-door dialogue with 13 parties",
-   "text": "Algeria's president received 13 party leaders on Thursday 24 December, including the opposition RCD, which boycotted the last round in 2024, the FFS, the Islamist MSP and Louisa Hanoune's Workers' Party, to discuss local assemblies' powers, public funding of parties and the national situation. Nothing was announced. The same day Israel's foreign minister told Moroccan media Algeria had become \"an Iranian zone of influence\", which Algerian press read as an Israeli–Moroccan front against Algiers.",
-   "why": "It is the first such opening to the opposition in more than two years, amid tension with Morocco.",
-   "evidence": "Led TSA Algérie on 24 December; not found in Reuters, AFP, BBC or Le Monde.",
-   "links": [
-    {
-     "outlet": "TSA Algérie",
-     "url": "https://www.tsa-algerie.com/tebboune-entame-un-dialogue-politique-pour-consolider-le-front-interieur/",
-     "lang": "French",
-     "title": "Tebboune begins a political dialogue to consolidate the home front"
-    },
-    {
-     "outlet": "TSA Algérie",
-     "url": "https://www.tsa-algerie.com/israel-yair-lapid-sen-prend-a-lalgerie-et-affiche-son-soutien-au-maroc/",
-     "lang": "French",
-     "title": "Israel: Yair Lapid attacks Algeria and backs Morocco"
-    }
-   ],
-   "place": {
-    "lon": 3.06,
-    "lat": 36.75,
-    "label": "Algiers",
-    "span": 20,
-    "highlight": [
-     "Algeria"
-    ],
-    "secondary": [
-     "Morocco"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
   }
  ],
  "business": [
@@ -2570,158 +2075,6 @@
    "published": "2026-12-26T05:41:00Z",
    "updated": "2026-12-26T05:41:00Z",
    "region": "americas"
-  },
-  {
-   "id": "japan-cabinet-record-budget-2027",
-   "region": "asia",
-   "field": "Public finance",
-   "where": "Japan",
-   "title": "Japan adopts a record ¥151.7 trillion budget",
-   "text": "The cabinet on Friday approved a $937bn budget for the year from April, with record sums for defence (¥13.4 trillion) and debt service (¥34.7 trillion) as rates rise; new bonds are held just under ¥40 trillion. Parliament must still pass it.",
-   "links": [
-    {
-     "outlet": "Free Malaysia Today (AFP)",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-govt-approves-record-budget-request-for-fiscal-2027",
-     "title": "Japan govt approves record budget for fiscal 2027"
-    },
-    {
-     "outlet": "Aju Press",
-     "url": "https://www.ajupress.com/view/20261225110645391"
-    }
-   ],
-   "image": {
-    "file": "images/japan-cabinet-record-budget-2027.jpg",
-    "caption": "The National Diet Building in Tokyo (2019)",
-    "credit": "Photo: Kakidai / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "place": {
-    "lon": 139.75,
-    "lat": 35.68,
-    "label": "Tokyo",
-    "span": 12,
-    "highlight": [
-     "Japan"
-    ]
-   }
-  },
-  {
-   "id": "brent-steady-oman-tanker-hit",
-   "region": "world",
-   "field": "Commodities",
-   "where": "Global",
-   "title": "Brent holds near $91 as attacks reach Omani waters",
-   "text": "Brent edged up 0.2% to $90.80 in Thursday's short session after a 3.5% fall, as a projectile hit a tanker off Sohar and Kuwait fired on drones.",
-   "links": [
-    {
-     "outlet": "GlobalOilShock",
-     "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
-     "title": "Brent steady as tanker is hit off Oman and Kuwait engages drones"
-    }
-   ],
-   "line": {
-    "title": "Brent crude, $ a barrel",
-    "unit": "$",
-    "points": [
-     {
-      "x": "18 Dec",
-      "y": 90.02
-     },
-     {
-      "x": "21 Dec",
-      "y": 90.61
-     },
-     {
-      "x": "22 Dec",
-      "y": 93.9
-     },
-     {
-      "x": "23 Dec",
-      "y": 90.65
-     },
-     {
-      "x": "24 Dec",
-      "y": 90.8,
-      "label": "$90.80"
-     }
-    ],
-    "source": "Source: GlobalOilShock (Reuters/Dow Jones data)"
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "place": {
-    "lon": 56.7,
-    "lat": 24.6,
-    "label": "Sohar",
-    "span": 14,
-    "highlight": [
-     "Oman"
-    ],
-    "secondary": [
-     "Iran"
-    ]
-   }
-  },
-  {
-   "id": "colombian-peso-dollar-below-3400",
-   "region": "americas",
-   "field": "Emerging markets",
-   "where": "Colombia",
-   "title": "Dollar falls below 3,400 Colombian pesos",
-   "text": "The dollar closed at 3,387 pesos on Thursday, down 7.7% this year; analysts cite fiscal worries, a possible downgrade and 2027 elections as risks.",
-   "links": [
-    {
-     "outlet": "Portafolio",
-     "url": "https://www.portafolio.co/economia/finanzas/dolar-hoy-en-colombia-fuerte-desplome-lo-ubica-por-debajo-de-los-3-400-asi-avanza-la-cotizacion-de-la-divisa-508994",
-     "lang": "Spanish",
-     "title": "Dollar today in Colombia: sharp fall below 3,400"
-    },
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/24/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-24-de-diciembre/",
-     "lang": "Spanish",
-     "title": "Dollar price in Colombia: closing rate on 24 December"
-    }
-   ],
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "place": {
-    "lon": -74.08,
-    "lat": 4.6,
-    "label": "Bogotá",
-    "span": 10,
-    "highlight": [
-     "Colombia"
-    ]
-   }
-  },
-  {
-   "id": "klingelnberg-take-private-bid",
-   "region": "home",
-   "field": "Companies",
-   "where": "Switzerland",
-   "title": "Klingelnberg jumps 21% on a take-private bid",
-   "text": "The gear-machine maker's shares surged on a CHF 12.50-a-share bid from its anchor shareholders; the SMI ended pre-Christmas trading at 15,090.84.",
-   "links": [
-    {
-     "outlet": "finanzen.ch (AWP)",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-schluss-starker-abschluss-des-vorweihnachtshandels-1036852086",
-     "lang": "German",
-     "title": "Swiss shares close: strong end to pre-Christmas trading"
-    }
-   ],
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "place": {
-    "lon": 8.54,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 4,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
   }
  ],
  "science": [
@@ -2917,141 +2270,6 @@
    "published": "2026-12-26T05:41:00Z",
    "updated": "2026-12-26T05:41:00Z",
    "region": "europe"
-  },
-  {
-   "id": "netherlands-court-bans-meta-glasses",
-   "region": "europe",
-   "field": "Digital policy",
-   "where": "Netherlands · Amsterdam court",
-   "title": "Dutch court bans sales of Meta's smart glasses",
-   "text": "An Amsterdam court ruled on Wednesday that Meta's camera glasses breach privacy because people can be filmed unnoticed, and ordered sales stopped; fines of €100,000 a day start on 18 January. Meta will appeal.",
-   "links": [
-    {
-     "outlet": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
-     "title": "Dutch court orders immediate ban on sale of Meta glasses"
-    }
-   ],
-   "image": {
-    "file": "images/netherlands-court-bans-meta-glasses.jpg",
-    "caption": "Ray-Ban Stories, Meta's first camera glasses, on a table (2021)",
-    "credit": "Photo: cavebear42 / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "place": {
-    "lon": 4.9,
-    "lat": 52.37,
-    "label": "Amsterdam",
-    "span": 5,
-    "highlight": [
-     "Netherlands"
-    ]
-   }
-  },
-  {
-   "id": "global-lakes-degrading-faster-since-2015",
-   "region": "asia",
-   "field": "Environment",
-   "where": "China · Chinese Academy of Sciences",
-   "title": "Satellites show the world's big lakes degrading faster since 2015",
-   "text": "Of 962 large lakes tracked by satellite from 2000 to 2024, 348 changed nutrient state significantly, and 61% of those deteriorated faster after 2015. Peer-reviewed observational study led by the Chinese Academy of Sciences, in *Environmental Science and Ecotechnology*.",
-   "links": [
-    {
-     "outlet": "EurekAlert!",
-     "url": "https://www.eurekalert.org/news-releases/1157242",
-     "title": "Global lakes show accelerating degradation since 2015"
-    }
-   ],
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "place": {
-    "lon": 116.4,
-    "lat": 39.9,
-    "label": "Beijing",
-    "span": 40,
-    "highlight": [
-     "China"
-    ]
-   }
-  },
-  {
-   "id": "perovskite-light-pulse-annealing-modules",
-   "region": "asia",
-   "field": "Energy",
-   "where": "China · NIMTE-CAS",
-   "title": "A 15-second flash of light cures perovskite solar modules",
-   "text": "Chinese researchers cured perovskite solar cells with 15 seconds of light pulses instead of 10–30 minutes in an oven, reaching 21.51% efficiency in a 10 cm² module. Peer-reviewed lab result in *Matter & Light*; durability is untested.",
-   "links": [
-    {
-     "outlet": "EurekAlert!",
-     "url": "https://www.eurekalert.org/news-releases/1157221",
-     "title": "Light-pulse annealing for scalable perovskite modules"
-    }
-   ],
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "place": {
-    "lon": 121.55,
-    "lat": 29.87,
-    "label": "Ningbo",
-    "span": 14,
-    "highlight": [
-     "China"
-    ]
-   }
-  },
-  {
-   "id": "statins-young-high-risk-adults-hong-kong",
-   "region": "asia",
-   "field": "Health",
-   "where": "Hong Kong · University of Hong Kong",
-   "title": "Statins tied to fewer heart events in high-risk adults under 40",
-   "text": "Records of 19,900 Hong Kong adults aged 18–39 showed fewer heart and stroke events over five years among those on statins, with slightly more muscle problems. Observational, not randomised; *Annals of Internal Medicine*.",
-   "links": [
-    {
-     "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-     "title": "Statins may protect high-risk young adults"
-    }
-   ],
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "place": {
-    "lon": 114.17,
-    "lat": 22.3,
-    "label": "Hong Kong",
-    "span": 6,
-    "highlight": [
-     "China"
-    ]
-   }
-  },
-  {
-   "id": "chatbot-dislodges-false-beliefs-29-percent",
-   "region": "americas",
-   "field": "AI",
-   "where": "United States · PNAS Nexus",
-   "title": "Five minutes with a chatbot shook false beliefs in 29% of people",
-   "text": "A five-minute talk with a GPT-4o chatbot dislodged a false belief in 29% of 1,730 US adults, whatever they were told about its source. Peer-reviewed online experiment in *PNAS Nexus*; durability not measured.",
-   "links": [
-    {
-     "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-     "title": "AI chatbot conversations reduce false beliefs"
-    }
-   ],
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "place": {
-    "lon": -98.5,
-    "lat": 39.5,
-    "label": "United States",
-    "span": 40,
-    "highlight": [
-     "United States of America"
-    ]
-   }
   }
  ],
  "roundup": [
@@ -3653,487 +2871,6 @@
    "updated": "2026-12-25T07:12:00Z"
   },
   {
-   "id": "jalisco-writer-freed-novel-case",
-   "region": "americas",
-   "where": "Mexico",
-   "title": "Jalisco frees a novelist charged over his 2013 horror book",
-   "text": "Prosecutors in Jalisco released Sergio Jesús Rodríguez, charged after investigators linked his novel *Expediente Is 34:14* to a femicide in Zapopan; Governor Pablo Lemus said nobody can be prosecuted for writing a novel.",
-   "countries": [
-    "Mexico"
-   ],
-   "links": [
-    {
-     "outlet": "Diario de México",
-     "url": "https://www.diariodemexico.com/mi-nacion/por-libero-fiscalia-jalisco-escritor-sergio-jesus-rodriguez-procesarlo-por-su-novela",
-     "lang": "Spanish",
-     "title": "Why did Jalisco prosecutors free writer Sergio Jesús Rodríguez?"
-    }
-   ],
-   "place": {
-    "lon": -103.35,
-    "lat": 20.67,
-    "label": "Guadalajara",
-    "span": 14,
-    "highlight": [
-     "Mexico"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "poland-intercepts-russian-su24-baltic",
-   "region": "europe",
-   "where": "Poland · Baltic",
-   "title": "Polish jets intercept a Russian spy plane over the Baltic",
-   "text": "Two Polish fighters intercepted a Russian Su-24MR reconnaissance jet flying with its transponder off about 70 km north of Koszalin on Thursday; Poland says its airspace was not breached.",
-   "countries": [
-    "Poland"
-   ],
-   "links": [
-    {
-     "outlet": "LRT",
-     "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3154079/lenkijos-naikintuvai-virs-baltijos-juros-pereme-rusu-zvalgybini-lektuva",
-     "lang": "Lithuanian",
-     "title": "Polish fighters intercept Russian reconnaissance plane over the Baltic"
-    }
-   ],
-   "place": {
-    "lon": 16.2,
-    "lat": 54.6,
-    "label": "Koszalin",
-    "span": 8,
-    "highlight": [
-     "Poland"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "kremlin-rejects-truce-extension",
-   "region": "europe",
-   "where": "Ukraine · Russia",
-   "title": "Kremlin rules out extending the truce, which ends at midnight",
-   "text": "Moscow says it will keep only its three 48-hour pauses, the first ending at 00:01 Moscow time on Saturday, rejecting Kyiv's and Europe's call for a truce to 8 January; each side accuses the other of hundreds of breaches. A Russian armoured push near Orikhiv failed hours before the pause, Ukrainian forces and a pro-war Russian channel said.",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "links": [
-    {
-     "outlet": "LRT",
-     "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3154062/kyjivas-ir-europa-ragina-rusija-pratesti-paliaubas-rusai-jau-skelbia-apie-ju-pazeidimus",
-     "lang": "Lithuanian",
-     "title": "Kyiv and Europe urge Russia to extend truce; Russians already report violations"
-    },
-    {
-     "outlet": "The Moscow Times",
-     "url": "https://ru.themoscowtimes.com/2026/12/24/rossiya-poteryala-70-edinic-tehniki-v-zaporozhe-pri-neudachnoy-popytke-a814968",
-     "lang": "Russian",
-     "title": "Russia lost 70 vehicles in a failed push in Zaporizhzhia"
-    }
-   ],
-   "place": {
-    "lon": 35.78,
-    "lat": 47.56,
-    "label": "Orikhiv",
-    "span": 14,
-    "highlight": [
-     "Ukraine"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "armenia-eu-referendum-2027",
-   "region": "europe",
-   "where": "Armenia",
-   "title": "Armenia will put EU membership to a referendum in 2027",
-   "text": "Nikol Pashinyan told the Eurasian Economic Union summit in St Petersburg on 22 December that Armenians will vote on a new constitution and on joining the EU, by 1 December 2027, after a sharp exchange with Belarus's Lukashenko.",
-   "countries": [
-    "Armenia"
-   ],
-   "links": [
-    {
-     "outlet": "Vedomosti",
-     "url": "https://www.vedomosti.ru/politics/articles/2026/12/23/1423102-kak-pashinyan-i-lukashenko-sporili",
-     "lang": "Russian",
-     "title": "How Pashinyan and Lukashenko argued"
-    }
-   ],
-   "place": {
-    "lon": 44.5,
-    "lat": 40.18,
-    "label": "Yerevan",
-    "span": 8,
-    "highlight": [
-     "Armenia"
-    ],
-    "secondary": [
-     "Azerbaijan",
-     "Georgia"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "mali-fana-bus-fire-18-dead",
-   "region": "africa",
-   "where": "Mali",
-   "title": "Bus fire in Fana kills 18 on the road to Ségou",
-   "text": "A bus fire on the road to Ségou at Fana killed 18 people and injured 22 on 22 December.",
-   "countries": [
-    "Mali"
-   ],
-   "links": [
-    {
-     "outlet": "APA News",
-     "url": "https://fr.apanews.net/news/mali-18-morts-dans-lincendie-dun-bus-a-fana/",
-     "lang": "French",
-     "title": "Mali: 18 dead in a bus fire in Fana"
-    }
-   ],
-   "place": {
-    "lon": -6.95,
-    "lat": 12.77,
-    "label": "Fana",
-    "span": 12,
-    "highlight": [
-     "Mali"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "drc-belgium-complaint-torture-kinshasa",
-   "region": "africa",
-   "where": "DR Congo",
-   "title": "Lawyers ask Belgium to investigate torture near Tshisekedi's residence",
-   "text": "Two lawyers filed a complaint with Belgium's federal prosecutor alleging that more than 30 Congolese are held and tortured near the president's Kinshasa residence, naming his brother Jacques as possibly involved; they stress no guilt is established.",
-   "countries": [
-    "Dem. Rep. Congo"
-   ],
-   "links": [
-    {
-     "outlet": "allAfrica",
-     "url": "https://allafrica.com/stories/202612240134.html",
-     "title": "Africa news roundup, 24 December"
-    }
-   ],
-   "place": {
-    "lon": 15.31,
-    "lat": -4.32,
-    "label": "Kinshasa",
-    "span": 14,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "limpopo-lightning-football-match",
-   "region": "africa",
-   "where": "South Africa",
-   "title": "Lightning kills six at a village football match in Limpopo",
-   "text": "Lightning struck a village football match at Raphahlelo on Wednesday, killing six and injuring 11.",
-   "countries": [
-    "South Africa"
-   ],
-   "links": [
-    {
-     "outlet": "allAfrica",
-     "url": "https://allafrica.com/stories/202612240134.html",
-     "title": "Africa news roundup, 24 December"
-    }
-   ],
-   "place": {
-    "lon": 29.9,
-    "lat": -23.9,
-    "label": "Limpopo",
-    "span": 12,
-    "highlight": [
-     "South Africa"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "turkey-gurlek-constitutional-court-kahraman",
-   "region": "mena",
-   "where": "Turkey",
-   "title": "Justice minister clashes with top court over jailed Gezi defendant",
-   "text": "Justice Minister Akın Gürlek says a court complied with the Constitutional Court by refusing Tayfun Kahraman a retrial for a third time; legal scholars say he is undermining the top court. Kahraman, jailed since 2022 and ill with multiple sclerosis, has appealed: \"Don't let them kill me.\"",
-   "countries": [
-    "Turkey"
-   ],
-   "links": [
-    {
-     "outlet": "Cumhuriyet",
-     "url": "https://www.cumhuriyet.com.tr/turkiye/akin-gurlek-in-aym-nin-tayfun-kahraman-a-iliskin-aciklamalari-tartisma-yaratti-2567891",
-     "lang": "Turkish",
-     "title": "Gürlek's remarks on the Constitutional Court and Tayfun Kahraman spark debate"
-    }
-   ],
-   "place": {
-    "lon": 28.98,
-    "lat": 41.01,
-    "label": "Istanbul",
-    "span": 14,
-    "highlight": [
-     "Turkey"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "turkey-kaan-prototype-pension-delay",
-   "region": "mena",
-   "where": "Turkey",
-   "title": "Turkey flies its first production KAAN fighter as a pension rise slips",
-   "text": "The first production KAAN fighter flew on Thursday as parliament recessed without the promised pension payment.",
-   "countries": [
-    "Turkey"
-   ],
-   "links": [
-    {
-     "outlet": "Yeni Ankara",
-     "url": "https://www.yeniankara.com.tr/guncel/24-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-iste-tum-carpici-gelismeler-195022",
-     "lang": "Turkish",
-     "title": "What happened in Turkey and the world on 24 December 2026"
-    }
-   ],
-   "place": {
-    "lon": 32.85,
-    "lat": 39.93,
-    "label": "Ankara",
-    "span": 14,
-    "highlight": [
-     "Turkey"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "hezbollah-christmas-protest-pause",
-   "region": "mena",
-   "where": "Lebanon",
-   "title": "Hezbollah pauses its protests for two days over Christmas",
-   "text": "Hezbollah confirmed a two-day truce in its street campaign for Christmas, after a day of road blockades across the country earlier in the week.",
-   "countries": [
-    "Lebanon"
-   ],
-   "links": [
-    {
-     "outlet": "L'Orient-Le Jour",
-     "url": "https://lorientlejour.com/article/1558794/le-hezbollah-confirme-une-treve-de-deux-jours-a-loccasion-de-noel.html",
-     "lang": "French",
-     "title": "Hezbollah confirms a two-day truce for Christmas"
-    }
-   ],
-   "place": {
-    "lon": 35.5,
-    "lat": 33.89,
-    "label": "Beirut",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "houthi-claims-yanbu-riyadh-energy-strikes",
-   "region": "mena",
-   "where": "Yemen · Saudi Arabia",
-   "title": "Houthis claim hits on Yanbu refinery; Riyadh says it intercepted them",
-   "text": "The Houthis say they struck the Yanbu refinery and a Riyadh power station on Thursday; Saudi Arabia says it downed four drones and a missile. ACLED counts at least 13,000 killed in Yemen this year, against 3,000 in 2025, as Saudi Arabia's defence minister visits Beijing.",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera English",
-     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
-     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites"
-    },
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/24/saudi-defence-minister-visits-china-as-houthi-attacks-intensify/",
-     "title": "Saudi defence minister visits China as Houthi attacks intensify"
-    }
-   ],
-   "place": {
-    "lon": 38.06,
-    "lat": 24.09,
-    "label": "Yanbu",
-    "span": 20,
-    "highlight": [
-     "Saudi Arabia",
-     "Yemen"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "jurf-al-sakhar-drone-strike-kataib-hezbollah-vehicles",
-   "region": "mena",
-   "where": "Iraq",
-   "title": "Pro-Iran cleric calls Iraq's prime minister illegitimate",
-   "text": "After a deadly attack on Kataib Hezbollah vehicles at Jurf al-Sakhar, cleric Mohsen Araki declared Prime Minister Ali al-Zaidi illegitimate and urged soldiers to disobey him; militia leader Hadi al-Amiri accused Washington of seeking civil war.",
-   "whats_new": "On Thursday cleric Mohsen Araki declared Prime Minister Zaidi illegitimate and urged soldiers to disobey orders.",
-   "countries": [
-    "Iraq"
-   ],
-   "links": [
-    {
-     "outlet": "Iran International",
-     "url": "https://www.iranintl.com/en/202612240127",
-     "title": "Iraq's militia crackdown turns into political crisis"
-    }
-   ],
-   "place": {
-    "lon": 44.07,
-    "lat": 32.88,
-    "label": "Jurf al-Sakhar",
-    "span": 10,
-    "highlight": [
-     "Iraq"
-    ]
-   },
-   "published": "2026-12-24T23:07:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "pakistan-defence-production-bill-passes",
-   "region": "asia",
-   "where": "Pakistan",
-   "title": "Pakistan opens its state arms industry to private investors",
-   "text": "The National Assembly passed a bill corporatising state arms factories and opening them to private investors.",
-   "countries": [
-    "Pakistan"
-   ],
-   "links": [
-    {
-     "outlet": "Dawn",
-     "url": "https://www.dawn.com/news/2053407/defence-production-bill-sails-through-national-assembly",
-     "title": "Defence production bill sails through National Assembly"
-    }
-   ],
-   "place": {
-    "lon": 73.05,
-    "lat": 33.69,
-    "label": "Islamabad",
-    "span": 14,
-    "highlight": [
-     "Pakistan"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "anwar-claims-majority-after-umno-exit",
-   "region": "asia",
-   "where": "Malaysia",
-   "title": "Anwar says he keeps a majority after UMNO's exit",
-   "text": "Anwar Ibrahim says he still commands 126 of 222 MPs after UMNO quit his coalition, and rejects an early election.",
-   "countries": [
-    "Malaysia"
-   ],
-   "links": [
-    {
-     "outlet": "Newswav",
-     "url": "https://newswav.com/article/anwar-awaits-resignation-letters-from-bn-ministers-before-deciding-on-cabin-A2612_6oSFMG",
-     "title": "Anwar awaits resignation letters from BN ministers before deciding on cabinet"
-    }
-   ],
-   "place": {
-    "lon": 101.69,
-    "lat": 3.14,
-    "label": "Kuala Lumpur",
-    "span": 12,
-    "highlight": [
-     "Malaysia"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "tasmania-bicheno-boat-five-dead",
-   "region": "oceania",
-   "where": "Australia",
-   "title": "Five die, three of them children, in Tasmania boating accident",
-   "text": "Three children and two brothers died after their boat overturned while checking cray pots off Bicheno on 23 December, Tasmania's worst recreational boating accident since 1999; the boat carried life jackets.",
-   "countries": [
-    "Australia"
-   ],
-   "links": [
-    {
-     "outlet": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
-     "title": "Two more bodies found after Bicheno boating accident"
-    }
-   ],
-   "place": {
-    "lon": 148.3,
-    "lat": -41.87,
-    "label": "Bicheno",
-    "span": 8,
-    "highlight": [
-     "Australia"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "fiji-election-referendum-february-3",
-   "region": "oceania",
-   "where": "Fiji",
-   "title": "Fiji sets its election and a constitution vote for 3 February",
-   "text": "Writs issued on 21 December call a general election and a referendum on replacing the 2013 constitution on the same day, Wednesday 3 February.",
-   "countries": [
-    "Fiji"
-   ],
-   "links": [
-    {
-     "outlet": "Free Malaysia Today (Reuters)",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/22/fiji-set-for-general-election-constitution-referendum-on-feb-3",
-     "title": "Fiji set for general election, constitution referendum on Feb 3"
-    }
-   ],
-   "place": {
-    "lon": 178.44,
-    "lat": -18.14,
-    "label": "Suva",
-    "span": 8,
-    "highlight": [
-     "Fiji"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
    "id": "bangladesh-hasina-return-announced-dhaka-dismisses",
    "region": "asia",
    "where": "Bangladesh",
@@ -4278,8 +3015,8 @@
    "countries": [
     "India"
    ],
-   "title": "Blast in an illegal coal mine in Meghalaya kills eight workers from Assam",
-   "text": "At least eight men from Assam's Darrang district died on Friday 25 December in an explosion in an illegal rat-hole coal mine near Thangsko, East Jaintia Hills; several more are reported trapped. The district's deputy commissioner confirmed the blast and described the mine as illegal.",
+   "title": "Meghalaya coal-mine blast toll rises to 10 Assam workers, more feared trapped",
+   "text": "Ten men from Assam's Darrang, Dhubri and South Salmara-Mankachar districts have died in Friday 25 December's explosion in an illegal rat-hole coal mine at Thlangmoui, East Jaintia Hills; Assam police say several more are feared trapped. Preliminary reports point to burns, and Meghalaya has not yet confirmed the dead's identities. Assam's chief minister asked Meghalaya to ensure compensation for the families.",
    "links": [
     {
      "outlet": "The Business Standard (Bangladesh)",
@@ -4290,6 +3027,11 @@
      "outlet": "The Wire",
      "url": "https://m.thewire.in/article/labour/eight-assam-workers-killed-in-illegal-meghalaya-rat-hole-mine-blast-sparks-fresh-questions-over-enforcement",
      "title": "Eight Assam workers killed in illegal Meghalaya rat-hole mine blast"
+    },
+    {
+     "outlet": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/assam-workers-toll-in-meghalaya-coal-mine-blast-rises-to-10-more-feared-trapped-4268514",
+     "title": "Assam workers' toll in Meghalaya coal mine blast rises to 10, more feared trapped"
     }
    ],
    "place": {
@@ -4302,7 +3044,7 @@
     ]
    },
    "published": "2026-12-26T09:07:00Z",
-   "updated": "2026-12-26T09:07:00Z"
+   "updated": "2026-12-26T18:07:00Z"
   },
   {
    "id": "maldives-christmas-circular-withdrawn",
@@ -4364,6 +3106,34 @@
    },
    "published": "2026-12-26T10:07:00Z",
    "updated": "2026-12-26T10:07:00Z"
+  },
+  {
+   "id": "cote-divoire-court-suspends-pdci-activities",
+   "where": "Côte d'Ivoire",
+   "region": "africa",
+   "countries": [
+    "Côte d'Ivoire"
+   ],
+   "title": "Ivorian court suspends the opposition PDCI's activities a week after voiding Thiam's election",
+   "text": "An Abidjan court ruled on Thursday 24 December that the PDCI-RDA, one of Côte d'Ivoire's main opposition parties, must suspend its political activities until a final ruling on who leads it, party lawyers told RFI. It follows the 17 December annulment of Tidjane Thiam's election as party president, which questioned his nationality; the party backs Thiam, who is abroad, and says it will appeal.",
+   "links": [
+    {
+     "outlet": "3news",
+     "url": "https://3news.com/news/world/cote-divoire-court-suspends-pdci",
+     "title": "Ivorian court suspends the political activities of opposition party PDCI"
+    }
+   ],
+   "place": {
+    "lon": -4.02,
+    "lat": 5.35,
+    "label": "Abidjan",
+    "span": 8,
+    "highlight": [
+     "Côte d'Ivoire"
+    ]
+   },
+   "published": "2026-12-26T18:07:00Z",
+   "updated": "2026-12-26T18:07:00Z"
   }
  ],
  "swiss": [
