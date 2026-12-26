@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T05:42:59Z",
+ "updated": "2026-12-26T05:41:04Z",
  "editions": [
+  {
+   "date": "2026-12-26",
+   "date_long": "Saturday 26 December 2026",
+   "headlines": [
+    "Missiles hit Kyiv as the Christmas truce ends; 11 hurt",
+    "Paraguay declares a climate catastrophe amid El Niño floods",
+    "Finland says it downed a Russian cruise missile"
+   ],
+   "json": "2026-12-26/briefing.json",
+   "pdf": "2026-12-26/World Synthesis 2026-12-26.pdf"
+  },
   {
    "date": "2026-12-25",
    "date_long": "Friday 25 December 2026",
@@ -159,12 +170,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-26T03:35:00Z",
+  "updated": "2026-12-26T05:41:00Z",
   "stories": 23,
   "headlines": [
-   "Sudan says drones from Ethiopia hit Gedaref as Abiy warns the RSF off the border",
-   "Washington says Tehran is lying about mines as Israel reportedly readies Iran targets",
-   "Hasina says she will return to Bangladesh on Monday 28 December; Dhaka vows to stop her"
+   "Russian missiles hit Kyiv as the Christmas truce ends, cutting water across the city",
+   "Paraguay declares a climate catastrophe as El Niño rains kill hundreds across South America",
+   "Finland says the object it shot down was a Russian cruise missile"
   ]
  }
 }

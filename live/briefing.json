@@ -4,10 +4,869 @@
   "tagline": "A live reading of the world press, in its own languages",
   "date_long": "Live",
   "edition_label": "Live",
-  "paper": "2026-12-25",
-  "updated": "2026-12-26T03:35:00Z"
+  "paper": "2026-12-26",
+  "updated": "2026-12-26T05:41:00Z"
  },
  "stories": [
+  {
+   "id": "kyiv-missile-strike-eve-of-holiday-truce",
+   "score": 31,
+   "kicker": "Europe · Ukraine war",
+   "status": "Truce over",
+   "title": "Russian missiles hit Kyiv as the Christmas truce ends, cutting water across the city",
+   "dek": "The first of three holiday pauses ended in a ballistic attack; Europe wants one unbroken truce, Moscow says nobody asked.",
+   "whats_new": "Just after the truce ended on Friday night, 25 December, ballistic missiles struck Kyiv, injuring at least 11 people and cutting water on the left bank.",
+   "facts": [
+    "The first of three US-brokered holiday truces ended late on Friday 25 December, and within about an hour ballistic missiles struck Kyiv. At least 11 people were hurt in a five-storey block in the Desnianskyi district, and Mayor Vitali Klitschko said water was cut on the left bank; more than 2,100 buildings were already without heating. In Zaporizhzhia region a drone hit a car of civilians fleeing the front, killing a woman, a Ukrainian brigade said.",
+    "European leaders want one continuous ceasefire to 8 January; the Kremlin says it has had no concrete proposal. Putin also ordered 286,000 conscripts called up in 2027, 25,000 more than this year."
+   ],
+   "views": [
+    {
+     "who": "Ukrainian press (Kyiv Independent):",
+     "view": "Trump's peace push lets Moscow keep striking between pauses.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/how-trumps-ukraine-peace-push-gave-russia-more-room-to-wage-war/",
+       "title": "How Trump's Ukraine peace push gave Russia more room to wage war"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russian-attacks-kill-at-least-15-injure-66-across-ukraine-as-mass-attack-continues-ahead-of-christmas-ceasefire/",
+       "title": "Russian attacks kill at least 15, injure 66 across Ukraine ahead of Christmas ceasefire"
+      }
+     ]
+    },
+    {
+     "who": "Pro-Kremlin press (Komsomolskaya Pravda):",
+     "view": "the pause was Putin's order; Ukraine attacked Rostov just before it.",
+     "links": [
+      {
+       "outlet": "Komsomolskaya Pravda (via news.mail.ru)",
+       "url": "https://news.mail.ru/svo/73593244/",
+       "title": "Christmas truce: what is known",
+       "lang": "Russian"
+      }
+     ]
+    },
+    {
+     "who": "Russian exile press (The Moscow Times):",
+     "view": "at least 350 conscripts have been killed since 2022, despite official denials.",
+     "links": [
+      {
+       "outlet": "The Moscow Times",
+       "url": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+       "title": "Putin orders conscription of 286,000 new recruits in 2027"
+      }
+     ]
+    },
+    {
+     "who": "European leaders (via AFP):",
+     "view": "want an unbroken truce to Orthodox Christmas.",
+     "links": [
+      {
+       "outlet": "World Today Journal (Ukrinform, AFP)",
+       "url": "https://world-today-journal.com/kyiv-struck-ballistic-attacks-christmas-truce-ended-11-injured/",
+       "title": "Kyiv struck by ballistic attacks after Christmas truce ended, 11 injured"
+      }
+     ]
+    },
+    {
+     "who": "Hong Kong press (SCMP, opinion):",
+     "view": "the pauses are unlikely to bring lasting peace.",
+     "links": [
+      {
+       "outlet": "South China Morning Post",
+       "url": "https://scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball",
+       "title": "Christmas Day truce set for Ukraine war: will both sides play ball?"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "World Today Journal (Ukrinform, AFP)",
+     "url": "https://world-today-journal.com/kyiv-struck-ballistic-attacks-christmas-truce-ended-11-injured/",
+     "title": "Kyiv struck by ballistic attacks after Christmas truce ended, 11 injured"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+     "title": "Zelenskyy calls for truce extension as Russia reports violations"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+     "title": "Putin orders conscription of 286,000 new recruits in 2027"
+    },
+    {
+     "outlet": "NV (New Voice of Ukraine)",
+     "url": "https://english.nv.ua/nation/over-2-100-kyiv-buildings-left-without-heat-after-russian-strikes-50670871.html",
+     "title": "Over 2,100 Kyiv buildings left without heat after Russian strikes"
+    }
+   ],
+   "place": {
+    "lon": 30.52,
+    "lat": 50.45,
+    "label": "Kyiv",
+    "span": 14,
+    "highlight": [
+     "Ukraine"
+    ],
+    "secondary": [
+     "Russia"
+    ],
+    "extra": [
+     {
+      "lon": 35.14,
+      "lat": 47.84,
+      "label": "Zaporizhzhia"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "11",
+     "label": "hurt in Kyiv after the truce ended"
+    },
+    {
+     "value": "2,100+",
+     "label": "Kyiv blocks still without heating"
+    },
+    {
+     "value": "286,000",
+     "label": "conscripts ordered for 2027"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "14 Dec",
+     "text": "Moscow agrees to three holiday pauses"
+    },
+    {
+     "date": "23 Dec",
+     "text": "80+ missiles, 200+ drones hit Ukraine"
+    },
+    {
+     "date": "24–25 Dec",
+     "text": "First 48-hour pause holds, with breaches alleged"
+    },
+    {
+     "date": "25 Dec, late",
+     "text": "Missiles strike Kyiv within an hour of its end"
+    },
+    {
+     "date": "31 Dec–2 Jan",
+     "text": "Second pause planned"
+    },
+    {
+     "date": "6–8 Jan",
+     "text": "Orthodox Christmas pause planned"
+    }
+   ],
+   "image": {
+    "file": "images/kyiv-strike-after-christmas-truce.jpg",
+    "caption": "The end of Lisovyi Avenue in Kyiv's Desnianskyi district (2009)",
+    "credit": "AnatolyPm / Wikimedia Commons, public domain"
+   },
+   "contrast": [
+    {
+     "who": "Kremlin",
+     "says": "Putin has stopped all fire; any Ukrainian breach gets an immediate, massive reply"
+    },
+    {
+     "who": "Zelensky",
+     "says": "Russia struck right up to the truce; Ukraine will answer any violation in kind"
+    }
+   ],
+   "published": "2026-12-23T05:48:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "updates": [
+    {
+     "time": "2026-12-26T00:07:00Z",
+     "text": "On Friday night 25 December, about an hour after the truce ended at 23:00 Kyiv time, Russia fired ballistic missiles at Kyiv, and the mayor said an infrastructure facility was hit."
+    },
+    {
+     "time": "2026-12-25T23:07:00Z",
+     "text": "On Friday evening 25 December the 48-hour Christmas truce ended, with no major strikes reported at its close."
+    },
+    {
+     "time": "2026-12-24T23:07:00Z",
+     "text": "On Thursday 24 December Zelensky proposed extending the holiday truces to 7 January, while Russia accused Ukraine of hundreds of breaches."
+    },
+    {
+     "time": "2026-12-24T05:44:00Z",
+     "text": "The truce began at 23:01 Kyiv time on Wednesday; by early Thursday neither side had reported a major breach."
+    },
+    {
+     "time": "2026-12-24T02:08:00Z",
+     "text": "At 23:01 Kyiv time on Wednesday the first holiday truce began, and no violations had been reported by Thursday morning."
+    },
+    {
+     "time": "2026-12-23T22:07:00Z",
+     "text": "On Wednesday, Ukrainian officials said Russian strikes had killed at least 15 people and injured 66 across Ukraine, as the first holiday truce neared."
+    },
+    {
+     "time": "2026-12-23T16:07:00Z",
+     "text": "On Wednesday, Ukrainian officials said the toll from the strikes had risen to at least 10 dead, seven of them in Zaporizhzhia."
+    },
+    {
+     "time": "2026-12-23T12:49:00Z",
+     "text": "On Wednesday, the attack on Kyiv went on into the afternoon; the toll rose to two dead and at least 21 injured."
+    }
+   ],
+   "region": "europe"
+  },
+  {
+   "id": "paraguay-climate-catastrophe-river-record",
+   "score": 28,
+   "kicker": "South America · El Niño",
+   "status": "Developing",
+   "title": "Paraguay declares a climate catastrophe as El Niño rains kill hundreds across South America",
+   "dek": "With the Paraguay River near its 1983 record and 210,000 people affected, forecasters expect the worst of El Niño early in 2027.",
+   "facts": [
+    "Paraguay's president, Pedro Alliana, declared a 120-day \"climate catastrophe\" nationwide on 23 December. Floods since 8 December have killed at least 26 people and affected about 210,000; more than 11,000 families are in shelters around Asunción. The Paraguay River stood near 8.9 m, close to its 1983 record, and is still rising.",
+    "Paraguay is one of several countries hit by El Niño rains. In Peru, a mudslide on the Interoceánica highway at San Gabán has killed at least 54, with about 60 missing; Ecuador counts 88 dead. PAHO expects the worst health effects in 2027."
+   ],
+   "views": [
+    {
+     "who": "Paraguay's government (via RTVC):",
+     "view": "says the decree is not a state of exception and takes away no rights.",
+     "links": [
+      {
+       "outlet": "RTVC Noticias",
+       "url": "https://www.rtvcnoticias.com/internacional/inundaciones-en-paraguay-dejan-24-fallecidos-y-mas-de-160000-afectados",
+       "title": "Floods in Paraguay leave 24 dead and more than 160,000 affected",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Paraguayan commentators (ABC Color, TuNota):",
+     "view": "the declaration mainly seeks foreign aid after weak prevention.",
+     "links": [
+      {
+       "outlet": "ABC Color",
+       "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
+       "title": "Government declares climate catastrophe over storm and Paraguay River rise",
+       "lang": "Spanish"
+      },
+      {
+       "outlet": "TuNota",
+       "url": "https://www.tunota.com/mundo/paraguay-declara-catastrofe-reacciones-y-temor-por-lo-que-viene-2026-12-23",
+       "title": "Paraguay declares catastrophe: reactions and fear of what is coming",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Peruvian officials (via Primicias):",
+     "view": "more deaths are possible at San Gabán, the transport minister warns.",
+     "links": [
+      {
+       "outlet": "Primicias (Ecuador)",
+       "url": "https://www.primicias.ec/internacional/deslizamiento-tierra-peru-muertos-desaparecidos-fenomeno-elnino-140115/",
+       "title": "Peru landslide: dead and missing as El Niño rains continue",
+       "lang": "Spanish"
+      },
+      {
+       "outlet": "O Povo (Brazil)",
+       "url": "https://www.opovo.com.br/noticias/mundo/2026/12/23/sobe-para-54-o-numero-de-mortos-apos-avalanche-de-lama-causada-pelo-el-nino-no-peru.html",
+       "title": "Death toll rises to 54 after El Niño mudslide in Peru",
+       "lang": "Portuguese"
+      }
+     ]
+    }
+   ],
+   "connection": {
+    "words": "hit by El Niño rains",
+    "note": "Reports on each country link its rains to the same El Niño, the warming of the tropical Pacific: Euronews for Paraguay's floods, Teleamazonas for the rains that have killed 88 people in Ecuador.",
+    "to": [
+     "ecuador-el-nino-rains-88-dead"
+    ],
+    "links": [
+     {
+      "outlet": "Euronews",
+      "url": "https://es.euronews.com/2026/12/23/paraguay-declara-catastrofe-climatica-inundaciones-vinculadas-el-nino",
+      "lang": "Spanish"
+     },
+     {
+      "outlet": "Teleamazonas",
+      "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/fenomeno-nino-fallecidos-desaparecidos-ecuador-diciembre-136792/",
+      "lang": "Spanish"
+     }
+    ]
+   },
+   "links": [
+    {
+     "outlet": "ABC Color",
+     "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
+     "title": "Government declares climate catastrophe over storm and Paraguay River rise",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/el-nino-golpea-a-america-latina-al-cierre-de-2026-estos-cinco-paises-ya-suman-mas-de-200-muertos/",
+     "title": "El Niño hits Latin America: five countries pass 200 deaths",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Primicias (Ecuador)",
+     "url": "https://www.primicias.ec/internacional/deslizamiento-tierra-peru-muertos-desaparecidos-fenomeno-elnino-140115/",
+     "title": "Peru landslide: dead and missing as El Niño rains continue",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Extra (Ecuador)",
+     "url": "https://www.extra.ec/noticia/ecuador/lluvias-ecuador-dejan-88-fallecidos-354-000-personas-impactadas-171696.html",
+     "title": "Rains in Ecuador leave 88 dead and more than 354,000 people affected",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -57.6,
+    "lat": -25.3,
+    "label": "Asunción",
+    "span": 30,
+    "highlight": [
+     "Paraguay"
+    ],
+    "secondary": [
+     "Peru",
+     "Ecuador"
+    ],
+    "extra": [
+     {
+      "lon": -70.4,
+      "lat": -13.4,
+      "label": "San Gabán"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Deaths in El Niño rains, Dec 2026",
+    "bars": [
+     {
+      "label": "Ecuador",
+      "value": 88
+     },
+     {
+      "label": "Peru (San Gabán)",
+      "value": 54
+     },
+     {
+      "label": "Paraguay",
+      "value": 26,
+      "highlight": true
+     }
+    ],
+    "source": "Source: Ecuador risk agency via Extra; COER via O Povo; Paraguay government via ABC Color"
+   },
+   "image": {
+    "file": "images/paraguay-climate-catastrophe-river-record.jpg",
+    "caption": "The deep-water port on the Paraguay River at Asunción (1997)",
+    "credit": "Shereth / Wikimedia Commons, CC BY-SA 2.5"
+   },
+   "published": "2026-12-25T14:08:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
+  {
+   "id": "finland-downed-object-russian-cruise-missile",
+   "score": 27,
+   "kicker": "Europe · Finland and Russia",
+   "status": "Developing",
+   "title": "Finland says the object it shot down was a Russian cruise missile",
+   "facts": [
+    "President Alexander Stubb said on 25 December that the object Finnish jets shot down near Pihtipudas two days earlier was \"highly likely\" a Russian Kh-101 cruise missile with a warhead. It spent about 35 minutes in Finnish airspace and hurt nobody; Stubb saw no sign Finland was targeted, and Russia's ambassador was summoned. It is thought to be Finland's first shoot-down over its own soil since 1944."
+   ],
+   "views": [
+    {
+     "who": "Finnish officials:",
+     "view": "the identification is not final and the country faces no direct threat.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+       "title": "Finland says it likely shot down an armed Russian cruise missile"
+      }
+     ]
+    },
+    {
+     "who": "Kremlin:",
+     "view": "will not comment until an investigation is complete.",
+     "links": [
+      {
+       "outlet": "Baltimore Sun (AP)",
+       "url": "https://www.baltimoresun.com/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+       "title": "Finnish president says downed object was likely a Russian cruise missile"
+      }
+     ]
+    },
+    {
+     "who": "Russian parliament (via Kyiv Post):",
+     "view": "new units are forming in the Leningrad district to cover the Finnish border.",
+     "links": [
+      {
+       "outlet": "Kyiv Post",
+       "url": "https://www.kyivpost.com/post/93955",
+       "title": "Putin orders conscription of 286,000 recruits in 2027"
+      }
+     ]
+    }
+   ],
+   "contrast": [
+    {
+     "who": "Finland",
+     "says": "The object was highly likely an armed Russian cruise missile"
+    },
+    {
+     "who": "Kremlin",
+     "says": "Will say nothing until an investigation is finished"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+     "title": "Finland says it likely shot down an armed Russian cruise missile"
+    },
+    {
+     "outlet": "Baltimore Sun (AP)",
+     "url": "https://www.baltimoresun.com/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+     "title": "Finnish president says downed object was likely a Russian cruise missile"
+    },
+    {
+     "outlet": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93955",
+     "title": "Putin orders conscription of 286,000 recruits in 2027"
+    }
+   ],
+   "place": {
+    "lon": 25.6,
+    "lat": 63.4,
+    "label": "Pihtipudas",
+    "span": 12,
+    "highlight": [
+     "Finland"
+    ],
+    "secondary": [
+     "Russia"
+    ],
+    "extra": [
+     {
+      "lon": 30.3,
+      "lat": 59.94,
+      "label": "St Petersburg"
+     }
+    ]
+   },
+   "image": {
+    "file": "images/finland-downed-object-russian-cruise-missile.jpg",
+    "caption": "Pihtipudas Church in central Finland (2010)",
+    "credit": "Eljas Waltari / Wikimedia Commons, CC BY 3.0"
+   },
+   "published": "2026-12-25T19:07:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "europe"
+  },
+  {
+   "id": "chad-lake-province-boko-haram-56-soldiers",
+   "score": 26,
+   "kicker": "Africa · Chad",
+   "status": "New",
+   "title": "Chad's army says Boko Haram killed 56 soldiers near Lake Chad",
+   "facts": [
+    "Chad's army says 56 soldiers were killed and 145 wounded when Boko Haram attacked a position at Ligui 3, in Lake Province, on 24 December, and that more than 200 attackers died in five hours of fighting. A military source had first told AFP of 24 dead. No group has claimed it; France's Emmanuel Macron condemned the attack."
+   ],
+   "views": [
+    {
+     "who": "Chadian army (via Madar):",
+     "view": "says more than 200 attackers died, four of them commanders.",
+     "links": [
+      {
+       "outlet": "Alwihda Info",
+       "url": "https://alwihdainfo.com/attaque-au-tchad-la-france-reaffirme-son-soutien-aux-cotes-du-peuple-tchadien",
+       "title": "Attack in Chad: France reaffirms its support for the Chadian people",
+       "lang": "French"
+      },
+      {
+       "outlet": "Madar",
+       "url": "https://fr.madar.mr/actualites/sahel/chad-army-toll-boko-haram-lake-patrol-attack-56-soldiers-killed-145-wounded-20261226",
+       "title": "Chad: army announces 56 soldiers killed and more than 200 assailants shot",
+       "lang": "French"
+      }
+     ]
+    },
+    {
+     "who": "French government:",
+     "view": "France stands with the bereaved families, Macron says.",
+     "links": [
+      {
+       "outlet": "Alwihda Info",
+       "url": "https://alwihdainfo.com/attaque-au-tchad-la-france-reaffirme-son-soutien-aux-cotes-du-peuple-tchadien",
+       "title": "Attack in Chad: France reaffirms its support for the Chadian people",
+       "lang": "French"
+      }
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "more than 200 attackers died",
+     "note": "Only the Chadian army has given this figure; no independent count and no claim by the attackers have been reported."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/chad-army-toll-boko-haram-lake-patrol-attack-56-soldiers-killed-145-wounded-20261226",
+     "title": "Chad: army announces 56 soldiers killed and more than 200 assailants shot",
+     "lang": "French"
+    },
+    {
+     "outlet": "Alwihda Info",
+     "url": "https://alwihdainfo.com/attaque-au-tchad-la-france-reaffirme-son-soutien-aux-cotes-du-peuple-tchadien",
+     "title": "Attack in Chad: France reaffirms its support for the Chadian people",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": 14.1,
+    "lat": 13.5,
+    "label": "Lake Province",
+    "span": 9,
+    "highlight": [
+     "Chad"
+    ],
+    "secondary": [
+     "Niger",
+     "Nigeria",
+     "Cameroon"
+    ]
+   },
+   "stats": [
+    {
+     "value": "56",
+     "label": "soldiers killed, army says"
+    },
+    {
+     "value": "145",
+     "label": "wounded"
+    }
+   ],
+   "published": "2026-12-26T02:07:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "updates": [
+    {
+     "time": "2026-12-26T02:07:00Z",
+     "text": "On Friday 25 December Chad's army raised the toll from Thursday's attack in Lake Province to 56 soldiers dead and 145 wounded."
+    }
+   ],
+   "region": "africa"
+  },
+  {
+   "id": "bangladesh-fortifies-border-hasina-window",
+   "score": 25,
+   "kicker": "South Asia · Bangladesh",
+   "status": "Return set for Monday",
+   "title": "Hasina names Monday for her return from India; Dhaka vows to stop her",
+   "whats_new": "On Friday 25 December Hasina's Awami League said she will cross at Benapole on Monday 28 December, after the 25–27 window passed without her.",
+   "facts": [
+    "Sheikh Hasina will cross home from India at Benapole on Monday 28 December, her banned Awami League said on Christmas Day. Bangladesh has reinforced the border, governing-party supporters with sticks have marched at Benapole, and Dhaka has halted Indian freight trains through Darshana until 31 December. Hasina, sentenced to death in absentia, has lived in India since 2024; Dhaka wants her extradited, and clashes near Gopalganj last week killed at least nine."
+   ],
+   "views": [
+    {
+     "who": "BNP (The Business Standard):",
+     "view": "she can expect no \"red-carpet welcome\" and must serve her sentence.",
+     "links": [
+      {
+       "outlet": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/hasina-cannot-expect-red-carpet-welcome-if-she-returns-rizvi-1641496",
+       "title": "Hasina cannot expect red-carpet welcome if she returns: Rizvi"
+      }
+     ]
+    },
+    {
+     "who": "Bangladeshi independent press (The Daily Star):",
+     "view": "vigilante patrols and stick marches risk violence.",
+     "links": [
+      {
+       "outlet": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/bangladesh/news/bgb-fortifies-frontier-4369196",
+       "title": "BGB fortifies frontier"
+      }
+     ]
+    },
+    {
+     "who": "India (via Prothom Alo):",
+     "view": "only Dhaka can issue her travel papers; it urges restraint.",
+     "links": [
+      {
+       "outlet": "Prothom Alo",
+       "url": "https://en.prothomalo.com/bangladesh/79qfgbdmc4",
+       "title": "India's foreign ministry on Hasina's travel document"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/bangladesh/news/bgb-fortifies-frontier-4369196",
+     "title": "BGB fortifies frontier"
+    },
+    {
+     "outlet": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455311/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
+     "title": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks"
+    },
+    {
+     "outlet": "ThePrint",
+     "url": "https://theprint.in/diplomacy/victory-day-comeback-didnt-materialise-sheikh-hasina-now-eyes-25-27-december-window-for-bangladesh-return/3133162/",
+     "title": "Victory Day comeback didn't materialise; Hasina now eyes 25–27 December window"
+    }
+   ],
+   "place": {
+    "lon": 88.9,
+    "lat": 23.05,
+    "label": "Benapole",
+    "span": 8,
+    "highlight": [
+     "Bangladesh"
+    ],
+    "secondary": [
+     "India"
+    ]
+   },
+   "stats": [
+    {
+     "value": "28 Dec",
+     "label": "date the Awami League names for her return"
+    },
+    {
+     "value": "9+",
+     "label": "killed in Gopalganj clashes last week"
+    }
+   ],
+   "image": {
+    "file": "images/hasina-vows-return-bangladesh-dec-25-27.jpg",
+    "caption": "Lorries parked on a street in Benapole, the Bangladeshi border town",
+    "credit": "Photo: Diego Tirira / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "published": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "asia"
+  },
+  {
+   "id": "kinshasa-floods-115-dead-binza",
+   "score": 24,
+   "kicker": "Africa · DR Congo",
+   "status": "Developing",
+   "title": "Floods and landslides kill 115 in Kinshasa as cholera fears grow",
+   "facts": [
+    "Rain from 21 to 24 December killed at least 115 people in Kinshasa and left 12 missing, the provincial health division says; three rivers burst their banks across ten health districts and more than 5,600 households are affected. Officials blame unplanned building on slopes and warn that flooded wells could spread cholera."
+   ],
+   "views": [
+    {
+     "who": "Congolese health authorities (via ACP):",
+     "view": "call for water purifiers and rehousing to head off cholera.",
+     "links": [
+      {
+       "outlet": "ACP",
+       "url": "https://acp.cd/urbain/pluies-a-kinshasa-installation-dune-commission-chargee-de-retrouver-les-personnes-portees-disparues/",
+       "title": "Kinshasa rains: commission set up to find the missing",
+       "lang": "French"
+      }
+     ]
+    },
+    {
+     "who": "Mont-Ngafula officials (via La Libre/Belga):",
+     "view": "blame unplanned building on steep slopes.",
+     "links": [
+      {
+       "outlet": "La Libre (Belga)",
+       "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/intemperies-rdc-vingt-personnes-dont-huit-enfants-decedent-dans-des-eboulements-pres-de-kinshasa-7UWZHZW56NC2PGHAMKUDTCBPSM/",
+       "title": "DRC: twenty people, including eight children, die in landslides near Kinshasa",
+       "lang": "French"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "AFREEQUE (from Actualité.cd)",
+     "url": "https://afreeque.com/en/news/heavy-rains-kill-115-and-leave-12-missing-in-kinshasa",
+     "title": "Rains leave 115 dead and 12 missing in Kinshasa"
+    },
+    {
+     "outlet": "SABC News (Reuters)",
+     "url": "https://www.sabcnews.com/sabcnews/floods-kill-115-in-congos-capital-this-week-health-ministry-report/",
+     "title": "Floods kill 115 in Congo's capital this week"
+    },
+    {
+     "outlet": "ACP",
+     "url": "https://acp.cd/urbain/pluies-a-kinshasa-installation-dune-commission-chargee-de-retrouver-les-personnes-portees-disparues/",
+     "title": "Kinshasa rains: commission set up to find the missing",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": 15.28,
+    "lat": -4.38,
+    "label": "Kinshasa",
+    "span": 8,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ]
+   },
+   "chart": {
+    "title": "Deaths by health district",
+    "bars": [
+     {
+      "label": "Binza Météo",
+      "value": 28,
+      "highlight": true
+     },
+     {
+      "label": "Mont-Ngafula 2",
+      "value": 21
+     },
+     {
+      "label": "Binza Ozone",
+      "value": 17
+     },
+     {
+      "label": "Selembao",
+      "value": 13
+     }
+    ],
+    "source": "Source: Kinshasa provincial health division via Actualité.cd"
+   },
+   "published": "2026-12-24T18:07:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "updates": [
+    {
+     "time": "2026-12-24T18:07:00Z",
+     "text": "On the night of Wednesday 23 December the toll jumped from about 20 to 115 dead, with 12 people missing, as rivers flooded at least ten districts."
+    }
+   ],
+   "region": "africa"
+  },
+  {
+   "id": "maaloula-children-aramaic-songs",
+   "kind": "life",
+   "kicker": "Middle East · Syria",
+   "title": "In Maaloula, the songs come before the words",
+   "facts": [
+    "In a narrow room in Maaloula, Syria, about 16 children sing in Aramaic, the language of Jesus. None is older than 14.",
+    "They learn the songs first and the words later. Musa Barkil, 66, a retired health worker, is one of a handful of volunteers who teach them. In the 1980s he had musicians record Aramaic hymns, then asked a poet for simpler songs for children. Many recordings were lost when his mother's home was looted in the war.",
+    "This form of Aramaic survives in three mountain villages, among Muslims as well as Christians; the linguist Werner Arnold puts its speakers at 5,000 to 7,000. One is Abdulghaffar Al Fidda, a car mechanic in Aalen, Germany, who speaks it at home with his four daughters; two of them sang for him about a girl who does not listen."
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
+     "title": "The language of Jesus, on the lips of Syria's children"
+    }
+   ],
+   "place": {
+    "lon": 36.55,
+    "lat": 33.84,
+    "label": "Maaloula",
+    "span": 9,
+    "highlight": [
+     "Syria"
+    ]
+   },
+   "image": {
+    "file": "images/maaloula-children-aramaic-songs.jpg",
+    "caption": "Maaloula seen from the Convent of Saint Thecla, with war damage visible (2025)",
+    "credit": "Ch1pabeck / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "mena"
+  },
+  {
+   "id": "porto-belo-care-home-fire-13-dead",
+   "score": 21,
+   "kicker": "Americas · Brazil",
+   "status": "New",
+   "title": "Care-home fire kills 13 elderly residents in southern Brazil",
+   "facts": [
+    "At least 13 elderly people died when fire swept through the Lírio do Campo care home in Porto Belo, on the coast of Santa Catarina state, on the evening of 25 December. About 20 residents were inside; firefighters from four towns pulled seven out alive. The cause is unknown and police have opened an inquiry."
+   ],
+   "views": [
+    {
+     "who": "Santa Catarina press (NSC Total):",
+     "view": "more than ten engines fought the blaze; firefighters gave no cause.",
+     "links": [
+      {
+       "outlet": "NSC Total",
+       "url": "https://www.nsctotal.com.br/cotidiano/incendio-mata-idosos-em-asilo-de-porto-belo",
+       "title": "Fire kills elderly residents at a care home in Porto Belo",
+       "lang": "Portuguese"
+      }
+     ]
+    },
+    {
+     "who": "Brazilian national press (Metrópoles):",
+     "view": "police sealed off the home for forensic work.",
+     "links": [
+      {
+       "outlet": "Metrópoles",
+       "url": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-deixa-13-mortos-em-porto-belo-litoral-de-sc",
+       "title": "Fire in care home leaves 13 dead in Porto Belo, Santa Catarina coast",
+       "lang": "Portuguese"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "NSC Total",
+     "url": "https://www.nsctotal.com.br/cotidiano/incendio-mata-idosos-em-asilo-de-porto-belo",
+     "title": "Fire kills elderly residents at a care home in Porto Belo",
+     "lang": "Portuguese"
+    },
+    {
+     "outlet": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-deixa-13-mortos-em-porto-belo-litoral-de-sc",
+     "title": "Fire in care home leaves 13 dead in Porto Belo, Santa Catarina coast",
+     "lang": "Portuguese"
+    }
+   ],
+   "place": {
+    "lon": -48.55,
+    "lat": -27.16,
+    "label": "Porto Belo",
+    "span": 7,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "stats": [
+    {
+     "value": "13",
+     "label": "residents killed"
+    },
+    {
+     "value": "7",
+     "label": "rescued alive"
+    }
+   ],
+   "published": "2026-12-26T02:07:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "updates": [
+    {
+     "time": "2026-12-26T02:07:00Z",
+     "text": "On the evening of Friday 25 December a fire at a care home in Porto Belo killed at least 13 elderly residents."
+    }
+   ],
+   "region": "americas"
+  },
   {
    "id": "sudan-ethiopia-border-drones-gedaref",
    "region": "africa",
@@ -133,6 +992,49 @@
    ],
    "published": "2026-12-25T05:42:00Z",
    "updated": "2026-12-25T05:42:00Z"
+  },
+  {
+   "id": "zhangjiagang-barber-tony-trademark",
+   "kind": "life",
+   "region": "asia",
+   "kicker": "East Asia · China",
+   "title": "A small-town barber reads the trademark law",
+   "facts": [
+    "Zhang Meng runs a barbershop with his wife in a small town in Zhangjiagang, eastern China. The sign says Tony, and in 2025 it got them sued.",
+    "A British-registered company, Mei Valley Capital, wanted 50,000 yuan ($7,500), saying the name was too close to a brand called Tony's Salon. Zhang, who has a primary-school education, read the civil code and the trademark law, and joined a chat group of more than 100 people, nearly all of them sued too.",
+    "To show its brand was well known, the company had named five village shops that carried the sign. Zhang asked their owners. One had been offered 500 yuan a year to hang it up. In December the appeal court in Suzhou ruled for Zhang: the lawsuits were a way of making money. \"I just wanted to stand up for myself,\" he said."
+   ],
+   "links": [
+    {
+     "outlet": "Sixth Tone (state)",
+     "url": "https://www.sixthtone.com/news/1019434",
+     "title": "Chinese salon owner wins trademark suit by teaching himself law"
+    },
+    {
+     "outlet": "Red Star News (via ifeng)",
+     "url": "https://news.ifeng.com/c/8yz5MWCIi8t",
+     "lang": "Chinese",
+     "title": "British company sues small-town barbershops over 'Tony' signs; owner with primary schooling studies law and wins"
+    },
+    {
+     "outlet": "HK01",
+     "url": "https://www.hk01.com/熱爆話題/60423863/理髮店招牌標-東尼-遭告侵權-小學學歷店主自學法律-二審勝訴",
+     "lang": "Chinese",
+     "title": "Barber sued over 'Tony' sign teaches himself law and wins on appeal"
+    }
+   ],
+   "place": {
+    "lon": 120.55,
+    "lat": 31.87,
+    "label": "Zhangjiagang",
+    "span": 16,
+    "highlight": [
+     "China"
+    ]
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T03:31:00Z",
+   "no_photo": "The free photo found under the town's name shows a temple, not the barbershop or its street."
   },
   {
    "id": "gulf-tanker-attacks-iraq-halts-basra-pumping",
@@ -289,116 +1191,6 @@
    ]
   },
   {
-   "id": "bangladesh-fortifies-border-hasina-window",
-   "region": "asia",
-   "score": 27,
-   "kicker": "South Asia · Bangladesh",
-   "status": "Return set for Monday",
-   "title": "Hasina says she will return to Bangladesh on Monday 28 December; Dhaka vows to stop her",
-   "facts": [
-    "Exiled former prime minister Sheikh Hasina's Awami League announced on Friday 25 December that she will come home on Monday 28 December by land through the Benapole crossing from India, after the 25–27 December window she had named passed without a move. Bangladesh's border guards have reinforced the frontier, fired two rounds at an Indian drone near Mujibnagar on Wednesday, and a minister announced \"combing operations\" against anyone saying she is coming; thousands of governing-BNP supporters, some with sticks, marched at Benapole.",
-    "Hasina, sentenced to death in her absence, has lived in India since 2024. Prime Minister Tarique Rahman's government says she cannot enter without valid papers and demands that India extradite her as a convict. India says her voluntary return is a separate matter from Dhaka's extradition request, which it is still examining. Clashes last week near Gopalganj between her supporters and security forces killed at least nine people, and analysts quoted by Business Recorder warn a return without extradition could bring new confrontations."
-   ],
-   "views": [
-    {
-     "who": "Bangladeshi government and BNP (TBS):",
-     "view": "BNP's Rizvi says she cannot expect a \"red-carpet welcome\" and must serve her sentence; the information minister calls the campaign a political bluff.",
-     "links": [
-      {
-       "outlet": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/hasina-cannot-expect-red-carpet-welcome-if-she-returns-rizvi-1641496",
-       "title": "Hasina cannot expect red-carpet welcome if she returns: Rizvi"
-      }
-     ]
-    },
-    {
-     "who": "Bangladeshi independent press (The Daily Star):",
-     "view": "the stick marches and vigilante patrols risk violence; the size of the deployment is unverified.",
-     "links": [
-      {
-       "outlet": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/bangladesh/news/bgb-fortifies-frontier-4369196",
-       "title": "BGB fortifies frontier"
-      }
-     ]
-    },
-    {
-     "who": "Indian press (ThePrint):",
-     "view": "the Awami League says a crackdown on its supporters forced the return plan, after a promised December comeback failed.",
-     "links": [
-      {
-       "outlet": "ThePrint",
-       "url": "https://theprint.in/diplomacy/victory-day-comeback-didnt-materialise-sheikh-hasina-now-eyes-25-27-december-window-for-bangladesh-return/3133162/",
-       "title": "Victory Day comeback didn't materialise; Hasina now eyes 25-27 December window"
-      }
-     ]
-    },
-    {
-     "who": "Government of India (via Prothom Alo):",
-     "view": "says only Dhaka can issue her a travel document and urges restraint after deadly shootings at protests in Gopalganj and Madaripur.",
-     "links": [
-      {
-       "outlet": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/79qfgbdmc4",
-       "title": "India's foreign ministry on Hasina's travel document"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The Daily Star",
-     "url": "https://www.thedailystar.net/news/bangladesh/news/bgb-fortifies-frontier-4369196",
-     "title": "BGB fortifies frontier"
-    },
-    {
-     "outlet": "The Daily Star",
-     "url": "https://www.thedailystar.net/news/bangladesh/news/india-wouldnt-want-its-soil-used-destabilise-bangladesh-4369176",
-     "title": "India wouldn't want its soil used to destabilise Bangladesh"
-    },
-    {
-     "outlet": "ThePrint",
-     "url": "https://theprint.in/diplomacy/victory-day-comeback-didnt-materialise-sheikh-hasina-now-eyes-25-27-december-window-for-bangladesh-return/3133162/",
-     "title": "Victory Day comeback didn't materialise; Hasina now eyes 25-27 December window"
-    },
-    {
-     "outlet": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455311/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
-     "title": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks"
-    }
-   ],
-   "place": {
-    "lon": 88.9,
-    "lat": 23.05,
-    "label": "Benapole",
-    "span": 8,
-    "highlight": [
-     "Bangladesh"
-    ],
-    "secondary": [
-     "India"
-    ]
-   },
-   "stats": [
-    {
-     "value": "2,268 km",
-     "label": "of border under about 23 BGB battalions"
-    },
-    {
-     "value": "2",
-     "label": "rounds fired at an Indian drone, 23 Dec"
-    }
-   ],
-   "image": {
-    "file": "images/hasina-vows-return-bangladesh-dec-25-27.jpg",
-    "caption": "Lorries parked on a street in Benapole, the Bangladeshi border town",
-    "credit": "Photo: Diego Tirira / Wikimedia Commons, CC BY-SA 2.0"
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T22:07:00Z",
-   "whats_new": "On Friday 25 December Hasina's Awami League said she will cross at Benapole on Monday 28 December, after the 25–27 window passed without her."
-  },
-  {
    "id": "us-chip-export-bill-china-countermeasures",
    "region": "asia",
    "score": 26,
@@ -513,6 +1305,56 @@
    },
    "published": "2026-12-25T05:42:00Z",
    "updated": "2026-12-25T05:42:00Z"
+  },
+  {
+   "id": "chinakuri-mine-miners-still-underground",
+   "kind": "followup",
+   "followup_of": "west-bengal-chinakuri-coal-mine-blast-dead",
+   "region": "asia",
+   "kicker": "South Asia · India",
+   "title": "About 20 miners are still missing in the flooded Chinakuri mine",
+   "facts": [
+    "By Friday 25 December all 36 bodies brought out of the Chinakuri No. 3 coal mine in West Bengal had been identified by DNA and handed to their families. The explosion there on 13 December killed at least 42 miners. Six of the dead still lie in the flooded deepest part, and about 20 more men are missing. A pump started on Thursday night broke down.",
+    "Several families had refused to take the bodies until Eastern Coalfields, the state company that owns the mine, promised in writing a job for one dependant of each. How many men were below is still in dispute: the official list has 58 names."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "the official list has 58 names",
+     "note": "A miner who survived says about 100 were inside. India's coal minister told parliament there were no more than 58. Families have filed at least three missing-person reports."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Outlook India",
+     "url": "https://www.outlookindia.com/national/bengal-mine-blast-dna-tests-identify-all-36-severely-decomposed-bodies-remains-handed-over-to-families",
+     "title": "DNA tests identify all 36 bodies, remains handed over to families"
+    },
+    {
+     "outlet": "The Wall",
+     "url": "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772",
+     "lang": "Bengali",
+     "title": "Bodies of 36 handed to families after Chinakuri; state pays 2 million rupees in compensation"
+    },
+    {
+     "outlet": "ETV Bharat",
+     "url": "https://etvbharat.com/bn/state/bodies-of-36-workers-identified-through-dna-test-in-chinakuri-coal-mine-disaster-wbs26122505509",
+     "lang": "Bengali",
+     "title": "36 workers identified by DNA; mystery deepens over gaps in the attendance register"
+    }
+   ],
+   "place": {
+    "lon": 86.88,
+    "lat": 23.7,
+    "label": "Chinakuri, near Asansol",
+    "span": 9,
+    "highlight": [
+     "India"
+    ]
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T03:31:00Z",
+   "no_photo": "No free photo of the Chinakuri mine itself was found."
   },
   {
    "id": "gaza-aid-trucks-below-quota",
@@ -716,47 +1558,38 @@
    "whats_new": "On Thursday 24 December evening Trinidad and Tobago said it was withdrawing its diplomats from Havana over fears of a US military intervention."
   },
   {
-   "id": "zhangjiagang-barber-tony-trademark",
+   "id": "nairobi-roundabout-fifty-churches",
    "kind": "life",
-   "region": "asia",
-   "kicker": "East Asia · China",
-   "title": "A small-town barber reads the trademark law",
+   "region": "africa",
+   "kicker": "East Africa · Kenya",
+   "title": "Fifty churches on one Nairobi roundabout",
    "facts": [
-    "Zhang Meng runs a barbershop with his wife in a small town in Zhangjiagang, eastern China. The sign says Tony, and in 2025 it got them sued.",
-    "A British-registered company, Mei Valley Capital, wanted 50,000 yuan ($7,500), saying the name was too close to a brand called Tony's Salon. Zhang, who has a primary-school education, read the civil code and the trademark law, and joined a chat group of more than 100 people, nearly all of them sued too.",
-    "To show its brand was well known, the company had named five village shops that carried the sign. Zhang asked their owners. One had been offered 500 yuan a year to hang it up. In December the appeal court in Suzhou ruled for Zhang: the lawsuits were a way of making money. \"I just wanted to stand up for myself,\" he said."
+    "Evelyne Mwende sells vegetables on a roundabout in Nairobi that is home to about 50 churches, many of them painted iron sheds on an island in busy Waiyaki Way. \"Every church has its own music, but nobody has issues with that,\" she told the BBC.",
+    "Almost 60 households live in between. Now the road is being widened and some churches have already been knocked down. \"We don't have anywhere to go,\" says Alfred Lunganyi, who started his church there five years ago."
    ],
    "links": [
     {
-     "outlet": "Sixth Tone (state)",
-     "url": "https://www.sixthtone.com/news/1019434",
-     "title": "Chinese salon owner wins trademark suit by teaching himself law"
+     "outlet": "BBC News (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/nairobi-roundabout-home-50-churches-000921760.html",
+     "title": "The Nairobi roundabout home to 50 churches"
     },
     {
-     "outlet": "Red Star News (via ifeng)",
-     "url": "https://news.ifeng.com/c/8yz5MWCIi8t",
-     "lang": "Chinese",
-     "title": "British company sues small-town barbershops over 'Tony' signs; owner with primary schooling studies law and wins"
-    },
-    {
-     "outlet": "HK01",
-     "url": "https://www.hk01.com/熱爆話題/60423863/理髮店招牌標-東尼-遭告侵權-小學學歷店主自學法律-二審勝訴",
-     "lang": "Chinese",
-     "title": "Barber sued over 'Tony' sign teaches himself law and wins on appeal"
+     "outlet": "Nation (Kenya)",
+     "url": "https://nation.africa/kenya/counties/nairobi/inside-uthiru-kosovo-roundabout-where-churches-and-homes-jostle-for-space--5671908",
+     "title": "Inside Uthiru 'Kosovo' roundabout where churches and homes jostle for space"
     }
    ],
    "place": {
-    "lon": 120.55,
-    "lat": 31.87,
-    "label": "Zhangjiagang",
-    "span": 16,
+    "lon": 36.7,
+    "lat": -1.265,
+    "label": "Uthiru, Nairobi",
+    "span": 12,
     "highlight": [
-     "China"
+     "Kenya"
     ]
    },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T03:31:00Z",
-   "no_photo": "The free photo found under the town's name shows a temple, not the barbershop or its street."
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T05:42:00Z"
   },
   {
    "id": "putin-patriotic-upbringing-all-ages",
@@ -829,315 +1662,6 @@
    ],
    "published": "2026-12-25T05:42:00Z",
    "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "kyiv-missile-strike-eve-of-holiday-truce",
-   "region": "europe",
-   "score": 31,
-   "kicker": "Europe · Ukraine",
-   "status": "Truce ended",
-   "title": "Russia fires ballistic missiles at Kyiv an hour after the Christmas truce ends",
-   "dek": "Ukraine's capital came under ballistic missile attack on Friday night, within an hour of the end of the first of three planned 48-hour pauses.",
-   "whats_new": "On Friday night 25 December, about an hour after the truce ended at 23:00 Kyiv time, Russia fired ballistic missiles at Kyiv, and the mayor said an infrastructure facility was hit.",
-   "facts": [
-    "The first of three US-brokered holiday truces ended on Friday 25 December at 23:00 Kyiv time. About an hour later Ukraine's Air Force warned of ballistic missiles heading for the capital; Mayor Vitali Klitschko said the city was under ballistic attack and that an infrastructure facility had been hit. Ukrainian authorities had reported no casualties at the time of the first reports, and further warnings were issued for several other regions. Before the end, the BBC had reported no major strikes; Russian state agency TASS, Kommersant, Switzerland's RTS and Germany's Spiegel reported the pause had ended. The next two pauses are planned around the New Year and for 5–7 January. On Thursday Zelensky proposed extending them into one pause until 7 January; the Kremlin's spokesman said no extension had been discussed. Russia's defence ministry accused Ukraine of hundreds of breaches (337 drone launches, it said), which Kyiv had not answered; Ukrainian monitors reported some Russian drones over the front and a strike on Kramatorsk.",
-    "The pause followed almost a day of strikes: more than 80 missiles and 200 drones, Zelensky said. Ukrainian officials put the toll at at least 23 dead and 112 hurt across several cities (AFP's first count was 12), among them six in Kyiv and a mother and her two daughters in Zaporizhzhia; energy, water and heating sites were hit, and the Red Cross's Kyiv offices burned. Just before midnight Ukrainian drones hit Rostov-on-Don, where the governor reported casualties.",
-    "Moscow said Putin ordered all fire stopped and promised a \"massive\" reply to any breach; Zelensky vowed to answer in kind."
-   ],
-   "contrast": [
-    {
-     "who": "Kremlin",
-     "says": "Putin has stopped all fire; any Ukrainian breach gets an immediate, massive reply"
-    },
-    {
-     "who": "Zelensky",
-     "says": "Russia struck right up to the truce; Ukraine will answer any violation in kind"
-    }
-   ],
-   "views": [
-    {
-     "who": "Ukrainian press (Kyiv Independent):",
-     "view": "counts 15 dead and argues Trump's peace push gives Moscow room to fight on between pauses.",
-     "links": [
-      {
-       "outlet": "Kyiv Independent",
-       "url": "https://kyivindependent.com/russian-attacks-kill-at-least-15-injure-66-across-ukraine-as-mass-attack-continues-ahead-of-christmas-ceasefire/",
-       "title": "Russian attacks kill at least 15, injure 66 across Ukraine ahead of Christmas ceasefire"
-      },
-      {
-       "outlet": "Kyiv Independent",
-       "url": "https://kyivindependent.com/how-trumps-ukraine-peace-push-gave-russia-more-room-to-wage-war/",
-       "title": "How Trump's Ukraine peace push gave Russia more room to wage war"
-      }
-     ]
-    },
-    {
-     "who": "Pro-Kremlin press (Komsomolskaya Pravda, 7info):",
-     "view": "presents the truce as Putin's order and stresses a Ukrainian drone attack on Rostov just before it.",
-     "links": [
-      {
-       "outlet": "Komsomolskaya Pravda (via news.mail.ru)",
-       "url": "https://news.mail.ru/svo/73593244/",
-       "lang": "Russian",
-       "title": "Christmas truce: what is known"
-      },
-      {
-       "outlet": "7info",
-       "url": "https://7info.ru/russia/vsu-ustroili-massirovannuyu-ataku-na-rostovskuyu-oblast-pered-peremiriem/",
-       "lang": "Russian",
-       "title": "Ukrainian forces launch massive attack on Rostov region before truce"
-      }
-     ]
-    },
-    {
-     "who": "Russian exile press (Meduza):",
-     "view": "shows Zaporizhzhia, its Dnipro bridges under fire, preparing to live as \"two separate halves\".",
-     "links": [
-      {
-       "outlet": "Meduza",
-       "url": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves",
-       "title": "Zaporizhzhia prepares to function as two separate halves"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Yahoo News (AFP)",
-     "url": "https://www.yahoo.com/news/world/articles/ukraine-reports-ballistic-missile-attacks-230328951.html",
-     "title": "Ukraine reports ballistic missile attacks after Christmas truce ends"
-    },
-    {
-     "outlet": "Shelter (Ukraine)",
-     "url": "https://shelter.in.ua/en/viyna/hodyna-tyshi-pislia-peremyria-rosiia-zavdala-udaru-po-infrastrukturi-kyieva",
-     "title": "An hour of silence after the ceasefire: Russia struck Kyiv's infrastructure"
-    },
-    {
-     "outlet": "Free Malaysia Today (AFP)",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks-2",
-     "title": "Ukraine truce starts after day of massive Russian attacks"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-15-injure-66-across-ukraine-as-mass-attack-continues-ahead-of-christmas-ceasefire/",
-     "title": "Russian attacks kill at least 15, injure 66 across Ukraine"
-    },
-    {
-     "outlet": "Komsomolskaya Pravda (via news.mail.ru)",
-     "url": "https://news.mail.ru/svo/73593244/",
-     "lang": "Russian",
-     "title": "Christmas truce: what is known"
-    },
-    {
-     "outlet": "Hamer Intel",
-     "url": "https://hamerintel.com/data/articles/27460",
-     "title": "Drone sightings after the truce began"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
-     "title": "Zelenskyy calls for truce extension as Russia reports violations"
-    },
-    {
-     "outlet": "ABC News",
-     "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
-     "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins"
-    }
-   ],
-   "place": {
-    "lon": 30.52,
-    "lat": 50.45,
-    "label": "Kyiv",
-    "span": 14,
-    "highlight": [
-     "Ukraine"
-    ],
-    "secondary": [
-     "Russia"
-    ],
-    "extra": [
-     {
-      "lon": 35.14,
-      "lat": 47.84,
-      "label": "Zaporizhzhia"
-     },
-     {
-      "lon": 39.72,
-      "lat": 47.23,
-      "label": "Rostov-on-Don"
-     }
-    ]
-   },
-   "image": {
-    "file": "images/bridge.jpg",
-    "caption": "The Preobrazhensky bridges across the Dnipro at Zaporizhzhia, from the air (2016)",
-    "credit": "Photo: Anatoliy Volkov / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "stats": [
-    {
-     "value": "80+ / 200+",
-     "label": "missiles and drones in the last barrage, Zelensky says"
-    },
-    {
-     "value": "48 h",
-     "label": "first pause, to the end of 25 Dec"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "14 Dec",
-     "text": "Moscow announces three holiday pauses"
-    },
-    {
-     "date": "22–23 Dec",
-     "text": "Barrage on Kyiv, Zaporizhzhia, Dnipro: at least 23 killed"
-    },
-    {
-     "date": "23 Dec, 23:01",
-     "text": "First truce begins (Kyiv time)"
-    },
-    {
-     "date": "25 Dec",
-     "text": "First truce ends at midnight"
-    },
-    {
-     "date": "Jan",
-     "text": "Pauses for New Year and Orthodox Christmas"
-    }
-   ],
-   "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-26T00:07:00Z",
-   "updates": [
-    {
-     "time": "2026-12-25T23:07:00Z",
-     "text": "On Friday evening 25 December the 48-hour Christmas truce ended, with no major strikes reported at its close."
-    },
-    {
-     "time": "2026-12-24T23:07:00Z",
-     "text": "On Thursday 24 December Zelensky proposed extending the holiday truces to 7 January, while Russia accused Ukraine of hundreds of breaches."
-    },
-    {
-     "time": "2026-12-24T05:44:00Z",
-     "text": "The truce began at 23:01 Kyiv time on Wednesday; by early Thursday neither side had reported a major breach."
-    },
-    {
-     "time": "2026-12-24T02:08:00Z",
-     "text": "At 23:01 Kyiv time on Wednesday the first holiday truce began, and no violations had been reported by Thursday morning."
-    },
-    {
-     "time": "2026-12-23T22:07:00Z",
-     "text": "On Wednesday, Ukrainian officials said Russian strikes had killed at least 15 people and injured 66 across Ukraine, as the first holiday truce neared."
-    },
-    {
-     "time": "2026-12-23T16:07:00Z",
-     "text": "On Wednesday, Ukrainian officials said the toll from the strikes had risen to at least 10 dead, seven of them in Zaporizhzhia."
-    },
-    {
-     "time": "2026-12-23T12:49:00Z",
-     "text": "On Wednesday, the attack on Kyiv went on into the afternoon; the toll rose to two dead and at least 21 injured."
-    }
-   ]
-  },
-  {
-   "id": "maaloula-children-aramaic-songs",
-   "kind": "life",
-   "region": "mena",
-   "kicker": "Middle East · Syria",
-   "title": "In Maaloula, the songs come before the words",
-   "facts": [
-    "In a narrow room in Maaloula, Syria, about 16 children sing in Aramaic, the language of Jesus. None is older than 14.",
-    "They learn the songs first and the words later. Musa Barkil, 66, a retired health worker, is one of a handful of volunteers who teach them. In the 1980s he had musicians record Aramaic hymns, then asked a poet for simpler songs for children. Many recordings were lost when his mother's home was looted in the war.",
-    "This form of Aramaic survives in three mountain villages, among Muslims as well as Christians. The linguist Werner Arnold puts its speakers at 5,000 to 7,000. One is Abdulghaffar Al Fidda, a car mechanic in Aalen, Germany, who speaks it at home with his four daughters. Two of them sang for him about a girl who does not listen, Al Jazeera reports."
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
-     "title": "The language of Jesus, on the lips of Syria's children"
-    }
-   ],
-   "place": {
-    "lon": 36.55,
-    "lat": 33.84,
-    "label": "Maaloula",
-    "span": 9,
-    "highlight": [
-     "Syria"
-    ]
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T03:31:00Z",
-   "image": {
-    "file": "images/maaloula-children-aramaic-songs.jpg",
-    "caption": "Maaloula seen from the Convent of Saint Thecla, with war damage visible (2025)",
-    "credit": "Ch1pabeck / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "View_of_Maaloula,_Syria_from_the_Convent_of_Saint_Thecla_with_destruction_from_the_Syrian_Civil_War_visible_(September_2025).jpg"
-   }
-  },
-  {
-   "id": "chad-lake-province-boko-haram-56-soldiers",
-   "kicker": "Africa · Chad",
-   "region": "africa",
-   "score": 26,
-   "status": "New",
-   "title": "Chad's army says 56 soldiers died in Boko Haram attack in Lake Province",
-   "facts": [
-    "Chad's general staff says 56 soldiers were killed and 145 wounded, three of them seriously, when Boko Haram fighters attacked a patrol at Ligui 3 in Lake Province, near the Niger border, on Thursday 24 December. The army says more than 200 attackers died, four of them senior leaders, and that the fighting lasted about five hours before the assailants withdrew.",
-    "An anonymous Chadian military source had earlier told AFP that 24 soldiers had been buried and 114 wounded, so the toll rose sharply between the first accounts and the army's statement on Friday 25 December. No group has been reported to have claimed the attack, and the attackers' losses are the army's own figure. French President Emmanuel Macron condemned the attack and said France stands with the bereaved families and the wounded."
-   ],
-   "marks": [
-    {
-     "kind": "unknown",
-     "words": "more than 200 attackers died",
-     "note": "Only the Chadian army has given this figure; no independent count and no claim by the attackers have been reported."
-    }
-   ],
-   "whats_new": "On Friday 25 December Chad's army raised the toll from Thursday's attack in Lake Province to 56 soldiers dead and 145 wounded.",
-   "views": [
-    {
-     "who": "French press (Alwihda Info, Madar):",
-     "view": "Alwihda Info carries Macron's statement that terrorism strikes Chad again; Madar reports the army's 56 dead and 200-plus attackers killed and notes the earlier, lower figure from a source speaking to AFP.",
-     "links": [
-      {
-       "outlet": "Alwihda Info",
-       "url": "https://alwihdainfo.com/attaque-au-tchad-la-france-reaffirme-son-soutien-aux-cotes-du-peuple-tchadien",
-       "lang": "French",
-       "title": "Attack in Chad: France reaffirms its support for the Chadian people"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Madar",
-     "url": "https://fr.madar.mr/actualites/sahel/chad-army-toll-boko-haram-lake-patrol-attack-56-soldiers-killed-145-wounded-20261226",
-     "lang": "French",
-     "title": "Chad: army announces 56 soldiers killed and more than 200 assailants shot"
-    },
-    {
-     "outlet": "Alwihda Info",
-     "url": "https://alwihdainfo.com/attaque-au-tchad-la-france-reaffirme-son-soutien-aux-cotes-du-peuple-tchadien",
-     "lang": "French",
-     "title": "Attack in Chad: France reaffirms its support for the Chadian people"
-    }
-   ],
-   "place": {
-    "lon": 14.1,
-    "lat": 13.5,
-    "label": "Lake Province",
-    "span": 9,
-    "highlight": [
-     "Chad"
-    ],
-    "secondary": [
-     "Niger",
-     "Nigeria",
-     "Cameroon"
-    ]
-   },
-   "no_photo": "Soldiers were killed at the site and no freely licensed photo of the exact place exists.",
-   "published": "2026-12-26T02:07:00Z",
-   "updated": "2026-12-26T02:07:00Z"
   },
   {
    "id": "malaysia-umno-quits-anwar-government",
@@ -1225,223 +1749,40 @@
    "whats_new": "On Wednesday 23 December, UMNO's secretary-general posted resignation letters for its seven ministers and five deputy ministers on Facebook, though the reports seen did not say whether the prime minister's office had received them."
   },
   {
-   "id": "chinakuri-mine-miners-still-underground",
-   "kind": "followup",
-   "followup_of": "west-bengal-chinakuri-coal-mine-blast-dead",
-   "region": "asia",
-   "kicker": "South Asia · India",
-   "title": "About 20 miners are still missing in the flooded Chinakuri mine",
-   "facts": [
-    "By Friday 25 December all 36 bodies brought out of the Chinakuri No. 3 coal mine in West Bengal had been identified by DNA and handed to their families. The explosion there on 13 December killed at least 42 miners. Six of the dead still lie in the flooded deepest part, and about 20 more men are missing. A pump started on Thursday night broke down.",
-    "Several families had refused to take the bodies until Eastern Coalfields, the state company that owns the mine, promised in writing a job for one dependant of each. How many men were below is still in dispute: the official list has 58 names."
-   ],
-   "marks": [
-    {
-     "kind": "disputed",
-     "words": "the official list has 58 names",
-     "note": "A miner who survived says about 100 were inside. India's coal minister told parliament there were no more than 58. Families have filed at least three missing-person reports."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Outlook India",
-     "url": "https://www.outlookindia.com/national/bengal-mine-blast-dna-tests-identify-all-36-severely-decomposed-bodies-remains-handed-over-to-families",
-     "title": "DNA tests identify all 36 bodies, remains handed over to families"
-    },
-    {
-     "outlet": "The Wall",
-     "url": "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772",
-     "lang": "Bengali",
-     "title": "Bodies of 36 handed to families after Chinakuri; state pays 2 million rupees in compensation"
-    },
-    {
-     "outlet": "ETV Bharat",
-     "url": "https://etvbharat.com/bn/state/bodies-of-36-workers-identified-through-dna-test-in-chinakuri-coal-mine-disaster-wbs26122505509",
-     "lang": "Bengali",
-     "title": "36 workers identified by DNA; mystery deepens over gaps in the attendance register"
-    }
-   ],
-   "place": {
-    "lon": 86.88,
-    "lat": 23.7,
-    "label": "Chinakuri, near Asansol",
-    "span": 9,
-    "highlight": [
-     "India"
-    ]
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T03:31:00Z",
-   "no_photo": "No free photo of the Chinakuri mine itself was found."
-  },
-  {
-   "id": "porto-belo-care-home-fire-13-dead",
-   "kicker": "Americas · Brazil",
-   "region": "americas",
-   "score": 22,
-   "status": "New",
-   "title": "Fire at a care home in Porto Belo, Brazil, kills 13 elderly residents",
-   "facts": [
-    "At least 13 people died in a fire at the Lírio do Campo care home in the Perequê district of Porto Belo, on the north coast of Santa Catarina, on Friday 25 December. The fire was reported at about 19:24; around 20 elderly people were inside, and firefighters from Porto Belo, Itapema, Tijucas and Balneário Camboriú rescued seven alive and took them to hospital.",
-    "The cause is not known. Civil and Scientific Police have been called in to investigate, and the town hall has sent Civil Defence and social-assistance teams to help the survivors and families. The dead had not been named when the first reports appeared."
-   ],
-   "whats_new": "On the evening of Friday 25 December a fire at a care home in Porto Belo killed at least 13 elderly residents.",
-   "views": [
-    {
-     "who": "Santa Catarina press (NSC Total):",
-     "view": "the fire department confirmed 13 dead around 21:00 and that the cause was still unconfirmed, with more than ten engines at the scene.",
-     "links": [
-      {
-       "outlet": "NSC Total",
-       "url": "https://www.nsctotal.com.br/cotidiano/incendio-mata-idosos-em-asilo-de-porto-belo",
-       "lang": "Portuguese",
-       "title": "Fire kills elderly residents at a care home in Porto Belo"
-      }
-     ]
-    },
-    {
-     "who": "Brazilian press (Metrópoles):",
-     "view": "seven residents were pulled out alive, the police isolated the area and the Civil and Scientific Police opened an inquiry.",
-     "links": [
-      {
-       "outlet": "Metrópoles",
-       "url": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-deixa-13-mortos-em-porto-belo-litoral-de-sc",
-       "lang": "Portuguese",
-       "title": "Fire in care home leaves 13 dead in Porto Belo, Santa Catarina coast"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "NSC Total",
-     "url": "https://www.nsctotal.com.br/cotidiano/incendio-mata-idosos-em-asilo-de-porto-belo",
-     "lang": "Portuguese",
-     "title": "Fire kills elderly residents at a care home in Porto Belo"
-    },
-    {
-     "outlet": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-deixa-13-mortos-em-porto-belo-litoral-de-sc",
-     "lang": "Portuguese",
-     "title": "Fire in care home leaves 13 dead in Porto Belo, Santa Catarina coast"
-    }
-   ],
-   "place": {
-    "lon": -48.55,
-    "lat": -27.16,
-    "label": "Porto Belo",
-    "span": 6,
-    "highlight": [
-     "Brazil"
-    ]
-   },
-   "no_photo": "People died at the site and no freely licensed photo of the exact building exists.",
-   "published": "2026-12-26T02:07:00Z",
-   "updated": "2026-12-26T02:07:00Z"
-  },
-  {
-   "id": "kinshasa-floods-115-dead-binza",
-   "kicker": "Africa · DR Congo",
-   "region": "africa",
-   "score": 22,
-   "status": "New",
-   "title": "Floods and landslides kill 115 in Kinshasa, with 12 missing",
-   "facts": [
-    "Four days of heavy rain, from 21 to 24 December, have killed at least 115 people in Kinshasa and left 12 missing, all in Binza Ozone, according to the capital's provincial health division as reported by Actualité.cd. The night of 23–24 December alone accounted for 81 deaths, after 34 in the first night.",
-    "The N'djili, Funa and Lukunga rivers burst their banks and flooded at least ten health districts. The worst-hit are Binza Météo (28 dead), Mont-Ngafula 2 (21), Binza Ozone (17) and Selembao (13). More than 5,600 households are affected. On 22 December a deputy mayor in Mont-Ngafula blamed unplanned building for 20 deaths in landslides, most of them when walls of neighbouring plots collapsed.",
-    "The health division asks for the search for the missing to continue, for the homeless to be rehoused and for wells to be treated and water purifiers handed out to head off cholera. Governor Daniel Bumba says the city is on red alert."
-   ],
-   "whats_new": "On the night of Wednesday 23 December the toll jumped from about 20 to 115 dead, with 12 people missing, as rivers flooded at least ten districts.",
-   "views": [
-    {
-     "who": "Congolese health authorities (via Actualité.cd, ACP):",
-     "view": "warn that flooded wells risk cholera and ask for the search for the missing to go on and for the homeless to be rehoused.",
-     "links": [
-      {
-       "outlet": "ACP",
-       "url": "https://acp.cd/urbain/pluies-a-kinshasa-installation-dune-commission-chargee-de-retrouver-les-personnes-portees-disparues/",
-       "lang": "French",
-       "title": "Kinshasa rains: commission set up to find the missing"
-      }
-     ]
-    },
-    {
-     "who": "Mont-Ngafula local officials (via La Libre/Belga):",
-     "view": "the deputy mayor blames unplanned building, saying neighbouring plot walls collapsed on victims.",
-     "links": [
-      {
-       "outlet": "La Libre (Belga)",
-       "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/intemperies-rdc-vingt-personnes-dont-huit-enfants-decedent-dans-des-eboulements-pres-de-kinshasa-7UWZHZW56NC2PGHAMKUDTCBPSM/",
-       "lang": "French",
-       "title": "RDC: twenty people, including eight children, die in landslides near Kinshasa"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "AFREEQUE (from Actualité.cd)",
-     "url": "https://afreeque.com/en/news/heavy-rains-kill-115-and-leave-12-missing-in-kinshasa",
-     "title": "Rains leave 115 dead and 12 missing in Kinshasa"
-    },
-    {
-     "outlet": "SABC News (Reuters)",
-     "url": "https://www.sabcnews.com/sabcnews/floods-kill-115-in-congos-capital-this-week-health-ministry-report/",
-     "title": "Floods kill 115 in Congo's capital this week"
-    },
-    {
-     "outlet": "ACP",
-     "url": "https://acp.cd/urbain/pluies-a-kinshasa-installation-dune-commission-chargee-de-retrouver-les-personnes-portees-disparues/",
-     "lang": "French",
-     "title": "Kinshasa rains: commission set up to find the missing"
-    }
-   ],
-   "place": {
-    "lon": 15.28,
-    "lat": -4.38,
-    "label": "Kinshasa",
-    "span": 8,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ]
-   },
-   "no_photo": "No photo of the flooded districts is freely licensed.",
-   "published": "2026-12-24T18:07:00Z",
-   "updated": "2026-12-24T18:07:00Z"
-  },
-  {
-   "id": "nairobi-roundabout-fifty-churches",
+   "id": "bogota-jail-cook-best-ajiaco",
    "kind": "life",
-   "region": "africa",
-   "kicker": "East Africa · Kenya",
-   "title": "Fifty churches on one Nairobi roundabout",
+   "kicker": "Americas · Colombia",
+   "region": "americas",
+   "title": "Bogotá's best ajiaco comes from the city jail",
    "facts": [
-    "Evelyne Mwende sells vegetables on a roundabout in Nairobi that is home to about 50 churches, many of them painted iron sheds on an island in busy Waiyaki Way. \"Every church has its own music, but nobody has issues with that,\" she told the BBC.",
-    "Almost 60 households live in between. Now the road is being widened and some churches have already been knocked down. \"We don't have anywhere to go,\" says Alfred Lunganyi, who started his church there five years ago."
+    "Rosember Ávila starts work at about four in the morning, cooking for more than 1,000 people in Bogotá's district jail. He is 54 and was a surveyor, a builder and a taxi driver. In October, after four years inside, he was still waiting for a verdict.",
+    "He began by cleaning toilets and corridors, then moved to the kitchen. This year he entered Sabor Bogotá, the city's cooking contest, with ajiaco, the potato soup he helped his mother make as a boy in the highlands. He used only three potatoes, with no peas or carrots, and borrowed the plates. A judge smelled the corn and asked if it reminded him of home. He said yes, and his eyes filled with tears. It won first prize. If you know the quantities for ten people, he says, you just multiply by a hundred."
    ],
    "links": [
     {
-     "outlet": "BBC News (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/nairobi-roundabout-home-50-churches-000921760.html",
-     "title": "The Nairobi roundabout home to 50 churches"
+     "outlet": "El Tiempo",
+     "url": "https://www.eltiempo.com/cultura/gente/taxista-boyacense-recluido-en-la-carcel-distrital-gano-el-concurso-al-mejor-ajiaco-de-bogota-tengo-esta-pasion-por-cocinar-3611718",
+     "lang": "Spanish",
+     "title": "Taxi driver held in the district jail wins the contest for Bogotá's best ajiaco"
     },
     {
-     "outlet": "Nation (Kenya)",
-     "url": "https://nation.africa/kenya/counties/nairobi/inside-uthiru-kosovo-roundabout-where-churches-and-homes-jostle-for-space--5671908",
-     "title": "Inside Uthiru 'Kosovo' roundabout where churches and homes jostle for space"
+     "outlet": "El Espectador",
+     "url": "https://www.elespectador.com/gastronomia-y-recetas/el-mejor-ajiaco-esta-en-la-carcel-distrital-de-bogota/",
+     "lang": "Spanish",
+     "title": "The best ajiaco is in Bogotá's district jail"
     }
    ],
    "place": {
-    "lon": 36.7,
-    "lat": -1.265,
-    "label": "Uthiru, Nairobi",
-    "span": 12,
+    "lon": -74.09,
+    "lat": 4.59,
+    "label": "Bogotá",
+    "span": 14,
     "highlight": [
-     "Kenya"
+     "Colombia"
     ]
    },
    "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T05:42:00Z"
+   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "burkina-faso-madeni-30-civilians-killed",
@@ -1521,160 +1862,6 @@
    "updated": "2026-12-24T19:07:00Z"
   },
   {
-   "id": "paraguay-climate-catastrophe-river-record",
-   "score": 27,
-   "kicker": "Americas · Paraguay",
-   "status": "New",
-   "title": "Paraguay declares nationwide climate catastrophe as 26 die and 210,000 are hit by floods",
-   "facts": [
-    "President Pedro Alliana announced on Wednesday 23 December a 120-day, extendable \"climate catastrophe\" across the whole country. Floods that began with a storm on 8 December and weeks of rain since have killed at least 26 people; the government puts the number affected at about 210,000, and the emergency secretariat counts more than 42,000 families affected or displaced, with 11,777 families in 161 shelters in the capital area. Flooding reached 16 of the 17 departments, and nearly half the country was without power for about two days.",
-    "The decree lets the armed forces join rescues, evacuations, aid transport and health care, and a command centre under General Manuel Rodríguez is running the response. The government says it is not a state of exception and does not limit citizens' rights. The Paraguay River stood at about 8.8–8.9 m in Asunción on 23–24 December, close to the 9.01 m record of 1983, and is forecast to reach 9.5 m between 26 December and 5 January, with high water possibly lasting into mid-2027. Families from Asunción's riverside districts are not expected to go home before the middle of next year. Aid has come from the UAE, Taiwan, Germany, Luxembourg and South America's football confederation, Conmebol.",
-    "It is one of several South American countries hit by El Niño rains: Ecuador has declared a 90-day emergency, Peru a health emergency, and PAHO counts about 208 deaths from weather events across eight countries."
-   ],
-   "views": [
-    {
-     "who": "Paraguay's government (President Alliana):",
-     "view": "says the storm of 8 December \"took the lives\" of Paraguayans, that rivers keep rising, and that the state cannot stay indifferent; it stresses the decree is not a state of exception.",
-     "links": [
-      {
-       "outlet": "RTVC Noticias",
-       "url": "https://www.rtvcnoticias.com/internacional/inundaciones-en-paraguay-dejan-24-fallecidos-y-mas-de-160000-afectados",
-       "title": "Floods in Paraguay leave 24 dead and more than 160,000 affected",
-       "lang": "Spanish"
-      }
-     ]
-    },
-    {
-     "who": "Paraguayan commentators (ABC Color, TuNota):",
-     "view": "journalist Aldo Benítez calls the situation unsustainable, says the declaration is meant to attract international aid and faults the government for weak prevention and response; ABC notes military properties are already full of displaced families.",
-     "links": [
-      {
-       "outlet": "ABC Color",
-       "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
-       "title": "Government declares climate catastrophe over storm and Paraguay River rise",
-       "lang": "Spanish"
-      },
-      {
-       "outlet": "TuNota",
-       "url": "https://www.tunota.com/mundo/paraguay-declara-catastrofe-reacciones-y-temor-por-lo-que-viene-2026-12-23",
-       "title": "Paraguay declares catastrophe: reactions and fear of what is coming",
-       "lang": "Spanish"
-      }
-     ]
-    },
-    {
-     "who": "PAHO and regional forecasters:",
-     "view": "expect El Niño to strengthen from December to February, with the largest health effects in 2027, mainly malnutrition, malaria and mosquito-borne disease.",
-     "links": [
-      {
-       "outlet": "PAHO",
-       "url": "https://www.paho.org/sites/default/files/2026/12/sitrep-4-elnino-es.pdf",
-       "title": "El Niño situation report no. 4",
-       "lang": "Spanish"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "ABC Color",
-     "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
-     "title": "Government declares climate catastrophe over storm and Paraguay River rise",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "RTVC Noticias",
-     "url": "https://www.rtvcnoticias.com/internacional/inundaciones-en-paraguay-dejan-24-fallecidos-y-mas-de-160000-afectados",
-     "title": "Floods in Paraguay leave 24 dead and more than 160,000 affected",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "TuNota",
-     "url": "https://www.tunota.com/mundo/paraguay-declara-catastrofe-reacciones-y-temor-por-lo-que-viene-2026-12-23",
-     "title": "Paraguay declares catastrophe: reactions and fear of what is coming",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Bloomberg Línea",
-     "url": "https://www.bloomberglinea.com/latinoamerica/el-nino-golpea-a-america-latina-al-cierre-de-2026-estos-cinco-paises-ya-suman-mas-de-200-muertos/",
-     "title": "El Niño hits Latin America: five countries pass 200 deaths",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": -57.6,
-    "lat": -25.3,
-    "label": "Asunción",
-    "span": 9,
-    "highlight": [
-     "Paraguay"
-    ],
-    "secondary": [
-     "Argentina",
-     "Brazil"
-    ]
-   },
-   "region": "americas",
-   "no_photo": "No photo of the flooded river or shelters in Paraguay with a free licence was found.",
-   "published": "2026-12-25T14:08:00Z",
-   "updated": "2026-12-25T14:08:00Z",
-   "connection": {
-    "words": "hit by El Niño rains",
-    "note": "Reports on each country link its rains to the same El Niño, the warming of the tropical Pacific: Euronews for Paraguay's floods, Teleamazonas for the rains that have killed 88 people in Ecuador.",
-    "to": [
-     "ecuador-el-nino-rains-88-dead"
-    ],
-    "links": [
-     {
-      "outlet": "Euronews",
-      "url": "https://es.euronews.com/2026/12/23/paraguay-declara-catastrofe-climatica-inundaciones-vinculadas-el-nino",
-      "lang": "Spanish"
-     },
-     {
-      "outlet": "Teleamazonas",
-      "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/fenomeno-nino-fallecidos-desaparecidos-ecuador-diciembre-136792/",
-      "lang": "Spanish"
-     }
-    ]
-   }
-  },
-  {
-   "id": "bogota-jail-cook-best-ajiaco",
-   "kind": "life",
-   "kicker": "Americas · Colombia",
-   "region": "americas",
-   "title": "Bogotá's best ajiaco comes from the city jail",
-   "facts": [
-    "Rosember Ávila starts work at about four in the morning, cooking for more than 1,000 people in Bogotá's district jail. He is 54 and was a surveyor, a builder and a taxi driver. In October, after four years inside, he was still waiting for a verdict.",
-    "He began by cleaning toilets and corridors, then moved to the kitchen. This year he entered Sabor Bogotá, the city's cooking contest, with ajiaco, the potato soup he helped his mother make as a boy in the highlands. He used only three potatoes, with no peas or carrots, and borrowed the plates. A judge smelled the corn and asked if it reminded him of home. He said yes, and his eyes filled with tears. It won first prize. If you know the quantities for ten people, he says, you just multiply by a hundred."
-   ],
-   "links": [
-    {
-     "outlet": "El Tiempo",
-     "url": "https://www.eltiempo.com/cultura/gente/taxista-boyacense-recluido-en-la-carcel-distrital-gano-el-concurso-al-mejor-ajiaco-de-bogota-tengo-esta-pasion-por-cocinar-3611718",
-     "lang": "Spanish",
-     "title": "Taxi driver held in the district jail wins the contest for Bogotá's best ajiaco"
-    },
-    {
-     "outlet": "El Espectador",
-     "url": "https://www.elespectador.com/gastronomia-y-recetas/el-mejor-ajiaco-esta-en-la-carcel-distrital-de-bogota/",
-     "lang": "Spanish",
-     "title": "The best ajiaco is in Bogotá's district jail"
-    }
-   ],
-   "place": {
-    "lon": -74.09,
-    "lat": 4.59,
-    "label": "Bogotá",
-    "span": 14,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T03:25:00Z"
-  },
-  {
    "id": "calabar-christmas-rice-stampede-19-dead",
    "kicker": "Africa · Nigeria",
    "region": "africa",
@@ -1746,74 +1933,6 @@
    "no_photo": "People died at the site, and no freely licensed photo of the secretariat exists.",
    "published": "2026-12-25T15:07:00Z",
    "updated": "2026-12-25T15:07:00Z"
-  },
-  {
-   "id": "finland-downed-object-russian-cruise-missile",
-   "region": "europe",
-   "score": 27,
-   "kicker": "Europe · Finland and Russia",
-   "status": "New",
-   "title": "Finland says the object it shot down was highly likely an armed Russian cruise missile",
-   "facts": [
-    "President Alexander Stubb said on Friday 25 December that the object Finnish F/A-18 jets shot down over a forest near Pihtipudas in central Finland on Wednesday 23 December was \"highly likely\" a Russian air-launched Kh-101 cruise missile with a warhead. It entered from Russia and spent about 35 minutes in Finnish airspace; nobody was hurt. Stubb said nothing so far showed Finland was deliberately targeted and that the country faces no direct military threat.",
-    "Foreign Minister Elina Valtonen said the ministry summoned Russia's ambassador to demand an explanation. Finnish authorities said Russian air traffic controllers in St Petersburg had warned that an object was approaching. The Kremlin said on Thursday it would await an investigation before commenting. NATO's Mark Rutte blamed Russia's war in Ukraine, and the EU's Kaja Kallas said any threat to Finland concerns everyone. It is believed to be the first time Finland has fired on a hostile target inside its borders since the Second World War."
-   ],
-   "views": [
-    {
-     "who": "Finnish officials:",
-     "view": "say nothing so far shows Finland was deliberately targeted, that the identification is not yet confirmed, and that wreckage recovery and an investigation continue.",
-     "links": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-       "title": "Finland says it likely shot down an armed Russian cruise missile"
-      }
-     ]
-    },
-    {
-     "who": "Kremlin:",
-     "view": "will say nothing until an investigation is done, according to spokesman Dmitry Peskov.",
-     "links": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-       "title": "Finland says it likely shot down an armed Russian cruise missile"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-     "title": "Finland says it likely shot down an armed Russian cruise missile"
-    },
-    {
-     "outlet": "Baltimore Sun (AP)",
-     "url": "https://www.baltimoresun.com/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
-     "title": "Finnish president says downed object was likely a Russian cruise missile"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
-     "title": "Finland shoots down unidentified aerial object that entered airspace from Russia"
-    }
-   ],
-   "place": {
-    "lon": 25.6,
-    "lat": 63.4,
-    "label": "Pihtipudas",
-    "span": 9,
-    "highlight": [
-     "Finland"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   },
-   "no_photo": "No photo of the site of the shoot-down is available under a free licence.",
-   "published": "2026-12-25T19:07:00Z",
-   "updated": "2026-12-25T19:07:00Z"
   },
   {
    "id": "saaremaa-gravestones-register-pille-magi",
@@ -1902,6 +2021,84 @@
   }
  ],
  "missing": [
+  {
+   "id": "ethiopia-nile-compensation-claim-egypt-answers",
+   "where": "Ethiopia · Egypt",
+   "title": "Ethiopia bills downstream Nile states $22.5 billion for blocked dams",
+   "text": "Ethiopia's water minister, Habtamu Itefa, says Egyptian lobbying blocked international finance for 23 water projects, costing $22.5 billion, and a committee will assess the losses. Egypt's state press calls the claim baseless.",
+   "why": "A new front in the long dispute over the Nile and Ethiopia's giant dam.",
+   "evidence": "Led Capital Ethiopia and state broadcaster EBC and trended on Egypt Independent; covered by Al Jazeera Arabic, but not found in Reuters, AP, BBC or Le Monde.",
+   "links": [
+    {
+     "outlet": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/12/22/ethiopia-seeks-22-5-billion-for-delayed-water-projects-from-nile-down-stream-countries/",
+     "title": "Ethiopia seeks $22.5 billion for delayed water projects from Nile downstream countries"
+    },
+    {
+     "outlet": "Ahram Online (state)",
+     "url": "https://english.ahram.org.eg/News/586501.aspx",
+     "title": "The Nile is a shared responsibility, not a basis for unilateral claims"
+    }
+   ],
+   "place": {
+    "lon": 35.09,
+    "lat": 11.21,
+    "label": "GERD",
+    "span": 22,
+    "highlight": [
+     "Ethiopia"
+    ],
+    "secondary": [
+     "Egypt",
+     "Sudan"
+    ]
+   },
+   "image": {
+    "file": "images/ethiopia-nile-compensation-claim-egypt-answers.jpg",
+    "caption": "Aerial view of the Grand Ethiopian Renaissance Dam on the Blue Nile",
+    "credit": "Wikimedia Commons, public domain (Ethiopia)"
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "africa"
+  },
+  {
+   "id": "morocco-cndh-ceuta-migrant-deaths-report",
+   "where": "Morocco · Spain",
+   "title": "Moroccan rights council counts 11 dead in the Ceuta crossings and asks Spain for answers",
+   "text": "Morocco's National Human Rights Council (CNDH) says 11 deaths were directly linked to the mass crossings into the Spanish enclave of Ceuta in July and early August, after ruling out three others, and reports beatings, ill-treatment, sexual violence and people denied water, food and shelter. It wants independent investigations, identification of the dead, no hasty burials and an explanation of a Moroccan minor's death in a Ceuta children's shelter, and says Spanish authorities have published too little on autopsies. It also logged a sharp rise in online hate against migrants in Spain since the crossings.",
+   "why": "Spain says more than 20,000 have been returned; the fate of the dead and of minors is unresolved.",
+   "evidence": "Led Hespress and Moroccan French-language press on 24 December; no report found in Reuters, AP, BBC, Le Monde or Al Jazeera English.",
+   "links": [
+    {
+     "outlet": "Hespress",
+     "url": "https://fr.hespress.com/501750-deces-de-migrants-a-sebta-le-cndh-reclame-toute-la-verite.html",
+     "title": "Migrant deaths in Ceuta: the CNDH demands the whole truth",
+     "lang": "French"
+    },
+    {
+     "outlet": "Hespress",
+     "url": "https://fr.hespress.com/501151-crise-migratoire-a-sebta-lamdh-demande-des-comptes-aux-autorites-marocaines-et-espagnoles.html",
+     "title": "Ceuta migration crisis: AMDH demands accountability from Moroccan and Spanish authorities",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": -5.32,
+    "lat": 35.89,
+    "label": "Ceuta",
+    "span": 7,
+    "highlight": [
+     "Morocco"
+    ],
+    "secondary": [
+     "Spain"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "mena"
+  },
   {
    "id": "santarem-amazon-smoke-emergency",
    "region": "americas",
@@ -2013,6 +2210,161 @@
   }
  ],
  "business": [
+  {
+   "id": "us-china-trade-truce-extended-july",
+   "field": "Trade",
+   "where": "United States · China",
+   "title": "Washington and Beijing extend their trade truce to July",
+   "text": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said the US and China agreed a six-month extension of their tariff truce, to 10 July, to avoid \"unnecessary disruption\" while Washington rebuilds critical industries.",
+   "links": [
+    {
+     "outlet": "CommBank Newsroom (AP)",
+     "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+     "title": "Chip stocks rebound, lift Wall Street"
+    }
+   ],
+   "place": {
+    "lon": 116.4,
+    "lat": 39.9,
+    "label": "Beijing",
+    "span": 40,
+    "highlight": [
+     "China",
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "asia"
+  },
+  {
+   "id": "swiss-christmas-retail-subdued",
+   "field": "Swiss economy",
+   "where": "Switzerland",
+   "title": "Swiss Christmas shopping ends flat as living costs bite",
+   "text": "Trade was subdued until mid-December and the Glatt centre near Zurich expects sales only at last year's level; an EY study found slightly smaller gift budgets, blamed on living costs.",
+   "links": [
+    {
+     "outlet": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen",
+     "title": "Christmas Eve rush: subdued Christmas trade despite last-minute shopping",
+     "lang": "German"
+    },
+    {
+     "outlet": "finanznachrichten (Dow Jones)",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70461087-aktien-schweiz-von-weihnachtsrally-befeuert-015.htm",
+     "title": "Swiss shares boosted by Christmas rally",
+     "lang": "German"
+    }
+   ],
+   "place": {
+    "lon": 8.6,
+    "lat": 47.41,
+    "label": "Wallisellen",
+    "span": 4,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "home"
+  },
+  {
+   "id": "wall-street-yields-holiday-week",
+   "field": "Markets",
+   "where": "United States",
+   "title": "Wall Street rises into Christmas as 10-year yields top 5%",
+   "text": "The S&P 500 rose 0.8% on 23 December and again on Christmas Eve as chipmakers recovered; the 10-year Treasury yield held at 5.02%, up from 4.84% a week earlier.",
+   "links": [
+    {
+     "outlet": "CommBank Newsroom (AP)",
+     "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+     "title": "Chip stocks rebound, lift Wall Street"
+    },
+    {
+     "outlet": "AP (via ABC News)",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854",
+     "title": "How major US stock indexes fared Wednesday, 23 December 2026"
+    }
+   ],
+   "stats": [
+    {
+     "value": "5.02%",
+     "label": "US 10-year yield, 23 Dec"
+    },
+    {
+     "value": "+0.8%",
+     "label": "S&P 500 on 23 Dec"
+    }
+   ],
+   "place": {
+    "lon": -74.01,
+    "lat": 40.71,
+    "label": "New York",
+    "span": 10,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
+  {
+   "id": "gold-worst-year-since-2013",
+   "field": "Commodities",
+   "where": "Global",
+   "title": "Gold heads for its worst year since 2013; banks bet on 2027",
+   "text": "Gold is down about 17% this year and 35% below January's record above $5,500, hit by a strong dollar and high yields; banks still forecast a rebound in 2027.",
+   "links": [
+    {
+     "outlet": "DolarHoy",
+     "url": "https://dolarhoy.com/mercado/el-oro-cae-17-este-ano-pero-los-bancos-preven-una-recuperacion-en-2027-20261222122000",
+     "title": "Gold falls 17% this year, but banks expect a recovery in 2027",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -0.09,
+    "lat": 51.51,
+    "label": "London",
+    "span": 20,
+    "highlight": [
+     "United Kingdom"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "world"
+  },
+  {
+   "id": "argentina-milei-recession-18-difficult-months",
+   "field": "Emerging markets",
+   "where": "Argentina",
+   "title": "Milei thanks Argentines for \"18 difficult months\" as recession is confirmed",
+   "text": "After two quarters of contraction, President Javier Milei said 2027, his re-election year, \"should be a year of growth\", blaming the slump partly on war-driven oil prices. Unemployment reached 8.3% and poverty 32.3% in the first half of 2026, while annual inflation has fallen from 211% to 32% since he took office.",
+   "links": [
+    {
+     "outlet": "Excélsior (AFP)",
+     "url": "https://www.excelsior.com.mx/internacional/milei-agradecio-argentinos-recesion-2027",
+     "title": "Milei thanks Argentines for 'enduring 18 difficult months'",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -58.38,
+    "lat": -34.6,
+    "label": "Buenos Aires",
+    "span": 20,
+    "highlight": [
+     "Argentina"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
   {
    "id": "japan-cabinet-record-budget-2027",
    "region": "asia",
@@ -2168,6 +2520,199 @@
  ],
  "science": [
   {
+   "id": "fibre-gut-acid-blood-pressure-gpr65",
+   "field": "Medicine",
+   "where": "Australia · Monash University",
+   "title": "Fibre lowers blood pressure through an acid-sensing immune switch",
+   "text": "Fibre-fed gut bacteria acidify the colon, and killer T cells sense this through a receptor, GPR65, that damps blood-pressure-raising inflammation. Preclinical work in *Nature Cardiovascular Research*.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+     "title": "Eating more fiber helps lower blood pressure, and we may finally know why"
+    }
+   ],
+   "place": {
+    "lon": 145.13,
+    "lat": -37.91,
+    "label": "Melbourne",
+    "span": 20,
+    "highlight": [
+     "Australia"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "oceania"
+  },
+  {
+   "id": "paho-el-nino-dengue-malaria-2027-warning",
+   "field": "Climate · Health",
+   "where": "Americas · PAHO",
+   "title": "PAHO warns El Niño's health toll will peak in 2027",
+   "text": "PAHO's situation report counts 2.2 million dengue cases in the Americas, rising since October, and Peruvian leptospirosis up 109%; Colombia is among eight priority countries.",
+   "links": [
+    {
+     "outlet": "PAHO",
+     "url": "https://www.paho.org/sites/default/files/2026/12/sitrep-4-elnino-es.pdf",
+     "title": "El Niño situation report no. 4",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -77.0,
+    "lat": -12.0,
+    "label": "Lima",
+    "span": 40,
+    "highlight": [
+     "Peru",
+     "Ecuador",
+     "Costa Rica",
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-25T14:08:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
+  {
+   "id": "sri-lanka-coconut-salt-pot-microplastics",
+   "field": "Environment",
+   "where": "Sri Lanka · University of Peradeniya",
+   "title": "An old coconut-shell salt pot draws out microplastics",
+   "text": "Salt kept three months in the traditional *lunu polkatta* held 73% fewer microplastic particles, drawn into the uneaten crust; glass showed no change. A lab study in the *Ceylon Journal of Science*.",
+   "stats": [
+    {
+     "value": "73%",
+     "label": "fewer microplastic particles after 3 months"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Mongabay",
+     "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
+     "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics"
+    },
+    {
+     "outlet": "Ceylon Journal of Science",
+     "url": "https://reference-global.com/article/10.4038/cjs.v55i5.9956",
+     "title": "Coconut shell-based salt pot, 'Lunu Polkatta', in mitigating microplastic contamination"
+    }
+   ],
+   "place": {
+    "lon": 80.6,
+    "lat": 7.26,
+    "label": "Peradeniya",
+    "span": 7,
+    "highlight": [
+     "Sri Lanka"
+    ]
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "asia"
+  },
+  {
+   "id": "pantanal-jaguars-groom-play-together",
+   "field": "Nature",
+   "where": "Brazil · Pantanal",
+   "title": "Pantanal jaguars groom, play and hunt together",
+   "text": "Thirteen years of footage show 39% of 167 meetings between jaguars were friendly, with grooming or shared hunts; all were on prey-rich riverbanks.",
+   "stats": [
+    {
+     "value": "459",
+     "label": "jaguars identified"
+    },
+    {
+     "value": "39%",
+     "label": "of 167 meetings friendly"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Mongabay Latam",
+     "url": "https://es.mongabay.com/short-article/2026/12/jaguares-pantanal-comportamiento-social-estudio/",
+     "title": "Jaguars are not as solitary as was thought, a Pantanal study reveals",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -56.8,
+    "lat": -17.3,
+    "label": "Northern Pantanal",
+    "span": 22,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
+  {
+   "id": "china-mers-urumqi-three-cases-source-unknown",
+   "field": "Infectious disease",
+   "where": "China · WHO",
+   "title": "WHO finds no source yet for China's first MERS cases since 2015",
+   "text": "None of the three Urumqi patients had met camels; the virus is 99.87% identical to one from Kazakhstan, which the WHO says proves no link.",
+   "links": [
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/world/china-shares-lab-findings-on-mers-cases-contacts-health-workers-checked-who-1.500795616",
+     "title": "China shares lab findings on MERS cases"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
+     "title": "China confirms three MERS cases to WHO"
+    }
+   ],
+   "place": {
+    "lon": 87.62,
+    "lat": 43.83,
+    "label": "Urumqi",
+    "span": 16,
+    "highlight": [
+     "China"
+    ],
+    "secondary": [
+     "Kazakhstan"
+    ]
+   },
+   "published": "2026-12-25T03:07:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "asia"
+  },
+  {
+   "id": "mediterranean-tsunami-riviera-preparedness",
+   "field": "Earth science · Hazards",
+   "where": "France · Université de Montpellier",
+   "title": "The French Riviera prepares for a tsunami that could arrive in minutes",
+   "text": "A wave could reach parts of the Riviera in under ten minutes; 164,000 residents live in evacuation zones on France's Mediterranean coast, plus up to 835,000 summer beachgoers.",
+   "links": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+     "title": "UNESCO warns that a Mediterranean tsunami is inevitable"
+    }
+   ],
+   "place": {
+    "lon": 7.26,
+    "lat": 43.7,
+    "label": "Nice",
+    "span": 8,
+    "highlight": [
+     "France"
+    ],
+    "secondary": [
+     "Italy"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "europe"
+  },
+  {
    "id": "netherlands-court-bans-meta-glasses",
    "region": "europe",
    "field": "Digital policy",
@@ -2301,132 +2846,423 @@
      "United States of America"
     ]
    }
-  },
+  }
+ ],
+ "roundup": [
   {
-   "id": "china-mers-urumqi-three-cases-source-unknown",
-   "region": "asia",
-   "field": "Health",
-   "where": "China · Xinjiang",
-   "title": "WHO: no source found for China's first MERS cases since 2015",
-   "text": "Three people in Urumqi caught MERS and one died; China notified the WHO on 18 December. A near-complete genome is 99.87% identical to a camel virus from Kazakhstan, but the WHO says that alone does not prove a link. None of the patients had met camels or known cases or left Urumqi, and tests of contacts, health workers and animals are continuing.",
-   "why": "Early findings from three cases; the origin of the infections is still unknown.",
-   "links": [
-    {
-     "outlet": "Gulf News",
-     "url": "https://gulfnews.com/world/china-shares-lab-findings-on-mers-cases-contacts-health-workers-checked-who-1.500795616",
-     "title": "China shares lab findings on MERS cases: contacts, health workers checked, WHO says"
-    }
+   "id": "us-ice-christmas-deportation-video",
+   "where": "United States",
+   "title": "ICE's Christmas deportation video draws outrage",
+   "text": "US Immigration and Customs Enforcement posted a Christmas Eve video captioned \"All we want for Christmas is mass deportations\", showing raids under the words \"wish granted\"; the streamer whose clip it used says it was taken without permission, and a Pew survey in October found 56% of Americans view ICE unfavourably.",
+   "countries": [
+    "United States of America"
    ],
-   "place": {
-    "lon": 87.62,
-    "lat": 43.83,
-    "label": "Urumqi",
-    "span": 14,
-    "highlight": [
-     "China"
-    ],
-    "secondary": [
-     "Kazakhstan"
-    ]
-   },
-   "published": "2026-12-25T03:07:00Z",
-   "updated": "2026-12-25T03:07:00Z"
-  },
-  {
-   "id": "pantanal-jaguars-groom-play-together",
-   "region": "americas",
-   "field": "Nature",
-   "where": "Brazil · Pantanal",
-   "title": "Jaguars groom, play and hunt together in Brazil's Pantanal",
-   "text": "Two jaguar sisters from different litters groomed each other. Two related males travelled together and patrolled the same ground. In 13 years of photos and videos from Brazil's northern Pantanal, researchers told 459 jaguars apart by their spots and found 167 meetings between two of them. About 39% were friendly, with play, grooming or a shared hunt; about a quarter were aggressive. All were seen on riverbanks where prey is plentiful, so jaguars elsewhere may keep more to themselves, a biologist outside the study cautions.",
    "links": [
     {
-     "outlet": "Mongabay Latam",
-     "url": "https://es.mongabay.com/short-article/2026/12/jaguares-pantanal-comportamiento-social-estudio/",
-     "lang": "Spanish",
-     "title": "Jaguars are not as solitary as was thought, a Pantanal study reveals"
-    },
-    {
-     "outlet": "Mongabay",
-     "url": "https://news.mongabay.com/short-article/2026/11/in-brazils-prey-rich-pantanal-jaguars-reveal-a-surprisingly-social-side/",
-     "title": "In Brazil's prey-rich Pantanal, jaguars reveal a surprisingly social side"
-    }
-   ],
-   "place": {
-    "lon": -56.8,
-    "lat": -17.3,
-    "label": "Northern Pantanal",
-    "span": 22,
-    "highlight": [
-     "Brazil"
-    ]
-   },
-   "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T03:25:00Z"
-  },
-  {
-   "id": "paho-el-nino-dengue-malaria-2027-warning",
-   "region": "americas",
-   "field": "Health",
-   "where": "Americas · PAHO",
-   "title": "PAHO: El Niño is spreading dengue, chikungunya and malaria, with the worst expected in 2027",
-   "text": "The Pan American Health Organization's latest preliminary report counts 2.2 million dengue cases in the Americas to early December, 49% fewer than in 2025 but rising since October; Costa Rica has 1,542 chikungunya cases against 8 suspected last year, and Peru has 15,518 leptospirosis cases, up 109%. Ecuador reports 141 health centres affected, and PAHO expects the largest health effects in 2027.",
-   "links": [
-    {
-     "outlet": "PAHO",
-     "url": "https://www.paho.org/sites/default/files/2026/12/sitrep-4-elnino-es.pdf",
-     "title": "El Niño situation report no. 4",
+     "outlet": "La Jornada",
+     "url": "https://www.jornada.com.mx/noticia/2026/12/25/mundo/ice-desata-indignacion-por-video-navideno-de-deportaciones-mientras-cae-su-aprobacion-en-eu",
+     "title": "ICE video of Christmas deportations sparks outrage as its approval falls",
      "lang": "Spanish"
     }
    ],
    "place": {
-    "lon": -77.0,
-    "lat": -12.0,
-    "label": "Lima",
-    "span": 40,
+    "lon": -77.04,
+    "lat": 38.9,
+    "label": "Washington",
+    "span": 30,
     "highlight": [
-     "Peru",
-     "Ecuador",
-     "Costa Rica",
-     "Colombia"
+     "United States of America"
     ]
    },
-   "published": "2026-12-25T14:08:00Z",
-   "updated": "2026-12-25T14:08:00Z"
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
   },
   {
-   "id": "sri-lanka-coconut-salt-pot-microplastics",
-   "region": "asia",
-   "field": "Environment",
-   "where": "Sri Lanka",
-   "title": "Sri Lanka's old coconut-shell salt pot draws out microplastics in lab test",
-   "text": "Many Sri Lankan kitchens kept their salt in a coconut shell, the *lunu polkatta*, until glass and plastic took its place. A crust forms on the outside; people called it salt bloom and believed it drew out impurities. Researchers at the University of Peradeniya tested that. After three months, salt kept in the shells held about 73% fewer microplastic particles; in glass, nothing comparable changed. More had gathered in the crust, which is not eaten. Whether the pots are safe and practical still needs testing.",
+   "id": "cuba-trump-weapons-condition-guantanamo-drills",
+   "where": "Cuba",
+   "title": "Trump links any Cuba strike to weapons as Guantánamo drills run",
+   "text": "Trump told Politico no \"immediate situation\" calls for military action but that \"if they have weapons of any kind, we'd probably do something\", as US forces drilled interceptions and rescues near Guantánamo; President Díaz-Canel told parliament an invader would face \"hell on Earth\".",
+   "countries": [
+    "Cuba"
+   ],
    "links": [
     {
-     "outlet": "Mongabay",
-     "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
-     "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics"
+     "outlet": "CubaNet",
+     "url": "https://www.cubanet.org/trump-condiciona-una-operacion-militar-en-cuba-a-que-el-regimen-fabrique-o-posea-armas/",
+     "title": "Trump makes a military operation in Cuba conditional on the regime making or holding weapons",
+     "lang": "Spanish"
     },
     {
-     "outlet": "Ceylon Journal of Science",
-     "url": "https://reference-global.com/article/10.4038/cjs.v55i5.9956",
-     "title": "Coconut shell-based salt pot, 'Lunu Polkatta', in mitigating microplastic contamination"
+     "outlet": "Vanguardia (EFE)",
+     "url": "https://www.vanguardia.com/mundo/2026/12/23/estados-unidos-realiza-maniobras-militares-cerca-de-su-base-de-guantanamo-en-cuba/",
+     "title": "US holds military manoeuvres near its Guantánamo base",
+     "lang": "Spanish"
     }
    ],
    "place": {
-    "lon": 80.6,
-    "lat": 7.26,
-    "label": "Peradeniya",
-    "span": 7,
+    "lon": -75.15,
+    "lat": 19.9,
+    "label": "Guantánamo",
+    "span": 12,
     "highlight": [
-     "Sri Lanka"
+     "Cuba"
     ]
    },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T03:31:00Z"
-  }
- ],
- "roundup": [
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
+  {
+   "id": "northern-cyprus-incirli-coalition-talks",
+   "where": "Northern Cyprus",
+   "title": "Pro-reunification parties agree to govern Northern Cyprus",
+   "text": "The Republican Turkish Party, which backs a federal settlement and won 25 of 50 seats on 6 December, has agreed with a smaller centre-left party to form a government under Sıla Usar İncirli, replacing a coalition that wanted two separate states; she has until 5 January to present it.",
+   "countries": [
+    "Cyprus"
+   ],
+   "links": [
+    {
+     "outlet": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/12/22/kuzey-kibrista-hukumeti-kurma-gorevi-ctp-lideri-sila-usar-incirliye-verildi",
+     "title": "Mandate to form the government in Northern Cyprus given to CTP leader Sıla Usar İncirli",
+     "lang": "Turkish"
+    },
+    {
+     "outlet": "Arab News (AFP)",
+     "url": "https://www.arabnews.pk/world/turkish-cypriot-opposition-win-to-boost-peace-prospects-incoming-leader-says-3009364",
+     "title": "Turkish Cypriot opposition win to boost peace prospects, incoming leader says"
+    }
+   ],
+   "place": {
+    "lon": 33.37,
+    "lat": 35.18,
+    "label": "Nicosia",
+    "span": 5,
+    "highlight": [
+     "N. Cyprus"
+    ],
+    "secondary": [
+     "Cyprus"
+    ]
+   },
+   "published": "2026-12-26T01:08:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "europe"
+  },
+  {
+   "id": "burkina-madeni-killings-brief",
+   "where": "Burkina Faso",
+   "title": "At least 30 civilians shot dead in a village in eastern Burkina Faso",
+   "text": "Armed men killed at least 30 civilians, including women and children, in Madéni near Fada N'Gourma on 21 December, residents told AFP; survivors disagree over whether soldiers and their civilian auxiliaries or jihadists in army uniforms carried it out, and no official statement has been made.",
+   "countries": [
+    "Burkina Faso"
+   ],
+   "links": [
+    {
+     "outlet": "Arab News (AFP)",
+     "url": "https://www.arabnews.pk/world/armed-men-kill-at-least-30-civilians-in-eastern-burkina-faso-local-sources-3010994",
+     "title": "Armed men kill at least 30 civilians in eastern Burkina Faso"
+    }
+   ],
+   "place": {
+    "lon": 0.35,
+    "lat": 12.0,
+    "label": "Madéni",
+    "span": 8,
+    "highlight": [
+     "Burkina Faso"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "africa"
+  },
+  {
+   "id": "calabar-stampede-brief",
+   "where": "Nigeria",
+   "title": "Crowd crush kills 19 at a Christmas rice handout in Calabar",
+   "text": "Fifteen women and four men died and 12 were hurt in a stampede at a politician's secretariat in Calabar on Christmas Day; Premium Times says a senator was handing out rice, while police told Reuters no distribution was under way and are questioning him.",
+   "countries": [
+    "Nigeria"
+   ],
+   "links": [
+    {
+     "outlet": "Premium Times",
+     "url": "https://www.premiumtimesng.com/regional/south-south-regional/934737-christmas-day-tragedy-19-dead-12-injured-in-stampede-at-rice-distribution-event.html",
+     "title": "Christmas Day tragedy: 19 dead, 12 injured in stampede at rice distribution event"
+    },
+    {
+     "outlet": "The Express Tribune (Reuters)",
+     "url": "https://tribune.com.pk/story/2647397/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
+     "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout"
+    }
+   ],
+   "place": {
+    "lon": 8.32,
+    "lat": 4.96,
+    "label": "Calabar",
+    "span": 8,
+    "highlight": [
+     "Nigeria"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "africa"
+  },
+  {
+   "id": "uganda-muntu-freed-after-army-arrest",
+   "where": "Uganda",
+   "title": "Ex-army chief Mugisha Muntu is freed after ten days in military custody",
+   "text": "Opposition leader Mugisha Muntu, arrested by the army on 15 December on subversion charges, has been released, his party said on Christmas Day; army chief Muhoozi Kainerugaba, the president's son, had said the military would seek a death sentence, and it is not clear whether the court-martial case continues.",
+   "countries": [
+    "Uganda"
+   ],
+   "links": [
+    {
+     "outlet": "Africanews",
+     "url": "https://africanews.com/2026/12/17/uganda-arrests-another-opponent-of-the-president-on-subversion-charges",
+     "title": "Uganda arrests another opponent of the president on subversion charges"
+    }
+   ],
+   "place": {
+    "lon": 32.58,
+    "lat": 0.35,
+    "label": "Kampala",
+    "span": 8,
+    "highlight": [
+     "Uganda"
+    ]
+   },
+   "published": "2026-12-25T16:08:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "africa"
+  },
+  {
+   "id": "zimbabwe-matinyarare-shot-pretoria",
+   "where": "Zimbabwe · South Africa",
+   "title": "Zanu PF distances itself from an activist shot dead in Pretoria",
+   "text": "Zimbabwean activist Rutendo Matinyarare and another man were found shot in a car in Atteridgeville, Pretoria, on 20 December; South African police specialists are investigating, and the ruling Zanu PF says it had \"no direct link\" to him and urges people not to speculate.",
+   "countries": [
+    "Zimbabwe",
+    "South Africa"
+   ],
+   "links": [
+    {
+     "outlet": "NewZimbabwe",
+     "url": "https://www.newzimbabwe.com/no-direct-link-to-him-zanu-pf-distances-itself-from-slain-activist-matinyarare/",
+     "title": "'No direct link to him': Zanu PF distances itself from slain activist Matinyarare"
+    }
+   ],
+   "place": {
+    "lon": 28.19,
+    "lat": -25.75,
+    "label": "Pretoria",
+    "span": 12,
+    "highlight": [
+     "South Africa"
+    ],
+    "secondary": [
+     "Zimbabwe"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "africa"
+  },
+  {
+   "id": "libya-tripoli-airport-reopens-after-12-years",
+   "where": "Libya",
+   "title": "Tripoli's international airport reopens after 12 years",
+   "text": "Tripoli International Airport reopened on 24 December, Libya's independence day, more than 12 years after fighting between armed groups shut it in July 2014; flights had used the smaller Mitiga airport since.",
+   "countries": [
+    "Libya"
+   ],
+   "links": [
+    {
+     "outlet": "Italpress",
+     "url": "https://www.italpress.com/libya-tripoli-international-airport-set-to-resume-operations-after-12-years/",
+     "title": "Libya, Tripoli International Airport set to resume operations after 12 years"
+    }
+   ],
+   "place": {
+    "lon": 13.15,
+    "lat": 32.67,
+    "label": "Tripoli",
+    "span": 7,
+    "highlight": [
+     "Libya"
+    ]
+   },
+   "published": "2026-12-25T12:07:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "mena"
+  },
+  {
+   "id": "kuwait-accuses-iraqi-armed-groups-drone-attack",
+   "where": "Kuwait · Iraq",
+   "title": "Kuwait says drones that attacked it came from Iraq",
+   "text": "Kuwait's foreign ministry says Thursday's drone attack was launched from Iraqi territory by armed groups and asks Baghdad to stop them; Iraq's Kataib Hezbollah has claimed it targeted a US base. No damage was reported.",
+   "countries": [
+    "Kuwait",
+    "Iraq"
+   ],
+   "links": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
+     "title": "Kuwait accuses armed groups in Iraq of launching drone attack on Thursday"
+    },
+    {
+     "outlet": "U.S. News (AP)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-25/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says",
+     "title": "Drone attacks on Kuwait were launched from Iraqi territory, Kuwait foreign ministry says"
+    }
+   ],
+   "place": {
+    "lon": 47.98,
+    "lat": 29.37,
+    "label": "Kuwait City",
+    "span": 8,
+    "highlight": [
+     "Kuwait"
+    ],
+    "secondary": [
+     "Iraq"
+    ]
+   },
+   "published": "2026-12-25T21:07:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "mena"
+  },
+  {
+   "id": "damascus-mazzeh-taxi-bomb-three-dead",
+   "where": "Syria",
+   "title": "Taxi bomb kills three in Damascus on Christmas Eve",
+   "text": "A device in the boot of a taxi exploded near a security checkpoint in the Mazzeh district on 24 December, killing three and wounding seven, the health ministry said; no one has claimed it.",
+   "countries": [
+    "Syria"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
+     "title": "Three killed, seven injured in car explosion in Syria's Damascus"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+     "title": "Three dead, seven injured in Damascus taxi explosion"
+    }
+   ],
+   "place": {
+    "lon": 36.27,
+    "lat": 33.5,
+    "label": "Damascus",
+    "span": 6,
+    "highlight": [
+     "Syria"
+    ]
+   },
+   "published": "2026-12-24T18:07:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "mena"
+  },
+  {
+   "id": "pakistan-closes-al-jazeera-islamabad-bureau",
+   "where": "Pakistan",
+   "title": "Pakistan orders Al Jazeera's Islamabad bureau shut",
+   "text": "The government withdrew Al Jazeera's permission to operate, citing regulatory non-compliance; the network calls it a serious escalation against press freedom and asks for it to be reversed.",
+   "countries": [
+    "Pakistan"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau",
+     "title": "Al Jazeera 'strongly condemns' Pakistan move to close its Islamabad bureau"
+    },
+    {
+     "outlet": "CTV News",
+     "url": "https://www.ctvnews.ca/world/article/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/",
+     "title": "Pakistan closes Al Jazeera's Islamabad bureau over regulatory issues"
+    }
+   ],
+   "place": {
+    "lon": 73.05,
+    "lat": 33.69,
+    "label": "Islamabad",
+    "span": 9,
+    "highlight": [
+     "Pakistan"
+    ]
+   },
+   "published": "2026-12-25T21:07:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "asia"
+  },
+  {
+   "id": "chinakuri-mine-dna-identified-brief",
+   "where": "India",
+   "title": "Chinakuri mine: 36 dead identified, about 20 still missing",
+   "text": "All 36 bodies recovered from West Bengal's flooded Chinakuri coal mine have been identified by DNA; about 20 men are still missing underground.",
+   "countries": [
+    "India"
+   ],
+   "links": [
+    {
+     "outlet": "Outlook India",
+     "url": "https://www.outlookindia.com/national/bengal-mine-blast-dna-tests-identify-all-36-severely-decomposed-bodies-remains-handed-over-to-families",
+     "title": "DNA tests identify all 36 bodies, remains handed over to families"
+    }
+   ],
+   "place": {
+    "lon": 86.88,
+    "lat": 23.7,
+    "label": "Chinakuri",
+    "span": 9,
+    "highlight": [
+     "India"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "asia"
+  },
+  {
+   "id": "vanuatu-loss-damage-fund-20-million",
+   "where": "Vanuatu",
+   "title": "Vanuatu wins $20m from the new UN loss-and-damage fund",
+   "text": "Vanuatu is one of five first recipients of the UN fund for climate loss and damage, approved in Manila; its four-year project from March 2027 pays for community grants, micro-insurance, cash transfers and moving a vulnerable community (reported 21 December).",
+   "countries": [
+    "Vanuatu"
+   ],
+   "links": [
+    {
+     "outlet": "PINA",
+     "url": "https://pina.com.fj/2026/12/21/vanuatu-secures-vt2-4-billion-in-loss-and-damage-funding/",
+     "title": "Vanuatu secures VT2.4 billion in loss and damage funding"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries",
+     "title": "New climate fund approves first tranche of $84m for five countries"
+    }
+   ],
+   "place": {
+    "lon": 168.32,
+    "lat": -17.73,
+    "label": "Port Vila",
+    "span": 12,
+    "highlight": [
+     "Vanuatu"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "oceania"
+  },
   {
    "id": "turkey-minimum-wage-2027-30-percent",
    "region": "mena",
@@ -2459,34 +3295,6 @@
    },
    "published": "2026-12-26T03:07:00Z",
    "updated": "2026-12-26T03:07:00Z"
-  },
-  {
-   "id": "uganda-muntu-freed-after-army-arrest",
-   "region": "africa",
-   "where": "Uganda",
-   "title": "Uganda's ex-army chief Mugisha Muntu is freed, his party says, ten days after his arrest",
-   "text": "Mugisha Muntu, a former army commander turned opposition figure, has been released from military detention, his party said on Christmas Day; the army had arrested him on 15 December on charges of subversion, and army chief Muhoozi Kainerugaba, the president's son, had said the military would seek a death sentence. The terms of his release and whether the court-martial case continues were not stated in the reports seen.",
-   "countries": [
-    "Uganda"
-   ],
-   "links": [
-    {
-     "outlet": "Africanews",
-     "url": "https://africanews.com/2026/12/17/uganda-arrests-another-opponent-of-the-president-on-subversion-charges",
-     "title": "Uganda arrests another opponent of the president on subversion charges"
-    }
-   ],
-   "place": {
-    "lon": 32.58,
-    "lat": 0.35,
-    "label": "Kampala",
-    "span": 8,
-    "highlight": [
-     "Uganda"
-    ]
-   },
-   "published": "2026-12-25T16:08:00Z",
-   "updated": "2026-12-25T16:08:00Z"
   },
   {
    "id": "dudinka-taimyr-heating-outage-emergency",
@@ -3099,242 +3907,6 @@
    "updated": "2026-12-25T13:08:00Z"
   },
   {
-   "id": "pakistan-senate-kp-child-marriage-bill",
-   "region": "asia",
-   "where": "Pakistan",
-   "title": "Pakistan's Senate sets 18 as the minimum marriage age in Khyber Pakhtunkhwa",
-   "text": "On Thursday 24 December the Senate passed a bill replacing a 1929 law in the province: marrying, arranging or performing a marriage of anyone under 18 now carries two to three years in prison and a fine of up to Rs45,000, and offences are non-bailable. Nikah registrars must check both parties' identity cards. The earlier law set only a Rs1,000 fine. A Senate committee had approved the text unanimously on Monday after adding a right of appeal; members had called the penalties for parents harsh.",
-   "countries": [
-    "Pakistan"
-   ],
-   "links": [
-    {
-     "outlet": "Dawn",
-     "url": "https://www.dawn.com/news/2053487/senate-passes-bill-against-child-marriage-in-kp-sets-18-as-minimum-age",
-     "title": "Senate passes bill against child marriage in KP, sets 18 as minimum age"
-    },
-    {
-     "outlet": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2646754/marriage-under-18-to-invite-jail-in-khyber-pakhtunkhwa",
-     "title": "Marriage under 18 to invite jail in Khyber-Pakhtunkhwa"
-    }
-   ],
-   "place": {
-    "lon": 71.5,
-    "lat": 34.0,
-    "label": "Khyber Pakhtunkhwa",
-    "span": 9,
-    "highlight": [
-     "Pakistan"
-    ]
-   },
-   "published": "2026-12-24T16:08:00Z",
-   "updated": "2026-12-24T16:08:00Z"
-  },
-  {
-   "id": "ethiopia-nile-compensation-claim-egypt-answers",
-   "region": "africa",
-   "where": "Ethiopia / Egypt",
-   "title": "Ethiopia puts a $33.9 billion price on delayed Nile projects; Egypt calls the claim unproven",
-   "text": "Ethiopia's water ministry says 23 water projects delayed by downstream opposition cost it $22.5 billion, and adds $11.4 billion it has spent on conserving the basin, and has set up a committee to assess the losses. A former Egyptian assistant foreign minister replied in Ahram Online on 22 December that a lost opportunity is not a financial loss, that raising objections is not unlawful, and that Egypt would share watershed costs only under an agreed legal framework.",
-   "countries": [
-    "Ethiopia",
-    "Egypt"
-   ],
-   "links": [
-    {
-     "outlet": "Capital Ethiopia",
-     "url": "https://capitalethiopia.com/2026/12/22/ethiopia-seeks-22-5-billion-for-delayed-water-projects-from-nile-down-stream-countries/",
-     "title": "Ethiopia seeks $22.5 billion for delayed water projects from Nile downstream countries"
-    },
-    {
-     "outlet": "Ahram Online (Egypt)",
-     "url": "https://english.ahram.org.eg/News/586501.aspx",
-     "title": "The Nile is a shared responsibility, not a basis for unilateral claims"
-    }
-   ],
-   "place": {
-    "lon": 37.0,
-    "lat": 12.0,
-    "label": "Blue Nile basin",
-    "span": 20,
-    "highlight": [
-     "Ethiopia"
-    ],
-    "secondary": [
-     "Egypt",
-     "Sudan"
-    ]
-   },
-   "published": "2026-12-24T16:08:00Z",
-   "updated": "2026-12-24T16:08:00Z"
-  },
-  {
-   "id": "uganda-nrm-endorses-muhoozi-2031",
-   "region": "africa",
-   "where": "Uganda",
-   "title": "Uganda's ruling party leaders back the president's son as 2031 candidate",
-   "text": "The executive committee of Uganda's ruling NRM agreed on Tuesday to make army chief Gen. Muhoozi Kainerugaba, son of President Yoweri Museveni, its presidential candidate in 2031, five party figures told AFP; it had rejected the same idea a month earlier. Three of 28 members openly opposed it, citing rights abuses, and the party has not commented publicly.",
-   "countries": [
-    "Uganda"
-   ],
-   "links": [
-    {
-     "outlet": "Citizen Digital",
-     "url": "https://citizen.digital/article/musevenis-party-nrm-endorses-son-muhoozi-as-his-successor-n396102",
-     "title": "Museveni's party NRM endorses son Muhoozi as his successor"
-    }
-   ],
-   "place": {
-    "lon": 32.58,
-    "lat": 0.35,
-    "label": "Kampala",
-    "span": 8,
-    "highlight": [
-     "Uganda"
-    ]
-   },
-   "published": "2026-12-24T17:07:00Z",
-   "updated": "2026-12-24T17:07:00Z"
-  },
-  {
-   "id": "damascus-mazzeh-taxi-bomb-three-dead",
-   "region": "mena",
-   "where": "Syria",
-   "title": "Taxi bomb kills three in Damascus's Mazzeh district on Christmas Eve",
-   "text": "An explosive device planted in the boot of a taxi went off near a security checkpoint in Mazzeh on Thursday 24 December, killing three and wounding seven, the health ministry says. No one has claimed it and authorities have opened an investigation.",
-   "countries": [
-    "Syria"
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
-     "title": "Three killed, seven injured in car explosion in Syria's Damascus"
-    },
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
-     "title": "Three dead, seven injured in Damascus taxi explosion"
-    }
-   ],
-   "place": {
-    "lon": 36.27,
-    "lat": 33.5,
-    "label": "Mazzeh, Damascus",
-    "span": 6,
-    "highlight": [
-     "Syria"
-    ]
-   },
-   "published": "2026-12-24T18:07:00Z",
-   "updated": "2026-12-24T20:07:00Z"
-  },
-  {
-   "id": "libya-tripoli-airport-reopens-after-12-years",
-   "region": "mena",
-   "where": "Libya",
-   "title": "Tripoli's international airport reopens after 12 years of closure",
-   "text": "Libya's main Tripoli airport, shut since fighting in July 2014, was set to reopen on 24 December, Libya's independence anniversary, and Asharq Al-Awsat reported it open on 25 December. Libyan Airlines was reported to resume operations there on 25 December; which routes fly first has not been confirmed.",
-   "countries": [
-    "Libya"
-   ],
-   "links": [
-    {
-     "outlet": "Italpress",
-     "url": "https://www.italpress.com/libya-tripoli-international-airport-set-to-resume-operations-after-12-years/",
-     "title": "Libya, Tripoli International Airport set to resume operations after 12 years"
-    },
-    {
-     "outlet": "Centre for Aviation",
-     "url": "https://centreforaviation.com/news/libyan-airlines-to-resume-operations-at-tripoli-idris-airport-on-25-dec-2026-1384537",
-     "title": "Libyan Airlines to resume operations at Tripoli Idris Airport on 25-Dec-2026"
-    }
-   ],
-   "place": {
-    "lon": 13.16,
-    "lat": 32.66,
-    "label": "Tripoli",
-    "span": 8,
-    "highlight": [
-     "Libya"
-    ]
-   },
-   "published": "2026-12-25T12:07:00Z",
-   "updated": "2026-12-25T12:07:00Z"
-  },
-  {
-   "id": "pakistan-closes-al-jazeera-islamabad-bureau",
-   "region": "asia",
-   "where": "Pakistan",
-   "title": "Pakistan withdraws Al Jazeera's permission to operate in Islamabad",
-   "text": "Pakistan's government has withdrawn Al Jazeera's permission to work and ordered its Islamabad bureau shut, citing regulatory non-compliance, Dawn reports. Al Jazeera says it strongly condemns what it calls a serious escalation against press freedom and urges reversal.",
-   "countries": [
-    "Pakistan",
-    "Qatar"
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera English",
-     "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau",
-     "title": "Al Jazeera 'strongly condemns' Pakistan move to close its Islamabad bureau"
-    },
-    {
-     "outlet": "CTV News",
-     "url": "https://www.ctvnews.ca/world/article/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/",
-     "title": "Pakistan closes Al Jazeera's Islamabad bureau over regulatory issues"
-    }
-   ],
-   "place": {
-    "lon": 73.05,
-    "lat": 33.69,
-    "label": "Islamabad",
-    "span": 9,
-    "highlight": [
-     "Pakistan"
-    ]
-   },
-   "published": "2026-12-25T21:07:00Z",
-   "updated": "2026-12-25T21:07:00Z"
-  },
-  {
-   "id": "kuwait-accuses-iraqi-armed-groups-drone-attack",
-   "region": "mena",
-   "where": "Kuwait",
-   "title": "Kuwait says armed groups in Iraq launched Thursday's drone attack on it",
-   "text": "Kuwait's foreign ministry says the drones that its army countered on Thursday were launched from Iraqi territory by armed groups, and asks Baghdad to stop further attacks. No damage or casualties were reported; it also cited a missile and drone attack on Tuesday.",
-   "countries": [
-    "Kuwait",
-    "Iraq"
-   ],
-   "links": [
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
-     "title": "Kuwait accuses armed groups in Iraq of launching drone attack on Thursday"
-    },
-    {
-     "outlet": "U.S. News (AP)",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-25/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says",
-     "title": "Drone attacks on Kuwait were launched from Iraqi territory, Kuwait foreign ministry says"
-    }
-   ],
-   "place": {
-    "lon": 47.98,
-    "lat": 29.37,
-    "label": "Kuwait City",
-    "span": 8,
-    "highlight": [
-     "Kuwait"
-    ],
-    "secondary": [
-     "Iraq"
-    ]
-   },
-   "published": "2026-12-25T21:07:00Z",
-   "updated": "2026-12-25T21:07:00Z"
-  },
-  {
    "id": "bangladesh-halts-indian-freight-trains-darshana",
    "region": "asia",
    "where": "Bangladesh",
@@ -3399,46 +3971,87 @@
    ],
    "published": "2026-12-26T00:07:00Z",
    "updated": "2026-12-26T00:07:00Z"
-  },
-  {
-   "id": "northern-cyprus-incirli-coalition-talks",
-   "where": "Northern Cyprus",
-   "region": "mena",
-   "title": "Pro-reunification party starts forming Northern Cyprus government after winning half the seats",
-   "text": "The Republican Turkish Party, which backs a federal settlement, took 25 of 50 seats on 6 December, one short of a majority. Its leader Sıla Usar İncirli was asked to form a government on 22 December and has until 5 January; AFP reports the centre-left TDP is her expected partner. The outgoing coalition had backed two separate states.",
-   "countries": [
-    "Cyprus"
-   ],
-   "place": {
-    "lon": 33.37,
-    "lat": 35.18,
-    "label": "Nicosia",
-    "span": 4,
-    "highlight": [
-     "N. Cyprus"
-    ],
-    "secondary": [
-     "Cyprus"
-    ]
-   },
-   "links": [
-    {
-     "outlet": "Euronews Türkçe",
-     "url": "https://tr.euronews.com/2026/12/22/kuzey-kibrista-hukumeti-kurma-gorevi-ctp-lideri-sila-usar-incirliye-verildi",
-     "lang": "Turkish",
-     "title": "Mandate to form the government in Northern Cyprus given to CTP leader Sıla Usar İncirli"
-    },
-    {
-     "outlet": "Arab News (AFP)",
-     "url": "https://www.arabnews.pk/world/turkish-cypriot-opposition-win-to-boost-peace-prospects-incoming-leader-says-3009364",
-     "title": "Turkish Cypriot opposition win to boost peace prospects, incoming leader says"
-    }
-   ],
-   "published": "2026-12-26T01:08:00Z",
-   "updated": "2026-12-26T01:08:00Z"
   }
  ],
  "swiss": [
+  {
+   "id": "blatten-church-statues-found-rubble",
+   "where": "Valais",
+   "title": "Three 18th-century saints found under Blatten's rubble",
+   "text": "Workers clearing Blatten's parish church, destroyed by the landslide of May 2025, found early-18th-century wooden statues of Saints Anthony, Maurice and Joseph under ten metres of debris, along with a nativity crib. The church council's president says they are surprisingly well preserved; they may be by the carver Johann Sigristen and are drying out in Brig.",
+   "links": [
+    {
+     "outlet": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/wiederaufbau-nach-bergsturz-weihnachtswunder-zufallsfund-in-zerstoerter-kirche-von-blatten",
+     "title": "'Christmas miracle': chance find in Blatten's destroyed church",
+     "lang": "German"
+    }
+   ],
+   "place": {
+    "lon": 7.82,
+    "lat": 46.42,
+    "label": "Blatten",
+    "span": 4,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "home"
+  },
+  {
+   "id": "st-moritz-avalanche-italian-skier-killed",
+   "where": "Graubünden",
+   "title": "Avalanche near St. Moritz kills an Italian ski tourer",
+   "text": "An avalanche off the marked pistes near the Murtèl station above St. Moritz swept away three ski tourers from the Bergamo area on 22 December; a 29-year-old died in hospital in Lugano and two companions were flown to Samedan. Police and prosecutors are investigating.",
+   "links": [
+    {
+     "outlet": "Sky TG24",
+     "url": "https://tg24.sky.it/mondo/2026/12/23/valanga-svizzera-sciatore-italiano-morto",
+     "title": "Avalanche near St. Moritz: Italian ski tourers swept away, one dead and two injured",
+     "lang": "Italian"
+    }
+   ],
+   "place": {
+    "lon": 9.84,
+    "lat": 46.49,
+    "label": "St. Moritz",
+    "span": 4,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "home"
+  },
+  {
+   "id": "cas-rejects-russian-biathlon-appeal",
+   "where": "Lausanne · Sport",
+   "title": "Lausanne's sport court keeps Russian biathletes out of the World Cup",
+   "text": "The Lausanne-based Court of Arbitration for Sport said on 23 December it had no jurisdiction over the Russian federation's appeal, so the ban in force since 2022 stays.",
+   "links": [
+    {
+     "outlet": "blue News (Keystone-ATS)",
+     "url": "https://www.bluewin.ch/fr/sport/les-russes-toujours-au-ban-de-la-coupe-du-monde-li.3726857",
+     "title": "The Russians still banned from the World Cup",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "home"
+  },
   {
    "id": "swiss-cash-reserve-cyberattack-advice",
    "where": "Supply",
@@ -3750,6 +4363,90 @@
  ],
  "local": [
   {
+   "id": "vaud-all-districts-housing-shortage",
+   "where": "Housing",
+   "title": "Every Vaud district is now short of housing",
+   "text": "Aigle fell below the 1.5% vacancy threshold, so all ten districts are now officially short of housing; the cantonal rate is 0.91%, and six districts, Lausanne among them, are below 1%.",
+   "links": [
+    {
+     "outlet": "La Télé (Keystone-ATS)",
+     "url": "https://latele.ch/articles/tous-les-districts-vaudois-sont-desormais-en-penurie-de-logements",
+     "title": "Housing shortage: all Vaud districts affected",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "home"
+  },
+  {
+   "id": "vaudoise-assurances-data-theft",
+   "where": "Cybercrime",
+   "title": "Vaudoise Assurances hit by a data theft",
+   "text": "The Lausanne-based insurer says hackers, using AI agents, stole clients' personal data, the latest in a run of attacks on Vaud institutions after the Lausanne transport company tl.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/emissions/info-vaud/info-vaud-s-2026-e-202?s=1",
+     "title": "Data theft at Vaudoise Assurances",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "home"
+  },
+  {
+   "id": "yverdon-maison-ailleurs-50-years",
+   "where": "Yverdon-les-Bains",
+   "title": "Yverdon's science-fiction museum turns 50",
+   "text": "The Maison d'Ailleurs marks 50 years with an exhibition on Pierre Versins, whose collection founded it in 1976; its director says it has found stability after years of trouble.",
+   "links": [
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/actualite/articles/la-maison-d-ailleurs-fete-ses-50-ans-en-revenant-sur-ses-origines",
+     "title": "The Maison d'Ailleurs celebrates its 50 years by revisiting its origins",
+     "lang": "French"
+    },
+    {
+     "outlet": "La Télé",
+     "url": "https://latele.ch/articles/le-pere-noel-distribue-ses-cadeaux-au-chuv",
+     "title": "Father Christmas brings presents to young CHUV patients",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": 6.64,
+    "lat": 46.78,
+    "label": "Yverdon-les-Bains",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "home"
+  },
+  {
    "id": "riviera-noel-montreux-635000-visitors",
    "where": "Riviera",
    "title": "Montreux's Christmas market draws 570,000 visitors",
@@ -4042,6 +4739,116 @@
  ],
  "colombia": [
   {
+   "id": "cauca-carabali-kidnapping",
+   "where": "Cauca",
+   "title": "Afro-Colombian leader's son still held after two weeks",
+   "text": "Abel Eduardo Carabalí, 23, son of Afro-Colombian leader Clemencia Carabalí, was seized near Santander de Quilichao on 13 December; no group has claimed it, and the UN and the JEP peace court demand his release.",
+   "links": [
+    {
+     "outlet": "El Espectador",
+     "url": "https://elespectador.com/judicial/onu-pide-liberar-a-hijo-de-exconsejera-presidencial-carabali-tras-diez-dias-de-secuestro",
+     "title": "UN asks for release of ex-adviser Carabalí's son after ten days",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "El País (Cali)",
+     "url": "https://www.elpais.com.co/judicial/incertidumbre-por-el-paradero-de-kike-carabali-convocan-planton-en-santander-de-quilichao-para-exigir-su-liberacion-2257.html",
+     "title": "Uncertainty over Kike Carabalí's whereabouts; vigil called",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -76.48,
+    "lat": 3.01,
+    "label": "Santander de Quilichao",
+    "span": 6,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
+  {
+   "id": "colombia-holguin-un-candidacy-not-backed",
+   "where": "Diplomacy",
+   "title": "Government will not back Holguín for UN secretary-general",
+   "text": "President Abelardo de la Espriella's government refused to back former foreign minister María Ángela Holguín, a critic, citing other Latin American candidates.",
+   "links": [
+    {
+     "outlet": "La Silla Vacía",
+     "url": "https://www.lasillavacia.com/en-vivo/duerma-informado-con-las-claves-de-este-22-de-diciembre-de-2026/",
+     "title": "Key points of 22 December 2026",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 8,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
+  {
+   "id": "colombia-southcom-boat-strike-navy-rescue",
+   "where": "Pacific",
+   "title": "US says it struck a drug boat; Colombia's navy says it rescued fishermen",
+   "text": "US Southern Command said it hit a drug boat in the Pacific; the Colombian Navy reported rescuing three shipwrecked fishermen and mentioned no attack.",
+   "links": [
+    {
+     "outlet": "La Silla Vacía",
+     "url": "https://www.lasillavacia.com/en-vivo/duerma-informado-con-las-claves-de-este-22-de-diciembre-de-2026/",
+     "title": "Key points of 22 December 2026",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -78.5,
+    "lat": 3.0,
+    "label": "Pacific coast",
+    "span": 10,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
+  {
+   "id": "segunda-marquetalia-oscar-barreto-killed",
+   "where": "Security",
+   "title": "Army kills Segunda Marquetalia commander in Valle",
+   "text": "Troops killed alias \"Óscar Barreto\", a commander of the Segunda Marquetalia dissident group with a COP 4 billion bounty, in Valle del Cauca on 22 December, President de la Espriella said.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/23/abelardo-de-la-espriella-confirmo-la-baja-de-alias-oscar-barreto-cabecilla-de-la-segunda-marquetalia-en-valle-del-cauca/",
+     "title": "De la Espriella confirms death of alias Óscar Barreto",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -76.24,
+    "lat": 3.42,
+    "label": "Pradera",
+    "span": 8,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-23T05:48:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "americas"
+  },
+  {
    "id": "catatumbo-christmas-eve-drone-attacks",
    "where": "Catatumbo",
    "title": "Drones strike Catatumbo homes and a school on Christmas Eve",
@@ -4237,32 +5044,6 @@
    "region": "americas"
   },
   {
-   "id": "segunda-marquetalia-oscar-barreto-killed",
-   "where": "Security",
-   "title": "Army kills Segunda Marquetalia commander in Valle",
-   "text": "Troops killed alias \"Óscar Barreto\", a Segunda Marquetalia commander with a COP 4bn reward on his head, in Valle del Cauca on Tuesday.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/23/abelardo-de-la-espriella-confirmo-la-baja-de-alias-oscar-barreto-cabecilla-de-la-segunda-marquetalia-en-valle-del-cauca/",
-     "title": "De la Espriella confirms death of alias Óscar Barreto",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": -76.24,
-    "lat": 3.42,
-    "label": "Pradera",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T05:48:00Z",
-   "region": "americas"
-  },
-  {
    "id": "jep-arrest-order-mines-minister-arboleda",
    "where": "Justice",
    "title": "Government attacks JEP arrest order against minister",
@@ -4367,7 +5148,7 @@
     90.65,
     90.8
    ],
-   "asof": "Closes of 24 Dec (SIX: 23 Dec)"
+   "asof": "Closes of 24 Dec; most markets shut 25–26 Dec"
   },
   {
    "name": "Gold",
@@ -4377,7 +5158,12 @@
   {
    "name": "S&P 500",
    "value": "7,430.93",
-   "change": "+0.7%"
+   "change": "+0.7%",
+   "series": [
+    7318.07,
+    7378.44,
+    7430.93
+   ]
   },
   {
    "name": "SMI",
@@ -4401,64 +5187,98 @@
  ],
  "opinion": [
   {
-   "field": "US–China · chips",
-   "where": "European press",
-   "title": "Europe is not Washington's pawn",
-   "text": "The Netherlands' *De Telegraaf* says the US chip bill goes too far in telling Europe what it may sell China; ASML is a world leader, not a junior partner. Germany's *FAZ* calls the controls a breach of international law and urges Brussels to answer as one.",
+   "field": "Ukraine · holiday truce",
+   "where": "Ukrainian, Russian and Asian press",
+   "title": "Pauses that buy time, for whom?",
+   "text": "Ukraine's *Kyiv Independent* says the peace push lets Moscow keep bombing between pauses; Russia's *Komsomolskaya Pravda* hails the pause as Putin's gesture. In Hong Kong's *SCMP*, Cliff Buddle expects no lasting peace from it.",
    "links": [
     {
-     "outlet": "De Telegraaf",
-     "url": "https://www.telegraaf.nl/opinie/hoofdredactie-amerikaanse-beperking-voor-asml-gaat-stap-te-ver/166633061.html",
-     "lang": "Dutch",
-     "title": "Editorial: American restriction on ASML goes a step too far"
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/how-trumps-ukraine-peace-push-gave-russia-more-room-to-wage-war/",
+     "title": "How Trump's Ukraine peace push gave Russia more room to wage war"
     },
     {
-     "outlet": "Frankfurter Allgemeine Zeitung",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/usa-zwingen-europa-zu-exportkontrollen-gegen-china-bruessel-muss-handeln-201799231.html",
-     "lang": "German",
-     "title": "US forces Europe into export controls against China: Brussels must act"
+     "outlet": "Komsomolskaya Pravda (via news.mail.ru)",
+     "url": "https://news.mail.ru/svo/73593244/",
+     "title": "Christmas truce: what is known",
+     "lang": "Russian"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball",
+     "title": "Christmas Day truce set for Ukraine war: will both sides play ball?"
     }
    ]
   },
   {
-   "field": "Poland · Christmas",
-   "where": "Polish press",
-   "title": "The story under the tinsel",
-   "text": "In *Gazeta Wyborcza*, Catholic writer Tomasz Terlikowski argues that a commercial Christmas is to be expected, and that the Gospel tells of a difficult pregnancy, Joseph's love and the loneliness of the rejected.",
+   "field": "Paraguay · floods",
+   "where": "Paraguayan press",
+   "title": "A catastrophe declared late",
+   "text": "In Paraguay's *TuNota*, Aldo Benítez calls the catastrophe declaration a bid for foreign aid that covers weak prevention; the government says it lets the army help and limits no rights.",
    "links": [
     {
-     "outlet": "Gazeta Wyborcza",
-     "url": "https://wyborcza.pl/7,75968,33189439,awantura-o-grudniowe-swieta-pokazuje-ze-duza-czesc-wierzacych.html",
-     "lang": "Polish",
-     "title": "The row over the December holidays"
+     "outlet": "TuNota",
+     "url": "https://www.tunota.com/mundo/paraguay-declara-catastrofe-reacciones-y-temor-por-lo-que-viene-2026-12-23",
+     "title": "Paraguay declares catastrophe: reactions and fear of what is coming",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "ABC Color",
+     "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
+     "title": "Government declares climate catastrophe over storm and Paraguay River rise",
+     "lang": "Spanish"
     }
    ]
   },
   {
-   "field": "United Nations",
-   "where": "Mexican press",
-   "title": "A Latin American woman for the UN",
-   "text": "Mexico's left-wing *La Jornada* backs Alicia Bárcena for UN secretary-general over Costa Rica's Rebeca Grynspan and the UAE's Lana Nusseibeh, as a defender of multilateralism.",
+   "field": "Serbia · election",
+   "where": "Luxembourg and Serbian press",
+   "title": "A vote in the shadow of Barič",
+   "text": "Luxembourg's *Tageblatt*, quoted by N1, notes neighbours' unease over the favourite Radomir Saičić's past remarks on Bosnia, Kosovo and Montenegro; Serbian monitors at CRTA call the race \"not a festival of democracy\".",
+   "links": [
+    {
+     "outlet": "N1 (Beta, citing Tageblatt)",
+     "url": "https://n1info.rs/vesti/tageblat-predsednicki-izbori-u-srbiji-u-senci-nesrece-u-baricu-formiranja-vlade-i-hapsenja-funkcionera-sns-a/",
+     "title": "Tageblatt: Serbia's presidential vote in the shadow of Barič, government formation and SNS arrests",
+     "lang": "Serbian"
+    },
+    {
+     "outlet": "N1",
+     "url": "https://n1info.rs/vesti/u-kakvoj-atmosferi-srbija-docekuje-predsednicke-izbore/",
+     "title": "In what atmosphere Serbia awaits the presidential election",
+     "lang": "Serbian"
+    }
+   ]
+  },
+  {
+   "field": "Ethiopia · Nile",
+   "where": "Egyptian press",
+   "title": "A bill Cairo will not pay",
+   "text": "In Egypt's state-run *Ahram Online*, ex-diplomat Mohamed Hegazy says lobbying against loans is lawful and a lost opportunity is no financial loss.",
+   "links": [
+    {
+     "outlet": "Ahram Online (state)",
+     "url": "https://english.ahram.org.eg/News/586501.aspx",
+     "title": "The Nile is a shared responsibility, not a basis for unilateral claims"
+    }
+   ]
+  },
+  {
+   "field": "Cuba · US",
+   "where": "Mexican and US press",
+   "title": "Pressure or aggression?",
+   "text": "Mexico's *La Jornada* calls US strike planning illegitimate aggression; *Newsweek* notes Democrats taking Congress in January oppose an attack.",
    "links": [
     {
      "outlet": "La Jornada",
-     "url": "https://www.jornada.com.mx/noticia/2026/12/24/editorial/mexico-en-la-onu",
-     "lang": "Spanish",
-     "title": "Editorial: Mexico at the UN"
-    }
-   ]
-  },
-  {
-   "field": "Sahel · AES",
-   "where": "Malian press",
-   "title": "A confederation that holds",
-   "text": "In an interview run by *Maliweb* from Sputnik Afrique, a member of Mali's transitional parliament argues the Sahel confederation has lasted because its leaders set aside personal ambition, a view shared by the juntas.",
-   "links": [
+     "url": "https://www.jornada.com.mx/noticia/2026/12/24/mundo/en-secreto-planean-en-el-pentagono-y-maralago-atacar-a-cuba",
+     "title": "Pentagon and Mar-a-Lago secretly plan attack on Cuba",
+     "lang": "Spanish"
+    },
     {
-     "outlet": "Maliweb",
-     "url": "https://www.maliweb.net/economie/cooperation/aes-des-presidents-matures-au-service-des-interets-des-populations-3123139.html",
-     "lang": "French",
-     "title": "AES: mature presidents serving the people"
+     "outlet": "Newsweek",
+     "url": "https://newsweek.com/us-strike-cuba-tensions-rise-12845003",
+     "title": "US strike on Cuba? Tensions rise"
     }
    ]
   }
@@ -4466,58 +5286,58 @@
  "week": [
   {
    "date": "Sat 26 Dec",
-   "where": "Russia · Ukraine",
-   "text": "First 48-hour holiday truce ends at 00:01 Moscow time"
-  },
-  {
-   "date": "25–27 Dec",
-   "where": "Bangladesh",
-   "text": "Window Sheikh Hasina named for her return from India"
+   "where": "Israel",
+   "text": "Right-wing protest against Prime Minister Gadi Eisenkot's new government"
   },
   {
    "date": "Sun 27 Dec",
    "where": "Serbia",
-   "text": "Presidential election; student-backed Radomir Saičić runs"
+   "text": "Presidential election; student-backed Radomir Saičić is favourite, turnout forecast near 40%"
   },
   {
    "date": "Mon 28 Dec",
-   "where": "French Guiana",
-   "text": "Vega-C to launch Italy's IRIDE Earth-observation satellites from Kourou"
+   "where": "Bangladesh · India",
+   "text": "Date Sheikh Hasina's party names for her return through Benapole"
+  },
+  {
+   "date": "Mon 28 Dec",
+   "where": "Libya",
+   "text": "Saddam Haftar sworn in as commander of the eastern army"
+  },
+  {
+   "date": "28–30 Dec",
+   "where": "Myanmar",
+   "text": "Shan State peace conference in Taunggyi; nine armed groups invited"
   },
   {
    "date": "Thu 31 Dec",
-   "where": "Russia · Ukraine",
-   "text": "Second 48-hour truce begins at 00:01 Moscow time, to 2 January"
-  },
-  {
-   "date": "Thu 31 Dec",
-   "where": "Vaud",
-   "text": "Vevey's Christmas festivities on Place Scanavin close"
+   "where": "United Nations · Bangladesh",
+   "text": "António Guterres leaves office; Dhaka's halt to Indian freight trains runs out"
   },
   {
    "date": "Fri 1 Jan",
-   "where": "Cuba",
-   "text": "Revolution anniversary, floated by US officials as a possible strike date"
+   "where": "Colombia",
+   "text": "New minimum wage of COP 1,927,746 (+10.1%) takes effect"
   },
   {
-   "date": "≈Sat 2 Jan",
-   "where": "United States",
-   "text": "Deadline for Trump to sign or veto the chip export bill; Congress ends on 3 January"
+   "date": "Fri 1 Jan",
+   "where": "Vaud",
+   "text": "Canton starts the year without a budget, spending on 2026 lines"
   },
   {
-   "date": "4–8 Jan",
-   "where": "Switzerland · Euro area · US",
-   "text": "SNB December minutes, euro-area flash inflation, US December jobs report"
+   "date": "Fri 1 Jan",
+   "where": "Russia",
+   "text": "Year-round call-up of 286,000 conscripts begins"
   },
   {
-   "date": "6–8 Jan",
-   "where": "Russia · Ukraine",
-   "text": "Orthodox Christmas truce, the last of the three pauses"
+   "date": "Tue 5 Jan",
+   "where": "Northern Cyprus",
+   "text": "Deadline for Sıla Usar İncirli to present her government"
   },
   {
-   "date": "Mon 18 Jan",
-   "where": "Netherlands",
-   "text": "Daily fines on Meta begin if its glasses stay on sale"
+   "date": "Sun 10 Jan",
+   "where": "Serbia",
+   "text": "Provisional date of a presidential run-off, if needed"
   }
  ],
  "swiss_line": {
@@ -4549,31 +5369,30 @@
   "source": "Source: ECB via macrodata.ch"
  },
  "local_chart": {
-  "title": "Dual nationals, % of Swiss citizens",
+  "title": "Housing vacancy rate, %",
   "bars": [
    {
-    "label": "Geneva",
-    "value": 51
+    "label": "Vaud, end 2025",
+    "value": 0.94
    },
    {
-    "label": "Vaud",
-    "value": 36,
+    "label": "Vaud, end 2026",
+    "value": 0.91,
     "highlight": true
    },
    {
-    "label": "Ticino",
-    "value": 32
+    "label": "Aigle, end 2025",
+    "value": 1.58
    },
    {
-    "label": "Switzerland",
-    "value": 22
-   },
-   {
-    "label": "Uri",
-    "value": 8
+    "label": "Aigle, end 2026",
+    "value": 1.49,
+    "highlight": true
    }
   ],
-  "source": "Source: Federal Statistical Office via Keystone-SDA"
+  "mark": 1.5,
+  "mark_label": "shortage threshold",
+  "source": "Source: State of Vaud via Keystone-ATS (three-year average)"
  },
  "colombia_chart": {
   "title": "Drone attacks by armed groups",
