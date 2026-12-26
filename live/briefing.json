@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-25",
-  "updated": "2026-12-26T02:07:00Z"
+  "updated": "2026-12-26T03:07:00Z"
  },
  "stories": [
   {
@@ -1131,126 +1131,21 @@
    "updated": "2026-12-26T02:07:00Z"
   },
   {
-   "id": "khyber-bara-funeral-suicide-attack",
-   "region": "asia",
-   "score": 22,
-   "kicker": "Asia · Pakistan",
-   "status": "Developing",
-   "title": "Suicide bomber kills at least 27 mourners at a funeral in Pakistan's Khyber district",
-   "facts": [
-    "A suicide attacker struck during funeral prayers in Qambar Khel, in Bara tehsil of Khyber district, Khyber Pakhtunkhwa, on Thursday 24 December. Dawn's latest count is at least 27 dead and 37 wounded, up from 14 in its first report; Geo TV had quoted a local official at 17 dead. The dead man being prayed for has not been named in the reports.",
-    "Khyber Pakhtunkhwa police blamed \"Fitna al Khawarij\", the state's term for the banned Pakistani Taliban (TTP); no group had claimed the attack. President Asif Ali Zardari condemned it, and Prime Minister Shehbaz Sharif ordered care for the injured and a full investigation. Hospitals in Bara went on emergency footing and the district health department cancelled staff leave."
-   ],
-   "marks": [
-    {
-     "kind": "unknown",
-     "words": "no group had claimed the attack",
-     "note": "Police name the Pakistani Taliban, but no claim of responsibility had been reported and no one had been independently identified."
-    }
-   ],
-   "views": [
-    {
-     "who": "Pakistani officials:",
-     "view": "President Zardari called it a crime against humanity and Interior Minister Naqvi a \"beastly\" act; police attribute it to the Pakistani Taliban, which Islamabad says operates from Afghanistan.",
-     "links": [
-      {
-       "outlet": "Dawn",
-       "url": "https://www.dawn.com/news/2053455/at-least-14-dead-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
-       "title": "At least 21 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber"
-      }
-     ]
-    },
-    {
-     "who": "Geo TV (Pakistan):",
-     "view": "Geo TV (Pakistan) quoted the local administrator at 17 dead earlier in the day; counts rose through the morning and differ between outlets.",
-     "links": [
-      {
-       "outlet": "Geo TV",
-       "url": "https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber",
-       "title": "At least 17 killed in suspected suicide blast in KP's Khyber"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Dawn",
-     "url": "https://www.dawn.com/news/2053455/at-least-27-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
-     "title": "At least 27 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber"
-    },
-    {
-     "outlet": "Geo TV",
-     "url": "https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber",
-     "title": "At least 17 killed, several injured in suspected suicide blast in KP's Khyber"
-    }
-   ],
-   "place": {
-    "lon": 71.35,
-    "lat": 33.93,
-    "label": "Bara, Khyber district",
-    "span": 8,
-    "highlight": [
-     "Pakistan"
-    ],
-    "secondary": [
-     "Afghanistan"
-    ]
-   },
-   "no_photo": "No photo of the exact site is available; the attack killed civilians, so only a picture of the place itself would do.",
-   "published": "2026-12-24T09:08:00Z",
-   "updated": "2026-12-24T14:08:00Z"
-  },
-  {
-   "id": "saaremaa-gravestones-register-pille-magi",
-   "kind": "life",
-   "kicker": "Northern Europe · Estonia",
-   "region": "europe",
-   "title": "Reading the gravestones of Saaremaa, letter by letter",
-   "facts": [
-    "Pille Mägi photographed thousands of graves on the Estonian island of Saaremaa, always keeping the sun behind her. She took up to five pictures of one plot, then zoomed in to read the stones, checking them against the cemetery books.",
-    "The names could mislead. Families once saved money by the letter, she told the broadcaster ERR, so most of the women recorded as Iida were really Sinaida. After six years' work, all 32 of the island's cemeteries are in a public register, and more than 50,000 people can be looked up by name. About 6,000 old graves still have no name. Where she could read even one letter of a surname, she typed it in, in case somebody can match it. Some recent dead are missing too: the urn may be at home, or the ashes in the sea."
-   ],
-   "links": [
-    {
-     "outlet": "ERR News",
-     "url": "https://news.err.ee/1610233276/saaremaa-cemetery-database-records-burial-sites-of-50-000-islanders",
-     "title": "Saaremaa cemetery database records burial sites of 50,000 islanders"
-    },
-    {
-     "outlet": "Räägime Surmast",
-     "url": "https://surmast.ee/paik-kus-kohtuvad-polvkonnad-pille-magi/",
-     "lang": "Estonian",
-     "title": "A place where generations meet, by Pille Mägi"
-    }
-   ],
-   "place": {
-    "lon": 22.5,
-    "lat": 58.4,
-    "label": "Saaremaa",
-    "span": 8,
-    "highlight": [
-     "Estonia"
-    ]
-   },
-   "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T03:25:00Z"
-  },
-  {
    "id": "malaysia-umno-quits-anwar-government",
    "region": "asia",
    "score": 17,
    "kicker": "Asia · Malaysia",
    "status": "Developing",
-   "title": "Malaysia's biggest government partner says it quit Anwar's coalition; the king advises waiting for written resignations",
+   "title": "Malaysia's UMNO posts resignation letters for all 12 of its ministers as Anwar says he keeps a majority",
    "facts": [
-    "Barisan Nasional, led by Umno and Zahid Hamidi, announced on Monday 21 December that it had lost confidence in Prime Minister Anwar Ibrahim and that its ministers and deputies would resign. Umno wants parliament dissolved for a fresh vote. The announcement came hours after Anwar replaced Zahid as deputy prime minister with Umno's Mohamed Khaled Nordin.",
-    "Anwar says he keeps a comfortable majority, backed by 13 opposition and independent MPs, but without BN he lacks the two-thirds needed to amend the constitution. After seeing King Sultan Ibrahim on Tuesday he put cabinet changes on hold: the king advised waiting for written resignations, because some ministers told him they would stay. By Wednesday BN said all had gone, but the government said no letters had arrived. The next election is due by February 2028."
+    "UMNO's secretary-general, Asyraf Wajdi Dusuki, posted the resignation letters of all seven UMNO ministers and five deputy ministers on Wednesday 23 December, two days after Barisan Nasional (BN), led by UMNO and Zahid Hamidi, withdrew its support for Prime Minister Anwar Ibrahim. The government had said the same day that no letters had reached it; the reports seen did not say whether they have since arrived. UMNO wants parliament dissolved for a fresh vote. The break came hours after Anwar replaced Zahid as deputy prime minister with UMNO's Mohamed Khaled Nordin.",
+    "Anwar says he keeps a comfortable majority, backed by 13 opposition and independent MPs, and The Standard (Hong Kong) puts his government at 126 seats after losing BN's 30 lawmakers; without BN he lacks the two-thirds needed to amend the constitution. After seeing King Sultan Ibrahim on Tuesday 22 December he put cabinet changes on hold: the king advised waiting for written resignations, because some ministers told him they would stay. Anwar accuses BN of breaking its pledge to back the government for a full five-year term. The next election is due by February 2028."
    ],
    "marks": [
     {
      "kind": "disputed",
      "words": "keeps a comfortable majority",
-     "note": "Anwar says his majority is secure; Umno says it has withdrawn confidence and wants a fresh election. The reports gave no confirmed seat count."
+     "note": "Anwar says his majority is secure; UMNO says it has withdrawn confidence and wants a fresh election. A 126-seat figure comes from one outlet and was not independently confirmed."
     }
    ],
    "views": [
@@ -1292,6 +1187,16 @@
      "outlet": "Malaysiakini",
      "url": "https://www.malaysiakini.com/news/917003",
      "title": "PM: Cabinet reshuffle on hold, some Umno ministers agreed to continue service"
+    },
+    {
+     "outlet": "The Standard (Hong Kong)",
+     "url": "https://www.thestandard.com.hk/world/article/352203/All-12-Umno-ministers-deputies-resign-from-Malaysian-PM-Anwars-govt",
+     "title": "All 12 Umno ministers, deputies resign from Malaysian PM Anwar's govt"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/asia-pacific/all-7-ministers-from-malaysia-s-umno-submit-resignations/4169168",
+     "title": "All 7 ministers from Malaysia's UMNO submit resignations"
     }
    ],
    "place": {
@@ -1305,9 +1210,45 @@
    },
    "no_photo": "No photo of the exact subject was sought; the story is a coalition dispute with no single site.",
    "published": "2026-12-24T09:08:00Z",
-   "updated": "2026-12-25T06:07:00Z",
+   "updated": "2026-12-26T03:07:00Z",
    "correction": "An earlier headline said the king asked for resignation letters; Anwar said the king advised waiting for formal letters, which had not arrived.",
-   "corrected": "2026-12-25T06:07:00Z"
+   "corrected": "2026-12-25T06:07:00Z",
+   "whats_new": "On Wednesday 23 December, UMNO's secretary-general posted resignation letters for its seven ministers and five deputy ministers on Facebook, though the reports seen did not say whether the prime minister's office had received them."
+  },
+  {
+   "id": "saaremaa-gravestones-register-pille-magi",
+   "kind": "life",
+   "kicker": "Northern Europe · Estonia",
+   "region": "europe",
+   "title": "Reading the gravestones of Saaremaa, letter by letter",
+   "facts": [
+    "Pille Mägi photographed thousands of graves on the Estonian island of Saaremaa, always keeping the sun behind her. She took up to five pictures of one plot, then zoomed in to read the stones, checking them against the cemetery books.",
+    "The names could mislead. Families once saved money by the letter, she told the broadcaster ERR, so most of the women recorded as Iida were really Sinaida. After six years' work, all 32 of the island's cemeteries are in a public register, and more than 50,000 people can be looked up by name. About 6,000 old graves still have no name. Where she could read even one letter of a surname, she typed it in, in case somebody can match it. Some recent dead are missing too: the urn may be at home, or the ashes in the sea."
+   ],
+   "links": [
+    {
+     "outlet": "ERR News",
+     "url": "https://news.err.ee/1610233276/saaremaa-cemetery-database-records-burial-sites-of-50-000-islanders",
+     "title": "Saaremaa cemetery database records burial sites of 50,000 islanders"
+    },
+    {
+     "outlet": "Räägime Surmast",
+     "url": "https://surmast.ee/paik-kus-kohtuvad-polvkonnad-pille-magi/",
+     "lang": "Estonian",
+     "title": "A place where generations meet, by Pille Mägi"
+    }
+   ],
+   "place": {
+    "lon": 22.5,
+    "lat": 58.4,
+    "label": "Saaremaa",
+    "span": 8,
+    "highlight": [
+     "Estonia"
+    ]
+   },
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "porto-belo-care-home-fire-13-dead",
@@ -1373,56 +1314,6 @@
    "no_photo": "People died at the site and no freely licensed photo of the exact building exists.",
    "published": "2026-12-26T02:07:00Z",
    "updated": "2026-12-26T02:07:00Z"
-  },
-  {
-   "id": "baric-homes-damage-water-after-blasts",
-   "kind": "followup",
-   "followup_of": "serbia-baric-explosives-plant-blast-sabotage-probe",
-   "kicker": "Balkans · Serbia",
-   "region": "europe",
-   "title": "Half the buildings checked around Barič are wrecked or badly damaged",
-   "facts": [
-    "Inspectors had checked 1,701 buildings around Barič, in Serbia, by 24 December. About half are destroyed or heavily damaged and four in ten need major repairs, said Darko Glavaš, Belgrade's emergencies secretary. The explosions at the Prva Iskra plant on 12 December killed 20 people and injured about 1,700.",
-    "The zone beside the plant is still closed, with a large store of oil inside it. Part of Barič should get water again in the week of 28 December, but most of its centre will wait much longer. Volunteers are mending roofs. Miroslav Kovačević, a builder helping there, told Nova.rs that no money or materials had come after 12 days."
-   ],
-   "marks": [
-    {
-     "kind": "disputed",
-     "words": "no money or materials had come",
-     "note": "Nova.rs says the Red Cross has collected almost 2 billion dinars for those affected. The municipality of Obrenovac says building materials will be handed out to residents who need help starting repairs."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "B92",
-     "url": "https://www.b92.net/info/drustvo/296291/pregledan-1701-objekat-u-baricu/vest",
-     "lang": "Serbian",
-     "title": "Still no return to part of Barič: the 'red zone' remains in force"
-    },
-    {
-     "outlet": "Politika",
-     "url": "https://www.politika.rs/scc/clanak/813864/strucni-timovi-nastavljaju-pregled-kuca-u-baricu-mestani-i-volonteri-pomazu-u-obnovi",
-     "lang": "Serbian",
-     "title": "Expert teams continue inspecting houses in Barič; residents and volunteers help with repairs"
-    },
-    {
-     "outlet": "Nova.rs",
-     "url": "https://nova.rs/vesti/drustvo/miroslav-je-iz-obrenovca-a-danima-pomaze-mestanima-barica",
-     "lang": "Serbian",
-     "title": "Miroslav is from Obrenovac and has spent days helping Barič's residents repair their homes"
-    }
-   ],
-   "place": {
-    "lon": 20.26,
-    "lat": 44.65,
-    "label": "Barič",
-    "span": 8,
-    "highlight": [
-     "Serbia"
-    ]
-   },
-   "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "kinshasa-floods-115-dead-binza",
@@ -1493,6 +1384,56 @@
    "no_photo": "No photo of the flooded districts is freely licensed.",
    "published": "2026-12-24T18:07:00Z",
    "updated": "2026-12-24T18:07:00Z"
+  },
+  {
+   "id": "baric-homes-damage-water-after-blasts",
+   "kind": "followup",
+   "followup_of": "serbia-baric-explosives-plant-blast-sabotage-probe",
+   "kicker": "Balkans · Serbia",
+   "region": "europe",
+   "title": "Half the buildings checked around Barič are wrecked or badly damaged",
+   "facts": [
+    "Inspectors had checked 1,701 buildings around Barič, in Serbia, by 24 December. About half are destroyed or heavily damaged and four in ten need major repairs, said Darko Glavaš, Belgrade's emergencies secretary. The explosions at the Prva Iskra plant on 12 December killed 20 people and injured about 1,700.",
+    "The zone beside the plant is still closed, with a large store of oil inside it. Part of Barič should get water again in the week of 28 December, but most of its centre will wait much longer. Volunteers are mending roofs. Miroslav Kovačević, a builder helping there, told Nova.rs that no money or materials had come after 12 days."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "no money or materials had come",
+     "note": "Nova.rs says the Red Cross has collected almost 2 billion dinars for those affected. The municipality of Obrenovac says building materials will be handed out to residents who need help starting repairs."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "B92",
+     "url": "https://www.b92.net/info/drustvo/296291/pregledan-1701-objekat-u-baricu/vest",
+     "lang": "Serbian",
+     "title": "Still no return to part of Barič: the 'red zone' remains in force"
+    },
+    {
+     "outlet": "Politika",
+     "url": "https://www.politika.rs/scc/clanak/813864/strucni-timovi-nastavljaju-pregled-kuca-u-baricu-mestani-i-volonteri-pomazu-u-obnovi",
+     "lang": "Serbian",
+     "title": "Expert teams continue inspecting houses in Barič; residents and volunteers help with repairs"
+    },
+    {
+     "outlet": "Nova.rs",
+     "url": "https://nova.rs/vesti/drustvo/miroslav-je-iz-obrenovca-a-danima-pomaze-mestanima-barica",
+     "lang": "Serbian",
+     "title": "Miroslav is from Obrenovac and has spent days helping Barič's residents repair their homes"
+    }
+   ],
+   "place": {
+    "lon": 20.26,
+    "lat": 44.65,
+    "label": "Barič",
+    "span": 8,
+    "highlight": [
+     "Serbia"
+    ]
+   },
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "burkina-faso-madeni-30-civilians-killed",
@@ -1570,37 +1511,6 @@
    "no_photo": "No freely licensed photo of the village exists.",
    "published": "2026-12-24T19:07:00Z",
    "updated": "2026-12-24T19:07:00Z"
-  },
-  {
-   "id": "mount-isa-pickleball-tennis-club",
-   "kind": "life",
-   "kicker": "Oceania · Australia",
-   "region": "oceania",
-   "title": "Pickleball nights at Mount Isa's tennis club",
-   "facts": [
-    "Alex Fisher saw pickleball on TikTok and wanted to play, but her husband didn't. So she took it to the tennis club in Mount Isa, in outback Queensland.",
-    "That was in 2024. Fisher, the club's secretary, has trouble moving around, and a tennis court is too large for her; this game's court is smaller. Now more than 40 people, most of them Filipino, play for hours on Tuesday and Thursday nights. “It's like karaoke,” says Phil Ibardolaza, who started this year.",
-    "The club has about ten regular tennis players left, and the trophies gather dust in the old clubhouse. A quarter of its court space has gone to pickleball. Without the money that brings in, Fisher told Australia's ABC, she doubts the club would last much longer. John Boyle, on the committee, has helped the new game grow. Tennis was his first love."
-   ],
-   "links": [
-    {
-     "outlet": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
-     "title": "Filipino pickleballers breathe life into Mount Isa tennis club"
-    }
-   ],
-   "place": {
-    "lon": 139.49,
-    "lat": -20.73,
-    "label": "Mount Isa",
-    "span": 28,
-    "highlight": [
-     "Australia"
-    ]
-   },
-   "published": "2026-12-24T03:30:00Z",
-   "updated": "2026-12-24T03:30:00Z",
-   "no_photo": "The free photo found under the town's name shows a lake outside it, not the town or the club."
   },
   {
    "id": "paraguay-climate-catastrophe-river-record",
@@ -1702,6 +1612,37 @@
    "updated": "2026-12-25T14:08:00Z"
   },
   {
+   "id": "mount-isa-pickleball-tennis-club",
+   "kind": "life",
+   "kicker": "Oceania · Australia",
+   "region": "oceania",
+   "title": "Pickleball nights at Mount Isa's tennis club",
+   "facts": [
+    "Alex Fisher saw pickleball on TikTok and wanted to play, but her husband didn't. So she took it to the tennis club in Mount Isa, in outback Queensland.",
+    "That was in 2024. Fisher, the club's secretary, has trouble moving around, and a tennis court is too large for her; this game's court is smaller. Now more than 40 people, most of them Filipino, play for hours on Tuesday and Thursday nights. “It's like karaoke,” says Phil Ibardolaza, who started this year.",
+    "The club has about ten regular tennis players left, and the trophies gather dust in the old clubhouse. A quarter of its court space has gone to pickleball. Without the money that brings in, Fisher told Australia's ABC, she doubts the club would last much longer. John Boyle, on the committee, has helped the new game grow. Tennis was his first love."
+   ],
+   "links": [
+    {
+     "outlet": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
+     "title": "Filipino pickleballers breathe life into Mount Isa tennis club"
+    }
+   ],
+   "place": {
+    "lon": 139.49,
+    "lat": -20.73,
+    "label": "Mount Isa",
+    "span": 28,
+    "highlight": [
+     "Australia"
+    ]
+   },
+   "published": "2026-12-24T03:30:00Z",
+   "updated": "2026-12-24T03:30:00Z",
+   "no_photo": "The free photo found under the town's name shows a lake outside it, not the town or the club."
+  },
+  {
    "id": "calabar-christmas-rice-stampede-19-dead",
    "kicker": "Africa · Nigeria",
    "region": "africa",
@@ -1775,42 +1716,6 @@
    "updated": "2026-12-25T15:07:00Z"
   },
   {
-   "id": "mukalla-grocer-customers-credit",
-   "kind": "life",
-   "kicker": "Middle East · Yemen",
-   "region": "mena",
-   "title": "A grocer in Mukalla and the customers who owe him",
-   "facts": [
-    "Ahmed Omer has kept a grocery in the Yemeni port of Mukalla for 20 years. Nearly half his customers have not paid him what they owe.",
-    "He has called them and gone to see them. Most who have not settled get nothing more on credit; he makes exceptions for some who hope for charity at Ramadan or have something left to sell. He cannot pay his own suppliers in full. Faisal Baanter, 65, who still works for the government, owes him more than 80,000 rials, about $53.",
-    "Mukalla is far from the front lines, but prices have gone up and salaries have not. One Friday in December a woman whose husband was sick asked for rice and a can of tuna. Omer said no at first, then gave them to her. He has turned many others away, he told Al Jazeera."
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
-     "title": "Borrowing to eat: How Yemeni families are surviving on credit"
-    }
-   ],
-   "place": {
-    "lon": 49.13,
-    "lat": 14.54,
-    "label": "Mukalla",
-    "span": 14,
-    "highlight": [
-     "Yemen"
-    ]
-   },
-   "published": "2026-12-24T03:30:00Z",
-   "updated": "2026-12-24T03:30:00Z",
-   "image": {
-    "file": "images/mukalla-grocer-customers-credit-2.jpg",
-    "caption": "Khor al-Mukalla, the inlet in the city (2024)",
-    "credit": "Mohammed Omar Al-Aidaroos / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Khor_al-Mukalla.jpg"
-   }
-  },
-  {
    "id": "finland-downed-object-russian-cruise-missile",
    "region": "europe",
    "score": 27,
@@ -1877,6 +1782,42 @@
    "no_photo": "No photo of the site of the shoot-down is available under a free licence.",
    "published": "2026-12-25T19:07:00Z",
    "updated": "2026-12-25T19:07:00Z"
+  },
+  {
+   "id": "mukalla-grocer-customers-credit",
+   "kind": "life",
+   "kicker": "Middle East · Yemen",
+   "region": "mena",
+   "title": "A grocer in Mukalla and the customers who owe him",
+   "facts": [
+    "Ahmed Omer has kept a grocery in the Yemeni port of Mukalla for 20 years. Nearly half his customers have not paid him what they owe.",
+    "He has called them and gone to see them. Most who have not settled get nothing more on credit; he makes exceptions for some who hope for charity at Ramadan or have something left to sell. He cannot pay his own suppliers in full. Faisal Baanter, 65, who still works for the government, owes him more than 80,000 rials, about $53.",
+    "Mukalla is far from the front lines, but prices have gone up and salaries have not. One Friday in December a woman whose husband was sick asked for rice and a can of tuna. Omer said no at first, then gave them to her. He has turned many others away, he told Al Jazeera."
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
+     "title": "Borrowing to eat: How Yemeni families are surviving on credit"
+    }
+   ],
+   "place": {
+    "lon": 49.13,
+    "lat": 14.54,
+    "label": "Mukalla",
+    "span": 14,
+    "highlight": [
+     "Yemen"
+    ]
+   },
+   "published": "2026-12-24T03:30:00Z",
+   "updated": "2026-12-24T03:30:00Z",
+   "image": {
+    "file": "images/mukalla-grocer-customers-credit-2.jpg",
+    "caption": "Khor al-Mukalla, the inlet in the city (2024)",
+    "credit": "Mohammed Omar Al-Aidaroos / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Khor_al-Mukalla.jpg"
+   }
   },
   {
    "id": "taiz-siege-aid-trucks-waiting",
@@ -2434,6 +2375,39 @@
   }
  ],
  "roundup": [
+  {
+   "id": "turkey-minimum-wage-2027-30-percent",
+   "region": "mena",
+   "where": "Turkey",
+   "title": "Turkey lifts the 2027 minimum wage 30% to 36,521 lira, below unions' own food-cost figures",
+   "text": "The labour minister announced on 22 December a net minimum wage of 36,521 lira a month from 1 January, up from 28,075, against annual inflation of 30.1% in November. The union confederation DİSK puts a family of four's December food bill at 40,010 lira, about 10% above the new wage; Türk-İş, which had asked for 46,000 lira and a July adjustment, called the rise unacceptable.",
+   "countries": [
+    "Turkey"
+   ],
+   "links": [
+    {
+     "outlet": "Arab News",
+     "url": "https://arabnews.com/business/turkiye-raises-minimum-wage-by-30-in-2027-amid-inflation-pressures-3017498",
+     "title": "Türkiye raises minimum wage by 30% in 2027 amid inflation pressures"
+    },
+    {
+     "outlet": "bianet",
+     "url": "https://bianet.org/haber/turkey-raises-minimum-wage-by-30-1-as-its-role-in-wage-setting-wanes-326565",
+     "title": "Turkey raises minimum wage by 30.1% as its role in wage setting wanes"
+    }
+   ],
+   "place": {
+    "lon": 32.85,
+    "lat": 39.93,
+    "label": "Ankara",
+    "span": 10,
+    "highlight": [
+     "Turkey"
+    ]
+   },
+   "published": "2026-12-26T03:07:00Z",
+   "updated": "2026-12-26T03:07:00Z"
+  },
   {
    "id": "uganda-muntu-freed-after-army-arrest",
    "region": "africa",
@@ -3027,35 +3001,6 @@
    },
    "published": "2026-12-24T15:07:00Z",
    "updated": "2026-12-24T15:07:00Z"
-  },
-  {
-   "id": "turkey-imamoglu-prosecutor-377-years",
-   "region": "mena",
-   "where": "Turkey",
-   "title": "Turkish prosecutor asks up to 377 years in prison for jailed Istanbul mayor Imamoğlu",
-   "text": "In a 1,234-page opinion filed on Monday 21 December, the prosecutor in the Istanbul municipality corruption trial asked for between 126 and 377 years for Ekrem İmamoğlu, accused of leading a criminal organisation, among 436 defendants. It seeks acquittal for four journalists; hearings resume on 4 January.",
-   "countries": [
-    "Turkey"
-   ],
-   "links": [
-    {
-     "outlet": "Diken",
-     "url": "https://www.diken.com.tr/ibb-davasinda-savcilik-mutalaasi-imamogluna-377-yil-dokuz-aya-kadar-hapis-talebi/",
-     "lang": "Turkish",
-     "title": "Prosecutor's opinion in the IBB case: up to 377 years 9 months sought for İmamoğlu"
-    }
-   ],
-   "place": {
-    "lon": 28.98,
-    "lat": 41.01,
-    "label": "Istanbul (Silivri court)",
-    "span": 9,
-    "highlight": [
-     "Turkey"
-    ]
-   },
-   "published": "2026-12-24T14:08:00Z",
-   "updated": "2026-12-24T14:08:00Z"
   },
   {
    "id": "bangladesh-hasina-return-announced-dhaka-dismisses",
