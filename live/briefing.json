@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-25",
-  "updated": "2026-12-25T23:07:00Z"
+  "updated": "2026-12-26T00:08:00Z"
  },
  "stories": [
   {
@@ -827,11 +827,11 @@
    "score": 31,
    "kicker": "Europe · Ukraine",
    "status": "Truce ended",
-   "title": "Ukraine's 48-hour Christmas truce ends on Friday evening with no major strikes reported",
-   "dek": "The first of three 48-hour pauses has ended without a major breach reported at its close; two more are planned.",
-   "whats_new": "On Friday evening 25 December the 48-hour Christmas truce ended, with no major strikes reported at its close.",
+   "title": "Russia fires ballistic missiles at Kyiv an hour after the Christmas truce ends",
+   "dek": "Ukraine's capital came under ballistic missile attack on Friday night, within an hour of the end of the first of three planned 48-hour pauses.",
+   "whats_new": "On Friday night 25 December, about an hour after the truce ended at 23:00 Kyiv time, Russia fired ballistic missiles at Kyiv, and the mayor said an infrastructure facility was hit.",
    "facts": [
-    "The first of three US-brokered holiday truces ended on Friday 25 December in the evening, and the BBC reported no major strikes as it did; Russian state agency TASS and Kommersant, Switzerland's RTS and Germany's Spiegel reported the end of the pause. The next two are planned around the New Year and for 5–7 January. On Thursday Zelensky proposed extending them into one pause until 7 January; the Kremlin's spokesman said no extension had been discussed. Russia's defence ministry accused Ukraine of hundreds of breaches (337 drone launches, it said), which Kyiv had not answered; Ukrainian monitors reported some Russian drones over the front and a strike on Kramatorsk was reported.",
+    "The first of three US-brokered holiday truces ended on Friday 25 December at 23:00 Kyiv time. About an hour later Ukraine's Air Force warned of ballistic missiles heading for the capital; Mayor Vitali Klitschko said the city was under ballistic attack and that an infrastructure facility had been hit. Ukrainian authorities had reported no casualties at the time of the first reports, and further warnings were issued for several other regions. Before the end, the BBC had reported no major strikes; Russian state agency TASS, Kommersant, Switzerland's RTS and Germany's Spiegel reported the pause had ended. The next two pauses are planned around the New Year and for 5–7 January. On Thursday Zelensky proposed extending them into one pause until 7 January; the Kremlin's spokesman said no extension had been discussed. Russia's defence ministry accused Ukraine of hundreds of breaches (337 drone launches, it said), which Kyiv had not answered; Ukrainian monitors reported some Russian drones over the front and a strike on Kramatorsk.",
     "The pause followed almost a day of strikes: more than 80 missiles and 200 drones, Zelensky said. Ukrainian officials put the toll at at least 23 dead and 112 hurt across several cities (AFP's first count was 12), among them six in Kyiv and a mother and her two daughters in Zaporizhzhia; energy, water and heating sites were hit, and the Red Cross's Kyiv offices burned. Just before midnight Ukrainian drones hit Rostov-on-Don, where the governor reported casualties.",
     "Moscow said Putin ordered all fire stopped and promised a \"massive\" reply to any breach; Zelensky vowed to answer in kind."
    ],
@@ -893,6 +893,16 @@
     }
    ],
    "links": [
+    {
+     "outlet": "Yahoo News (AFP)",
+     "url": "https://www.yahoo.com/news/world/articles/ukraine-reports-ballistic-missile-attacks-230328951.html",
+     "title": "Ukraine reports ballistic missile attacks after Christmas truce ends"
+    },
+    {
+     "outlet": "Shelter (Ukraine)",
+     "url": "https://shelter.in.ua/en/viyna/hodyna-tyshi-pislia-peremyria-rosiia-zavdala-udaru-po-infrastrukturi-kyieva",
+     "title": "An hour of silence after the ceasefire: Russia struck Kyiv's infrastructure"
+    },
     {
      "outlet": "Free Malaysia Today (AFP)",
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks-2",
@@ -987,8 +997,12 @@
     }
    ],
    "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-25T23:07:00Z",
+   "updated": "2026-12-26T00:07:00Z",
    "updates": [
+    {
+     "time": "2026-12-25T23:07:00Z",
+     "text": "On Friday evening 25 December the 48-hour Christmas truce ended, with no major strikes reported at its close."
+    },
     {
      "time": "2026-12-24T23:07:00Z",
      "text": "On Thursday 24 December Zelensky proposed extending the holiday truces to 7 January, while Russia accused Ukraine of hundreds of breaches."
@@ -2986,35 +3000,6 @@
    "updated": "2026-12-25T13:08:00Z"
   },
   {
-   "id": "french-polynesia-depression-zita-tuamotu",
-   "region": "oceania",
-   "where": "French Polynesia",
-   "title": "Storm Zita forces about 140 off a Tuamotu atoll as Tahiti braces",
-   "text": "The tropical depression Zita brought gusts of up to 150 km/h and 6-metre waves to the north-western Tuamotu atolls on Wednesday, and nearly 140 people on Mataiva left for Tahiti. It was forecast to reach Tahiti and Moorea, weakened, on Thursday, with boats banned from 18 atolls and some flights and ferries cancelled.",
-   "countries": [
-    "France"
-   ],
-   "links": [
-    {
-     "outlet": "Stéphane Larue (Météo TV)",
-     "url": "https://stephanelarue.com/polynesie-zita-devrait-aborder-tahiti-affaiblie-la-veille-de-noel/",
-     "lang": "French",
-     "title": "Zita expected to reach Tahiti weakened on Christmas Eve"
-    }
-   ],
-   "place": {
-    "lon": -149.4,
-    "lat": -17.5,
-    "label": "Tahiti",
-    "span": 14,
-    "highlight": [
-     "Fr. Polynesia"
-    ]
-   },
-   "published": "2026-12-24T11:07:00Z",
-   "updated": "2026-12-24T11:07:00Z"
-  },
-  {
    "id": "turkey-s400-ownership-handover-begins",
    "region": "mena",
    "where": "Türkiye",
@@ -3319,6 +3304,35 @@
    },
    "published": "2026-12-25T21:07:00Z",
    "updated": "2026-12-25T21:07:00Z"
+  },
+  {
+   "id": "ecuador-el-nino-rains-88-dead",
+   "where": "Ecuador",
+   "region": "americas",
+   "title": "El Niño rains have killed 88 in Ecuador and hit 354,000 people",
+   "text": "Ecuador's risk agency counted 88 dead, three missing and 354,302 people affected by 22 December, with Los Ríos, Guayas, Manabí and Esmeraldas worst hit; 466 homes were destroyed. A 90-day national emergency has been in force since 13 December.",
+   "countries": [
+    "Ecuador"
+   ],
+   "place": {
+    "lon": -79.9,
+    "lat": -1.8,
+    "label": "Guayas and Manabí",
+    "span": 9,
+    "highlight": [
+     "Ecuador"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "Extra (Ecuador)",
+     "url": "https://www.extra.ec/noticia/ecuador/lluvias-ecuador-dejan-88-fallecidos-354-000-personas-impactadas-171696.html",
+     "lang": "Spanish",
+     "title": "Rains in Ecuador leave 88 dead and more than 354,000 people affected"
+    }
+   ],
+   "published": "2026-12-26T00:07:00Z",
+   "updated": "2026-12-26T00:07:00Z"
   }
  ],
  "swiss": [
