@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-26",
-  "updated": "2026-12-26T15:07:00Z"
+  "updated": "2026-12-26T16:08:00Z"
  },
  "stories": [
   {
@@ -3297,6 +3297,39 @@
    "region": "africa"
   },
   {
+   "id": "south-sudan-warrap-helicopter-crash-15-dead",
+   "where": "South Sudan",
+   "region": "africa",
+   "title": "Army helicopter carrying wounded crashes in South Sudan's Warrap state, killing all 15 aboard",
+   "text": "An army Mi-17 that had evacuated wounded soldiers and civilians from Tonj North crashed on Friday 25 December after taking off again from the Romich airstrip in Tonj East, killing four crew, seven security officers and four civilians. The army spokesperson says the cause is unconfirmed and a committee will investigate; local officials told AFP it was an accident, after the pilot had reported a technical fault, and a witness said it was not shot down.",
+   "countries": [
+    "S. Sudan"
+   ],
+   "links": [
+    {
+     "outlet": "Eye Radio",
+     "url": "https://eyeradio.org/15-killed-in-sspdf-helicopter-crash-in-warrap-maj-gen-lul-ruai/",
+     "title": "15 killed in SSPDF helicopter crash in Warrap"
+    },
+    {
+     "outlet": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/military-helicopter-crash-in-south-sudan-kills-15-3017850",
+     "title": "Military helicopter crash in South Sudan kills 15"
+    }
+   ],
+   "place": {
+    "lon": 28.6,
+    "lat": 7.3,
+    "label": "Tonj East, Warrap",
+    "span": 8,
+    "highlight": [
+     "S. Sudan"
+    ]
+   },
+   "published": "2026-12-26T16:08:00Z",
+   "updated": "2026-12-26T16:08:00Z"
+  },
+  {
    "id": "zimbabwe-matinyarare-shot-pretoria",
    "where": "Zimbabwe · South Africa",
    "title": "Zanu PF distances itself from an activist shot dead in Pretoria",
@@ -4523,62 +4556,6 @@
    },
    "published": "2026-12-24T05:44:00Z",
    "updated": "2026-12-24T05:44:00Z",
-   "region": "home"
-  },
-  {
-   "id": "chiesa-takes-over-economy-department",
-   "where": "Federal Council",
-   "title": "Marco Chiesa takes over the economy department",
-   "text": "Marco Chiesa (SVP) takes over the economy department from Guy Parmelin, a party colleague who is retiring. The Social Democrat Beat Jans, who had been rumoured to want it, stays at justice, and the other ministers keep their departments.",
-   "place": {
-    "lon": 7.44,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 4,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-23T16:03:00Z",
-   "region": "home",
-   "links": [
-    {
-     "outlet": "Swissinfo (Bloomberg)",
-     "url": "https://www.swissinfo.ch/eng/new-swiss-minister-marco-chiesa-will-lead-economy-department/92524026",
-     "title": "New Swiss minister Marco Chiesa will lead economy department"
-    }
-   ]
-  },
-  {
-   "id": "wetzikon-hospital-bankruptcy",
-   "where": "Health",
-   "text": "A court opened bankruptcy proceedings on Friday after creditors owed CHF 195 million refused a rescue deal. The bankruptcy office has hired Swiss Medical Network and the property company Infracore to keep the hospital, with about 900 staff, running. Creditors are expected to vote on selling it to them in early February.",
-   "links": [
-    {
-     "outlet": "SRF",
-     "url": "https://www.srf.ch/news/schweiz/nach-konkurs-betrieb-vorerst-gesichert-spital-wetzikon-wird-fortgefuehrt",
-     "lang": "German"
-    }
-   ],
-   "title": "Bankrupt Wetzikon hospital stays open under Swiss Medical Network",
-   "place": {
-    "lon": 8.8,
-    "lat": 47.32,
-    "label": "Wetzikon",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "image": {
-    "file": "images/wetzikon-hospital-bankruptcy.jpg",
-    "caption": "Wetzikon (archive photo)",
-    "credit": "Roland zh / Wikimedia Commons, CC BY-SA 3.0",
-    "source": "Wetzikon - Oberwetzikon - Bahnhofstrasse 2010-07-01 12-51-36 ShiftN.jpg"
-   },
-   "published": "2026-12-20T05:32:00Z",
-   "updated": "2026-12-23T16:03:00Z",
    "region": "home"
   }
  ],
