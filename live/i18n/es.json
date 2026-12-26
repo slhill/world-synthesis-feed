@@ -627,16 +627,6 @@
    "whats_new": "El jueves 24 de diciembre por la noche Trinidad y Tobago dijo que retiraba a sus diplomáticos de La Habana por temor a una intervención militar de EE. UU."
   }
  },
- "dudinka-taimyr-heating-outage-emergency": {
-  "src": "f363d94c5873325b",
-  "text": {
-   "where": "Rusia",
-   "title": "Los vecinos de Dudinka pasan días con frío tras un corte de luz que paró las calderas de la ciudad",
-   "text": "Un fallo eléctrico causado por el viento el 22 de diciembre y una sobretensión que apagó una caldera dejaron a parte de Dudinka, puerto ártico de la península de Taimyr, sin calefacción en pleno invierno. Rige el estado de emergencia y los funcionarios van de puerta en puerta; el 23 de diciembre el calor había vuelto solo a algunos pisos —un vecino lo cifró en un tercio de la ciudad— y el suministro de agua también estaba alterado. Algunos residentes dicen tener entre 10 y 15 °C en casa con estufas eléctricas.",
-   "links.0.title": "Sin entrar en calor: la situación en Dudinka sigue tensa",
-   "place.label": "Dudinka"
-  }
- },
  "swiss-cash-reserve-cyberattack-advice": {
   "src": "6b8c48919fca91ce",
   "text": {
@@ -1431,6 +1421,56 @@
    "text": "Un tribunal de Abiyán dictaminó el jueves 24 de diciembre que el PDCI-RDA, uno de los principales partidos de la oposición de Costa de Marfil, debe suspender sus actividades políticas hasta que haya una sentencia definitiva sobre quién lo dirige, según dijeron abogados del partido a RFI. La decisión sigue a la anulación, el 17 de diciembre, de la elección de Tidjane Thiam como presidente del partido, que puso en duda su nacionalidad; el partido respalda a Thiam, que está en el extranjero, y dice que apelará.",
    "links.0.title": "Tribunal marfileño suspende las actividades políticas del partido opositor PDCI",
    "place.label": "Abidjan"
+  }
+ },
+ "sudan-ethiopia-gallabat-declaration-of-war": {
+  "src": "9b85bf3743fb88d3",
+  "text": {
+   "kicker": "África · Guerra de Sudán",
+   "status": "Nuevo",
+   "title": "Sudán califica de «declaración de guerra» el ataque de las RSF desde Etiopía; Adís Abeba niega responsabilidad",
+   "whats_new": "El sábado 26 de diciembre, el ministro de Exteriores sudanés calificó de «declaración de guerra» de Etiopía los ataques de las RSF lanzados desde suelo etíope; Etiopía rechazó toda responsabilidad.",
+   "facts.0": "El ministro de Exteriores de Sudán, Mohieddin Salem, afirmó el sábado 26 de diciembre que los ataques transfronterizos de las Fuerzas de Apoyo Rápido (RSF) desde Etiopía equivalen a una «declaración de guerra» contra Sudán, y pidió una intervención internacional. El ejército sostiene que combatientes de las RSF cruzaron desde Metemma, en Etiopía, y atacaron el paso de Gallabat, en el estado de Gedaref, desde el amanecer del viernes 25 de diciembre, y que además hubo ataques con drones contra la ciudad de Gedaref, Doka y al-Fashaga; afirma haber matado o herido a decenas de atacantes, una cifra que nadie más ha confirmado. Sudán ha cerrado el paso.",
+   "facts.1": "El Ministerio de Exteriores de Etiopía dijo el sábado que rechaza que se responsabilice al Estado de los movimientos de las RSF, que impedirá que cualquier parte use su territorio y pidió un alto el fuego inmediato; también instó al ejército sudanés a dejar de respaldar a grupos armados contrarios a Etiopía. El jueves, el primer ministro Abiy Ahmed había ordenado a las RSF mantenerse alejadas de la frontera y Jartum lo acogió con satisfacción, pero el gobernador de Gedaref dijo el viernes que Etiopía se había sumado al ataque. Sudán ha pedido al Consejo de Seguridad de la ONU una reunión urgente, y cita unos 80 vehículos armados concentrados, según dice, en el lado etíope. Hasta ahora los choques enfrentan al ejército sudanés con las RSF, no a las fuerzas de ambos países.",
+   "views.0.who": "Gobierno de Sudán (Sudan Tribune):",
+   "views.0.view": "responsabiliza a Etiopía del asalto de las RSF y pide a cancilleres y organismos de la ONU que frenen la escalada.",
+   "views.0.links.0.title": "Sudán califica de declaración de guerra de Etiopía los ataques fronterizos de las RSF",
+   "views.1.who": "Gobierno de Etiopía:",
+   "views.1.view": "niega la responsabilidad del Estado, dice que impedirá cualquier uso de su territorio y acusa al ejército sudanés de respaldar a grupos armados contra Etiopía.",
+   "views.1.links.0.title": "Sudán acusa a Etiopía de «declaración de guerra»; Adís Abeba niega su papel",
+   "views.2.who": "Asesor del ejército sudanés (vía Al Jazeera):",
+   "views.2.view": "que Etiopía acoja a combatientes de las RSF socava su pretensión de ser mediador neutral; Sudán no busca la guerra con Etiopía.",
+   "views.2.links.0.title": "Abiy advierte a las RSF de Sudán que se mantengan lejos de la frontera",
+   "links.0.title": "Sudán califica de declaración de guerra de Etiopía los ataques fronterizos de las RSF",
+   "links.1.title": "Sudán acusa a Etiopía de «declaración de guerra»; Adís Abeba niega su papel",
+   "links.2.title": "Abiy advierte a las RSF de Sudán que se mantengan lejos de la frontera",
+   "contrast.0.who": "Gobierno de Sudán",
+   "contrast.0.says": "Etiopía ayudó al ataque de las RSF en Gallabat: una declaración de guerra",
+   "contrast.1.who": "Etiopía",
+   "contrast.1.says": "No es responsable de las RSF y quiere un alto el fuego",
+   "marks.0.words": "afirma haber matado o herido a decenas de atacantes",
+   "marks.0.note": "Solo el ejército ha dado esta cifra; no hay un recuento independiente.",
+   "place.label": "Gallabat"
+  }
+ },
+ "pakistan-paktika-strike-kabul-retaliates": {
+  "src": "9d9889bed9d3a67f",
+  "text": {
+   "where": "Afganistán",
+   "title": "Ataques paquistaníes en Paktika, Afganistán, matan al menos a 8 civiles, según la ONU; Kabul dice que respondió",
+   "text": "Los ataques aéreos paquistaníes contra la provincia de Paktika en la noche del 22 al 23 de diciembre mataron al menos a ocho civiles, entre ellos niños, e hirieron a 19, según la UNAMA; el gobierno talibán habla de 12 muertos y 20 heridos. Pakistán dice que atacó dos emplazamientos del grupo militante TTP y mató a 19 de sus miembros, mientras que Kabul afirma que sus fuerzas destruyeron en represalia un centro de inteligencia en Waziristán del Norte.",
+   "links.0.title": "Ataques paquistaníes matan a civiles en Paktika, Afganistán; Kabul toma represalias",
+   "place.label": "Barmal, Paktika"
+  }
+ },
+ "lebanon-hezbollah-roadblocks-beirut-airport-road": {
+  "src": "dd4f3b893e88351f",
+  "text": {
+   "where": "Líbano",
+   "title": "Seguidores de Hezbolá cortan durante horas la carretera del aeropuerto de Beirut al extenderse las protestas contra el desarme",
+   "text": "Seguidores de Hezbolá bloquearon carreteras de toda Beirut, incluida la principal vía al aeropuerto, durante más de seis horas el miércoles 23 de diciembre, lo que obligó a algunos pasajeros a ir a pie. Las protestas, iniciadas el 1 de diciembre, se oponen a que el gobierno desarme al grupo tras remitir a un tribunal penal especial la incautación de media tonelada de explosivos de Hezbolá; un árbol de Navidad de la plaza de los Mártires fue incendiado.",
+   "links.0.title": "Hezbolá bloquea durante horas las carreteras de Beirut",
+   "place.label": "Beirut"
   }
  }
 }

@@ -627,16 +627,6 @@
    "whats_new": "Am Donnerstagabend, 24. Dezember, erklärte Trinidad und Tobago, es ziehe seine Diplomaten aus Havanna ab, aus Furcht vor einer US-Militärintervention."
   }
  },
- "dudinka-taimyr-heating-outage-emergency": {
-  "src": "f363d94c5873325b",
-  "text": {
-   "where": "Russland",
-   "title": "Einwohner von Dudinka verbringen Tage in der Kälte, nachdem ein Stromausfall die Heizkessel der Stadt stillgelegt hat",
-   "text": "Ein windbedingter Stromausfall am 22. Dezember und eine Überspannung, die einen Heizkessel abschaltete, ließen Teile von Dudinka, einem arktischen Hafen auf der Taimyr-Halbinsel, mitten im Winterfrost ohne Heizung. Es gilt der Notstand, Beamte gehen von Tür zu Tür; am 23. Dezember war die Wärme nur in einigen Wohnungen zurückgekehrt – ein Bewohner schätzte es auf etwa ein Drittel der Stadt –, auch die Wasserversorgung war gestört. Manche Bewohner berichten von 10 bis 15 °C in der Wohnung trotz Elektroheizern.",
-   "links.0.title": "Nicht warm geworden: Die Lage in Dudinka bleibt angespannt",
-   "place.label": "Dudinka"
-  }
- },
  "swiss-cash-reserve-cyberattack-advice": {
   "src": "6b8c48919fca91ce",
   "text": {
@@ -1431,6 +1421,56 @@
    "text": "Ein Gericht in Abidjan hat am Donnerstag, 24. Dezember, entschieden, dass die PDCI-RDA, eine der wichtigsten Oppositionsparteien der Elfenbeinküste, ihre politischen Aktivitäten bis zu einer endgültigen Entscheidung darüber ruhen lassen muss, wer sie führt, wie Anwälte der Partei RFI sagten. Der Beschluss folgt auf die Annullierung der Wahl von Tidjane Thiam zum Parteichef am 17. Dezember, bei der seine Staatsangehörigkeit infrage gestellt wurde; die Partei steht hinter Thiam, der im Ausland ist, und kündigt Berufung an.",
    "links.0.title": "Ivorisches Gericht setzt politische Aktivitäten der Oppositionspartei PDCI aus",
    "place.label": "Abidjan"
+  }
+ },
+ "sudan-ethiopia-gallabat-declaration-of-war": {
+  "src": "9b85bf3743fb88d3",
+  "text": {
+   "kicker": "Afrika · Krieg im Sudan",
+   "status": "Neu",
+   "title": "Sudan nennt RSF-Angriff aus Äthiopien eine „Kriegserklärung“; Addis Abeba weist Verantwortung zurück",
+   "whats_new": "Am Samstag, 26. Dezember, nannte Sudans Außenminister die vom äthiopischen Boden aus geführten RSF-Angriffe eine „Kriegserklärung“ Äthiopiens; Äthiopien wies jede Verantwortung zurück.",
+   "facts.0": "Sudans Außenminister Mohieddin Salem sagte am Samstag, 26. Dezember, die grenzüberschreitenden Angriffe der Rapid Support Forces (RSF) aus Äthiopien kämen einer „Kriegserklärung“ an den Sudan gleich, und forderte ein internationales Eingreifen. Die Armee erklärt, RSF-Kämpfer seien von Metemma in Äthiopien aus über die Grenze gekommen und hätten den Grenzübergang Gallabat im Bundesstaat Gedaref seit der Morgendämmerung des Freitags, 25. Dezember, angegriffen; zudem trafen Drohnen die Stadt Gedaref, Doka und al-Fashaga; sie habe Dutzende Angreifer getötet oder verletzt, eine Zahl, die sonst niemand bestätigt hat. Der Sudan hat den Übergang geschlossen.",
+   "facts.1": "Äthiopiens Außenministerium erklärte am Samstag, es lehne es ab, den Staat für die Bewegungen der RSF verantwortlich zu machen, werde jede Partei an der Nutzung seines Gebiets hindern und forderte eine sofortige Waffenruhe; zudem rief es Sudans Armee auf, bewaffnete Gruppen, die gegen Äthiopien kämpfen, nicht mehr zu unterstützen. Am Donnerstag hatte Ministerpräsident Abiy Ahmed die RSF aufgefordert, der Grenze fernzubleiben, was Khartum begrüßte; der Gouverneur von Gedaref sagte jedoch am Freitag, Äthiopien habe sich dem Angriff angeschlossen. Der Sudan hat beim UN-Sicherheitsrat eine dringende Sitzung beantragt und nennt etwa 80 bewaffnete Fahrzeuge, die sich seinen Angaben nach auf äthiopischer Seite sammeln. Bisher kämpfen Sudans Armee und die RSF gegeneinander, nicht die Streitkräfte beider Staaten.",
+   "views.0.who": "Sudans Regierung (Sudan Tribune):",
+   "views.0.view": "macht Äthiopien für den RSF-Angriff verantwortlich und bittet Außenminister und UN-Gremien, die Eskalation zu stoppen.",
+   "views.0.links.0.title": "Sudan nennt RSF-Grenzangriffe eine Kriegserklärung Äthiopiens",
+   "views.1.who": "Äthiopiens Regierung:",
+   "views.1.view": "bestreitet die Verantwortung des Staates, will jede Nutzung seines Gebiets verhindern und wirft Sudans Armee vor, bewaffnete Gruppen gegen Äthiopien zu unterstützen.",
+   "views.1.links.0.title": "Sudan wirft Äthiopien „Kriegserklärung“ vor; Addis Abeba weist Rolle zurück",
+   "views.2.who": "Berater der sudanesischen Armee (laut Al Jazeera):",
+   "views.2.view": "Äthiopiens Beherbergung von RSF-Kämpfern untergräbt seinen Anspruch, neutraler Vermittler zu sein; der Sudan wolle keinen Krieg mit Äthiopien.",
+   "views.2.links.0.title": "Abiy warnt Sudans RSF, der Grenze fernzubleiben",
+   "links.0.title": "Sudan nennt RSF-Grenzangriffe eine Kriegserklärung Äthiopiens",
+   "links.1.title": "Sudan wirft Äthiopien „Kriegserklärung“ vor; Addis Abeba weist Rolle zurück",
+   "links.2.title": "Abiy warnt Sudans RSF, der Grenze fernzubleiben",
+   "contrast.0.who": "Sudans Regierung",
+   "contrast.0.says": "Äthiopien half beim RSF-Angriff auf Gallabat: eine Kriegserklärung",
+   "contrast.1.who": "Äthiopien",
+   "contrast.1.says": "Ist für die RSF nicht verantwortlich und will eine Waffenruhe",
+   "marks.0.words": "sie habe Dutzende Angreifer getötet oder verletzt",
+   "marks.0.note": "Nur die Armee nennt diese Zahl; eine unabhängige Zählung gibt es nicht.",
+   "place.label": "Gallabat"
+  }
+ },
+ "pakistan-paktika-strike-kabul-retaliates": {
+  "src": "9d9889bed9d3a67f",
+  "text": {
+   "where": "Afghanistan",
+   "title": "Pakistanische Angriffe in Afghanistans Paktika töten laut UN mindestens 8 Zivilisten; Kabul sagt, es habe zurückgeschlagen",
+   "text": "Pakistanische Luftangriffe auf die Provinz Paktika töteten in der Nacht zum 23. Dezember laut UNAMA mindestens acht Zivilisten, darunter Kinder, und verletzten 19; die Taliban-Regierung nennt 12 Tote und 20 Verletzte. Pakistan sagt, es habe zwei Stützpunkte der Miliz TTP getroffen und 19 Mitglieder getötet, während Kabul erklärt, seine Truppen hätten als Vergeltung eine Aufklärungseinrichtung in Nord-Waziristan zerstört.",
+   "links.0.title": "Pakistanische Angriffe töten Zivilisten in Afghanistans Paktika; Kabul schlägt zurück",
+   "place.label": "Barmal, Paktika"
+  }
+ },
+ "lebanon-hezbollah-roadblocks-beirut-airport-road": {
+  "src": "dd4f3b893e88351f",
+  "text": {
+   "where": "Libanon",
+   "title": "Hisbollah-Anhänger sperren stundenlang die Flughafenstraße von Beirut, die Proteste gegen die Entwaffnung weiten sich aus",
+   "text": "Hisbollah-Anhänger blockierten am Mittwoch, 23. Dezember, mehr als sechs Stunden lang Straßen in ganz Beirut, darunter die Hauptstraße zum Flughafen, sodass manche Passagiere zu Fuß gehen mussten. Die Proteste, die am 1. Dezember begannen, richten sich gegen den Plan der Regierung, die Gruppe zu entwaffnen, nachdem sie die Beschlagnahmung einer halben Tonne Hisbollah-Sprengstoff an ein Sondergericht für Strafsachen verwiesen hatte; ein Weihnachtsbaum auf dem Märtyrerplatz wurde in Brand gesetzt.",
+   "links.0.title": "Hisbollah blockiert stundenlang Straßen in Beirut",
+   "place.label": "Beirut"
   }
  }
 }
