@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-26",
-  "updated": "2026-12-26T06:14:00Z"
+  "updated": "2026-12-26T08:14:00Z"
  },
  "stories": [
   {
@@ -476,6 +476,90 @@
    "region": "europe"
   },
   {
+   "id": "drc-ebola-bundibugyo-13000-cases",
+   "score": 30,
+   "kicker": "Africa · DR Congo Ebola",
+   "status": "Day 225",
+   "title": "DR Congo's Bundibugyo Ebola outbreak passes 13,000 cases with weekly toll flat at about 440",
+   "facts": [
+    "DR Congo has recorded 13,392 confirmed cases of Bundibugyo-virus Ebola as of 16 December, with 6,710 deaths to 15 December, ECDC reports. It is the second-largest Ebola outbreak on record; the disease was declared on 15 May and the WHO called it an international emergency two days later. Ituri province has the most cases (8,647), then North Kivu (3,982), and 1,135 patients are in isolation.",
+    "There is no licensed vaccine or specific treatment for this virus; care is supportive. ECDC says the true toll is probably higher because of gaps in data and contact follow-up, with 74.4% of identified contacts followed. Insecurity and population movement in the east hamper the response. Uganda (20 cases) was declared free of the disease in August, Nigeria's single case was declared over on 7 December and Kenya has declared its outbreak over; ECDC rates the risk to people in the EU/EEA as very low."
+   ],
+   "views": [
+    {
+     "who": "ECDC (EU health agency):",
+     "view": "says the outbreak is probably larger than reported and rates the risk for the EU/EEA as very low.",
+     "links": [
+      {
+       "outlet": "ECDC",
+       "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+       "title": "Ebola disease outbreak caused by Bundibugyo virus, update of 17 December"
+      }
+     ]
+    },
+    {
+     "who": "Africa CDC (via allAfrica):",
+     "view": "counts 13,241 confirmed cases and 6,602 deaths to 12 December, with active transmission only in DR Congo, and notes health workers are among the infected.",
+     "links": [
+      {
+       "outlet": "allAfrica",
+       "url": "https://allafrica.com/stories/202612160130.html",
+       "title": "Ebola cases surpass 13,000, deaths hit 6,602 across five countries"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "title": "Ebola disease outbreak caused by Bundibugyo virus, update of 17 December"
+    },
+    {
+     "outlet": "allAfrica",
+     "url": "https://allafrica.com/stories/202612160130.html",
+     "title": "Ebola cases surpass 13,000, deaths hit 6,602 across five countries"
+    }
+   ],
+   "trend": {
+    "text": "About 435 to 472 new cases a week, no clear sign of slowing",
+    "what": "New confirmed Ebola cases in DR Congo, by week",
+    "kind": "count",
+    "points": [
+     {
+      "date": "2026-12-02",
+      "y": 463
+     },
+     {
+      "date": "2026-12-09",
+      "y": 472
+     },
+     {
+      "date": "2026-12-16",
+      "y": 436
+     }
+    ],
+    "source": "ECDC weekly updates, differences between cumulative totals to 16 December",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+   },
+   "place": {
+    "lon": 29.5,
+    "lat": 1.5,
+    "label": "Ituri province",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda"
+    ]
+   },
+   "region": "africa",
+   "no_photo": "No photo of the affected provinces that suits a story about deaths.",
+   "published": "2026-12-26T08:13:00Z",
+   "updated": "2026-12-26T08:13:00Z"
+  },
+  {
    "id": "chad-lake-province-boko-haram-56-soldiers",
    "score": 26,
    "kicker": "Africa · Chad",
@@ -665,6 +749,41 @@
    "region": "asia"
   },
   {
+   "id": "maaloula-children-aramaic-songs",
+   "kind": "life",
+   "kicker": "Middle East · Syria",
+   "title": "In Maaloula, the songs come before the words",
+   "facts": [
+    "In a narrow room in Maaloula, Syria, about 16 children sing in Aramaic, the language of Jesus. None is older than 14.",
+    "They learn the songs first and the words later. Musa Barkil, 66, a retired health worker, is one of a handful of volunteers who teach them. In the 1980s he had musicians record Aramaic hymns, then asked a poet for simpler songs for children. Many recordings were lost when his mother's home was looted in the war.",
+    "This form of Aramaic survives in three mountain villages, among Muslims as well as Christians; the linguist Werner Arnold puts its speakers at 5,000 to 7,000. One is Abdulghaffar Al Fidda, a car mechanic in Aalen, Germany, who speaks it at home with his four daughters; two of them sang for him about a girl who does not listen."
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
+     "title": "The language of Jesus, on the lips of Syria's children"
+    }
+   ],
+   "place": {
+    "lon": 36.55,
+    "lat": 33.84,
+    "label": "Maaloula",
+    "span": 9,
+    "highlight": [
+     "Syria"
+    ]
+   },
+   "image": {
+    "file": "images/maaloula-children-aramaic-songs.jpg",
+    "caption": "Maaloula seen from the Convent of Saint Thecla, with war damage visible (2025)",
+    "credit": "Ch1pabeck / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "mena"
+  },
+  {
    "id": "kinshasa-floods-115-dead-binza",
    "score": 24,
    "kicker": "Africa · DR Congo",
@@ -760,41 +879,6 @@
    "region": "africa"
   },
   {
-   "id": "maaloula-children-aramaic-songs",
-   "kind": "life",
-   "kicker": "Middle East · Syria",
-   "title": "In Maaloula, the songs come before the words",
-   "facts": [
-    "In a narrow room in Maaloula, Syria, about 16 children sing in Aramaic, the language of Jesus. None is older than 14.",
-    "They learn the songs first and the words later. Musa Barkil, 66, a retired health worker, is one of a handful of volunteers who teach them. In the 1980s he had musicians record Aramaic hymns, then asked a poet for simpler songs for children. Many recordings were lost when his mother's home was looted in the war.",
-    "This form of Aramaic survives in three mountain villages, among Muslims as well as Christians; the linguist Werner Arnold puts its speakers at 5,000 to 7,000. One is Abdulghaffar Al Fidda, a car mechanic in Aalen, Germany, who speaks it at home with his four daughters; two of them sang for him about a girl who does not listen."
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
-     "title": "The language of Jesus, on the lips of Syria's children"
-    }
-   ],
-   "place": {
-    "lon": 36.55,
-    "lat": 33.84,
-    "label": "Maaloula",
-    "span": 9,
-    "highlight": [
-     "Syria"
-    ]
-   },
-   "image": {
-    "file": "images/maaloula-children-aramaic-songs.jpg",
-    "caption": "Maaloula seen from the Convent of Saint Thecla, with war damage visible (2025)",
-    "credit": "Ch1pabeck / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "mena"
-  },
-  {
    "id": "porto-belo-care-home-fire-13-dead",
    "score": 21,
    "kicker": "Americas · Brazil",
@@ -871,6 +955,49 @@
     }
    ],
    "region": "americas"
+  },
+  {
+   "id": "zhangjiagang-barber-tony-trademark",
+   "kind": "life",
+   "region": "asia",
+   "kicker": "East Asia · China",
+   "title": "A small-town barber reads the trademark law",
+   "facts": [
+    "Zhang Meng runs a barbershop with his wife in a small town in Zhangjiagang, eastern China. The sign says Tony, and in 2025 it got them sued.",
+    "A British-registered company, Mei Valley Capital, wanted 50,000 yuan ($7,500), saying the name was too close to a brand called Tony's Salon. Zhang, who has a primary-school education, read the civil code and the trademark law, and joined a chat group of more than 100 people, nearly all of them sued too.",
+    "To show its brand was well known, the company had named five village shops that carried the sign. Zhang asked their owners. One had been offered 500 yuan a year to hang it up. In December the appeal court in Suzhou ruled for Zhang: the lawsuits were a way of making money. \"I just wanted to stand up for myself,\" he said."
+   ],
+   "links": [
+    {
+     "outlet": "Sixth Tone (state)",
+     "url": "https://www.sixthtone.com/news/1019434",
+     "title": "Chinese salon owner wins trademark suit by teaching himself law"
+    },
+    {
+     "outlet": "Red Star News (via ifeng)",
+     "url": "https://news.ifeng.com/c/8yz5MWCIi8t",
+     "lang": "Chinese",
+     "title": "British company sues small-town barbershops over 'Tony' signs; owner with primary schooling studies law and wins"
+    },
+    {
+     "outlet": "HK01",
+     "url": "https://www.hk01.com/熱爆話題/60423863/理髮店招牌標-東尼-遭告侵權-小學學歷店主自學法律-二審勝訴",
+     "lang": "Chinese",
+     "title": "Barber sued over 'Tony' sign teaches himself law and wins on appeal"
+    }
+   ],
+   "place": {
+    "lon": 120.55,
+    "lat": 31.87,
+    "label": "Zhangjiagang",
+    "span": 16,
+    "highlight": [
+     "China"
+    ]
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T03:31:00Z",
+   "no_photo": "The free photo found under the town's name shows a temple, not the barbershop or its street."
   },
   {
    "id": "sudan-ethiopia-border-drones-gedaref",
@@ -997,49 +1124,6 @@
    ],
    "published": "2026-12-25T05:42:00Z",
    "updated": "2026-12-25T05:42:00Z"
-  },
-  {
-   "id": "zhangjiagang-barber-tony-trademark",
-   "kind": "life",
-   "region": "asia",
-   "kicker": "East Asia · China",
-   "title": "A small-town barber reads the trademark law",
-   "facts": [
-    "Zhang Meng runs a barbershop with his wife in a small town in Zhangjiagang, eastern China. The sign says Tony, and in 2025 it got them sued.",
-    "A British-registered company, Mei Valley Capital, wanted 50,000 yuan ($7,500), saying the name was too close to a brand called Tony's Salon. Zhang, who has a primary-school education, read the civil code and the trademark law, and joined a chat group of more than 100 people, nearly all of them sued too.",
-    "To show its brand was well known, the company had named five village shops that carried the sign. Zhang asked their owners. One had been offered 500 yuan a year to hang it up. In December the appeal court in Suzhou ruled for Zhang: the lawsuits were a way of making money. \"I just wanted to stand up for myself,\" he said."
-   ],
-   "links": [
-    {
-     "outlet": "Sixth Tone (state)",
-     "url": "https://www.sixthtone.com/news/1019434",
-     "title": "Chinese salon owner wins trademark suit by teaching himself law"
-    },
-    {
-     "outlet": "Red Star News (via ifeng)",
-     "url": "https://news.ifeng.com/c/8yz5MWCIi8t",
-     "lang": "Chinese",
-     "title": "British company sues small-town barbershops over 'Tony' signs; owner with primary schooling studies law and wins"
-    },
-    {
-     "outlet": "HK01",
-     "url": "https://www.hk01.com/熱爆話題/60423863/理髮店招牌標-東尼-遭告侵權-小學學歷店主自學法律-二審勝訴",
-     "lang": "Chinese",
-     "title": "Barber sued over 'Tony' sign teaches himself law and wins on appeal"
-    }
-   ],
-   "place": {
-    "lon": 120.55,
-    "lat": 31.87,
-    "label": "Zhangjiagang",
-    "span": 16,
-    "highlight": [
-     "China"
-    ]
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T03:31:00Z",
-   "no_photo": "The free photo found under the town's name shows a temple, not the barbershop or its street."
   },
   {
    "id": "gulf-tanker-attacks-iraq-halts-basra-pumping",
@@ -1196,6 +1280,56 @@
    ]
   },
   {
+   "id": "chinakuri-mine-miners-still-underground",
+   "kind": "followup",
+   "followup_of": "west-bengal-chinakuri-coal-mine-blast-dead",
+   "region": "asia",
+   "kicker": "South Asia · India",
+   "title": "About 20 miners are still missing in the flooded Chinakuri mine",
+   "facts": [
+    "By Friday 25 December all 36 bodies brought out of the Chinakuri No. 3 coal mine in West Bengal had been identified by DNA and handed to their families. The explosion there on 13 December killed at least 42 miners. Six of the dead still lie in the flooded deepest part, and about 20 more men are missing. A pump started on Thursday night broke down.",
+    "Several families had refused to take the bodies until Eastern Coalfields, the state company that owns the mine, promised in writing a job for one dependant of each. How many men were below is still in dispute: the official list has 58 names."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "the official list has 58 names",
+     "note": "A miner who survived says about 100 were inside. India's coal minister told parliament there were no more than 58. Families have filed at least three missing-person reports."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Outlook India",
+     "url": "https://www.outlookindia.com/national/bengal-mine-blast-dna-tests-identify-all-36-severely-decomposed-bodies-remains-handed-over-to-families",
+     "title": "DNA tests identify all 36 bodies, remains handed over to families"
+    },
+    {
+     "outlet": "The Wall",
+     "url": "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772",
+     "lang": "Bengali",
+     "title": "Bodies of 36 handed to families after Chinakuri; state pays 2 million rupees in compensation"
+    },
+    {
+     "outlet": "ETV Bharat",
+     "url": "https://etvbharat.com/bn/state/bodies-of-36-workers-identified-through-dna-test-in-chinakuri-coal-mine-disaster-wbs26122505509",
+     "lang": "Bengali",
+     "title": "36 workers identified by DNA; mystery deepens over gaps in the attendance register"
+    }
+   ],
+   "place": {
+    "lon": 86.88,
+    "lat": 23.7,
+    "label": "Chinakuri, near Asansol",
+    "span": 9,
+    "highlight": [
+     "India"
+    ]
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T03:31:00Z",
+   "no_photo": "No free photo of the Chinakuri mine itself was found."
+  },
+  {
    "id": "us-chip-export-bill-china-countermeasures",
    "region": "asia",
    "score": 26,
@@ -1312,56 +1446,6 @@
    "updated": "2026-12-25T05:42:00Z"
   },
   {
-   "id": "chinakuri-mine-miners-still-underground",
-   "kind": "followup",
-   "followup_of": "west-bengal-chinakuri-coal-mine-blast-dead",
-   "region": "asia",
-   "kicker": "South Asia · India",
-   "title": "About 20 miners are still missing in the flooded Chinakuri mine",
-   "facts": [
-    "By Friday 25 December all 36 bodies brought out of the Chinakuri No. 3 coal mine in West Bengal had been identified by DNA and handed to their families. The explosion there on 13 December killed at least 42 miners. Six of the dead still lie in the flooded deepest part, and about 20 more men are missing. A pump started on Thursday night broke down.",
-    "Several families had refused to take the bodies until Eastern Coalfields, the state company that owns the mine, promised in writing a job for one dependant of each. How many men were below is still in dispute: the official list has 58 names."
-   ],
-   "marks": [
-    {
-     "kind": "disputed",
-     "words": "the official list has 58 names",
-     "note": "A miner who survived says about 100 were inside. India's coal minister told parliament there were no more than 58. Families have filed at least three missing-person reports."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Outlook India",
-     "url": "https://www.outlookindia.com/national/bengal-mine-blast-dna-tests-identify-all-36-severely-decomposed-bodies-remains-handed-over-to-families",
-     "title": "DNA tests identify all 36 bodies, remains handed over to families"
-    },
-    {
-     "outlet": "The Wall",
-     "url": "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772",
-     "lang": "Bengali",
-     "title": "Bodies of 36 handed to families after Chinakuri; state pays 2 million rupees in compensation"
-    },
-    {
-     "outlet": "ETV Bharat",
-     "url": "https://etvbharat.com/bn/state/bodies-of-36-workers-identified-through-dna-test-in-chinakuri-coal-mine-disaster-wbs26122505509",
-     "lang": "Bengali",
-     "title": "36 workers identified by DNA; mystery deepens over gaps in the attendance register"
-    }
-   ],
-   "place": {
-    "lon": 86.88,
-    "lat": 23.7,
-    "label": "Chinakuri, near Asansol",
-    "span": 9,
-    "highlight": [
-     "India"
-    ]
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T03:31:00Z",
-   "no_photo": "No free photo of the Chinakuri mine itself was found."
-  },
-  {
    "id": "gaza-aid-trucks-below-quota",
    "region": "mena",
    "score": 26,
@@ -1437,6 +1521,40 @@
     "source": "Source: Israeli military data via Haaretz, Arab News (entering: under 400)"
    },
    "published": "2026-12-25T05:42:00Z",
+   "updated": "2026-12-25T05:42:00Z"
+  },
+  {
+   "id": "nairobi-roundabout-fifty-churches",
+   "kind": "life",
+   "region": "africa",
+   "kicker": "East Africa · Kenya",
+   "title": "Fifty churches on one Nairobi roundabout",
+   "facts": [
+    "Evelyne Mwende sells vegetables on a roundabout in Nairobi that is home to about 50 churches, many of them painted iron sheds on an island in busy Waiyaki Way. \"Every church has its own music, but nobody has issues with that,\" she told the BBC.",
+    "Almost 60 households live in between. Now the road is being widened and some churches have already been knocked down. \"We don't have anywhere to go,\" says Alfred Lunganyi, who started his church there five years ago."
+   ],
+   "links": [
+    {
+     "outlet": "BBC News (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/nairobi-roundabout-home-50-churches-000921760.html",
+     "title": "The Nairobi roundabout home to 50 churches"
+    },
+    {
+     "outlet": "Nation (Kenya)",
+     "url": "https://nation.africa/kenya/counties/nairobi/inside-uthiru-kosovo-roundabout-where-churches-and-homes-jostle-for-space--5671908",
+     "title": "Inside Uthiru 'Kosovo' roundabout where churches and homes jostle for space"
+    }
+   ],
+   "place": {
+    "lon": 36.7,
+    "lat": -1.265,
+    "label": "Uthiru, Nairobi",
+    "span": 12,
+    "highlight": [
+     "Kenya"
+    ]
+   },
+   "published": "2026-12-25T03:25:00Z",
    "updated": "2026-12-25T05:42:00Z"
   },
   {
@@ -1563,40 +1681,6 @@
    "whats_new": "On Thursday 24 December evening Trinidad and Tobago said it was withdrawing its diplomats from Havana over fears of a US military intervention."
   },
   {
-   "id": "nairobi-roundabout-fifty-churches",
-   "kind": "life",
-   "region": "africa",
-   "kicker": "East Africa · Kenya",
-   "title": "Fifty churches on one Nairobi roundabout",
-   "facts": [
-    "Evelyne Mwende sells vegetables on a roundabout in Nairobi that is home to about 50 churches, many of them painted iron sheds on an island in busy Waiyaki Way. \"Every church has its own music, but nobody has issues with that,\" she told the BBC.",
-    "Almost 60 households live in between. Now the road is being widened and some churches have already been knocked down. \"We don't have anywhere to go,\" says Alfred Lunganyi, who started his church there five years ago."
-   ],
-   "links": [
-    {
-     "outlet": "BBC News (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/nairobi-roundabout-home-50-churches-000921760.html",
-     "title": "The Nairobi roundabout home to 50 churches"
-    },
-    {
-     "outlet": "Nation (Kenya)",
-     "url": "https://nation.africa/kenya/counties/nairobi/inside-uthiru-kosovo-roundabout-where-churches-and-homes-jostle-for-space--5671908",
-     "title": "Inside Uthiru 'Kosovo' roundabout where churches and homes jostle for space"
-    }
-   ],
-   "place": {
-    "lon": 36.7,
-    "lat": -1.265,
-    "label": "Uthiru, Nairobi",
-    "span": 12,
-    "highlight": [
-     "Kenya"
-    ]
-   },
-   "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T05:42:00Z"
-  },
-  {
    "id": "putin-patriotic-upbringing-all-ages",
    "region": "europe",
    "score": 21,
@@ -1669,21 +1753,57 @@
    "updated": "2026-12-25T05:42:00Z"
   },
   {
+   "id": "bogota-jail-cook-best-ajiaco",
+   "kind": "life",
+   "kicker": "Americas · Colombia",
+   "region": "americas",
+   "title": "Bogotá's best ajiaco comes from the city jail",
+   "facts": [
+    "Rosember Ávila starts work at about four in the morning, cooking for more than 1,000 people in Bogotá's district jail. He is 54 and was a surveyor, a builder and a taxi driver. In October, after four years inside, he was still waiting for a verdict.",
+    "He began by cleaning toilets and corridors, then moved to the kitchen. This year he entered Sabor Bogotá, the city's cooking contest, with ajiaco, the potato soup he helped his mother make as a boy in the highlands. He used only three potatoes, with no peas or carrots, and borrowed the plates. A judge smelled the corn and asked if it reminded him of home. He said yes, and his eyes filled with tears. It won first prize. If you know the quantities for ten people, he says, you just multiply by a hundred."
+   ],
+   "links": [
+    {
+     "outlet": "El Tiempo",
+     "url": "https://www.eltiempo.com/cultura/gente/taxista-boyacense-recluido-en-la-carcel-distrital-gano-el-concurso-al-mejor-ajiaco-de-bogota-tengo-esta-pasion-por-cocinar-3611718",
+     "lang": "Spanish",
+     "title": "Taxi driver held in the district jail wins the contest for Bogotá's best ajiaco"
+    },
+    {
+     "outlet": "El Espectador",
+     "url": "https://www.elespectador.com/gastronomia-y-recetas/el-mejor-ajiaco-esta-en-la-carcel-distrital-de-bogota/",
+     "lang": "Spanish",
+     "title": "The best ajiaco is in Bogotá's district jail"
+    }
+   ],
+   "place": {
+    "lon": -74.09,
+    "lat": 4.59,
+    "label": "Bogotá",
+    "span": 14,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
+  },
+  {
    "id": "malaysia-umno-quits-anwar-government",
    "region": "asia",
    "score": 17,
    "kicker": "Asia · Malaysia",
    "status": "Developing",
-   "title": "Malaysia's UMNO posts resignation letters for all 12 of its ministers as Anwar says he keeps a majority",
+   "title": "Malaysia's king orders UMNO's 12 resigned ministers to stay on as Anwar says he holds 126 seats",
    "facts": [
-    "UMNO's secretary-general, Asyraf Wajdi Dusuki, posted the resignation letters of all seven UMNO ministers and five deputy ministers on Wednesday 23 December, two days after Barisan Nasional (BN), led by UMNO and Zahid Hamidi, withdrew its support for Prime Minister Anwar Ibrahim. The government had said the same day that no letters had reached it; the reports seen did not say whether they have since arrived. UMNO wants parliament dissolved for a fresh vote. The break came hours after Anwar replaced Zahid as deputy prime minister with UMNO's Mohamed Khaled Nordin.",
-    "Anwar says he keeps a comfortable majority, backed by 13 opposition and independent MPs, and The Standard (Hong Kong) puts his government at 126 seats after losing BN's 30 lawmakers; without BN he lacks the two-thirds needed to amend the constitution. After seeing King Sultan Ibrahim on Tuesday 22 December he put cabinet changes on hold: the king advised waiting for written resignations, because some ministers told him they would stay. Anwar accuses BN of breaking its pledge to back the government for a full five-year term. The next election is due by February 2028."
+    "On Thursday 24 December, King Sultan Ibrahim ordered all ministers and deputy ministers to stay in office, the palace said, to keep the government running and let it finish its term. The order came a day after UMNO's secretary-general, Asyraf Wajdi Dusuki, posted resignation letters for its seven ministers and five deputy ministers, and three days after Barisan Nasional (BN), led by UMNO and Zahid Hamidi, withdrew its support for Prime Minister Anwar Ibrahim. UMNO vice-president Johari Abdul Ghani said he would comply with the royal directive.",
+    "Anwar says 126 of 218 sitting MPs back him, 16 more than the 110 needed for a majority; without BN he lacks the two-thirds needed to amend the constitution. UMNO wants parliament dissolved for a fresh vote and Anwar accuses BN of breaking its pledge to back the government for a full five-year term. The next election is due by February 2028."
    ],
    "marks": [
     {
      "kind": "disputed",
-     "words": "keeps a comfortable majority",
-     "note": "Anwar says his majority is secure; UMNO says it has withdrawn confidence and wants a fresh election. A 126-seat figure comes from one outlet and was not independently confirmed."
+     "words": "Anwar says 126 of 218 sitting MPs back him",
+     "note": "UMNO says it has withdrawn confidence and wants a fresh election; the 126 figure is Anwar's and was not independently confirmed."
     }
    ],
    "views": [
@@ -1735,6 +1855,16 @@
      "outlet": "Anadolu Agency",
      "url": "https://aa.com.tr/en/asia-pacific/all-7-ministers-from-malaysia-s-umno-submit-resignations/4169168",
      "title": "All 7 ministers from Malaysia's UMNO submit resignations"
+    },
+    {
+     "outlet": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/asean/40075019",
+     "title": "Malaysia's king orders ministers to stay on after 12 UMNO resignations"
+    },
+    {
+     "outlet": "SCMP",
+     "url": "https://scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government",
+     "title": "Malaysia's king orders resigned UMNO ministers to stay in Anwar's government"
     }
    ],
    "place": {
@@ -1748,123 +1878,16 @@
    },
    "no_photo": "No photo of the exact subject was sought; the story is a coalition dispute with no single site.",
    "published": "2026-12-24T09:08:00Z",
-   "updated": "2026-12-26T03:07:00Z",
+   "updated": "2026-12-26T08:13:00Z",
    "correction": "An earlier headline said the king asked for resignation letters; Anwar said the king advised waiting for formal letters, which had not arrived.",
    "corrected": "2026-12-25T06:07:00Z",
-   "whats_new": "On Wednesday 23 December, UMNO's secretary-general posted resignation letters for its seven ministers and five deputy ministers on Facebook, though the reports seen did not say whether the prime minister's office had received them."
-  },
-  {
-   "id": "bogota-jail-cook-best-ajiaco",
-   "kind": "life",
-   "kicker": "Americas · Colombia",
-   "region": "americas",
-   "title": "Bogotá's best ajiaco comes from the city jail",
-   "facts": [
-    "Rosember Ávila starts work at about four in the morning, cooking for more than 1,000 people in Bogotá's district jail. He is 54 and was a surveyor, a builder and a taxi driver. In October, after four years inside, he was still waiting for a verdict.",
-    "He began by cleaning toilets and corridors, then moved to the kitchen. This year he entered Sabor Bogotá, the city's cooking contest, with ajiaco, the potato soup he helped his mother make as a boy in the highlands. He used only three potatoes, with no peas or carrots, and borrowed the plates. A judge smelled the corn and asked if it reminded him of home. He said yes, and his eyes filled with tears. It won first prize. If you know the quantities for ten people, he says, you just multiply by a hundred."
-   ],
-   "links": [
+   "whats_new": "On Thursday 24 December the king ordered all ministers, including the 12 UMNO members who had submitted resignations, to remain in office.",
+   "updates": [
     {
-     "outlet": "El Tiempo",
-     "url": "https://www.eltiempo.com/cultura/gente/taxista-boyacense-recluido-en-la-carcel-distrital-gano-el-concurso-al-mejor-ajiaco-de-bogota-tengo-esta-pasion-por-cocinar-3611718",
-     "lang": "Spanish",
-     "title": "Taxi driver held in the district jail wins the contest for Bogotá's best ajiaco"
-    },
-    {
-     "outlet": "El Espectador",
-     "url": "https://www.elespectador.com/gastronomia-y-recetas/el-mejor-ajiaco-esta-en-la-carcel-distrital-de-bogota/",
-     "lang": "Spanish",
-     "title": "The best ajiaco is in Bogotá's district jail"
+     "time": "2026-12-26T03:07:00Z",
+     "text": "On Wednesday 23 December, UMNO's secretary-general posted resignation letters for its seven ministers and five deputy ministers on Facebook, though the reports seen did not say whether the prime minister's office had received them."
     }
-   ],
-   "place": {
-    "lon": -74.09,
-    "lat": 4.59,
-    "label": "Bogotá",
-    "span": 14,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T03:25:00Z"
-  },
-  {
-   "id": "burkina-faso-madeni-30-civilians-killed",
-   "kicker": "Africa · Burkina Faso",
-   "region": "africa",
-   "score": 24,
-   "status": "New",
-   "title": "At least 30 civilians shot dead in a village near Fada N'Gourma, Burkina Faso",
-   "facts": [
-    "Armed men killed at least 30 civilians, women and children among them, in the village of Madéni in eastern Burkina Faso, about 23 km south-east of Fada N'Gourma, according to local sources and residents quoted by AFP on Thursday 24 December. The attack came on the morning of Monday 21 December, by those accounts. Survivors say victims were gathered in small groups and shot, and some put the toll above 50. Survivors have taken refuge in Fada N'Gourma.",
-    "Who did it is not established. Survivors describe men on motorbikes in Burkinabe army uniforms. Some blame the army and its civilian auxiliaries, the VDP; others say jihadists wore uniforms. No official toll or statement had been reported. Human Rights Watch has estimated that the army, the VDP and the al-Qaeda-linked JNIM caused more than 1,800 civilian deaths in 2023–2025; the authorities reject such accusations."
-   ],
-   "views": [
-    {
-     "who": "Survivors (via AFP):",
-     "view": "some say the attackers were soldiers and VDP auxiliaries; others say armed groups put on army uniforms. Some count more than 50 dead.",
-     "links": [
-      {
-       "outlet": "Arab News (AFP)",
-       "url": "https://www.arabnews.pk/world/armed-men-kill-at-least-30-civilians-in-eastern-burkina-faso-local-sources-3010994",
-       "title": "Armed men kill at least 30 civilians in eastern Burkina Faso: local sources"
-      }
-     ]
-    },
-    {
-     "who": "Burkinabe authorities:",
-     "view": "have consistently denied that the army or the VDP abuse civilians; it has made no statement on Madéni.",
-     "links": [
-      {
-       "outlet": "AFREEQUE (from Dakaractu)",
-       "url": "https://afreeque.com/en/news/at-least-30-civilians-killed-by-armed-men-in-madeni-eastern-burkina-faso",
-       "title": "At least 30 civilians killed by armed men in Madéni, eastern Burkina Faso"
-      }
-     ]
-    }
-   ],
-   "contrast": [
-    {
-     "who": "Some survivors",
-     "says": "Soldiers and VDP auxiliaries carried out the killings"
-    },
-    {
-     "who": "Other survivors",
-     "says": "Jihadists wore army uniforms"
-    }
-   ],
-   "marks": [
-    {
-     "kind": "unknown",
-     "words": "Who did it is not established.",
-     "note": "Survivors disagree and no official account or independent count has been published."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Arab News (AFP)",
-     "url": "https://www.arabnews.pk/world/armed-men-kill-at-least-30-civilians-in-eastern-burkina-faso-local-sources-3010994",
-     "title": "Armed men kill at least 30 civilians in eastern Burkina Faso: local sources"
-    },
-    {
-     "outlet": "AFREEQUE (from Dakaractu)",
-     "url": "https://afreeque.com/en/news/at-least-30-civilians-killed-by-armed-men-in-madeni-eastern-burkina-faso",
-     "title": "At least 30 civilians killed by armed men in Madéni, eastern Burkina Faso"
-    }
-   ],
-   "place": {
-    "lon": 0.35,
-    "lat": 12.0,
-    "label": "Madéni, near Fada N'Gourma",
-    "span": 8,
-    "highlight": [
-     "Burkina Faso"
-    ]
-   },
-   "no_photo": "No freely licensed photo of the village exists.",
-   "published": "2026-12-24T19:07:00Z",
-   "updated": "2026-12-24T19:07:00Z"
+   ]
   },
   {
    "id": "calabar-christmas-rice-stampede-19-dead",
