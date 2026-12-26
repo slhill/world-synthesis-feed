@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-26",
-  "updated": "2026-12-26T21:08:00Z"
+  "updated": "2026-12-26T22:07:00Z"
  },
  "stories": [
   {
@@ -3282,6 +3282,81 @@
    },
    "published": "2026-12-26T21:08:00Z",
    "updated": "2026-12-26T21:08:00Z"
+  },
+  {
+   "id": "lebanon-israel-strikes-hezbollah-military-chief-abu-issa",
+   "where": "Lebanon",
+   "region": "mena",
+   "countries": [
+    "Lebanon",
+    "Israel"
+   ],
+   "title": "Israel strikes Hezbollah's military commander south of Beirut; his death is not confirmed",
+   "text": "Israel struck an apartment in Dohet al-Hoss, about 16 km south of Beirut, on Saturday 26 December, aiming at Bilal Abu Issa, who has led Hezbollah's military wing since November 2025. An Israeli defence official believes he was killed, but nothing has been verified; it is the biggest Israeli strike in Lebanon since Prime Minister Gadi Eisenkot's government took office.",
+   "links": [
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+     "title": "IDF targets Hezbollah's top military commander, Israeli officials say"
+    },
+    {
+     "outlet": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
+     "title": "IDF strikes Hezbollah's latest military chief in Lebanon, believes he was likely killed"
+    }
+   ],
+   "place": {
+    "lon": 35.55,
+    "lat": 33.8,
+    "label": "Dohet al-Hoss, south of Beirut",
+    "span": 7,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   },
+   "published": "2026-12-26T22:07:00Z",
+   "updated": "2026-12-26T22:07:00Z"
+  },
+  {
+   "id": "poland-russian-drone-crashes-near-hrubieszow",
+   "where": "Poland",
+   "region": "europe",
+   "countries": [
+    "Poland",
+    "Russia"
+   ],
+   "title": "Russian drone enters Poland and crashes near Hrubieszów, Warsaw says",
+   "text": "Poland's armed forces said a Russian drone breached its airspace at 19:24 on Saturday 26 December and is believed to have fallen about 12 km south of Hrubieszów in the south-east, where a search team was sent. Preliminary findings suggest it strayed because of Ukrainian electronic warfare, the command said; Prime Minister Donald Tusk said he was in touch with the defence and interior ministers.",
+   "links": [
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+     "title": "Polish Army Says Airspace Breached by Russian Drone"
+    },
+    {
+     "outlet": "LB.ua",
+     "url": "https://en.lb.ua/news/2026/12/26/56384_poland_says_russian_drone.html",
+     "title": "Poland says Russian drone violated airspace near Hrubieszów"
+    }
+   ],
+   "place": {
+    "lon": 23.9,
+    "lat": 50.7,
+    "label": "Hrubieszów",
+    "span": 7,
+    "highlight": [
+     "Poland"
+    ],
+    "secondary": [
+     "Ukraine",
+     "Russia"
+    ]
+   },
+   "published": "2026-12-26T22:07:00Z",
+   "updated": "2026-12-26T22:07:00Z"
   }
  ],
  "swiss": [
