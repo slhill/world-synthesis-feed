@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-25",
-  "updated": "2026-12-26T01:08:00Z"
+  "updated": "2026-12-26T02:07:00Z"
  },
  "stories": [
   {
@@ -1066,6 +1066,71 @@
    "updated": "2026-12-25T03:25:00Z"
   },
   {
+   "id": "chad-lake-province-boko-haram-56-soldiers",
+   "kicker": "Africa · Chad",
+   "region": "africa",
+   "score": 26,
+   "status": "New",
+   "title": "Chad's army says 56 soldiers died in Boko Haram attack in Lake Province",
+   "facts": [
+    "Chad's general staff says 56 soldiers were killed and 145 wounded, three of them seriously, when Boko Haram fighters attacked a patrol at Ligui 3 in Lake Province, near the Niger border, on Thursday 24 December. The army says more than 200 attackers died, four of them senior leaders, and that the fighting lasted about five hours before the assailants withdrew.",
+    "An anonymous Chadian military source had earlier told AFP that 24 soldiers had been buried and 114 wounded, so the toll rose sharply between the first accounts and the army's statement on Friday 25 December. No group has been reported to have claimed the attack, and the attackers' losses are the army's own figure. French President Emmanuel Macron condemned the attack and said France stands with the bereaved families and the wounded."
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "more than 200 attackers died",
+     "note": "Only the Chadian army has given this figure; no independent count and no claim by the attackers have been reported."
+    }
+   ],
+   "whats_new": "On Friday 25 December Chad's army raised the toll from Thursday's attack in Lake Province to 56 soldiers dead and 145 wounded.",
+   "views": [
+    {
+     "who": "French press (Alwihda Info, Madar):",
+     "view": "Alwihda Info carries Macron's statement that terrorism strikes Chad again; Madar reports the army's 56 dead and 200-plus attackers killed and notes the earlier, lower figure from a source speaking to AFP.",
+     "links": [
+      {
+       "outlet": "Alwihda Info",
+       "url": "https://alwihdainfo.com/attaque-au-tchad-la-france-reaffirme-son-soutien-aux-cotes-du-peuple-tchadien",
+       "lang": "French",
+       "title": "Attack in Chad: France reaffirms its support for the Chadian people"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/chad-army-toll-boko-haram-lake-patrol-attack-56-soldiers-killed-145-wounded-20261226",
+     "lang": "French",
+     "title": "Chad: army announces 56 soldiers killed and more than 200 assailants shot"
+    },
+    {
+     "outlet": "Alwihda Info",
+     "url": "https://alwihdainfo.com/attaque-au-tchad-la-france-reaffirme-son-soutien-aux-cotes-du-peuple-tchadien",
+     "lang": "French",
+     "title": "Attack in Chad: France reaffirms its support for the Chadian people"
+    }
+   ],
+   "place": {
+    "lon": 14.1,
+    "lat": 13.5,
+    "label": "Lake Province",
+    "span": 9,
+    "highlight": [
+     "Chad"
+    ],
+    "secondary": [
+     "Niger",
+     "Nigeria",
+     "Cameroon"
+    ]
+   },
+   "no_photo": "Soldiers were killed at the site and no freely licensed photo of the exact place exists.",
+   "published": "2026-12-26T02:07:00Z",
+   "updated": "2026-12-26T02:07:00Z"
+  },
+  {
    "id": "khyber-bara-funeral-suicide-attack",
    "region": "asia",
    "score": 22,
@@ -1134,6 +1199,41 @@
    "no_photo": "No photo of the exact site is available; the attack killed civilians, so only a picture of the place itself would do.",
    "published": "2026-12-24T09:08:00Z",
    "updated": "2026-12-24T14:08:00Z"
+  },
+  {
+   "id": "saaremaa-gravestones-register-pille-magi",
+   "kind": "life",
+   "kicker": "Northern Europe · Estonia",
+   "region": "europe",
+   "title": "Reading the gravestones of Saaremaa, letter by letter",
+   "facts": [
+    "Pille Mägi photographed thousands of graves on the Estonian island of Saaremaa, always keeping the sun behind her. She took up to five pictures of one plot, then zoomed in to read the stones, checking them against the cemetery books.",
+    "The names could mislead. Families once saved money by the letter, she told the broadcaster ERR, so most of the women recorded as Iida were really Sinaida. After six years' work, all 32 of the island's cemeteries are in a public register, and more than 50,000 people can be looked up by name. About 6,000 old graves still have no name. Where she could read even one letter of a surname, she typed it in, in case somebody can match it. Some recent dead are missing too: the urn may be at home, or the ashes in the sea."
+   ],
+   "links": [
+    {
+     "outlet": "ERR News",
+     "url": "https://news.err.ee/1610233276/saaremaa-cemetery-database-records-burial-sites-of-50-000-islanders",
+     "title": "Saaremaa cemetery database records burial sites of 50,000 islanders"
+    },
+    {
+     "outlet": "Räägime Surmast",
+     "url": "https://surmast.ee/paik-kus-kohtuvad-polvkonnad-pille-magi/",
+     "lang": "Estonian",
+     "title": "A place where generations meet, by Pille Mägi"
+    }
+   ],
+   "place": {
+    "lon": 22.5,
+    "lat": 58.4,
+    "label": "Saaremaa",
+    "span": 8,
+    "highlight": [
+     "Estonia"
+    ]
+   },
+   "published": "2026-12-25T03:25:00Z",
+   "updated": "2026-12-25T03:25:00Z"
   },
   {
    "id": "malaysia-umno-quits-anwar-government",
@@ -1210,35 +1310,115 @@
    "corrected": "2026-12-25T06:07:00Z"
   },
   {
-   "id": "saaremaa-gravestones-register-pille-magi",
-   "kind": "life",
-   "kicker": "Northern Europe · Estonia",
-   "region": "europe",
-   "title": "Reading the gravestones of Saaremaa, letter by letter",
+   "id": "porto-belo-care-home-fire-13-dead",
+   "kicker": "Americas · Brazil",
+   "region": "americas",
+   "score": 22,
+   "status": "New",
+   "title": "Fire at a care home in Porto Belo, Brazil, kills 13 elderly residents",
    "facts": [
-    "Pille Mägi photographed thousands of graves on the Estonian island of Saaremaa, always keeping the sun behind her. She took up to five pictures of one plot, then zoomed in to read the stones, checking them against the cemetery books.",
-    "The names could mislead. Families once saved money by the letter, she told the broadcaster ERR, so most of the women recorded as Iida were really Sinaida. After six years' work, all 32 of the island's cemeteries are in a public register, and more than 50,000 people can be looked up by name. About 6,000 old graves still have no name. Where she could read even one letter of a surname, she typed it in, in case somebody can match it. Some recent dead are missing too: the urn may be at home, or the ashes in the sea."
+    "At least 13 people died in a fire at the Lírio do Campo care home in the Perequê district of Porto Belo, on the north coast of Santa Catarina, on Friday 25 December. The fire was reported at about 19:24; around 20 elderly people were inside, and firefighters from Porto Belo, Itapema, Tijucas and Balneário Camboriú rescued seven alive and took them to hospital.",
+    "The cause is not known. Civil and Scientific Police have been called in to investigate, and the town hall has sent Civil Defence and social-assistance teams to help the survivors and families. The dead had not been named when the first reports appeared."
+   ],
+   "whats_new": "On the evening of Friday 25 December a fire at a care home in Porto Belo killed at least 13 elderly residents.",
+   "views": [
+    {
+     "who": "Santa Catarina press (NSC Total):",
+     "view": "the fire department confirmed 13 dead around 21:00 and that the cause was still unconfirmed, with more than ten engines at the scene.",
+     "links": [
+      {
+       "outlet": "NSC Total",
+       "url": "https://www.nsctotal.com.br/cotidiano/incendio-mata-idosos-em-asilo-de-porto-belo",
+       "lang": "Portuguese",
+       "title": "Fire kills elderly residents at a care home in Porto Belo"
+      }
+     ]
+    },
+    {
+     "who": "Brazilian press (Metrópoles):",
+     "view": "seven residents were pulled out alive, the police isolated the area and the Civil and Scientific Police opened an inquiry.",
+     "links": [
+      {
+       "outlet": "Metrópoles",
+       "url": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-deixa-13-mortos-em-porto-belo-litoral-de-sc",
+       "lang": "Portuguese",
+       "title": "Fire in care home leaves 13 dead in Porto Belo, Santa Catarina coast"
+      }
+     ]
+    }
    ],
    "links": [
     {
-     "outlet": "ERR News",
-     "url": "https://news.err.ee/1610233276/saaremaa-cemetery-database-records-burial-sites-of-50-000-islanders",
-     "title": "Saaremaa cemetery database records burial sites of 50,000 islanders"
+     "outlet": "NSC Total",
+     "url": "https://www.nsctotal.com.br/cotidiano/incendio-mata-idosos-em-asilo-de-porto-belo",
+     "lang": "Portuguese",
+     "title": "Fire kills elderly residents at a care home in Porto Belo"
     },
     {
-     "outlet": "Räägime Surmast",
-     "url": "https://surmast.ee/paik-kus-kohtuvad-polvkonnad-pille-magi/",
-     "lang": "Estonian",
-     "title": "A place where generations meet, by Pille Mägi"
+     "outlet": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-deixa-13-mortos-em-porto-belo-litoral-de-sc",
+     "lang": "Portuguese",
+     "title": "Fire in care home leaves 13 dead in Porto Belo, Santa Catarina coast"
     }
    ],
    "place": {
-    "lon": 22.5,
-    "lat": 58.4,
-    "label": "Saaremaa",
+    "lon": -48.55,
+    "lat": -27.16,
+    "label": "Porto Belo",
+    "span": 6,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "no_photo": "People died at the site and no freely licensed photo of the exact building exists.",
+   "published": "2026-12-26T02:07:00Z",
+   "updated": "2026-12-26T02:07:00Z"
+  },
+  {
+   "id": "baric-homes-damage-water-after-blasts",
+   "kind": "followup",
+   "followup_of": "serbia-baric-explosives-plant-blast-sabotage-probe",
+   "kicker": "Balkans · Serbia",
+   "region": "europe",
+   "title": "Half the buildings checked around Barič are wrecked or badly damaged",
+   "facts": [
+    "Inspectors had checked 1,701 buildings around Barič, in Serbia, by 24 December. About half are destroyed or heavily damaged and four in ten need major repairs, said Darko Glavaš, Belgrade's emergencies secretary. The explosions at the Prva Iskra plant on 12 December killed 20 people and injured about 1,700.",
+    "The zone beside the plant is still closed, with a large store of oil inside it. Part of Barič should get water again in the week of 28 December, but most of its centre will wait much longer. Volunteers are mending roofs. Miroslav Kovačević, a builder helping there, told Nova.rs that no money or materials had come after 12 days."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "no money or materials had come",
+     "note": "Nova.rs says the Red Cross has collected almost 2 billion dinars for those affected. The municipality of Obrenovac says building materials will be handed out to residents who need help starting repairs."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "B92",
+     "url": "https://www.b92.net/info/drustvo/296291/pregledan-1701-objekat-u-baricu/vest",
+     "lang": "Serbian",
+     "title": "Still no return to part of Barič: the 'red zone' remains in force"
+    },
+    {
+     "outlet": "Politika",
+     "url": "https://www.politika.rs/scc/clanak/813864/strucni-timovi-nastavljaju-pregled-kuca-u-baricu-mestani-i-volonteri-pomazu-u-obnovi",
+     "lang": "Serbian",
+     "title": "Expert teams continue inspecting houses in Barič; residents and volunteers help with repairs"
+    },
+    {
+     "outlet": "Nova.rs",
+     "url": "https://nova.rs/vesti/drustvo/miroslav-je-iz-obrenovca-a-danima-pomaze-mestanima-barica",
+     "lang": "Serbian",
+     "title": "Miroslav is from Obrenovac and has spent days helping Barič's residents repair their homes"
+    }
+   ],
+   "place": {
+    "lon": 20.26,
+    "lat": 44.65,
+    "label": "Barič",
     "span": 8,
     "highlight": [
-     "Estonia"
+     "Serbia"
     ]
    },
    "published": "2026-12-25T03:25:00Z",
@@ -1392,54 +1572,35 @@
    "updated": "2026-12-24T19:07:00Z"
   },
   {
-   "id": "baric-homes-damage-water-after-blasts",
-   "kind": "followup",
-   "followup_of": "serbia-baric-explosives-plant-blast-sabotage-probe",
-   "kicker": "Balkans · Serbia",
-   "region": "europe",
-   "title": "Half the buildings checked around Barič are wrecked or badly damaged",
+   "id": "mount-isa-pickleball-tennis-club",
+   "kind": "life",
+   "kicker": "Oceania · Australia",
+   "region": "oceania",
+   "title": "Pickleball nights at Mount Isa's tennis club",
    "facts": [
-    "Inspectors had checked 1,701 buildings around Barič, in Serbia, by 24 December. About half are destroyed or heavily damaged and four in ten need major repairs, said Darko Glavaš, Belgrade's emergencies secretary. The explosions at the Prva Iskra plant on 12 December killed 20 people and injured about 1,700.",
-    "The zone beside the plant is still closed, with a large store of oil inside it. Part of Barič should get water again in the week of 28 December, but most of its centre will wait much longer. Volunteers are mending roofs. Miroslav Kovačević, a builder helping there, told Nova.rs that no money or materials had come after 12 days."
-   ],
-   "marks": [
-    {
-     "kind": "disputed",
-     "words": "no money or materials had come",
-     "note": "Nova.rs says the Red Cross has collected almost 2 billion dinars for those affected. The municipality of Obrenovac says building materials will be handed out to residents who need help starting repairs."
-    }
+    "Alex Fisher saw pickleball on TikTok and wanted to play, but her husband didn't. So she took it to the tennis club in Mount Isa, in outback Queensland.",
+    "That was in 2024. Fisher, the club's secretary, has trouble moving around, and a tennis court is too large for her; this game's court is smaller. Now more than 40 people, most of them Filipino, play for hours on Tuesday and Thursday nights. “It's like karaoke,” says Phil Ibardolaza, who started this year.",
+    "The club has about ten regular tennis players left, and the trophies gather dust in the old clubhouse. A quarter of its court space has gone to pickleball. Without the money that brings in, Fisher told Australia's ABC, she doubts the club would last much longer. John Boyle, on the committee, has helped the new game grow. Tennis was his first love."
    ],
    "links": [
     {
-     "outlet": "B92",
-     "url": "https://www.b92.net/info/drustvo/296291/pregledan-1701-objekat-u-baricu/vest",
-     "lang": "Serbian",
-     "title": "Still no return to part of Barič: the 'red zone' remains in force"
-    },
-    {
-     "outlet": "Politika",
-     "url": "https://www.politika.rs/scc/clanak/813864/strucni-timovi-nastavljaju-pregled-kuca-u-baricu-mestani-i-volonteri-pomazu-u-obnovi",
-     "lang": "Serbian",
-     "title": "Expert teams continue inspecting houses in Barič; residents and volunteers help with repairs"
-    },
-    {
-     "outlet": "Nova.rs",
-     "url": "https://nova.rs/vesti/drustvo/miroslav-je-iz-obrenovca-a-danima-pomaze-mestanima-barica",
-     "lang": "Serbian",
-     "title": "Miroslav is from Obrenovac and has spent days helping Barič's residents repair their homes"
+     "outlet": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
+     "title": "Filipino pickleballers breathe life into Mount Isa tennis club"
     }
    ],
    "place": {
-    "lon": 20.26,
-    "lat": 44.65,
-    "label": "Barič",
-    "span": 8,
+    "lon": 139.49,
+    "lat": -20.73,
+    "label": "Mount Isa",
+    "span": 28,
     "highlight": [
-     "Serbia"
+     "Australia"
     ]
    },
-   "published": "2026-12-25T03:25:00Z",
-   "updated": "2026-12-25T03:25:00Z"
+   "published": "2026-12-24T03:30:00Z",
+   "updated": "2026-12-24T03:30:00Z",
+   "no_photo": "The free photo found under the town's name shows a lake outside it, not the town or the club."
   },
   {
    "id": "paraguay-climate-catastrophe-river-record",
@@ -1614,35 +1775,40 @@
    "updated": "2026-12-25T15:07:00Z"
   },
   {
-   "id": "mount-isa-pickleball-tennis-club",
+   "id": "mukalla-grocer-customers-credit",
    "kind": "life",
-   "kicker": "Oceania · Australia",
-   "region": "oceania",
-   "title": "Pickleball nights at Mount Isa's tennis club",
+   "kicker": "Middle East · Yemen",
+   "region": "mena",
+   "title": "A grocer in Mukalla and the customers who owe him",
    "facts": [
-    "Alex Fisher saw pickleball on TikTok and wanted to play, but her husband didn't. So she took it to the tennis club in Mount Isa, in outback Queensland.",
-    "That was in 2024. Fisher, the club's secretary, has trouble moving around, and a tennis court is too large for her; this game's court is smaller. Now more than 40 people, most of them Filipino, play for hours on Tuesday and Thursday nights. “It's like karaoke,” says Phil Ibardolaza, who started this year.",
-    "The club has about ten regular tennis players left, and the trophies gather dust in the old clubhouse. A quarter of its court space has gone to pickleball. Without the money that brings in, Fisher told Australia's ABC, she doubts the club would last much longer. John Boyle, on the committee, has helped the new game grow. Tennis was his first love."
+    "Ahmed Omer has kept a grocery in the Yemeni port of Mukalla for 20 years. Nearly half his customers have not paid him what they owe.",
+    "He has called them and gone to see them. Most who have not settled get nothing more on credit; he makes exceptions for some who hope for charity at Ramadan or have something left to sell. He cannot pay his own suppliers in full. Faisal Baanter, 65, who still works for the government, owes him more than 80,000 rials, about $53.",
+    "Mukalla is far from the front lines, but prices have gone up and salaries have not. One Friday in December a woman whose husband was sick asked for rice and a can of tuna. Omer said no at first, then gave them to her. He has turned many others away, he told Al Jazeera."
    ],
    "links": [
     {
-     "outlet": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
-     "title": "Filipino pickleballers breathe life into Mount Isa tennis club"
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
+     "title": "Borrowing to eat: How Yemeni families are surviving on credit"
     }
    ],
    "place": {
-    "lon": 139.49,
-    "lat": -20.73,
-    "label": "Mount Isa",
-    "span": 28,
+    "lon": 49.13,
+    "lat": 14.54,
+    "label": "Mukalla",
+    "span": 14,
     "highlight": [
-     "Australia"
+     "Yemen"
     ]
    },
    "published": "2026-12-24T03:30:00Z",
    "updated": "2026-12-24T03:30:00Z",
-   "no_photo": "The free photo found under the town's name shows a lake outside it, not the town or the club."
+   "image": {
+    "file": "images/mukalla-grocer-customers-credit-2.jpg",
+    "caption": "Khor al-Mukalla, the inlet in the city (2024)",
+    "credit": "Mohammed Omar Al-Aidaroos / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Khor_al-Mukalla.jpg"
+   }
   },
   {
    "id": "finland-downed-object-russian-cruise-missile",
@@ -1711,42 +1877,6 @@
    "no_photo": "No photo of the site of the shoot-down is available under a free licence.",
    "published": "2026-12-25T19:07:00Z",
    "updated": "2026-12-25T19:07:00Z"
-  },
-  {
-   "id": "mukalla-grocer-customers-credit",
-   "kind": "life",
-   "kicker": "Middle East · Yemen",
-   "region": "mena",
-   "title": "A grocer in Mukalla and the customers who owe him",
-   "facts": [
-    "Ahmed Omer has kept a grocery in the Yemeni port of Mukalla for 20 years. Nearly half his customers have not paid him what they owe.",
-    "He has called them and gone to see them. Most who have not settled get nothing more on credit; he makes exceptions for some who hope for charity at Ramadan or have something left to sell. He cannot pay his own suppliers in full. Faisal Baanter, 65, who still works for the government, owes him more than 80,000 rials, about $53.",
-    "Mukalla is far from the front lines, but prices have gone up and salaries have not. One Friday in December a woman whose husband was sick asked for rice and a can of tuna. Omer said no at first, then gave them to her. He has turned many others away, he told Al Jazeera."
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
-     "title": "Borrowing to eat: How Yemeni families are surviving on credit"
-    }
-   ],
-   "place": {
-    "lon": 49.13,
-    "lat": 14.54,
-    "label": "Mukalla",
-    "span": 14,
-    "highlight": [
-     "Yemen"
-    ]
-   },
-   "published": "2026-12-24T03:30:00Z",
-   "updated": "2026-12-24T03:30:00Z",
-   "image": {
-    "file": "images/mukalla-grocer-customers-credit-2.jpg",
-    "caption": "Khor al-Mukalla, the inlet in the city (2024)",
-    "credit": "Mohammed Omar Al-Aidaroos / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Khor_al-Mukalla.jpg"
-   }
   },
   {
    "id": "taiz-siege-aid-trucks-waiting",
