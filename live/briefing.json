@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-26",
-  "updated": "2026-12-26T11:07:00Z"
+  "updated": "2026-12-26T12:07:00Z"
  },
  "stories": [
   {
@@ -480,10 +480,10 @@
    "score": 30,
    "kicker": "Africa · DR Congo Ebola",
    "status": "Day 225",
-   "title": "DR Congo's Bundibugyo Ebola outbreak passes 13,000 cases with weekly toll flat at about 440",
+   "title": "DR Congo's Ebola death toll passes 7,000 as cases near 14,000",
    "facts": [
-    "DR Congo has recorded 13,392 confirmed cases of Bundibugyo-virus Ebola as of 16 December, with 6,710 deaths to 15 December, ECDC reports. It is the second-largest Ebola outbreak on record; the disease was declared on 15 May and the WHO called it an international emergency two days later. Ituri province has the most cases (8,647), then North Kivu (3,982), and 1,135 patients are in isolation.",
-    "There is no licensed vaccine or specific treatment for this virus; care is supportive. ECDC says the true toll is probably higher because of gaps in data and contact follow-up, with 74.4% of identified contacts followed. Insecurity and population movement in the east hamper the response. Uganda (20 cases) was declared free of the disease in August, Nigeria's single case was declared over on 7 December and Kenya has declared its outbreak over; ECDC rates the risk to people in the EU/EEA as very low."
+    "Congo's Health Ministry said on Saturday 26 December that the Bundibugyo-virus Ebola outbreak has killed 7,021 people among 13,946 confirmed cases, in figures reported from Bunia, the main city of Ituri province. It is the second-largest Ebola outbreak on record; the disease was declared on 15 May and the WHO called it an international emergency two days later. Ituri has the most cases (8,647 at ECDC's 16 December count), then North Kivu (3,982).",
+    "There is no licensed vaccine or specific treatment for this virus; care is supportive. ECDC says the true toll is probably higher because of gaps in data and contact follow-up, with 74.4% of identified contacts followed. Insecurity and population movement in the east hamper the response. The picture is not uniform: on 7 December the ministry said four provinces (South Kivu, South Ubangi, Bas-Uélé, North Ubangi) had gone more than 42 days without a new case, and 18 of 69 affected health zones had done so, while Haut-Uélé and Tshopo still report infections. Uganda was declared free of the disease in August, Nigeria's single case was declared over on 7 December and Kenya has declared its outbreak over; ECDC rates the risk to people in the EU/EEA as very low."
    ],
    "views": [
     {
@@ -511,6 +511,11 @@
    ],
    "links": [
     {
+     "outlet": "Associated Press (via ClickOnDetroit)",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/",
+     "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people"
+    },
+    {
      "outlet": "ECDC",
      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
      "title": "Ebola disease outbreak caused by Bundibugyo virus, update of 17 December"
@@ -519,6 +524,12 @@
      "outlet": "allAfrica",
      "url": "https://allafrica.com/stories/202612160130.html",
      "title": "Ebola cases surpass 13,000, deaths hit 6,602 across five countries"
+    },
+    {
+     "outlet": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/ebola-rdc-quatre-provinces-sans-nouveau-cas-42-jours/",
+     "title": "Ebola in DRC: four provinces without a new case for 42 days",
+     "lang": "French"
     }
    ],
    "trend": {
@@ -557,7 +568,8 @@
    "region": "africa",
    "no_photo": "No photo of the affected provinces that suits a story about deaths.",
    "published": "2026-12-26T08:13:00Z",
-   "updated": "2026-12-26T08:13:00Z"
+   "updated": "2026-12-26T12:07:00Z",
+   "whats_new": "On Saturday 26 December Congo's Health Ministry put the Ebola death toll at 7,021 among 13,946 confirmed cases."
   },
   {
    "id": "chad-lake-province-boko-haram-56-soldiers",

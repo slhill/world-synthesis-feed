@@ -1569,24 +1569,27 @@
   }
  },
  "drc-ebola-bundibugyo-13000-cases": {
-  "src": "c25b354477fd662b",
+  "src": "12fcc800dd6d6605",
   "text": {
    "kicker": "Afrique · Ebola en RD Congo",
    "status": "Jour 225",
-   "title": "L'épidémie d'Ebola à virus Bundibugyo en RD Congo dépasse 13 000 cas, avec environ 440 nouveaux cas par semaine",
-   "facts.0": "La RD Congo a recensé 13 392 cas confirmés d'Ebola à virus Bundibugyo au 16 décembre, et 6 710 décès jusqu'au 15 décembre, selon l'ECDC. C'est la deuxième plus grande épidémie d'Ebola jamais enregistrée ; elle a été déclarée le 15 mai et l'OMS l'a qualifiée d'urgence internationale deux jours plus tard. La province de l'Ituri compte le plus de cas (8 647), devant le Nord-Kivu (3 982), et 1 135 patients sont isolés.",
-   "facts.1": "Il n'existe ni vaccin homologué ni traitement spécifique contre ce virus ; les soins sont symptomatiques. L'ECDC affirme que le bilan réel est probablement plus lourd, en raison de lacunes dans les données et le suivi des contacts, dont 74,4 % des contacts identifiés sont suivis. L'insécurité et les déplacements de population dans l'Est entravent la riposte. L'Ouganda (20 cas) a été déclaré exempt de la maladie en août, le cas unique du Nigeria a été déclaré clos le 7 décembre et le Kenya a déclaré son épidémie terminée ; l'ECDC juge très faible le risque pour la population de l'UE et de l'EEE.",
+   "title": "Ebola en RD Congo : le bilan dépasse 7 000 morts, les cas approchent 14 000",
+   "facts.0": "Le ministère congolais de la Santé a annoncé samedi 26 décembre que l'épidémie d'Ebola due au virus Bundibugyo a fait 7 021 morts pour 13 946 cas confirmés, selon des chiffres communiqués depuis Bunia, principale ville de la province de l'Ituri. C'est la deuxième plus grande épidémie d'Ebola jamais enregistrée ; la maladie a été déclarée le 15 mai et l'OMS l'a qualifiée d'urgence internationale deux jours plus tard. L'Ituri compte le plus de cas (8 647 selon le décompte de l'ECDC au 16 décembre), devant le Nord-Kivu (3 982).",
+   "facts.1": "Il n'existe ni vaccin homologué ni traitement spécifique contre ce virus ; les soins sont symptomatiques. L'ECDC estime que le bilan réel est probablement plus élevé en raison de lacunes dans les données et le suivi des contacts, 74,4 % des contacts identifiés étant suivis. L'insécurité et les déplacements de population à l'est entravent la riposte. Le tableau n'est pas uniforme : le 7 décembre, le ministère a indiqué que quatre provinces (Sud-Kivu, Sud-Ubangi, Bas-Uélé, Nord-Ubangi) n'avaient pas signalé de nouveau cas depuis plus de 42 jours, de même que 18 des 69 zones de santé touchées, tandis que le Haut-Uélé et la Tshopo signalent encore des infections. L'Ouganda a été déclaré exempt de la maladie en août, le cas unique du Nigeria a été déclaré clos le 7 décembre et le Kenya a mis fin à son épidémie ; l'ECDC juge très faible le risque pour les habitants de l'UE et de l'EEE.",
    "views.0.who": "ECDC (agence sanitaire de l'UE) :",
-   "views.0.view": "estime que l'épidémie est probablement plus étendue que déclaré et juge très faible le risque pour l'UE et l'EEE.",
-   "views.0.links.0.title": "Épidémie d'Ebola à virus Bundibugyo, point du 17 décembre",
+   "views.0.view": "estime que l'épidémie est probablement plus étendue que ce qui est déclaré et juge très faible le risque pour l'UE et l'EEE.",
+   "views.0.links.0.title": "Flambée de maladie à virus Ebola due au virus Bundibugyo, point du 17 décembre",
    "views.1.who": "Africa CDC (via allAfrica) :",
    "views.1.view": "compte 13 241 cas confirmés et 6 602 décès au 12 décembre, avec une transmission active uniquement en RD Congo, et note que des soignants figurent parmi les personnes infectées.",
-   "views.1.links.0.title": "Les cas d'Ebola dépassent 13 000 et les décès atteignent 6 602 dans cinq pays",
-   "links.0.title": "Épidémie d'Ebola à virus Bundibugyo, point du 17 décembre",
-   "links.1.title": "Les cas d'Ebola dépassent 13 000 et les décès atteignent 6 602 dans cinq pays",
-   "trend.text": "De 435 à 472 nouveaux cas par semaine, sans net ralentissement",
+   "views.1.links.0.title": "Les cas d'Ebola dépassent 13 000, les décès atteignent 6 602 dans cinq pays",
+   "links.0.title": "Le bilan de l'épidémie d'Ebola au Congo dépasse 7 000 morts",
+   "links.1.title": "Flambée de maladie à virus Ebola due au virus Bundibugyo, point du 17 décembre",
+   "links.2.title": "Les cas d'Ebola dépassent 13 000, les décès atteignent 6 602 dans cinq pays",
+   "links.3.title": "Ebola en RDC : quatre provinces sans nouveau cas depuis 42 jours",
+   "trend.text": "De 435 à 472 nouveaux cas par semaine, sans signe net de ralentissement",
    "trend.what": "Nouveaux cas confirmés d'Ebola en RD Congo, par semaine",
-   "place.label": "Province de l'Ituri"
+   "place.label": "Province de l'Ituri",
+   "whats_new": "Le samedi 26 décembre, le ministère congolais de la Santé a chiffré à 7 021 le nombre de morts d'Ebola pour 13 946 cas confirmés."
   }
  },
  "calabar-stampede-brief": {
