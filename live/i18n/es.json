@@ -395,13 +395,15 @@
   }
  },
  "eln-leaders-weigh-nicaragua-refuge": {
-  "src": "ea4d6b833c1e1329",
+  "src": "5d7854b5c6c0d738",
   "text": {
    "where": "ELN",
    "title": "Jefes del ELN estudiarían refugiarse en Nicaragua",
    "text": "Los jefes del ELN sopesan trasladarse a Nicaragua ante la creciente presión de EE. UU. sobre Cuba y Venezuela, informa El Tiempo.",
    "links.0.title": "Los jefes del ELN podrían buscar refugio en Nicaragua",
-   "place.label": "Bogotá"
+   "place.label": "Bogotá",
+   "connection.words": "la creciente presión de EE. UU. sobre Cuba y Venezuela",
+   "connection.note": "Fuentes no identificadas de Colombia y Estados Unidos dijeron a El Tiempo que esta presión ha llevado a jefes del ELN, la mayoría de ellos en Cuba, a plantearse el traslado. Nadie ha confirmado que alguno haya llegado a Nicaragua."
   }
  },
  "arenal-bolivar-drone-attack-police": {
@@ -432,48 +434,6 @@
    "title": "Cinco muertos al hundirse una embarcación en la costa del Pacífico",
    "text": "Cinco personas murieron al hundirse una embarcación en la ruta Buenaventura–López de Micay; no se informó de la causa ni de cuántos viajaban.",
    "place.label": "López de Micay"
-  }
- },
- "mount-isa-pickleball-tennis-club": {
-  "src": "15279eb637b76d1c",
-  "text": {
-   "kicker": "Oceanía · Australia",
-   "title": "Noches de pickleball en el club de tenis de Mount Isa",
-   "facts.0": "Alex Fisher vio el pickleball en TikTok y quiso jugar, pero su marido no. Así que lo llevó al club de tenis de Mount Isa, en el interior remoto de Queensland.",
-   "facts.1": "Eso fue en 2024. Fisher, secretaria del club, tiene dificultades para moverse y una pista de tenis es demasiado grande para ella; la de este juego es más pequeña. Ahora más de 40 personas, la mayoría filipinas, juegan durante horas las noches de martes y jueves. «Es como el karaoke», dice Phil Ibardolaza, que empezó este año.",
-   "facts.2": "Al club le quedan unos diez jugadores habituales de tenis, y los trofeos acumulan polvo en la antigua sede. Una cuarta parte del espacio de pistas se ha dedicado al pickleball. Sin el dinero que aporta, dijo Fisher a la cadena australiana ABC, duda de que el club durara mucho más. John Boyle, miembro del comité, ha ayudado a crecer al nuevo juego. El tenis fue su primer amor.",
-   "links.0.title": "Jugadores filipinos de pickleball dan nueva vida al club de tenis de Mount Isa",
-   "place.label": "Mount Isa"
-  }
- },
- "mukalla-grocer-customers-credit": {
-  "src": "0e772f2891a3cd77",
-  "text": {
-   "kicker": "Oriente Medio · Yemen",
-   "title": "Un tendero de Mukalla y los clientes que le deben",
-   "facts.0": "Ahmed Omer lleva 20 años con una tienda de comestibles en el puerto yemení de Mukalla. Casi la mitad de sus clientes no le han pagado lo que le deben.",
-   "facts.1": "Los ha llamado y ha ido a verlos. La mayoría de los que no han saldado su cuenta ya no reciben nada más a crédito; hace excepciones con algunos que esperan recibir limosna en Ramadán o a quienes les queda algo que vender. Él no puede pagar por completo a sus propios proveedores. Faisal Baanter, de 65 años, que sigue trabajando para el Estado, le debe más de 80.000 riales, unos 53 dólares.",
-   "facts.2": "Mukalla está lejos de los frentes, pero los precios han subido y los sueldos no. Un viernes de diciembre, una mujer cuyo marido estaba enfermo le pidió arroz y una lata de atún. Omer primero dijo que no y luego se los dio. Ha rechazado a muchos otros, contó a Al Jazeera.",
-   "links.0.title": "Pedir prestado para comer: cómo sobreviven a crédito las familias yemeníes",
-   "place.label": "Mukalla",
-   "image.caption": "Khor al-Mukalla, la ría de la ciudad (2024)"
-  }
- },
- "taiz-siege-aid-trucks-waiting": {
-  "src": "7fc0c82ffa30a1fd",
-  "text": {
-   "kicker": "Oriente Medio · Yemen",
-   "title": "Taiz sigue sitiada, con la ayuda retenida fuera",
-   "facts.0": "Los bombardeos y los disparos de francotiradores mataron al menos a cinco civiles en Taiz y sus alrededores el 20 y el 21 de diciembre, según el Observatorio Euromediterráneo de Derechos Humanos, con sede en Ginebra. Las autoridades de la tercera ciudad de Yemen culpan a los hutíes, que la tienen cercada desde principios de octubre. Los convoyes de ayuda de la ONU están parados desde el 4 de diciembre, y el Gobierno contó 1.631 camiones retenidos en los accesos el 14 de diciembre.",
-   "facts.1": "La ONU dice que el tráfico de camiones hacia Taiz ha caído un 80 % desde principios de octubre y que los alimentos básicos cuestan un 75 % más. Rashad al-Alimi, que preside el consejo presidencial de Yemen, ha prometido romper el cerco. Una fuente militar dijo al medio digital Al-Modon que la coalición encabezada por Arabia Saudí aún no ha aprobado el plan.",
-   "marks.0.words": "la tienen cercada",
-   "marks.0.note": "En octubre, el gobernador nombrado por los hutíes para Taiz dijo que varias carreteras estaban abiertas y pidió a la otra parte que abriera las suyas. Las autoridades de la ciudad lo calificaron de propaganda.",
-   "links.0.title": "La sitiada Taiz espera las promesas del presidente",
-   "links.1.title": "Observatorio Euromediterráneo: el asedio hutí amenaza la vida de cientos de miles de personas en Taiz",
-   "links.2.title": "El jefe de derechos humanos de la ONU advierte de una catástrofe humanitaria en la sitiada Taiz",
-   "links.3.title": "Las autoridades de Taiz rechazan que los hutíes hayan abierto carreteras",
-   "place.label": "Taiz",
-   "image.caption": "Taiz (foto de archivo)"
   }
  },
  "switzerland-covid-wave-highest-level": {
@@ -600,16 +560,6 @@
    "text": "La Liga Awami de Hasina dice que la ex primera ministra cruzará por Benapole el lunes 28 de diciembre. Dacca quiere que la India la extradite.",
    "links.0.title": "Bangladés rechaza el anuncio de regreso de Sheikh Hasina y pide su extradición",
    "place.label": "Dacca"
-  }
- },
- "bethlehem-christmas-local-visitors": {
-  "src": "3d1d27c802479a66",
-  "text": {
-   "where": "Cisjordania",
-   "title": "Belén celebra la Navidad sobre todo con los suyos, mientras los peregrinos extranjeros se quedan lejos",
-   "text": "Los hoteles de Belén recibieron unos 12.000 huéspedes en el primer semestre de 2026, frente a más de 221.000 en los mismos meses de 2023, y el 12 % eran extranjeros; la mayoría procede de ciudades palestinas y de comunidades árabes de Israel. Unas 4.000 personas llenaron aun así la plaza del Pesebre en el encendido del árbol a principios de diciembre, y el ministro de Turismo dice esperar que esta Navidad marque el inicio de una recuperación.",
-   "links.0.title": "Belén recurre a los locales mientras los visitantes extranjeros se mantienen alejados",
-   "place.label": "Belén"
   }
  },
  "pakistan-senate-kp-child-marriage-bill": {
@@ -1379,7 +1329,7 @@
   }
  },
  "paraguay-climate-catastrophe-river-record": {
-  "src": "c4ad9b34fa65a5ab",
+  "src": "fdc0d1f42c2dde76",
   "text": {
    "kicker": "Américas · Paraguay",
    "status": "Nuevo",
@@ -1401,7 +1351,9 @@
    "links.1.title": "Inundaciones en Paraguay dejan 24 fallecidos y más de 160.000 afectados",
    "links.2.title": "Paraguay declara catástrofe: reacciones y temor por lo que viene",
    "links.3.title": "El Niño golpea a América Latina: cinco países suman más de 200 muertos",
-   "place.label": "Asunción"
+   "place.label": "Asunción",
+   "connection.words": "golpeados por las lluvias de El Niño",
+   "connection.note": "Las informaciones sobre cada país vinculan sus lluvias al mismo El Niño, el calentamiento del Pacífico tropical: Euronews en el caso de las inundaciones de Paraguay, Teleamazonas en el de las lluvias que han matado a 88 personas en Ecuador."
   }
  },
  "paho-el-nino-dengue-malaria-2027-warning": {
@@ -1570,6 +1522,60 @@
    "links.0.title": "Turquía sube el salario mínimo un 30 % en 2027 en medio de la presión inflacionista",
    "links.1.title": "Turquía sube el salario mínimo un 30,1 % mientras pierde peso en la fijación de salarios",
    "place.label": "Ankara"
+  }
+ },
+ "zhangjiagang-barber-tony-trademark": {
+  "src": "a40278d7889d2a9c",
+  "text": {
+   "kicker": "Asia Oriental · China",
+   "title": "Un barbero de pueblo lee la ley de marcas",
+   "facts.0": "Zhang Meng lleva una barbería con su esposa en una pequeña localidad de Zhangjiagang, en el este de China. El letrero dice Tony, y en 2025 les costó una demanda.",
+   "facts.1": "Una empresa registrada en el Reino Unido, Mei Valley Capital, pedía 50.000 yuanes (7.500 dólares) porque, según ella, el nombre se parecía demasiado al de una marca llamada Tony's Salon. Zhang, que solo tiene estudios primarios, leyó el código civil y la ley de marcas, y se unió a un grupo de chat de más de 100 personas, casi todas demandadas también.",
+   "facts.2": "Para demostrar que su marca era muy conocida, la empresa había citado cinco locales de pueblo que llevaban el letrero. Zhang preguntó a sus dueños. A uno le habían ofrecido 500 yuanes al año por colgarlo. En diciembre, el tribunal de apelación de Suzhou dio la razón a Zhang: las demandas eran una forma de ganar dinero. «Solo quería hacerme respetar», dijo.",
+   "links.0.title": "Dueño de una peluquería china gana un pleito de marcas tras aprender derecho por su cuenta",
+   "links.1.title": "Una empresa británica demanda a barberías de pueblo por sus letreros «Tony»; un dueño con estudios primarios estudia derecho y gana",
+   "links.2.title": "Un barbero demandado por su letrero «Tony» aprende derecho por su cuenta y gana en apelación",
+   "place.label": "Zhangjiagang"
+  }
+ },
+ "maaloula-children-aramaic-songs": {
+  "src": "940a492a9be073a2",
+  "text": {
+   "kicker": "Oriente Próximo · Siria",
+   "title": "En Maalula, las canciones llegan antes que las palabras",
+   "facts.0": "En una sala estrecha de Maalula, en Siria, unos 16 niños cantan en arameo, la lengua de Jesús. Ninguno tiene más de 14 años.",
+   "facts.1": "Aprenden primero las canciones y después las palabras. Musa Barkil, de 66 años, trabajador sanitario jubilado, es uno de los pocos voluntarios que les enseñan. En los años ochenta hizo que unos músicos grabaran himnos en arameo y luego pidió a un poeta canciones más sencillas para niños. Muchas grabaciones se perdieron cuando saquearon la casa de su madre en la guerra.",
+   "facts.2": "Esta forma de arameo sobrevive en tres pueblos de montaña, tanto entre musulmanes como entre cristianos. El lingüista Werner Arnold calcula que la hablan entre 5.000 y 7.000 personas. Una de ellas es Abdulghaffar Al Fidda, mecánico de automóviles en Aalen, Alemania, que la habla en casa con sus cuatro hijas. Dos de ellas le cantaron una canción sobre una niña que no escucha, cuenta Al Jazeera.",
+   "links.0.title": "La lengua de Jesús, en labios de los niños de Siria",
+   "place.label": "Maalula",
+   "image.caption": "Maalula vista desde el convento de Santa Tecla, con daños de la guerra visibles (2025)"
+  }
+ },
+ "chinakuri-mine-miners-still-underground": {
+  "src": "0d0164982080a0a5",
+  "text": {
+   "kicker": "Asia Meridional · India",
+   "title": "Unos 20 mineros siguen desaparecidos en la mina inundada de Chinakuri",
+   "facts.0": "Hasta el viernes 25 de diciembre, los 36 cuerpos sacados de la mina de carbón Chinakuri n.º 3, en Bengala Occidental, habían sido identificados por ADN y entregados a sus familias. La explosión ocurrida allí el 13 de diciembre mató al menos a 42 mineros. Seis de los muertos siguen en la parte más profunda, inundada, y unos 20 hombres más están desaparecidos. Una bomba puesta en marcha el jueves por la noche se averió.",
+   "facts.1": "Varias familias se habían negado a recoger los cuerpos hasta que Eastern Coalfields, la empresa estatal propietaria de la mina, prometió por escrito un empleo para un familiar a cargo de cada uno. Cuántos hombres había abajo sigue siendo objeto de disputa: la lista oficial tiene 58 nombres.",
+   "marks.0.words": "la lista oficial tiene 58 nombres",
+   "marks.0.note": "Un minero que sobrevivió dice que dentro había unas 100 personas. El ministro indio del Carbón dijo al Parlamento que no eran más de 58. Las familias han presentado al menos tres denuncias por desaparición.",
+   "links.0.title": "Las pruebas de ADN identifican los 36 cuerpos, entregados a las familias",
+   "links.1.title": "Entregados a las familias los cuerpos de 36 muertos de Chinakuri; el estado paga 2 millones de rupias de indemnización",
+   "links.2.title": "36 trabajadores identificados por ADN; crece el misterio por las lagunas en el registro de asistencia",
+   "place.label": "Chinakuri, cerca de Asansol"
+  }
+ },
+ "sri-lanka-coconut-salt-pot-microplastics": {
+  "src": "1c26a5ea4e47c254",
+  "text": {
+   "field": "Medio ambiente",
+   "where": "Sri Lanka",
+   "title": "El antiguo salero de cáscara de coco de Sri Lanka extrae microplásticos en una prueba de laboratorio",
+   "text": "Muchas cocinas de Sri Lanka guardaban la sal en una cáscara de coco, el *lunu polkatta*, hasta que el vidrio y el plástico ocuparon su lugar. Por fuera se forma una costra; la gente la llamaba flor de sal y creía que extraía las impurezas. Investigadores de la Universidad de Peradeniya lo pusieron a prueba. Al cabo de tres meses, la sal guardada en las cáscaras contenía cerca de un 73% menos de partículas de microplástico; en vidrio no hubo ningún cambio comparable. En la costra, que no se come, se habían acumulado más. Aún falta comprobar si los recipientes son seguros y prácticos.",
+   "links.0.title": "Un salero tradicional de Sri Lanka puede dar pistas para reducir los microplásticos",
+   "links.1.title": "El salero de cáscara de coco «Lunu Polkatta» en la mitigación de la contaminación por microplásticos",
+   "place.label": "Peradeniya"
   }
  }
 }

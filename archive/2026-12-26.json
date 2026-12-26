@@ -70,6 +70,133 @@
    "no_photo": "No photo of the exact site is available; the attack killed civilians, so only a picture of the place itself would do.",
    "published": "2026-12-24T09:08:00Z",
    "updated": "2026-12-24T14:08:00Z"
+  },
+  {
+   "id": "mount-isa-pickleball-tennis-club",
+   "kind": "life",
+   "kicker": "Oceania · Australia",
+   "region": "oceania",
+   "title": "Pickleball nights at Mount Isa's tennis club",
+   "facts": [
+    "Alex Fisher saw pickleball on TikTok and wanted to play, but her husband didn't. So she took it to the tennis club in Mount Isa, in outback Queensland.",
+    "That was in 2024. Fisher, the club's secretary, has trouble moving around, and a tennis court is too large for her; this game's court is smaller. Now more than 40 people, most of them Filipino, play for hours on Tuesday and Thursday nights. “It's like karaoke,” says Phil Ibardolaza, who started this year.",
+    "The club has about ten regular tennis players left, and the trophies gather dust in the old clubhouse. A quarter of its court space has gone to pickleball. Without the money that brings in, Fisher told Australia's ABC, she doubts the club would last much longer. John Boyle, on the committee, has helped the new game grow. Tennis was his first love."
+   ],
+   "links": [
+    {
+     "outlet": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
+     "title": "Filipino pickleballers breathe life into Mount Isa tennis club"
+    }
+   ],
+   "place": {
+    "lon": 139.49,
+    "lat": -20.73,
+    "label": "Mount Isa",
+    "span": 28,
+    "highlight": [
+     "Australia"
+    ]
+   },
+   "published": "2026-12-24T03:30:00Z",
+   "updated": "2026-12-24T03:30:00Z",
+   "no_photo": "The free photo found under the town's name shows a lake outside it, not the town or the club."
+  },
+  {
+   "id": "mukalla-grocer-customers-credit",
+   "kind": "life",
+   "kicker": "Middle East · Yemen",
+   "region": "mena",
+   "title": "A grocer in Mukalla and the customers who owe him",
+   "facts": [
+    "Ahmed Omer has kept a grocery in the Yemeni port of Mukalla for 20 years. Nearly half his customers have not paid him what they owe.",
+    "He has called them and gone to see them. Most who have not settled get nothing more on credit; he makes exceptions for some who hope for charity at Ramadan or have something left to sell. He cannot pay his own suppliers in full. Faisal Baanter, 65, who still works for the government, owes him more than 80,000 rials, about $53.",
+    "Mukalla is far from the front lines, but prices have gone up and salaries have not. One Friday in December a woman whose husband was sick asked for rice and a can of tuna. Omer said no at first, then gave them to her. He has turned many others away, he told Al Jazeera."
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
+     "title": "Borrowing to eat: How Yemeni families are surviving on credit"
+    }
+   ],
+   "place": {
+    "lon": 49.13,
+    "lat": 14.54,
+    "label": "Mukalla",
+    "span": 14,
+    "highlight": [
+     "Yemen"
+    ]
+   },
+   "published": "2026-12-24T03:30:00Z",
+   "updated": "2026-12-24T03:30:00Z",
+   "image": {
+    "file": "../live/images/mukalla-grocer-customers-credit-2.jpg",
+    "caption": "Khor al-Mukalla, the inlet in the city (2024)",
+    "credit": "Mohammed Omar Al-Aidaroos / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Khor_al-Mukalla.jpg"
+   }
+  },
+  {
+   "id": "taiz-siege-aid-trucks-waiting",
+   "kind": "followup",
+   "followup_of": "yemen-houthi-siege-taiz",
+   "kicker": "Middle East · Yemen",
+   "region": "mena",
+   "title": "Taiz is still under siege, with aid held outside",
+   "facts": [
+    "Shelling and sniper fire killed at least five civilians in and around Taiz on 20 and 21 December, the Geneva-based Euro-Med Human Rights Monitor says. Officials in Yemen's third city blame the Houthis, who have encircled it since early October. UN aid convoys have been stuck since 4 December, and the government counted 1,631 trucks held at the entrances on 14 December.",
+    "The UN says truck traffic into Taiz has fallen by 80% since early October and basic food costs 75% more. Rashad al-Alimi, who chairs Yemen's presidential council, has promised to break the siege. A military source told the news site Al-Modon that the Saudi-led coalition has not yet approved the plan."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "have encircled it",
+     "note": "In October the governor the Houthis appointed for Taiz said several roads were open and told the other side to open its own. The city's authorities called that propaganda."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al-Modon",
+     "url": "https://www.almodon.com/arabworld/2026/12/24/%D8%AA%D8%B9%D8%B2-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D8%A9-%D8%AA%D8%AA%D8%B1%D9%82%D8%A8-%D9%88%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3",
+     "lang": "Arabic",
+     "title": "Besieged Taiz awaits the president's promises"
+    },
+    {
+     "outlet": "Yemen Monitor",
+     "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/191927",
+     "title": "Euro-Mediterranean Monitor: Houthi siege threatens the lives of hundreds of thousands in Taiz"
+    },
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169020",
+     "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz"
+    },
+    {
+     "outlet": "Al-Mashhad Al-Yemeni",
+     "url": "https://www.almashhad.news/news/498950",
+     "lang": "Arabic",
+     "title": "Taiz authorities reject Houthi claims to have opened roads"
+    }
+   ],
+   "place": {
+    "lon": 44.02,
+    "lat": 13.58,
+    "label": "Taiz",
+    "span": 10,
+    "highlight": [
+     "Yemen"
+    ]
+   },
+   "published": "2026-12-24T03:30:00Z",
+   "updated": "2026-12-24T03:30:00Z",
+   "image": {
+    "file": "../live/images/taiz-siege-aid-trucks-waiting-2.jpg",
+    "caption": "Taiz (archive photo)",
+    "credit": "المصور أنس الحاج / Wikimedia Commons, CC BY-SA 2.0",
+    "source": "Taiz_(15182373707)_(retouched).jpg"
+   }
   }
  ],
  "missing": []
