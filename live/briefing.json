@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-26",
-  "updated": "2026-12-26T08:14:00Z"
+  "updated": "2026-12-26T09:09:00Z"
  },
  "stories": [
   {
@@ -883,9 +883,10 @@
    "score": 21,
    "kicker": "Americas · Brazil",
    "status": "New",
-   "title": "Care-home fire kills 13 elderly residents in southern Brazil",
+   "title": "Care-home fire kills 14 elderly residents in southern Brazil",
    "facts": [
-    "At least 13 elderly people died when fire swept through the Lírio do Campo care home in Porto Belo, on the coast of Santa Catarina state, on the evening of 25 December. About 20 residents were inside; firefighters from four towns pulled seven out alive. The cause is unknown and police have opened an inquiry."
+    "At least 14 people, most probably elderly residents, died when fire swept through a care home in Porto Belo, on the coast of Santa Catarina state, on the evening of 25 December; eight others were hurt. Firefighters were called at 7:24 pm and the fire is now under control. The cause is unknown: the state government has ordered a forensic investigation into the cause and any liability, and police have opened an inquiry.",
+    "Porto Belo's municipal government declared seven days of mourning."
    ],
    "views": [
     {
@@ -925,6 +926,17 @@
      "url": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-deixa-13-mortos-em-porto-belo-litoral-de-sc",
      "title": "Fire in care home leaves 13 dead in Porto Belo, Santa Catarina coast",
      "lang": "Portuguese"
+    },
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/world/americas/brazil-at-least-14-killed-eight-injured-in-christmas-day-retirement-home-fire-1.500796418",
+     "title": "Brazil retirement home fire kills 14, injures eight in Porto Belo"
+    },
+    {
+     "outlet": "RTS",
+     "url": "https://www.rts.ch/info/monde/2026/article/bresil-14-morts-dans-l-incendie-d-une-maison-de-retraite-29459360.html",
+     "title": "Brazil: 14 dead in a retirement-home fire",
+     "lang": "French"
     }
    ],
    "place": {
@@ -938,16 +950,16 @@
    },
    "stats": [
     {
-     "value": "13",
-     "label": "residents killed"
+     "value": "14",
+     "label": "people killed"
     },
     {
-     "value": "7",
-     "label": "rescued alive"
+     "value": "8",
+     "label": "injured"
     }
    ],
    "published": "2026-12-26T02:07:00Z",
-   "updated": "2026-12-26T05:41:00Z",
+   "updated": "2026-12-26T09:07:00Z",
    "updates": [
     {
      "time": "2026-12-26T02:07:00Z",
@@ -3835,34 +3847,6 @@
    "updated": "2026-12-25T05:42:00Z"
   },
   {
-   "id": "tripoli-international-airport-reopens",
-   "region": "mena",
-   "where": "Libya",
-   "title": "Tripoli's main airport reopens after 12 years shut by war",
-   "text": "Libyan authorities reopened Tripoli International Airport on 24 December, Libya's independence day, more than 12 years after fighting between rival armed groups closed it in July 2014. Flights from the capital have since run from the smaller Mitiga airport; the government in Tripoli had spent weeks on renovations, fuel and navigation systems, and hired staff.",
-   "countries": [
-    "Libya"
-   ],
-   "links": [
-    {
-     "outlet": "Italpress",
-     "url": "https://www.italpress.com/libya-tripoli-international-airport-set-to-resume-operations-after-12-years/",
-     "title": "Libya, Tripoli International Airport set to resume operations after 12 years"
-    }
-   ],
-   "place": {
-    "lon": 13.15,
-    "lat": 32.67,
-    "label": "Tripoli",
-    "span": 7,
-    "highlight": [
-     "Libya"
-    ]
-   },
-   "published": "2026-12-24T21:07:00Z",
-   "updated": "2026-12-24T21:07:00Z"
-  },
-  {
    "id": "bangladesh-hasina-return-announced-dhaka-dismisses",
    "region": "asia",
    "where": "Bangladesh",
@@ -3999,6 +3983,72 @@
    ],
    "published": "2026-12-26T00:07:00Z",
    "updated": "2026-12-26T00:07:00Z"
+  },
+  {
+   "id": "meghalaya-illegal-coal-mine-blast-eight-dead",
+   "where": "India",
+   "region": "asia",
+   "countries": [
+    "India"
+   ],
+   "title": "Blast in an illegal coal mine in Meghalaya kills eight workers from Assam",
+   "text": "At least eight men from Assam's Darrang district died on Friday 25 December in an explosion in an illegal rat-hole coal mine near Thangsko, East Jaintia Hills; several more are reported trapped. The district's deputy commissioner confirmed the blast and described the mine as illegal.",
+   "links": [
+    {
+     "outlet": "The Business Standard (Bangladesh)",
+     "url": "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006",
+     "title": "8 killed in Meghalaya coal mine explosion, several feared trapped"
+    },
+    {
+     "outlet": "The Wire",
+     "url": "https://m.thewire.in/article/labour/eight-assam-workers-killed-in-illegal-meghalaya-rat-hole-mine-blast-sparks-fresh-questions-over-enforcement",
+     "title": "Eight Assam workers killed in illegal Meghalaya rat-hole mine blast"
+    }
+   ],
+   "place": {
+    "lon": 92.4,
+    "lat": 25.35,
+    "label": "East Jaintia Hills",
+    "span": 6,
+    "highlight": [
+     "India"
+    ]
+   },
+   "published": "2026-12-26T09:07:00Z",
+   "updated": "2026-12-26T09:07:00Z"
+  },
+  {
+   "id": "maldives-christmas-circular-withdrawn",
+   "where": "Maldives",
+   "region": "asia",
+   "countries": [
+    "Maldives"
+   ],
+   "title": "Maldives says its Christmas curbs were issued without approval",
+   "text": "On Saturday 26 December the Islamic Affairs ministry said a circular of 21 December restricting non-Islamic festivities, Christmas trees and Santa costumes was issued during a ministerial handover without the required approvals, and opened a review. The former minister also denies authorising it.",
+   "links": [
+    {
+     "outlet": "The Week",
+     "url": "https://www.theweek.in/news/world/2026/12/26/maldives-christmas-ban-was-a-mistake-govt-says-order-was-passed-without-approval-process.html",
+     "title": "Maldives Christmas ban was a mistake? Govt says order was passed without approval process"
+    },
+    {
+     "outlet": "The Statesman",
+     "url": "https://www.thestatesman.com/world/maldives-christmas-ban-draws-us-criticism-resorts-deny-restrictions-1503678679.html",
+     "title": "Maldives Christmas ban draws US criticism; resorts deny restrictions"
+    }
+   ],
+   "place": {
+    "lon": 73.5,
+    "lat": 4.18,
+    "label": "Malé",
+    "span": 8,
+    "highlight": [
+     "Maldives"
+    ]
+   },
+   "published": "2026-12-26T09:07:00Z",
+   "updated": "2026-12-26T09:07:00Z"
   }
  ],
  "swiss": [
