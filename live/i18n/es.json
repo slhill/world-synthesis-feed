@@ -144,18 +144,6 @@
    "title": "El hospital de Wetzikon, en quiebra, sigue abierto a cargo de Swiss Medical Network"
   }
  },
- "vaud-budget-final-vote-tuesday": {
-  "src": "fe9ed6d0af7a02a2",
-  "text": {
-   "where": "Cantón",
-   "title": "Vaud entra en 2027 sin presupuesto",
-   "text": "Rechazado el presupuesto de 2027 por 74 a 72, a dos votos de lo necesario, el cantón gastará con arreglo al presupuesto de 2026; el Consejo de Estado dice que no habrá un nuevo presupuesto para 2027.",
-   "links.0.title": "El Estado de Vaud se queda sin presupuesto para 2027",
-   "links.1.title": "Histórico: el presupuesto de Vaud, rechazado por la mínima",
-   "place.label": "Lausana",
-   "image.caption": "Castillo de Saint-Maire, sede del gobierno de Vaud en Lausana (foto de archivo)"
-  }
- },
  "gulf-tanker-attacks-iraq-halts-basra-pumping": {
   "src": "dcc18ddf76908b6f",
   "text": {
@@ -241,57 +229,59 @@
   }
  },
  "kyiv-missile-strike-eve-of-holiday-truce": {
-  "src": "b5925ac96721727e",
+  "src": "5d07376c7a131255",
   "text": {
-   "kicker": "Europa · Ucrania",
-   "status": "Tregua terminada",
-   "title": "Rusia lanza misiles balísticos contra Kiev una hora después de que termine la tregua de Navidad",
-   "dek": "La capital de Ucrania sufrió un ataque con misiles balísticos en la noche del viernes, una hora después de que terminara la primera de las tres pausas de 48 horas previstas.",
-   "whats_new": "En la noche del viernes 25 de diciembre, una hora después de que terminara la tregua a las 23:00 hora de Kiev, Rusia lanzó misiles balísticos contra Kiev, y el alcalde dijo que una instalación de infraestructura fue alcanzada.",
-   "facts.0": "La primera de las tres treguas navideñas mediadas por Estados Unidos terminó el viernes 25 de diciembre a las 23:00, hora de Kiev. Aproximadamente una hora después, la Fuerza Aérea ucraniana advirtió de misiles balísticos en dirección a la capital; el alcalde Vitali Klitschko dijo que la ciudad estaba bajo ataque balístico y que una instalación de infraestructura había sido alcanzada. Las autoridades ucranianas no habían informado de víctimas en los primeros informes, y se emitieron nuevas alertas en varias otras regiones. Antes del final, la BBC no había informado de ataques importantes; la agencia estatal rusa TASS, Kommersant, la RTS suiza y el Spiegel alemán informaron de que la pausa había terminado. Las otras dos pausas están previstas en torno al Año Nuevo y del 5 al 7 de enero. El jueves Zelenski propuso prolongarlas en una sola pausa hasta el 7 de enero; el portavoz del Kremlin dijo que no se había hablado de ninguna prórroga. El Ministerio de Defensa ruso acusó a Ucrania de cientos de violaciones (337 lanzamientos de drones, según dijo), a lo que Kiev no había respondido; observadores ucranianos informaron de algunos drones rusos sobre el frente y de un ataque contra Kramatorsk.",
-   "facts.1": "La pausa siguió a casi un día de ataques: más de 80 misiles y 200 drones, según Zelenski. Las autoridades ucranianas cifraron el balance en al menos 23 muertos y 112 heridos en varias ciudades (el primer recuento de la AFP fue de 12), entre ellos seis en Kiev y una madre con sus dos hijas en Zaporiyia; fueron alcanzadas instalaciones de energía, agua y calefacción, y las oficinas de la Cruz Roja en Kiev se incendiaron. Poco antes de la medianoche, drones ucranianos alcanzaron Rostov del Don, donde el gobernador informó de víctimas.",
-   "facts.2": "Moscú dijo que Putin había ordenado detener todo el fuego y prometió una respuesta «masiva» a cualquier violación; Zelenski prometió responder de la misma manera.",
+   "kicker": "Europa · Guerra en Ucrania",
+   "status": "Fin de la tregua",
+   "title": "Misiles rusos golpean Kiev al terminar la tregua de Navidad y cortan el agua en toda la ciudad",
+   "dek": "La primera de las tres pausas festivas terminó con un ataque balístico; Europa quiere una única tregua ininterrumpida y Moscú responde que nadie se lo pidió.",
+   "whats_new": "Poco después de que terminara la tregua, la noche del viernes 25 de diciembre, misiles balísticos alcanzaron Kiev, hirieron al menos a 11 personas y cortaron el agua en la margen izquierda.",
+   "facts.0": "La primera de las tres treguas festivas mediadas por Estados Unidos terminó a última hora del viernes 25 de diciembre y, en torno a una hora después, misiles balísticos alcanzaron Kiev. Al menos 11 personas resultaron heridas en un bloque de cinco plantas del distrito de Desnianskyi, y el alcalde, Vitali Klitschko, dijo que se había cortado el agua en la margen izquierda; más de 2.100 edificios ya estaban sin calefacción. En la región de Zaporiyia, un dron alcanzó un automóvil de civiles que huían del frente y mató a una mujer, según una brigada ucraniana.",
+   "facts.1": "Los líderes europeos quieren un alto el fuego continuo hasta el 8 de enero; el Kremlin asegura que no ha recibido ninguna propuesta concreta. Putin ordenó además llamar a filas a 286.000 reclutas en 2027, 25.000 más que este año.",
+   "views.0.who": "Prensa ucraniana (Kyiv Independent):",
+   "views.0.view": "el impulso de paz de Trump permite a Moscú seguir atacando entre una pausa y otra.",
+   "views.0.links.0.title": "Cómo el impulso de paz de Trump para Ucrania dio a Rusia más margen para hacer la guerra",
+   "views.0.links.1.title": "Los ataques rusos matan al menos a 15 personas e hieren a 66 en toda Ucrania antes del alto el fuego de Navidad",
+   "views.1.who": "Prensa prokremlina (Komsomolskaya Pravda):",
+   "views.1.view": "la pausa fue una orden de Putin; Ucrania atacó Rostov justo antes de que comenzara.",
+   "views.1.links.0.title": "Tregua de Navidad: lo que se sabe",
+   "views.2.who": "Prensa del exilio ruso (The Moscow Times):",
+   "views.2.view": "al menos 350 reclutas han muerto desde 2022, pese a los desmentidos oficiales.",
+   "views.2.links.0.title": "Putin ordena reclutar a 286.000 nuevos conscriptos en 2027",
+   "views.3.who": "Líderes europeos (vía AFP):",
+   "views.3.view": "quieren una tregua ininterrumpida hasta la Navidad ortodoxa.",
+   "views.3.links.0.title": "Kiev, alcanzada por ataques balísticos tras el fin de la tregua de Navidad, con 11 heridos",
+   "views.4.who": "Prensa de Hong Kong (SCMP, opinión):",
+   "views.4.view": "es poco probable que las pausas traigan una paz duradera.",
+   "views.4.links.0.title": "Tregua el día de Navidad en la guerra de Ucrania: ¿jugarán limpio ambos bandos?",
+   "links.0.title": "Kiev, alcanzada por ataques balísticos tras el fin de la tregua de Navidad, con 11 heridos",
+   "links.1.title": "Zelenski pide prorrogar la tregua mientras Rusia denuncia violaciones",
+   "links.2.title": "Putin ordena reclutar a 286.000 nuevos conscriptos en 2027",
+   "links.3.title": "Más de 2.100 edificios de Kiev se quedan sin calefacción tras los ataques rusos",
+   "place.label": "Kiev",
+   "place.extra.0.label": "Zaporiyia",
+   "stats.0.label": "heridos en Kiev tras el fin de la tregua",
+   "stats.1.label": "bloques de Kiev aún sin calefacción",
+   "stats.2.label": "reclutas llamados a filas para 2027",
+   "timeline.0.text": "Moscú acepta tres pausas festivas",
+   "timeline.1.text": "Más de 80 misiles y más de 200 drones golpean Ucrania",
+   "timeline.2.text": "La primera pausa de 48 horas se mantiene, con acusaciones de violaciones",
+   "timeline.3.text": "Misiles golpean Kiev en la hora siguiente al fin de la tregua",
+   "timeline.4.text": "Segunda pausa prevista",
+   "timeline.5.text": "Pausa prevista por la Navidad ortodoxa",
+   "image.caption": "El final de la avenida Lisovyi, en el distrito de Desnianskyi, en Kiev (2009)",
    "contrast.0.who": "Kremlin",
    "contrast.0.says": "Putin ha detenido todo el fuego; cualquier violación ucraniana recibirá una respuesta inmediata y masiva",
    "contrast.1.who": "Zelenski",
-   "contrast.1.says": "Rusia atacó hasta el último momento de la tregua; Ucrania responderá del mismo modo a cualquier violación",
-   "views.0.who": "Prensa ucraniana (Kyiv Independent):",
-   "views.0.view": "cuenta 15 muertos y sostiene que el impulso de paz de Trump da a Moscú margen para seguir combatiendo entre pausas.",
-   "views.0.links.0.title": "Ataques rusos matan al menos a 15 e hieren a 66 en Ucrania antes del alto el fuego de Navidad",
-   "views.0.links.1.title": "Cómo el impulso de paz de Trump en Ucrania dio más margen a Rusia para hacer la guerra",
-   "views.1.who": "Prensa prokremlinesa (Komsomólskaya Pravda, 7info):",
-   "views.1.view": "presenta la tregua como una orden de Putin y destaca un ataque ucraniano con drones sobre Rostov justo antes de ella.",
-   "views.1.links.0.title": "Tregua de Navidad: lo que se sabe",
-   "views.1.links.1.title": "Fuerzas ucranianas lanzan un ataque masivo contra la región de Rostov antes de la tregua",
-   "views.2.who": "Prensa del exilio ruso (Meduza):",
-   "views.2.view": "muestra a Zaporiyia, con sus puentes sobre el Dniéper bajo fuego, preparándose para vivir como «dos mitades separadas».",
-   "views.2.links.0.title": "Zaporiyia se prepara para funcionar como dos mitades separadas",
-   "links.0.title": "Ucrania informa de ataques con misiles balísticos tras el fin de la tregua de Navidad",
-   "links.1.title": "Una hora de silencio tras el alto el fuego: Rusia golpeó la infraestructura de Kiev",
-   "links.2.title": "La tregua en Ucrania comienza tras un día de ataques rusos masivos",
-   "links.3.title": "Ataques rusos matan al menos a 15 e hieren a 66 en Ucrania",
-   "links.4.title": "Tregua de Navidad: lo que se sabe",
-   "links.5.title": "Avistamientos de drones tras el inicio de la tregua",
-   "links.6.title": "Zelenski pide prorrogar la tregua mientras Rusia denuncia violaciones",
-   "links.7.title": "Ucrania y Rusia se acusan de violar el alto el fuego de Navidad al comenzar la tregua",
-   "place.label": "Kiev",
-   "place.extra.0.label": "Zaporiyia",
-   "place.extra.1.label": "Rostov del Don",
-   "image.caption": "Los puentes Preobrazhenski sobre el Dniéper en Zaporiyia, vistos desde el aire (2016)",
-   "stats.0.label": "misiles y drones en la última ofensiva, según Zelenski",
-   "stats.1.label": "primera pausa, hasta el final del 25 de dic.",
-   "timeline.0.text": "Moscú anuncia tres pausas navideñas",
-   "timeline.1.text": "Ataque contra Kiev, Zaporiyia y Dnipró: al menos 23 muertos",
-   "timeline.2.text": "Comienza la primera tregua (hora de Kiev)",
-   "timeline.3.text": "La primera tregua termina a medianoche",
-   "timeline.4.text": "Pausas por Año Nuevo y la Navidad ortodoxa",
-   "updates.0.text": "En la tarde del viernes 25 de diciembre terminó la tregua navideña de 48 horas, sin que se informara de ataques importantes al final.",
-   "updates.1.text": "El jueves 24 de diciembre Zelenski propuso prolongar las treguas festivas hasta el 7 de enero, mientras Rusia acusaba a Ucrania de cientos de violaciones.",
-   "updates.2.text": "La tregua comenzó a las 23:01 hora de Kiev del miércoles; a primera hora del jueves ninguna de las partes había informado de una violación importante.",
-   "updates.3.text": "A las 23:01 hora de Kiev del miércoles comenzó la primera tregua festiva, y el jueves por la mañana no se habían notificado violaciones.",
-   "updates.4.text": "El miércoles, las autoridades ucranianas dijeron que los ataques rusos habían matado al menos a 15 personas e herido a 66 en toda Ucrania, cuando se acercaba la primera tregua festiva.",
-   "updates.5.text": "El miércoles, las autoridades ucranianas dijeron que el balance de los ataques había subido a al menos 10 muertos, siete de ellos en Zaporiyia.",
-   "updates.6.text": "El miércoles, el ataque contra Kiev continuó durante la tarde; el balance subió a dos muertos y al menos 21 heridos."
+   "contrast.1.says": "Rusia atacó hasta el último momento antes de la tregua; Ucrania responderá en la misma medida a cualquier violación",
+   "updates.0.text": "La noche del viernes 25 de diciembre, aproximadamente una hora después de que la tregua terminara a las 23:00 hora de Kiev, Rusia lanzó misiles balísticos contra Kiev, y el alcalde dijo que había sido alcanzada una instalación de infraestructura.",
+   "updates.1.text": "La tarde del viernes 25 de diciembre terminó la tregua navideña de 48 horas, sin que se hubieran notificado ataques de importancia en su cierre.",
+   "updates.2.text": "El jueves 24 de diciembre, Zelenski propuso prorrogar las treguas festivas hasta el 7 de enero, mientras Rusia acusaba a Ucrania de cientos de violaciones.",
+   "updates.3.text": "La tregua comenzó a las 23:01 hora de Kiev del miércoles; a primera hora del jueves ninguno de los bandos había denunciado una violación de importancia.",
+   "updates.4.text": "A las 23:01 hora de Kiev del miércoles comenzó la primera tregua festiva, y hasta la mañana del jueves no se había notificado ninguna violación.",
+   "updates.5.text": "El miércoles, funcionarios ucranianos dijeron que los ataques rusos habían matado al menos a 15 personas e herido a 66 en toda Ucrania, cuando se acercaba la primera tregua festiva.",
+   "updates.6.text": "El miércoles, funcionarios ucranianos dijeron que el balance de los ataques había subido a al menos 10 muertos, siete de ellos en Zaporiyia.",
+   "updates.7.text": "El miércoles, el ataque contra Kiev se prolongó hasta la tarde; el balance subió a dos muertos y al menos 21 heridos."
   }
  },
  "chiesa-takes-over-economy-department": {
@@ -304,76 +294,6 @@
    "links.0.title": "El nuevo ministro suizo Marco Chiesa dirigirá el Departamento de Economía"
   }
  },
- "swiss-markets-amrize-elliott-bkw-warning": {
-  "src": "27846a21430eccff",
-  "text": {
-   "where": "Mercados",
-   "title": "Elliott entra en Amrize mientras BKW alerta sobre sus beneficios",
-   "text": "Elliott tomó una participación en Amrize (+3,5 %); BKW cayó un 11 % tras una advertencia sobre sus beneficios, y el SMI subió un 0,8 %.",
-   "links.0.title": "El SMI prolonga el repunte navideño",
-   "place.label": "Zúrich"
-  }
- },
- "switzerland-2015-arrivals-60-percent-left": {
-  "src": "a16aaef55a7d9ac1",
-  "text": {
-   "where": "Migración",
-   "title": "La mayoría de quienes llegaron en 2015 se ha vuelto a marchar",
-   "text": "Alrededor del 60 % de las personas que llegaron en 2015 se habían marchado en 2024, según la oficina de estadística.",
-   "links.0.title": "Hoy en Suiza, martes",
-   "place.label": "Berna"
-  }
- },
- "weidel-urges-swiss-reject-eu-package": {
-  "src": "fc8b2bbe3cdcee9a",
-  "text": {
-   "where": "Europa",
-   "title": "Weidel, de AfD, insta a los suizos a rechazar el paquete con la UE",
-   "text": "La colíder de AfD, Alice Weidel, instó a los suizos a rechazar el paquete de tratados con la UE, al afirmar que la UE «solo busca el dinero suizo».",
-   "links.0.title": "Hoy en Suiza, martes",
-   "place.label": "Berna"
-  }
- },
- "swiss-q3-current-account-surplus": {
-  "src": "97769271c39e85fb",
-  "text": {
-   "where": "Economía",
-   "title": "El superávit por cuenta corriente suizo supera las previsiones",
-   "text": "El superávit por cuenta corriente de Suiza alcanzó los 20.300 millones de francos en el tercer trimestre, por encima de lo previsto, mientras el franco seguía fortaleciéndose frente al euro.",
-   "links.0.title": "Análisis del día del SMI",
-   "place.label": "Berna"
-  }
- },
- "pomy-neolithic-village-discovered": {
-  "src": "c2b5c031a012e0fa",
-  "text": {
-   "where": "Arqueología",
-   "title": "Hallan en Pomy una aldea de 6.400 años",
-   "text": "En Pomy, cerca de Yverdon, se ha descubierto una aldea neolítica en tierra firme de alrededor del 4300 a. C.",
-   "links.0.title": "Descubierto en Pomy un importante yacimiento neolítico",
-   "place.label": "Pomy"
-  }
- },
- "lausanne-new-tram-first-collision": {
-  "src": "67238c71e0aa9787",
-  "text": {
-   "where": "Transporte",
-   "title": "El nuevo tranvía de Lausana sufre su primer choque",
-   "text": "El nuevo tranvía chocó con un automóvil el lunes; no hubo heridos, pero quedará varios días fuera de servicio.",
-   "links.0.title": "El nuevo tranvía de Lausana colisiona con un automóvil",
-   "place.label": "Lausana"
-  }
- },
- "vaud-cybersecurity-strategy-after-tl-attack": {
-  "src": "25bd56bbb02b0904",
-  "text": {
-   "where": "Ciberseguridad",
-   "title": "Vaud adopta una ciberestrategia tras el ataque informático a tl",
-   "text": "Tras el ciberataque contra la empresa de transporte tl, el cantón adoptó una ciberestrategia; las estafas en línea costaron a los habitantes de Vaud 28,6 millones de francos en 2025.",
-   "links.0.title": "Ciberseguridad: Vaud adopta una estrategia cantonal",
-   "place.label": "Lausana"
-  }
- },
  "segunda-marquetalia-oscar-barreto-killed": {
   "src": "a23d6641dbdb4b50",
   "text": {
@@ -382,38 +302,6 @@
    "text": "Las tropas abatieron el martes en el Valle del Cauca a alias «Óscar Barreto», un jefe de la Segunda Marquetalia por quien se ofrecía una recompensa de 4.000 millones de pesos colombianos.",
    "links.0.title": "De la Espriella confirma la muerte de alias Óscar Barreto",
    "place.label": "Pradera"
-  }
- },
- "jep-arrest-order-mines-minister-arboleda": {
-  "src": "fc7b58cfe98fee0f",
-  "text": {
-   "where": "Justicia",
-   "title": "El Gobierno arremete contra una orden de arresto de la JEP a un ministro",
-   "text": "El Gobierno calificó de «absurda» la orden de arresto de un día dictada por el tribunal de paz contra el ministro de Minas.",
-   "links.0.title": "El Gobierno tacha de precedente absurdo la orden de arresto de la JEP",
-   "place.label": "Bogotá"
-  }
- },
- "eln-leaders-weigh-nicaragua-refuge": {
-  "src": "5d7854b5c6c0d738",
-  "text": {
-   "where": "ELN",
-   "title": "Jefes del ELN estudiarían refugiarse en Nicaragua",
-   "text": "Los jefes del ELN sopesan trasladarse a Nicaragua ante la creciente presión de EE. UU. sobre Cuba y Venezuela, informa El Tiempo.",
-   "links.0.title": "Los jefes del ELN podrían buscar refugio en Nicaragua",
-   "place.label": "Bogotá",
-   "connection.words": "la creciente presión de EE. UU. sobre Cuba y Venezuela",
-   "connection.note": "Fuentes no identificadas de Colombia y Estados Unidos dijeron a El Tiempo que esta presión ha llevado a jefes del ELN, la mayoría de ellos en Cuba, a plantearse el traslado. Nadie ha confirmado que alguno haya llegado a Nicaragua."
-  }
- },
- "arenal-bolivar-drone-attack-police": {
-  "src": "d0a8a4b746b7c92f",
-  "text": {
-   "where": "Bolívar",
-   "title": "Bombas con drones golpean de nuevo la policía de Arenal",
-   "text": "Bombas lanzadas con drones volvieron a golpear la estación de policía de Arenal, en el sur de Bolívar, y un autobús fue quemado en la carretera La Unión-Sonsón, en Antioquia.",
-   "links.0.title": "Arenal sufre un nuevo ataque con drones contra la estación de policía",
-   "place.label": "Arenal"
   }
  },
  "finland-shoots-down-object-from-russia": {
@@ -562,58 +450,43 @@
    "place.label": "Dacca"
   }
  },
- "pakistan-senate-kp-child-marriage-bill": {
-  "src": "75dda65b0f71b8b5",
-  "text": {
-   "where": "Pakistán",
-   "title": "El Senado de Pakistán fija en 18 años la edad mínima para casarse en Khyber Pakhtunkhwa",
-   "text": "El jueves 24 de diciembre el Senado aprobó un proyecto que sustituye una ley de 1929 en la provincia: casar, organizar o celebrar el matrimonio de una persona menor de 18 años se castiga ahora con dos a tres años de prisión y una multa de hasta 45.000 rupias, y los delitos no admiten fianza. Los registradores de nikah deberán comprobar los documentos de identidad de ambas partes. La ley anterior fijaba solo una multa de 1.000 rupias. Una comisión del Senado había aprobado el texto por unanimidad el lunes tras añadir un derecho de apelación; algunos miembros habían calificado de severas las penas para los padres.",
-   "links.0.title": "El Senado aprueba un proyecto contra el matrimonio infantil en KP y fija la edad mínima en 18 años",
-   "links.1.title": "El matrimonio de menores de 18 años se castigará con cárcel en Khyber-Pakhtunkhwa",
-   "place.label": "Khyber Pakhtunkhwa"
-  }
- },
  "ethiopia-nile-compensation-claim-egypt-answers": {
-  "src": "d23751bf83cbc969",
+  "src": "8f02a6480f643ffe",
   "text": {
-   "where": "Etiopía / Egipto",
-   "title": "Etiopía pone un precio de 33.900 millones de dólares a los proyectos del Nilo retrasados; Egipto dice que la reclamación no está probada",
-   "text": "El Ministerio de Aguas de Etiopía afirma que 23 proyectos hídricos retrasados por la oposición de los países río abajo le han costado 22.500 millones de dólares, a lo que suma 11.400 millones gastados en conservar la cuenca, y ha creado un comité para evaluar las pérdidas. Un exviceministro egipcio de Exteriores respondió en Ahram Online el 22 de diciembre que una oportunidad perdida no es una pérdida financiera, que plantear objeciones no es ilícito y que Egipto solo compartiría los costes de protección de la cuenca en un marco jurídico acordado.",
-   "links.0.title": "Etiopía busca 22.500 millones de dólares por proyectos hídricos retrasados de los países del Nilo aguas abajo",
+   "where": "Etiopía · Egipto",
+   "title": "Etiopía pasa una factura de 22.500 millones de dólares a los países del Nilo aguas abajo por presas bloqueadas",
+   "text": "El ministro etíope de Agua, Habtamu Itefa, afirma que el cabildeo egipcio bloqueó la financiación internacional de 23 proyectos hídricos, con un coste de 22.500 millones de dólares, y que un comité evaluará las pérdidas. La prensa estatal egipcia califica la reclamación de infundada.",
+   "why": "Un nuevo frente en la larga disputa por el Nilo y la gigantesca presa etíope.",
+   "evidence": "Lo publicaron Capital Ethiopia y la emisora estatal EBC y fue tendencia en Egypt Independent; lo cubrió Al Jazeera en árabe, pero no figura en Reuters, AP, la BBC ni Le Monde.",
+   "links.0.title": "Etiopía reclama 22.500 millones de dólares a los países del Nilo aguas abajo por proyectos hídricos retrasados",
    "links.1.title": "El Nilo es una responsabilidad compartida, no una base para reclamaciones unilaterales",
-   "place.label": "Cuenca del Nilo Azul"
-  }
- },
- "uganda-nrm-endorses-muhoozi-2031": {
-  "src": "ffde0bd578452ee3",
-  "text": {
-   "where": "Uganda",
-   "title": "El partido gobernante de Uganda respalda al hijo del presidente como candidato en 2031",
-   "text": "El comité ejecutivo del NRM, el partido gobernante de Uganda, acordó el martes proclamar al jefe del ejército, el general Muhoozi Kainerugaba, hijo del presidente Yoweri Museveni, su candidato presidencial en 2031, según dijeron a la AFP cinco dirigentes del partido; un mes antes había rechazado la misma idea. Tres de sus 28 miembros se opusieron abiertamente, alegando abusos de derechos humanos, y el partido no se ha pronunciado públicamente.",
-   "links.0.title": "El partido NRM de Museveni respalda a su hijo Muhoozi como sucesor",
-   "place.label": "Kampala"
+   "place.label": "GERD",
+   "image.caption": "Vista aérea de la Gran Presa del Renacimiento Etíope, en el Nilo Azul"
   }
  },
  "kinshasa-floods-115-dead-binza": {
-  "src": "69cae6678a0f7be5",
+  "src": "42f52f3a7a727557",
   "text": {
-   "kicker": "África · RD Congo",
-   "status": "Nuevo",
-   "title": "Las inundaciones y los deslizamientos matan a 115 personas en Kinsasa; hay 12 desaparecidos",
-   "facts.0": "Cuatro días de lluvias intensas, del 21 al 24 de diciembre, han matado al menos a 115 personas en Kinsasa y han dejado 12 desaparecidos, todos en Binza Ozone, según la división provincial de salud de la capital, citada por Actualité.cd. Solo la noche del 23 al 24 de diciembre dejó 81 muertos, tras los 34 de la primera noche.",
-   "facts.1": "Los ríos N'djili, Funa y Lukunga se desbordaron e inundaron al menos diez zonas de salud. Las más golpeadas son Binza Météo (28 muertos), Mont-Ngafula 2 (21), Binza Ozone (17) y Selembao (13). Más de 5.600 hogares están afectados. El 22 de diciembre, un vicealcalde de Mont-Ngafula atribuyó a la construcción no planificada 20 muertes en deslizamientos, la mayoría cuando se derrumbaron los muros de parcelas vecinas.",
-   "facts.2": "La división de salud pide que continúe la búsqueda de los desaparecidos, que se realoje a quienes se quedaron sin casa y que se traten los pozos y se repartan purificadores de agua para prevenir el cólera. El gobernador Daniel Bumba afirma que la ciudad está en alerta roja.",
-   "whats_new": "En la noche del miércoles 23 de diciembre el balance pasó de unos 20 a 115 muertos, con 12 desaparecidos, al inundarse al menos diez distritos por el desbordamiento de los ríos.",
-   "views.0.who": "Autoridades sanitarias congoleñas (vía Actualité.cd, ACP):",
-   "views.0.view": "advierten de que los pozos inundados suponen un riesgo de cólera y piden que continúe la búsqueda de desaparecidos y que se realoje a los damnificados.",
-   "views.0.links.0.title": "Lluvias en Kinsasa: se crea una comisión para encontrar a los desaparecidos",
-   "views.1.who": "Autoridades locales de Mont-Ngafula (vía La Libre/Belga):",
-   "views.1.view": "el vicealcalde culpa a la construcción no planificada y dice que los muros de parcelas vecinas se derrumbaron sobre las víctimas.",
-   "views.1.links.0.title": "RDC: veinte personas, ocho de ellas niños, mueren en deslizamientos cerca de Kinsasa",
-   "links.0.title": "Las lluvias dejan 115 muertos y 12 desaparecidos en Kinsasa",
+   "kicker": "África · RD del Congo",
+   "status": "En curso",
+   "title": "Inundaciones y deslizamientos matan a 115 personas en Kinshasa mientras crece el temor al cólera",
+   "facts.0": "Las lluvias del 21 al 24 de diciembre mataron al menos a 115 personas en Kinshasa y dejaron 12 desaparecidas, según la división provincial de Sanidad; tres ríos se desbordaron en diez distritos sanitarios y más de 5.600 hogares están afectados. Las autoridades culpan a las construcciones no planificadas en las laderas y advierten de que los pozos inundados podrían propagar el cólera.",
+   "views.0.who": "Autoridades sanitarias congoleñas (vía ACP):",
+   "views.0.view": "piden depuradoras de agua y realojamientos para evitar el cólera.",
+   "views.0.links.0.title": "Lluvias en Kinshasa: se crea una comisión para encontrar a los desaparecidos",
+   "views.1.who": "Autoridades de Mont-Ngafula (vía La Libre/Belga):",
+   "views.1.view": "culpan a las construcciones no planificadas en laderas empinadas.",
+   "views.1.links.0.title": "RDC: veinte personas, ocho de ellas niños, mueren en deslizamientos cerca de Kinshasa",
+   "links.0.title": "Las lluvias dejan 115 muertos y 12 desaparecidos en Kinshasa",
    "links.1.title": "Las inundaciones matan a 115 personas esta semana en la capital del Congo",
-   "links.2.title": "Lluvias en Kinsasa: se crea una comisión para encontrar a los desaparecidos",
-   "place.label": "Kinsasa"
+   "links.2.title": "Lluvias en Kinshasa: se crea una comisión para encontrar a los desaparecidos",
+   "place.label": "Kinshasa",
+   "chart.title": "Muertos por distrito sanitario",
+   "chart.bars.0.label": "Binza Météo",
+   "chart.bars.1.label": "Mont-Ngafula 2",
+   "chart.bars.2.label": "Binza Ozone",
+   "chart.bars.3.label": "Selembao",
+   "updates.0.text": "En la noche del miércoles 23 de diciembre, el balance pasó de unos 20 a 115 muertos, con 12 desaparecidos, al inundarse los ríos en al menos diez distritos."
   }
  },
  "damascus-mazzeh-taxi-bomb-three-dead": {
@@ -674,14 +547,14 @@
   }
  },
  "china-mers-urumqi-three-cases-source-unknown": {
-  "src": "aa7e3e51f9c68e4c",
+  "src": "f6def70db580c1d2",
   "text": {
-   "field": "Salud",
-   "where": "China · Sinkiang",
-   "title": "La OMS no halla el origen de los primeros casos de MERS en China desde 2015",
-   "text": "Tres personas contrajeron el MERS en Urumqi y una murió; China lo notificó a la OMS el 18 de diciembre. Un genoma casi completo es idéntico en un 99,87 % a un virus de camello de Kazajistán, pero la OMS advierte de que eso por sí solo no prueba un vínculo. Ningún paciente había tenido contacto con camellos ni con casos conocidos, ni salió de Urumqi, y siguen las pruebas a contactos, personal sanitario y animales.",
-   "why": "Primeros hallazgos de tres casos; el origen de los contagios sigue sin conocerse.",
-   "links.0.title": "China comparte hallazgos de laboratorio sobre los casos de MERS: se examina a contactos y personal sanitario, según la OMS",
+   "field": "Enfermedades infecciosas",
+   "where": "China · OMS",
+   "title": "La OMS no halla aún el origen de los primeros casos de MERS en China desde 2015",
+   "text": "Ninguno de los tres pacientes de Urumqi había tenido contacto con camellos; el virus es idéntico en un 99,87 % a uno de Kazajistán, lo que según la OMS no demuestra ningún vínculo.",
+   "links.0.title": "China comparte los resultados de laboratorio sobre los casos de MERS",
+   "links.1.title": "China confirma a la OMS tres casos de MERS",
    "place.label": "Urumqi"
   }
  },
@@ -737,15 +610,16 @@
   }
  },
  "pantanal-jaguars-groom-play-together": {
-  "src": "d53cfa04aacd9d8e",
+  "src": "07f48f385dda0519",
   "text": {
    "field": "Naturaleza",
    "where": "Brasil · Pantanal",
-   "title": "Los jaguares se acicalan, juegan y cazan juntos en el Pantanal de Brasil",
-   "text": "Dos hermanas jaguar de camadas distintas se acicalaban la una a la otra. Dos machos emparentados viajaban juntos y patrullaban el mismo terreno. En 13 años de fotos y videos del norte del Pantanal brasileño, los investigadores distinguieron a 459 jaguares por sus manchas y hallaron 167 encuentros entre dos de ellos. Cerca del 39 % fueron amistosos, con juegos, acicalamiento o una caza compartida; alrededor de una cuarta parte fueron agresivos. Todos se observaron en riberas donde abundan las presas, así que los jaguares de otros lugares quizá sean más solitarios, advierte un biólogo ajeno al estudio.",
+   "title": "Los jaguares del Pantanal se acicalan, juegan y cazan juntos",
+   "text": "Trece años de grabaciones muestran que el 39 % de 167 encuentros entre jaguares fueron amistosos, con acicalamiento o caza compartida; todos se produjeron en riberas ricas en presas.",
+   "stats.0.label": "jaguares identificados",
+   "stats.1.label": "de 167 encuentros, amistosos",
    "links.0.title": "Los jaguares no son tan solitarios como se creía, revela un estudio en el Pantanal",
-   "links.1.title": "En el Pantanal brasileño, rico en presas, los jaguares muestran un lado sorprendentemente social",
-   "place.label": "Norte del Pantanal"
+   "place.label": "Pantanal septentrional"
   }
  },
  "sudan-ethiopia-border-drones-gedaref": {
@@ -784,34 +658,29 @@
   }
  },
  "bangladesh-fortifies-border-hasina-window": {
-  "src": "c72d30baabe2c0cf",
+  "src": "05f7849f13ee280f",
   "text": {
    "kicker": "Asia meridional · Bangladés",
    "status": "Regreso fijado para el lunes",
-   "title": "Hasina dice que volverá a Bangladés el lunes 28 de diciembre; Dacca promete impedírselo",
-   "facts.0": "La Liga Awami de la ex primera ministra exiliada Sheikh Hasina anunció el viernes 25 de diciembre que volverá a casa el lunes 28 de diciembre por tierra, por el paso de Benapole desde la India, después de que pasara sin novedad el plazo del 25 al 27 de diciembre que ella misma había indicado. Los guardias fronterizos de Bangladés han reforzado la frontera, dispararon dos ráfagas contra un dron indio cerca de Mujibnagar el miércoles, y un ministro anunció «operaciones de peinado» contra quien diga que ella viene; miles de partidarios del gobernante BNP, algunos con palos, marcharon en Benapole.",
-   "facts.1": "Hasina, condenada a muerte en ausencia, vive en la India desde 2024. El gobierno del primer ministro Tarique Rahman dice que no puede entrar sin documentos válidos y exige que la India la extradite como convicta. La India afirma que su regreso voluntario es un asunto distinto de la solicitud de extradición de Dacca, que sigue examinando. Los enfrentamientos de la semana pasada cerca de Gopalganj entre sus partidarios y las fuerzas de seguridad dejaron al menos nueve muertos, y analistas citados por Business Recorder advierten de que un regreso sin extradición podría provocar nuevos choques.",
-   "views.0.who": "Gobierno de Bangladés y BNP (TBS):",
-   "views.0.view": "Rizvi, del BNP, dice que no puede esperar una «alfombra roja» y debe cumplir su condena; el ministro de Información llama a la campaña un farol político.",
+   "title": "Hasina fija el lunes para su regreso desde la India; Daca promete impedirlo",
+   "whats_new": "El viernes 25 de diciembre, la Liga Awami de Hasina dijo que ella cruzará por Benapole el lunes 28 de diciembre, después de que el plazo del 25 al 27 pasara sin que lo hiciera.",
+   "facts.0": "Sheikh Hasina cruzará de regreso a su país desde la India por Benapole el lunes 28 de diciembre, afirmó el día de Navidad su proscrita Liga Awami. Bangladés ha reforzado la frontera, partidarios del partido gobernante armados con palos han marchado en Benapole, y Daca ha suspendido hasta el 31 de diciembre los trenes de carga indios que pasan por Darshana. Hasina, condenada a muerte en rebeldía, vive en la India desde 2024; Daca quiere su extradición, y los enfrentamientos de la semana pasada cerca de Gopalganj dejaron al menos nueve muertos.",
+   "views.0.who": "BNP (The Business Standard):",
+   "views.0.view": "no puede esperar una \"bienvenida con alfombra roja\" y debe cumplir su condena.",
    "views.0.links.0.title": "Hasina no puede esperar una bienvenida con alfombra roja si regresa: Rizvi",
    "views.1.who": "Prensa independiente de Bangladés (The Daily Star):",
-   "views.1.view": "las marchas con palos y las patrullas de vigilantes arriesgan violencia; no se ha verificado el tamaño del despliegue.",
-   "views.1.links.0.title": "BGB refuerza la frontera",
-   "views.2.who": "Prensa india (ThePrint):",
-   "views.2.view": "la Liga Awami dice que la represión de sus partidarios forzó el plan de regreso, tras fracasar un retorno prometido para diciembre.",
-   "views.2.links.0.title": "El regreso del Día de la Victoria no se materializó; Hasina apunta ahora a la ventana del 25 al 27 de diciembre",
-   "views.3.who": "Gobierno de la India (vía Prothom Alo):",
-   "views.3.view": "dice que solo Dacca puede darle un documento de viaje e insta a la moderación tras los disparos mortales en protestas en Gopalganj y Madaripur.",
-   "views.3.links.0.title": "El Ministerio de Exteriores indio sobre el documento de viaje de Hasina",
-   "links.0.title": "BGB refuerza la frontera",
-   "links.1.title": "La India no querría que su suelo se use para desestabilizar Bangladés",
-   "links.2.title": "El regreso del Día de la Victoria no se materializó; Hasina apunta ahora a la ventana del 25 al 27 de diciembre",
-   "links.3.title": "La ex primera ministra bangladesí Hasina planea volver el 28 de diciembre pese a los riesgos",
+   "views.1.view": "las patrullas de vigilantes y las marchas con palos amenazan con provocar violencia.",
+   "views.1.links.0.title": "La BGB fortifica la frontera",
+   "views.2.who": "India (vía Prothom Alo):",
+   "views.2.view": "solo Daca puede expedir sus documentos de viaje; pide moderación.",
+   "views.2.links.0.title": "El Ministerio de Exteriores de la India, sobre el documento de viaje de Hasina",
+   "links.0.title": "La BGB fortifica la frontera",
+   "links.1.title": "La depuesta primera ministra de Bangladés, Hasina, planea regresar el 28 de diciembre pese a los riesgos",
+   "links.2.title": "El regreso por el Día de la Victoria no se produjo; Hasina apunta ahora al plazo del 25 al 27 de diciembre",
    "place.label": "Benapole",
-   "stats.0.label": "de la frontera bajo unos 23 batallones del BGB",
-   "stats.1.label": "ráfagas disparadas contra un dron indio, 23 dic",
-   "image.caption": "Camiones aparcados en una calle de Benapole, ciudad fronteriza de Bangladés",
-   "whats_new": "El viernes 25 de diciembre la Liga Awami de Hasina dijo que cruzará por Benapole el lunes 28 de diciembre, tras pasar sin ella la ventana del 25 al 27."
+   "stats.0.label": "fecha que la Liga Awami da para su regreso",
+   "stats.1.label": "muertos en los enfrentamientos de Gopalganj la semana pasada",
+   "image.caption": "Camiones aparcados en una calle de Benapole, la localidad fronteriza de Bangladés"
   }
  },
  "us-chip-export-bill-china-countermeasures": {
@@ -1329,40 +1198,48 @@
   }
  },
  "paraguay-climate-catastrophe-river-record": {
-  "src": "fdc0d1f42c2dde76",
+  "src": "b8bfbba7689217d8",
   "text": {
-   "kicker": "Américas · Paraguay",
-   "status": "Nuevo",
-   "title": "Paraguay declara la catástrofe climática en todo el país: 26 muertos y 210.000 afectados por las inundaciones",
-   "facts.0": "El presidente Pedro Alliana anunció el miércoles 23 de diciembre una «catástrofe climática» de 120 días, prorrogable, en todo el país. Las inundaciones, que comenzaron con un temporal el 8 de diciembre y semanas de lluvia desde entonces, han causado al menos 26 muertos; el Gobierno calcula en unos 210.000 los afectados, y la Secretaría de Emergencia Nacional cuenta más de 42.000 familias afectadas o desplazadas, con 11.777 familias en 161 refugios en la zona de la capital. Las inundaciones alcanzaron 16 de los 17 departamentos y casi la mitad del país estuvo sin electricidad durante unos dos días.",
-   "facts.1": "El decreto permite que las Fuerzas Armadas participen en rescates, evacuaciones, transporte de ayuda y atención sanitaria, y un centro de mando a cargo del general Manuel Rodríguez dirige la respuesta. El Gobierno afirma que no es un estado de excepción y que no limita los derechos de los ciudadanos. El río Paraguay estaba a unos 8,8–8,9 m en Asunción el 23 y 24 de diciembre, cerca del récord de 9,01 m de 1983, y se prevé que llegue a 9,5 m entre el 26 de diciembre y el 5 de enero, con aguas altas que podrían prolongarse hasta mediados de 2027. No se espera que las familias de los barrios ribereños de Asunción regresen a sus casas antes de mediados del próximo año. Han llegado ayudas de Emiratos Árabes Unidos, Taiwán, Alemania, Luxemburgo y la Conmebol.",
-   "facts.2": "Es uno de varios países sudamericanos golpeados por las lluvias de El Niño: Ecuador declaró una emergencia de 90 días, Perú una emergencia sanitaria, y la OPS cuenta unos 208 muertos por fenómenos meteorológicos en ocho países.",
-   "views.0.who": "Gobierno de Paraguay (presidente Alliana):",
-   "views.0.view": "dice que el temporal del 8 de diciembre «se llevó vidas» de paraguayos, que los ríos siguen subiendo y que el Estado no puede quedar indiferente; subraya que el decreto no es un estado de excepción.",
-   "views.0.links.0.title": "Inundaciones en Paraguay dejan 24 fallecidos y más de 160.000 afectados",
+   "kicker": "Sudamérica · El Niño",
+   "status": "En curso",
+   "title": "Paraguay declara una catástrofe climática mientras las lluvias de El Niño matan a cientos de personas en Sudamérica",
+   "dek": "Con el río Paraguay cerca de su récord de 1983 y 210.000 personas afectadas, los meteorólogos prevén que lo peor de El Niño llegue a comienzos de 2027.",
+   "facts.0": "El presidente de Paraguay, Pedro Alliana, declaró el 23 de diciembre una \"catástrofe climática\" de 120 días en todo el país. Las inundaciones desde el 8 de diciembre han matado al menos a 26 personas y afectado a unas 210.000; más de 11.000 familias están en refugios en torno a Asunción. El río Paraguay se situaba cerca de los 8,9 m, próximo a su récord de 1983, y sigue creciendo.",
+   "facts.1": "Paraguay es uno de los varios países golpeados por las lluvias de El Niño. En Perú, un alud en la carretera Interoceánica, en San Gabán, ha matado al menos a 64 personas, según la fiscalía, con unos 60 desaparecidos y más de 10.000 personas incomunicadas, sin agua, electricidad ni telefonía; Ecuador contabiliza 89 muertos y más de 357.000 afectados, y sus meteorólogos prevén más lluvias intensas en la costa hasta el 28 de diciembre. La OPS espera que los peores efectos sanitarios se produzcan en 2027.",
+   "views.0.who": "Gobierno de Paraguay (vía RTVC):",
+   "views.0.view": "afirma que el decreto no es un estado de excepción y no suprime ningún derecho.",
+   "views.0.links.0.title": "Las inundaciones en Paraguay dejan 24 muertos y más de 160.000 afectados",
    "views.1.who": "Comentaristas paraguayos (ABC Color, TuNota):",
-   "views.1.view": "el periodista Aldo Benítez califica la situación de insostenible, dice que la declaración busca atraer ayuda internacional y critica al Gobierno por la débil prevención y respuesta; ABC señala que los predios militares ya están llenos de familias desplazadas.",
-   "views.1.links.0.title": "Gobierno declara catástrofe climática por temporal y crecida del río Paraguay",
-   "views.1.links.1.title": "Paraguay declara catástrofe: reacciones y temor por lo que viene",
-   "views.2.who": "OPS y pronosticadores regionales:",
-   "views.2.view": "esperan que El Niño se intensifique de diciembre a febrero, con los mayores efectos sanitarios en 2027, sobre todo desnutrición, malaria y enfermedades transmitidas por mosquitos.",
-   "views.2.links.0.title": "Informe de situación n.º 4 sobre El Niño",
-   "links.0.title": "Gobierno declara catástrofe climática por temporal y crecida del río Paraguay",
-   "links.1.title": "Inundaciones en Paraguay dejan 24 fallecidos y más de 160.000 afectados",
-   "links.2.title": "Paraguay declara catástrofe: reacciones y temor por lo que viene",
-   "links.3.title": "El Niño golpea a América Latina: cinco países suman más de 200 muertos",
-   "place.label": "Asunción",
+   "views.1.view": "la declaración busca sobre todo ayuda exterior tras una prevención deficiente.",
+   "views.1.links.0.title": "El Gobierno declara la catástrofe climática por la tormenta y la crecida del río Paraguay",
+   "views.1.links.1.title": "Paraguay declara la catástrofe: reacciones y temor ante lo que viene",
+   "views.2.who": "Autoridades peruanas (vía Primicias):",
+   "views.2.view": "son posibles más muertes en San Gabán, advierte el ministro de Transportes.",
+   "views.2.links.0.title": "Alud en Perú: muertos y desaparecidos mientras continúan las lluvias de El Niño",
+   "views.2.links.1.title": "Sube a 54 el número de muertos tras el alud causado por El Niño en Perú",
    "connection.words": "golpeados por las lluvias de El Niño",
-   "connection.note": "Las informaciones sobre cada país vinculan sus lluvias al mismo El Niño, el calentamiento del Pacífico tropical: Euronews en el caso de las inundaciones de Paraguay, Teleamazonas en el de las lluvias que han matado a 88 personas en Ecuador."
+   "connection.note": "Las crónicas de cada país vinculan sus lluvias con el mismo El Niño, el calentamiento del Pacífico tropical: Euronews para las inundaciones de Paraguay y Teleamazonas para las lluvias que han matado a 88 personas en Ecuador.",
+   "links.0.title": "El Gobierno declara la catástrofe climática por la tormenta y la crecida del río Paraguay",
+   "links.1.title": "El Niño golpea a Latinoamérica: cinco países superan los 200 muertos",
+   "links.2.title": "Alud en Perú: muertos y desaparecidos mientras continúan las lluvias de El Niño",
+   "links.3.title": "Las lluvias en Ecuador dejan 88 muertos y más de 354.000 afectados",
+   "links.4.title": "Sube a 64 el número de muertos por el alud en Perú mientras continúan las labores de rescate",
+   "place.label": "Asunción",
+   "place.extra.0.label": "San Gabán",
+   "chart.title": "Muertos por las lluvias de El Niño, diciembre de 2026",
+   "chart.bars.0.label": "Ecuador",
+   "chart.bars.1.label": "Perú (San Gabán)",
+   "chart.bars.2.label": "Paraguay",
+   "image.caption": "El puerto de aguas profundas sobre el río Paraguay en Asunción (1997)"
   }
  },
  "paho-el-nino-dengue-malaria-2027-warning": {
-  "src": "37c8880553d819cd",
+  "src": "63255fb2b90c6cf2",
   "text": {
-   "field": "Salud",
+   "field": "Clima · Salud",
    "where": "Américas · OPS",
-   "title": "OPS: El Niño propaga dengue, chikungunya y malaria, y lo peor se espera en 2027",
-   "text": "El último informe preliminar de la Organización Panamericana de la Salud contabiliza 2,2 millones de casos de dengue en las Américas hasta principios de diciembre, un 49 % menos que en 2025 pero en aumento desde octubre; Costa Rica registra 1.542 casos de chikungunya frente a 8 sospechosos el año pasado, y Perú 15.518 casos de leptospirosis, un 109 % más. Ecuador informa de 141 centros de salud afectados, y la OPS prevé que los mayores efectos sanitarios llegarán en 2027.",
+   "title": "La OPS advierte de que el impacto sanitario de El Niño alcanzará su punto máximo en 2027",
+   "text": "El informe de situación de la OPS contabiliza 2,2 millones de casos de dengue en las Américas, en aumento desde octubre, y un alza del 109 % de la leptospirosis en Perú; Colombia figura entre los ocho países prioritarios.",
    "links.0.title": "Informe de situación n.º 4 sobre El Niño",
    "place.label": "Lima"
   }
@@ -1401,23 +1278,31 @@
   }
  },
  "finland-downed-object-russian-cruise-missile": {
-  "src": "7597e3368722df2a",
+  "src": "aba4f9ae39e20df3",
   "text": {
    "kicker": "Europa · Finlandia y Rusia",
-   "status": "Nuevo",
-   "title": "Finlandia afirma que el objeto que derribó era muy probablemente un misil de crucero ruso armado",
-   "facts.0": "El presidente Alexander Stubb dijo el viernes 25 de diciembre que el objeto que cazas F/A-18 finlandeses derribaron el miércoles 23 de diciembre sobre un bosque cerca de Pihtipudas, en el centro de Finlandia, era «muy probablemente» un misil de crucero ruso Kh-101 lanzado desde el aire y con ojiva. Entró desde Rusia y permaneció unos 35 minutos en el espacio aéreo finlandés; nadie resultó herido. Stubb afirmó que, hasta ahora, nada indica que Finlandia fuera un blanco deliberado y que el país no afronta una amenaza militar directa.",
-   "facts.1": "La ministra de Asuntos Exteriores, Elina Valtonen, dijo que el ministerio convocó al embajador ruso para exigir una explicación. Las autoridades finlandesas indicaron que controladores aéreos rusos de San Petersburgo avisaron de que un objeto se acercaba. El jueves el Kremlin dijo que esperaría a una investigación antes de pronunciarse. Mark Rutte, de la OTAN, atribuyó el incidente a la guerra de Rusia en Ucrania, y Kaja Kallas, de la UE, dijo que cualquier amenaza a Finlandia nos concierne a todos. Se cree que es la primera vez desde la Segunda Guerra Mundial que Finlandia dispara contra un objetivo hostil dentro de sus fronteras.",
+   "status": "En curso",
+   "title": "Finlandia afirma que el objeto que derribó era un misil de crucero ruso",
+   "facts.0": "El presidente Alexander Stubb dijo el 25 de diciembre que el objeto derribado por cazas finlandeses cerca de Pihtipudas dos días antes era \"muy probablemente\" un misil de crucero ruso Kh-101 con carga explosiva. Permaneció unos 35 minutos en el espacio aéreo finlandés y no causó heridos; Stubb no vio indicios de que Finlandia fuera el objetivo, y se convocó al embajador de Rusia. Se cree que es el primer derribo de Finlandia sobre su propio territorio desde 1944.",
    "views.0.who": "Autoridades finlandesas:",
-   "views.0.view": "afirman que hasta ahora nada indica que Finlandia fuera un blanco deliberado, que la identificación aún no está confirmada y que continúan la recuperación de los restos y la investigación.",
+   "views.0.view": "la identificación no es definitiva y el país no afronta ninguna amenaza directa.",
    "views.0.links.0.title": "Finlandia dice que probablemente derribó un misil de crucero ruso armado",
    "views.1.who": "Kremlin:",
-   "views.1.view": "no dirá nada hasta que concluya una investigación, según el portavoz Dmitri Peskov.",
-   "views.1.links.0.title": "Finlandia dice que probablemente derribó un misil de crucero ruso armado",
+   "views.1.view": "no hará comentarios hasta que concluya una investigación.",
+   "views.1.links.0.title": "El presidente finlandés dice que el objeto derribado era probablemente un misil de crucero ruso",
+   "views.2.who": "Parlamento ruso (vía Kyiv Post):",
+   "views.2.view": "se están formando nuevas unidades en el distrito de Leningrado para cubrir la frontera con Finlandia.",
+   "views.2.links.0.title": "Putin ordena reclutar a 286.000 conscriptos en 2027",
+   "contrast.0.who": "Finlandia",
+   "contrast.0.says": "El objeto era muy probablemente un misil de crucero ruso armado",
+   "contrast.1.who": "Kremlin",
+   "contrast.1.says": "No dirá nada hasta que concluya una investigación",
    "links.0.title": "Finlandia dice que probablemente derribó un misil de crucero ruso armado",
    "links.1.title": "El presidente finlandés dice que el objeto derribado era probablemente un misil de crucero ruso",
-   "links.2.title": "Finlandia derriba un objeto aéreo no identificado que entró desde Rusia en su espacio aéreo",
-   "place.label": "Pihtipudas"
+   "links.2.title": "Putin ordena reclutar a 286.000 conscriptos en 2027",
+   "place.label": "Pihtipudas",
+   "place.extra.0.label": "San Petersburgo",
+   "image.caption": "La iglesia de Pihtipudas, en el centro de Finlandia (2010)"
   }
  },
  "pakistan-closes-al-jazeera-islamabad-bureau": {
@@ -1464,53 +1349,59 @@
   }
  },
  "northern-cyprus-incirli-coalition-talks": {
-  "src": "5a2087d15fc3eb01",
+  "src": "201011f810a64993",
   "text": {
-   "where": "Chipre del Norte",
-   "title": "Un partido a favor de la reunificación empieza a formar gobierno en Chipre del Norte tras ganar la mitad de los escaños",
-   "text": "El Partido Republicano Turco, que defiende una solución federal, obtuvo 25 de los 50 escaños el 6 de diciembre, uno menos que la mayoría. Su líder, Sıla Usar İncirli, recibió el encargo de formar gobierno el 22 de diciembre y tiene plazo hasta el 5 de enero; según la AFP, su socio previsto es el TDP, de centroizquierda. La coalición saliente defendía dos Estados separados.",
-   "place.label": "Nicosia",
-   "links.0.title": "El mandato de formar gobierno en Chipre del Norte pasa a la líder del CTP, Sıla Usar İncirli",
-   "links.1.title": "La victoria de la oposición turcochipriota impulsará las perspectivas de paz, dice la futura líder"
+   "where": "norte de Chipre",
+   "title": "Los partidos favorables a la reunificación acuerdan gobernar el norte de Chipre",
+   "text": "El Partido Republicano Turco, que defiende una solución federal y obtuvo 25 de los 50 escaños el 6 de diciembre, ha acordado con un partido de centroizquierda más pequeño formar un gobierno bajo la dirección de Sıla Usar İncirli, que sustituirá a una coalición que quería dos Estados separados; tiene hasta el 5 de enero para presentarlo.",
+   "links.0.title": "Sıla Usar İncirli, líder del CTP, recibe el encargo de formar gobierno en el norte de Chipre",
+   "links.1.title": "La victoria de la oposición turcochipriota impulsará las perspectivas de paz, dice el futuro líder",
+   "place.label": "Nicosia"
   }
  },
  "chad-lake-province-boko-haram-56-soldiers": {
-  "src": "f8674b2a8d9dfdd8",
+  "src": "861ae6ac5fffd974",
   "text": {
    "kicker": "África · Chad",
-   "status": "Nuevo",
-   "title": "El ejército de Chad dice que 56 soldados murieron en un ataque de Boko Haram en la provincia del Lago",
-   "facts.0": "El estado mayor de Chad afirma que 56 soldados murieron y 145 resultaron heridos, tres de ellos de gravedad, cuando combatientes de Boko Haram atacaron una patrulla en Ligui 3, en la provincia del Lago, cerca de la frontera con Níger, el jueves 24 de diciembre. El ejército asegura que murieron más de 200 atacantes, cuatro de ellos jefes, y que el combate duró unas cinco horas antes de que los asaltantes se retiraran.",
-   "facts.1": "Una fuente militar chadiana anónima había dicho antes a la AFP que 24 soldados habían sido enterrados y 114 estaban heridos, de modo que el balance subió bruscamente entre los primeros relatos y el comunicado del ejército del viernes 25 de diciembre. No consta que ningún grupo haya reivindicado el ataque, y las bajas de los atacantes son una cifra del propio ejército. El presidente francés, Emmanuel Macron, condenó el ataque y dijo que Francia está junto a las familias en duelo y los heridos.",
-   "marks.0.words": "murieron más de 200 atacantes",
-   "marks.0.note": "Solo el ejército chadiano ha dado esta cifra; no se ha informado de un recuento independiente ni de una reivindicación de los atacantes.",
-   "whats_new": "El viernes 25 de diciembre el ejército de Chad elevó el balance del ataque del jueves en la provincia del Lago a 56 soldados muertos y 145 heridos.",
-   "views.0.who": "Prensa francófona (Alwihda Info, Madar):",
-   "views.0.view": "Alwihda Info recoge la declaración de Macron de que el terrorismo vuelve a golpear a Chad; Madar informa de los 56 muertos del ejército y de más de 200 atacantes abatidos, y señala la cifra anterior, más baja, de una fuente citada por la AFP.",
+   "status": "Novedad",
+   "title": "El Ejército de Chad dice que Boko Haram mató a 56 soldados cerca del lago Chad",
+   "facts.0": "El Ejército de Chad asegura que 56 soldados murieron y 145 resultaron heridos cuando Boko Haram atacó una posición en Ligui 3, en la provincia del Lago, el 24 de diciembre, y que más de 200 atacantes murieron en cinco horas de combates. Una fuente militar había informado primero a la AFP de 24 muertos. Ningún grupo ha reivindicado el ataque; el presidente francés, Emmanuel Macron, lo condenó.",
+   "views.0.who": "Ejército chadiano (vía Madar):",
+   "views.0.view": "afirma que más de 200 atacantes murieron, cuatro de ellos jefes.",
    "views.0.links.0.title": "Ataque en Chad: Francia reafirma su apoyo al pueblo chadiano",
-   "links.0.title": "Chad: el ejército anuncia 56 soldados muertos y más de 200 asaltantes abatidos",
+   "views.0.links.1.title": "Chad: el Ejército anuncia 56 soldados muertos y más de 200 asaltantes abatidos",
+   "views.1.who": "Gobierno francés:",
+   "views.1.view": "Francia está con las familias de los fallecidos, afirma Macron.",
+   "views.1.links.0.title": "Ataque en Chad: Francia reafirma su apoyo al pueblo chadiano",
+   "marks.0.words": "más de 200 atacantes murieron",
+   "marks.0.note": "Solo el Ejército chadiano ha dado esta cifra; no se ha informado de ningún recuento independiente ni de reivindicación alguna por parte de los atacantes.",
+   "links.0.title": "Chad: el Ejército anuncia 56 soldados muertos y más de 200 asaltantes abatidos",
    "links.1.title": "Ataque en Chad: Francia reafirma su apoyo al pueblo chadiano",
-   "place.label": "Provincia del Lago"
+   "place.label": "Provincia del Lago",
+   "stats.0.label": "soldados muertos, según el Ejército",
+   "stats.1.label": "heridos",
+   "updates.0.text": "El viernes 25 de diciembre, el Ejército de Chad elevó a 56 soldados muertos y 145 heridos el balance del ataque del jueves en la provincia del Lago."
   }
  },
  "porto-belo-care-home-fire-13-dead": {
-  "src": "d52780de43415276",
+  "src": "78b64e5a2b7b873d",
   "text": {
    "kicker": "Américas · Brasil",
-   "status": "Nuevo",
-   "title": "Un incendio en una residencia de ancianos de Porto Belo, Brasil, mata a 13 residentes",
-   "facts.0": "Al menos 13 personas murieron en un incendio en la residencia Lírio do Campo, en el barrio de Perequê de Porto Belo, en la costa norte de Santa Catarina, el viernes 25 de diciembre. El fuego se dio a conocer hacia las 19:24; había unos 20 ancianos dentro y bomberos de Porto Belo, Itapema, Tijucas y Balneário Camboriú rescataron con vida a siete y los llevaron al hospital.",
-   "facts.1": "Se desconoce la causa. La Policía Civil y Científica ha sido convocada para investigar y el ayuntamiento envió equipos de Defensa Civil y asistencia social para atender a los supervivientes y las familias. Los fallecidos no habían sido identificados cuando aparecieron las primeras informaciones.",
-   "whats_new": "En la noche del viernes 25 de diciembre un incendio en una residencia de ancianos de Porto Belo mató al menos a 13 residentes.",
+   "status": "Novedad",
+   "title": "Un incendio en una residencia de ancianos mata a 13 residentes en el sur de Brasil",
+   "facts.0": "Al menos 13 ancianos murieron cuando un incendio arrasó la residencia Lírio do Campo, en Porto Belo, en la costa del estado de Santa Catarina, la tarde del 25 de diciembre. Había unos 20 residentes en el interior; bomberos de cuatro localidades sacaron con vida a siete. Se desconoce la causa y la policía ha abierto una investigación.",
    "views.0.who": "Prensa de Santa Catarina (NSC Total):",
-   "views.0.view": "los bomberos confirmaron 13 muertos hacia las 21:00 y que la causa seguía sin confirmarse, con más de diez camiones en el lugar.",
+   "views.0.view": "más de diez autobombas combatieron el fuego; los bomberos no indicaron ninguna causa.",
    "views.0.links.0.title": "Un incendio mata a ancianos en una residencia de Porto Belo",
-   "views.1.who": "Prensa brasileña (Metrópoles):",
-   "views.1.view": "siete residentes fueron sacados con vida, la policía acordonó la zona y la Policía Civil y Científica abrió una investigación.",
-   "views.1.links.0.title": "Incendio en residencia de ancianos deja 13 muertos en Porto Belo, costa de Santa Catarina",
+   "views.1.who": "Prensa nacional brasileña (Metrópoles):",
+   "views.1.view": "la policía precintó la residencia para realizar las pesquisas forenses.",
+   "views.1.links.0.title": "Un incendio en una residencia de ancianos deja 13 muertos en Porto Belo, en la costa de Santa Catarina",
    "links.0.title": "Un incendio mata a ancianos en una residencia de Porto Belo",
-   "links.1.title": "Incendio en residencia de ancianos deja 13 muertos en Porto Belo, costa de Santa Catarina",
-   "place.label": "Porto Belo"
+   "links.1.title": "Un incendio en una residencia de ancianos deja 13 muertos en Porto Belo, en la costa de Santa Catarina",
+   "place.label": "Porto Belo",
+   "stats.0.label": "residentes fallecidos",
+   "stats.1.label": "rescatados con vida",
+   "updates.0.text": "La tarde del viernes 25 de diciembre, un incendio en una residencia de ancianos de Porto Belo mató al menos a 13 residentes."
   }
  },
  "turkey-minimum-wage-2027-30-percent": {
@@ -1539,16 +1430,16 @@
   }
  },
  "maaloula-children-aramaic-songs": {
-  "src": "940a492a9be073a2",
+  "src": "e7d739bc477a0535",
   "text": {
    "kicker": "Oriente Próximo · Siria",
-   "title": "En Maalula, las canciones llegan antes que las palabras",
-   "facts.0": "En una sala estrecha de Maalula, en Siria, unos 16 niños cantan en arameo, la lengua de Jesús. Ninguno tiene más de 14 años.",
-   "facts.1": "Aprenden primero las canciones y después las palabras. Musa Barkil, de 66 años, trabajador sanitario jubilado, es uno de los pocos voluntarios que les enseñan. En los años ochenta hizo que unos músicos grabaran himnos en arameo y luego pidió a un poeta canciones más sencillas para niños. Muchas grabaciones se perdieron cuando saquearon la casa de su madre en la guerra.",
-   "facts.2": "Esta forma de arameo sobrevive en tres pueblos de montaña, tanto entre musulmanes como entre cristianos. El lingüista Werner Arnold calcula que la hablan entre 5.000 y 7.000 personas. Una de ellas es Abdulghaffar Al Fidda, mecánico de automóviles en Aalen, Alemania, que la habla en casa con sus cuatro hijas. Dos de ellas le cantaron una canción sobre una niña que no escucha, cuenta Al Jazeera.",
-   "links.0.title": "La lengua de Jesús, en labios de los niños de Siria",
-   "place.label": "Maalula",
-   "image.caption": "Maalula vista desde el convento de Santa Tecla, con daños de la guerra visibles (2025)"
+   "title": "En Maaloula, las canciones llegan antes que las palabras",
+   "facts.0": "En una sala estrecha de Maaloula, en Siria, unos 16 niños cantan en arameo, la lengua de Jesús. Ninguno tiene más de 14 años.",
+   "facts.1": "Aprenden primero las canciones y después las palabras. Musa Barkil, de 66 años, trabajador sanitario jubilado, es uno de los pocos voluntarios que se las enseñan. En la década de 1980 hizo que unos músicos grabaran himnos en arameo y luego pidió a un poeta canciones más sencillas para niños. Muchas grabaciones se perdieron cuando la casa de su madre fue saqueada durante la guerra.",
+   "facts.2": "Esta variedad del arameo sobrevive en tres pueblos de montaña, tanto entre musulmanes como entre cristianos; el lingüista Werner Arnold calcula que la hablan entre 5.000 y 7.000 personas. Una de ellas es Abdulghaffar Al Fidda, mecánico de automóviles en Aalen (Alemania), que lo habla en casa con sus cuatro hijas; dos de ellas le cantaron una canción sobre una niña que no hace caso.",
+   "links.0.title": "La lengua de Jesús, en los labios de los niños de Siria",
+   "place.label": "Maaloula",
+   "image.caption": "Maaloula vista desde el convento de Santa Tecla, con daños de guerra visibles (2025)"
   }
  },
  "chinakuri-mine-miners-still-underground": {
@@ -1567,15 +1458,141 @@
   }
  },
  "sri-lanka-coconut-salt-pot-microplastics": {
-  "src": "1c26a5ea4e47c254",
+  "src": "1993b1461a502a38",
   "text": {
    "field": "Medio ambiente",
-   "where": "Sri Lanka",
-   "title": "El antiguo salero de cáscara de coco de Sri Lanka extrae microplásticos en una prueba de laboratorio",
-   "text": "Muchas cocinas de Sri Lanka guardaban la sal en una cáscara de coco, el *lunu polkatta*, hasta que el vidrio y el plástico ocuparon su lugar. Por fuera se forma una costra; la gente la llamaba flor de sal y creía que extraía las impurezas. Investigadores de la Universidad de Peradeniya lo pusieron a prueba. Al cabo de tres meses, la sal guardada en las cáscaras contenía cerca de un 73% menos de partículas de microplástico; en vidrio no hubo ningún cambio comparable. En la costra, que no se come, se habían acumulado más. Aún falta comprobar si los recipientes son seguros y prácticos.",
-   "links.0.title": "Un salero tradicional de Sri Lanka puede dar pistas para reducir los microplásticos",
-   "links.1.title": "El salero de cáscara de coco «Lunu Polkatta» en la mitigación de la contaminación por microplásticos",
+   "where": "Sri Lanka · Universidad de Peradeniya",
+   "title": "Un viejo salero de cáscara de coco atrae microplásticos",
+   "text": "La sal guardada durante tres meses en el tradicional *lunu polkatta* contenía un 73 % menos de partículas de microplásticos, atraídas hacia la costra sin consumir; el vidrio no mostró cambios. Estudio de laboratorio publicado en el *Ceylon Journal of Science*.",
+   "stats.0.label": "menos partículas de microplásticos tras 3 meses",
+   "links.0.title": "Un salero tradicional de Sri Lanka podría dar pistas para reducir los microplásticos",
+   "links.1.title": "El salero de cáscara de coco \"Lunu Polkatta\" para mitigar la contaminación por microplásticos",
    "place.label": "Peradeniya"
+  }
+ },
+ "morocco-cndh-ceuta-migrant-deaths-report": {
+  "src": "85db8e0e92a071a0",
+  "text": {
+   "where": "Marruecos · España",
+   "title": "El consejo marroquí de derechos humanos contabiliza 11 muertos en las entradas a Ceuta y pide explicaciones a España",
+   "text": "El Consejo Nacional de Derechos Humanos (CNDH) de Marruecos afirma que 11 muertes estuvieron directamente relacionadas con las entradas masivas en el enclave español de Ceuta en julio y a principios de agosto, tras descartar otras tres, y denuncia palizas, malos tratos, violencia sexual y personas a las que se negó agua, comida y refugio. Reclama investigaciones independientes, la identificación de los fallecidos, que no se les entierre con precipitación y una explicación de la muerte de un menor marroquí en un centro de acogida de menores de Ceuta, y sostiene que las autoridades españolas han publicado muy poco sobre las autopsias. También registró un fuerte aumento del odio en internet contra los migrantes en España desde las entradas.",
+   "why": "España dice que más de 20.000 personas han sido devueltas; la suerte de los fallecidos y de los menores sigue sin resolverse.",
+   "evidence": "Lo publicaron Hespress y la prensa marroquí en francés el 24 de diciembre; no se halló ninguna crónica en Reuters, AP, la BBC, Le Monde ni Al Jazeera en inglés.",
+   "links.0.title": "Muertes de migrantes en Ceuta: el CNDH exige toda la verdad",
+   "links.1.title": "Crisis migratoria en Ceuta: la AMDH exige responsabilidades a las autoridades marroquíes y españolas",
+   "place.label": "Ceuta"
+  }
+ },
+ "us-china-trade-truce-extended-july": {
+  "src": "7ec4ca0d57afd5dd",
+  "text": {
+   "field": "Comercio",
+   "where": "Estados Unidos · China",
+   "title": "Washington y Pekín prorrogan su tregua comercial hasta julio",
+   "text": "El secretario del Tesoro, Scott Bessent, y el representante de Comercio, Jamieson Greer, dijeron que Estados Unidos y China acordaron una prórroga de seis meses de su tregua arancelaria, hasta el 10 de julio, para evitar \"perturbaciones innecesarias\" mientras Washington reconstruye industrias críticas.",
+   "links.0.title": "Las acciones de chips rebotan y impulsan Wall Street",
+   "place.label": "Pekín"
+  }
+ },
+ "swiss-christmas-retail-subdued": {
+  "src": "96e627a3d9a9ee1d",
+  "text": {
+   "field": "Economía suiza",
+   "where": "Suiza",
+   "title": "Las compras navideñas en Suiza terminan sin cambios por el peso del coste de la vida",
+   "text": "El comercio estuvo apagado hasta mediados de diciembre y el centro comercial Glatt, cerca de Zúrich, espera ventas solo al nivel del año pasado; un estudio de EY halló presupuestos de regalos ligeramente menores, que atribuye al coste de la vida.",
+   "links.0.title": "Avalancha en Nochebuena: comercio navideño apagado pese a las compras de última hora",
+   "links.1.title": "Las bolsas suizas, impulsadas por el repunte navideño",
+   "place.label": "Wallisellen"
+  }
+ },
+ "wall-street-yields-holiday-week": {
+  "src": "76041e78acfa44fc",
+  "text": {
+   "field": "Mercados",
+   "where": "Estados Unidos",
+   "title": "Wall Street sube hacia la Navidad mientras el rendimiento a 10 años supera el 5 %",
+   "text": "El S&P 500 subió un 0,8 % el 23 de diciembre y de nuevo en Nochebuena, con la recuperación de los fabricantes de chips; el rendimiento del bono del Tesoro a 10 años se mantuvo en el 5,02 %, frente al 4,84 % de una semana antes.",
+   "links.0.title": "Las acciones de chips rebotan y impulsan Wall Street",
+   "links.1.title": "Cómo cerraron los principales índices bursátiles de EE. UU. el miércoles 23 de diciembre de 2026",
+   "stats.0.label": "rendimiento del bono de EE. UU. a 10 años, 23 de dic.",
+   "stats.1.label": "S&P 500 el 23 de dic.",
+   "place.label": "Nueva York"
+  }
+ },
+ "gold-worst-year-since-2013": {
+  "src": "10c6e8de9cbdec9a",
+  "text": {
+   "field": "Materias primas",
+   "where": "Mundo",
+   "title": "El oro se encamina a su peor año desde 2013; los bancos apuestan por 2027",
+   "text": "El oro cae un 17 % este año y se sitúa un 35 % por debajo del récord de enero, superior a los 5.500 dólares, golpeado por un dólar fuerte y rendimientos altos; los bancos siguen previendo una recuperación en 2027.",
+   "links.0.title": "El oro cae un 17 % este año, pero los bancos esperan una recuperación en 2027",
+   "place.label": "Londres"
+  }
+ },
+ "argentina-milei-recession-18-difficult-months": {
+  "src": "e4a2c2a8c1d776f7",
+  "text": {
+   "field": "Mercados emergentes",
+   "where": "Argentina",
+   "title": "Milei agradece a los argentinos \"18 meses difíciles\" mientras se confirma la recesión",
+   "text": "Tras dos trimestres de contracción, el presidente Javier Milei dijo que 2027, su año de reelección, \"debería ser un año de crecimiento\", y atribuyó en parte la caída a los precios del petróleo disparados por la guerra. El desempleo llegó al 8,3 % y la pobreza al 32,3 % en el primer semestre de 2026, mientras que la inflación anual ha bajado del 211 % al 32 % desde que asumió el cargo.",
+   "links.0.title": "Milei agradece a los argentinos por \"soportar 18 meses difíciles\"",
+   "place.label": "Buenos Aires"
+  }
+ },
+ "fibre-gut-acid-blood-pressure-gpr65": {
+  "src": "7c735591360e0914",
+  "text": {
+   "field": "Medicina",
+   "where": "Australia · Universidad de Monash",
+   "title": "La fibra reduce la presión arterial mediante un interruptor inmunitario sensible al ácido",
+   "text": "Las bacterias intestinales alimentadas con fibra acidifican el colon, y los linfocitos T citotóxicos lo detectan mediante un receptor, el GPR65, que atenúa la inflamación que eleva la presión arterial. Trabajo preclínico publicado en *Nature Cardiovascular Research*.",
+   "links.0.title": "Comer más fibra ayuda a reducir la presión arterial, y quizá por fin sepamos por qué",
+   "place.label": "Melbourne"
+  }
+ },
+ "mediterranean-tsunami-riviera-preparedness": {
+  "src": "83c9ad6a66e0645c",
+  "text": {
+   "field": "Ciencias de la Tierra · Riesgos",
+   "where": "Francia · Universidad de Montpellier",
+   "title": "La Riviera francesa se prepara para un tsunami que podría llegar en minutos",
+   "text": "Una ola podría alcanzar partes de la Riviera en menos de diez minutos; 164.000 residentes viven en zonas de evacuación de la costa mediterránea francesa, además de hasta 835.000 bañistas en verano.",
+   "links.0.title": "La UNESCO advierte de que un tsunami en el Mediterráneo es inevitable",
+   "place.label": "Niza"
+  }
+ },
+ "us-ice-christmas-deportation-video": {
+  "src": "226b2698032abc35",
+  "text": {
+   "where": "Estados Unidos",
+   "title": "El vídeo navideño de deportaciones del ICE provoca indignación",
+   "text": "El Servicio de Inmigración y Control de Aduanas de EE. UU. (ICE) publicó en Nochebuena un vídeo con el texto \"Lo único que queremos para Navidad son deportaciones masivas\", que mostraba redadas bajo las palabras \"deseo concedido\"; el streamer cuyo clip se usó dice que se tomó sin permiso, y una encuesta de Pew de octubre halló que el 56 % de los estadounidenses tiene una opinión desfavorable del ICE.",
+   "links.0.title": "El vídeo del ICE sobre deportaciones navideñas indigna mientras cae su aprobación",
+   "place.label": "Washington"
+  }
+ },
+ "cuba-trump-weapons-condition-guantanamo-drills": {
+  "src": "51bc8b35db1eeee8",
+  "text": {
+   "where": "Cuba",
+   "title": "Trump vincula cualquier ataque a Cuba con las armas mientras se realizan ejercicios en Guantánamo",
+   "text": "Trump dijo a Politico que no hay ninguna \"situación inmediata\" que requiera una acción militar, pero que \"si tienen armas de cualquier tipo, probablemente haríamos algo\", mientras fuerzas estadounidenses practicaban interceptaciones y rescates cerca de Guantánamo; el presidente Díaz-Canel dijo ante el Parlamento que un invasor se encontraría con \"el infierno en la Tierra\".",
+   "links.0.title": "Trump condiciona una operación militar en Cuba a que el régimen fabrique o posea armas",
+   "links.1.title": "EE. UU. realiza maniobras militares cerca de su base de Guantánamo",
+   "place.label": "Guantánamo"
+  }
+ },
+ "burkina-madeni-killings-brief": {
+  "src": "3a2b6a10ef650523",
+  "text": {
+   "where": "Burkina Faso",
+   "title": "Al menos 30 civiles muertos a tiros en una aldea del este de Burkina Faso",
+   "text": "Hombres armados mataron al menos a 30 civiles, entre ellos mujeres y niños, en Madéni, cerca de Fada N'Gourma, el 21 de diciembre, dijeron residentes a la AFP; los supervivientes discrepan sobre si los autores fueron soldados y sus auxiliares civiles o yihadistas con uniforme del Ejército, y no se ha hecho ninguna declaración oficial.",
+   "links.0.title": "Hombres armados matan al menos a 30 civiles en el este de Burkina Faso",
+   "place.label": "Madéni"
   }
  }
 }
