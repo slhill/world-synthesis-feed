@@ -675,13 +675,13 @@
   }
  },
  "ecuador-el-nino-rains-88-dead": {
-  "src": "2cf0f50678cd842e",
+  "src": "cdd070e916a4c547",
   "text": {
    "where": "Ecuador",
-   "title": "Die El-Niño-Regenfälle haben in Ecuador 88 Menschen getötet und 354.000 betroffen",
-   "text": "Ecuadors Risikobehörde zählte bis zum 22. Dezember 88 Tote, drei Vermisste und 354.302 betroffene Menschen; am stärksten getroffen sind die Provinzen Los Ríos, Guayas, Manabí und Esmeraldas, 466 Häuser wurden zerstört. Seit dem 13. Dezember gilt ein landesweiter Notstand für 90 Tage.",
-   "place.label": "Guayas und Manabí",
-   "links.0.title": "Regenfälle in Ecuador fordern 88 Tote und betreffen mehr als 354.000 Menschen"
+   "title": "El-Niño-Regen hat in Ecuador 88 Menschen getötet",
+   "text": "Die Risikomanagementbehörde zählt 88 Tote, drei Vermisste und 354.302 Betroffene, die meisten in Los Ríos, Guayas und Manabí; ein 90-tägiger Notstand gilt, und die Schulen an der Küste schließen am 8. Januar.",
+   "links.0.title": "Regenfälle in Ecuador fordern 88 Tote",
+   "place.label": "Guayas"
   }
  },
  "northern-cyprus-incirli-coalition-talks": {
@@ -1126,42 +1126,44 @@
   }
  },
  "peru-san-gaban-mudslide-64-dead-60-missing": {
-  "src": "fc1f3e575d4ee853",
+  "src": "b3c352aa0d341686",
   "text": {
    "kicker": "Amerika · Peru",
    "status": "Tag 7",
-   "title": "Erdrutsch an der Interoceánica-Straße in Peru tötet mindestens 73 Menschen, etwa 60 weiter vermisst",
-   "facts.0": "Ein Erdrutsch aus Fels und Geröll traf am Montag, dem 21. Dezember, die Fernstraße Interoceánica bei San Gabán in der Region Puno nahe der bolivianischen Grenze und riss zwei Überlandbusse und mindestens zehn weitere Fahrzeuge mit sich. Nach Pressezählungen stieg die Zahl der Toten von 64 am Donnerstag, dem 24. Dezember, auf 73 am Freitag, dem 25. Dezember; etwa 60 Menschen werden weiter vermisst, mindestens 71 wurden verletzt, und die Katastrophenschutzbehörde Indeci zählte 19 zerstörte Häuser. Anwohner sagen, weitere Fahrzeuge lägen verschüttet, und die Zahl der Toten könne über 100 steigen.",
-   "facts.1": "Mehr als 10.000 Menschen in San Gabán waren von Wasser, Strom und Telefonleitungen abgeschnitten, und 19 Häuser wurden zerstört. San Gabáns Bürgermeister Antonio Escobar sagt, der Verkehrsminister habe drei Hubschrauber versprochen, doch nur einer sei eingetroffen; der die Suche leitende Staatsanwalt sagt, die Behörden hätten „falsche Erwartungen“ an eine Luftbrücke für Leichen geweckt, und die Hubschrauber hätten vor allem Verletzte transportiert. Rettungskräfte von Indeci, Polizei, Armee und dem Straßenkonzessionär durchsuchen den Schlamm, und der regionale Notfallchef nannte die Lage „sehr kritisch“ und forderte mehr schweres Gerät an.",
-   "views.0.who": "Bürgermeister von San Gabán (via Expreso):",
-   "views.0.view": "die versprochenen Hubschrauber kamen nicht, sodass die Verletzten auf dem Landweg abtransportiert wurden, einige auf Tragen im strömenden Regen.",
-   "views.0.links.0.title": "Tragödie in Puno: Zahl der Toten steigt auf 61, der Bürgermeister beklagt fehlende Hubschrauber",
-   "views.1.who": "Perus Staatsanwaltschaft (via RPP):",
-   "views.1.view": "die Behörden weckten falsche Erwartungen an eine Luftbrücke für Leichen; die Hubschrauber transportierten hauptsächlich Verletzte.",
-   "views.1.links.0.title": "Puno: Zahl der Toten nach dem Erdrutsch an der Interoceánica steigt auf 64",
+   "title": "Erdrutsch an Perus Interoceánica fordert mindestens 73 Tote; Zahl der Vermissten unklar",
+   "facts.0": "Ein Erdrutsch aus Gestein und Geröll traf am Montag, dem 21. Dezember, die Fernstraße Interoceánica bei San Gabán in der Region Puno nahe der bolivianischen Grenze und riss zwei Überlandbusse und mindestens zehn weitere Fahrzeuge mit. Nach Pressezählungen stieg die Zahl der Toten von 64 am Donnerstag, dem 24. Dezember, auf 73 am Freitag, dem 25., bei mindestens 71 Verletzten; amtliche Zählungen sprachen von etwa 60 Vermissten, doch San Gabáns Bürgermeister sagte Exitosa am 25. Dezember, 74 Menschen seien gestorben und 11, Businsassen, würden vermisst; die Zivilschutzbehörde Indeci zählte 19 zerstörte Häuser. Anwohner sagen, weitere Fahrzeuge seien verschüttet und die Zahl der Toten könnte über 100 steigen.",
+   "facts.1": "Mehr als 10.000 Menschen in San Gabán waren von Wasser, Strom und Telefon abgeschnitten, und 19 Häuser wurden zerstört. San Gabáns Bürgermeister Antonio Escobar sagt, der Verkehrsminister habe drei Hubschrauber versprochen, aber nur einer sei eingetroffen; der Staatsanwalt, der die Suche leitet, sagt, die Behörden hätten \"falsche Erwartungen\" an eine Luftbrücke für die Leichen geweckt, und die Hubschrauber hätten meist Verletzte befördert. Rettungskräfte von Indeci, Polizei, Armee und dem Straßenbetreiber durchsuchen den Schlamm, und der regionale Katastrophenchef nannte die Lage \"sehr kritisch\" und bat um mehr schweres Gerät.",
+   "views.0.who": "Bürgermeister von San Gabán (über Expreso):",
+   "views.0.view": "die versprochenen Hubschrauber kamen nicht, sodass die Verletzten auf der Straße abtransportiert wurden, einige auf Tragen im strömenden Regen.",
+   "views.0.links.0.title": "Tragödie in Puno: Zahl der Toten steigt auf 61, Bürgermeister klagt über Hubschrauber",
+   "views.1.who": "Perus Staatsanwaltschaft (über RPP):",
+   "views.1.view": "die Behörden weckten falsche Erwartungen an eine Luftbrücke für die Leichen; die Hubschrauber beförderten hauptsächlich Verletzte.",
+   "views.1.links.0.title": "Puno: Zahl der Toten steigt nach dem Erdrutsch an der Interoceánica auf 64",
    "views.2.who": "Regionale Presse (El Búho, Arequipa):",
-   "views.2.view": "vorläufige regionale Zahlen lagen am Mittwoch bei 54 Toten und 60 Vermissten, wobei zwei namentlich genannte Busse und sechs weitere Fahrzeuge mitgerissen wurden.",
-   "views.2.links.0.title": "Tragödie von San Gabán: Zahl der Toten steigt auf 54, 60 Vermisste, Suche geht weiter",
+   "views.2.view": "vorläufige regionale Zahlen lagen am Mittwoch bei 54 Toten und 60 Vermissten, mit zwei namentlich genannten Bussen und sechs weiteren mitgerissenen Fahrzeugen.",
+   "views.2.links.0.title": "Tragödie in San Gabán: Zahl steigt auf 54 Tote und 60 Vermisste, Suche geht weiter",
    "views.3.who": "Lateinamerikanische Presse (teleSUR):",
-   "views.3.view": "bringt die Katastrophe mit den Regenfällen des „Súper Niño“ in der Region in Verbindung.",
-   "views.3.links.0.title": "Tragödie in Peru: Zahl der Toten steigt auf 61, die der Vermissten auf 60 nach Erdrutsch in Puno",
+   "views.3.view": "bringt die Katastrophe mit den Regenfällen des \"Super-Niño\" in der Region in Verbindung.",
+   "views.3.links.0.title": "Tragödie in Peru: Tote steigen auf 61 und Vermisste auf 60 nach dem Erdrutsch in Puno",
    "links.0.title": "Erdrutsch in Peru: Zahl der Toten steigt auf 73, Behörden nennen staatliche Hilfe unzureichend",
-   "links.1.title": "Tragödie in Peru: Zahl der Toten steigt auf 61, die der Vermissten auf 60 nach Erdrutsch in Puno",
-   "links.2.title": "Puno: Zahl der Toten nach dem Erdrutsch an der Interoceánica steigt auf 64",
-   "links.3.title": "Tragödie von San Gabán: Zahl der Toten steigt auf 54, 60 Vermisste, Suche geht weiter",
-   "marks.0.words": "die Zahl der Toten könne über 100 steigen",
-   "marks.0.note": "Anwohner sagen, weitere Fahrzeuge lägen verschüttet; Pressezählungen nennen 73 Tote und etwa 60 Vermisste.",
+   "links.1.title": "Tragödie in Peru: Tote steigen auf 61 und Vermisste auf 60 nach dem Erdrutsch in Puno",
+   "links.2.title": "Puno: Zahl der Toten steigt nach dem Erdrutsch an der Interoceánica auf 64",
+   "links.3.title": "Tragödie in San Gabán: Zahl steigt auf 54 Tote und 60 Vermisste, Suche geht weiter",
+   "links.4.title": "Zahl der Toten des Erdrutsches steigt auf 74; drei weitere Leichen gefunden, 11 Vermisste",
+   "marks.0.words": "die Zahl der Toten könnte über 100 steigen",
+   "marks.0.note": "Anwohner sagen, weitere Fahrzeuge seien verschüttet; der Bürgermeister zählt 74 Tote und 11 Vermisste, frühere amtliche Zählungen nannten etwa 60 Vermisste.",
    "place.label": "San Gabán",
-   "whats_new": "Bis Donnerstag, den 24. Dezember, hatte die Staatsanwaltschaft 64 Tote des Erdrutschs vom Montag gezählt, etwa 60 Menschen werden weiter vermisst."
+   "whats_new": "Bis Donnerstag, den 24. Dezember, hatte die Staatsanwaltschaft 64 Tote des Erdrutsches vom Montag gezählt, mit etwa 60 weiteren Vermissten."
   }
  },
  "serbia-presidential-election-sunday-students": {
-  "src": "cae82b8cb913c2d0",
+  "src": "a971a659297afa5a",
   "text": {
    "where": "Serbien",
-   "title": "Serbien wählt am Sonntag, 27. Dezember, einen Präsidenten, drei Monate nach Vučićs Rücktritt",
-   "text": "Die Wahl folgt auf den Rücktritt von Aleksandar Vučić am 27. September, mit dem er für das Amt des Ministerpräsidenten kandidieren wollte; bei der Parlamentswahl am 25. Oktober gewann die von den Studierenden getragene Studentenliste 140 von 250 Sitzen, seine Partei 103. Vučić darf nicht erneut antreten, und seine Partei könnte die Wahl boykottieren; eine Stichwahl folgt, wenn niemand die Mehrheit erreicht.",
-   "links.0.title": "Serbien setzt Präsidentschaftswahl für den 27. Dezember an nach Vučićs historischer Niederlage",
+   "title": "Serben wählen einen Präsidenten, ein von Studierenden unterstützter Professor liegt weit vorn",
+   "text": "Die Wahllokale schließen am Sonntag, dem 27. Dezember; eine Umfrage von Latenta sah den Chemieprofessor Radomir Saičić bei 76,7 % gegenüber 11,9 % für Ivica Dačić, bei einer Wahlbeteiligung von nahe 40 %, und CRTA hat mehr als 1.000 Beobachter im Einsatz. Eine Stichwahl folgt, wenn kein Kandidat die Mehrheit erreicht.",
+   "links.0.title": "Latenta: Saičić gewinnt die Wahl im ersten Wahlgang",
+   "links.1.title": "Saičić: Die Präsidentschaftswahl nicht herunterspielen",
    "place.label": "Belgrad"
   }
  },
@@ -1179,24 +1181,23 @@
   }
  },
  "kataib-hezbollah-threatens-us-embassy-baghdad": {
-  "src": "779b36377d126d29",
+  "src": "a2f466b2c53c2bd9",
   "text": {
    "where": "Irak",
-   "title": "Irakische Miliz droht der US-Botschaft in Bagdad, nachdem ihre Kommandeure festgenommen wurden",
-   "text": "Die Kataib Hisbollah forderte Anwohner im Umkreis von 250 Metern um die Botschaft auf, ab 18 Uhr am Samstag, 26. Dezember, wegzuziehen, nachdem irakische Kräfte über Nacht mehrere ihrer Kommandeure und Kämpfer festgenommen hatten; ein Sicherheitsvertreter sagte, die Aktion dauere an. Das Innenministerium entsandte Einheiten in ganz Bagdad, und der Anti-Terror-Dienst erklärte, er werde gegen jeden vorgehen, der die Sicherheit bedrohe.",
-   "links.0.title": "Kataib Hisbollah droht mit Angriff auf US-Botschaft in Bagdad nach Festnahme von Kommandeuren",
+   "title": "Irak in höchster Alarmbereitschaft, weil eine Miliz die US-Botschaft bedroht",
+   "text": "Kataib Hisbollah forderte Anwohner auf, 250 Meter Abstand zur Botschaft zu halten, und Kunden der Bank des Ministerpräsidenten, ihre Einlagen abzuheben, nachdem ihre Kommandeure festgenommen worden waren; Bagdad setzte Kräfte in der ganzen Hauptstadt ein.",
+   "links.0.title": "Kataib Hisbollah droht mit Angriff auf US-Botschaft in Bagdad, nachdem Kommandeure festgenommen wurden",
    "place.label": "Bagdad"
   }
  },
  "south-sudan-warrap-helicopter-crash-15-dead": {
-  "src": "6e1dc478b293a066",
+  "src": "275d99080f8895c0",
   "text": {
    "where": "Südsudan",
-   "title": "Militärhubschrauber mit Verwundeten stürzt im südsudanesischen Bundesstaat Warrap ab, alle 15 Insassen sterben",
-   "text": "Ein Mi-17 der Armee, der verwundete Soldaten und Zivilisten aus Tonj Nord ausgeflogen hatte, stürzte am Freitag, dem 25. Dezember, nach dem erneuten Start von der Piste Romich in Tonj Ost ab; vier Besatzungsmitglieder, sieben Sicherheitskräfte und vier Zivilisten kamen ums Leben. Der Armeesprecher sagt, die Ursache sei nicht bestätigt, ein Ausschuss werde ermitteln; örtliche Behörden sagten der AFP, es sei ein Unfall gewesen, nachdem der Pilot zuvor einen technischen Defekt gemeldet habe, ein Augenzeuge sagte, der Hubschrauber sei nicht abgeschossen worden.",
-   "links.0.title": "15 Tote bei Absturz eines SSPDF-Hubschraubers in Warrap",
-   "links.1.title": "Militärhubschrauber im Südsudan abgestürzt: 15 Tote",
-   "place.label": "Tonj Ost, Warrap"
+   "title": "Armeehubschrauber mit Verwundeten explodiert, 15 Tote",
+   "text": "Der Hubschrauber explodierte am Weihnachtstag im Bundesstaat Warrap nach einer Teilreparatur auf der Landepiste von Romic; die Armee nennt einen technischen Defekt und sagt, er sei nicht abgeschossen worden.",
+   "links.0.title": "Absturz eines Militärhubschraubers im Südsudan tötet 15",
+   "place.label": "Warrap"
   }
  },
  "riyadh-houthi-debris-two-women-killed": {
@@ -1286,13 +1287,12 @@
   }
  },
  "poland-russian-drone-crashes-near-hrubieszow": {
-  "src": "6ece438f53e521fc",
+  "src": "3f8f49da2a1ad958",
   "text": {
    "where": "Polen",
-   "title": "Russische Drohne dringt in Polen ein und stürzt bei Hrubieszów ab, so Warschau",
-   "text": "Polens Streitkräfte teilten mit, eine russische Drohne habe am Samstag, dem 26. Dezember, um 19.24 Uhr den Luftraum verletzt und sei vermutlich rund 12 km südlich von Hrubieszów im Südosten abgestürzt, wohin ein Suchtrupp geschickt wurde. Erste Erkenntnisse deuten laut Kommando darauf hin, dass sie wegen ukrainischer elektronischer Kampfführung vom Kurs abkam; Ministerpräsident Donald Tusk sagte, er stehe mit dem Verteidigungs- und dem Innenminister in Kontakt.",
-   "links.0.title": "Polnische Armee: Luftraum von russischer Drohne verletzt",
-   "links.1.title": "Polen: Russische Drohne verletzte Luftraum nahe Hrubieszów",
+   "title": "Russische Drohne stürzt nach 20 km im polnischen Luftraum ab",
+   "text": "Die Drohne überquerte am Samstag um 19:24 Uhr die Grenze und stürzte etwa 13 km südlich von Hrubieszów ab; der Verteidigungsminister sagt, ukrainische Störsender hätten ihren Flug wahrscheinlich vorzeitig beendet.",
+   "links.0.title": "Polen fing ein russisches Aufklärungsflugzeug ab, dann stürzte eine Drohne bei Hrubieszów ab",
    "place.label": "Hrubieszów"
   }
  },
@@ -1412,30 +1412,31 @@
   }
  },
  "hezbollah-chief-charaf-killed-airport-blockade": {
-  "src": "6565987576f5af34",
+  "src": "565ce84d7fdf7c42",
   "text": {
    "kicker": "Naher Osten · Libanon",
-   "status": "Neu",
-   "title": "Hisbollah bestätigt Tötung ihres Militärchefs durch Israel, Anhänger blockieren die Flughafenstraße von Beirut",
-   "dek": "Der folgenschwerste Angriff nahe Beirut seit Amtsantritt der neuen israelischen Regierung fällt mit der Straßenkampagne der Hisbollah gegen die Entwaffnung zusammen, die den Flughafen lahmlegt.",
-   "whats_new": "Am Sonntag, dem 27. Dezember, bestätigte die Hisbollah, dass ihr Militärchef Mohammed Ali Charaf beim israelischen Angriff vom Samstag getötet wurde; der Flughafen Beirut setzte die Flüge am Vormittag aus.",
-   "facts.0": "Die Hisbollah teilte am Sonntag, dem 27. Dezember, mit, ihr Militärkommandeur Mohammed Ali Charaf, bekannt als Hadsch Abou Issa, sei bei einem israelischen Luftangriff am Samstag auf Dohet al-Hoss, unmittelbar südlich von Beirut, getötet worden. Israels Armee, die ihn Bilal Abu Issa genannt und gesagt hatte, er sei „wahrscheinlich“ getötet worden, erklärt, er habe den militärischen Arm der Gruppe etwa ein Jahr lang geführt. Es ist der Angriff mit der geringsten Entfernung zur Hauptstadt, seit Gadi Eisenkot Ministerpräsident wurde.",
-   "facts.1": "Ab Samstagmittag blockierten Anhänger der Hisbollah alle Zufahrtsstraßen zum Flughafen mit brennenden Reifen und Schutt und setzten damit eine Kampagne gegen die Entscheidung der Regierung fort, den Fall von einer halben Tonne beschlagnahmten Sprengstoffs, der nach Angaben der Hisbollah für den Kampf gegen Israel bestimmt war, an Libanons höchstes Sondergericht zu verweisen. Der Flughafen setzte die Flüge am Sonntag von 6 bis 12 Uhr aus; Middle East Airlines strich 36 Flüge, Swiss und Lufthansa ließen frühe Verbindungen ausfallen.",
+   "status": "Entwickelt sich",
+   "title": "Hisbollah bestätigt den Tod ihres Militärchefs durch Israel und setzt die Blockade der Flughafenstraße für seine Beisetzung aus",
+   "dek": "Der tödlichste Angriff nahe Beirut seit dem Amtsantritt der neuen israelischen Regierung trifft mit der Straßenkampagne der Hisbollah gegen die Entwaffnung zusammen, die den Flughafen lahmlegt.",
+   "whats_new": "Am Sonntag, dem 27. Dezember, bestätigte die Hisbollah, dass ihr Militärchef Mohammed Ali Charaf beim israelischen Angriff vom Samstag getötet wurde, und der Flughafen Beirut stellte für den Vormittag den Flugbetrieb ein.",
+   "facts.0": "Die Hisbollah erklärte am Sonntag, dem 27. Dezember, ihr Militärkommandeur Mohammed Ali Charaf, bekannt als Hadsch Abu Issa, sei am Samstag bei einem israelischen Luftangriff auf Dohet al-Hoss, unmittelbar südlich von Beirut, getötet worden. Die israelische Armee, die ihn Bilal Abu Issa genannt und gesagt hatte, er sei \"wahrscheinlich\" getötet worden, sagt, er habe den militärischen Arm der Gruppe seit etwa einem Jahr geführt. Es ist der Angriff, der der Hauptstadt am nächsten kam, seit Gadi Eisenkot Ministerpräsident wurde.",
+   "facts.1": "Ab Samstagmittag blockierten Anhänger der Hisbollah alle Straßen zum Flughafen Beirut mit brennenden Reifen und Schutt und nahmen damit eine Kampagne gegen die Entscheidung der Regierung wieder auf, den Fall von einer halben Tonne beschlagnahmten Sprengstoffs, der nach Angaben der Hisbollah für den Kampf gegen Israel bestimmt war, an das oberste Sondergericht des Libanon zu verweisen. Am Sonntagmorgen erklärte die Hisbollah, sie werde den Sitzstreik aussetzen, damit Trauernde an einer öffentlichen Beisetzung im Südlibanon teilnehmen können. Der Flughafen stellte die Flüge von 06:00 bis 12:00 Uhr ein; Middle East Airlines strich 36 Flüge, und Swiss und Lufthansa ließen frühe Verbindungen ausfallen.",
    "views.0.who": "Israelische Presse (Times of Israel):",
-   "views.0.view": "die Armee stellt den Angriff als Teil einer dauerhaften Kampagne dar, die verhindern soll, dass die Hisbollah sich neu aufbaut, solange die Waffenruhe formal hält.",
-   "views.0.links.0.title": "Israels Armee greift Hisbollahs jüngsten Militärchef im Libanon an und hält seinen Tod für wahrscheinlich",
+   "views.0.view": "die Armee stellt den Angriff als Teil einer anhaltenden Kampagne dar, den Wiederaufbau der Hisbollah zu verhindern, während die Waffenruhe formal gilt.",
+   "views.0.links.0.title": "Israels Armee greift den jüngsten Militärchef der Hisbollah im Libanon an und glaubt, er sei wahrscheinlich getötet worden",
    "views.1.who": "Hisbollah (Erklärung über AFP, Ouest-France):",
-   "views.1.view": "betrauert einen hochrangigen „Dschihad-Kommandeur“ und sagt, der beschlagnahmte Sprengstoff sei für den Widerstand gegen Israels Besatzung des Südens bestimmt gewesen, nicht für den Einsatz im Inland.",
-   "views.1.links.0.title": "Krieg im Nahen Osten: Hisbollah-Militärchef tot, Flughafen blockiert",
+   "views.1.view": "trauert um einen hochrangigen \"Dschihad-Kommandeur\" und sagt, der beschlagnahmte Sprengstoff sei für den Widerstand gegen Israels Besatzung im Süden bestimmt gewesen, nicht für den Einsatz im Inland.",
+   "views.1.links.0.title": "Krieg im Nahen Osten: Militärchef der Hisbollah tot, Flughafen blockiert",
    "views.2.who": "Katarischer Sender (Al Jazeera):",
-   "views.2.view": "der Angriff gefährdet Libanons brüchige Waffenruhe in dem Moment, in dem die Regierung versucht, die Waffen der Hisbollah unter staatliche Kontrolle zu bringen.",
-   "views.2.links.0.title": "Iran-Krieg live: Israel tötet Hisbollah-Generalstabschef bei Angriff nahe Beirut",
-   "links.0.title": "Krieg im Nahen Osten: Hisbollah-Militärchef tot, Flughafen blockiert",
+   "views.2.view": "der Angriff gefährdet die brüchige Waffenruhe im Libanon, gerade wenn die Regierung versucht, die Waffen der Hisbollah unter staatliche Kontrolle zu bringen.",
+   "views.2.links.0.title": "Iran-Krieg live: Israel tötet Generalstabschef der Hisbollah bei Angriff nahe Beirut",
+   "links.0.title": "Krieg im Nahen Osten: Militärchef der Hisbollah tot, Flughafen blockiert",
    "links.1.title": "Liveblog, 26. Dezember 2026",
-   "links.2.title": "Iran-Krieg live: Israel tötet Hisbollah-Generalstabschef bei Angriff nahe Beirut",
+   "links.2.title": "Iran-Krieg live: Israel tötet Generalstabschef der Hisbollah bei Angriff nahe Beirut",
+   "links.3.title": "Hisbollah bestätigt, dass Israel ihren Militärchef bei einem Angriff nahe Beirut getötet hat",
    "place.label": "Dohet al-Hoss",
    "stats.0.label": "gestrichene Flüge von Middle East Airlines",
-   "stats.1.label": "Flughafen am Sonntagvormittag geschlossen"
+   "stats.1.label": "Flughafen am Sonntagmorgen geschlossen"
   }
  },
  "yaounde-tiakola-concert-crush-nine-dead": {
@@ -1716,6 +1717,187 @@
    "text": "Ein Fahrer wurde angeklagt, nachdem in Huimanguillo, Tabasco, 262 Migranten in einem Anhänger entdeckt worden waren, berichtete La Jornada am 25. Dezember.",
    "links.0.title": "Mann angeklagt, weil er 260 Migranten in einem Lastwagen transportierte",
    "place.label": "Huimanguillo"
+  }
+ },
+ "kyiv-north-korean-missiles-zelensky-warning": {
+  "src": "0e7eb5bf4f1e57d2",
+  "text": {
+   "where": "Ukraine",
+   "title": "Kiew sagt, nordkoreanische Raketen hätten sein Kraftwerk getroffen",
+   "text": "Die Ukraine sagt, Russland habe nordkoreanische Raketen gegen ein Heizkraftwerk in Kiew eingesetzt, und Selenskyj warnt, Moskau bereite vor der geplanten Neujahrspause einen weiteren Massenangriff vor. Angriffe am selben Tag töteten zwei Menschen in Slowjansk und einen in Saporischschja.",
+   "links.0.title": "Ukraine beschuldigt Russland, nordkoreanische Raketen auf ein Kraftwerk in Kiew abgefeuert zu haben",
+   "place.label": "Kiew"
+  }
+ },
+ "gaza-strikes-kill-11-hamas-owewi": {
+  "src": "eab05172fdf4daba",
+  "text": {
+   "where": "Gaza",
+   "title": "Israelische Angriffe töten 11 Menschen in Gaza, darunter einen Hamas-Führer aus dem Westjordanland",
+   "text": "Gazas Zivilschutz zählte am Samstag 11 Tote, darunter ein 12-Jähriger in Dschabalia; Israel und die Hamas bestätigten die Tötung von Schakib Owewi, einem Mitglied der Führung der Gruppe im Westjordanland.",
+   "place.label": "Gaza"
+  }
+ },
+ "polisario-tindouf-convoy-protest": {
+  "src": "8b8fb5ff2517fac6",
+  "text": {
+   "where": "Algerien · Westsahara",
+   "title": "Autokorso-Protest offenbart Dissens in den Lagern von Tindouf",
+   "text": "Dutzende Fahrzeuge fuhren durch Rabouni gegen Bewegungsbeschränkungen, vor dem 17. Kongress der Polisario-Front im Januar; Kritiker der Führung wurden Berichten zufolge festgenommen.",
+   "links.0.title": "Tindouf: interner Dissens in der Polisario vor ihrem 17. Kongress",
+   "place.label": "Tindouf"
+  }
+ },
+ "korea-students-chief-justice-impeachment": {
+  "src": "d6c02c739bd88122",
+  "text": {
+   "where": "Südkorea",
+   "title": "Studentenproteste gegen die Amtsenthebung des Obersten Richters erreichen 22 Universitäten",
+   "text": "Rund 400 Schüler marschierten am Sonntag nahe der Nationalversammlung gegen die Amtsenthebung des Obersten Richters Jo Hee-de; das Verfassungsgericht hält am Dienstag seine erste Anhörung ab.",
+   "links.0.title": "Studentischer Widerstand gegen die Amtsenthebung des Obersten Richters breitet sich auf 22 Universitäten aus",
+   "place.label": "Seoul"
+  }
+ },
+ "japan-host-nation-support-57-percent": {
+  "src": "acb1e6954f3e7e37",
+  "text": {
+   "where": "Japan",
+   "title": "Japan stimmt zu, 57 % mehr für US-Truppen zu zahlen",
+   "text": "Tokio zahlt von 2027 bis 2031 bis zu 1,66 Billionen Yen, gegenüber 1,06 Billionen zuvor, dazu bis zu 225 Milliarden für ein neues Hauptquartier der US-Streitkräfte; Washington hatte Berichten zufolge mehr als 3 Billionen verlangt. Zudem haben Gespräche über einen Zeitplan für die Rückgabe des Stützpunkts Futenma begonnen.",
+   "links.0.title": "Japan erhöht Unterstützung für US-Truppen als Gastland um 57 %",
+   "place.label": "Tokio"
+  }
+ },
+ "bengaluru-mysuru-expressway-crash-nine": {
+  "src": "412cba2a245c0097",
+  "text": {
+   "where": "Indien",
+   "title": "Neun Pilger sterben bei Unfall auf dem Bengaluru–Mysuru-Expressway",
+   "text": "Ihr Auto prallte am Sonntag gegen 1 Uhr nachts bei Ramanagara gegen eine Trennwand und eine Leitplanke, als drei Familien aus Mysuru von Tirupati zurückkehrten; zwei Kinder sind in kritischem Zustand, und die Polizei sagt, der Fahrer sei möglicherweise eingeschlafen.",
+   "links.0.title": "Neun Tirupati-Pilger bei Unfall auf dem Bengaluru-Mysuru-Expressway getötet",
+   "place.label": "Ramanagara"
+  }
+ },
+ "myanmar-junta-mekong-summit-guilin": {
+  "src": "6b9e82e0ea072eb4",
+  "text": {
+   "where": "Myanmar",
+   "title": "Min Aung Hlaing reist zum Mekong-Gipfel nach China",
+   "text": "Myanmars Militärchef nimmt in Guilin am Treffen der Staats- und Regierungschefs der Lancang-Mekong-Kooperation teil, während seine Regierung im Land Friedenskonferenzen eröffnet; seine 36-stündige Weihnachtswaffenruhe fiel in eine Zeit fortgesetzter Luftangriffe, berichtet das Exilmedium Irrawaddy.",
+   "links.0.title": "Min Aung Hlaing reist erneut zum Mekong-Gipfel nach China",
+   "place.label": "Naypyidaw"
+  }
+ },
+ "cyclone-owen-far-north-queensland": {
+  "src": "1e1335b9e68dd01d",
+  "text": {
+   "where": "Australien",
+   "title": "Zyklon Owen steuert auf Queensland zu, während sich Victoria auf Feuer vorbereitet",
+   "text": "Der erste Zyklon der Saison soll am Montag zwischen Cape Melville und Cape Tribulation auf Land treffen, mit Böen bis 120 km/h, während die Bewohner der Wimmera aufgefordert werden, vor einem katastrophalen Brandtag am Dienstag abzureisen.",
+   "links.0.title": "Tropisches Tief verstärkt sich zum Zyklon der Kategorie eins",
+   "links.1.title": "Katastrophale Brandstufe für die Wimmera",
+   "place.label": "Cooktown"
+  }
+ },
+ "osce-chair-deal-georgia-cassis": {
+  "src": "42545571c3b6379e",
+  "text": {
+   "where": "OSZE",
+   "title": "Cassis verkündet Vierjahreseinigung über den OSZE-Vorsitz",
+   "text": "Außenminister Ignazio Cassis sagte am Samstag, die 57 OSZE-Staaten hätten sich bis 2030 auf den Vorsitz geeinigt, nachdem Georgien sein Veto gegen ein Paket mit Norwegen, Aserbaidschan, Österreich und Armenien zurückgezogen hatte. Bern hatte vor \"desaströsen Folgen\" gewarnt, falls die Organisation 2027 ohne Vorsitz beginne.",
+   "links.0.title": "Georgien blockiert Einigung über den OSZE-Vorsitz",
+   "place.label": "Wien"
+  }
+ },
+ "swiss-farmers-mercosur-referendum": {
+  "src": "23dfaa9c7223d50a",
+  "text": {
+   "where": "Handel",
+   "title": "Bauern wenden sich vor Ablauf der Referendumsfrist gegen das Mercosur-Abkommen",
+   "text": "Das Freihandelsabkommen öffnet zollfreie Kontingente für rund 3000 Tonnen Rindfleisch und 50.000 Hektoliter Rotwein; Grüne, Sozialdemokraten und Umweltverbände haben bis zum 21. Januar Zeit, ihr Referendum einzureichen, und Winzer der Romandie schliessen sich ihnen an.",
+   "links.0.title": "Mercosur: Wut unter Schweizer Bauern wächst",
+   "place.label": "Bern"
+  }
+ },
+ "swiss-junk-food-ads-pledge-refused": {
+  "src": "ed33a2f8066ceaea",
+  "text": {
+   "where": "Gesundheit",
+   "title": "Haribo, Ferrero und Mars bleiben einer Selbstverpflichtung zu Junkfood-Werbung fern",
+   "text": "35 Firmen, darunter Migros, Coop und Nestlé, unterzeichneten ab 2027 ein freiwilliges Verbot solcher Plakate im Umkreis von 50 Metern um Primarschulen; das Bundesamt für Lebensmittelsicherheit sagt, jedes sechste Kind sei übergewichtig.",
+   "links.0.title": "Kinder: Haribo, Ferrero und Pepsi meiden das Schweizer Abkommen",
+   "place.label": "Bern"
+  }
+ },
+ "bosco-gurin-lifts-closed-groomer-feud": {
+  "src": "5ecb539b1397e180",
+  "text": {
+   "where": "Tessin",
+   "title": "Bosco Gurin schließt seine Lifte wegen eines Streits um eine Pistenraupe",
+   "text": "Das Skigebiet des Walserdorfs ist seit dem 26. Dezember, mitten in der Ferienspitze, geschlossen, nachdem eine nicht autorisierte Pistenraupe am Weihnachtstag präparierte Pisten beschädigt hatte; ein Wiedereröffnungstermin steht nicht fest.",
+   "links.0.title": "Tessiner Skiort Bosco Gurin schließt wegen Streits um eine Pistenraupe",
+   "place.label": "Bosco Gurin"
+  }
+ },
+ "vaud-christmas-raids-yverdon-arrest": {
+  "src": "61270efc53144216",
+  "text": {
+   "where": "Polizei",
+   "title": "Einbrüche in der Weihnachtsnacht im Kanton Waadt enden mit einer Festnahme in Yverdon",
+   "text": "Maskierte Männer rammten in Nyon mit einem Auto das Schaufenster eines Luxusgeschäfts, und in Cuarnens und Grandson wurde in Garagen eingebrochen; das am 23. Dezember in Frankreich gestohlene Auto wurde nahe dem Bahnhof Yverdon gefunden, ein französischer Staatsangehöriger wurde festgenommen; die Staatsanwaltschaft hat eine Untersuchung eröffnet.",
+   "links.0.title": "Waadt: Verdächtiger nach mehreren Einbrüchen festgenommen",
+   "place.label": "Yverdon-les-Bains"
+  }
+ },
+ "parmelin-leaves-federal-council-bursins": {
+  "src": "9f0979bc1f2081fa",
+  "text": {
+   "where": "Bursins",
+   "title": "Parmelin verlässt den Bundesrat ohne konkrete Pläne",
+   "text": "Der waadtländische Landwirt und Politiker, 67, tritt am 31. Dezember zurück, übernimmt sechs Monate lang kein politisches Amt und übergibt den Familienhof in Bursins an seinen Neffen.",
+   "links.0.title": "Guy Parmelin hat für den Ruhestand nichts geplant",
+   "place.label": "Bursins"
+  }
+ },
+ "cudrefin-house-fire-one-dead": {
+  "src": "34a31cc6636cc116",
+  "text": {
+   "where": "Cudrefin",
+   "title": "Eine Person stirbt bei nächtlichem Brand in Cudrefin",
+   "text": "Das Feuer brach am Mittwoch, dem 23. Dezember, gegen 1:30 Uhr in einem Wohnhaus aus und breitete sich nicht aus; das Opfer ist noch nicht formell identifiziert, und die Staatsanwaltschaft hat eine Untersuchung eröffnet.",
+   "links.0.title": "Eine Person stirbt bei Brand in Cudrefin",
+   "place.label": "Cudrefin"
+  }
+ },
+ "renens-morges-track-damage-trains": {
+  "src": "3d5ae154f2b2b4f8",
+  "text": {
+   "where": "Verkehr",
+   "title": "Gleisschaden zwischen Renens und Morges stört Züge Lausanne–Genf",
+   "text": "Regionalzüge fielen an Heiligabend, dem verkehrsreichsten Tag der Feiertage, aus und wurden durch Busse ersetzt, während Teams das beschädigte Gleis westlich von Lausanne reparierten.",
+   "links.0.title": "SBB: Störungen auf der Strecke Lausanne–Genf über Weihnachten",
+   "place.label": "Renens"
+  }
+ },
+ "colombia-twin-attacks-fortul-cubara": {
+  "src": "36c0050760818837",
+  "text": {
+   "where": "Sicherheit",
+   "title": "Drohnen- und Bombenangriffe treffen Polizei und Armee in Arauca und Boyacá",
+   "text": "Am Samstag beschädigte eine Explosion die Polizeistation von Fortul, und eine Drohne traf einen Armeestützpunkt in Cubará, einen Tag nachdem eine von einer Drohne abgeworfene Granate Saravena getroffen hatte; niemand wurde getötet. Präsident Abelardo de la Espriella antwortete auf Forderungen nach Waffenruhen: \"keine Zugeständnisse, keine Abkommen mit diesen Banditen.\"",
+   "links.0.title": "Zwei gleichzeitige Angriffe treffen Sicherheitskräfte in Boyacá",
+   "links.1.title": "De la Espriella antwortet denen, die Waffenruhen fordern",
+   "place.label": "Fortul"
+  }
+ },
+ "catatumbo-school-destroyed-drones": {
+  "src": "dc42484ebfaec4a3",
+  "text": {
+   "where": "Catatumbo",
+   "title": "Video zeigt eine von Drohnen zerstörte Schule in El Tarra",
+   "text": "Die Schule in San Isidro de Orú Alto wurde bei den Drohnenangriffen vom 24. Dezember auf Tibú, El Tarra und Sardinata getroffen, bei denen ein 15-Jähriger verletzt wurde und Familien vertrieben wurden; die Ombudsfrau nannte es \"absurd und nicht zu rechtfertigen\".",
+   "links.0.title": "Video zeigt Zerstörung einer Schule in El Tarra",
+   "place.label": "Catatumbo"
   }
  }
 }
