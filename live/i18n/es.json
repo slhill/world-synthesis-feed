@@ -1407,31 +1407,34 @@
   }
  },
  "yemen-taiz-school-shelter-drone-seven-dead": {
-  "src": "a5ec6135620df307",
+  "src": "b952e6c5792e189d",
   "text": {
-   "kicker": "Oriente Próximo · Guerra de Yemen",
-   "status": "Nuevo",
+   "kicker": "Oriente Medio · Guerra de Yemen",
+   "status": "En desarrollo",
    "title": "Un dron hutí mata a siete desplazados en una escuela de Taiz, según el ejército",
-   "facts.0": "Un dron alcanzó el sábado 26 de diciembre una escuela del complejo de Saynah, en Taiz, donde se habían refugiado familias desplazadas, matando a siete civiles e hiriendo a 60, según el ejército de Yemen; dos fuentes médicas dijeron a Reuters que los muertos eran civiles desplazados. El comunicado hutí de ese día no mencionaba la escuela, y el relato no pudo verificarse de forma independiente.",
-   "facts.1": "Ese mismo día, los restos de un misil hutí interceptado sobre Riad mataron a dos mujeres, una egipcia y una siria, e hirieron a 24 personas, según la defensa civil saudí; los hutíes reivindicaron ataques contra dos centrales eléctricas de Riad.",
+   "facts.0": "Un dron alcanzó el sábado 26 de diciembre una escuela del complejo de Saynah, en Taiz, donde se refugiaban familias desplazadas, y mató a siete civiles e hirió a 60, según el ejército yemení; dos fuentes médicas dijeron a Reuters que los muertos eran civiles desplazados. El comunicado hutí de ese día no mencionó la escuela y el relato no pudo comprobarse de forma independiente.",
+   "facts.1": "El domingo 27 de diciembre las fuerzas del Gobierno, respaldadas por Arabia Saudí, dijeron haber lanzado ataques aéreos contra posiciones y depósitos hutíes en Taiz, Marib y Lahij y haber tomado el monte Manzar, en la zona de Haifan de Taiz; el portavoz hutí Yahya Saree afirmó que fuerzas saudíes realizaron al menos 197 ataques sobre Saná y otras 11 provincias en 24 horas. La coalición no comentó esa cifra y dijo que sus defensas aéreas destruyeron dos drones hutíes que se dirigían a Arabia Saudí. El presidente del Consejo, Rashad al-Alimi, dice que romper el asedio de Taiz, donde unas un millón de personas están atrapadas, es la máxima prioridad del Gobierno.",
+   "facts.2": "Ese mismo día, los restos de un misil hutí interceptado sobre Riad mataron a dos mujeres, una egipcia y una siria, e hirieron a 24 personas, según la defensa civil saudí; los hutíes afirmaron haber atacado dos centrales eléctricas de Riad.",
    "views.0.who": "Gobierno y ejército de Yemen (vía Defense Post):",
-   "views.0.view": "dicen que la ofensiva gubernamental «Amanecer de Yemen» hace retroceder a los hutíes, que en respuesta atacan a civiles en Taiz.",
-   "views.0.links.0.title": "El ejército yemení dice que un ataque con dron hutí contra un refugio escolar de Taiz mató a 7 personas",
+   "views.0.view": "dicen que la ofensiva gubernamental «Amanecer de Yemen» hace retroceder a los hutíes, que a cambio golpean a civiles en Taiz.",
+   "views.0.links.0.title": "El ejército yemení dice que un ataque de dron hutí contra un refugio escolar en Taiz mató a 7",
    "views.1.who": "Movimiento hutí (comunicados):",
    "views.1.view": "presenta sus misiles sobre Riad como represalia por los ataques saudíes contra las centrales eléctricas y los civiles de Yemen.",
    "views.2.who": "Prensa del Golfo (Gulf News):",
-   "views.2.view": "sitúa las muertes de Riad en una guerra regional en expansión, desde los ataques con drones contra Kuwait hasta la tensión en Ormuz.",
-   "views.2.links.0.title": "Guerra en Oriente Próximo: de los ataques con drones en Kuwait a las tensiones en Ormuz",
-   "marks.0.words": "matando a siete civiles e hiriendo a 60",
-   "marks.0.note": "Balance del ejército; fuentes médicas confirmaron siete muertos, pero no existe un recuento independiente de heridos.",
-   "links.0.title": "El ejército yemení dice que un ataque con dron hutí contra un refugio escolar de Taiz mató a 7 personas",
-   "links.2.title": "Se intensifican los bombardeos sobre Saná mientras Arabia Saudí y los hutíes se asestan golpes más duros",
+   "views.2.view": "sitúa las muertes de Riad en una guerra regional que se amplía, de los ataques con drones contra Kuwait a la tensión en Ormuz.",
+   "views.2.links.0.title": "Guerra en Oriente Medio: de los ataques con drones en Kuwait a las tensiones en Ormuz",
+   "marks.0.words": "mató a siete civiles e hirió a 60",
+   "marks.0.note": "Es el balance del ejército; fuentes médicas confirmaron siete muertos, pero no existe un recuento independiente de heridos.",
+   "links.0.title": "Las fuerzas del Gobierno yemení lanzan ataques aéreos contra objetivos hutíes en varias provincias",
+   "links.1.title": "El ejército yemení dice que un ataque de dron hutí contra un refugio escolar en Taiz mató a 7",
+   "links.3.title": "Se intensifican los bombardeos sobre Saná mientras Arabia Saudí y los hutíes se golpean con más dureza",
    "place.label": "Taiz",
    "place.extra.0.label": "Riad",
-   "stats.0.label": "civiles desplazados muertos en Taiz",
-   "stats.1.label": "mujeres muertas por los restos en Riad",
+   "stats.0.label": "desplazados civiles muertos en Taiz",
+   "stats.1.label": "mujeres muertas por restos en Riad",
    "stats.2.label": "personas aisladas en Taiz, según la ONU",
-   "image.caption": "Taiz, Yemen (foto de archivo)"
+   "image.caption": "Taiz, Yemen (foto de archivo)",
+   "whats_new": "El domingo 27 de diciembre, las fuerzas del Gobierno y los hutíes informaron de una jornada de ataques aéreos en varias provincias; los hutíes contaron casi 200 ataques saudíes."
   }
  },
  "kashmir-snow-avalanches-nine-dead": {
@@ -1948,6 +1951,56 @@
    "contrast.0.says": "La inteligencia militar rusa probablemente envió drones contra la planta",
    "contrast.1.who": "Rusia",
    "contrast.1.says": "Rechaza la acusación por vacía y dice que no tenía motivo"
+  }
+ },
+ "israel-netanyahu-rally-ayalon-highway-riot": {
+  "src": "ec441b9e154ef002",
+  "text": {
+   "kicker": "Oriente Medio · Israel",
+   "status": "Tercera semana",
+   "title": "31 policías heridos y unos 100 detenidos cuando un mitin de Netanyahu degenera en disturbios en Tel Aviv",
+   "facts.0": "Por tercer sábado por la noche consecutivo, una concentración contra el Gobierno del primer ministro Gadi Eisenkot terminó en disturbios en Tel Aviv el 26 de diciembre. Los manifestantes bloquearon la autopista Ayalon durante unas siete horas, encendieron hogueras y prendieron fuego a una furgoneta de la Policía de Fronteras, y atacaron a policías y periodistas; la policía usó cañones de agua, granadas aturdidoras y agentes a caballo. Treinta y un agentes resultaron heridos y unas 100 personas fueron detenidas, según la policía; Magen David Adom atendió a 123 personas, 74 de ellas trasladadas al hospital. Las cifras de heridos y detenidos difieren según los medios.",
+   "facts.1": "Benjamin Netanyahu, desalojado del poder en las elecciones de octubre, se dirigió a la multitud por vídeo, calificó al Gobierno de dictadura en ciernes y dijo que los partidos árabes que lo apoyan son sus «verdaderos jefes»; también pidió a sus seguidores que no atacaran a la policía. Eisenkot, cuyo Gobierno asumió el 10 de diciembre y depende del apoyo de partidos árabes ajenos a la coalición, condenó la violencia y lo que llamó mentiras destinadas a incendiar las calles. El ministro de Seguridad Pública, Yair Golan, acusó a Netanyahu de atizar una «intifada civil». La policía dice haber detenido a personas por amenazas contra Eisenkot y otros cargos, y árabes israelíes también han sido atacados durante las protestas.",
+   "views.0.who": "Netanyahu y sus partidarios:",
+   "views.0.view": "dicen que el Gobierno está controlado por partidos árabes y por un «Estado profundo» de izquierdas y que prepara silenciar la disidencia, y prometen protestar hasta que caiga.",
+   "views.0.links.0.title": "Horas de disturbios por tercera semana mientras Netanyahu dice en un mitin que Eisenkot prepara una dictadura al estilo iraní",
+   "views.1.who": "Eisenkot y Golan:",
+   "views.1.view": "dicen que la protesta pacífica está protegida, pero que la violencia y la incitación contra la policía son una línea roja; Golan responsabiliza a Netanyahu de las heridas de los agentes.",
+   "views.1.links.0.title": "El primer ministro critica los disturbios de la derecha y el ministro de Policía acusa a Netanyahu de atizar una «intifada»",
+   "views.2.who": "Dirigentes árabes israelíes (vía The National):",
+   "views.2.view": "culpan a la retórica de Netanyahu contra los partidos árabes de los gritos de «Muerte a los árabes» y de los ataques a conductores árabes durante las protestas.",
+   "views.2.links.0.title": "Decenas de policías heridos cuando las protestas a favor de Netanyahu se vuelven violentas en Israel",
+   "contrast.0.who": "Netanyahu",
+   "contrast.0.says": "El Gobierno es una dictadura en ciernes, dirigida por partidos árabes",
+   "contrast.1.who": "Primer ministro Eisenkot",
+   "contrast.1.says": "Dice que esas acusaciones son mentiras que incendian las calles",
+   "links.0.title": "Horas de disturbios por tercera semana mientras Netanyahu dice en un mitin que Eisenkot prepara una dictadura al estilo iraní",
+   "links.1.title": "Decenas de policías heridos cuando las protestas a favor de Netanyahu se vuelven violentas en Israel",
+   "links.2.title": "El primer ministro critica los disturbios de la derecha y el ministro de Policía acusa a Netanyahu de atizar una «intifada»",
+   "place.label": "Tel Aviv",
+   "whats_new": "En la noche del sábado 26 de diciembre, la concentración terminó en disturbios por tercera semana consecutiva, con 31 policías heridos y unos 100 detenidos."
+  }
+ },
+ "russia-claims-lyman-sviatohirsk-novokasyanovka": {
+  "src": "1e40d775944f51e7",
+  "text": {
+   "where": "Ucrania",
+   "title": "Rusia dice que ha tomado Limán, Sviatogorsk y Novokasiánovka",
+   "text": "El Ministerio de Defensa ruso afirmó el domingo 27 de diciembre haber tomado las localidades de Limán y Sviatogorsk, en la región de Donetsk, y Novokasiánovka, en la de Zaporiyia; el Estado Mayor de Ucrania, que cita Limán entre los sectores más castigados, no ha confirmado la afirmación, y Moscú ya había reivindicado Limán antes.",
+   "links.0.title": "El Ministerio de Defensa ruso dice que tomó Sviatogorsk y Limán, en la región de Donetsk",
+   "links.1.title": "Estado Mayor: 154 choques en el frente, con los sectores de Pokrovsk y Limán como los más castigados",
+   "place.label": "Limán"
+  }
+ },
+ "kern-river-court-minimum-flows-ruling": {
+  "src": "8da89877cc5c8f9d",
+  "text": {
+   "where": "Estados Unidos",
+   "title": "El Supremo de California facilita obligar a devolver agua al río Kern",
+   "text": "El Tribunal Supremo de California dictaminó por unanimidad el 24 de diciembre que los grupos que demandan por un río seco pueden obtener una orden judicial para hacer cumplir caudales mínimos para los peces sin probar antes que ese caudal sea un uso razonable del agua; la disputa con Bakersfield y los distritos de agua agrícola sobre el río no está resuelta y la ciudad puede apelar.",
+   "links.0.title": "El Tribunal Supremo de California da la razón por unanimidad a los defensores del río Kern",
+   "links.1.title": "El Tribunal Supremo de California se pronuncia sobre los derechos de agua del río Kern",
+   "place.label": "Bakersfield"
   }
  }
 }
