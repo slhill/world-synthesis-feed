@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-26",
-  "updated": "2026-12-27T02:08:00Z"
+  "updated": "2026-12-27T03:08:00Z"
  },
  "stories": [
   {
@@ -1925,6 +1925,96 @@
    "whats_new": "On Wednesday 16 December the UN said about 340,000 people in Carrefour need urgent aid and launched a $60 million plan.",
    "published": "2026-12-27T02:07:00Z",
    "updated": "2026-12-27T02:07:00Z"
+  },
+  {
+   "id": "dudinka-arctic-port-heating-failure-20000",
+   "region": "europe",
+   "score": 18,
+   "kicker": "Europe · Russia",
+   "status": "Developing",
+   "title": "About 20,000 people in Arctic Russian port of Dudinka lose heat and water in -26°C cold",
+   "facts": [
+    "A power failure on 21 December stopped the boiler house in Dudinka, a Krasnoyarsk Krai port town near Norilsk, and left about 126 apartment buildings, 45 schools, kindergartens and other public buildings without electricity, heat and water. Night temperatures ran between -25°C and -28°C; some flats fell to about -5°C, and 20 buildings drained their heating systems to stop pipes bursting. Schools moved to remote learning, residents were offered warm shelters, and crews and water trucks came from Norilsk.",
+    "Prosecutors said the boiler was fully restored on the morning of 23 December, but at least 30 buildings were still without heat that night. Investigators confirmed one death, a 54-year-old man found in an unheated flat, with the cause unclear; the regional investigators called reports of several pensioners freezing to death false. A criminal case for negligence is open. President Putin used a State Council meeting on 24 December to ask where utility funding and results were, and the heads of the emergency and construction ministries arrived in Dudinka on 27 December. Residents have begun collecting signatures for the dismissal of Taimyr's head."
+   ],
+   "whats_new": "On Sunday 27 December, the heads of Russia's emergency and construction ministries arrived in Dudinka, days after Putin criticised utility services.",
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "reports of several pensioners freezing to death false",
+     "note": "Telegram channels reported two or more deaths from cold; regional investigators confirm one death and say the cause is unclear."
+    }
+   ],
+   "views": [
+    {
+     "who": "Russian state press (Rossiyskaya Gazeta):",
+     "view": "describes a voltage surge that shut boiler No. 7, lists shelters and remote schooling, and quotes the regional government on restoring service.",
+     "links": [
+      {
+       "outlet": "Rossiyskaya Gazeta (state)",
+       "url": "https://rg.ru/2026/12/22/reg-sibfo/absoliutnyj-minus.html",
+       "lang": "Russian",
+       "title": "Residents of Dudinka left without heat and light after major utility accident"
+      }
+     ]
+    },
+    {
+     "who": "Independent Russian press (Moscow Times):",
+     "view": "counts at least 57 utility failures in 33 regions between 20 November and 21 December and notes the government let regions divert modernisation savings to recruiting soldiers.",
+     "links": [
+      {
+       "outlet": "The Moscow Times (Russian service)",
+       "url": "https://ru.themoscowtimes.com/2026/12/24/putin-pozhuril-krasnoyarskogo-gubernatora-posle-togo-kak-20-tysyach-zhiteley-a814975",
+       "lang": "Russian",
+       "title": "Putin scolded Krasnoyarsk governor after 20,000 residents lost heat"
+      }
+     ]
+    },
+    {
+     "who": "Residents (via News.ru):",
+     "view": "are collecting signatures to dismiss the Taimyr head, noting a 400-million-ruble backup power source installed after a similar 2015 failure did not help because automation shut it down.",
+     "links": [
+      {
+       "outlet": "News.ru",
+       "url": "https://news.ru/russia/net-sveta-tepla-i-vody-v-25-kommunalnyj-koshmar-v-dudinke-reakciya-putina-zhertvy",
+       "lang": "Russian",
+       "title": "No light, heat or water in -25: utility nightmare in Dudinka"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Moscow Times (Russian service)",
+     "url": "https://ru.themoscowtimes.com/2026/12/24/putin-pozhuril-krasnoyarskogo-gubernatora-posle-togo-kak-20-tysyach-zhiteley-a814975",
+     "lang": "Russian",
+     "title": "Putin scolded Krasnoyarsk governor after 20,000 residents lost heat"
+    },
+    {
+     "outlet": "News.ru",
+     "url": "https://news.ru/russia/net-sveta-tepla-i-vody-v-25-kommunalnyj-koshmar-v-dudinke-reakciya-putina-zhertvy",
+     "lang": "Russian",
+     "title": "No light, heat or water in -25: utility nightmare in Dudinka"
+    },
+    {
+     "outlet": "Rossiyskaya Gazeta (state)",
+     "url": "https://rg.ru/2026/12/22/reg-sibfo/absoliutnyj-minus.html",
+     "lang": "Russian",
+     "title": "Residents of Dudinka left without heat and light after major utility accident"
+    }
+   ],
+   "place": {
+    "lon": 86.18,
+    "lat": 69.4,
+    "label": "Dudinka",
+    "span": 14,
+    "highlight": [
+     "Russia"
+    ]
+   },
+   "no_photo": "No verified photo of the affected buildings; a stock view of the town would not show the outage.",
+   "published": "2026-12-27T03:07:00Z",
+   "updated": "2026-12-27T03:07:00Z"
   },
   {
    "id": "saaremaa-gravestones-register-pille-magi",
