@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-27",
-  "updated": "2026-12-27T21:08:00Z"
+  "updated": "2026-12-27T22:08:00Z"
  },
  "stories": [
   {
@@ -449,6 +449,117 @@
    ]
   },
   {
+   "id": "trump-liberate-cuba-us-military-buildup",
+   "region": "americas",
+   "score": 26,
+   "kicker": "Americas · Cuba and the US",
+   "status": "Developing",
+   "title": "Trump says US has a chance to 'liberate Cuba' as warships and tankers gather and lawmakers object",
+   "whats_new": "On Sunday 27 December Trump said Cuba is building missiles and drones and that the US has \"the opportunity to free Cuba\"; Caribbean states offered to mediate.",
+   "facts": [
+    "President Donald Trump told Fox News on Sunday 27 December that Cuba is making missiles and drones and that the United States has \"the opportunity to free Cuba\". On Thursday he said he could decide within weeks whether to authorise a military operation, and he has said political change will come in Cuba within two years. He offered no evidence for the weapons claim in the reports read.",
+    "The Pentagon has placed about twenty tanker aircraft at several points in Florida over the weekend, and the sea base USS Hershel \"Woody\" Williams and a combat ship were tracked off Puerto Padre in eastern Cuba on Thursday. An American oil blockade this year has deepened Cuba's economic crisis; Havana residents describe one or two meals a day as fuel runs short. Dozens of members of the US Congress, some Republicans among them, say an attack needs congressional approval and that no threat to the US has been shown. President Miguel Díaz-Canel thanked foreign supporters and says Cuba wants a relationship of respect with Washington; on Sunday the Caribbean bloc CARICOM offered to mediate if both governments agree, though Guyana and Trinidad and Tobago did not endorse it."
+   ],
+   "views": [
+    {
+     "who": "US president (Trump, via Fox News):",
+     "view": "says Cuba is building missiles and drones and the US can now \"free\" the island; he has not ruled out military action.",
+     "links": [
+      {
+       "outlet": "El Español",
+       "url": "https://www.elespanol.com/mundo/america/20261227/trump-acusa-cuba-fabricando-misiles-drones-afirma-eeuu-oportunidad-liberar-pais/1003744508403_0.html",
+       "lang": "Spanish",
+       "title": "Trump accuses Cuba of making missiles and drones and says US has the chance to free the country"
+      }
+     ]
+    },
+    {
+     "who": "US lawmakers of both parties:",
+     "view": "warn Trump against a pre-emptive strike without Congress's authorisation, arguing no threat has been shown.",
+     "links": [
+      {
+       "outlet": "El Tiempo",
+       "url": "https://www.eltiempo.com/mundo/latinoamerica/estados-unidos-y-cuba-minuto-a-minuto-congresistas-advierten-a-donald-trump-contra-un-ataque-preventivo-a-la-isla-sin-autorizacion-del-congreso-3612085",
+       "lang": "Spanish",
+       "title": "United States and Cuba, minute by minute: lawmakers warn Trump against a pre-emptive attack"
+      }
+     ]
+    },
+    {
+     "who": "Cuba's government (Díaz-Canel):",
+     "view": "thanks foreign solidarity against a possible attack and asks for a relationship of respect.",
+     "links": [
+      {
+       "outlet": "El Español",
+       "url": "https://www.elespanol.com/mundo/america/20261227/trump-acusa-cuba-fabricando-misiles-drones-afirma-eeuu-oportunidad-liberar-pais/1003744508403_0.html",
+       "lang": "Spanish",
+       "title": "Trump accuses Cuba of making missiles and drones"
+      }
+     ]
+    },
+    {
+     "who": "Caribbean press (Jamaica Observer):",
+     "view": "CARICOM offers itself as go-between to avert a confrontation, but two US-aligned members did not sign.",
+     "links": [
+      {
+       "outlet": "Jamaica Observer",
+       "url": "https://www.jamaicaobserver.com/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us/",
+       "title": "Caricom offers to mediate between Cuba and the US"
+      }
+     ]
+    }
+   ],
+   "contrast": [
+    {
+     "who": "Trump",
+     "says": "Cuba is building missiles and drones; a chance to free it"
+    },
+    {
+     "who": "Cuba's government",
+     "says": "Wants respect between the two states and thanks allies"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "El Español",
+     "url": "https://www.elespanol.com/mundo/america/20261227/trump-acusa-cuba-fabricando-misiles-drones-afirma-eeuu-oportunidad-liberar-pais/1003744508403_0.html",
+     "lang": "Spanish",
+     "title": "Trump accuses Cuba of making missiles and drones and says US has the chance to free the country"
+    },
+    {
+     "outlet": "El Tiempo",
+     "url": "https://www.eltiempo.com/mundo/latinoamerica/estados-unidos-y-cuba-minuto-a-minuto-congresistas-advierten-a-donald-trump-contra-un-ataque-preventivo-a-la-isla-sin-autorizacion-del-congreso-3612085",
+     "lang": "Spanish",
+     "title": "United States and Cuba, minute by minute"
+    },
+    {
+     "outlet": "Jamaica Observer",
+     "url": "https://www.jamaicaobserver.com/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us/",
+     "title": "Caricom offers to mediate between Cuba and the US"
+    },
+    {
+     "outlet": "The Express Tribune (Reuters)",
+     "url": "https://tribune.com.pk/story/2647260/cuba-on-edge-as-rumours-of-potential-us-military-action-rattle-island?amp=1",
+     "title": "Cuba on edge as rumours of potential US military action rattle island"
+    }
+   ],
+   "place": {
+    "lon": -79.5,
+    "lat": 21.8,
+    "label": "Cuba",
+    "span": 14,
+    "highlight": [
+     "Cuba"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   },
+   "no_photo": "A warship or aircraft photo from elsewhere would not show what is happening off Cuba.",
+   "published": "2026-12-27T22:08:00Z",
+   "updated": "2026-12-27T22:08:00Z"
+  },
+  {
    "id": "yaounde-tiakola-concert-crush-nine-dead",
    "kicker": "Africa · Cameroon",
    "status": "Developing",
@@ -545,9 +656,10 @@
    "score": 25,
    "kicker": "Middle East · Yemen war",
    "status": "Developing",
-   "title": "Houthi drone kills seven displaced people in a Taiz school, army says",
+   "title": "Yemen's army says a Houthi drone killed seven in a Taiz shelter; Houthis say a Saudi strike killed 18 at a market",
    "facts": [
     "A drone struck a school in the Saynah complex of Taiz on Saturday 26 December where displaced families had taken shelter, killing seven civilians and wounding 60, Yemen's army says; two medical sources told Reuters the dead were displaced civilians. The Houthi statement that day did not mention the school, and the account could not be independently checked.",
+    "Later on Sunday Houthi-run Al Masirah TV said a Saudi air strike hit the Mafraq market southeast of Taiz city, raising its toll from 11 to 18 dead and 21 wounded. Yemen's government forces said one of the Houthi missiles fell on the market, and gave no figure; the Saudi-led coalition did not claim the strike and published images it said showed damage from Houthi operations.",
     "On Sunday 27 December the government's forces, backed by Saudi Arabia, said they flew air raids on Houthi positions and depots in Taiz, Marib and Lahij and took Mount Manzar in Taiz's Haifan area; Houthi spokesman Yahya Saree said Saudi forces carried out at least 197 raids on Sanaa and 11 other governorates in 24 hours. The coalition had no comment on that count, and said its air defences destroyed two Houthi drones headed for Saudi Arabia. Council head Rashad al-Alimi calls breaking the siege of Taiz, where about a million people are trapped, the government's top priority.",
     "The same day debris from a Houthi missile intercepted over Riyadh killed two women, an Egyptian and a Syrian, and injured 24, Saudi civil defence said; the Houthis claimed strikes on two Riyadh power stations."
    ],
@@ -590,9 +702,19 @@
      "kind": "unknown",
      "words": "killing seven civilians and wounding 60",
      "note": "The army's toll; medical sources confirmed seven dead, but no independent count of the wounded exists."
+    },
+    {
+     "kind": "disputed",
+     "words": "raising its toll from 11 to 18 dead and 21 wounded",
+     "note": "The Houthis blame a Saudi air strike; the government says a Houthi missile fell on the market. No independent count or finding exists."
     }
    ],
    "links": [
+    {
+     "outlet": "Political.org",
+     "url": "https://political.org/2026/12/27/houthis-say-saudi-strike-on-taiz-market-killed-18-yemeni-government-blames-houthi-missile/",
+     "title": "Houthis say Saudi strike on Taiz market killed 18; Yemeni government blames Houthi missile"
+    },
     {
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces",
@@ -653,8 +775,64 @@
     "credit": "Anas Al-Haj / Wikimedia Commons, CC BY-SA 2.0"
    },
    "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T11:08:00Z",
-   "whats_new": "On Sunday 27 December, government forces and the Houthis reported a day of air raids across several provinces, the Houthis counting almost 200 Saudi strikes."
+   "updated": "2026-12-27T22:08:00Z",
+   "whats_new": "On Sunday 27 December the Houthis said a Saudi air strike killed 18 people at a market southeast of Taiz, and Yemen's government said a Houthi missile fell there.",
+   "contrast": [
+    {
+     "who": "Houthis",
+     "says": "A Saudi air strike killed 18 at a Taiz market"
+    },
+    {
+     "who": "Yemen's government",
+     "says": "A Houthi missile fell on the market"
+    }
+   ],
+   "updates": [
+    {
+     "time": "2026-12-27T11:08:00Z",
+     "text": "On Sunday 27 December, government forces and the Houthis reported a day of air raids across several provinces, the Houthis counting almost 200 Saudi strikes."
+    }
+   ]
+  },
+  {
+   "id": "barcaldine-drover-rebuilds-stagecoaches",
+   "kind": "life",
+   "region": "oceania",
+   "kicker": "Australia · Queensland",
+   "title": "The drover who rebuilds stagecoaches from scrap",
+   "facts": [
+    "John Menzies lights the workshop behind his house in Barcaldine, in outback Queensland, with calcium carbide and water.",
+    "He used to drive cattle. Now in his 80s, he rebuilds the horse-drawn coaches of Cobb & Co, which ran its last one in 1924. He starts from scrap and mends with wrought iron and wood he finds; each takes years. The suspension is made of leather straps. His eight-seater is white, like the last coaches built in Charleville. He began learning to make wagons and wheels at 12, and at 14 took a train west to start a new life. He told the ABC he hopes that after he dies the coaches will be somewhere \"they'll be forever\". He does not expect to build another full-size wagon, but he has agreed to teach a local boy to sew leather by hand."
+   ],
+   "links": [
+    {
+     "outlet": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176",
+     "title": "Cobb & Co restorer finds connection, mateship and something to do in retirement"
+    },
+    {
+     "outlet": "Queensland Museum",
+     "url": "https://www.museum.qld.gov.au/learn-and-discover/queensland-stories/legend-of-cobb-and-co",
+     "title": "The legend of Cobb & Co"
+    }
+   ],
+   "place": {
+    "lon": 145.29,
+    "lat": -23.55,
+    "label": "Barcaldine",
+    "span": 18,
+    "highlight": [
+     "Australia"
+    ]
+   },
+   "published": "2026-12-27T03:24:00Z",
+   "updated": "2026-12-27T03:24:00Z",
+   "image": {
+    "file": "images/barcaldine-drover-rebuilds-stagecoaches-2.jpg",
+    "caption": "Barcaldine, western Queensland (June 1962)",
+    "credit": "kenhodge13 / Wikimedia Commons, CC BY 2.0",
+    "source": "QLD_Town_of_Barcaldine_in_June_1962.jpg"
+   }
   },
   {
    "id": "serbia-student-professor-wins-presidency",
@@ -746,46 +924,6 @@
    "whats_new": "On Sunday 27 December the student movement and the pollster Crta said Radomir Saičić won the presidency in the first round, on turnout far below October's.",
    "published": "2026-12-27T21:08:00Z",
    "updated": "2026-12-27T21:08:00Z"
-  },
-  {
-   "id": "barcaldine-drover-rebuilds-stagecoaches",
-   "kind": "life",
-   "region": "oceania",
-   "kicker": "Australia · Queensland",
-   "title": "The drover who rebuilds stagecoaches from scrap",
-   "facts": [
-    "John Menzies lights the workshop behind his house in Barcaldine, in outback Queensland, with calcium carbide and water.",
-    "He used to drive cattle. Now in his 80s, he rebuilds the horse-drawn coaches of Cobb & Co, which ran its last one in 1924. He starts from scrap and mends with wrought iron and wood he finds; each takes years. The suspension is made of leather straps. His eight-seater is white, like the last coaches built in Charleville. He began learning to make wagons and wheels at 12, and at 14 took a train west to start a new life. He told the ABC he hopes that after he dies the coaches will be somewhere \"they'll be forever\". He does not expect to build another full-size wagon, but he has agreed to teach a local boy to sew leather by hand."
-   ],
-   "links": [
-    {
-     "outlet": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176",
-     "title": "Cobb & Co restorer finds connection, mateship and something to do in retirement"
-    },
-    {
-     "outlet": "Queensland Museum",
-     "url": "https://www.museum.qld.gov.au/learn-and-discover/queensland-stories/legend-of-cobb-and-co",
-     "title": "The legend of Cobb & Co"
-    }
-   ],
-   "place": {
-    "lon": 145.29,
-    "lat": -23.55,
-    "label": "Barcaldine",
-    "span": 18,
-    "highlight": [
-     "Australia"
-    ]
-   },
-   "published": "2026-12-27T03:24:00Z",
-   "updated": "2026-12-27T03:24:00Z",
-   "image": {
-    "file": "images/barcaldine-drover-rebuilds-stagecoaches-2.jpg",
-    "caption": "Barcaldine, western Queensland (June 1962)",
-    "credit": "kenhodge13 / Wikimedia Commons, CC BY 2.0",
-    "source": "QLD_Town_of_Barcaldine_in_June_1962.jpg"
-   }
   },
   {
    "id": "dudinka-arctic-port-heating-failure-20000",
@@ -891,6 +1029,48 @@
    ]
   },
   {
+   "id": "libya-civil-servant-traps-falcons",
+   "kind": "life",
+   "region": "mena",
+   "kicker": "North Africa · Libya",
+   "title": "The civil servant who traps falcons in Libya's desert",
+   "facts": [
+    "Marei Al-Fakhri, 45, a father of six, goes into the open desert of eastern Libya to trap falcons on their way from Europe to Africa.",
+    "He works for the education ministry, whose staff went on strike in September. His pay is about 1,600 dinars ($250) a month; his household spends 4,000 or more. \"Hunting has turned from a hobby into a profession,\" he told Reuters. Near Suluq, Ahmida Al-Ahmidi, also a government employee, uses pigeons, quail and doves to lure peregrines, and jerboas, small desert rodents, for kestrels. A hood calms the captured bird. Some auctions are streamed on Facebook for buyers in the Gulf, and end with the cry \"Yarbah!\": he has won it. Prices start at about 200,000 dinars ($30,000). This year's most expensive falcon, a peregrine, went for 3.6 million ($550,000)."
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "Prices start at about 200,000 dinars",
+     "note": "Reuters gives prices for falcons sold in the trade, not what these two men have earned from their own birds."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/middle-east/from-desert-skies-to-gulf-buyers-libyas-falcons-offer-lifeline-to-hard-up-workers-3017837",
+     "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers"
+    },
+    {
+     "outlet": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/desert-skies-gulf-buyers-libyas-falcons-offer-lifeline-hard-workers",
+     "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers"
+    }
+   ],
+   "place": {
+    "lon": 20.25,
+    "lat": 31.67,
+    "label": "Suluq",
+    "span": 14,
+    "highlight": [
+     "Libya"
+    ]
+   },
+   "published": "2026-12-27T03:24:00Z",
+   "updated": "2026-12-27T03:24:00Z",
+   "no_photo": "The only free photo found for Suluq is a satellite image of a reservoir, which would not show the falcon trappers' desert."
+  },
+  {
    "id": "israel-netanyahu-rally-ayalon-highway-riot",
    "region": "mena",
    "score": 24,
@@ -976,48 +1156,6 @@
    "whats_new": "On Saturday night 26 December, the rally ended in rioting for the third week running, with 31 police hurt and about 100 arrests.",
    "published": "2026-12-27T11:08:00Z",
    "updated": "2026-12-27T11:08:00Z"
-  },
-  {
-   "id": "libya-civil-servant-traps-falcons",
-   "kind": "life",
-   "region": "mena",
-   "kicker": "North Africa · Libya",
-   "title": "The civil servant who traps falcons in Libya's desert",
-   "facts": [
-    "Marei Al-Fakhri, 45, a father of six, goes into the open desert of eastern Libya to trap falcons on their way from Europe to Africa.",
-    "He works for the education ministry, whose staff went on strike in September. His pay is about 1,600 dinars ($250) a month; his household spends 4,000 or more. \"Hunting has turned from a hobby into a profession,\" he told Reuters. Near Suluq, Ahmida Al-Ahmidi, also a government employee, uses pigeons, quail and doves to lure peregrines, and jerboas, small desert rodents, for kestrels. A hood calms the captured bird. Some auctions are streamed on Facebook for buyers in the Gulf, and end with the cry \"Yarbah!\": he has won it. Prices start at about 200,000 dinars ($30,000). This year's most expensive falcon, a peregrine, went for 3.6 million ($550,000)."
-   ],
-   "marks": [
-    {
-     "kind": "unknown",
-     "words": "Prices start at about 200,000 dinars",
-     "note": "Reuters gives prices for falcons sold in the trade, not what these two men have earned from their own birds."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/middle-east/from-desert-skies-to-gulf-buyers-libyas-falcons-offer-lifeline-to-hard-up-workers-3017837",
-     "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers"
-    },
-    {
-     "outlet": "Al-Monitor (Reuters)",
-     "url": "https://www.al-monitor.com/originals/2026/12/desert-skies-gulf-buyers-libyas-falcons-offer-lifeline-hard-workers",
-     "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers"
-    }
-   ],
-   "place": {
-    "lon": 20.25,
-    "lat": 31.67,
-    "label": "Suluq",
-    "span": 14,
-    "highlight": [
-     "Libya"
-    ]
-   },
-   "published": "2026-12-27T03:24:00Z",
-   "updated": "2026-12-27T03:24:00Z",
-   "no_photo": "The only free photo found for Suluq is a satellite image of a reservoir, which would not show the falcon trappers' desert."
   },
   {
    "id": "kashmir-snow-avalanches-nine-dead",
@@ -1144,6 +1282,50 @@
    },
    "published": "2026-12-27T05:45:00Z",
    "updated": "2026-12-27T18:08:00Z"
+  },
+  {
+   "id": "mahamid-arabs-still-arriving-nigeria-deadline",
+   "kind": "followup",
+   "followup_of": "niger-mahamid-arabs-expelled-nigeria-yobe",
+   "region": "africa",
+   "kicker": "West Africa · Niger and Nigeria",
+   "title": "Arabs expelled from Niger are still arriving in Nigeria",
+   "facts": [
+    "People were still arriving daily in Geidam, north-eastern Nigeria, a resident told P.M. News for a report of 25 December.",
+    "Nigeria has closed some crossings. Niger's military government has ordered Mahamid Arabs, herders settled there since the 1970s, to leave by 31 December. It accuses some of arms trafficking and helping armed groups; the community denies it. Nigeria's Yobe State has counted 27,794 arrivals, and immigration officers have registered 20,933. Nigeria's information minister says screening found signs that some are in contact with terrorism suspects, still being assessed. Zainab Ahmad, 70, sheltering in a camp in Nguru, told Al Jazeera she was born in Niger, and so was her mother."
+   ],
+   "links": [
+    {
+     "outlet": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2026/12/25/more-mahamid-arabs-arrive-in-nigeria/",
+     "title": "More Mahamid Arabs arrive in Nigeria"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
+     "title": "Why Mahamid Arabs are fleeing Niger for Nigeria"
+    },
+    {
+     "outlet": "West African Pilot News",
+     "url": "https://www.westafricanpilotnews.com/2026/12/25/fg-says-expelled-mahamid-arabs-in-contact-with-suspected-terrorists/",
+     "title": "FG says expelled Mahamid Arabs in contact with suspected terrorists"
+    }
+   ],
+   "place": {
+    "lon": 11.93,
+    "lat": 12.9,
+    "label": "Geidam",
+    "span": 12,
+    "highlight": [
+     "Nigeria"
+    ],
+    "secondary": [
+     "Niger"
+    ]
+   },
+   "published": "2026-12-27T03:24:00Z",
+   "updated": "2026-12-27T03:24:00Z",
+   "no_photo": "No free photo of Geidam or the camp in Nguru was found, and one of another place would mislead."
   },
   {
    "id": "kyiv-missile-strike-eve-of-holiday-truce",
@@ -1365,50 +1547,6 @@
    "region": "europe"
   },
   {
-   "id": "mahamid-arabs-still-arriving-nigeria-deadline",
-   "kind": "followup",
-   "followup_of": "niger-mahamid-arabs-expelled-nigeria-yobe",
-   "region": "africa",
-   "kicker": "West Africa · Niger and Nigeria",
-   "title": "Arabs expelled from Niger are still arriving in Nigeria",
-   "facts": [
-    "People were still arriving daily in Geidam, north-eastern Nigeria, a resident told P.M. News for a report of 25 December.",
-    "Nigeria has closed some crossings. Niger's military government has ordered Mahamid Arabs, herders settled there since the 1970s, to leave by 31 December. It accuses some of arms trafficking and helping armed groups; the community denies it. Nigeria's Yobe State has counted 27,794 arrivals, and immigration officers have registered 20,933. Nigeria's information minister says screening found signs that some are in contact with terrorism suspects, still being assessed. Zainab Ahmad, 70, sheltering in a camp in Nguru, told Al Jazeera she was born in Niger, and so was her mother."
-   ],
-   "links": [
-    {
-     "outlet": "P.M. News",
-     "url": "https://pmnewsnigeria.com/2026/12/25/more-mahamid-arabs-arrive-in-nigeria/",
-     "title": "More Mahamid Arabs arrive in Nigeria"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
-     "title": "Why Mahamid Arabs are fleeing Niger for Nigeria"
-    },
-    {
-     "outlet": "West African Pilot News",
-     "url": "https://www.westafricanpilotnews.com/2026/12/25/fg-says-expelled-mahamid-arabs-in-contact-with-suspected-terrorists/",
-     "title": "FG says expelled Mahamid Arabs in contact with suspected terrorists"
-    }
-   ],
-   "place": {
-    "lon": 11.93,
-    "lat": 12.9,
-    "label": "Geidam",
-    "span": 12,
-    "highlight": [
-     "Nigeria"
-    ],
-    "secondary": [
-     "Niger"
-    ]
-   },
-   "published": "2026-12-27T03:24:00Z",
-   "updated": "2026-12-27T03:24:00Z",
-   "no_photo": "No free photo of Geidam or the camp in Nguru was found, and one of another place would mislead."
-  },
-  {
    "id": "paraguay-climate-catastrophe-river-record",
    "score": 28,
    "kicker": "South America · El Niño",
@@ -1417,7 +1555,7 @@
    "dek": "With the Paraguay River above its 1983 record and more than 41,000 people displaced in Asunción, forecasters expect El Niño to last until at least March 2027.",
    "facts": [
     "The Paraguay River reached 9.03 m at Asunción's port, above the 1983 record of 9.01 m, and authorities ordered a preventive evacuation of a town of about 7,500 people. Floods since 8 December have killed at least 28 people in Paraguay and displaced 41,276 in Asunción; nationwide 45,475 families are affected, 11,793 people are in 166 shelters and 16 of 17 departments are hit. President Pedro Alliana declared a 120-day \"climate catastrophe\" on 23 December.",
-    "Paraguay is one of several countries hit by El Niño. In Peru, a mudslide on the Interoceánica highway at San Gabán has killed at least 74, with dozens missing; Ecuador counts more than 100 dead; in Bolivia a heat wave killed 13 people in the south in three days, while floods cut off nine communities in the north; Argentina has evacuated more than 9,000 people. The World Meteorological Organization expects El Niño to last at least until March 2027, and PAHO expects the worst health effects in 2027."
+    "Paraguay is one of several countries hit by El Niño. In Peru, a mudslide on the Interoceánica highway at San Gabán has killed at least 79, with dozens missing; Ecuador counts more than 100 dead; in Bolivia a heat wave killed 13 people in the south in three days, while floods cut off nine communities in the north; in Argentina's north-east thousands have been evacuated as the Paraguay River passes its 1983 record at Puerto Pilcomayo. The World Meteorological Organization expects El Niño to last at least until March 2027, and PAHO expects the worst health effects in 2027."
    ],
    "views": [
     {
@@ -1574,18 +1712,53 @@
     "credit": "Shereth / Wikimedia Commons, CC BY-SA 2.5"
    },
    "published": "2026-12-25T14:08:00Z",
-   "updated": "2026-12-27T14:08:00Z",
+   "updated": "2026-12-27T22:08:00Z",
    "region": "americas",
    "whats_new": "On Sunday 27 December the Paraguay River reached 9.03 m at Asunción, above its 1983 record, and authorities ordered a town of about 7,500 people evacuated."
+  },
+  {
+   "id": "maaloula-children-aramaic-songs",
+   "kind": "life",
+   "kicker": "Middle East · Syria",
+   "title": "In Maaloula, the songs come before the words",
+   "facts": [
+    "In a narrow room in Maaloula, Syria, about 16 children sing in Aramaic, the language of Jesus. None is older than 14.",
+    "They learn the songs first and the words later. Musa Barkil, 66, a retired health worker, is one of a handful of volunteers who teach them. In the 1980s he had musicians record Aramaic hymns, then asked a poet for simpler songs for children. Many recordings were lost when his mother's home was looted in the war.",
+    "This form of Aramaic survives in three mountain villages, among Muslims as well as Christians; the linguist Werner Arnold puts its speakers at 5,000 to 7,000. One is Abdulghaffar Al Fidda, a car mechanic in Aalen, Germany, who speaks it at home with his four daughters; two of them sang for him about a girl who does not listen."
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
+     "title": "The language of Jesus, on the lips of Syria's children"
+    }
+   ],
+   "place": {
+    "lon": 36.55,
+    "lat": 33.84,
+    "label": "Maaloula",
+    "span": 9,
+    "highlight": [
+     "Syria"
+    ]
+   },
+   "image": {
+    "file": "images/maaloula-children-aramaic-songs.jpg",
+    "caption": "Maaloula seen from the Convent of Saint Thecla, with war damage visible (2025)",
+    "credit": "Ch1pabeck / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T05:41:00Z",
+   "region": "mena"
   },
   {
    "id": "peru-san-gaban-mudslide-64-dead-60-missing",
    "kicker": "Americas · Peru",
    "status": "Day 7",
-   "title": "Peru mudslide on the Interoceánica highway kills at least 74; dozens are still missing",
+   "title": "Peru mudslide on the Interoceánica highway kills at least 79; the road partly reopens",
    "facts": [
-    "A mudslide of rock and debris hit the Interoceánica highway at San Gabán, in Puno region near the Bolivian border, on Monday 21 December, sweeping away two interprovincial buses and at least ten other vehicles. Puno's emergency centre counted 74 dead and 57 injured as of Friday 25 December, with dozens missing; San Gabán's mayor told Exitosa that 11 bus passengers were missing and other local reports put the missing above 50. Another mudslide hit the nearby hamlet of Chacaneque on 25 December. Residents say more vehicles are buried and the toll could pass 100.",
-    "More than 10,000 people in San Gabán were cut off from water, power and phone lines, and 19 homes were destroyed. San Gabán's mayor, Antonio Escobar, says the transport minister promised three helicopters but only one arrived; the prosecutor leading the search says the authorities raised \"false expectations\" of an air bridge for bodies, and that helicopters mostly carried the injured. Rescuers from Indeci, police, the army and the road concessionaire are searching the mud, and the regional emergency chief called the situation \"very critical\" and asked for more heavy machinery."
+    "A mudslide of rock and debris hit the Interoceánica highway at San Gabán, in Puno region near the Bolivian border, on the night of Monday 21 December, sweeping away two interprovincial buses and at least ten other vehicles. Radio Exitosa put the dead at 79 on Sunday 27 December, up from the 72 in Puno's latest official count; the last official figures were 57 injured and 31 missing, while San Gabán's mayor told Exitosa that 11 bus passengers were missing and other local reports put the missing above 50. Another mudslide hit the nearby hamlet of Chacaneque on 25 December, and residents say more vehicles are buried and the toll could pass 100.",
+    "Crews cleared about two kilometres of debris and traffic resumed on Sunday around 12:30, allowed only between 6:00 and 18:00. More than 10,000 people in San Gabán were still cut off from water and power, and 19 homes were destroyed. San Gabán's mayor, Antonio Escobar, says the transport minister promised three helicopters but only one arrived; the prosecutor leading the search says the authorities raised \"false expectations\" of an air bridge for bodies, and that helicopters mostly carried the injured. The regional emergency chief calls the search for survivors \"very critical\"."
    ],
    "views": [
     {
@@ -1639,6 +1812,18 @@
    ],
    "links": [
     {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/peru/2026/12/27/puno-se-elevan-a-79-los-muertos-por-huaico-en-san-gaban-mientras-reabren-parcialmente-la-interoceanica/",
+     "lang": "Spanish",
+     "title": "Puno: toll rises to 79 in San Gabán as the Interoceánica partly reopens"
+    },
+    {
+     "outlet": "Exitosa",
+     "url": "https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251",
+     "lang": "Spanish",
+     "title": "San Gabán mudslide: toll rises to 79 and the Interoceánica reopens"
+    },
+    {
      "outlet": "La Tercera",
      "url": "https://www.latercera.com/mundo/noticia/aluvion-en-peru-cifra-de-fallecidos-aumenta-a-73-y-autoridades-denuncian-apoyo-estatal-insuficiente/",
      "lang": "Spanish",
@@ -1673,7 +1858,7 @@
     {
      "kind": "disputed",
      "words": "the toll could pass 100",
-     "note": "Residents say more vehicles are buried; Puno's emergency centre counts 74 dead, the mayor 11 missing, and other reports 50 or more missing."
+     "note": "Residents say more vehicles are buried; Puno's emergency centre counted 72 dead and 31 missing, Radio Exitosa reports 79 dead, the mayor 11 bus passengers missing, and other reports 50 or more missing."
     }
    ],
    "place": {
@@ -1691,50 +1876,19 @@
    },
    "region": "americas",
    "score": 27,
-   "whats_new": "By Friday 25 December Puno's emergency centre had counted 74 dead from Monday's mudslide, with dozens still missing.",
+   "whats_new": "On Sunday 27 December the toll was reported at 79 dead and the Interoceánica reopened to traffic by day, six days after the slide.",
    "published": "2026-12-26T14:13:00Z",
-   "updated": "2026-12-27T14:08:00Z",
+   "updated": "2026-12-27T22:08:00Z",
    "updates": [
+    {
+     "time": "2026-12-27T14:08:00Z",
+     "text": "By Friday 25 December Puno's emergency centre had counted 74 dead from Monday's mudslide, with dozens still missing."
+    },
     {
      "time": "2026-12-27T07:07:00Z",
      "text": "By Thursday 24 December the prosecutor's office had counted 64 dead from Monday's mudslide, with about 60 still missing."
     }
    ]
-  },
-  {
-   "id": "maaloula-children-aramaic-songs",
-   "kind": "life",
-   "kicker": "Middle East · Syria",
-   "title": "In Maaloula, the songs come before the words",
-   "facts": [
-    "In a narrow room in Maaloula, Syria, about 16 children sing in Aramaic, the language of Jesus. None is older than 14.",
-    "They learn the songs first and the words later. Musa Barkil, 66, a retired health worker, is one of a handful of volunteers who teach them. In the 1980s he had musicians record Aramaic hymns, then asked a poet for simpler songs for children. Many recordings were lost when his mother's home was looted in the war.",
-    "This form of Aramaic survives in three mountain villages, among Muslims as well as Christians; the linguist Werner Arnold puts its speakers at 5,000 to 7,000. One is Abdulghaffar Al Fidda, a car mechanic in Aalen, Germany, who speaks it at home with his four daughters; two of them sang for him about a girl who does not listen."
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
-     "title": "The language of Jesus, on the lips of Syria's children"
-    }
-   ],
-   "place": {
-    "lon": 36.55,
-    "lat": 33.84,
-    "label": "Maaloula",
-    "span": 9,
-    "highlight": [
-     "Syria"
-    ]
-   },
-   "image": {
-    "file": "images/maaloula-children-aramaic-songs.jpg",
-    "caption": "Maaloula seen from the Convent of Saint Thecla, with war damage visible (2025)",
-    "credit": "Ch1pabeck / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "mena"
   },
   {
    "id": "serbia-prva-iskra-blast-russian-drones-suspected",
@@ -1837,6 +1991,49 @@
    "no_photo": "No photograph of the plant after the blast with a free licence was found for this story.",
    "published": "2026-12-27T10:07:00Z",
    "updated": "2026-12-27T10:07:00Z"
+  },
+  {
+   "id": "zhangjiagang-barber-tony-trademark",
+   "kind": "life",
+   "region": "asia",
+   "kicker": "East Asia · China",
+   "title": "A small-town barber reads the trademark law",
+   "facts": [
+    "Zhang Meng runs a barbershop with his wife in a small town in Zhangjiagang, eastern China. The sign says Tony, and in 2025 it got them sued.",
+    "A British-registered company, Mei Valley Capital, wanted 50,000 yuan ($7,500), saying the name was too close to a brand called Tony's Salon. Zhang, who has a primary-school education, read the civil code and the trademark law, and joined a chat group of more than 100 people, nearly all of them sued too.",
+    "To show its brand was well known, the company had named five village shops that carried the sign. Zhang asked their owners. One had been offered 500 yuan a year to hang it up. In December the appeal court in Suzhou ruled for Zhang: the lawsuits were a way of making money. \"I just wanted to stand up for myself,\" he said."
+   ],
+   "links": [
+    {
+     "outlet": "Sixth Tone (state)",
+     "url": "https://www.sixthtone.com/news/1019434",
+     "title": "Chinese salon owner wins trademark suit by teaching himself law"
+    },
+    {
+     "outlet": "Red Star News (via ifeng)",
+     "url": "https://news.ifeng.com/c/8yz5MWCIi8t",
+     "lang": "Chinese",
+     "title": "British company sues small-town barbershops over 'Tony' signs; owner with primary schooling studies law and wins"
+    },
+    {
+     "outlet": "HK01",
+     "url": "https://www.hk01.com/熱爆話題/60423863/理髮店招牌標-東尼-遭告侵權-小學學歷店主自學法律-二審勝訴",
+     "lang": "Chinese",
+     "title": "Barber sued over 'Tony' sign teaches himself law and wins on appeal"
+    }
+   ],
+   "place": {
+    "lon": 120.55,
+    "lat": 31.87,
+    "label": "Zhangjiagang",
+    "span": 16,
+    "highlight": [
+     "China"
+    ]
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T03:31:00Z",
+   "no_photo": "The free photo found under the town's name shows a temple, not the barbershop or its street."
   },
   {
    "id": "drc-ebola-bundibugyo-13000-cases",
@@ -1946,49 +2143,6 @@
    ]
   },
   {
-   "id": "zhangjiagang-barber-tony-trademark",
-   "kind": "life",
-   "region": "asia",
-   "kicker": "East Asia · China",
-   "title": "A small-town barber reads the trademark law",
-   "facts": [
-    "Zhang Meng runs a barbershop with his wife in a small town in Zhangjiagang, eastern China. The sign says Tony, and in 2025 it got them sued.",
-    "A British-registered company, Mei Valley Capital, wanted 50,000 yuan ($7,500), saying the name was too close to a brand called Tony's Salon. Zhang, who has a primary-school education, read the civil code and the trademark law, and joined a chat group of more than 100 people, nearly all of them sued too.",
-    "To show its brand was well known, the company had named five village shops that carried the sign. Zhang asked their owners. One had been offered 500 yuan a year to hang it up. In December the appeal court in Suzhou ruled for Zhang: the lawsuits were a way of making money. \"I just wanted to stand up for myself,\" he said."
-   ],
-   "links": [
-    {
-     "outlet": "Sixth Tone (state)",
-     "url": "https://www.sixthtone.com/news/1019434",
-     "title": "Chinese salon owner wins trademark suit by teaching himself law"
-    },
-    {
-     "outlet": "Red Star News (via ifeng)",
-     "url": "https://news.ifeng.com/c/8yz5MWCIi8t",
-     "lang": "Chinese",
-     "title": "British company sues small-town barbershops over 'Tony' signs; owner with primary schooling studies law and wins"
-    },
-    {
-     "outlet": "HK01",
-     "url": "https://www.hk01.com/熱爆話題/60423863/理髮店招牌標-東尼-遭告侵權-小學學歷店主自學法律-二審勝訴",
-     "lang": "Chinese",
-     "title": "Barber sued over 'Tony' sign teaches himself law and wins on appeal"
-    }
-   ],
-   "place": {
-    "lon": 120.55,
-    "lat": 31.87,
-    "label": "Zhangjiagang",
-    "span": 16,
-    "highlight": [
-     "China"
-    ]
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T03:31:00Z",
-   "no_photo": "The free photo found under the town's name shows a temple, not the barbershop or its street."
-  },
-  {
    "id": "bangladesh-fortifies-border-hasina-window",
    "score": 25,
    "kicker": "South Asia · Bangladesh",
@@ -2091,6 +2245,56 @@
      "text": "On Friday 25 December Hasina's Awami League said she will cross at Benapole on Monday 28 December, after the 25–27 window passed without her."
     }
    ]
+  },
+  {
+   "id": "chinakuri-mine-miners-still-underground",
+   "kind": "followup",
+   "followup_of": "west-bengal-chinakuri-coal-mine-blast-dead",
+   "region": "asia",
+   "kicker": "South Asia · India",
+   "title": "About 20 miners are still missing in the flooded Chinakuri mine",
+   "facts": [
+    "By Friday 25 December all 36 bodies brought out of the Chinakuri No. 3 coal mine in West Bengal had been identified by DNA and handed to their families. The explosion there on 13 December killed at least 42 miners. Six of the dead still lie in the flooded deepest part, and about 20 more men are missing. A pump started on Thursday night broke down.",
+    "Several families had refused to take the bodies until Eastern Coalfields, the state company that owns the mine, promised in writing a job for one dependant of each. How many men were below is still in dispute: the official list has 58 names."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "the official list has 58 names",
+     "note": "A miner who survived says about 100 were inside. India's coal minister told parliament there were no more than 58. Families have filed at least three missing-person reports."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Outlook India",
+     "url": "https://www.outlookindia.com/national/bengal-mine-blast-dna-tests-identify-all-36-severely-decomposed-bodies-remains-handed-over-to-families",
+     "title": "DNA tests identify all 36 bodies, remains handed over to families"
+    },
+    {
+     "outlet": "The Wall",
+     "url": "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772",
+     "lang": "Bengali",
+     "title": "Bodies of 36 handed to families after Chinakuri; state pays 2 million rupees in compensation"
+    },
+    {
+     "outlet": "ETV Bharat",
+     "url": "https://etvbharat.com/bn/state/bodies-of-36-workers-identified-through-dna-test-in-chinakuri-coal-mine-disaster-wbs26122505509",
+     "lang": "Bengali",
+     "title": "36 workers identified by DNA; mystery deepens over gaps in the attendance register"
+    }
+   ],
+   "place": {
+    "lon": 86.88,
+    "lat": 23.7,
+    "label": "Chinakuri, near Asansol",
+    "span": 9,
+    "highlight": [
+     "India"
+    ]
+   },
+   "published": "2026-12-26T03:31:00Z",
+   "updated": "2026-12-26T03:31:00Z",
+   "no_photo": "No free photo of the Chinakuri mine itself was found."
   },
   {
    "id": "gulf-tanker-attacks-iraq-halts-basra-pumping",
@@ -2256,56 +2460,6 @@
      "text": "On Monday evening, a drone strike in southern Iraq killed a Kataeb Hezbollah commander and three Iranians; Baghdad ordered an inquiry and Tehran is investigating."
     }
    ]
-  },
-  {
-   "id": "chinakuri-mine-miners-still-underground",
-   "kind": "followup",
-   "followup_of": "west-bengal-chinakuri-coal-mine-blast-dead",
-   "region": "asia",
-   "kicker": "South Asia · India",
-   "title": "About 20 miners are still missing in the flooded Chinakuri mine",
-   "facts": [
-    "By Friday 25 December all 36 bodies brought out of the Chinakuri No. 3 coal mine in West Bengal had been identified by DNA and handed to their families. The explosion there on 13 December killed at least 42 miners. Six of the dead still lie in the flooded deepest part, and about 20 more men are missing. A pump started on Thursday night broke down.",
-    "Several families had refused to take the bodies until Eastern Coalfields, the state company that owns the mine, promised in writing a job for one dependant of each. How many men were below is still in dispute: the official list has 58 names."
-   ],
-   "marks": [
-    {
-     "kind": "disputed",
-     "words": "the official list has 58 names",
-     "note": "A miner who survived says about 100 were inside. India's coal minister told parliament there were no more than 58. Families have filed at least three missing-person reports."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Outlook India",
-     "url": "https://www.outlookindia.com/national/bengal-mine-blast-dna-tests-identify-all-36-severely-decomposed-bodies-remains-handed-over-to-families",
-     "title": "DNA tests identify all 36 bodies, remains handed over to families"
-    },
-    {
-     "outlet": "The Wall",
-     "url": "https://www.thewall.in/west-bengal/chinakuri-mine-blast-all-36-recovered-bodies-identified-handed-over-to-families/tid/212772",
-     "lang": "Bengali",
-     "title": "Bodies of 36 handed to families after Chinakuri; state pays 2 million rupees in compensation"
-    },
-    {
-     "outlet": "ETV Bharat",
-     "url": "https://etvbharat.com/bn/state/bodies-of-36-workers-identified-through-dna-test-in-chinakuri-coal-mine-disaster-wbs26122505509",
-     "lang": "Bengali",
-     "title": "36 workers identified by DNA; mystery deepens over gaps in the attendance register"
-    }
-   ],
-   "place": {
-    "lon": 86.88,
-    "lat": 23.7,
-    "label": "Chinakuri, near Asansol",
-    "span": 9,
-    "highlight": [
-     "India"
-    ]
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T03:31:00Z",
-   "no_photo": "No free photo of the Chinakuri mine itself was found."
   },
   {
    "id": "malaysia-umno-quits-anwar-government",
@@ -2966,6 +3120,35 @@
  ],
  "roundup": [
   {
+   "id": "trump-orders-somalia-remittance-ban",
+   "region": "americas",
+   "where": "United States",
+   "countries": [
+    "Somalia",
+    "United States of America"
+   ],
+   "title": "Trump says he will ban money transfers from the US to Somalia, citing welfare fraud",
+   "text": "In a Sunday 27 December post Trump blamed Somali immigrants for looting welfare funds, offering no evidence in the reports read, and said an order would follow; an estimated 40–60% of Somali households rely on money sent from abroad, and a federal judge has already blocked Somali deportations until 8 January.",
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
+     "title": "Trump threatens US remittance ban to stop alleged Somali 'scammers'"
+    }
+   ],
+   "place": {
+    "lon": 45.3,
+    "lat": 2.05,
+    "label": "Mogadishu",
+    "span": 14,
+    "highlight": [
+     "Somalia"
+    ]
+   },
+   "published": "2026-12-27T22:08:00Z",
+   "updated": "2026-12-27T22:08:00Z"
+  },
+  {
    "id": "russia-brazil-swap-villar-cherkasov",
    "where": "Brazil / Russia",
    "region": "americas",
@@ -2995,35 +3178,6 @@
    ],
    "published": "2026-12-27T19:07:00Z",
    "updated": "2026-12-27T19:07:00Z"
-  },
-  {
-   "id": "caricom-offers-mediate-cuba-us",
-   "region": "americas",
-   "where": "Cuba",
-   "countries": [
-    "Cuba",
-    "United States of America"
-   ],
-   "title": "Caribbean bloc offers to mediate between Cuba and the US as fears of military action grow",
-   "text": "On Sunday 27 December CARICOM said it would act as an interlocutor to ease tensions and avert a confrontation if both governments agree; Guyana and Trinidad and Tobago, both US allies, did not endorse the statement.",
-   "links": [
-    {
-     "outlet": "Jamaica Observer",
-     "url": "https://www.jamaicaobserver.com/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us/",
-     "title": "Caricom offers to mediate between Cuba and the US"
-    }
-   ],
-   "place": {
-    "lon": -79.5,
-    "lat": 21.8,
-    "label": "Cuba",
-    "span": 14,
-    "highlight": [
-     "Cuba"
-    ]
-   },
-   "published": "2026-12-27T18:08:00Z",
-   "updated": "2026-12-27T18:08:00Z"
   },
   {
    "id": "fico-flies-to-moscow-putin-talks",
@@ -3272,39 +3426,6 @@
     "span": 30,
     "highlight": [
      "United States of America"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "us-sea-base-off-cuba-las-tunas",
-   "region": "americas",
-   "where": "Cuba",
-   "countries": [
-    "Cuba"
-   ],
-   "title": "US sea base and warship sighted off eastern Cuba",
-   "text": "The expeditionary sea base USS Hershel \"Woody\" Williams and a combat ship were tracked off Puerto Padre, Las Tunas, the Pentagon declining to say why; Havanans describe one or two meals a day as fuel shortages bite.",
-   "links": [
-    {
-     "outlet": "CubaHeadlines",
-     "url": "https://www.cubaheadlines.com/articles/349087",
-     "title": "US floating base appears off Cuba's coast"
-    },
-    {
-     "outlet": "The Express Tribune (Reuters)",
-     "url": "https://tribune.com.pk/story/2647260/cuba-on-edge-as-rumours-of-potential-us-military-action-rattle-island?amp=1",
-     "title": "Cuba on edge as rumours of potential US military action rattle island"
-    }
-   ],
-   "place": {
-    "lon": -76.6,
-    "lat": 21.2,
-    "label": "Puerto Padre",
-    "span": 12,
-    "highlight": [
-     "Cuba"
     ]
    },
    "published": "2026-12-27T05:45:00Z",
@@ -3823,34 +3944,6 @@
    },
    "published": "2026-12-26T09:07:00Z",
    "updated": "2026-12-26T18:07:00Z"
-  },
-  {
-   "id": "libya-khalifa-haftar-hands-command-to-son-saddam",
-   "where": "Libya",
-   "region": "mena",
-   "title": "Haftar hands command of eastern Libya's army to his son Saddam",
-   "text": "Khalifa Haftar, 83, said on Thursday 24 December, in a speech for the 75th anniversary of Libyan independence, that he was handing command of the eastern-based forces to his son Saddam, 39, whom the eastern parliament named commander-in-chief earlier in the week. Tripoli's parliament rejected the move as unilateral and warned it could deepen divisions; the United States called it a chance to advance military unification.",
-   "countries": [
-    "Libya"
-   ],
-   "links": [
-    {
-     "outlet": "Dawn",
-     "url": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power",
-     "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power"
-    }
-   ],
-   "place": {
-    "lon": 20.07,
-    "lat": 32.12,
-    "label": "Benghazi",
-    "span": 9,
-    "highlight": [
-     "Libya"
-    ]
-   },
-   "published": "2026-12-26T10:07:00Z",
-   "updated": "2026-12-26T10:07:00Z"
   },
   {
    "id": "cote-divoire-court-suspends-pdci-activities",
@@ -4679,6 +4772,35 @@
   }
  ],
  "colombia": [
+  {
+   "id": "eln-silvana-reward-5000-million",
+   "region": "americas",
+   "where": "Catatumbo",
+   "title": "De la Espriella raises the reward for ELN figure 'Silvana' to 5,000 million pesos",
+   "text": "The reward for alias Silvana, whom the government calls a mass-mobilisation leader of the ELN's north-eastern front in Catatumbo, went from 2,000 million to 5,000 million pesos in under a day, the highest ever offered by a Colombian president; the government gave no details of the evidence against her.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/27/en-menos-de-24-horas-el-gobierno-elevo-a-5000-millones-la-recompensa-por-alias-silvana-cabecilla-del-eln-en-el-catatumbo/",
+     "lang": "Spanish",
+     "title": "In under 24 hours the government raised the reward for alias Silvana to 5,000 million"
+    }
+   ],
+   "place": {
+    "lon": -73.0,
+    "lat": 8.4,
+    "label": "Catatumbo",
+    "span": 6,
+    "highlight": [
+     "Colombia"
+    ],
+    "secondary": [
+     "Venezuela"
+    ]
+   },
+   "published": "2026-12-27T22:08:00Z",
+   "updated": "2026-12-27T22:08:00Z"
+  },
   {
    "id": "cauca-naya-road-bombing-de-la-espriella",
    "region": "americas",
