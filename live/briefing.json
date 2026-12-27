@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-27",
-  "updated": "2026-12-27T22:08:00Z"
+  "updated": "2026-12-27T23:08:00Z"
  },
  "stories": [
   {
@@ -2651,6 +2651,89 @@
    "whats_new": "On Wednesday 16 December the UN said about 340,000 people in Carrefour need urgent aid and launched a $60 million plan.",
    "published": "2026-12-27T02:07:00Z",
    "updated": "2026-12-27T02:07:00Z"
+  },
+  {
+   "id": "uzbekistan-winter-gas-shortage-power-cuts",
+   "kicker": "Central Asia · Uzbekistan energy",
+   "status": "Developing",
+   "title": "Uzbekistan's gas runs short in the cold: power cuts, queues at fuel stations and schools shut until 17 January",
+   "facts": [
+    "Uzbekistan, a gas-producing country, is short of gas in mid-winter. State figures show gas output fell 16% in the first ten months of 2026, to 29.9 billion cubic metres, and gas available at home fell 12%. Methane filling stations have cut their hours, drivers in Tashkent report queues of kilometres, and electricity is rationed by the hour, with homes cut off when industry's cuts are not enough. Residents say they heat with coal, firewood and, in one case, \"paper, plastic boxes\" in the stove.",
+    "The government extended the school and university winter break from two weeks to four, from 21 December to 17 January 2027; the Energy Ministry expects it to save 100 million kWh of electricity and 13 million cubic metres of gas, though officials have not tied the extension to the shortage in so many words. Gasoline exports are banned until 1 April 2027, gas exports were suspended in November and December, and Tashkent's thermal power plant went back to burning fuel oil on 16 December. On 23 December the head of the state oil and gas company, Abdugani Sanginov, was dismissed for \"shortcomings\"; the consumer protection agency is checking whether the company fixed prices or created shortages. The energy minister blames depleted fields; reporting also points to reduced Russian supplies."
+   ],
+   "views": [
+    {
+     "who": "Uzbek government:",
+     "view": "Blames depleting large gas fields and rising household use, and says local authorities put homes and social facilities first.",
+     "links": [
+      {
+       "outlet": "24.kg",
+       "url": "https://24.kg/article/bez-gaza-i-s-pereboyami-sveta-kak-uzbekistan-perezhivaet-energokrizis",
+       "lang": "Russian",
+       "title": "Without gas and with power cuts: how Uzbekistan is living through the energy crisis"
+      }
+     ]
+    },
+    {
+     "who": "RFE/RL:",
+     "view": "Links the shortage to falling domestic output and to cuts in Russian supply after Ukrainian drone attacks on refineries and Russian fuel export limits.",
+     "links": [
+      {
+       "outlet": "RFE/RL",
+       "url": "https://www.rferl.org/a/uzbekistan-fuel-shortages-declining-natural-gas-supplies/33927158.html",
+       "title": "Uzbekistan fuel shortages and declining natural gas supplies"
+      }
+     ]
+    },
+    {
+     "who": "Residents on social media and an economist, Otabek Bakirov:",
+     "view": "Residents say officials are out of touch with their suffering; Bakirov criticises the timing of the holiday extension and proposes fixed winter and summer breaks.",
+     "links": [
+      {
+       "outlet": "Times of Central Asia",
+       "url": "https://timesca.com/uzbekistan-gas-shortage-winter-holidays-schools/",
+       "title": "Uzbekistan doubles winter school holidays amid gas shortages"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "RFE/RL",
+     "url": "https://www.rferl.org/a/uzbekistan-fuel-shortages-declining-natural-gas-supplies/33927158.html",
+     "title": "Uzbekistan fuel shortages and declining natural gas supplies"
+    },
+    {
+     "outlet": "Times of Central Asia",
+     "url": "https://timesca.com/uzbekistan-gas-shortage-winter-holidays-schools/",
+     "title": "Uzbekistan doubles winter school holidays amid gas shortages"
+    },
+    {
+     "outlet": "24.kg",
+     "url": "https://24.kg/article/bez-gaza-i-s-pereboyami-sveta-kak-uzbekistan-perezhivaet-energokrizis",
+     "lang": "Russian",
+     "title": "Without gas and with power cuts: how Uzbekistan is living through the energy crisis"
+    }
+   ],
+   "place": {
+    "lon": 66.9,
+    "lat": 41.3,
+    "label": "Uzbekistan",
+    "span": 14,
+    "highlight": [
+     "Uzbekistan"
+    ],
+    "secondary": [
+     "Kazakhstan",
+     "Kyrgyzstan"
+    ]
+   },
+   "region": "asia",
+   "score": 15,
+   "whats_new": "On Wednesday 23 December Uzbekistan dismissed the head of its state oil and gas company as shortages of gas and electricity deepened in the cold.",
+   "published": "2026-12-27T23:07:00Z",
+   "updated": "2026-12-27T23:07:00Z",
+   "no_photo": "No freely licensed photo of the shortage or of the affected places was found."
   }
  ],
  "missing": [
@@ -2918,32 +3001,6 @@
      "Argentina"
     ]
    }
-  },
-  {
-   "id": "ghana-electricity-water-tariffs-january",
-   "field": "Cost of living",
-   "where": "Ghana · Accra",
-   "title": "Ghana raises electricity 3.8% and water 2.35% from 1 January",
-   "text": "The Public Utilities Regulatory Commission announced on 22 December that household electricity tariffs rise 3.80% and water 2.35% from 1 January 2027, citing a 3.56% fall of the cedi against the dollar and higher inflation assumptions; it said cheaper gas partly offset the cost. Ghanaian commentators and unions say the rises come while power and water supply remain unreliable.",
-   "links": [
-    {
-     "outlet": "Graphic Online",
-     "url": "https://www.graphic.com.gh/news/general-news/ghana-news-utility-tariffs-up-in-9-days-3-80-for-electricity-2-35-for-water.html",
-     "title": "Utility tariffs up in 9 days: 3.80% for electricity, 2.35% for water"
-    }
-   ],
-   "place": {
-    "lon": -0.19,
-    "lat": 5.6,
-    "label": "Accra",
-    "span": 8,
-    "highlight": [
-     "Ghana"
-    ]
-   },
-   "region": "africa",
-   "published": "2026-12-26T11:07:00Z",
-   "updated": "2026-12-26T11:07:00Z"
   }
  ],
  "science": [
