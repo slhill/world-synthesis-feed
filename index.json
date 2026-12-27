@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T05:41:04Z",
+ "updated": "2026-12-27T05:45:28Z",
  "editions": [
+  {
+   "date": "2026-12-27",
+   "date_long": "Sunday 27 December 2026",
+   "headlines": [
+    "Sudan calls RSF attack from Ethiopia a 'declaration of war'",
+    "Israel kills Hezbollah's military chief; Beirut airport shut",
+    "Christmas handout crushes kill nearly 40 in Nigeria"
+   ],
+   "json": "2026-12-27/briefing.json",
+   "pdf": "2026-12-27/World Synthesis 2026-12-27.pdf"
+  },
   {
    "date": "2026-12-26",
    "date_long": "Saturday 26 December 2026",
@@ -170,12 +181,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-27T03:39:00Z",
-  "stories": 23,
+  "updated": "2026-12-27T05:45:00Z",
+  "stories": 25,
   "headlines": [
-   "Russian missiles kill one in Kyiv an hour after the Christmas truce ends, cutting water and heat",
-   "Paraguay declares a climate catastrophe as El Niño rains kill hundreds across South America",
-   "Peru mudslide on the Interoceánica highway kills 64, with about 60 still missing"
+   "Sudan calls RSF attack from Ethiopia a 'declaration of war'; Addis Ababa denies role",
+   "Hezbollah confirms Israel killed its military chief as supporters shut Beirut's airport road",
+   "Christmas food handouts end in two crushes that kill nearly 40 Nigerians"
   ]
  }
 }
