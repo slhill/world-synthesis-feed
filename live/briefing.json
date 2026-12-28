@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-28",
-  "updated": "2026-12-28T07:08:00Z"
+  "updated": "2026-12-28T08:07:00Z"
  },
  "stories": [
   {
@@ -233,14 +233,25 @@
    "score": 30,
    "kicker": "Americas · Cuba and the US",
    "status": "Developing",
-   "title": "Trump says the US has a chance to 'liberate Cuba' as tanker planes gather in Florida",
-   "dek": "Pressure on Havana has turned from blockade to open talk of force.",
-   "whats_new": "On Sunday 27 December Trump said Cuba is building missiles and drones and that the US has \"the opportunity to free Cuba\"; lawmakers of both parties warned him against a strike.",
+   "title": "US strikes a military site and shipyard in Havana, Trump says, and warns Cuba against replying",
+   "dek": "Washington says it destroyed Cuba's drone and missile programme; Havana has not yet given its account.",
+   "whats_new": "On Monday 28 December Trump said US forces carried out a \"precision strike\" on a military facility and a naval shipyard in the port of Havana; no casualty figures or Cuban response had been reported.",
    "facts": [
-    "President Donald Trump told Fox News on Sunday 27 December that Cuba is building drones and missiles and that the US has an opportunity to \"liberate\" the island; he gave no evidence and said he would decide within weeks whether force is needed. About twenty US tanker aircraft moved to Florida over the weekend and a US amphibious base ship has been seen off eastern Cuba; the Pentagon calls it training near Guantánamo.",
-    "President Miguel Díaz-Canel says Cuba \"does not want war but does not fear it\" and has kept defences on alert through 1 January. Democrats and some Republicans say a strike needs Congress. Caricom offered to mediate; Havana refused."
+    "President Donald Trump said on Monday 28 December that US forces, through Southern Command, carried out a \"precision strike\" on a military facility and a naval shipyard in the port of Havana, to \"eliminate\" what he called Cuba's offensive drone and missile programme. He wrote that all offensive weapons there, \"numerous\", were destroyed, and warned of a harsher attack if President Miguel Díaz-Canel's government responds militarily. He gave no evidence for the programme; no casualty or damage figures and no Cuban statement had been reported by mid-morning.",
+    "The strike follows weeks of threats. On Sunday 27 December Trump told Fox News the US had an opportunity to \"liberate\" Cuba; about twenty US tanker aircraft moved to Florida and a US amphibious ship was seen off eastern Cuba, which the Pentagon called training near Guantánamo. Díaz-Canel had said Cuba \"does not want war but does not fear it\", and Democrats and some Republicans said a strike needs Congress. Caricom offered to mediate; Havana refused."
    ],
    "views": [
+    {
+     "who": "US president (Trump, on Truth Social):",
+     "view": "says the strike destroyed Cuba's drone and missile programme, which he says could threaten US territory, and threatens more if Havana replies.",
+     "links": [
+      {
+       "outlet": "The Week",
+       "url": "https://www.theweek.in/news/world/2026/12/28/us-launches-precision-strikes-against-alleged-cuban-drone-facilities-all-offensive-weapons-eliminated.html",
+       "title": "US launches precision strikes against alleged Cuban drone facilities"
+      }
+     ]
+    },
     {
      "who": "US president (Trump, via Fox News):",
      "view": "Cuba's alleged weapons make it a danger the US \"should never\" accept; he leaves force open.",
@@ -321,14 +332,24 @@
    "contrast": [
     {
      "who": "Trump",
-     "says": "Cuba is building missiles and drones; the US has a chance to free it"
+     "says": "A strike destroyed Cuba's offensive drones and missiles"
     },
     {
      "who": "Cuba's government",
-     "says": "Cuba threatens no one; an attack would be illegal and will be resisted"
+     "says": "Had called any attack illegal and promised to resist; no reply yet"
     }
    ],
    "links": [
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+     "title": "US launched 'precision strike against Cuba,' Trump says"
+    },
+    {
+     "outlet": "The Week",
+     "url": "https://www.theweek.in/news/world/2026/12/28/us-launches-precision-strikes-against-alleged-cuban-drone-facilities-all-offensive-weapons-eliminated.html",
+     "title": "US launches precision strikes against alleged Cuban drone facilities"
+    },
     {
      "outlet": "CiberCuba",
      "url": "https://en.cibercuba.com/noticias/2026-12-27-u1-e135253-s27061-nid349297-tenemos-oportunidad-liberar-cuba-trump-revela",
@@ -344,11 +365,6 @@
      "url": "https://www.eltiempo.com/mundo/latinoamerica/estados-unidos-y-cuba-minuto-a-minuto-congresistas-advierten-a-donald-trump-contra-un-ataque-preventivo-a-la-isla-sin-autorizacion-del-congreso-3612085",
      "title": "United States and Cuba, minute by minute: lawmakers warn Trump against a pre-emptive attack",
      "lang": "Spanish"
-    },
-    {
-     "outlet": "Jamaica Observer",
-     "url": "https://www.jamaicaobserver.com/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us/",
-     "title": "Caricom offers to mediate between Cuba and the US"
     }
    ],
    "place": {
@@ -386,6 +402,10 @@
     {
      "date": "27 Dec",
      "text": "Trump: a chance to 'liberate Cuba'"
+    },
+    {
+     "date": "28 Dec",
+     "text": "Trump announces strike on Havana port"
     }
    ],
    "no_photo": "A warship or aircraft photo from elsewhere would not show what is happening off Cuba.",
@@ -400,11 +420,22 @@
     }
    ],
    "published": "2026-12-27T22:08:00Z",
-   "updated": "2026-12-28T05:35:00Z",
+   "updated": "2026-12-28T08:07:00Z",
    "updates": [
+    {
+     "time": "2026-12-28T05:35:00Z",
+     "text": "On Sunday 27 December Trump said Cuba is building missiles and drones and that the US has \"the opportunity to free Cuba\"; lawmakers of both parties warned him against a strike."
+    },
     {
      "time": "2026-12-27T22:08:00Z",
      "text": "On Sunday 27 December Trump said Cuba is building missiles and drones and that the US has \"the opportunity to free Cuba\"; Caribbean states offered to mediate."
+    }
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "all offensive weapons there, \"numerous\", were destroyed",
+     "note": "Only Trump has said so; no independent check, casualty count or Cuban account had been reported."
     }
    ]
   },
