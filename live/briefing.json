@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-28",
-  "updated": "2026-12-28T17:07:00Z"
+  "updated": "2026-12-28T18:07:00Z"
  },
  "stories": [
   {
@@ -2944,92 +2944,6 @@
    },
    "published": "2026-12-28T05:35:00Z",
    "updated": "2026-12-28T05:35:00Z"
-  },
-  {
-   "id": "malawi-poverty-falls-ultra-poor-rise",
-   "region": "africa",
-   "where": "Malawi",
-   "title": "Malawi's poverty rate falls, but more people sink into extreme poverty",
-   "text": "Malawi's sixth household survey, published this week, puts national poverty at 47.3%, down from 50.7%, while the share in ultra-poverty rose from about 20% to 24.3%. Only about 17% of the 1.2 million farmers meant to get subsidised fertiliser have redeemed their coupons, as a fuel black market pushes up costs.",
-   "why": "One of the world's poorest countries shows progress at the middle while its poorest fall further behind before the planting season.",
-   "evidence": "Led the Maravi Post's weekly review; no Reuters, AP, AFP or BBC coverage found.",
-   "links": [
-    {
-     "outlet": "Maravi Post",
-     "url": "https://www.maravipost.com/the-maravipost-week-in-review-fuel-crisis-police-shake-up-poverty-levels-dominate-malawis-headlines/",
-     "title": "Week in review: fuel crisis, police shake-up, poverty levels"
-    }
-   ],
-   "place": {
-    "lon": 34.3,
-    "lat": -13.5,
-    "label": "Malawi",
-    "span": 12,
-    "highlight": [
-     "Malawi"
-    ],
-    "secondary": [
-     "Mozambique",
-     "Zambia",
-     "Tanzania"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "pakistan-wheat-imports-farmers-protest",
-   "region": "asia",
-   "where": "Pakistan",
-   "title": "Pakistan orders wheat imports as farmers protest in burial shrouds",
-   "text": "A committee led by Deputy Prime Minister Ishaq Dar ordered wheat imports for 2026-27 and a crackdown on hoarding, while the Pakistan Kisan Ittehad says growers get Rs3,100 a maund for wheat that sells as flour for Rs8,500. Farmers, some wearing burial shrouds, threaten nationwide protests; the union expects sugarcane planting to fall 25% in 2027 and says food imports already cost $9bn.",
-   "why": "A food-importing country of 240 million is losing its own growers as flour prices stay high.",
-   "evidence": "Led the Express Tribune and Dawn business pages on 27 December; absent from international wires.",
-   "links": [
-    {
-     "outlet": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647554/govt-plans-wheat-imports-amid-protest",
-     "title": "Govt plans wheat imports amid protest"
-    }
-   ],
-   "place": {
-    "lon": 72.5,
-    "lat": 30.5,
-    "label": "Punjab, Pakistan",
-    "span": 14,
-    "highlight": [
-     "Pakistan"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "korle-bu-labs-shut-allied-health-dispute",
-   "region": "africa",
-   "where": "Ghana",
-   "title": "Ghana's biggest hospital shuts its laboratories in a staff dispute",
-   "text": "Allied health staff from 22 professions at Korle Bu Teaching Hospital in Accra shut laboratory and scan services before Christmas, demanding their own directorate and the return of their lab head; they say the 28-month dispute is not about pay. The hospital has more than 2,000 beds and over 400,000 patients a year.",
-   "why": "Tests and scans at West Africa's referral hospital are on hold.",
-   "evidence": "Covered by MyJoyOnline and Ghanaian radio; not found in Reuters, AFP, BBC or Al Jazeera English.",
-   "links": [
-    {
-     "outlet": "MyJoyOnline",
-     "url": "https://myjoyonline.com/korle-bu-allied-health-professionals-shut-down-laboratory-services-over-unresolved-demands",
-     "title": "Korle Bu allied health professionals shut down laboratory services"
-    }
-   ],
-   "place": {
-    "lon": -0.23,
-    "lat": 5.54,
-    "label": "Accra",
-    "span": 8,
-    "highlight": [
-     "Ghana"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
   }
  ],
  "business": [
@@ -3178,183 +3092,6 @@
     "secondary": [
      "Malaysia",
      "Indonesia"
-    ]
-   }
-  },
-  {
-   "id": "central-banks-2026-hikes-2027-split",
-   "region": "world",
-   "field": "Central banks",
-   "where": "Global",
-   "title": "Central banks raised rates together in 2026; markets see a split in 2027",
-   "text": "The Bank of Japan ended the year at 1.5%, a 31-year high, and the ECB at 2.75%; the SNB held at 0%. Futures price an 85% chance of a Fed rise in January.",
-   "chart": {
-    "title": "Policy rates, end of 2026 (%)",
-    "bars": [
-     {
-      "label": "RBA",
-      "value": 4.85
-     },
-     {
-      "label": "Bank of England",
-      "value": 4.0
-     },
-     {
-      "label": "ECB",
-      "value": 2.75
-     },
-     {
-      "label": "Bank of Japan",
-      "value": 1.5
-     },
-     {
-      "label": "SNB",
-      "value": 0.0,
-      "highlight": true
-     }
-    ],
-    "source": "Source: Reuters (via Euronext), 18 Dec"
-   },
-   "links": [
-    {
-     "outlet": "Reuters (via Euronext)",
-     "url": "https://live.euronext.com/en/financial-news/most-major-central-banks-hiked-unison-year-2027-looks-different",
-     "title": "Most major central banks hiked in unison this year; 2027 looks different"
-    },
-    {
-     "outlet": "USAGOLD",
-     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/",
-     "title": "Daily precious metals report, 24 December"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": -0.13,
-    "lat": 51.51,
-    "label": "London",
-    "span": 40,
-    "highlight": []
-   }
-  },
-  {
-   "id": "oil-steadies-91-christmas-eve",
-   "region": "world",
-   "field": "Commodities",
-   "where": "Global",
-   "title": "Oil ends the Christmas week near $91 as Gulf exports recover",
-   "text": "Brent settled at $90.80 on 24 December after peaking near $94 on tanker attacks, as Gulf exports neared pre-war levels.",
-   "links": [
-    {
-     "outlet": "Reuters (via Euronext)",
-     "url": "https://live.euronext.com/en/financial-news/oil-steadies-trump-eases-iran-fears-amid-tanker-attacks",
-     "title": "Oil steadies as Trump eases Iran fears amid tanker attacks"
-    },
-    {
-     "outlet": "OilPrice.com",
-     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.amp.html",
-     "title": "Brent surges to $94 in pre-Christmas rally"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": 50.0,
-    "lat": 27.0,
-    "label": "Persian Gulf",
-    "span": 30,
-    "highlight": []
-   }
-  },
-  {
-   "id": "smi-christmas-rally-franc",
-   "region": "home",
-   "field": "Swiss economy",
-   "where": "Switzerland",
-   "title": "Swiss shares end the year's trading week with a Christmas rally",
-   "text": "The SMI rose 1.1% to 15,091 before the holiday, led by Roche and Holcim; the franc held near 0.924 per euro.",
-   "links": [
-    {
-     "outlet": "Finanznachrichten (Dow Jones)",
-     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70461087-aktien-schweiz-von-weihnachtsrally-befeuert-015.htm",
-     "lang": "German",
-     "title": "Swiss shares fuelled by Christmas rally"
-    },
-    {
-     "outlet": "InvestingCube",
-     "url": "https://www.investingcube.com/forex/eur-chf-trades-lower-on-franc-demand-potential-ecb-jan-rate-pause/",
-     "title": "EUR/CHF trades lower on franc demand"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": 8.54,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
-  },
-  {
-   "id": "colombia-peso-2027-forecasts",
-   "region": "americas",
-   "field": "Emerging markets",
-   "where": "Colombia",
-   "title": "Analysts expect the Colombian peso to weaken in 2027",
-   "text": "After gaining 7.7% this year to about 3,387 per dollar, the peso is seen near 3,690–3,700 by end-2027 by Deloitte and Corficolombiana, citing election risk.",
-   "links": [
-    {
-     "outlet": "Portafolio",
-     "url": "https://www.portafolio.co/economia/como-terminara-el-dolar-en-colombia-en-2026-estas-son-las-proyecciones-de-los-analistas-para-el-cierre-del-ano-508995",
-     "lang": "Spanish",
-     "title": "How the dollar will end 2026 in Colombia"
-    },
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/24/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-24-de-diciembre/",
-     "lang": "Spanish",
-     "title": "Dollar closing price, 24 December"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": -74.07,
-    "lat": 4.71,
-    "label": "Bogotá",
-    "span": 12,
-    "highlight": [
-     "Colombia"
-    ]
-   }
-  },
-  {
-   "id": "argentina-expected-salaries-lag-inflation",
-   "region": "americas",
-   "field": "Wages",
-   "where": "Argentina",
-   "title": "Argentine job-seekers' pay expectations fall 16 points behind inflation",
-   "text": "Salaries sought on the Bumeran site rose 16.1% in a year to November, to 2.09 million pesos, against 31.9% inflation.",
-   "links": [
-    {
-     "outlet": "Perfil",
-     "url": "https://www.perfil.com/economia/el-salario-pretendido-por-los-argentinos-quedo-158-puntos-por-debajo-de-la-inflacion-en-2026-avU6m8y7FH7O",
-     "lang": "Spanish",
-     "title": "Expected salaries 15.8 points below inflation in 2026"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": -58.38,
-    "lat": -34.6,
-    "label": "Buenos Aires",
-    "span": 20,
-    "highlight": [
-     "Argentina"
     ]
    }
   }
@@ -3539,145 +3276,6 @@
    }
   },
   {
-   "id": "helveticosaurus-skull-rebuilt-zurich",
-   "region": "home",
-   "field": "Palaeontology",
-   "where": "Switzerland · University of Zurich",
-   "title": "A Swiss Triassic reptile had lips, not jutting teeth",
-   "text": "3D scans of the 242-million-year-old marine reptile from Monte San Giorgio more than doubled the skull bones identified. Peer-reviewed, *Earth and Environmental Science Transactions of the Royal Society of Edinburgh*.",
-   "links": [
-    {
-     "outlet": "Sci.News",
-     "url": "https://www.sci.news/paleontology/helveticosaurus-zollingeri-15289.html",
-     "title": "Helveticosaurus zollingeri skull reconstructed"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": 8.55,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
-  },
-  {
-   "id": "jilin-superconductor-near-zero-celsius",
-   "region": "asia",
-   "field": "Physics",
-   "where": "China · Jilin University",
-   "title": "Chinese team reports superconductivity near 0°C, under crushing pressure",
-   "text": "A lanthanum-scandium hydride lost all resistance at about -3°C (record was -23°C), but only at about 2 million atmospheres. Reported by state broadcaster CGTN as two *Nature* papers; not yet replicated.",
-   "links": [
-    {
-     "outlet": "CGTN (state)",
-     "url": "https://news.cgtn.com/news/2026-12-19/Chinese-team-sets-superconductivity-temperature-record-near-0-C-1T0jdQ6sAsE/share_amp.html",
-     "title": "Chinese team sets superconductivity temperature record near 0°C"
-    }
-   ],
-   "stats": [
-    {
-     "value": "-3°C",
-     "label": "new record"
-    },
-    {
-     "value": "-23°C",
-     "label": "previous record"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": 125.32,
-    "lat": 43.88,
-    "label": "Changchun",
-    "span": 20,
-    "highlight": [
-     "China"
-    ]
-   }
-  },
-  {
-   "id": "met-office-2027-hottest-year-forecast",
-   "region": "world",
-   "field": "Climate",
-   "where": "United Kingdom · Met Office",
-   "title": "Met Office forecasts 2027 as the hottest year on record",
-   "text": "El Niño on top of human-caused warming should push the global average 1.58–1.82°C above pre-industrial levels. A forecast, not a measurement. The 2026 Arctic Report Card, produced without US funding for the first time, finds the Arctic Pacific is the first \"extremely corrosive\" ocean basin.",
-   "links": [
-    {
-     "outlet": "Carbon Brief",
-     "url": "https://www.carbonbrief.org/cited-22-december-2026-arctic-report-card-record-heat-in-2027-science-highlights-of-2026",
-     "title": "Cited, 22 December 2026"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": -3.47,
-    "lat": 50.72,
-    "label": "Exeter",
-    "span": 12,
-    "highlight": [
-     "United Kingdom"
-    ]
-   }
-  },
-  {
-   "id": "brazil-indigenous-lands-store-carbon",
-   "region": "americas",
-   "field": "Climate · Forests",
-   "where": "Brazil",
-   "title": "Brazil's protected and Indigenous lands kept 2.6 billion tonnes of carbon",
-   "text": "Over 20 years they kept 2.6 billion tonnes more carbon in trees than similar unprotected land. Peer-reviewed, *Earth's Future*; a separate *PNAS* study finds moderate Amazon clearing raised local rain while large-scale loss cut it.",
-   "links": [
-    {
-     "outlet": "Carbon Brief",
-     "url": "https://www.carbonbrief.org/cited-22-december-2026-arctic-report-card-record-heat-in-2027-science-highlights-of-2026"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": -60.0,
-    "lat": -5.0,
-    "label": "Brazilian Amazon",
-    "span": 35,
-    "highlight": [
-     "Brazil"
-    ]
-   }
-  },
-  {
-   "id": "furapyrrodole-reverses-paralysis-mice",
-   "region": "asia",
-   "field": "Medicine",
-   "where": "Japan · Keio University, Chiba University",
-   "title": "Compound reverses MS-like paralysis in mice",
-   "text": "The molecule damps Notch signalling so mice regrow myelin and motor neurons, without older drugs' gut side effects. Peer-reviewed, *Advanced Science*; mice and cells only.",
-   "links": [
-    {
-     "outlet": "News of Bahrain",
-     "url": "https://www.newsofbahrain.com/en/article/experimental-compound-helps-reverse-paralysis-in-mice.md",
-     "title": "Experimental compound helps reverse paralysis in mice"
-    }
-   ],
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z",
-   "place": {
-    "lon": 140.1,
-    "lat": 35.6,
-    "label": "Chiba",
-    "span": 20,
-    "highlight": [
-     "Japan"
-    ]
-   }
-  },
-  {
    "id": "mieza-paradise-garden-mosaic",
    "region": "europe",
    "field": "Archaeology",
@@ -3715,6 +3313,42 @@
   }
  ],
  "roundup": [
+  {
+   "id": "gaza-death-toll-reaches-75000",
+   "region": "mena",
+   "where": "Gaza",
+   "countries": [
+    "Palestine"
+   ],
+   "title": "Gaza's death toll since October 2023 reaches 75,000, ministry says",
+   "text": "Gaza's Health Ministry put the toll at 75,000 dead and 176,810 wounded on Monday 28 December, and says Israeli fire has killed 1,850 people since the October 2025 ceasefire; Israel says it targets militants and answers violations. Among Monday's dead was Anwar Abu Rayala, a 42-year-old nurse shot northwest of Gaza City, according to a medical source at Al-Shifa hospital.",
+   "links": [
+    {
+     "outlet": "Arab News (AP)",
+     "url": "https://www.arabnews.com/middle-east/gaza-death-toll-reaches-75000-health-ministry-says-3018039",
+     "title": "Gaza death toll reaches 75,000, health ministry says"
+    },
+    {
+     "outlet": "Express Tribune (Anadolu)",
+     "url": "https://tribune.com.pk/story/2647848/gaza-death-toll-hits-75000-as-israeli-forces-kill-palestinian-nurse",
+     "title": "Gaza death toll hits 75,000 as Israeli forces kill Palestinian nurse"
+    }
+   ],
+   "place": {
+    "lon": 34.45,
+    "lat": 31.5,
+    "label": "Gaza",
+    "span": 6,
+    "highlight": [
+     "Palestine"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   },
+   "published": "2026-12-28T18:07:00Z",
+   "updated": "2026-12-28T18:07:00Z"
+  },
   {
    "id": "leverkusen-apartment-block-collapse-eleven-missing",
    "region": "europe",
@@ -4456,64 +4090,6 @@
    "updated": "2026-12-27T14:08:00Z"
   },
   {
-   "id": "us-ice-irs-addresses-47000-audit",
-   "region": "americas",
-   "where": "United States",
-   "countries": [
-    "United States of America"
-   ],
-   "title": "ICE got 47,000 addresses from the IRS despite security failures, audits find",
-   "text": "Federal audits reported on 22 December show the IRS gave immigration enforcement the addresses of about 46,965 people out of 1.28 million requested, and that no ICE office had taken charge of protecting the tax data; courts have barred further sharing.",
-   "links": [
-    {
-     "outlet": "La Nación",
-     "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/el-ice-envio-una-lista-al-irs-y-obtuvo-las-direcciones-de-casi-47000-personas-segun-revelacion-de-un-nid22122026/",
-     "lang": "Spanish",
-     "title": "ICE sent a list to the IRS and got almost 47,000 addresses"
-    }
-   ],
-   "place": {
-    "lon": -77.03,
-    "lat": 38.9,
-    "label": "Washington",
-    "span": 30,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "tabasco-262-migrants-truck",
-   "region": "americas",
-   "where": "Mexico",
-   "countries": [
-    "Mexico"
-   ],
-   "title": "262 migrants found packed in a lorry in Tabasco",
-   "text": "A driver has been charged after 262 migrants were found in a trailer in Huimanguillo, Tabasco, La Jornada reported on 25 December.",
-   "links": [
-    {
-     "outlet": "La Jornada",
-     "url": "https://www.jornada.com.mx/noticia/2026/12/25/politica/vinculan-a-proceso-a-sujeto-que-transportaba-en-un-tractocamion-a-260-migrantes-en-huimanguillo-tabasco",
-     "lang": "Spanish",
-     "title": "Man charged for carrying 260 migrants in a lorry in Huimanguillo"
-    }
-   ],
-   "place": {
-    "lon": -93.39,
-    "lat": 17.83,
-    "label": "Huimanguillo",
-    "span": 10,
-    "highlight": [
-     "Mexico"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
    "id": "ecuador-el-nino-rains-88-dead",
    "region": "americas",
    "where": "Ecuador",
@@ -4553,300 +4129,6 @@
    },
    "published": "2026-12-26T00:07:00Z",
    "updated": "2026-12-27T18:08:00Z"
-  },
-  {
-   "id": "poland-russian-drone-crashes-near-hrubieszow",
-   "region": "europe",
-   "where": "Poland",
-   "countries": [
-    "Poland"
-   ],
-   "title": "Russian drone crashes in Poland after 20 km in its airspace",
-   "text": "The drone crossed at 19:24 on Saturday and came down about 13 km south of Hrubieszów; the defence minister says Ukrainian jamming probably cut its flight short.",
-   "links": [
-    {
-     "outlet": "LIGA.net",
-     "url": "https://news.liga.net/en/politics/news/poland-intercepted-a-russian-reconnaissance-plane-and-then-a-drone-crashed-near-hrubieszow",
-     "title": "Poland intercepted a Russian reconnaissance plane, then a drone crashed near Hrubieszów"
-    }
-   ],
-   "place": {
-    "lon": 23.9,
-    "lat": 50.7,
-    "label": "Hrubieszów",
-    "span": 7,
-    "highlight": [
-     "Poland"
-    ],
-    "secondary": [
-     "Ukraine"
-    ]
-   },
-   "published": "2026-12-26T22:07:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "kyiv-north-korean-missiles-zelensky-warning",
-   "region": "europe",
-   "where": "Ukraine",
-   "countries": [
-    "Ukraine"
-   ],
-   "title": "Kyiv says North Korean missiles hit its power plant",
-   "text": "Ukraine says Russia used North Korean missiles on a Kyiv heat and power plant, and Zelensky warns Moscow is preparing another mass strike before the planned New Year pause. Attacks the same day killed two in Sloviansk and one in Zaporizhzhia.",
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
-     "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant"
-    }
-   ],
-   "place": {
-    "lon": 30.52,
-    "lat": 50.45,
-    "label": "Kyiv",
-    "span": 10,
-    "highlight": [
-     "Ukraine"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "kataib-hezbollah-threatens-us-embassy-baghdad",
-   "region": "mena",
-   "where": "Iraq",
-   "countries": [
-    "Iraq"
-   ],
-   "title": "Iraq on high alert as a militia threatens the US embassy",
-   "text": "Kataib Hezbollah told residents to keep 250 metres from the embassy and clients of the prime minister's bank to withdraw deposits after its commanders were arrested; Baghdad deployed forces across the capital.",
-   "links": [
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-     "title": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested"
-    }
-   ],
-   "place": {
-    "lon": 44.37,
-    "lat": 33.31,
-    "label": "Baghdad",
-    "span": 8,
-    "highlight": [
-     "Iraq"
-    ]
-   },
-   "published": "2026-12-26T15:07:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "gaza-strikes-kill-11-hamas-owewi",
-   "region": "mena",
-   "where": "Gaza",
-   "countries": [
-    "Palestine"
-   ],
-   "title": "Israeli strikes kill 11 in Gaza, including a West Bank Hamas leader",
-   "text": "Gaza's civil defence counted 11 dead on Saturday, among them a 12-year-old in Jabalia; Israel and Hamas confirmed the killing of Shakib Owewi, a member of the group's West Bank leadership.",
-   "links": [
-    {
-     "outlet": "Ouest-France (AFP)",
-     "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-11-morts-dont-un-enfant-a-gaza-mort-du-chef-militaire-du-hezbollah-aeroport-bloque-les-dernieres-infos-aac3717c-01a4-11f2-8655-5e6c9321deed",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": 34.45,
-    "lat": 31.5,
-    "label": "Gaza",
-    "span": 6,
-    "highlight": [
-     "Palestine"
-    ],
-    "secondary": [
-     "Israel"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "polisario-tindouf-convoy-protest",
-   "region": "mena",
-   "where": "Algeria · Western Sahara",
-   "countries": [
-    "Algeria",
-    "W. Sahara"
-   ],
-   "title": "Convoy protest exposes dissent in the Tindouf camps",
-   "text": "Dozens of vehicles drove through Rabouni against limits on movement before the Polisario Front's 17th congress in January; critics of the leadership were reportedly arrested.",
-   "links": [
-    {
-     "outlet": "APA News",
-     "url": "https://fr.apanews.net/society/tindouf-la-contestation-interne-au-polisario-sexprime-a-lapproche-de-son-17e-congres/",
-     "lang": "French",
-     "title": "Tindouf: internal dissent within Polisario ahead of its 17th congress"
-    }
-   ],
-   "place": {
-    "lon": -8.15,
-    "lat": 27.67,
-    "label": "Tindouf",
-    "span": 12,
-    "highlight": [
-     "Algeria"
-    ],
-    "secondary": [
-     "W. Sahara"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "south-sudan-warrap-helicopter-crash-15-dead",
-   "region": "africa",
-   "where": "South Sudan",
-   "countries": [
-    "S. Sudan"
-   ],
-   "title": "Army helicopter carrying wounded explodes, killing 15",
-   "text": "The helicopter blew up in Warrap state on Christmas Day after a partial repair at Romic airstrip; the army cites a technical fault and says it was not shot down.",
-   "links": [
-    {
-     "outlet": "Citizen Digital",
-     "url": "https://citizen.digital/article/military-helicopter-crash-in-s-sudan-kills-15-n396191",
-     "title": "Military helicopter crash in S. Sudan kills 15"
-    }
-   ],
-   "place": {
-    "lon": 28.4,
-    "lat": 8.0,
-    "label": "Warrap",
-    "span": 12,
-    "highlight": [
-     "S. Sudan"
-    ]
-   },
-   "published": "2026-12-26T16:08:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "korea-students-chief-justice-impeachment",
-   "region": "asia",
-   "where": "South Korea",
-   "countries": [
-    "South Korea"
-   ],
-   "title": "Student protests against the chief justice's impeachment reach 22 universities",
-   "text": "About 400 secondary pupils marched near the National Assembly on Sunday against the impeachment of Chief Justice Jo Hee-de; the Constitutional Court holds its first hearing on Tuesday.",
-   "links": [
-    {
-     "outlet": "The Korea Times (Yonhap)",
-     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261227/student-opposition-to-chief-justices-impeachment-spreads-to-22-universities-secondary-school-students-to-march",
-     "title": "Student opposition to chief justice's impeachment spreads to 22 universities"
-    }
-   ],
-   "place": {
-    "lon": 126.92,
-    "lat": 37.53,
-    "label": "Seoul",
-    "span": 8,
-    "highlight": [
-     "South Korea"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "japan-host-nation-support-57-percent",
-   "region": "asia",
-   "where": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "title": "Japan agrees to pay 57% more toward US troops",
-   "text": "Tokyo will pay up to ¥1.66 trillion over 2027-31, against ¥1.06 trillion before, plus up to ¥225 billion for a new US forces headquarters; Washington had reportedly asked for over ¥3 trillion. Talks have also begun on a timetable for returning the Futenma base.",
-   "links": [
-    {
-     "outlet": "SBS News",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909710",
-     "title": "Japan to raise host-nation support for US troops by 57%"
-    }
-   ],
-   "place": {
-    "lon": 139.69,
-    "lat": 35.69,
-    "label": "Tokyo",
-    "span": 14,
-    "highlight": [
-     "Japan"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "bengaluru-mysuru-expressway-crash-nine",
-   "region": "asia",
-   "where": "India",
-   "countries": [
-    "India"
-   ],
-   "title": "Nine pilgrims die in a crash on the Bengaluru–Mysuru expressway",
-   "text": "Their car hit a divider and a barrier near Ramanagara at about 1 am on Sunday as three Mysuru families returned from Tirupati; two children are critical, and police say the driver may have dozed off.",
-   "links": [
-    {
-     "outlet": "Telangana Today",
-     "url": "https://telanganatoday.com/nine-tirupati-devotees-killed-in-crash-on-bengaluru-mysuru-expressway",
-     "title": "Nine Tirupati devotees killed in crash on Bengaluru-Mysuru Expressway"
-    }
-   ],
-   "place": {
-    "lon": 77.28,
-    "lat": 12.72,
-    "label": "Ramanagara",
-    "span": 8,
-    "highlight": [
-     "India"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "myanmar-junta-mekong-summit-guilin",
-   "region": "asia",
-   "where": "Myanmar",
-   "countries": [
-    "Myanmar"
-   ],
-   "title": "Min Aung Hlaing heads to China for the Mekong summit",
-   "text": "Myanmar's military leader joins the Lancang-Mekong leaders' meeting in Guilin as his government opens peace conferences at home; its 36-hour Christmas ceasefire ran while air strikes continued, the exile outlet Irrawaddy reports.",
-   "links": [
-    {
-     "outlet": "The Irrawaddy",
-     "url": "https://www.irrawaddy.com/news/burma/min-aung-hlaing-to-visit-china-again-for-mekong-summit.html",
-     "title": "Min Aung Hlaing to visit China again for Mekong summit"
-    }
-   ],
-   "place": {
-    "lon": 96.1,
-    "lat": 19.75,
-    "label": "Naypyitaw",
-    "span": 14,
-    "highlight": [
-     "Myanmar"
-    ],
-    "secondary": [
-     "China"
-    ]
-   },
-   "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T05:45:00Z"
   }
  ],
  "swiss": [
