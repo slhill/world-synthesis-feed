@@ -428,6 +428,108 @@
    "whats_new": "On Wednesday 16 December the UN said about 340,000 people in Carrefour need urgent aid and launched a $60 million plan.",
    "published": "2026-12-27T02:07:00Z",
    "updated": "2026-12-27T02:07:00Z"
+  },
+  {
+   "id": "serbia-prva-iskra-blast-russian-drones-suspected",
+   "region": "europe",
+   "score": 26,
+   "kicker": "Europe · Serbia",
+   "status": "Developing",
+   "title": "Serbia shoots down a drone at the Prva Iskra plant, two weeks after a blast that killed 20",
+   "facts": [
+    "Serbian soldiers shot down a drone over the closed \"red zone\" around the Prva Iskra explosives plant in Barič, near Belgrade, on Saturday 26 December, according to Serbian media citing Pink TV; police searched the area for the device. Nobody has said who flew it or why, and the authorities had given no statement when this was written.",
+    "The plant, one of Europe's few makers of TNT, was wrecked by a chain of explosions on Saturday 12 December. Serbian authorities put the death toll at 20, with more than 1,700 injured, and thousands of residents were evacuated; some outlets still print lower tolls. The New York Times, citing Western officials, reported on 19 December that Russian military intelligence (GRU) was behind the blasts, and on 22 December that drones launched on Russia's orders may have caused them, adding that the evidence is preliminary and that it is not known who flew the drones.",
+    "Russia denies any part. Economic Development Minister Maxim Reshetnikov, who led a delegation to Belgrade, says Moscow had no motive because Serbia assured it that it did not export munitions to Ukraine, and the Kremlin calls the accusation \"completely empty\". Serbia has not named a cause; organised-crime prosecutors lead the inquiry and EU experts have joined it."
+   ],
+   "views": [
+    {
+     "who": "Kremlin and Russian ministers:",
+     "view": "reject the sabotage claim as empty, say Russia had no reason to hit Serbia and ask to join the investigation.",
+     "links": [
+      {
+       "outlet": "The Times of Israel (citing the NYT)",
+       "url": "https://www.timesofisrael.com/russian-ordered-drone-attack-likely-cause-of-deadly-serbia-factory-blast-nyt/amp/",
+       "title": "Russian-ordered drone attack likely cause of deadly Serbia factory blast"
+      }
+     ]
+    },
+    {
+     "who": "Ukrainian press (Kyiv Independent):",
+     "view": "treats the NYT report as evidence of a Russian campaign against Europe's explosives supply and notes the US had already blamed the GRU.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
+       "title": "Russia suspected of directing drones at Serbian defense plant ahead of deadly blast"
+      }
+     ]
+    },
+    {
+     "who": "Serbia's acting Interior Minister Ivica Dačić (via iStories):",
+     "view": "wants those responsible punished with the death penalty, which Serbia's constitution forbids, and has not blamed any state.",
+     "links": [
+      {
+       "outlet": "iStories",
+       "url": "https://istories.media/news/2026/12/22/ko-vzrivu-na-oboronnom-zavode-v-serbii-mogli-bit-prichastni-rossiiskie-bespilotniki/",
+       "title": "Russian drones may have been involved in the blast at a Serbian defence plant",
+       "lang": "Russian"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Times of Israel (citing the NYT)",
+     "url": "https://www.timesofisrael.com/russian-ordered-drone-attack-likely-cause-of-deadly-serbia-factory-blast-nyt/amp/",
+     "title": "Russian-ordered drone attack likely cause of deadly Serbia factory blast"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
+     "title": "Russia suspected of directing drones at Serbian defense plant ahead of deadly blast"
+    },
+    {
+     "outlet": "UNN",
+     "url": "https://unn.ua/en/news/in-serbia-the-military-shot-down-a-drone-near-an-explosives-factory-in-baric",
+     "title": "In Serbia, the military shot down a drone near an explosives factory in Baric"
+    },
+    {
+     "outlet": "iStories",
+     "url": "https://istories.media/news/2026/12/22/ko-vzrivu-na-oboronnom-zavode-v-serbii-mogli-bit-prichastni-rossiiskie-bespilotniki/",
+     "title": "Russian drones may have been involved in the blast at a Serbian defence plant",
+     "lang": "Russian"
+    }
+   ],
+   "place": {
+    "lon": 20.31,
+    "lat": 44.65,
+    "label": "Barič, near Belgrade",
+    "span": 8,
+    "highlight": [
+     "Serbia"
+    ]
+   },
+   "whats_new": "On Saturday 26 December Serbian soldiers shot down a drone over the closed zone around the Prva Iskra plant, two weeks after the blast.",
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "it is not known who flew the drones",
+     "note": "Western officials told the NYT the evidence is preliminary; Serbia has named no cause and Russia denies involvement."
+    }
+   ],
+   "contrast": [
+    {
+     "who": "Western officials (via NYT)",
+     "says": "Russian military intelligence likely sent drones against the plant"
+    },
+    {
+     "who": "Russia",
+     "says": "Rejects the claim as empty and says it had no motive"
+    }
+   ],
+   "no_photo": "No photograph of the plant after the blast with a free licence was found for this story.",
+   "published": "2026-12-27T10:07:00Z",
+   "updated": "2026-12-27T10:07:00Z"
   }
  ],
  "missing": [
