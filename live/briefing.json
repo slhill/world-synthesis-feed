@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-27",
-  "updated": "2026-12-27T23:08:00Z"
+  "updated": "2026-12-28T00:07:00Z"
  },
  "stories": [
   {
@@ -2826,6 +2826,40 @@
  ],
  "business": [
   {
+   "id": "trump-lets-chip-export-bill-become-law",
+   "region": "americas",
+   "field": "Trade",
+   "where": "United States",
+   "title": "Trump says he will not sign the chip export bill but will let it become law",
+   "text": "The US president said on Sunday 27 December he would not sign the bipartisan bill tightening exports of AI chips and chipmaking equipment to China, but would not block it; on 24 December he had said he would sign it. China's foreign ministry has said the law \"severely damages\" relations and promised countermeasures.",
+   "links": [
+    {
+     "outlet": "SCMP",
+     "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+     "title": "US Congress passes sweeping chip export controls targeting China, pending Trump's signature"
+    },
+    {
+     "outlet": "Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill",
+     "title": "Trump says will not veto US chip export control bill"
+    }
+   ],
+   "place": {
+    "lon": -77.04,
+    "lat": 38.9,
+    "label": "Washington",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": [
+     "China"
+    ]
+   },
+   "published": "2026-12-28T00:07:00Z",
+   "updated": "2026-12-28T00:07:00Z"
+  },
+  {
    "id": "central-banks-2026-hikes-2027-split",
    "region": "world",
    "field": "Central banks",
@@ -3176,6 +3210,43 @@
   }
  ],
  "roundup": [
+  {
+   "id": "finland-shoots-down-russian-kh-101-missile",
+   "region": "europe",
+   "where": "Finland",
+   "countries": [
+    "Finland",
+    "Russia"
+   ],
+   "title": "Finland shoots down a Russian cruise missile that strayed over its territory",
+   "text": "Finland's air force brought down a Russian Kh-101 cruise missile near Pyhäjärvi in Northern Ostrobothnia on 23 December, after it spent about 30 minutes in Finnish airspace; President Alexander Stubb said there was no sign it was a deliberate act against Finland. No damage or casualties were reported, and the Border Guard has opened an investigation.",
+   "links": [
+    {
+     "outlet": "United24 Media",
+     "url": "https://united24media.com/world/finland-shoots-down-russian-kh-101-cruise-missile-in-first-such-interception-since-1944-25562",
+     "title": "Finland shoots down Russian Kh-101 cruise missile in first such interception since 1944"
+    },
+    {
+     "outlet": "Liga.net",
+     "url": "https://news.liga.net/en/politics/news/in-finland-on-december-23-a-russian-kh-101-was-shot-down-stubb",
+     "title": "In Finland, on December 23, a Russian Kh-101 was shot down – Stubb"
+    }
+   ],
+   "place": {
+    "lon": 25.9,
+    "lat": 63.7,
+    "label": "Pyhäjärvi",
+    "span": 12,
+    "highlight": [
+     "Finland"
+    ],
+    "secondary": [
+     "Russia"
+    ]
+   },
+   "published": "2026-12-28T00:07:00Z",
+   "updated": "2026-12-28T00:07:00Z"
+  },
   {
    "id": "trump-orders-somalia-remittance-ban",
    "region": "americas",

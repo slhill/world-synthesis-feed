@@ -656,17 +656,6 @@
    "place.label": "Côte pacifique"
   }
  },
- "ghana-electricity-water-tariffs-january": {
-  "src": "d8c71ec0950c3b7a",
-  "text": {
-   "field": "Coût de la vie",
-   "where": "Ghana · Accra",
-   "title": "Le Ghana augmente l'électricité de 3,8 % et l'eau de 2,35 % dès le 1er janvier",
-   "text": "La Commission de régulation des services publics a annoncé le 22 décembre que les tarifs domestiques de l'électricité augmentent de 3,80 % et ceux de l'eau de 2,35 % à partir du 1er janvier 2027, invoquant une baisse de 3,56 % du cedi face au dollar et des hypothèses d'inflation plus élevées ; elle précise que la baisse du prix du gaz compense en partie le coût. Des commentateurs et des syndicats ghanéens estiment que ces hausses interviennent alors que l'approvisionnement en électricité et en eau reste peu fiable.",
-   "links.0.title": "Les tarifs des services publics augmentent dans 9 jours : 3,80 % pour l'électricité, 2,35 % pour l'eau",
-   "place.label": "Accra"
-  }
- },
  "peru-san-gaban-mudslide-64-dead-60-missing": {
   "src": "99c7e2b67b4a8e8c",
   "text": {
@@ -1805,6 +1794,29 @@
    "links.2.title": "Sans gaz et avec des coupures de courant : comment l'Ouzbékistan vit la crise énergétique",
    "place.label": "Ouzbékistan",
    "whats_new": "Le mercredi 23 décembre, l'Ouzbékistan a limogé le patron de sa compagnie publique de pétrole et de gaz alors que les pénuries de gaz et d'électricité s'aggravaient avec le froid."
+  }
+ },
+ "trump-lets-chip-export-bill-become-law": {
+  "src": "f873f430caaf9f13",
+  "text": {
+   "field": "Commerce",
+   "where": "États-Unis",
+   "title": "Trump dit qu'il ne signera pas la loi sur les exportations de puces, mais la laissera entrer en vigueur",
+   "text": "Le président américain a déclaré dimanche 27 décembre qu'il ne signerait pas le projet de loi bipartisan durcissant les exportations vers la Chine de puces d'IA et d'équipements pour les fabriquer, mais qu'il ne le bloquerait pas ; le 24 décembre, il avait dit qu'il le signerait. Le ministère chinois des Affaires étrangères affirme que la loi « nuit gravement » aux relations et promet des contre-mesures.",
+   "links.0.title": "Le Congrès américain adopte d'importants contrôles à l'exportation de puces visant la Chine, dans l'attente de la signature de Trump",
+   "links.1.title": "Trump dit qu'il n'opposera pas son veto au projet de loi sur le contrôle des exportations de puces",
+   "place.label": "Washington"
+  }
+ },
+ "finland-shoots-down-russian-kh-101-missile": {
+  "src": "61c0750d94ee9caa",
+  "text": {
+   "where": "Finlande",
+   "title": "La Finlande abat un missile de croisière russe égaré au-dessus de son territoire",
+   "text": "L'armée de l'air finlandaise a abattu le 23 décembre un missile de croisière russe Kh-101 près de Pyhäjärvi, en Ostrobotnie du Nord, après près de 30 minutes passées dans l'espace aérien finlandais ; le président Alexander Stubb affirme que rien n'indique un acte délibéré contre la Finlande. Aucun dégât ni victime n'a été signalé, et les gardes-frontières ont ouvert une enquête.",
+   "links.0.title": "La Finlande abat un missile de croisière russe Kh-101, première interception de ce type depuis 1944",
+   "links.1.title": "En Finlande, un Kh-101 russe a été abattu le 23 décembre, dit Stubb",
+   "place.label": "Pyhäjärvi"
   }
  }
 }
