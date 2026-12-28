@@ -347,6 +347,87 @@
     }
    ],
    "region": "europe"
+  },
+  {
+   "id": "haiti-carrefour-offensive-39000-flee",
+   "kicker": "Americas · Haiti",
+   "status": "Day 26",
+   "title": "Haiti's Carrefour offensive drives 39,000 from their homes as the UN says 340,000 need aid",
+   "facts": [
+    "Haitian police and troops sent by El Salvador, backed by a US private security firm, have been fighting the Ti Bois gang in Carrefour, a coastal commune of about half a million people west of Port-au-Prince, since 2 December. The UN humanitarian office estimates more than 39,000 people have fled and about 340,000 need urgent help; it has launched a $60 million plan aimed at 184,000 people.",
+    "Residents say they are paying gangs to be let out: a carpenter who walked four days told teleSUR he paid $150, and that hospitals and ambulances have stopped working. In mid-December the UN office called the response \"largely insufficient\", with no partner yet working on water, food security or cash aid. Human Rights Watch has warned of forced recruitment of the young by gangs."
+   ],
+   "views": [
+    {
+     "who": "Haitian authorities and the Gang Suppression Force (via Le Temps/AFP):",
+     "view": "the operation, speeded by 2,500 Salvadoran soldiers sent in late October, is retaking a commune gangs have held since 2024; police have announced a new operation with 16 armoured vehicles.",
+     "links": [
+      {
+       "outlet": "Le Temps",
+       "url": "https://www.letemps.ch/en/world/in-haiti-340-000-people-need-urgent-aid-says-the-un",
+       "title": "In Haiti, 340,000 people need urgent aid, says the UN"
+      }
+     ]
+    },
+    {
+     "who": "teleSUR (Venezuela-based, state-backed):",
+     "view": "presents the offensive as foreign-backed and blames it for the flight of civilians, warning that El Salvador's methods are being exported.",
+     "links": [
+      {
+       "outlet": "teleSUR",
+       "url": "https://www.telesurtv.net/haiti-carrefour-fuego-pandillas-ofensiva/",
+       "title": "Thousands of Haitians flee Carrefour amid gang crossfire and offensive",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Human Rights Watch (via Al Jazeera):",
+     "view": "people should not have to risk their lives to reach safety, and authorities must protect residents from renewed forced recruitment.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege",
+       "title": "Battle against armed gangs leaves Haitian neighbourhood under siege"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Le Temps",
+     "url": "https://www.letemps.ch/en/world/in-haiti-340-000-people-need-urgent-aid-says-the-un",
+     "title": "In Haiti, 340,000 people need urgent aid, says the UN"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege",
+     "title": "Battle against armed gangs leaves Haitian neighbourhood under siege"
+    },
+    {
+     "outlet": "teleSUR",
+     "url": "https://www.telesurtv.net/haiti-carrefour-fuego-pandillas-ofensiva/",
+     "title": "Thousands of Haitians flee Carrefour amid gang crossfire and offensive",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -72.4,
+    "lat": 18.54,
+    "label": "Carrefour",
+    "span": 7,
+    "highlight": [
+     "Haiti"
+    ],
+    "secondary": [
+     "Dominican Rep."
+    ]
+   },
+   "region": "americas",
+   "score": 14,
+   "whats_new": "On Wednesday 16 December the UN said about 340,000 people in Carrefour need urgent aid and launched a $60 million plan.",
+   "published": "2026-12-27T02:07:00Z",
+   "updated": "2026-12-27T02:07:00Z"
   }
  ],
  "missing": []
