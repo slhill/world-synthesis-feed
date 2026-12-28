@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-28",
-  "updated": "2026-12-28T19:08:00Z"
+  "updated": "2026-12-28T20:07:00Z"
  },
  "stories": [
   {
@@ -1703,11 +1703,11 @@
    "region": "asia",
    "score": 23,
    "kicker": "Asia · Kashmir",
-   "status": "New",
-   "title": "Avalanches, falling rock and snow kill at least 10 across Kashmir and Ladakh",
+   "status": "Developing",
+   "title": "Avalanches and heavy snow kill at least 18 across Kashmir and Ladakh, four of them soldiers",
    "facts": [
-    "An avalanche struck Angaikote village in Gurez, near the Line of Control, on Friday and Saturday, killing three people, with a girl missing; another at Minamarg on the Leh–Kargil highway killed two and left six missing. On the Jammu–Srinagar highway near Banihal a falling boulder crushed a car, killing four tourists from Odisha. Srinagar's flights were cancelled on Saturday 26 December and the air force flew out more than 200 stranded people. A 62-year-old woman died in Bandipora when heavy snow fell from a roof, which brings the toll to at least 10 by Anadolu's count; Ladakh police rescued 63 people near Minamarg, and several are still missing.",
-    "Sonamarg received about four feet of snow in 24 hours, and more is forecast until 28 December, at the start of Chillai Kalan, Kashmir's harshest 40 days. Across the Line of Control the same storms closed the Karakoram Highway to China, and a landslide near Skardu killed two."
+    "At least 18 people have died since Saturday 26 December in avalanches, falling rock and snow across Indian-administered Kashmir and Ladakh, Indian outlets report, and one local outlet counts 19. Four soldiers were killed when an avalanche hit a forward post in the Machil sector of Kupwara district near the Line of Control. Five died at Tulail in Gurez, two at Minamarg on the Leh–Kargil road, and four tourists from Odisha were crushed by a boulder near Banihal; sources differ on how many are still missing, between four and six, among them a seven-year-old girl in Gurez.",
+    "Police, the army and the Border Roads Organisation have brought out about 200 stranded tourists at Sonamarg, and about 80 people are waiting near Minamarg to be moved toward Drass. Bandipora officials are preparing air-drops for 10 snowbound Gurez villages once the weather allows. A cold wave is forecast until 2 January, with a new wet spell on 3–4 January. Across the Line of Control the same storms closed the Karakoram Highway to China, and a landslide near Skardu killed two."
    ],
    "views": [
     {
@@ -1763,6 +1763,16 @@
      "outlet": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/asia-pacific/avalanche-and-landslides-kills-ten-in-kashmir-amid-heavy-snowfall/4172430",
      "title": "Avalanche and landslides kill ten in Kashmir amid heavy snowfall"
+    },
+    {
+     "outlet": "Kashmir Life",
+     "url": "https://kashmirlife.net/in-48-hours-snow-fury-claims-19-lives-across-jammu-kashmir-6-missing-467642/",
+     "title": "In 48 hours, snow fury claims 19 lives across Jammu Kashmir; 6 missing"
+    },
+    {
+     "outlet": "World Today Journal",
+     "url": "https://world-today-journal.com/death-toll-rises-18-avalanches-four-soldiers-bodies-found/",
+     "title": "J&K death toll rises to 18 after avalanches as four soldiers' bodies found"
     }
    ],
    "place": {
@@ -1786,11 +1796,11 @@
    },
    "stats": [
     {
-     "value": "10+",
+     "value": "18+",
      "label": "dead in Kashmir and Ladakh"
     },
     {
-     "value": "7",
+     "value": "4–6",
      "label": "missing"
     },
     {
@@ -1814,6 +1824,10 @@
     {
      "date": "26 Dec",
      "text": "Nine dead; Srinagar flights cancelled"
+    },
+    {
+     "date": "28 Dec",
+     "text": "Four soldiers' bodies found; toll at least 18"
     }
    ],
    "image": {
@@ -1822,7 +1836,8 @@
     "credit": "Photo: Zahid samoon / Wikimedia Commons, CC BY 3.0"
    },
    "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-27T18:08:00Z"
+   "updated": "2026-12-28T20:07:00Z",
+   "whats_new": "On Monday 28 December, the bodies of four soldiers were recovered from an avalanche in Kupwara, taking the toll across Kashmir and Ladakh to at least 18."
   },
   {
    "id": "paraguay-climate-catastrophe-river-record",
@@ -3313,6 +3328,39 @@
   }
  ],
  "roundup": [
+  {
+   "id": "libya-saddam-haftar-takes-command-east",
+   "region": "mena",
+   "where": "Libya",
+   "countries": [
+    "Libya"
+   ],
+   "title": "Haftar's son takes command of eastern Libya's army as Tripoli's parliament rejects the move",
+   "text": "Khalifa Haftar, 83, handed command of the eastern-based Libyan National Army to his son Saddam in a speech on Thursday 24 December, after the eastern parliament named him commander-in-chief; he was due to be sworn in on Monday 28 December. Tripoli's parliament calls the appointment unilateral and a threat to efforts to unify the army, while the US says it is an opportunity for military unification.",
+   "links": [
+    {
+     "outlet": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power",
+     "title": "Libya's Khalifa Haftar formally hands command to son"
+    },
+    {
+     "outlet": "The National",
+     "url": "https://thenationalnews.com/news/mena/2026/12/21/saddam-haftar-replaces-father-as-eastern-libyas-army-chief",
+     "title": "Saddam Haftar replaces father as eastern Libya's army chief"
+    }
+   ],
+   "place": {
+    "lon": 20.07,
+    "lat": 32.12,
+    "label": "Benghazi",
+    "span": 14,
+    "highlight": [
+     "Libya"
+    ]
+   },
+   "published": "2026-12-28T20:07:00Z",
+   "updated": "2026-12-28T20:07:00Z"
+  },
   {
    "id": "gaza-death-toll-reaches-75000",
    "region": "mena",
