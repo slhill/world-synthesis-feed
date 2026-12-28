@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-28",
-  "updated": "2026-12-28T05:36:00Z"
+  "updated": "2026-12-28T06:07:00Z"
  },
  "stories": [
   {
@@ -16,9 +16,10 @@
    "status": "Developing",
    "title": "Hasina heads for the Indian border as Dhaka vows to arrest her",
    "dek": "A former leader sentenced to death tests whether Dhaka can stop her return without bloodshed.",
-   "whats_new": "On Monday morning 28 December the Awami League said Sheikh Hasina had reached Kolkata and was travelling to the Petrapole crossing; Bangladesh blocked the Benapole checkpoint with lorries and deployed the army in Jashore.",
+   "whats_new": "On Monday 28 December the Awami League said Bangladeshi border guards opened fire on its marchers at Kalna Bridge in Narail, killing at least seven; no official count or response had been reported, as Hasina's convoy headed for Petrapole.",
    "facts": [
     "Sheikh Hasina, Bangladesh's former prime minister, set out for the border on Monday 28 December, her banned Awami League says: it reports that she landed in Kolkata and is travelling in a convoy to the Petrapole crossing with hundreds of supporters. India had not confirmed her presence by mid-morning. Hasina, 79, has lived in India since August 2024 and was sentenced to death in absentia in 2025.",
+    "The Awami League says Border Guard Bangladesh fired on thousands of its supporters marching to Benapole at Kalna Bridge, between Gopalganj and Narail, and that at least seven were killed; a UK-based activist who streamed the scene puts the injured above 100. No hospital, police or government confirmation had been reported, and the party's figures are unchecked.",
     "Dhaka says she can return only by extradition and will be arrested if she crosses. Both countries have closed the crossing, lorries block the approach to Benapole, the army is deployed in Jashore, and buses, trains and Padma bridge traffic are halted, cutting off about 22 districts. Three crude bombs went off on the Bangladeshi side, Reuters reports; a man was shot dead in Faridpur on 26 December and a police officer killed by bombs in Jashore on 27 December."
    ],
    "views": [
@@ -78,6 +79,17 @@
        "lang": "Hindi"
       }
      ]
+    },
+    {
+     "who": "Awami League (via Indian press):",
+     "view": "calls the shooting 'state-sponsored terrorism' and demands an impartial inquiry; reports note some marchers carried sticks.",
+     "links": [
+      {
+       "outlet": "ANI",
+       "url": "https://www.aninews.in/news/world/asia/state-sponsored-terrorism-awami-league-alleges-bgb-firing-in-narail-kalna-bridge-ahead-of-hasinas-planned-return20261228075126/",
+       "title": "Awami League alleges BGB firing in Narail, Kalna Bridge ahead of Hasina's planned return"
+      }
+     ]
     }
    ],
    "contrast": [
@@ -95,6 +107,11 @@
      "kind": "unknown",
      "words": "she landed in Kolkata",
      "note": "Only the Awami League said so; India's government and West Bengal had not confirmed it by mid-morning."
+    },
+    {
+     "kind": "disputed",
+     "words": "at least seven were killed",
+     "note": "Only the Awami League and an activist who streamed the scene say so; the government, border guards and hospitals had given no figure."
     }
    ],
    "links": [
@@ -122,6 +139,11 @@
      "outlet": "World Today Journal (Yonhap, Reuters)",
      "url": "https://world-today-journal.com/sheikh-hasina-moves-toward-bangladesh-border-defying-arrest-warning/",
      "title": "Sheikh Hasina moves toward Bangladesh border defying arrest warning"
+    },
+    {
+     "outlet": "NKTV",
+     "url": "https://www.nktv.in/bangladesh-on-edge-ahead-of-hasinas-expected-return-7-awami-league-activists-killed-in-alleged-bgb-firing-at-kalna-bridge-party-claims-higher-death-toll/",
+     "title": "7 Awami League activists killed in alleged BGB firing at Kalna Bridge, party claims"
     }
    ],
    "place": {
@@ -189,8 +211,12 @@
     "credit": "Photo: Diego Tirira / Wikimedia Commons, CC BY-SA 2.0"
    },
    "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-28T05:35:00Z",
+   "updated": "2026-12-28T06:07:00Z",
    "updates": [
+    {
+     "time": "2026-12-28T05:35:00Z",
+     "text": "On Monday morning 28 December the Awami League said Sheikh Hasina had reached Kolkata and was travelling to the Petrapole crossing; Bangladesh blocked the Benapole checkpoint with lorries and deployed the army in Jashore."
+    },
     {
      "time": "2026-12-28T01:12:00Z",
      "text": "On Saturday 26 December the Awami League began a 48-hour \"lockdown\", with supporters blocking highways south of Dhaka, as police said 15,000 rallied in Faridpur."
@@ -2843,41 +2869,6 @@
    ]
   },
   {
-   "id": "maaloula-children-aramaic-songs",
-   "kind": "life",
-   "kicker": "Middle East · Syria",
-   "title": "In Maaloula, the songs come before the words",
-   "facts": [
-    "In a narrow room in Maaloula, Syria, about 16 children sing in Aramaic, the language of Jesus. None is older than 14.",
-    "They learn the songs first and the words later. Musa Barkil, 66, a retired health worker, is one of a handful of volunteers who teach them. In the 1980s he had musicians record Aramaic hymns, then asked a poet for simpler songs for children. Many recordings were lost when his mother's home was looted in the war.",
-    "This form of Aramaic survives in three mountain villages, among Muslims as well as Christians; the linguist Werner Arnold puts its speakers at 5,000 to 7,000. One is Abdulghaffar Al Fidda, a car mechanic in Aalen, Germany, who speaks it at home with his four daughters; two of them sang for him about a girl who does not listen."
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
-     "title": "The language of Jesus, on the lips of Syria's children"
-    }
-   ],
-   "place": {
-    "lon": 36.55,
-    "lat": 33.84,
-    "label": "Maaloula",
-    "span": 9,
-    "highlight": [
-     "Syria"
-    ]
-   },
-   "image": {
-    "file": "images/maaloula-children-aramaic-songs.jpg",
-    "caption": "Maaloula seen from the Convent of Saint Thecla, with war damage visible (2025)",
-    "credit": "Ch1pabeck / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-26T03:31:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "mena"
-  },
-  {
    "id": "haiti-carrefour-offensive-39000-flee",
    "kicker": "Americas · Haiti",
    "status": "Day 26",
@@ -3930,6 +3921,41 @@
   }
  ],
  "roundup": [
+  {
+   "id": "leverkusen-apartment-block-collapse-eleven-missing",
+   "region": "europe",
+   "where": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "title": "Four-storey apartment block collapses in Leverkusen with 11 people missing",
+   "text": "A residential building on Maria-Terwiel-Strasse in the Alkenrath district fell in the early hours of Monday 28 December after a loud bang at about 03:30; the fire service says one person was pulled out and 11 are missing, while a fire in the rubble slows the search. The cause is unknown and neighbouring buildings were evacuated.",
+   "links": [
+    {
+     "outlet": "Euronews (German)",
+     "url": "https://de.euronews.com/2026/12/28/hauseinsturz-in-leverkusen-mindestens-elf-menschen-vermisst",
+     "lang": "German",
+     "title": "House collapse in Leverkusen: at least eleven people missing"
+    },
+    {
+     "outlet": "ORF",
+     "url": "https://orf.at/stories/3452182",
+     "lang": "German",
+     "title": "Fire service: eleven missing after house collapse in Germany"
+    }
+   ],
+   "place": {
+    "lon": 6.98,
+    "lat": 51.06,
+    "label": "Leverkusen",
+    "span": 7,
+    "highlight": [
+     "Germany"
+    ]
+   },
+   "published": "2026-12-28T06:07:00Z",
+   "updated": "2026-12-28T06:07:00Z"
+  },
   {
    "id": "kern-river-court-minimum-flows-ruling",
    "region": "americas",
@@ -5493,78 +5519,6 @@
    "region": "home"
   },
   {
-   "id": "swiss-cash-reserve-cyberattack-advice",
-   "where": "Supply",
-   "title": "Bern advises a week of cash at home against cyberattacks",
-   "text": "The Federal Office for National Economic Supply tells households to keep enough notes and coins for about a week, and a full tank, in case attacks knock out cards and ATMs; it names no sum and says there is no reason to empty accounts.",
-   "links": [
-    {
-     "outlet": "swissinfo (Keystone-SDA)",
-     "url": "https://www.swissinfo.ch/eng/various/authorities-advise-keeping-cash-reserves-at-home-due-to-cyberattacks/92591882"
-    }
-   ],
-   "place": {
-    "lon": 7.45,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 4,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "region": "home"
-  },
-  {
-   "id": "geneva-hug-it-blackout-faulty-equipment",
-   "where": "Geneva",
-   "title": "Geneva's hospitals blame faulty storage for their IT blackout",
-   "text": "The HUG say a storage failure after a power cut, not a cyberattack, caused Monday's outage; 49 planned operations were postponed and 23 emergency ones went ahead.",
-   "links": [
-    {
-     "outlet": "swissinfo (Keystone-SDA)",
-     "url": "https://www.swissinfo.ch/eng/various/hug-faulty-equipment-caused-the-breakdown/92592973"
-    }
-   ],
-   "place": {
-    "lon": 6.15,
-    "lat": 46.2,
-    "label": "Geneva",
-    "span": 4,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "region": "home"
-  },
-  {
-   "id": "swiss-private-media-collective-agreement",
-   "where": "Work",
-   "title": "Private media staff get a CHF 5,300 minimum wage from April",
-   "text": "A new collective agreement for German- and Italian-speaking Switzerland sets starting pay at CHF 5,300 a month (CHF 5,800 at large firms), a 13th month and five weeks' holiday, to the end of 2029.",
-   "links": [
-    {
-     "outlet": "swissinfo (Keystone-SDA)",
-     "url": "https://www.swissinfo.ch/eng/workplace/industry-agreement-for-private-media-to-come-into-force-in-2027/92593574"
-    }
-   ],
-   "place": {
-    "lon": 8.54,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 4,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "region": "home"
-  },
-  {
    "id": "sonntagsblick-last-edition-57-years",
    "where": "Media",
    "title": "Switzerland's oldest Sunday newspaper, SonntagsBlick, prints its last edition after 57 years",
@@ -5867,80 +5821,6 @@
    },
    "published": "2026-12-26T05:41:00Z",
    "updated": "2026-12-26T05:41:00Z",
-   "region": "home"
-  },
-  {
-   "id": "riviera-noel-montreux-635000-visitors",
-   "where": "Riviera",
-   "title": "Montreux's Christmas market draws 570,000 visitors",
-   "text": "Riviera Noël counted 635,000 visitors over 35 days, 570,000 of them at Montreux; the CGN's new 'flying sleigh' cruise carried 4,800 passengers and public transport use rose 6%. Vevey, displaced by works, hopes to return to the Grande Place in 2027.",
-   "links": [
-    {
-     "outlet": "swissinfo (Keystone-SDA)",
-     "url": "https://www.swissinfo.ch/eng/various/large-crowds-turned-out-for-the-montreux-christmas-market/92593948"
-    }
-   ],
-   "place": {
-    "lon": 6.91,
-    "lat": 46.43,
-    "label": "Montreux",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "region": "home"
-  },
-  {
-   "id": "vaud-dual-nationals-36-percent",
-   "where": "Population",
-   "title": "More than a third of Vaud's Swiss hold a second passport",
-   "text": "36% of Swiss citizens in Vaud are dual nationals, second only to Geneva (51%), the Federal Statistical Office says; nationally the share hit a record 22%, up from 14% in 2010.",
-   "links": [
-    {
-     "outlet": "swissinfo (Keystone-SDA)",
-     "url": "https://www.swissinfo.ch/eng/swiss-abroad-community/number-of-dual-citizens-rises-again-in-switzerland/92592276"
-    }
-   ],
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "region": "home"
-  },
-  {
-   "id": "lausanne-hc-ajoie-double-defeat",
-   "where": "Ice hockey",
-   "title": "Lausanne HC loses twice to bottom club Ajoie",
-   "text": "Lausanne HC was beaten in Porrentruy on Tuesday and again by Ajoie, inspired by goalkeeper Antoine Keller, on Wednesday, going into the holiday break on two defeats.",
-   "links": [
-    {
-     "outlet": "LFM",
-     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/vehicules-bruyants-et-non-conformes-212-cas-denonces-en-2026/",
-     "lang": "French",
-     "title": "LFM Lausanne news"
-    }
-   ],
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
    "region": "home"
   }
  ],
@@ -6256,96 +6136,6 @@
    },
    "published": "2026-12-23T05:48:00Z",
    "updated": "2026-12-26T05:41:00Z",
-   "region": "americas"
-  },
-  {
-   "id": "catatumbo-christmas-eve-drone-attacks",
-   "where": "Catatumbo",
-   "title": "Drones strike Catatumbo homes and a school on Christmas Eve",
-   "text": "The Ombudsman reports civilians injured, among them a 15-year-old, families displaced and a school destroyed in El Tarra as the ELN and FARC dissidents fight around Tibú; at least 11 families fled to Cúcuta.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/25/defensoria-alerta-por-violencia-en-el-catatumbo-durante-navidad-reportan-heridos-y-destruccion-de-una-escuela/",
-     "lang": "Spanish",
-     "title": "Ombudsman warns of violence in Catatumbo at Christmas"
-    },
-    {
-     "outlet": "La FM",
-     "url": "https://www.lafm.com.co/orden-publico/ataque-drones-mujer-herida-catatumbo-386287",
-     "lang": "Spanish",
-     "title": "Drone attack injures woman in Catatumbo"
-    }
-   ],
-   "place": {
-    "lon": -72.75,
-    "lat": 8.6,
-    "label": "Tibú",
-    "span": 6,
-    "highlight": [
-     "Colombia"
-    ],
-    "secondary": [
-     "Venezuela"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "region": "americas"
-  },
-  {
-   "id": "petro-former-aide-drug-testimony",
-   "where": "Congress",
-   "title": "Ex-palace official testifies she saw Petro take drugs; he denies it",
-   "text": "A former head of the presidency's administrative department told a congressional commission she saw former president Gustavo Petro take a powder she believed was tusi; Petro denies any drug use in office.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/24/gustavo-petro-nego-haber-consumido-drogas-durante-su-gobierno-y-pidio-a-sus-exfuncionarios-informar-si-lo-vieron-en-mal-estado/",
-     "lang": "Spanish",
-     "title": "Petro denies taking drugs while in office"
-    }
-   ],
-   "place": {
-    "lon": -74.08,
-    "lat": 4.6,
-    "label": "Bogotá",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
-   "region": "americas"
-  },
-  {
-   "id": "monsalve-detention-venezuela-request",
-   "where": "Justice",
-   "title": "Petro calls an ex-prosecutor's arrest for Caracas 'political kidnapping'",
-   "text": "Petro called the arrest of former prosecutor Angélica Monsalve, held since 9 December on a Venezuelan red notice, a \"political kidnapping\"; she says Caracas has produced no indictment.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/24/petro-aseguro-que-la-captura-de-angelica-monsalve-es-un-secuestro-politico-insto-a-los-abogados-a-presentar-una-accion-de-tutela/",
-     "lang": "Spanish",
-     "title": "Petro says Angélica Monsalve's capture is a political kidnapping"
-    }
-   ],
-   "place": {
-    "lon": -75.23,
-    "lat": 4.44,
-    "label": "Ibagué",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ],
-    "secondary": [
-     "Venezuela"
-    ]
-   },
-   "published": "2026-12-25T05:42:00Z",
-   "updated": "2026-12-25T05:42:00Z",
    "region": "americas"
   }
  ],
