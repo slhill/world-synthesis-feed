@@ -602,6 +602,523 @@
      "text": "On Saturday 26 December Congo's Health Ministry put the Ebola death toll at 7,021 among 13,946 confirmed cases."
     }
    ]
+  },
+  {
+   "id": "yemen-taiz-school-shelter-drone-seven-dead",
+   "region": "mena",
+   "score": 25,
+   "kicker": "Middle East · Yemen war",
+   "status": "Developing",
+   "title": "Yemen's army says a Houthi drone killed seven in a Taiz shelter; Houthis say a Saudi strike killed 18 at a market",
+   "facts": [
+    "A drone struck a school in the Saynah complex of Taiz on Saturday 26 December where displaced families had taken shelter, killing seven civilians and wounding 60, Yemen's army says; two medical sources told Reuters the dead were displaced civilians. The Houthi statement that day did not mention the school, and the account could not be independently checked.",
+    "Later on Sunday Houthi-run Al Masirah TV said a Saudi air strike hit the Mafraq market southeast of Taiz city, raising its toll from 11 to 18 dead and 21 wounded. Yemen's government forces said one of the Houthi missiles fell on the market, and gave no figure; the Saudi-led coalition did not claim the strike and published images it said showed damage from Houthi operations.",
+    "On Sunday 27 December the government's forces, backed by Saudi Arabia, said they flew air raids on Houthi positions and depots in Taiz, Marib and Lahij and took Mount Manzar in Taiz's Haifan area; Houthi spokesman Yahya Saree said Saudi forces carried out at least 197 raids on Sanaa and 11 other governorates in 24 hours. The coalition had no comment on that count, and said its air defences destroyed two Houthi drones headed for Saudi Arabia. Council head Rashad al-Alimi calls breaking the siege of Taiz, where about a million people are trapped, the government's top priority.",
+    "The same day debris from a Houthi missile intercepted over Riyadh killed two women, an Egyptian and a Syrian, and injured 24, Saudi civil defence said; the Houthis claimed strikes on two Riyadh power stations."
+   ],
+   "views": [
+    {
+     "who": "Yemen's government and army (via Defense Post):",
+     "view": "say the government's \"Dawn of Yemen\" offensive is pushing back the Houthis, who are hitting civilians in Taiz in return.",
+     "links": [
+      {
+       "outlet": "The Defense Post",
+       "url": "https://thedefensepost.com/2026/12/26/yemen-army-says-houthi-drone-strike-on-taiz-school-shelter-killed-7/",
+       "title": "Yemen army says Houthi drone strike on Taiz school shelter killed 7"
+      }
+     ]
+    },
+    {
+     "who": "Houthi movement (statements):",
+     "view": "presents its missiles on Riyadh as retaliation for Saudi strikes on Yemen's power plants and civilians.",
+     "links": [
+      {
+       "outlet": "The Defense Post",
+       "url": "https://thedefensepost.com/2026/12/26/yemen-army-says-houthi-drone-strike-on-taiz-school-shelter-killed-7/"
+      }
+     ]
+    },
+    {
+     "who": "Gulf press (Gulf News):",
+     "view": "places the Riyadh deaths in a widening regional war, from drone attacks on Kuwait to tension in Hormuz.",
+     "links": [
+      {
+       "outlet": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502",
+       "title": "Middle East war: from Kuwait drone attacks to Hormuz tensions"
+      }
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "killing seven civilians and wounding 60",
+     "note": "The army's toll; medical sources confirmed seven dead, but no independent count of the wounded exists."
+    },
+    {
+     "kind": "disputed",
+     "words": "raising its toll from 11 to 18 dead and 21 wounded",
+     "note": "The Houthis blame a Saudi air strike; the government says a Houthi missile fell on the market. No independent count or finding exists."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Political.org",
+     "url": "https://political.org/2026/12/27/houthis-say-saudi-strike-on-taiz-market-killed-18-yemeni-government-blames-houthi-missile/",
+     "title": "Houthis say Saudi strike on Taiz market killed 18; Yemeni government blames Houthi missile"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces",
+     "title": "Yemen gov't forces launch air raids on Houthi targets in several provinces"
+    },
+    {
+     "outlet": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/26/yemen-army-says-houthi-drone-strike-on-taiz-school-shelter-killed-7/",
+     "title": "Yemen army says Houthi drone strike on Taiz school shelter killed 7"
+    },
+    {
+     "outlet": "Ouest-France (AFP)",
+     "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-11-morts-dont-un-enfant-a-gaza-mort-du-chef-militaire-du-hezbollah-aeroport-bloque-les-dernieres-infos-aac3717c-01a4-11f2-8655-5e6c9321deed",
+     "lang": "French"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+     "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows"
+    }
+   ],
+   "place": {
+    "lon": 44.02,
+    "lat": 13.58,
+    "label": "Taiz",
+    "span": 14,
+    "highlight": [
+     "Yemen"
+    ],
+    "secondary": [
+     "Saudi Arabia"
+    ],
+    "extra": [
+     {
+      "lon": 46.72,
+      "lat": 24.71,
+      "label": "Riyadh"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "7",
+     "label": "displaced civilians killed in Taiz"
+    },
+    {
+     "value": "2",
+     "label": "women killed by debris in Riyadh"
+    },
+    {
+     "value": "1m",
+     "label": "people cut off in Taiz, UN says"
+    }
+   ],
+   "image": {
+    "file": "../live/images/2026-12-27-taiz.jpg",
+    "caption": "Taiz, Yemen (archive photo)",
+    "credit": "Anas Al-Haj / Wikimedia Commons, CC BY-SA 2.0"
+   },
+   "published": "2026-12-27T05:45:00Z",
+   "updated": "2026-12-27T22:08:00Z",
+   "whats_new": "On Sunday 27 December the Houthis said a Saudi air strike killed 18 people at a market southeast of Taiz, and Yemen's government said a Houthi missile fell there.",
+   "contrast": [
+    {
+     "who": "Houthis",
+     "says": "A Saudi air strike killed 18 at a Taiz market"
+    },
+    {
+     "who": "Yemen's government",
+     "says": "A Houthi missile fell on the market"
+    }
+   ],
+   "updates": [
+    {
+     "time": "2026-12-27T11:08:00Z",
+     "text": "On Sunday 27 December, government forces and the Houthis reported a day of air raids across several provinces, the Houthis counting almost 200 Saudi strikes."
+    }
+   ]
+  },
+  {
+   "id": "paraguay-climate-catastrophe-river-record",
+   "score": 28,
+   "kicker": "South America · El Niño",
+   "status": "Developing",
+   "title": "Paraguay's river tops its 1983 record as El Niño floods kill at least 28 and hundreds more across South America",
+   "dek": "With the Paraguay River above its 1983 record and more than 41,000 people displaced in Asunción, forecasters expect El Niño to last until at least March 2027.",
+   "facts": [
+    "The Paraguay River reached 9.03 m at Asunción's port, above the 1983 record of 9.01 m, and authorities ordered a preventive evacuation of a town of about 7,500 people. Floods since 8 December have killed at least 28 people in Paraguay and displaced 41,276 in Asunción; nationwide 45,475 families are affected, 11,793 people are in 166 shelters and 16 of 17 departments are hit. President Pedro Alliana declared a 120-day \"climate catastrophe\" on 23 December.",
+    "Paraguay is one of several countries hit by El Niño. In Peru, a mudslide on the Interoceánica highway at San Gabán has killed at least 79, with dozens missing; Ecuador counts more than 100 dead; in Bolivia a heat wave killed 13 people in the south in three days, while floods cut off nine communities in the north; in Argentina's north-east thousands have been evacuated as the Paraguay River passes its 1983 record at Puerto Pilcomayo. The World Meteorological Organization expects El Niño to last at least until March 2027, and PAHO expects the worst health effects in 2027."
+   ],
+   "views": [
+    {
+     "who": "Paraguay's government (via RTVC):",
+     "view": "says the decree is not a state of exception and takes away no rights.",
+     "links": [
+      {
+       "outlet": "RTVC Noticias",
+       "url": "https://www.rtvcnoticias.com/internacional/inundaciones-en-paraguay-dejan-24-fallecidos-y-mas-de-160000-afectados",
+       "title": "Floods in Paraguay leave 24 dead and more than 160,000 affected",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Paraguayan commentators (ABC Color, TuNota):",
+     "view": "the declaration mainly seeks foreign aid after weak prevention.",
+     "links": [
+      {
+       "outlet": "ABC Color",
+       "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
+       "title": "Government declares climate catastrophe over storm and Paraguay River rise",
+       "lang": "Spanish"
+      },
+      {
+       "outlet": "TuNota",
+       "url": "https://www.tunota.com/mundo/paraguay-declara-catastrofe-reacciones-y-temor-por-lo-que-viene-2026-12-23",
+       "title": "Paraguay declares catastrophe: reactions and fear of what is coming",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Peruvian officials (via Primicias):",
+     "view": "more deaths are possible at San Gabán, the transport minister warns.",
+     "links": [
+      {
+       "outlet": "Primicias (Ecuador)",
+       "url": "https://www.primicias.ec/internacional/deslizamiento-tierra-peru-muertos-desaparecidos-fenomeno-elnino-140115/",
+       "title": "Peru landslide: dead and missing as El Niño rains continue",
+       "lang": "Spanish"
+      },
+      {
+       "outlet": "O Povo (Brazil)",
+       "url": "https://www.opovo.com.br/noticias/mundo/2026/12/23/sobe-para-54-o-numero-de-mortos-apos-avalanche-de-lama-causada-pelo-el-nino-no-peru.html",
+       "title": "Death toll rises to 54 after El Niño mudslide in Peru",
+       "lang": "Portuguese"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Euronews (Spanish)",
+     "url": "https://es.euronews.com/2026/12/27/el-nino-deja-13-muertos-por-calor-extremo-en-bolivia-y-obliga-a-evacuar-una-localidad-en-p",
+     "lang": "Spanish",
+     "title": "El Niño kills 13 from extreme heat in Bolivia and forces a town to evacuate in Paraguay"
+    },
+    {
+     "outlet": "ABC Color",
+     "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
+     "title": "Government declares climate catastrophe over storm and Paraguay River rise",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/el-nino-golpea-a-america-latina-al-cierre-de-2026-estos-cinco-paises-ya-suman-mas-de-200-muertos/",
+     "title": "El Niño hits Latin America: five countries pass 200 deaths",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Primicias (Ecuador)",
+     "url": "https://www.primicias.ec/internacional/deslizamiento-tierra-peru-muertos-desaparecidos-fenomeno-elnino-140115/",
+     "title": "Peru landslide: dead and missing as El Niño rains continue",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Extra (Ecuador)",
+     "url": "https://www.extra.ec/noticia/ecuador/lluvias-ecuador-dejan-88-fallecidos-354-000-personas-impactadas-171696.html",
+     "title": "Rains in Ecuador leave 88 dead and more than 354,000 people affected",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/americas/death-toll-in-peru-landslide-climbs-to-64-as-rescue-operations-continue/4170490",
+     "title": "Death toll in Peru landslide climbs to 64 as rescue operations continue"
+    }
+   ],
+   "place": {
+    "lon": -57.6,
+    "lat": -25.3,
+    "label": "Asunción",
+    "span": 30,
+    "highlight": [
+     "Paraguay"
+    ],
+    "secondary": [
+     "Peru",
+     "Ecuador"
+    ],
+    "extra": [
+     {
+      "lon": -70.4,
+      "lat": -13.4,
+      "label": "San Gabán"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Deaths in El Niño rains, Dec 2026",
+    "bars": [
+     {
+      "label": "Ecuador",
+      "value": 88
+     },
+     {
+      "label": "Peru (San Gabán)",
+      "value": 74
+     },
+     {
+      "label": "Paraguay",
+      "value": 28,
+      "highlight": true
+     },
+     {
+      "label": "Bolivia (heat)",
+      "value": 13
+     }
+    ],
+    "source": "Source: Ecuador risk agency via Extra; COER via O Povo; Paraguay government via ABC Color"
+   },
+   "image": {
+    "file": "../live/images/paraguay-climate-catastrophe-river-record.jpg",
+    "caption": "The deep-water port on the Paraguay River at Asunción (1997)",
+    "credit": "Shereth / Wikimedia Commons, CC BY-SA 2.5"
+   },
+   "published": "2026-12-25T14:08:00Z",
+   "updated": "2026-12-27T22:08:00Z",
+   "region": "americas",
+   "whats_new": "On Sunday 27 December the Paraguay River reached 9.03 m at Asunción, above its 1983 record, and authorities ordered a town of about 7,500 people evacuated."
+  },
+  {
+   "id": "peru-san-gaban-mudslide-64-dead-60-missing",
+   "kicker": "Americas · Peru",
+   "status": "Day 7",
+   "title": "Peru mudslide on the Interoceánica highway kills at least 79; the road partly reopens",
+   "facts": [
+    "A mudslide of rock and debris hit the Interoceánica highway at San Gabán, in Puno region near the Bolivian border, on the night of Monday 21 December, sweeping away two interprovincial buses and at least ten other vehicles. Radio Exitosa put the dead at 79 on Sunday 27 December, up from the 72 in Puno's latest official count; the last official figures were 57 injured and 31 missing, while San Gabán's mayor told Exitosa that 11 bus passengers were missing and other local reports put the missing above 50. Another mudslide hit the nearby hamlet of Chacaneque on 25 December, and residents say more vehicles are buried and the toll could pass 100.",
+    "Crews cleared about two kilometres of debris and traffic resumed on Sunday around 12:30, allowed only between 6:00 and 18:00. More than 10,000 people in San Gabán were still cut off from water and power, and 19 homes were destroyed. San Gabán's mayor, Antonio Escobar, says the transport minister promised three helicopters but only one arrived; the prosecutor leading the search says the authorities raised \"false expectations\" of an air bridge for bodies, and that helicopters mostly carried the injured. The regional emergency chief calls the search for survivors \"very critical\"."
+   ],
+   "views": [
+    {
+     "who": "San Gabán's mayor (via Expreso):",
+     "view": "the promised helicopters did not arrive, so the injured went out by road, some on stretchers in heavy rain.",
+     "links": [
+      {
+       "outlet": "Expreso",
+       "url": "https://www.expreso.com.pe/actualidad/tragedia-en-puno-actualizacion-sube-a-61-muertos-por-huaico-y-unos-60-desaparecidos-alcalde-reclama-por-helicopteros-antonio-escobar-noticia/1342207/",
+       "title": "Tragedy in Puno: toll rises to 61 dead as the mayor complains about helicopters",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Peru's prosecutors (via RPP):",
+     "view": "the authorities raised false expectations about an air bridge for bodies; helicopters mainly carried the injured.",
+     "links": [
+      {
+       "outlet": "RPP",
+       "url": "https://rpp.pe/peru/puno/puno-aumento-a-64-la-cifra-de-fallecidos-tras-el-huaico-en-la-via-interoceanica-noticia-1724274",
+       "title": "Puno: death toll rises to 64 after the mudslide on the Interoceánica",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Regional press (El Búho, Arequipa):",
+     "view": "preliminary regional figures stood at 54 dead and 60 missing on Wednesday, with two named buses and six other vehicles swept away.",
+     "links": [
+      {
+       "outlet": "El Búho",
+       "url": "https://elbuho.pe/2026/12/tragedia-en-san-gaban-cifra-de-fallecidos-aumenta-a-54-y-60-desaparecidos-continuan-labores-de-busqueda/",
+       "title": "San Gabán tragedy: toll rises to 54 and 60 missing as search continues",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Latin American press (teleSUR):",
+     "view": "links the disaster to the \"Súper Niño\" rains hitting the region.",
+     "links": [
+      {
+       "outlet": "teleSUR",
+       "url": "https://www.telesurtv.net/peru-suben-a-61-los-fallecidos-huaico-puno/",
+       "title": "Tragedy in Peru: dead rise to 61 and missing to 60 after Puno mudslide",
+       "lang": "Spanish"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/peru/2026/12/27/puno-se-elevan-a-79-los-muertos-por-huaico-en-san-gaban-mientras-reabren-parcialmente-la-interoceanica/",
+     "lang": "Spanish",
+     "title": "Puno: toll rises to 79 in San Gabán as the Interoceánica partly reopens"
+    },
+    {
+     "outlet": "Exitosa",
+     "url": "https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251",
+     "lang": "Spanish",
+     "title": "San Gabán mudslide: toll rises to 79 and the Interoceánica reopens"
+    },
+    {
+     "outlet": "La Tercera",
+     "url": "https://www.latercera.com/mundo/noticia/aluvion-en-peru-cifra-de-fallecidos-aumenta-a-73-y-autoridades-denuncian-apoyo-estatal-insuficiente/",
+     "lang": "Spanish",
+     "title": "Landslide in Peru: toll rises to 73 and authorities call state support insufficient"
+    },
+    {
+     "outlet": "teleSUR",
+     "url": "https://www.telesurtv.net/peru-suben-a-61-los-fallecidos-huaico-puno/",
+     "title": "Tragedy in Peru: dead rise to 61 and missing to 60 after Puno mudslide",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "RPP",
+     "url": "https://rpp.pe/peru/puno/puno-aumento-a-64-la-cifra-de-fallecidos-tras-el-huaico-en-la-via-interoceanica-noticia-1724274",
+     "title": "Puno: death toll rises to 64 after the mudslide on the Interoceánica",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "El Búho",
+     "url": "https://elbuho.pe/2026/12/tragedia-en-san-gaban-cifra-de-fallecidos-aumenta-a-54-y-60-desaparecidos-continuan-labores-de-busqueda/",
+     "title": "San Gabán tragedy: toll rises to 54 and 60 missing as search continues",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Exitosa",
+     "url": "https://www.exitosanoticias.pe/exitosa-peru/cifra-fallecidos-huaico-san-gaban-aumento-74-hemos-encontrados-tres-cuerpos-mas-hay-11-desaparecidos-n191135",
+     "lang": "Spanish",
+     "title": "Mudslide toll rises to 74; three more bodies found, 11 missing"
+    }
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "the toll could pass 100",
+     "note": "Residents say more vehicles are buried; Puno's emergency centre counted 72 dead and 31 missing, Radio Exitosa reports 79 dead, the mayor 11 bus passengers missing, and other reports 50 or more missing."
+    }
+   ],
+   "place": {
+    "lon": -70.43,
+    "lat": -13.79,
+    "label": "San Gabán",
+    "span": 8,
+    "highlight": [
+     "Peru"
+    ],
+    "secondary": [
+     "Bolivia",
+     "Brazil"
+    ]
+   },
+   "region": "americas",
+   "score": 27,
+   "whats_new": "On Sunday 27 December the toll was reported at 79 dead and the Interoceánica reopened to traffic by day, six days after the slide.",
+   "published": "2026-12-26T14:13:00Z",
+   "updated": "2026-12-27T22:08:00Z",
+   "updates": [
+    {
+     "time": "2026-12-27T14:08:00Z",
+     "text": "By Friday 25 December Puno's emergency centre had counted 74 dead from Monday's mudslide, with dozens still missing."
+    },
+    {
+     "time": "2026-12-27T07:07:00Z",
+     "text": "By Thursday 24 December the prosecutor's office had counted 64 dead from Monday's mudslide, with about 60 still missing."
+    }
+   ]
+  },
+  {
+   "id": "uzbekistan-winter-gas-shortage-power-cuts",
+   "kicker": "Central Asia · Uzbekistan energy",
+   "status": "Developing",
+   "title": "Uzbekistan's gas runs short in the cold: power cuts, queues at fuel stations and schools shut until 17 January",
+   "facts": [
+    "Uzbekistan, a gas-producing country, is short of gas in mid-winter. State figures show gas output fell 16% in the first ten months of 2026, to 29.9 billion cubic metres, and gas available at home fell 12%. Methane filling stations have cut their hours, drivers in Tashkent report queues of kilometres, and electricity is rationed by the hour, with homes cut off when industry's cuts are not enough. Residents say they heat with coal, firewood and, in one case, \"paper, plastic boxes\" in the stove.",
+    "The government extended the school and university winter break from two weeks to four, from 21 December to 17 January 2027; the Energy Ministry expects it to save 100 million kWh of electricity and 13 million cubic metres of gas, though officials have not tied the extension to the shortage in so many words. Gasoline exports are banned until 1 April 2027, gas exports were suspended in November and December, and Tashkent's thermal power plant went back to burning fuel oil on 16 December. On 23 December the head of the state oil and gas company, Abdugani Sanginov, was dismissed for \"shortcomings\"; the consumer protection agency is checking whether the company fixed prices or created shortages. The energy minister blames depleted fields; reporting also points to reduced Russian supplies."
+   ],
+   "views": [
+    {
+     "who": "Uzbek government:",
+     "view": "Blames depleting large gas fields and rising household use, and says local authorities put homes and social facilities first.",
+     "links": [
+      {
+       "outlet": "24.kg",
+       "url": "https://24.kg/article/bez-gaza-i-s-pereboyami-sveta-kak-uzbekistan-perezhivaet-energokrizis",
+       "lang": "Russian",
+       "title": "Without gas and with power cuts: how Uzbekistan is living through the energy crisis"
+      }
+     ]
+    },
+    {
+     "who": "RFE/RL:",
+     "view": "Links the shortage to falling domestic output and to cuts in Russian supply after Ukrainian drone attacks on refineries and Russian fuel export limits.",
+     "links": [
+      {
+       "outlet": "RFE/RL",
+       "url": "https://www.rferl.org/a/uzbekistan-fuel-shortages-declining-natural-gas-supplies/33927158.html",
+       "title": "Uzbekistan fuel shortages and declining natural gas supplies"
+      }
+     ]
+    },
+    {
+     "who": "Residents on social media and an economist, Otabek Bakirov:",
+     "view": "Residents say officials are out of touch with their suffering; Bakirov criticises the timing of the holiday extension and proposes fixed winter and summer breaks.",
+     "links": [
+      {
+       "outlet": "Times of Central Asia",
+       "url": "https://timesca.com/uzbekistan-gas-shortage-winter-holidays-schools/",
+       "title": "Uzbekistan doubles winter school holidays amid gas shortages"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "RFE/RL",
+     "url": "https://www.rferl.org/a/uzbekistan-fuel-shortages-declining-natural-gas-supplies/33927158.html",
+     "title": "Uzbekistan fuel shortages and declining natural gas supplies"
+    },
+    {
+     "outlet": "Times of Central Asia",
+     "url": "https://timesca.com/uzbekistan-gas-shortage-winter-holidays-schools/",
+     "title": "Uzbekistan doubles winter school holidays amid gas shortages"
+    },
+    {
+     "outlet": "24.kg",
+     "url": "https://24.kg/article/bez-gaza-i-s-pereboyami-sveta-kak-uzbekistan-perezhivaet-energokrizis",
+     "lang": "Russian",
+     "title": "Without gas and with power cuts: how Uzbekistan is living through the energy crisis"
+    }
+   ],
+   "place": {
+    "lon": 66.9,
+    "lat": 41.3,
+    "label": "Uzbekistan",
+    "span": 14,
+    "highlight": [
+     "Uzbekistan"
+    ],
+    "secondary": [
+     "Kazakhstan",
+     "Kyrgyzstan"
+    ]
+   },
+   "region": "asia",
+   "score": 15,
+   "whats_new": "On Wednesday 23 December Uzbekistan dismissed the head of its state oil and gas company as shortages of gas and electricity deepened in the cold.",
+   "published": "2026-12-27T23:07:00Z",
+   "updated": "2026-12-27T23:07:00Z",
+   "no_photo": "No freely licensed photo of the shortage or of the affected places was found."
   }
  ],
  "missing": []
