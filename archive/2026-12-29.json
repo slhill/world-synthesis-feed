@@ -495,6 +495,113 @@
    "published": "2026-12-27T03:24:00Z",
    "updated": "2026-12-27T03:24:00Z",
    "no_photo": "No free photo of Geidam or the camp in Nguru was found, and one of another place would mislead."
+  },
+  {
+   "id": "drc-ebola-bundibugyo-13000-cases",
+   "score": 30,
+   "kicker": "Africa · DR Congo Ebola",
+   "status": "Day 225",
+   "title": "DR Congo's Ebola death toll passes 7,000 as confirmed cases top 14,000",
+   "facts": [
+    "Congo's Health Ministry said on Sunday 27 December that the Bundibugyo-virus Ebola outbreak has killed 7,066 people among 14,001 confirmed cases, up from 7,021 and 13,946 a day earlier; eight of the country's 26 provinces are affected. It is the second-largest Ebola outbreak on record; the disease was declared on 15 May and the WHO called it an international emergency two days later. Ituri has the most cases (8,647 at ECDC's 16 December count), then North Kivu (3,982).",
+    "There is no licensed vaccine or specific treatment for this virus; care is supportive. ECDC says the true toll is probably higher because of gaps in data and contact follow-up, with 74.4% of identified contacts followed. Insecurity and population movement in the east hamper the response. The picture is not uniform: on 7 December the ministry said four provinces (South Kivu, South Ubangi, Bas-Uélé, North Ubangi) had gone more than 42 days without a new case, and 18 of 69 affected health zones had done so, while Haut-Uélé and Tshopo still report infections. Uganda was declared free of the disease in August, Nigeria's single case was declared over on 7 December and Kenya has declared its outbreak over; ECDC rates the risk to people in the EU/EEA as very low."
+   ],
+   "views": [
+    {
+     "who": "ECDC (EU health agency):",
+     "view": "says the outbreak is probably larger than reported and rates the risk for the EU/EEA as very low.",
+     "links": [
+      {
+       "outlet": "ECDC",
+       "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+       "title": "Ebola disease outbreak caused by Bundibugyo virus, update of 17 December"
+      }
+     ]
+    },
+    {
+     "who": "Africa CDC (via allAfrica):",
+     "view": "counts 13,241 confirmed cases and 6,602 deaths to 12 December, with active transmission only in DR Congo, and notes health workers are among the infected.",
+     "links": [
+      {
+       "outlet": "allAfrica",
+       "url": "https://allafrica.com/stories/202612160130.html",
+       "title": "Ebola cases surpass 13,000, deaths hit 6,602 across five countries"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Canadian Press (via CP24)",
+     "url": "https://www.cp24.com/news/world/2026/12/27/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/",
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says"
+    },
+    {
+     "outlet": "Associated Press (via ClickOnDetroit)",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/",
+     "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people"
+    },
+    {
+     "outlet": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "title": "Ebola disease outbreak caused by Bundibugyo virus, update of 17 December"
+    },
+    {
+     "outlet": "allAfrica",
+     "url": "https://allafrica.com/stories/202612160130.html",
+     "title": "Ebola cases surpass 13,000, deaths hit 6,602 across five countries"
+    },
+    {
+     "outlet": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/ebola-rdc-quatre-provinces-sans-nouveau-cas-42-jours/",
+     "title": "Ebola in DRC: four provinces without a new case for 42 days",
+     "lang": "French"
+    }
+   ],
+   "trend": {
+    "text": "About 435 to 472 new cases a week, no clear sign of slowing",
+    "what": "New confirmed Ebola cases in DR Congo, by week",
+    "kind": "count",
+    "points": [
+     {
+      "date": "2026-12-02",
+      "y": 463
+     },
+     {
+      "date": "2026-12-09",
+      "y": 472
+     },
+     {
+      "date": "2026-12-16",
+      "y": 436
+     }
+    ],
+    "source": "ECDC weekly updates, differences between cumulative totals to 16 December",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+   },
+   "place": {
+    "lon": 29.5,
+    "lat": 1.5,
+    "label": "Ituri province",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda"
+    ]
+   },
+   "region": "africa",
+   "no_photo": "No photo of the affected provinces that suits a story about deaths.",
+   "published": "2026-12-26T08:13:00Z",
+   "updated": "2026-12-27T18:08:00Z",
+   "whats_new": "On Sunday 27 December Congo's Health Ministry put the Ebola death toll at 7,066 among 14,001 confirmed cases.",
+   "updates": [
+    {
+     "time": "2026-12-26T12:07:00Z",
+     "text": "On Saturday 26 December Congo's Health Ministry put the Ebola death toll at 7,021 among 13,946 confirmed cases."
+    }
+   ]
   }
  ],
  "missing": []

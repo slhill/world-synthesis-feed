@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-29",
-  "updated": "2026-12-29T05:36:00Z"
+  "updated": "2026-12-29T07:09:00Z"
  },
  "stories": [
   {
@@ -2058,25 +2058,6 @@
      ]
     }
    ],
-   "connection": {
-    "words": "countries hit by El Niño",
-    "note": "Reports on each country link its rains to the same El Niño, the warming of the tropical Pacific: Euronews for Paraguay's floods, Teleamazonas for the rains that have killed 88 people in Ecuador.",
-    "to": [
-     "ecuador-el-nino-rains-88-dead"
-    ],
-    "links": [
-     {
-      "outlet": "Euronews",
-      "url": "https://es.euronews.com/2026/12/23/paraguay-declara-catastrofe-climatica-inundaciones-vinculadas-el-nino",
-      "lang": "Spanish"
-     },
-     {
-      "outlet": "Teleamazonas",
-      "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/fenomeno-nino-fallecidos-desaparecidos-ecuador-diciembre-136792/",
-      "lang": "Spanish"
-     }
-    ]
-   },
    "links": [
     {
      "outlet": "Euronews (Spanish)",
@@ -2342,170 +2323,6 @@
    ]
   },
   {
-   "id": "drc-ebola-bundibugyo-13000-cases",
-   "score": 30,
-   "kicker": "Africa · DR Congo Ebola",
-   "status": "Day 225",
-   "title": "DR Congo's Ebola death toll passes 7,000 as confirmed cases top 14,000",
-   "facts": [
-    "Congo's Health Ministry said on Sunday 27 December that the Bundibugyo-virus Ebola outbreak has killed 7,066 people among 14,001 confirmed cases, up from 7,021 and 13,946 a day earlier; eight of the country's 26 provinces are affected. It is the second-largest Ebola outbreak on record; the disease was declared on 15 May and the WHO called it an international emergency two days later. Ituri has the most cases (8,647 at ECDC's 16 December count), then North Kivu (3,982).",
-    "There is no licensed vaccine or specific treatment for this virus; care is supportive. ECDC says the true toll is probably higher because of gaps in data and contact follow-up, with 74.4% of identified contacts followed. Insecurity and population movement in the east hamper the response. The picture is not uniform: on 7 December the ministry said four provinces (South Kivu, South Ubangi, Bas-Uélé, North Ubangi) had gone more than 42 days without a new case, and 18 of 69 affected health zones had done so, while Haut-Uélé and Tshopo still report infections. Uganda was declared free of the disease in August, Nigeria's single case was declared over on 7 December and Kenya has declared its outbreak over; ECDC rates the risk to people in the EU/EEA as very low."
-   ],
-   "views": [
-    {
-     "who": "ECDC (EU health agency):",
-     "view": "says the outbreak is probably larger than reported and rates the risk for the EU/EEA as very low.",
-     "links": [
-      {
-       "outlet": "ECDC",
-       "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
-       "title": "Ebola disease outbreak caused by Bundibugyo virus, update of 17 December"
-      }
-     ]
-    },
-    {
-     "who": "Africa CDC (via allAfrica):",
-     "view": "counts 13,241 confirmed cases and 6,602 deaths to 12 December, with active transmission only in DR Congo, and notes health workers are among the infected.",
-     "links": [
-      {
-       "outlet": "allAfrica",
-       "url": "https://allafrica.com/stories/202612160130.html",
-       "title": "Ebola cases surpass 13,000, deaths hit 6,602 across five countries"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The Canadian Press (via CP24)",
-     "url": "https://www.cp24.com/news/world/2026/12/27/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/",
-     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says"
-    },
-    {
-     "outlet": "Associated Press (via ClickOnDetroit)",
-     "url": "https://www.clickondetroit.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/",
-     "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people"
-    },
-    {
-     "outlet": "ECDC",
-     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
-     "title": "Ebola disease outbreak caused by Bundibugyo virus, update of 17 December"
-    },
-    {
-     "outlet": "allAfrica",
-     "url": "https://allafrica.com/stories/202612160130.html",
-     "title": "Ebola cases surpass 13,000, deaths hit 6,602 across five countries"
-    },
-    {
-     "outlet": "Bénin Web TV",
-     "url": "https://beninwebtv.bj/ebola-rdc-quatre-provinces-sans-nouveau-cas-42-jours/",
-     "title": "Ebola in DRC: four provinces without a new case for 42 days",
-     "lang": "French"
-    }
-   ],
-   "trend": {
-    "text": "About 435 to 472 new cases a week, no clear sign of slowing",
-    "what": "New confirmed Ebola cases in DR Congo, by week",
-    "kind": "count",
-    "points": [
-     {
-      "date": "2026-12-02",
-      "y": 463
-     },
-     {
-      "date": "2026-12-09",
-      "y": 472
-     },
-     {
-      "date": "2026-12-16",
-      "y": 436
-     }
-    ],
-    "source": "ECDC weekly updates, differences between cumulative totals to 16 December",
-    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
-   },
-   "place": {
-    "lon": 29.5,
-    "lat": 1.5,
-    "label": "Ituri province",
-    "span": 14,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ],
-    "secondary": [
-     "Uganda"
-    ]
-   },
-   "region": "africa",
-   "no_photo": "No photo of the affected provinces that suits a story about deaths.",
-   "published": "2026-12-26T08:13:00Z",
-   "updated": "2026-12-27T18:08:00Z",
-   "whats_new": "On Sunday 27 December Congo's Health Ministry put the Ebola death toll at 7,066 among 14,001 confirmed cases.",
-   "updates": [
-    {
-     "time": "2026-12-26T12:07:00Z",
-     "text": "On Saturday 26 December Congo's Health Ministry put the Ebola death toll at 7,021 among 13,946 confirmed cases."
-    }
-   ]
-  },
-  {
-   "id": "kinshasa-families-search-for-missing",
-   "kind": "followup",
-   "followup_of": "kinshasa-floods-115-dead-binza",
-   "region": "africa",
-   "kicker": "Central Africa · DR Congo",
-   "title": "Kinshasa's families are still searching for the missing themselves",
-   "facts": [
-    "On Sunday 27 December families in Kinshasa were still searching rivers and ponds for relatives lost in the rains that killed at least 115 people.",
-    "Théo Mbuyi has had no news of seven relatives, a couple and their five children, and told RFI he had seen no state effort to find them. At Matadi Kibala, where the city's rubbish tip slid onto people living in the valley, bodies were still being recovered on Saturday 26 December. Civil Protection promised dignified burials. The government says at least 4,000 households must be rehoused, and had not said where by Friday 25 December. Official counts of the missing range from 12 to 15."
-   ],
-   "marks": [
-    {
-     "kind": "disputed",
-     "words": "from 12 to 15",
-     "note": "The government's toll gave 12 missing; Radio Okapi quotes Governor Daniel Bumba's provisional toll as 115 dead and 15 missing."
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Senego (from RFI)",
-     "url": "https://senego.com/kinshasa-les-familles-des-disparus-denoncent-linaction-des-autorites_2039347.html",
-     "lang": "French",
-     "title": "Kinshasa: families of the missing denounce the authorities' inaction"
-    },
-    {
-     "outlet": "Actualite.cd",
-     "url": "https://actualite.cd/2026/12/26/matadi-kibala-la-decharge-enseveli-les-sinistres-de-la-vallee",
-     "lang": "French",
-     "title": "At Matadi Kibala, the rubbish tip buried the displaced in the valley"
-    },
-    {
-     "outlet": "Radio Okapi",
-     "url": "https://www.radiookapi.net/2026/12/26/actualite/societe/pluies-diluviennes-kinshasa-le-gouvernement-organise-une-reponse",
-     "lang": "French",
-     "title": "Torrential rains in Kinshasa: government organises emergency response for at least 4,000 households"
-    },
-    {
-     "outlet": "Radio Okapi",
-     "url": "https://www.radiookapi.net/2026/12/27/actualite/societe/des-menages-ensevelis-apres-la-pluie-kinshasa-le-gouvernement-veut",
-     "lang": "French",
-     "title": "Households buried after the rain in Kinshasa: government wants to relocate the Boma site"
-    }
-   ],
-   "place": {
-    "lon": 15.28,
-    "lat": -4.38,
-    "label": "Kinshasa",
-    "span": 8,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ]
-   },
-   "published": "2026-12-28T03:30:00Z",
-   "updated": "2026-12-28T03:30:00Z",
-   "no_photo": "No free photo of the flooded districts or of Matadi Kibala itself was found."
-  },
-  {
    "id": "gulf-tanker-attacks-iraq-halts-basra-pumping",
    "region": "mena",
    "score": 29,
@@ -2674,6 +2491,63 @@
      "text": "On Monday evening, a drone strike in southern Iraq killed a Kataeb Hezbollah commander and three Iranians; Baghdad ordered an inquiry and Tehran is investigating."
     }
    ]
+  },
+  {
+   "id": "kinshasa-families-search-for-missing",
+   "kind": "followup",
+   "followup_of": "kinshasa-floods-115-dead-binza",
+   "region": "africa",
+   "kicker": "Central Africa · DR Congo",
+   "title": "Kinshasa's families are still searching for the missing themselves",
+   "facts": [
+    "On Sunday 27 December families in Kinshasa were still searching rivers and ponds for relatives lost in the rains that killed at least 115 people.",
+    "Théo Mbuyi has had no news of seven relatives, a couple and their five children, and told RFI he had seen no state effort to find them. At Matadi Kibala, where the city's rubbish tip slid onto people living in the valley, bodies were still being recovered on Saturday 26 December. Civil Protection promised dignified burials. The government says at least 4,000 households must be rehoused, and had not said where by Friday 25 December. Official counts of the missing range from 12 to 15."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "from 12 to 15",
+     "note": "The government's toll gave 12 missing; Radio Okapi quotes Governor Daniel Bumba's provisional toll as 115 dead and 15 missing."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Senego (from RFI)",
+     "url": "https://senego.com/kinshasa-les-familles-des-disparus-denoncent-linaction-des-autorites_2039347.html",
+     "lang": "French",
+     "title": "Kinshasa: families of the missing denounce the authorities' inaction"
+    },
+    {
+     "outlet": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/26/matadi-kibala-la-decharge-enseveli-les-sinistres-de-la-vallee",
+     "lang": "French",
+     "title": "At Matadi Kibala, the rubbish tip buried the displaced in the valley"
+    },
+    {
+     "outlet": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/26/actualite/societe/pluies-diluviennes-kinshasa-le-gouvernement-organise-une-reponse",
+     "lang": "French",
+     "title": "Torrential rains in Kinshasa: government organises emergency response for at least 4,000 households"
+    },
+    {
+     "outlet": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/27/actualite/societe/des-menages-ensevelis-apres-la-pluie-kinshasa-le-gouvernement-veut",
+     "lang": "French",
+     "title": "Households buried after the rain in Kinshasa: government wants to relocate the Boma site"
+    }
+   ],
+   "place": {
+    "lon": 15.28,
+    "lat": -4.38,
+    "label": "Kinshasa",
+    "span": 8,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ]
+   },
+   "published": "2026-12-28T03:30:00Z",
+   "updated": "2026-12-28T03:30:00Z",
+   "no_photo": "No free photo of the flooded districts or of Matadi Kibala itself was found."
   },
   {
    "id": "uzbekistan-winter-gas-shortage-power-cuts",
@@ -2963,7 +2837,19 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": -74.0,
+    "lat": 40.7,
+    "label": "New York",
+    "span": 12,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": [
+     "Cuba"
+    ]
+   }
   },
   {
    "id": "oil-tanker-attacks-oman-brent-90",
@@ -3009,7 +2895,20 @@
     "source": "Source: Admiral Markets, CNBC"
    },
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 58.0,
+    "lat": 24.5,
+    "label": "Gulf of Oman",
+    "span": 14,
+    "highlight": [
+     "Oman"
+    ],
+    "secondary": [
+     "Iran",
+     "United Arab Emirates"
+    ]
+   }
   },
   {
    "id": "trump-lets-chip-export-bill-become-law",
@@ -3061,7 +2960,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 8.54,
+    "lat": 47.37,
+    "label": "Zurich",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "senegal-imf-2bn-faye-sonko-rift",
@@ -3078,7 +2987,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": -17.45,
+    "lat": 14.69,
+    "label": "Dakar",
+    "span": 8,
+    "highlight": [
+     "Senegal"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "boj-december-summary-weak-yen",
@@ -3216,7 +3135,19 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": -0.12,
+    "lat": 51.5,
+    "label": "London",
+    "span": 8,
+    "highlight": [
+     "United Kingdom"
+    ],
+    "secondary": [
+     "Germany"
+    ]
+   }
   },
   {
    "id": "china-legged-robot-export-licences",
@@ -3233,7 +3164,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 116.4,
+    "lat": 39.9,
+    "label": "Beijing",
+    "span": 30,
+    "highlight": [
+     "China"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "drc-ebola-four-provinces-42-days",
@@ -3256,7 +3197,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 29.2,
+    "lat": 1.6,
+    "label": "Ituri and North Kivu",
+    "span": 12,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "russia-hpv-vaccine-national-calendar",
@@ -3280,7 +3231,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 37.6,
+    "lat": 55.75,
+    "label": "Moscow",
+    "span": 35,
+    "highlight": [
+     "Russia"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "pantanal-jaguars-groom-play-together",
@@ -3581,20 +3542,20 @@
    "countries": [
     "Germany"
    ],
-   "title": "Rescuers dig through a collapsed Leverkusen apartment block",
-   "text": "A residential building in Leverkusen's Alkenrath district collapsed early on Monday 28 December; one body had been found and four people rescued by Monday, with 12 people registered at the address. The cause is unknown.",
+   "title": "Two dead and up to six missing after a Leverkusen apartment block collapses",
+   "text": "A residential building in Leverkusen's Alkenrath district collapsed early on Monday 28 December. Two bodies have been found and three people pulled out alive; by Tuesday morning rescuers estimated six people could still be under the rubble. The cause is unknown.",
    "links": [
     {
-     "outlet": "Euronews",
-     "url": "https://de.euronews.com/2026/12/28/hauseinsturz-in-leverkusen-mindestens-elf-menschen-vermisst",
-     "title": "House collapse in Leverkusen: at least eleven missing",
-     "lang": "German"
+     "outlet": "Berliner Zeitung",
+     "url": "https://berliner-zeitung.de/article/hauseinsturz-leverkusen-alkenrath-vermisste-polizei-ermittlungen-10742029",
+     "lang": "German",
+     "title": "House collapse in Leverkusen: six missing"
     },
     {
-     "outlet": "ORF",
-     "url": "https://orf.at/stories/3452182",
-     "title": "Eleven missing after house collapse in Germany",
-     "lang": "German"
+     "outlet": "City of Leverkusen",
+     "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath",
+     "lang": "German",
+     "title": "Update on the building collapse in Alkenrath"
     }
    ],
    "place": {
@@ -3607,7 +3568,9 @@
     ]
    },
    "published": "2026-12-28T06:07:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T07:09:00Z",
+   "correction": "Earlier versions said eleven were missing and one body had been found; the fire service has since lowered its estimate of those missing to six, because residents' records were out of date, and two bodies have been recovered.",
+   "corrected": "2026-12-29T07:09:00Z"
   },
   {
    "id": "ukraine-drone-strikes-shostka-barvinkove-truce",
@@ -4556,78 +4519,6 @@
    "updated": "2026-12-28T17:07:00Z"
   },
   {
-   "id": "russia-brazil-swap-villar-cherkasov",
-   "where": "Brazil / Russia",
-   "region": "americas",
-   "title": "Russia frees six Brazilians, among them a beach-soccer champion, in return for a GRU officer jailed in Brazil",
-   "text": "Six Brazilians held in Russia, including beach-soccer player Letícia Villar, 33, who was jailed over about six grams of hashish, landed in Brazil on a Russian government plane on Sunday, according to Folha de S.Paulo as relayed by Russian-language outlet iStories; the same plane took Sergey Cherkasov back to Moscow. Cherkasov, who lived in Brazil under a false Brazilian identity, was serving five years for forged papers; Moscow denies he is an intelligence officer. Brazilian law has no prisoner swaps, so he was formally extradited and Villar was expelled. Neither government had confirmed the exchange at the time of reporting.",
-   "countries": [
-    "Brazil",
-    "Russia"
-   ],
-   "place": {
-    "lon": 37.6,
-    "lat": 55.75,
-    "label": "Moscow",
-    "span": 30,
-    "highlight": [
-     "Russia",
-     "Brazil"
-    ]
-   },
-   "links": [
-    {
-     "outlet": "iStories",
-     "url": "https://istories.media/news/2026/12/27/rossiya-vernula-iz-brazilii-agenta-gru-sergeya-cherkasova/",
-     "lang": "Russian",
-     "title": "Russia brings GRU agent Sergey Cherkasov back from Brazil"
-    }
-   ],
-   "published": "2026-12-27T19:07:00Z",
-   "updated": "2026-12-27T19:07:00Z"
-  },
-  {
-   "id": "ecuador-el-nino-rains-88-dead",
-   "region": "americas",
-   "where": "Ecuador",
-   "countries": [
-    "Ecuador"
-   ],
-   "title": "El Niño rains have killed 101 in Ecuador, including 17 in Christmas landslides",
-   "text": "The national situation report counts 101 dead since 29 August, 34 of them in Manabí, and the transport minister says landslides in Esmeraldas and Atacames killed at least 17 over Christmas, nine of them one family in the Tripa de Pollo district; reports do not say whether the 17 are inside the 101. A 90-day emergency is in force and coastal schools close on 8 January.",
-   "links": [
-    {
-     "outlet": "La República (Ecuador)",
-     "url": "https://www.larepublica.ec/blog/2026/12/26/la-lluvia-de-navidad-mato-a-17-personas-en-esmeraldas-muertos-por-el-nino-ya-pasan-de-cien/",
-     "lang": "Spanish",
-     "title": "Christmas rain killed 17 in Esmeraldas; El Niño deaths pass 100"
-    },
-    {
-     "outlet": "Primicias",
-     "url": "https://www.primicias.ec/sociedad/esmeraldas-fenomeno-nino-inundaciones-deslizamientos-140301/",
-     "lang": "Spanish",
-     "title": "El Niño in Esmeraldas already leaves 17 dead amid landslides and floods"
-    },
-    {
-     "outlet": "Extra",
-     "url": "https://www.extra.ec/noticia/ecuador/lluvias-ecuador-dejan-88-fallecidos-354-000-personas-impactadas-171696_amp.html",
-     "lang": "Spanish",
-     "title": "Rains in Ecuador leave 88 dead"
-    }
-   ],
-   "place": {
-    "lon": -79.65,
-    "lat": 0.95,
-    "label": "Esmeraldas",
-    "span": 8,
-    "highlight": [
-     "Ecuador"
-    ]
-   },
-   "published": "2026-12-26T00:07:00Z",
-   "updated": "2026-12-27T18:08:00Z"
-  },
-  {
    "id": "pakistan-al-jazeera-islamabad-bureau-closed",
    "region": "asia",
    "where": "Pakistan",
@@ -4711,7 +4602,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 6.14,
+    "lat": 46.2,
+    "label": "Geneva",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "swiss-fireworks-allowed-new-year-ban",
@@ -4728,7 +4629,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 8.23,
+    "lat": 46.8,
+    "label": "Switzerland",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "swiss-korea-mediation-offer-rebuffed",
@@ -4745,7 +4656,19 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 127.0,
+    "lat": 39.0,
+    "label": "Pyongyang",
+    "span": 14,
+    "highlight": [
+     "North Korea"
+    ],
+    "secondary": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "crans-montana-fire-one-year-commemoration",
@@ -4931,84 +4854,6 @@
    "updated": "2026-12-27T05:45:00Z"
   },
   {
-   "id": "blatten-church-statues-found-rubble",
-   "where": "Valais",
-   "title": "Three 18th-century saints found under Blatten's rubble",
-   "text": "Workers clearing Blatten's parish church, destroyed by the landslide of May 2025, found early-18th-century wooden statues of Saints Anthony, Maurice and Joseph under ten metres of debris, along with a nativity crib. The church council's president says they are surprisingly well preserved; they may be by the carver Johann Sigristen and are drying out in Brig.",
-   "links": [
-    {
-     "outlet": "SRF",
-     "url": "https://www.srf.ch/news/schweiz/wiederaufbau-nach-bergsturz-weihnachtswunder-zufallsfund-in-zerstoerter-kirche-von-blatten",
-     "title": "'Christmas miracle': chance find in Blatten's destroyed church",
-     "lang": "German"
-    }
-   ],
-   "place": {
-    "lon": 7.82,
-    "lat": 46.42,
-    "label": "Blatten",
-    "span": 4,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "home"
-  },
-  {
-   "id": "st-moritz-avalanche-italian-skier-killed",
-   "where": "Graubünden",
-   "title": "Avalanche near St. Moritz kills an Italian ski tourer",
-   "text": "An avalanche off the marked pistes near the Murtèl station above St. Moritz swept away three ski tourers from the Bergamo area on 22 December; a 29-year-old died in hospital in Lugano and two companions were flown to Samedan. Police and prosecutors are investigating.",
-   "links": [
-    {
-     "outlet": "Sky TG24",
-     "url": "https://tg24.sky.it/mondo/2026/12/23/valanga-svizzera-sciatore-italiano-morto",
-     "title": "Avalanche near St. Moritz: Italian ski tourers swept away, one dead and two injured",
-     "lang": "Italian"
-    }
-   ],
-   "place": {
-    "lon": 9.84,
-    "lat": 46.49,
-    "label": "St. Moritz",
-    "span": 4,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "home"
-  },
-  {
-   "id": "cas-rejects-russian-biathlon-appeal",
-   "where": "Lausanne · Sport",
-   "title": "Lausanne's sport court keeps Russian biathletes out of the World Cup",
-   "text": "The Lausanne-based Court of Arbitration for Sport said on 23 December it had no jurisdiction over the Russian federation's appeal, so the ban in force since 2022 stays.",
-   "links": [
-    {
-     "outlet": "blue News (Keystone-ATS)",
-     "url": "https://www.bluewin.ch/fr/sport/les-russes-toujours-au-ban-de-la-coupe-du-monde-li.3726857",
-     "title": "The Russians still banned from the World Cup",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "home"
-  },
-  {
    "id": "sonntagsblick-last-edition-57-years",
    "where": "Media",
    "title": "Switzerland's oldest Sunday newspaper, SonntagsBlick, prints its last edition after 57 years",
@@ -5057,7 +4902,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "renens-gun-shop-burglary-chexbres-chase",
@@ -5074,7 +4929,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 6.59,
+    "lat": 46.54,
+    "label": "Renens",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "lausanne-cathedral-new-year-no-flames",
@@ -5097,7 +4962,17 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": 6.635,
+    "lat": 46.523,
+    "label": "Lausanne Cathedral",
+    "span": 3,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": []
+   }
   },
   {
    "id": "vaud-2027-budget-rejected-unions",
@@ -5291,90 +5166,6 @@
    },
    "published": "2026-12-27T05:45:00Z",
    "updated": "2026-12-27T05:45:00Z"
-  },
-  {
-   "id": "vaud-all-districts-housing-shortage",
-   "where": "Housing",
-   "title": "Every Vaud district is now short of housing",
-   "text": "Aigle fell below the 1.5% vacancy threshold, so all ten districts are now officially short of housing; the cantonal rate is 0.91%, and six districts, Lausanne among them, are below 1%.",
-   "links": [
-    {
-     "outlet": "La Télé (Keystone-ATS)",
-     "url": "https://latele.ch/articles/tous-les-districts-vaudois-sont-desormais-en-penurie-de-logements",
-     "title": "Housing shortage: all Vaud districts affected",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "home"
-  },
-  {
-   "id": "vaudoise-assurances-data-theft",
-   "where": "Cybercrime",
-   "title": "Vaudoise Assurances hit by a data theft",
-   "text": "The Lausanne-based insurer says hackers, using AI agents, stole clients' personal data, the latest in a run of attacks on Vaud institutions after the Lausanne transport company tl.",
-   "links": [
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/emissions/info-vaud/info-vaud-s-2026-e-202?s=1",
-     "title": "Data theft at Vaudoise Assurances",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": 6.63,
-    "lat": 46.52,
-    "label": "Lausanne",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "home"
-  },
-  {
-   "id": "yverdon-maison-ailleurs-50-years",
-   "where": "Yverdon-les-Bains",
-   "title": "Yverdon's science-fiction museum turns 50",
-   "text": "The Maison d'Ailleurs marks 50 years with an exhibition on Pierre Versins, whose collection founded it in 1976; its director says it has found stability after years of trouble.",
-   "links": [
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/actualite/articles/la-maison-d-ailleurs-fete-ses-50-ans-en-revenant-sur-ses-origines",
-     "title": "The Maison d'Ailleurs celebrates its 50 years by revisiting its origins",
-     "lang": "French"
-    },
-    {
-     "outlet": "La Télé",
-     "url": "https://latele.ch/articles/le-pere-noel-distribue-ses-cadeaux-au-chuv",
-     "title": "Father Christmas brings presents to young CHUV patients",
-     "lang": "French"
-    }
-   ],
-   "place": {
-    "lon": 6.64,
-    "lat": 46.78,
-    "label": "Yverdon-les-Bains",
-    "span": 3,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "home"
   }
  ],
  "colombia": [
@@ -5393,7 +5184,19 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 14,
+    "highlight": [
+     "Colombia"
+    ],
+    "secondary": [
+     "Cuba"
+    ]
+   }
   },
   {
    "id": "el-zulia-drone-attack-baluarte-5",
@@ -5410,7 +5213,19 @@
     }
    ],
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T05:36:00Z",
+   "place": {
+    "lon": -72.6,
+    "lat": 8.0,
+    "label": "El Zulia, Norte de Santander",
+    "span": 5,
+    "highlight": [
+     "Colombia"
+    ],
+    "secondary": [
+     "Venezuela"
+    ]
+   }
   },
   {
    "id": "cauca-naya-road-bombing-de-la-espriella",
@@ -5635,116 +5450,6 @@
      "Colombia"
     ]
    }
-  },
-  {
-   "id": "cauca-carabali-kidnapping",
-   "where": "Cauca",
-   "title": "Afro-Colombian leader's son still held after two weeks",
-   "text": "Abel Eduardo Carabalí, 23, son of Afro-Colombian leader Clemencia Carabalí, was seized near Santander de Quilichao on 13 December; no group has claimed it, and the UN and the JEP peace court demand his release.",
-   "links": [
-    {
-     "outlet": "El Espectador",
-     "url": "https://elespectador.com/judicial/onu-pide-liberar-a-hijo-de-exconsejera-presidencial-carabali-tras-diez-dias-de-secuestro",
-     "title": "UN asks for release of ex-adviser Carabalí's son after ten days",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "El País (Cali)",
-     "url": "https://www.elpais.com.co/judicial/incertidumbre-por-el-paradero-de-kike-carabali-convocan-planton-en-santander-de-quilichao-para-exigir-su-liberacion-2257.html",
-     "title": "Uncertainty over Kike Carabalí's whereabouts; vigil called",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": -76.48,
-    "lat": 3.01,
-    "label": "Santander de Quilichao",
-    "span": 6,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "americas"
-  },
-  {
-   "id": "colombia-holguin-un-candidacy-not-backed",
-   "where": "Diplomacy",
-   "title": "Government will not back Holguín for UN secretary-general",
-   "text": "President Abelardo de la Espriella's government refused to back former foreign minister María Ángela Holguín, a critic, citing other Latin American candidates.",
-   "links": [
-    {
-     "outlet": "La Silla Vacía",
-     "url": "https://www.lasillavacia.com/en-vivo/duerma-informado-con-las-claves-de-este-22-de-diciembre-de-2026/",
-     "title": "Key points of 22 December 2026",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": -74.07,
-    "lat": 4.71,
-    "label": "Bogotá",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "americas"
-  },
-  {
-   "id": "colombia-southcom-boat-strike-navy-rescue",
-   "where": "Pacific",
-   "title": "US says it struck a drug boat; Colombia's navy says it rescued fishermen",
-   "text": "US Southern Command said it hit a drug boat in the Pacific; the Colombian Navy reported rescuing three shipwrecked fishermen and mentioned no attack.",
-   "links": [
-    {
-     "outlet": "La Silla Vacía",
-     "url": "https://www.lasillavacia.com/en-vivo/duerma-informado-con-las-claves-de-este-22-de-diciembre-de-2026/",
-     "title": "Key points of 22 December 2026",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": -78.5,
-    "lat": 3.0,
-    "label": "Pacific coast",
-    "span": 10,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-26T05:41:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "americas"
-  },
-  {
-   "id": "segunda-marquetalia-oscar-barreto-killed",
-   "where": "Security",
-   "title": "Army kills Segunda Marquetalia commander in Valle",
-   "text": "Troops killed alias \"Óscar Barreto\", a commander of the Segunda Marquetalia dissident group with a COP 4 billion bounty, in Valle del Cauca on 22 December, President de la Espriella said.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/23/abelardo-de-la-espriella-confirmo-la-baja-de-alias-oscar-barreto-cabecilla-de-la-segunda-marquetalia-en-valle-del-cauca/",
-     "title": "De la Espriella confirms death of alias Óscar Barreto",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": -76.24,
-    "lat": 3.42,
-    "label": "Pradera",
-    "span": 8,
-    "highlight": [
-     "Colombia"
-    ]
-   },
-   "published": "2026-12-23T05:48:00Z",
-   "updated": "2026-12-26T05:41:00Z",
-   "region": "americas"
   }
  ],
  "markets": [
