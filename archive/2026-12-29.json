@@ -1119,7 +1119,510 @@
    "published": "2026-12-27T23:07:00Z",
    "updated": "2026-12-27T23:07:00Z",
    "no_photo": "No freely licensed photo of the shortage or of the affected places was found."
+  },
+  {
+   "id": "serbia-student-professor-wins-presidency",
+   "region": "europe",
+   "score": 29,
+   "kicker": "Europe · Serbia",
+   "status": "New",
+   "title": "Serbia elects a student-backed chemistry professor president with 84% on a record-low turnout",
+   "whats_new": "On Sunday 27 December Radomir Saičić won the presidency in the first round with about 84% of the vote, on a turnout of about a third.",
+   "facts": [
+    "Radomir Saičić, a 65-year-old chemistry professor backed by the student movement, won Serbia's presidency outright on Sunday 27 December: the monitor Crta projects 83.7%, against 9.2% for the Socialist Ivica Dačić. Turnout was 33.2%, the lowest since 1990, after Aleksandar Vučić's party fielded no candidate and urged a boycott; official results are still due.",
+    "Vučić accepted the vote as legal but questioned its legitimacy. Saičić promised an independent foreign policy and a full inquiry into the 12 December arms-plant blast that killed 20; a government is expected in January."
+   ],
+   "views": [
+    {
+     "who": "Student movement (via N1, B92):",
+     "view": "the president must represent those who did not vote too, and a decade of eroded institutions must be rebuilt.",
+     "links": [
+      {
+       "outlet": "N1",
+       "url": "https://n1info.rs/english/news/student-movement-presidential-candidate-two-candidates-will-lose-but-no-voters-should/",
+       "title": "Student Movement presidential candidate: two candidates will lose, but no voters should"
+      },
+      {
+       "outlet": "B92",
+       "url": "https://www.b92.net/info/politika/296361/radomir-saicic-najavio-sledece-korake/vest",
+       "title": "Saičić reveals when the government will be formed",
+       "lang": "Serbian"
+      }
+     ]
+    },
+    {
+     "who": "Vučić and the SNS (via TRT World):",
+     "view": "the result is legal but not legitimate when two in three voters stayed home.",
+     "links": [
+      {
+       "outlet": "TRT World (state)",
+       "url": "https://www.trtworld.com/article/e54ecfdac2a9",
+       "title": "Saicic declares victory"
+      }
+     ]
+    },
+    {
+     "who": "Croatian press (Tportal):",
+     "view": "the boycott was Vučić's last card, and it failed to make the vote look empty.",
+     "links": [
+      {
+       "outlet": "Tportal",
+       "url": "https://tportal.hr/vijesti/clanak/srbi-je-pred-novom-politickom-prekretnicom-vucic-poziva-na-bojkot-propao-mu-plan-20261225",
+       "title": "Serbs face a new turning point: Vučić calls a boycott, his plan failed",
+       "lang": "Croatian"
+      }
+     ]
+    },
+    {
+     "who": "Regional business press (IntelliNews):",
+     "view": "puts the low turnout down to the holidays and a foregone result rather than a protest.",
+     "links": [
+      {
+       "outlet": "IntelliNews (via Yahoo)",
+       "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
+       "title": "Serbia's student-backed candidate wins presidential election"
+      }
+     ]
+    }
+   ],
+   "contrast": [
+    {
+     "who": "Saičić's camp",
+     "says": "An outright win gives a clear mandate to rebuild institutions"
+    },
+    {
+     "who": "Vučić",
+     "says": "Legal but lacking political legitimacy on a one-third turnout"
+    }
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "official results are still due",
+     "note": "The figures are Crta's projection; the student movement claims 86.6%."
+    }
+   ],
+   "links": [
+    {
+     "outlet": "IntelliNews (via Yahoo)",
+     "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
+     "title": "Serbia's student-backed candidate wins presidential election"
+    },
+    {
+     "outlet": "TRT World (state)",
+     "url": "https://www.trtworld.com/article/e54ecfdac2a9",
+     "title": "Saicic declares victory"
+    },
+    {
+     "outlet": "B92",
+     "url": "https://www.b92.net/info/politika/296361/radomir-saicic-najavio-sledece-korake/vest",
+     "title": "Saičić reveals when the government will be formed",
+     "lang": "Serbian"
+    },
+    {
+     "outlet": "RTV Slovenija",
+     "url": "https://www.rtvslo.si/svet/projekcija-kaze-na-zmago-kandidata-studentske-liste-v-srbiji-ze-v-prvem-krogu/804085",
+     "title": "Projection points to Student List win in first round",
+     "lang": "Slovenian"
+    }
+   ],
+   "place": {
+    "lon": 20.46,
+    "lat": 44.8,
+    "label": "Belgrade",
+    "span": 9,
+    "highlight": [
+     "Serbia"
+    ]
+   },
+   "chart": {
+    "title": "Presidential vote, % (Crta projection)",
+    "bars": [
+     {
+      "label": "Saičić",
+      "value": 83.7,
+      "highlight": true
+     },
+     {
+      "label": "Dačić (SPS)",
+      "value": 9.2
+     },
+     {
+      "label": "Karić",
+      "value": 4.0
+     }
+    ],
+    "source": "Source: Crta projection, 27 Dec (via IntelliNews)"
+   },
+   "stats": [
+    {
+     "value": "33.2%",
+     "label": "turnout, Crta (about 69% in October)"
+    }
+   ],
+   "image": {
+    "file": "../live/images/serbia.jpg",
+    "caption": "The Novi Dvor building in Belgrade, seat of Serbia's president (2023)",
+    "credit": "Photo: Vanja Kovac / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-27T21:08:00Z",
+   "updated": "2026-12-28T05:35:00Z",
+   "updates": [
+    {
+     "time": "2026-12-27T21:08:00Z",
+     "text": "On Sunday 27 December the student movement and the pollster Crta said Radomir Saičić won the presidency in the first round, on turnout far below October's."
+    }
+   ]
+  },
+  {
+   "id": "yaounde-tiakola-concert-crush-nine-dead",
+   "region": "africa",
+   "score": 27,
+   "kicker": "Africa · Cameroon",
+   "status": "Developing",
+   "title": "Crush at the gates of a Yaoundé concert kills at least 21, mostly young women",
+   "facts": [
+    "At least 21 people died and 31 were hurt in a crush at the gates of the Ngoa-Ekellé military stadium in Yaoundé on Saturday 26 December, before a concert by the French-Congolese rapper Tiakola, the presidency says; most of the dead were young women.",
+    "Witnesses describe people pushing from both sides as tickets were checked one by one in the heat; the organisers' staff say the crowd ignored the queues. Families were turned away at the military hospital, RFI reports. The government has opened an inquiry, and Tiakola never went on stage; his Abidjan concert on 20 December had also been halted by crowd trouble."
+   ],
+   "views": [
+    {
+     "who": "Cameroon's government (Atanga Nji):",
+     "view": "speaks of \"sad events\" at the gates, promises an inquiry and appeals for calm.",
+     "links": [
+      {
+       "outlet": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cameroun/au-cameroun-un-concert-de-tiakola-tourne-une-nouvelle-fois-au-drame-une-bousculade-fait-au-moins-neuf-morts-9dd32b26-0193-11f2-8655-5e6c9321deed",
+       "title": "In Cameroon a Tiakola concert turns to tragedy again",
+       "lang": "French"
+      }
+     ]
+    },
+    {
+     "who": "Witnesses (via RFI and Ynet):",
+     "view": "blame a single slow entrance and no control of the crowd outside.",
+     "links": [
+      {
+       "outlet": "RFI (via Shango Media)",
+       "url": "https://www.shango.media/rfi-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-francais-tiakola-12183903",
+       "title": "Cameroon: several dead in a crowd crush before a concert by Tiakola",
+       "lang": "French"
+      },
+      {
+       "outlet": "Ynetnews",
+       "url": "https://www.ynetnews.com/culture/article/rkit6i0bme",
+       "title": "At least 21 killed in crowd crush before French rapper Tiakola's Cameroon concert"
+      }
+     ]
+    },
+    {
+     "who": "Organisers' staff (via AFP):",
+     "view": "say the crowd ignored the queues and the venue was meant to hold about 15,000.",
+     "links": [
+      {
+       "outlet": "La Libre (AFP)",
+       "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-FGYQ242NMFHXTJQ6CGQZ6TKSKU/",
+       "title": "Cameroon: at least nine dead in a crush before a Tiakola concert",
+       "lang": "French"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "GMA News (Reuters)",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1013862/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/story/",
+     "title": "At least 21 killed in Cameroon stadium crush ahead of concert"
+    },
+    {
+     "outlet": "Ouest-France",
+     "url": "https://www.ouest-france.fr/monde/cameroun/au-cameroun-un-concert-de-tiakola-tourne-une-nouvelle-fois-au-drame-une-bousculade-fait-au-moins-neuf-morts-9dd32b26-0193-11f2-8655-5e6c9321deed",
+     "title": "In Cameroon a Tiakola concert turns to tragedy again",
+     "lang": "French"
+    },
+    {
+     "outlet": "La Libre (AFP)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-FGYQ242NMFHXTJQ6CGQZ6TKSKU/",
+     "title": "Cameroon: at least nine dead in a crush before a Tiakola concert",
+     "lang": "French"
+    },
+    {
+     "outlet": "RFI (via Shango Media)",
+     "url": "https://www.shango.media/rfi-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-francais-tiakola-12183903",
+     "title": "Cameroon: several dead in a crowd crush before a concert by Tiakola",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": 11.5,
+    "lat": 3.87,
+    "label": "Yaoundé",
+    "span": 8,
+    "highlight": [
+     "Cameroon"
+    ],
+    "secondary": [
+     "Nigeria",
+     "Gabon"
+    ]
+   },
+   "stats": [
+    {
+     "value": "21",
+     "label": "dead (provisional, presidency)"
+    },
+    {
+     "value": "31",
+     "label": "injured"
+    }
+   ],
+   "no_photo": "People were killed and no free photo of the stadium exists.",
+   "published": "2026-12-27T06:08:00Z",
+   "updated": "2026-12-28T05:35:00Z",
+   "updates": [
+    {
+     "time": "2026-12-27T16:07:00Z",
+     "text": "On Sunday 27 December Cameroon's presidential office raised the provisional toll from nine to at least 21 dead and 31 injured."
+    },
+    {
+     "time": "2026-12-27T06:08:00Z",
+     "text": "On Saturday evening, 26 December, at least nine people died in crushes at the gates of a concert in Yaoundé."
+    }
+   ]
+  },
+  {
+   "id": "israel-netanyahu-rally-ayalon-highway-riot",
+   "region": "mena",
+   "score": 24,
+   "kicker": "Middle East · Israel",
+   "status": "Third week",
+   "title": "Pro-Netanyahu rally ends in rioting for a third week; 31 police hurt, 100 arrested",
+   "facts": [
+    "For the third Saturday running, a rally against Prime Minister Gadi Eisenkot's government ended in rioting in Tel Aviv on 26 December: protesters blocked the Ayalon highway for seven hours and set a police vehicle alight, and some chanted \"Death to Arabs\". Police say 31 officers were hurt and about 100 people arrested.",
+    "Benjamin Netanyahu, now opposition leader, told the crowd by video not to attack police but called the cabinet, which relies on Arab parties' votes, a government of \"supporters of terrorism\". Eisenkot promised a \"firm hand\". Police Minister Yair Golan accused Netanyahu of stoking a \"civil intifada\"; the Magen David Adom ambulance service took 74 people to hospital."
+   ],
+   "views": [
+    {
+     "who": "Israeli press (The Times of Israel):",
+     "view": "Netanyahu told the rally Eisenkot plans an \"Iran-style dictatorship\" even as he condemned the attacks on police.",
+     "links": [
+      {
+       "outlet": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/",
+       "title": "Hours of rioting for 3rd week as Netanyahu tells rally Eisenkot plans Iran-style dictatorship"
+      }
+     ]
+    },
+    {
+     "who": "Israel's government (Eisenkot, Golan):",
+     "view": "the street violence is incited from the top and will be met with force.",
+     "links": [
+      {
+       "outlet": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/pm-slams-right-wing-riots-as-police-minister-accuses-netanyahu-of-stoking-intifada/",
+       "title": "PM slams right-wing riots as police minister accuses Netanyahu of stoking 'intifada'"
+      }
+     ]
+    },
+    {
+     "who": "Gulf press (The National):",
+     "view": "the protests have brought attacks on Arab citizens as well as on police.",
+     "links": [
+      {
+       "outlet": "The National",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/27/31-police-injured-as-netanyahu-backed-protests-turn-violent-in-israel/",
+       "title": "Dozens of police wounded as Netanyahu-backed protests turn violent in Israel"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/",
+     "title": "Hours of rioting for 3rd week as Netanyahu tells rally Eisenkot plans Iran-style dictatorship"
+    },
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/27/31-police-injured-as-netanyahu-backed-protests-turn-violent-in-israel/",
+     "title": "Dozens of police wounded as Netanyahu-backed protests turn violent in Israel"
+    },
+    {
+     "outlet": "CBS News (AFP)",
+     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+     "title": "100 arrested, 74 injured in violent anti-government protests in Tel Aviv"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
+     "title": "Israel's Eisenkot vows 'firm hand' after violence at Netanyahu rally"
+    }
+   ],
+   "place": {
+    "lon": 34.78,
+    "lat": 32.07,
+    "label": "Tel Aviv",
+    "span": 6,
+    "highlight": [
+     "Israel"
+    ],
+    "secondary": [
+     "Palestine"
+    ]
+   },
+   "chart": {
+    "title": "Police hurt at the last two rallies",
+    "bars": [
+     {
+      "label": "19 Dec",
+      "value": 43
+     },
+     {
+      "label": "26 Dec",
+      "value": 31,
+      "highlight": true
+     }
+    ],
+    "source": "Source: Israel Police via Al Jazeera, Times of Israel"
+   },
+   "no_photo": "No free photo of the night's protest exists.",
+   "contrast": [
+    {
+     "who": "Netanyahu",
+     "says": "Government is a dictatorship in the making, run by Arab parties"
+    },
+    {
+     "who": "Prime Minister Eisenkot",
+     "says": "Calls those claims lies that set the streets on fire"
+    }
+   ],
+   "published": "2026-12-27T11:08:00Z",
+   "updated": "2026-12-28T05:35:00Z",
+   "updates": [
+    {
+     "time": "2026-12-27T11:08:00Z",
+     "text": "On Saturday night 26 December, the rally ended in rioting for the third week running, with 31 police hurt and about 100 arrests."
+    }
+   ]
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "damascus-gate-jobar-qaboun-rebuild",
+   "region": "mena",
+   "where": "Syria · Damascus",
+   "title": "A $26 billion plan to rebuild Damascus districts alarms the owners",
+   "text": "A Qatari–Egyptian–Turkish consortium offers to rebuild Jobar, Qaboun and other war-wrecked districts for $26 billion. Owners would get 77 m² for every 100 m² they hold; Qaboun's council rejects the terms, and objections close around 24 January.",
+   "why": "Who keeps title will decide whether the displaced can return.",
+   "evidence": "Led SANA and Syrian and Lebanese Arabic outlets; almost no Western wire coverage.",
+   "links": [
+    {
+     "outlet": "SANA (state)",
+     "url": "https://sana.sy/governorates/damascus/2674511/",
+     "title": "Damascus governorate presents the 'Damascus Gate' project",
+     "lang": "Arabic"
+    },
+    {
+     "outlet": "7al.net",
+     "url": "https://7al.net/article/بوابة-دمشق-2/",
+     "title": "'Damascus Gate' at $26bn: will owners pay the price of reconstruction?",
+     "lang": "Arabic"
+    },
+    {
+     "outlet": "Annahar",
+     "url": "https://www.annahar.com/syria-news/378135/",
+     "title": "'Damascus Gate': a $26bn project to rebuild destroyed districts",
+     "lang": "Arabic"
+    }
+   ],
+   "place": {
+    "lon": 36.33,
+    "lat": 33.53,
+    "label": "Jobar",
+    "span": 6,
+    "highlight": [
+     "Syria"
+    ],
+    "secondary": [
+     "Lebanon"
+    ]
+   },
+   "published": "2026-12-28T05:35:00Z",
+   "updated": "2026-12-28T05:35:00Z"
+  },
+  {
+   "id": "trump-orders-somalia-remittance-ban",
+   "region": "africa",
+   "where": "Somalia",
+   "title": "Somalis weigh the cost of a US ban on money sent home",
+   "text": "Trump said on 27 December he would ban remittances from the US to Somalia, alleging welfare fraud. Somalia received about $3.1 billion from abroad in 2025, a quarter of its economy; the US share is $500–630 million a year, Garowe Online estimates.",
+   "why": "The money pays for food, school and medicine.",
+   "evidence": "Analysed by Garowe Online; abroad, coverage carried Trump's words, not the cost to families.",
+   "links": [
+    {
+     "outlet": "Garowe Online",
+     "url": "https://www.garoweonline.com/en/opinions/economic-analysis/trumps-planned-ban-on-remittances-to-somalia",
+     "title": "Trump's planned ban on remittances to Somalia"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
+     "title": "Trump threatens US remittance ban to stop alleged Somali 'scammers'"
+    }
+   ],
+   "place": {
+    "lon": 45.3,
+    "lat": 2.05,
+    "label": "Mogadishu",
+    "span": 14,
+    "highlight": [
+     "Somalia"
+    ],
+    "secondary": [
+     "Ethiopia",
+     "Kenya"
+    ]
+   },
+   "published": "2026-12-28T05:35:00Z",
+   "updated": "2026-12-28T05:35:00Z"
+  },
+  {
+   "id": "bishkek-22-infants-surrogacy-japarov-reprimand",
+   "region": "asia",
+   "where": "Kyrgyzstan · Bishkek",
+   "title": "22 babies of surrogate mothers found in a Bishkek house",
+   "text": "Police found 22 infants of surrogate mothers in a Bishkek house on 24 December; a clinic head is detained, and President Japarov ordered an inquiry into how many children were taken abroad.",
+   "why": "It exposes a barely supervised cross-border surrogacy trade.",
+   "evidence": "Led 24.kg and Informburo for days; little coverage outside Central Asia.",
+   "links": [
+    {
+     "outlet": "24.kg",
+     "url": "https://24.kg/article/zamglavy-kabmina-vzyal-na-lichnyj-kontrol-situaciyu-s-22-mladencami-v-bishkeke",
+     "title": "Deputy PM takes personal control of the case of 22 infants in Bishkek",
+     "lang": "Russian"
+    },
+    {
+     "outlet": "Informburo",
+     "url": "https://informburo.kz/novosti/bolee-20-novorozdennyx-nasli-v-castnom-dome-v-biskeke-cto-seicas-s-detmi-i-cto-grozit-vinovnym",
+     "title": "Over 20 newborns found in a Bishkek house: what now for the children",
+     "lang": "Russian"
+    }
+   ],
+   "place": {
+    "lon": 74.59,
+    "lat": 42.87,
+    "label": "Bishkek",
+    "span": 10,
+    "highlight": [
+     "Kyrgyzstan"
+    ],
+    "secondary": [
+     "Kazakhstan",
+     "Uzbekistan"
+    ]
+   },
+   "published": "2026-12-28T05:35:00Z",
+   "updated": "2026-12-28T05:35:00Z"
+  }
+ ]
 }
