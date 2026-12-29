@@ -802,16 +802,6 @@
    "place.label": "Pyhäjärvi"
   }
  },
- "japan-education-minister-seki-resigns": {
-  "src": "ebbd673e599db1ce",
-  "text": {
-   "where": "Japon",
-   "title": "Le ministre japonais de l'Éducation démissionne après des dîners de levée de fonds, deuxième départ du gouvernement Takaichi",
-   "text": "Yoshihiro Seki a remis sa démission à la Première ministre Sanae Takaichi le lundi 28 décembre, après des semaines de critiques pour avoir fait assister des fonctionnaires à des dîners de levée de fonds politique qu'il organisait. Une motion de censure de l'opposition au Sénat avait échoué plus tôt dans l'année ; l'article ne nomme pas de successeur.",
-   "links.0.title": "Le ministre de l'Éducation japonais Seki, très contesté, démissionne",
-   "place.label": "Tokyo"
-  }
- },
  "nairobi-bar-drunken-lectures-constitution": {
   "src": "4d2563629ccf66d2",
   "text": {
@@ -1341,31 +1331,32 @@
   }
  },
  "spain-king-nominates-feijoo-investiture": {
-  "src": "8da1582f16a59c3e",
+  "src": "a9af602cbe29c4b0",
   "text": {
    "kicker": "Europe · Espagne",
-   "status": "Désignation aujourd'hui",
-   "title": "Le roi d'Espagne s'apprête à charger Feijóo de former un gouvernement",
-   "facts.0": "Le roi Felipe VI termine mardi 29 décembre ses consultations avec les partis, recevant Vox à 10 h, les socialistes à 11 h et le Parti populaire (PP, conservateur) à midi, et devrait proposer le chef du PP, Alberto Núñez Feijóo, comme chef du gouvernement. Le PP a remporté les élections du 29 novembre avec 132 sièges sur 350 ; les socialistes du chef du gouvernement par intérim Pedro Sánchez en ont obtenu 116, et Vox est passé de 33 à 52.",
-   "facts.1": "Avec Vox et le petit UPN, Feijóo peut compter sur 186 voix, au-delà des 176 nécessaires. Le chef de Vox, Santiago Abascal, affirme que l'investiture « est faite » et que son parti votera pour sans entrer au gouvernement, même si aucun accord programmatique n'a été signé. Le PP souhaite un vote la semaine du 11 janvier, avant le sommet européen sur le budget 2028-2034 des 21 et 22 janvier.",
+   "status": "Désigné",
+   "title": "Le roi charge Feijóo de former un gouvernement, et il accepte",
+   "facts.0": "Le mardi 29 décembre, le roi Felipe VI a clos ses consultations avec les partis et, selon El País, a chargé le chef du Parti populaire (PP), Alberto Núñez Feijóo, de briguer la présidence du gouvernement ; Feijóo a accepté. Le PP a remporté les élections du 29 novembre avec 132 sièges sur 350 ; les socialistes du chef du gouvernement sortant, Pedro Sánchez, en ont obtenu 116 et Vox est passé de 33 à 52. Trois petits partis (Frente Amplio, PNV et Compromís) ont dit au roi qu'ils rejettent un gouvernement PP-Vox.",
+   "facts.1": "Avec Vox et le petit UPN, Feijóo peut compter sur 186 voix, au-dessus des 176 nécessaires. Le chef de Vox, Santiago Abascal, dit que l'investiture « est faite » et que son parti votera pour sans entrer au gouvernement, même si aucun accord de programme n'a été signé. Le PP veut un vote la semaine du 11 janvier, avant le sommet de l'UE sur le budget 2028-2034, les 21 et 22 janvier.",
    "views.0.who": "Presse espagnole de droite (Vozpópuli) :",
-   "views.0.view": "traite la désignation comme une formalité après l'engagement de soutien de Vox.",
+   "views.0.view": "traite la désignation comme une formalité après la promesse de soutien de Vox.",
    "views.0.links.0.title": "Felipe VI convoque les partis à des consultations les 28 et 29 décembre",
    "views.1.who": "Presse espagnole (El Independiente) :",
-   "views.1.view": "le PP presse Vox de régler vite ses exigences afin que Feijóo arrive au sommet européen en tant que chef du gouvernement.",
-   "views.1.links.0.title": "Feijóo presse Vox pour arriver au Conseil européen du 21 janvier en tant que chef du gouvernement",
+   "views.1.view": "le PP presse Vox de régler vite ses exigences pour que Feijóo arrive au sommet de l'UE en tant que chef du gouvernement.",
+   "views.1.links.0.title": "Feijóo presse Vox pour arriver investi au Conseil européen du 21 janvier",
    "views.2.who": "Presse catalane (Ara) :",
-   "views.2.view": "rappelle que Pedro Sánchez a demandé à l'UE de repousser le sommet pour que son successeur puisse y assister.",
+   "views.2.view": "rappelle que Sánchez a demandé à l'UE de reporter le sommet pour que son successeur puisse y assister.",
    "views.2.links.0.title": "Quand aura lieu l'investiture d'Alberto Núñez Feijóo ?",
    "views.3.who": "Presse espagnole de gauche (elDiario.es) :",
-   "views.3.view": "les futurs partenaires sont déjà divisés sur Cuba : Feijóo a appelé à la retenue et au respect du droit international, Abascal a salué la frappe.",
+   "views.3.view": "les futurs partenaires divergent déjà sur Cuba : Feijóo a appelé à la retenue et au respect du droit international, Abascal a salué la frappe.",
    "views.3.links.0.title": "Comment nous avons couvert l'attaque américaine contre Cuba le 28 décembre",
    "links.0.title": "Felipe VI convoque les partis à des consultations les 28 et 29 décembre",
-   "links.1.title": "Feijóo presse Vox pour arriver au Conseil européen du 21 janvier en tant que chef du gouvernement",
+   "links.1.title": "Feijóo presse Vox pour arriver investi au Conseil européen du 21 janvier",
    "links.2.title": "Quand aura lieu l'investiture d'Alberto Núñez Feijóo ?",
-   "links.3.title": "Le lendemain du vote des Espagnols",
+   "links.3.title": "Le lendemain du vote de l'Espagne",
    "place.label": "Madrid",
-   "image.caption": "Le Palais des Cortes, siège du Congrès des députés d'Espagne, à Madrid (2018)"
+   "image.caption": "Le Palais des Cortes, siège du Congrès des députés, Madrid (2018)",
+   "whats_new": "Mardi après-midi, le roi a chargé Feijóo de se présenter à l'investiture et Feijóo a accepté, selon El País."
   }
  },
  "niassa-nipepe-church-attack-34-beheaded": {
@@ -1848,6 +1839,27 @@
    "place.label": "Los Bronces et Santiago",
    "place.extra.0.label": "Los Bronces",
    "place.extra.1.label": "Santiago"
+  }
+ },
+ "russia-electronics-vat-levy-2027": {
+  "src": "d050a9755b882d8b",
+  "text": {
+   "field": "Prix",
+   "where": "Russie",
+   "title": "Les Russes se ruent sur l'électronique avant l'entrée en vigueur de nouvelles taxes",
+   "text": "À partir du 1er janvier, les achats sur des boutiques en ligne étrangères sont soumis à 22 % de TVA même sous 200 euros, et une nouvelle taxe technologique de 250 à 496 roubles par smartphone s'applique depuis le 27 décembre. Un économiste table sur 5 % de hausse des prix au plus du fait de ces charges ; un autre avertit que la pénurie mondiale de puces pourrait faire passer un téléphone de 100 000 roubles vers 140 000.",
+   "links.0.title": "Ce qui attend les prix de l'électronique en Russie en 2027",
+   "place.label": "Moscou"
+  }
+ },
+ "fiji-el-nino-drought-water-exports": {
+  "src": "295c3b91a7fab672",
+  "text": {
+   "where": "Fidji",
+   "title": "La sécheresse prive des communautés fidjiennes d'eau potable alors que les exportations d'eau en bouteille continuent",
+   "text": "Le gouvernement indique que les niveaux d'eau sont bas dans la plupart des îles et que de nombreuses communautés n'ont pas d'eau potable ; l'Allemagne a envoyé de l'eau en bouteille. Des propriétaires fonciers s'interrogent sur le droit de firmes étrangères d'exporter de l'eau, dont le volume a dépassé 79 millions de gallons en 2025 selon la Banque mondiale.",
+   "links.0.title": "Les Fidji frappées par la sécheresse malgré leurs exportations d'eau de luxe",
+   "place.label": "Fidji"
   }
  }
 }

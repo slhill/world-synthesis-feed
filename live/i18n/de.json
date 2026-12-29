@@ -802,16 +802,6 @@
    "place.label": "Pyhäjärvi"
   }
  },
- "japan-education-minister-seki-resigns": {
-  "src": "ebbd673e599db1ce",
-  "text": {
-   "where": "Japan",
-   "title": "Japans Bildungsminister tritt wegen Spendenpartys zurück, der zweite Minister Takaichis, der geht",
-   "text": "Yoshihiro Seki reichte am Montag, dem 28. Dezember, bei Ministerpräsidentin Sanae Takaichi seinen Rücktritt ein, nach wochenlanger Kritik, er habe Regierungsbeamte an politischen Spendenpartys teilnehmen lassen, die er selbst veranstaltete. Ein Misstrauensantrag der Opposition im Senat war Anfang des Jahres gescheitert; einen Nachfolger nennt der Bericht nicht.",
-   "links.0.title": "Angeschlagener japanischer Bildungsminister Seki tritt zurück",
-   "place.label": "Tokio"
-  }
- },
  "nairobi-bar-drunken-lectures-constitution": {
   "src": "4d2563629ccf66d2",
   "text": {
@@ -1341,31 +1331,32 @@
   }
  },
  "spain-king-nominates-feijoo-investiture": {
-  "src": "8da1582f16a59c3e",
+  "src": "a9af602cbe29c4b0",
   "text": {
    "kicker": "Europa · Spanien",
-   "status": "Nominierung heute",
-   "title": "Spaniens König will Feijóo mit der Regierungsbildung beauftragen",
-   "facts.0": "König Felipe VI. beendet am Dienstag, dem 29. Dezember, seine Konsultationen mit den Parteien: Er empfängt Vox um 10.00 Uhr, die Sozialisten um 11.00 Uhr und die konservative Volkspartei um 12.00 Uhr und wird voraussichtlich PP-Chef Alberto Núñez Feijóo als Ministerpräsidenten vorschlagen. Die PP gewann die Wahl vom 29. November mit 132 von 350 Sitzen; die Sozialisten des geschäftsführenden Ministerpräsidenten Pedro Sánchez kamen auf 116, und Vox legte von 33 auf 52 zu.",
-   "facts.1": "Mit Vox und der kleinen UPN kann Feijóo auf 186 Stimmen zählen, mehr als die erforderlichen 176. Vox-Chef Santiago Abascal sagt, die Investitur sei „erledigt“ und seine Partei werde mit Ja stimmen, ohne in die Regierung einzutreten, obwohl kein politisches Abkommen unterzeichnet wurde. Die PP will in der Woche des 11. Januar abstimmen, vor dem EU-Gipfel zum Haushalt 2028–34 am 21. und 22. Januar.",
+   "status": "Nominiert",
+   "title": "Spaniens König beauftragt Feijóo mit der Regierungsbildung, und er nimmt an",
+   "facts.0": "Am Dienstag, dem 29. Dezember, beendete König Felipe VI. seine Konsultationen mit den Parteien und beauftragte laut El País den Chef der Volkspartei (PP), Alberto Núñez Feijóo, mit dem Griff nach dem Regierungsvorsitz; Feijóo nahm an. Die PP gewann die Wahl vom 29. November mit 132 von 350 Sitzen; die Sozialisten des geschäftsführenden Ministerpräsidenten Pedro Sánchez kamen auf 116, Vox stieg von 33 auf 52. Drei kleine Parteien (Frente Amplio, PNV und Compromís) sagten dem König, sie lehnten eine Regierung aus PP und Vox ab.",
+   "facts.1": "Mit Vox und der kleinen UPN kann Feijóo mit 186 Stimmen rechnen, über den nötigen 176. Vox-Chef Santiago Abascal sagt, die Investitur sei „erledigt“ und seine Partei werde mit Ja stimmen, ohne in die Regierung einzutreten, obwohl kein Programmpakt unterzeichnet ist. Die PP will eine Abstimmung in der Woche des 11. Januar, vor dem EU-Gipfel zum Haushalt 2028–34 am 21. und 22. Januar.",
    "views.0.who": "Spanische rechtsgerichtete Presse (Vozpópuli):",
-   "views.0.view": "betrachtet die Nominierung nach Vox' Zusage der Unterstützung als Formsache.",
-   "views.0.links.0.title": "Felipe VI. beruft die Parteien für den 28. und 29. Dezember zu Konsultationen ein",
+   "views.0.view": "behandelt die Nominierung nach Voxs Zusage als Formsache.",
+   "views.0.links.0.title": "Felipe VI. lädt die Parteien am 28. und 29. Dezember zu Konsultationen",
    "views.1.who": "Spanische Presse (El Independiente):",
-   "views.1.view": "die PP dränge Vox, seine Forderungen rasch zu klären, damit Feijóo als Ministerpräsident zum EU-Gipfel reist.",
-   "views.1.links.0.title": "Feijóo drängt Vox, ihn als Ministerpräsidenten zum Europäischen Rat am 21. Januar gelangen zu lassen",
+   "views.1.view": "die PP drängt Vox, seine Forderungen rasch zu klären, damit Feijóo als Regierungschef zum EU-Gipfel kommt.",
+   "views.1.links.0.title": "Feijóo drängt Vox, als gewählter Regierungschef zum Europäischen Rat am 21. Januar zu kommen",
    "views.2.who": "Katalanische Presse (Ara):",
-   "views.2.view": "erinnert daran, dass Sánchez die EU gebeten hatte, den Gipfel zu verschieben, damit sein Nachfolger teilnehmen könne.",
+   "views.2.view": "erinnert daran, dass Sánchez die EU bat, den Gipfel zu verschieben, damit sein Nachfolger teilnehmen kann.",
    "views.2.links.0.title": "Wann findet die Investitur von Alberto Núñez Feijóo statt?",
    "views.3.who": "Spanische linksgerichtete Presse (elDiario.es):",
-   "views.3.view": "die künftigen Partner sind sich schon bei Kuba uneins: Feijóo mahnte zu Zurückhaltung und Achtung des Völkerrechts, Abascal feierte den Angriff.",
-   "views.3.links.0.title": "Wie wir am 28. Dezember über den US-Angriff auf Kuba berichtet haben",
-   "links.0.title": "Felipe VI. beruft die Parteien für den 28. und 29. Dezember zu Konsultationen ein",
-   "links.1.title": "Feijóo drängt Vox, ihn als Ministerpräsidenten zum Europäischen Rat am 21. Januar gelangen zu lassen",
+   "views.3.view": "die künftigen Partner sind sich bei Kuba bereits uneins: Feijóo mahnte zur Zurückhaltung und zur Achtung des Völkerrechts, Abascal feierte den Angriff.",
+   "views.3.links.0.title": "Wie wir am 28. Dezember über den US-Angriff auf Kuba berichteten",
+   "links.0.title": "Felipe VI. lädt die Parteien am 28. und 29. Dezember zu Konsultationen",
+   "links.1.title": "Feijóo drängt Vox, als gewählter Regierungschef zum Europäischen Rat am 21. Januar zu kommen",
    "links.2.title": "Wann findet die Investitur von Alberto Núñez Feijóo statt?",
    "links.3.title": "Der Tag nach Spaniens Wahl",
    "place.label": "Madrid",
-   "image.caption": "Der Palacio de las Cortes, Sitz des spanischen Abgeordnetenhauses, Madrid (2018)"
+   "image.caption": "Der Palacio de las Cortes, Sitz des Abgeordnetenhauses, Madrid (2018)",
+   "whats_new": "Am Dienstagnachmittag beauftragte der König Feijóo mit der Investitur, und Feijóo nahm an, berichtet El País."
   }
  },
  "niassa-nipepe-church-attack-34-beheaded": {
@@ -1848,6 +1839,27 @@
    "place.label": "Los Bronces und Santiago",
    "place.extra.0.label": "Los Bronces",
    "place.extra.1.label": "Santiago"
+  }
+ },
+ "russia-electronics-vat-levy-2027": {
+  "src": "d050a9755b882d8b",
+  "text": {
+   "field": "Preise",
+   "where": "Russland",
+   "title": "Russen stürmen die Elektronikläden, bevor neue Abgaben greifen",
+   "text": "Ab dem 1. Januar fallen auf Einkäufe in ausländischen Online-Shops 22 % Mehrwertsteuer an, auch unter 200 Euro; eine neue Technologieabgabe von 250 bis 496 Rubel je Smartphone gilt seit dem 27. Dezember. Ein Ökonom rechnet durch die Abgaben mit höchstens 5 % höheren Preisen; ein anderer warnt, der weltweite Chipmangel könne ein 100.000-Rubel-Handy Richtung 140.000 treiben.",
+   "links.0.title": "Was 2027 mit den Elektronikpreisen in Russland passiert",
+   "place.label": "Moskau"
+  }
+ },
+ "fiji-el-nino-drought-water-exports": {
+  "src": "295c3b91a7fab672",
+  "text": {
+   "where": "Fidschi",
+   "title": "Dürre in Fidschi lässt Gemeinden ohne Trinkwasser, während der Export von Flaschenwasser weitergeht",
+   "text": "Die Regierung sagt, der Wasserstand sei auf den meisten Inseln niedrig, viele Gemeinden hätten kein Trinkwasser; Deutschland schickte Flaschenwasser. Landbesitzer fragen, warum ausländische Firmen Wasser exportieren dürfen, dessen Menge 2025 laut Weltbank 79 Millionen Gallonen überstieg.",
+   "links.0.title": "Fidschi leidet unter Dürre trotz Exports von Luxuswasser",
+   "place.label": "Fidschi"
   }
  }
 }

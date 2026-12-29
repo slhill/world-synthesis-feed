@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-29",
-  "updated": "2026-12-29T14:09:00Z"
+  "updated": "2026-12-29T15:08:00Z"
  },
  "stories": [
   {
@@ -1052,10 +1052,10 @@
    "region": "europe",
    "score": 22,
    "kicker": "Europe · Spain",
-   "status": "Nomination today",
-   "title": "Spain's king set to name Feijóo to form a government",
+   "status": "Nominated",
+   "title": "Spain's king asks Feijóo to form a government, and he accepts",
    "facts": [
-    "King Felipe VI ends his consultations with the parties on Tuesday 29 December, seeing Vox at 10:00, the Socialists at 11:00 and the conservative People's Party at noon, and is expected to propose PP leader Alberto Núñez Feijóo as prime minister. The PP won the 29 November election with 132 of 350 seats; the Socialists of acting prime minister Pedro Sánchez took 116 and Vox rose from 33 to 52.",
+    "On Tuesday 29 December King Felipe VI ended his consultations with the parties and, according to El País, asked People's Party (PP) leader Alberto Núñez Feijóo to seek the premiership; Feijóo accepted. The PP won the 29 November election with 132 of 350 seats; the Socialists of acting prime minister Pedro Sánchez took 116 and Vox rose from 33 to 52. Three small parties (Frente Amplio, PNV and Compromís) told the King they reject a PP–Vox government.",
     "With Vox and the small UPN, Feijóo can count on 186 votes, above the 176 needed. Vox leader Santiago Abascal says the investiture \"is done\" and that his party will vote yes without entering government, though no policy pact has been signed. The PP wants a vote in the week of 11 January, before the EU summit on the 2028–34 budget on 21–22 January."
    ],
    "views": [
@@ -1179,7 +1179,8 @@
     "credit": "Photo: Zaqarbal / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T05:36:00Z"
+   "updated": "2026-12-29T15:08:00Z",
+   "whats_new": "On Tuesday afternoon the King asked Feijóo to stand for investiture and Feijóo accepted, El País reports."
   },
   {
    "id": "bangladesh-fortifies-border-hasina-window",
@@ -2606,6 +2607,33 @@
      "Cuba"
     ]
    }
+  },
+  {
+   "id": "russia-electronics-vat-levy-2027",
+   "region": "europe",
+   "field": "Prices",
+   "where": "Russia",
+   "title": "Russian shoppers rush to buy electronics before new charges take effect",
+   "text": "From 1 January, purchases from foreign online shops carry 22% VAT even under €200, and a new technology levy of 250–496 rubles per smartphone began on 27 December. One economist expects at most 5% on prices from the charges; another warns global chip shortages could push a 100,000-ruble phone toward 140,000.",
+   "links": [
+    {
+     "outlet": "Fontanka",
+     "url": "https://www.fontanka.ru/2026/12/25/76856110/",
+     "title": "What will happen to electronics prices in Russia in 2027",
+     "lang": "Russian"
+    }
+   ],
+   "place": {
+    "lon": 37.6,
+    "lat": 55.75,
+    "label": "Moscow",
+    "span": 30,
+    "highlight": [
+     "Russia"
+    ]
+   },
+   "published": "2026-12-29T15:08:00Z",
+   "updated": "2026-12-29T15:08:00Z"
   },
   {
    "id": "oil-tanker-attacks-oman-brent-90",
@@ -4308,34 +4336,6 @@
    "updated": "2026-12-28T05:35:00Z"
   },
   {
-   "id": "japan-education-minister-seki-resigns",
-   "region": "asia",
-   "where": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "title": "Japan's education minister resigns over fund-raising parties, the second Takaichi minister to go",
-   "text": "Yoshihiro Seki handed his resignation to Prime Minister Sanae Takaichi on Monday 28 December, after weeks of criticism that he had had government officials attend political fund-raising parties he hosted. A Senate censure motion from the opposition had failed earlier this year; the report names no successor.",
-   "links": [
-    {
-     "outlet": "Nippon.com",
-     "url": "https://nippon.com/en/articles/-/59609",
-     "title": "Embattled Japanese Education Min. Seki Resigns"
-    }
-   ],
-   "place": {
-    "lon": 139.69,
-    "lat": 35.69,
-    "label": "Tokyo",
-    "span": 14,
-    "highlight": [
-     "Japan"
-    ]
-   },
-   "published": "2026-12-28T03:07:00Z",
-   "updated": "2026-12-28T03:07:00Z"
-  },
-  {
    "id": "finland-shoots-down-russian-kh-101-missile",
    "region": "europe",
    "where": "Finland",
@@ -4468,6 +4468,34 @@
    },
    "published": "2026-12-29T09:07:00Z",
    "updated": "2026-12-29T09:07:00Z"
+  },
+  {
+   "id": "fiji-el-nino-drought-water-exports",
+   "region": "oceania",
+   "where": "Fiji",
+   "title": "Fiji's drought leaves communities without drinking water as bottled-water exports continue",
+   "text": "The government says water levels are low across most of the islands and many communities have no drinking water; Germany has sent bottled water. Landowners question why foreign firms may export water, which topped 79 million gallons in 2025 per the World Bank.",
+   "countries": [
+    "Fiji"
+   ],
+   "links": [
+    {
+     "outlet": "Hawaiʻi Public Radio",
+     "url": "https://www.hawaiipublicradio.org/pacific-news-minute/2026-12-23/pacific-news-minute-fiji-faces-droughts-despite-luxury-water-exports",
+     "title": "Fiji faces droughts despite luxury water exports"
+    }
+   ],
+   "place": {
+    "lon": 178.0,
+    "lat": -17.8,
+    "label": "Fiji",
+    "span": 12,
+    "highlight": [
+     "Fiji"
+    ]
+   },
+   "published": "2026-12-29T15:08:00Z",
+   "updated": "2026-12-29T15:08:00Z"
   }
  ],
  "swiss": [

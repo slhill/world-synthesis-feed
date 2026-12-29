@@ -802,16 +802,6 @@
    "place.label": "Pyhäjärvi"
   }
  },
- "japan-education-minister-seki-resigns": {
-  "src": "ebbd673e599db1ce",
-  "text": {
-   "where": "Japón",
-   "title": "Dimite el ministro de Educación de Japón por las fiestas de recaudación de fondos, el segundo ministro de Takaichi que se va",
-   "text": "Yoshihiro Seki presentó su dimisión a la primera ministra Sanae Takaichi el lunes 28 de diciembre, tras semanas de críticas por haber hecho asistir a funcionarios del Gobierno a fiestas de recaudación de fondos políticas que él organizaba. Una moción de censura de la oposición en el Senado fracasó a principios de este año; la información no menciona a un sucesor.",
-   "links.0.title": "Dimite el acosado ministro de Educación japonés Seki",
-   "place.label": "Tokio"
-  }
- },
  "nairobi-bar-drunken-lectures-constitution": {
   "src": "4d2563629ccf66d2",
   "text": {
@@ -1341,31 +1331,32 @@
   }
  },
  "spain-king-nominates-feijoo-investiture": {
-  "src": "8da1582f16a59c3e",
+  "src": "a9af602cbe29c4b0",
   "text": {
    "kicker": "Europa · España",
-   "status": "Propuesta hoy",
-   "title": "El rey de España propondrá a Feijóo para formar Gobierno",
-   "facts.0": "El rey Felipe VI concluye este martes 29 de diciembre su ronda de consultas con los partidos: recibe a Vox a las 10:00, a los socialistas a las 11:00 y al conservador Partido Popular a mediodía, y se espera que proponga como presidente del Gobierno al líder del PP, Alberto Núñez Feijóo. El PP ganó las elecciones del 29 de noviembre con 132 de los 350 escaños; los socialistas del presidente en funciones, Pedro Sánchez, obtuvieron 116 y Vox pasó de 33 a 52.",
-   "facts.1": "Con Vox y la pequeña UPN, Feijóo puede contar con 186 votos, por encima de los 176 necesarios. El líder de Vox, Santiago Abascal, dice que la investidura «está hecha» y que su partido votará sí sin entrar en el Gobierno, aunque no se ha firmado ningún pacto programático. El PP quiere una votación en la semana del 11 de enero, antes de la cumbre de la UE sobre el presupuesto 2028-2034, los días 21 y 22 de enero.",
-   "views.0.who": "La prensa española de tendencia derechista (Vozpópuli):",
-   "views.0.view": "trata la propuesta como un mero trámite tras el compromiso de apoyo de Vox.",
-   "views.0.links.0.title": "Felipe VI convoca a los partidos a consultas el 28 y el 29 de diciembre",
-   "views.1.who": "La prensa española (El Independiente):",
-   "views.1.view": "el PP presiona a Vox para que resuelva pronto sus exigencias y Feijóo llegue a la cumbre de la UE como presidente del Gobierno.",
-   "views.1.links.0.title": "Feijóo presiona a Vox para llegar al Consejo Europeo del 21 de enero como presidente del Gobierno",
-   "views.2.who": "La prensa catalana (Ara):",
-   "views.2.view": "recuerda que Sánchez pidió a la UE que aplazara la cumbre para que su sucesor pudiera asistir.",
+   "status": "Designado",
+   "title": "El Rey encarga a Feijóo formar gobierno y él acepta",
+   "facts.0": "El martes 29 de diciembre el rey Felipe VI cerró las consultas con los partidos y, según El País, encargó al líder del Partido Popular (PP), Alberto Núñez Feijóo, que aspire a la presidencia del Gobierno; Feijóo aceptó. El PP ganó las elecciones del 29 de noviembre con 132 de 350 escaños; los socialistas del presidente en funciones, Pedro Sánchez, obtuvieron 116 y Vox pasó de 33 a 52. Tres partidos pequeños (Frente Amplio, PNV y Compromís) dijeron al Rey que rechazan un gobierno de PP y Vox.",
+   "facts.1": "Con Vox y la pequeña UPN, Feijóo cuenta con 186 votos, por encima de los 176 necesarios. El líder de Vox, Santiago Abascal, dice que la investidura \"está hecha\" y que su partido votará a favor sin entrar en el Gobierno, aunque no se ha firmado ningún pacto programático. El PP quiere una votación en la semana del 11 de enero, antes de la cumbre de la UE sobre el presupuesto 2028–34, el 21 y 22 de enero.",
+   "views.0.who": "Prensa española de derechas (Vozpópuli):",
+   "views.0.view": "trata la designación como una formalidad tras el compromiso de apoyo de Vox.",
+   "views.0.links.0.title": "Felipe VI convoca a los partidos a consultas el 28 y 29 de diciembre",
+   "views.1.who": "Prensa española (El Independiente):",
+   "views.1.view": "el PP presiona a Vox para que cierre pronto sus exigencias y Feijóo llegue a la cumbre de la UE como presidente.",
+   "views.1.links.0.title": "Feijóo presiona a Vox para llegar al Consejo Europeo del 21 de enero investido presidente",
+   "views.2.who": "Prensa catalana (Ara):",
+   "views.2.view": "recuerda que Sánchez pidió a la UE aplazar la cumbre para que su sucesor pudiera asistir.",
    "views.2.links.0.title": "¿Cuándo será la investidura de Alberto Núñez Feijóo?",
-   "views.3.who": "La prensa española de tendencia izquierdista (elDiario.es):",
-   "views.3.view": "los futuros socios ya se dividen sobre Cuba: Feijóo pidió contención y respeto al derecho internacional, Abascal celebró el ataque.",
-   "views.3.links.0.title": "Cómo cubrimos el ataque de EE. UU. contra Cuba el 28 de diciembre",
-   "links.0.title": "Felipe VI convoca a los partidos a consultas el 28 y el 29 de diciembre",
-   "links.1.title": "Feijóo presiona a Vox para llegar al Consejo Europeo del 21 de enero como presidente del Gobierno",
+   "views.3.who": "Prensa española de izquierdas (elDiario.es):",
+   "views.3.view": "los futuros socios ya se dividen sobre Cuba: Feijóo pidió contención y respeto al derecho internacional; Abascal celebró el ataque.",
+   "views.3.links.0.title": "Cómo cubrimos el ataque de EE UU a Cuba el 28 de diciembre",
+   "links.0.title": "Felipe VI convoca a los partidos a consultas el 28 y 29 de diciembre",
+   "links.1.title": "Feijóo presiona a Vox para llegar al Consejo Europeo del 21 de enero investido presidente",
    "links.2.title": "¿Cuándo será la investidura de Alberto Núñez Feijóo?",
-   "links.3.title": "El día después de que hablara España",
+   "links.3.title": "El día después de que habló España",
    "place.label": "Madrid",
-   "image.caption": "El Palacio de las Cortes, sede del Congreso de los Diputados de España, Madrid (2018)"
+   "image.caption": "El Palacio de las Cortes, sede del Congreso de los Diputados, Madrid (2018)",
+   "whats_new": "El martes por la tarde el Rey encargó a Feijóo presentarse a la investidura y Feijóo aceptó, según El País."
   }
  },
  "niassa-nipepe-church-attack-34-beheaded": {
@@ -1848,6 +1839,27 @@
    "place.label": "Los Bronces y Santiago",
    "place.extra.0.label": "Los Bronces",
    "place.extra.1.label": "Santiago"
+  }
+ },
+ "russia-electronics-vat-levy-2027": {
+  "src": "d050a9755b882d8b",
+  "text": {
+   "field": "Precios",
+   "where": "Rusia",
+   "title": "Los rusos se apresuran a comprar electrónica antes de que entren en vigor nuevos gravámenes",
+   "text": "Desde el 1 de enero, las compras en tiendas extranjeras en línea llevan un IVA del 22 % incluso por debajo de 200 euros, y desde el 27 de diciembre rige un nuevo gravamen tecnológico de entre 250 y 496 rublos por teléfono inteligente. Un economista espera un alza de los precios de como máximo el 5 % por estos cargos; otro advierte de que la escasez mundial de chips podría llevar un teléfono de 100.000 rublos hacia los 140.000.",
+   "links.0.title": "Qué pasará con los precios de la electrónica en Rusia en 2027",
+   "place.label": "Moscú"
+  }
+ },
+ "fiji-el-nino-drought-water-exports": {
+  "src": "295c3b91a7fab672",
+  "text": {
+   "where": "Fiyi",
+   "title": "La sequía deja a comunidades de Fiyi sin agua potable mientras siguen las exportaciones de agua embotellada",
+   "text": "El Gobierno dice que los niveles de agua son bajos en la mayor parte de las islas y que muchas comunidades no tienen agua potable; Alemania ha enviado agua embotellada. Los propietarios de la tierra cuestionan que empresas extranjeras puedan exportar agua, cuyo volumen superó los 79 millones de galones en 2025, según el Banco Mundial.",
+   "links.0.title": "Fiyi sufre sequías pese a sus exportaciones de agua de lujo",
+   "place.label": "Fiyi"
   }
  }
 }
