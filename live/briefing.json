@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-29",
-  "updated": "2026-12-29T20:07:00Z"
+  "updated": "2026-12-29T21:09:00Z"
  },
  "stories": [
   {
@@ -1053,6 +1053,100 @@
    }
   },
   {
+   "id": "yemen-saudi-strikes-ras-isa-houthi-taiz-siege",
+   "region": "mena",
+   "score": 28,
+   "kicker": "Middle East · Yemen",
+   "status": "Developing",
+   "title": "Saudi-led strikes hit Houthi fuel port Ras Isa again as the Houthis press on besieged Taiz",
+   "facts": [
+    "The Saudi-led coalition has struck tankers at Ras Isa, a fuel port on Yemen's Red Sea coast held by the Houthis, on several days since 19 December; air strikes were reported there again on Tuesday 29 December. The Houthi-run Al-Masirah TV says the strike on Friday 25 December killed two people and wounded 10, and that a Saudi strike also knocked out the province's main solar power plant. The coalition says it hit vessels that bypassed a UN inspection mechanism and denies targeting civilians; a satellite analysis cited by Maritime Executive shows damage to at least three more tankers.",
+    "The Houthis have told ports and shippers to evacuate Saudi Red Sea ports and, according to the government, fired 14 ballistic missiles and drones at the besieged city of Taiz in 24 hours, one of which hit a market. Yemen's recognised government says its forces have carried out more than 1,000 strikes on Houthi positions; none of these counts could be checked. Taiz's governor says the Houthis cut all road traffic into the city on 9 December and that, by 17 December, food stocks covered about a tenth of the needs of its 1.6 million people, while drinking water costs about four times as much as before."
+   ],
+   "views": [
+    {
+     "who": "Saudi-led coalition:",
+     "view": "Says it acted against ships smuggling supplies to Ras Isa in breach of the UN inspection system, applies strict targeting standards, and will answer attacks on civilians with a firm response.",
+     "links": [
+      {
+       "outlet": "Al-Monitor / Reuters",
+       "url": "https://www.shafaq.com/en/Middle-East/Saudi-strikes-on-Yemen-s-Ras-Issa-port-kill-two-Houthis-say",
+       "title": "Saudi strikes on Yemen's Ras Issa port kill two, Houthis say"
+      }
+     ]
+    },
+    {
+     "who": "Houthis (via Al-Masirah TV):",
+     "view": "Blame Saudi Arabia for civilian deaths at Ras Isa and warn shipping firms to pull ships and staff out of Saudi Red Sea ports.",
+     "links": [
+      {
+       "outlet": "gCaptain / Reuters",
+       "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+       "title": "Houthis threaten Saudi ports after Ras Isa operation"
+      }
+     ]
+    },
+    {
+     "who": "Taiz authorities (via Arab News):",
+     "view": "Say the Houthi blockade has left the city with a tenth of its food needs and almost no fuel or oxygen for hospitals.",
+     "links": [
+      {
+       "outlet": "Arab News",
+       "url": "https://arabnews.com/middle-east/taiz-residents-reel-under-crippling-houthi-siege-3017362",
+       "title": "Taiz residents reel under crippling Houthi siege"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
+     "title": "Houthis launch 14 ballistic missiles, drones towards Yemen's Taiz"
+    },
+    {
+     "outlet": "Maritime Executive",
+     "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+     "title": "Saudi forces hit four more tankers at Ras Isa"
+    },
+    {
+     "outlet": "Arab News",
+     "url": "https://arabnews.com/middle-east/taiz-residents-reel-under-crippling-houthi-siege-3017362",
+     "title": "Taiz residents reel under crippling Houthi siege"
+    },
+    {
+     "outlet": "gCaptain / Reuters",
+     "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+     "title": "Houthis threaten Saudi ports after Ras Isa operation"
+    }
+   ],
+   "place": {
+    "lon": 42.9,
+    "lat": 14.8,
+    "label": "Ras Isa, Hodeidah",
+    "span": 9,
+    "highlight": [
+     "Yemen"
+    ],
+    "secondary": [
+     "Saudi Arabia"
+    ]
+   },
+   "whats_new": "On Tuesday 29 December air strikes were again reported on Ras Isa, days after Saudi-led strikes hit more tankers and the Houthis fired missiles at Taiz.",
+   "contrast": [
+    {
+     "who": "Saudi-led coalition",
+     "says": "Hit smuggling ships; does not target civilians"
+    },
+    {
+     "who": "Houthis",
+     "says": "Saudi strikes killed two seafarers and wounded 10"
+    }
+   ],
+   "published": "2026-12-29T21:08:00Z",
+   "updated": "2026-12-29T21:08:00Z"
+  },
+  {
    "id": "spain-king-nominates-feijoo-investiture",
    "region": "europe",
    "score": 22,
@@ -1186,6 +1280,53 @@
    "published": "2026-12-29T05:36:00Z",
    "updated": "2026-12-29T15:08:00Z",
    "whats_new": "On Tuesday afternoon the King asked Feijóo to stand for investiture and Feijóo accepted, El País reports."
+  },
+  {
+   "id": "un-caretaker-pollard-no-vote-date",
+   "kind": "followup",
+   "followup_of": "un-no-secretary-general-pollard-caretaker",
+   "region": "world",
+   "kicker": "United Nations · New York",
+   "title": "No date is set to choose the UN's next chief; a caretaker starts on 1 January",
+   "facts": [
+    "No date had been set for another vote on who will lead the United Nations, AFP reported on 25 December.",
+    "Eleven rounds in the Security Council failed to produce a successor to António Guterres, whose term ends on 31 December. On 23 December the General Assembly swore in Catherine Pollard, 66, of Guyana, as caretaker from 1 January to 28 February. She is the first woman to head the UN, with the full powers of the office, but the Council says she may not be a candidate for the permanent post. Richard Gowan of the International Crisis Group called a choice within two months \"distinctly optimistic\"."
+   ],
+   "links": [
+    {
+     "outlet": "La Nación, Paraguay (AFP)",
+     "url": "https://www.lanacion.com.py/mundo/2026/12/25/catherine-pollard-asume-como-primera-jefa-interina-de-la-onu-ante-el-bloqueo-para-elegir-sucesor/",
+     "lang": "Spanish",
+     "title": "Catherine Pollard becomes the UN's first interim chief amid deadlock over a successor"
+    },
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169065",
+     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General"
+    },
+    {
+     "outlet": "ABC News, US (AP)",
+     "url": "https://abcnews.com/US/wireStory/set-give-final-approval-catherine-pollard-caretaker-secretary-139152780",
+     "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961"
+    }
+   ],
+   "place": {
+    "lon": -73.97,
+    "lat": 40.75,
+    "label": "UN, New York",
+    "span": 14,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-29T03:25:00Z",
+   "updated": "2026-12-29T03:25:00Z",
+   "image": {
+    "file": "images/un-caretaker-pollard-no-vote-date-2.jpg",
+    "caption": "The United Nations headquarters in Manhattan, seen from Gantry Plaza State Park (2021)",
+    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Midtown_Manhattan_Skyline_004_(cropped).jpg"
+   }
   },
   {
    "id": "bangladesh-fortifies-border-hasina-window",
@@ -1426,53 +1567,6 @@
    ]
   },
   {
-   "id": "un-caretaker-pollard-no-vote-date",
-   "kind": "followup",
-   "followup_of": "un-no-secretary-general-pollard-caretaker",
-   "region": "world",
-   "kicker": "United Nations · New York",
-   "title": "No date is set to choose the UN's next chief; a caretaker starts on 1 January",
-   "facts": [
-    "No date had been set for another vote on who will lead the United Nations, AFP reported on 25 December.",
-    "Eleven rounds in the Security Council failed to produce a successor to António Guterres, whose term ends on 31 December. On 23 December the General Assembly swore in Catherine Pollard, 66, of Guyana, as caretaker from 1 January to 28 February. She is the first woman to head the UN, with the full powers of the office, but the Council says she may not be a candidate for the permanent post. Richard Gowan of the International Crisis Group called a choice within two months \"distinctly optimistic\"."
-   ],
-   "links": [
-    {
-     "outlet": "La Nación, Paraguay (AFP)",
-     "url": "https://www.lanacion.com.py/mundo/2026/12/25/catherine-pollard-asume-como-primera-jefa-interina-de-la-onu-ante-el-bloqueo-para-elegir-sucesor/",
-     "lang": "Spanish",
-     "title": "Catherine Pollard becomes the UN's first interim chief amid deadlock over a successor"
-    },
-    {
-     "outlet": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1169065",
-     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General"
-    },
-    {
-     "outlet": "ABC News, US (AP)",
-     "url": "https://abcnews.com/US/wireStory/set-give-final-approval-catherine-pollard-caretaker-secretary-139152780",
-     "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961"
-    }
-   ],
-   "place": {
-    "lon": -73.97,
-    "lat": 40.75,
-    "label": "UN, New York",
-    "span": 14,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "published": "2026-12-29T03:25:00Z",
-   "updated": "2026-12-29T03:25:00Z",
-   "image": {
-    "file": "images/un-caretaker-pollard-no-vote-date-2.jpg",
-    "caption": "The United Nations headquarters in Manhattan, seen from Gantry Plaza State Park (2021)",
-    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Midtown_Manhattan_Skyline_004_(cropped).jpg"
-   }
-  },
-  {
    "id": "kashmir-snow-avalanches-nine-dead",
    "region": "asia",
    "score": 23,
@@ -1627,6 +1721,41 @@
      "text": "On Monday 28 December, the bodies of four soldiers were recovered from an avalanche in Kupwara, taking the toll across Kashmir and Ladakh to at least 18."
     }
    ]
+  },
+  {
+   "id": "seehaus-family-table-young-prisoners",
+   "kind": "life",
+   "region": "europe",
+   "kicker": "Western Europe · Germany",
+   "title": "A family that shares its table with young prisoners",
+   "facts": [
+    "At eight in the morning, near Stuttgart, a five-year-old eats breakfast at a big wooden table beside three young men serving prison sentences.",
+    "The child's parents, Debbie and Carsten, are house parents at Seehaus, a prison with no fence, bars or locked doors, for offenders aged 14 to 23. They get up at 5:45 to exercise. Newcomers are escorted even to the toilet, and some ask to go back to an ordinary prison. \"This environment is tougher than regular prison,\" Debbie told the BBC. The young men may not be alone with the child, and nobody convicted of a sexual offence is admitted. Some neighbours protested when it opened; now there is a yearly festival for them. When a sentence ends, the house exchanges gifts and cooks a special meal."
+   ],
+   "links": [
+    {
+     "outlet": "BBC News (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/family-share-home-young-offenders-004952745.html",
+     "title": "This family share a home with young offenders"
+    },
+    {
+     "outlet": "La Prensa (BBC Mundo)",
+     "url": "https://www.laprensani.com/2026/12/27/internacionales/3827339-prision-sin-rejas-alemania",
+     "title": "The German prison without bars where a family lives with young offenders",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": 9.01,
+    "lat": 48.8,
+    "label": "Near Stuttgart",
+    "span": 8,
+    "highlight": [
+     "Germany"
+    ]
+   },
+   "published": "2026-12-28T03:30:00Z",
+   "updated": "2026-12-28T05:35:00Z"
   },
   {
    "id": "gulf-tanker-attacks-iraq-halts-basra-pumping",
@@ -1797,41 +1926,6 @@
      "text": "On Monday evening, a drone strike in southern Iraq killed a Kataeb Hezbollah commander and three Iranians; Baghdad ordered an inquiry and Tehran is investigating."
     }
    ]
-  },
-  {
-   "id": "seehaus-family-table-young-prisoners",
-   "kind": "life",
-   "region": "europe",
-   "kicker": "Western Europe · Germany",
-   "title": "A family that shares its table with young prisoners",
-   "facts": [
-    "At eight in the morning, near Stuttgart, a five-year-old eats breakfast at a big wooden table beside three young men serving prison sentences.",
-    "The child's parents, Debbie and Carsten, are house parents at Seehaus, a prison with no fence, bars or locked doors, for offenders aged 14 to 23. They get up at 5:45 to exercise. Newcomers are escorted even to the toilet, and some ask to go back to an ordinary prison. \"This environment is tougher than regular prison,\" Debbie told the BBC. The young men may not be alone with the child, and nobody convicted of a sexual offence is admitted. Some neighbours protested when it opened; now there is a yearly festival for them. When a sentence ends, the house exchanges gifts and cooks a special meal."
-   ],
-   "links": [
-    {
-     "outlet": "BBC News (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/family-share-home-young-offenders-004952745.html",
-     "title": "This family share a home with young offenders"
-    },
-    {
-     "outlet": "La Prensa (BBC Mundo)",
-     "url": "https://www.laprensani.com/2026/12/27/internacionales/3827339-prision-sin-rejas-alemania",
-     "title": "The German prison without bars where a family lives with young offenders",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": 9.01,
-    "lat": 48.8,
-    "label": "Near Stuttgart",
-    "span": 8,
-    "highlight": [
-     "Germany"
-    ]
-   },
-   "published": "2026-12-28T03:30:00Z",
-   "updated": "2026-12-28T05:35:00Z"
   },
   {
    "id": "nairobi-bar-drunken-lectures-constitution",
@@ -3306,6 +3400,43 @@
    },
    "published": "2026-12-29T20:07:00Z",
    "updated": "2026-12-29T20:07:00Z"
+  },
+  {
+   "id": "russia-ukraine-1400-prisoner-swap-30-31-december",
+   "region": "europe",
+   "where": "Ukraine and Russia",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "title": "Russia and Ukraine plan to swap another 1,400 prisoners on 30–31 December",
+   "text": "Wire reports say a further 1,400 prisoners of war are due to be exchanged on 30–31 December. US envoy Jared Kushner said on 24 December the next stage was being prepared, after 2,004 returned home on 15–16 December in the war's largest swap, and Donald Trump said another 1,400 would come home by year's end.",
+   "links": [
+    {
+     "outlet": "TASS",
+     "url": "https://tass.com/world/2240369",
+     "title": "US special envoy confirms preparations for next phase of Russia-Ukraine POW swap"
+    },
+    {
+     "outlet": "LIGA.net",
+     "url": "https://news.liga.net/en/war/news/another-1-400-will-return-by-the-end-of-the-year-trump-reacted-to-the-prisoner-exchange",
+     "title": "\"Another 1,400 will return by the end of the year.\" Trump reacted to the prisoner exchange"
+    }
+   ],
+   "place": {
+    "lon": 30.5,
+    "lat": 50.45,
+    "label": "Ukraine",
+    "span": 13,
+    "highlight": [
+     "Ukraine"
+    ],
+    "secondary": [
+     "Russia"
+    ]
+   },
+   "published": "2026-12-29T21:08:00Z",
+   "updated": "2026-12-29T21:08:00Z"
   }
  ],
  "swiss": [
