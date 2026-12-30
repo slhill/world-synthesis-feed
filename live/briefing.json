@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-30",
-  "updated": "2026-12-30T18:08:00Z"
+  "updated": "2026-12-30T19:08:00Z"
  },
  "stories": [
   {
@@ -4076,6 +4076,40 @@
    },
    "published": "2026-12-30T14:08:00Z",
    "updated": "2026-12-30T14:08:00Z"
+  },
+  {
+   "id": "dudinka-arctic-town-heat-water-outage",
+   "region": "europe",
+   "where": "Russia",
+   "countries": [
+    "Russia"
+   ],
+   "title": "Arctic town of Dudinka spends days without heat and water at -25°C",
+   "text": "After a power-line failure at its boiler house overnight on 22 December, all of Dudinka's 126 apartment blocks, about 19,000 people, lost heat in temperatures near -25°C. Residents melted snow for water and pipes burst when heat returned. The town declared an emergency, water is being trucked in, and investigators opened a negligence case.",
+   "links": [
+    {
+     "outlet": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/12/23/residents-of-russian-arctic-town-left-without-heat-and-water-for-second-day-in-subzero-temperatures-they-re-melting-snow-to-get-by",
+     "title": "Residents of Russian Arctic town left without heat and water for second day in subzero temperatures"
+    },
+    {
+     "outlet": "Radio Svoboda",
+     "url": "https://www.svoboda.org/a/u-nas-apokalipsis-kak-zamerzaet-zapolyarnaya-dudinka/33926494.html",
+     "lang": "Russian",
+     "title": "'It's an apocalypse here!' How Arctic Dudinka is freezing"
+    }
+   ],
+   "place": {
+    "lon": 86.18,
+    "lat": 69.4,
+    "label": "Dudinka",
+    "span": 14,
+    "highlight": [
+     "Russia"
+    ]
+   },
+   "published": "2026-12-30T19:08:00Z",
+   "updated": "2026-12-30T19:08:00Z"
   }
  ],
  "swiss": [
