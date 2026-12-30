@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-30",
-  "updated": "2026-12-30T19:08:00Z"
+  "updated": "2026-12-30T20:09:00Z"
  },
  "stories": [
   {
@@ -491,11 +491,11 @@
    "score": 23,
    "kicker": "Europe · Russia–Ukraine war",
    "status": "Truce from 23:01",
-   "title": "Russia says a Ukrainian strike killed 15 in Lgov; Russian attacks black out Ukraine's grid before truce",
+   "title": "Russia says a Ukrainian strike killed 18 in Lgov; Russian attacks black out Ukraine's grid before truce",
    "facts": [
-    "In Russia's Kursk region, governor Alexander Khinshtein says a Ukrainian strike on the town of Lgov killed at least 15 people and wounded 40 on Wednesday 30 December. He says six of the dead were police officers, and the rest were civilians, including a four-year-old girl and her mother at a grocery store. The count rose through the day from three. Foreign ministry spokeswoman Maria Zakharova calls it a \"heinous attack on civilians\" that \"would not go unpunished\". Kyiv has not claimed the strike or commented on it, and the figures have not been independently verified. Power failed in Lgov and four neighbouring districts. It came hours before the truce.",
+    "In Russia's Kursk region, governor Alexander Khinshtein says a Ukrainian strike on the town of Lgov killed 18 people and wounded 40 on Wednesday 30 December. He says six of the dead were police officers, and the rest were civilians, including a four-year-old girl and her mother at a grocery store. The count rose through the day from three to 18; TASS says people may still be under rubble. Foreign ministry spokeswoman Maria Zakharova calls it a \"heinous attack on civilians\" that \"would not go unpunished\". Kyiv has not claimed the strike or commented on it, and the figures have not been independently verified. Power failed in Lgov and four neighbouring districts. It came hours before the truce.",
     "A Russian attack with ballistic and cruise missiles and strike drones hit Ukraine shortly after midnight on Wednesday 30 December, and at about 02:55 the unified power grid failed. Kirovohrad and Dnipropetrovsk regions lost nearly all power, with emergency outages in Kyiv, Odesa, Kharkiv, Poltava, Sumy, Zaporizhzhia and Mykolaiv regions. In Kryvyi Rih, 223 miners were stuck underground; one early report had 77 brought up and 146 still below while rescuers worked, and the city's defence council chief Oleksandr Vilkul said the whole city was without power. Water pumping stopped in Poltava and parts of Kyiv, and electric transport stopped in Kharkiv. Kyiv's mayor said two sites on the eastern bank were hit, and one person died in the suburb of Boryspil. Kharkiv and its region were cut off entirely, and Kyiv's mayor said four people were hurt, including a 14-year-old girl.",
-    "Kyiv had already suspended most trams and trolleybuses on 29 December; the energy ministry counts over 100 attacks on energy sites in a week, and Kyiv's water utility told residents to keep three days of water. A truce runs from 23:01 Kyiv time on 30 December to 23:01 on 1 January, the second of three holiday pauses brokered by the US, with no progress toward a lasting ceasefire. Russia's negotiator Vladimir Medinsky said 700 prisoners from each side would be swapped on 30–31 December."
+    "Kyiv had already suspended most trams and trolleybuses on 29 December; the energy ministry counts over 100 attacks on energy sites in a week, and Kyiv's water utility told residents to keep three days of water. A truce runs from 23:01 Kyiv time on 30 December to 23:01 on 1 January, the second of three holiday pauses brokered by the US, with no progress toward a lasting ceasefire. On Wednesday evening Russia and Ukraine each handed over 350 prisoners at the Belarus border, the first half of a 700-for-700 exchange on 30–31 December. Ukraine's David Arakhamia-led delegation says a further 500 each are agreed for about 7 January, and Kyiv says it is pressing for civilians to be freed too."
    ],
    "views": [
     {
@@ -576,6 +576,21 @@
      "url": "https://news.mail.ru/incident/73663432/",
      "lang": "Russian",
      "title": "Systemic accident in Ukraine's power grid"
+    },
+    {
+     "outlet": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
+     "title": "Russia and Ukraine swap 350 prisoners each in record deal"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+     "title": "Ukraine, Russia swap 350 POWs each in first stage of New Year's exchange"
+    },
+    {
+     "outlet": "TASS (state)",
+     "url": "https://tass.com/politics/2243709",
+     "title": "Death toll in Ukrainian attack on Lgov rises to 18"
     }
    ],
    "place": {
@@ -618,16 +633,20 @@
     }
    ],
    "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T18:08:00Z",
-   "whats_new": "On Wednesday 30 December, Russian officials said a Ukrainian strike on the town of Lgov killed at least 15 people and wounded 40, hours before the New Year truce; Kyiv has not commented.",
+   "updated": "2026-12-30T20:08:00Z",
+   "whats_new": "On Wednesday evening, Russia and Ukraine swapped 350 prisoners each at the Belarus border, and Russian officials raised the Lgov toll to 18.",
    "marks": [
     {
      "kind": "unknown",
-     "words": "killed at least 15 people and wounded 40",
-     "note": "Only Russian officials have given the toll and blamed Ukraine; Kyiv has not commented and no independent count exists."
+     "words": "killed 18 people and wounded 40",
+     "note": "Only Russian officials have given the toll (15, then 18) and blamed Ukraine; Kyiv has not commented and no independent count exists."
     }
    ],
    "updates": [
+    {
+     "time": "2026-12-30T18:08:00Z",
+     "text": "On Wednesday 30 December, Russian officials said a Ukrainian strike on the town of Lgov killed at least 15 people and wounded 40, hours before the New Year truce; Kyiv has not commented."
+    },
     {
      "time": "2026-12-30T13:08:00Z",
      "text": "In the early hours of Wednesday 30 December, a Russian missile and drone attack triggered a system-wide grid failure and left 223 miners trapped underground in Kryvyi Rih."
@@ -856,9 +875,10 @@
    "region": "mena",
    "score": 26,
    "kicker": "Middle East · Lebanon",
-   "status": "New",
-   "title": "Israel kills Hezbollah's military chief near Beirut, its first strike there since June",
+   "status": "Developing",
+   "title": "Israel strikes a bus near Tripoli after killing Hezbollah's military chief; Lebanon's army finds no arms",
    "facts": [
+    "On Wednesday 30 December Israel struck a passenger bus with Syrian plates on a highway near Tripoli, in northern Lebanon, which its army says carried a weapons shipment for Hezbollah. Lebanon's civil defence and news agency report no one hurt; the Lebanese army's first inspection found no weapons and it is questioning two Syrians who fled the bus before it was hit. Hezbollah denies there were arms aboard and calls the strike an attempt to impose new terms. It comes a day before the UN peacekeeping mission Unifil ends.",
     "Israel's air force killed Hezbollah's chief of staff, known as Abu Issa, in a strike on Saturday 26 December on an apartment building at Dohet al-Hoss, south of Beirut, Lebanon's news agency and Israel's military say. Hezbollah confirmed his death on Sunday 27 December and held a public funeral in the south; it has not announced a response. Reports give his name as Mohammad Ali Sharaf or Bilal Abu Issa. He took over after Israel killed his predecessor, Haytham Ali Tabatabai, in Beirut in November 2025.",
     "On Sunday 27 December Israel followed with about 15 strikes in the eastern Beqaa Valley, hitting what its army calls an underground missile factory near Janta and a weapons depot at Nabi Chit, where it had warned residents to leave. No casualty figures have been given for the Beqaa strikes. Lebanese President Joseph Aoun called the Beirut strike \"unacceptable\" and the Beqaa strikes a \"dangerous escalation\" that breaks the US-backed framework of June, which ties Israeli withdrawal to Hezbollah's disarmament; he says Lebanon will keep to diplomacy. Israel says it is on alert for a reply."
    ],
@@ -912,6 +932,11 @@
      "outlet": "Ynet",
      "url": "https://www.ynetnews.com/article/dyej5t1z1",
      "title": "Lebanese president condemns strike that killed Hezbollah chief of staff"
+    },
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.pk/middle-east/israel-says-bus-hit-in-northern-lebanon-carried-hezbollah-arms-lebanese-army-finds-none-3011506",
+     "title": "Israel says bus hit in northern Lebanon carried Hezbollah arms; Lebanese army finds none"
     }
    ],
    "marks": [
@@ -919,9 +944,14 @@
      "kind": "unknown",
      "words": "Israel says it is on alert",
      "note": "Hezbollah has announced no retaliation; Israel's claim that Abu Issa was rebuilding its forces comes from an unnamed official and could not be checked."
+    },
+    {
+     "kind": "disputed",
+     "words": "which its army says carried a weapons shipment for Hezbollah",
+     "note": "The Lebanese army's first inspection found no weapons and Hezbollah denies it; Israel has published no evidence."
     }
    ],
-   "whats_new": "On Saturday 26 December Israel killed Hezbollah's chief of staff in a strike south of Beirut, and on Sunday hit the Beqaa Valley about 15 times.",
+   "whats_new": "On Wednesday 30 December, Israel struck a bus near Tripoli in northern Lebanon, saying it carried Hezbollah arms; the Lebanese army found none.",
    "place": {
     "lon": 35.5,
     "lat": 33.8,
@@ -936,7 +966,13 @@
     ]
    },
    "published": "2026-12-29T11:08:00Z",
-   "updated": "2026-12-29T11:08:00Z"
+   "updated": "2026-12-30T20:08:00Z",
+   "updates": [
+    {
+     "time": "2026-12-29T11:08:00Z",
+     "text": "On Saturday 26 December Israel killed Hezbollah's chief of staff in a strike south of Beirut, and on Sunday hit the Beqaa Valley about 15 times."
+    }
+   ]
   },
   {
    "id": "sudan-ethiopia-gallabat-declaration-of-war",
@@ -3509,39 +3545,6 @@
    },
    "published": "2026-12-29T11:08:00Z",
    "updated": "2026-12-29T11:08:00Z"
-  },
-  {
-   "id": "nigeria-owerri-xejet-crash-four-dead",
-   "region": "africa",
-   "where": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "title": "Four crew die as an XEJet airliner crashes short of Owerri airport; the first officer survives",
-   "text": "An Embraer 145 flying from Abuja to pick up passengers crashed on approach to Owerri's Sam Mbakwe airport on Monday night, 28 December, killing the captain, two cabin crew and a flight engineer, Aviation Minister Festus Keyamo said. The first officer survived and is in hospital in Owerri. Former Nigeria captain Jay-Jay Okocha and a former oil executive were due to board it for the return flight to Lagos; no cause has been given.",
-   "links": [
-    {
-     "outlet": "Channels Television",
-     "url": "https://www.channelstv.com/2026/12/29/four-dead-one-survives-as-plane-crashes-in-imo/",
-     "title": "Four dead, one survives as plane crashes in Imo"
-    },
-    {
-     "outlet": "The Real Media",
-     "url": "https://therealmediang.com/news/okocha-soneye-were-scheduled-to-board-crashed-owerri-aircraft",
-     "title": "Okocha, Soneye were scheduled to board crashed Owerri aircraft"
-    }
-   ],
-   "place": {
-    "lon": 7.03,
-    "lat": 5.43,
-    "label": "Owerri",
-    "span": 8,
-    "highlight": [
-     "Nigeria"
-    ]
-   },
-   "published": "2026-12-29T08:07:00Z",
-   "updated": "2026-12-29T08:07:00Z"
   },
   {
    "id": "niger-mahamid-arabs-expelled-yobe-nigeria",
