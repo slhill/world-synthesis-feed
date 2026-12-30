@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-30",
-  "updated": "2026-12-30T11:08:00Z"
+  "updated": "2026-12-30T13:08:00Z"
  },
  "stories": [
   {
@@ -493,7 +493,7 @@
    "status": "Truce from 23:01",
    "title": "Russian strikes black out Ukraine's grid and trap 223 miners hours before a 48-hour truce",
    "facts": [
-    "A Russian attack with ballistic and cruise missiles and strike drones hit Ukraine shortly after midnight on Wednesday 30 December, and at about 02:55 the unified power grid failed. Kirovohrad and Dnipropetrovsk regions lost nearly all power, with emergency outages in Kyiv, Odesa, Kharkiv, Poltava, Sumy, Zaporizhzhia and Mykolaiv regions. In Kryvyi Rih, 223 miners were stuck underground; one early report had 77 brought up and 146 still below while rescuers worked, and the city's defence council chief Oleksandr Vilkul said the whole city was without power. Water pumping stopped in Poltava and parts of Kyiv, and electric transport stopped in Kharkiv. Kyiv's mayor said two sites on the eastern bank were hit, and one person died in the suburb of Boryspil.",
+    "A Russian attack with ballistic and cruise missiles and strike drones hit Ukraine shortly after midnight on Wednesday 30 December, and at about 02:55 the unified power grid failed. Kirovohrad and Dnipropetrovsk regions lost nearly all power, with emergency outages in Kyiv, Odesa, Kharkiv, Poltava, Sumy, Zaporizhzhia and Mykolaiv regions. In Kryvyi Rih, 223 miners were stuck underground; one early report had 77 brought up and 146 still below while rescuers worked, and the city's defence council chief Oleksandr Vilkul said the whole city was without power. Water pumping stopped in Poltava and parts of Kyiv, and electric transport stopped in Kharkiv. Kyiv's mayor said two sites on the eastern bank were hit, and one person died in the suburb of Boryspil. Kharkiv and its region were cut off entirely, and Kyiv's mayor said four people were hurt, including a 14-year-old girl. In Russia's Kursk region, governor Alexander Khinshtein reported deaths and 11 injured in an attack on Lgov, and Russian outlet Kommersant put the toll at ten.",
     "Kyiv had already suspended most trams and trolleybuses on 29 December; the energy ministry counts over 100 attacks on energy sites in a week, and Kyiv's water utility told residents to keep three days of water. A truce runs from 23:01 Kyiv time on 30 December to 23:01 on 1 January, the second of three holiday pauses brokered by the US, with no progress toward a lasting ceasefire. Russia's negotiator Vladimir Medinsky said 700 prisoners from each side would be swapped on 30–31 December."
    ],
    "views": [
@@ -607,7 +607,7 @@
     }
    ],
    "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T09:08:00Z",
+   "updated": "2026-12-30T13:08:00Z",
    "whats_new": "In the early hours of Wednesday 30 December, a Russian missile and drone attack triggered a system-wide grid failure and left 223 miners trapped underground in Kryvyi Rih."
   },
   {
@@ -1090,11 +1090,11 @@
    "region": "africa",
    "score": 28,
    "kicker": "Africa · Sudan and Ethiopia",
-   "status": "Day 5",
-   "title": "UN Council hears Sudan's Ethiopia complaint behind closed doors",
-   "whats_new": "On Monday 28 December the Security Council moved Sudan's complaint to closed consultations, Sudan's envoy protested, and the IOM said more than 6,000 people had fled Gallabat.",
+   "status": "Day 6",
+   "title": "Arab League backs Sudan against Ethiopia, which rejects the charge and accuses Sudan's army of arming rebels",
+   "whats_new": "On Tuesday 29 December the Arab League backed Sudan's complaint, and on Wednesday 30 December Ethiopia rejected it and accused Sudan's army of arming rebels.",
    "facts": [
-    "The UN Security Council switched the emergency meeting Sudan requested on its border with Ethiopia from a public briefing to closed consultations at the last minute on Monday 28 December, and reported no outcome. Sudan's ambassador, Al-Harith Idriss, said aggression committed \"in broad daylight\" should not be handled behind closed doors and asked whether the format shielded Ethiopia. Khartoum says RSF fighters attacked the Gallabat crossing on 25–26 December from Ethiopian territory; Ethiopia denies any role and calls for a ceasefire.",
+    "The Arab League adopted a resolution on Tuesday 29 December condemning alleged Ethiopian attacks on Sudan; on Wednesday 30 December Ethiopia's foreign ministry rejected it, saying no such attacks occurred, that the League had taken up Sudan's army's talking points wholesale, and that Sudan's army arms and finances rebels inside Ethiopia. It says it remains open to dialogue. Ethiopian foreign minister Gedion Timothewos had earlier accused the army of trying to turn the civil war into a war between states, which AP could not verify. Khartoum says RSF fighters attacked the Gallabat crossing on 25–26 December from Ethiopian territory, declared Ethiopia an \"aggressor state\" on 27 December, recalled its ambassador and closed the Gallabat–Metema crossing. The UN Security Council took the complaint in closed consultations on Monday 28 December and reported no outcome.",
     "The IOM says more than 6,000 people have fled the Gallabat area; volunteers say over 600 families reached the town of Rashid without aid. The UN warns that some 55,000 refugees and 150,000 displaced people in Gedaref state are at risk."
    ],
    "contrast": [
@@ -1108,6 +1108,17 @@
     }
    ],
    "views": [
+    {
+     "who": "Ethiopian government (foreign ministry, via AP):",
+     "view": "says the Arab League adopted the army's line wholesale, that \"certain neighbors of Sudan\" want Ethiopia weak and divided, and that Sudan's army arms rebels in Ethiopia.",
+     "links": [
+      {
+       "outlet": "Arab News (AP)",
+       "url": "https://www.arabnews.com/middle-east/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting-3018263",
+       "title": "Ethiopia accuses Sudan's army of trying to drag it into civil war as thousands flee border fighting"
+      }
+     ]
+    },
     {
      "who": "Sudan's government (UN envoy, via Sudan Tribune):",
      "view": "the closed format breaks the Council's own transparency rules and amounts to support for Ethiopia.",
@@ -1166,6 +1177,11 @@
    ],
    "links": [
     {
+     "outlet": "Arab News (AP)",
+     "url": "https://www.arabnews.com/middle-east/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting-3018263",
+     "title": "Ethiopia accuses Sudan's army of trying to drag it into civil war as thousands flee border fighting"
+    },
+    {
      "outlet": "Sudan Tribune",
      "url": "https://sudantribune.com/article/322883",
      "title": "Sudan protests UN Security Council closed session on Ethiopia complaint"
@@ -1213,8 +1229,12 @@
     }
    ],
    "published": "2026-12-26T21:08:00Z",
-   "updated": "2026-12-29T05:36:00Z",
+   "updated": "2026-12-30T13:08:00Z",
    "updates": [
+    {
+     "time": "2026-12-29T05:36:00Z",
+     "text": "On Monday 28 December the Security Council moved Sudan's complaint to closed consultations, Sudan's envoy protested, and the IOM said more than 6,000 people had fled Gallabat."
+    },
     {
      "time": "2026-12-28T05:35:00Z",
      "text": "On Sunday 27 December Sudan's security council declared Ethiopia an \"aggressor state\", recalled its ambassador and closed the Gallabat–Metema crossing; Egypt said aggression against Sudan is aggression against Egypt."
@@ -2218,176 +2238,6 @@
     {
      "time": "2026-12-28T20:07:00Z",
      "text": "On Monday 28 December, the bodies of four soldiers were recovered from an avalanche in Kupwara, taking the toll across Kashmir and Ladakh to at least 18."
-    }
-   ]
-  },
-  {
-   "id": "gulf-tanker-attacks-iraq-halts-basra-pumping",
-   "region": "mena",
-   "score": 29,
-   "kicker": "Middle East · Iran war",
-   "status": "Developing",
-   "title": "Kataib Hezbollah tells its fighters to stand down as Iraq stays on highest alert; Iran and Washington trade mine claims",
-   "dek": "A second front from Israel would end the uneasy pause in which a US naval blockade, not air strikes, has carried the war.",
-   "whats_new": "On Sunday 27 December Kataib Hezbollah ordered its fighters to hold all action until further orders, a day after threatening the US embassy in Baghdad, as mediation began.",
-   "facts": [
-    "Iraq put its security forces on their highest alert on Saturday 26 December after Kataib Hezbollah, an Iran-backed militia, told residents to move at least 250 metres from the US embassy in Baghdad from 6pm, following the arrest of several of its commanders and fighters. At dawn on Sunday 27 December the group's operations room told its fighters to hold off until new orders from its leader while staying \"fully ready\"; a political source says mediation is under way and the group is demanding its detainees' release, while a security source says arrests of its leaders continue. Iran's foreign minister offered to mediate and urged restraint. The group had claimed a drone attack on a US base in Kuwait on Thursday, which it called retaliation for a Monday strike that killed four Iranian Revolutionary Guard members; Kuwait has urged Baghdad to stop such attacks.",
-    "Two more tankers were hit by unidentified projectiles in the Strait of Hormuz on Monday 28 December, one 9 nautical miles east of Kumzar, where a crew member was injured, and one 7 nautical miles north of Khasab; neither was disabled, and the UK maritime agency UKMTO named no one as responsible. Iran's army says tankers struck mines 14 times in two days around the Strait of Hormuz, three of them under US air escort. US Treasury Secretary Scott Bessent says Iran is lying and US Central Command says the lanes are clear; AFP found no evidence of mines in about 200 attacks on ships since February. India says two of its sailors are missing after a tanker was hit off Oman.",
-    "Israel's Channel 12 reports that Israel is drawing up targets for a possible air campaign to back the US blockade, after Prime Minister Gadi Eisenkot met Trump."
-   ],
-   "marks": [
-    {
-     "kind": "unknown",
-     "words": "drawing up targets for a possible air campaign",
-     "note": "Reported only by Israel's Channel 12; Israel's government has not confirmed it."
-    }
-   ],
-   "contrast": [
-    {
-     "who": "Iran's Guards",
-     "says": "Tankers, some under US escort, are hitting mines near Hormuz"
-    },
-    {
-     "who": "United States",
-     "says": "Iran is lying; the lanes are clear and no mines have been found"
-    }
-   ],
-   "views": [
-    {
-     "who": "Iranian opposition press (Iran International, London):",
-     "view": "Israel is preparing military, economic and diplomatic pressure to back the blockade, Eisenkot's adviser says.",
-     "links": [
-      {
-       "outlet": "Iran International",
-       "url": "https://www.iranintl.com/en/202612244290",
-       "title": "Israel preparing campaign to back US blockade of Iran, report says"
-      }
-     ]
-    },
-    {
-     "who": "Israeli right-leaning press (JNS):",
-     "view": "argues the uranium stockpile makes a military option unavoidable and presents Eisenkot as aligned with Trump.",
-     "links": [
-      {
-       "outlet": "JNS",
-       "url": "https://www.jns.org/news/israel-news/eisenkot-briefs-security-cabinet-on-potential-iran-campaign",
-       "title": "Eisenkot briefs security cabinet on potential Iran campaign"
-      }
-     ]
-    },
-    {
-     "who": "Gulf press (Gulf News, UAE):",
-     "view": "the danger to Gulf shipping is real whoever laid the blame; the Guards' claims stand against a flat US denial.",
-     "links": [
-      {
-       "outlet": "Gulf News",
-       "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626",
-       "title": "IRGC navy claims 3 oil tankers struck naval mines in Hormuz"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The National",
-     "url": "https://thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat",
-     "title": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat"
-    },
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-     "title": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested"
-    },
-    {
-     "outlet": "Al Jazeera English",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
-     "title": "Iran war live: US says Iran lying about tankers hitting mines in Hormuz"
-    },
-    {
-     "outlet": "Iran International",
-     "url": "https://www.iranintl.com/en/202612244290",
-     "title": "Israel preparing campaign to back US blockade of Iran, report says"
-    },
-    {
-     "outlet": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626",
-     "title": "IRGC navy claims 3 oil tankers struck naval mines in Hormuz"
-    },
-    {
-     "outlet": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/middle-east/2-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-3018102",
-     "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says"
-    }
-   ],
-   "place": {
-    "lon": 56.3,
-    "lat": 26.4,
-    "label": "Strait of Hormuz",
-    "span": 14,
-    "highlight": [
-     "Iran"
-    ],
-    "secondary": [
-     "Oman",
-     "United Arab Emirates"
-    ],
-    "extra": [
-     {
-      "lon": 56.73,
-      "lat": 24.7,
-      "label": "Shinas"
-     }
-    ]
-   },
-   "stats": [
-    {
-     "value": "14",
-     "label": "mine incidents Iran's army claims in two days"
-    },
-    {
-     "value": "≈200",
-     "label": "attacks on ships since 28 Feb (AFP)"
-    }
-   ],
-   "image": {
-    "file": "images/2026-12-25-gulf-tanker-attacks-iraq-halts-basra-pumping.jpg",
-    "caption": "Satellite view of the Strait of Hormuz and Oman's Musandam Peninsula (2018)",
-    "credit": "NASA GSFC, MODIS Land Rapid Response Team, public domain"
-   },
-   "published": "2026-12-20T19:08:00Z",
-   "updated": "2026-12-29T00:07:00Z",
-   "updates": [
-    {
-     "time": "2026-12-26T18:07:00Z",
-     "text": "On Saturday 26 December Iraq put its security forces on highest alert after the Iran-backed Kataib Hezbollah told residents to leave the area around the US embassy in Baghdad."
-    },
-    {
-     "time": "2026-12-25T05:42:00Z",
-     "text": "On Thursday US Treasury Secretary Bessent called Iran's mine claims lies, and Israel's Channel 12 said Israel is preparing a campaign to back the US blockade."
-    },
-    {
-     "time": "2026-12-24T05:44:00Z",
-     "text": "On Thursday Iran's Revolutionary Guards put at four the tankers burning near Hormuz; Qatar called the strike on its gas carrier hostile."
-    },
-    {
-     "time": "2026-12-24T02:08:00Z",
-     "text": "On Wednesday drones hit three tankers off Iraq's Basra, and Iraq's account of whether its oil exports stopped is disputed."
-    },
-    {
-     "time": "2026-12-23T10:32:00Z",
-     "text": "Late on Tuesday and early on Wednesday Iran said three tankers caught fire after hitting mines east of Hormuz; a Qatari gas carrier was also hit and Brent rose 3.6%."
-    },
-    {
-     "time": "2026-12-23T02:08:00Z",
-     "text": "Early on Wednesday, the Revolutionary Guards raised the Iraq strike toll to four Iranians and promised a \"decisive and harsh response\", while a tanker hit a mine near Hormuz and the US disabled a vessel it said was running its blockade."
-    },
-    {
-     "time": "2026-12-22T17:08:00Z",
-     "text": "On Tuesday, Iran blamed the United States for the Dhi Qar drone strike, US officials reportedly confirmed it to Axios, and Tehran's security chief vowed \"painful revenge\"."
-    },
-    {
-     "time": "2026-12-22T06:09:00Z",
-     "text": "On Monday evening, a drone strike in southern Iraq killed a Kataeb Hezbollah commander and three Iranians; Baghdad ordered an inquiry and Tehran is investigating."
     }
    ]
   },
