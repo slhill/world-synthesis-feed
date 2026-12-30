@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T05:34:32Z",
+ "updated": "2026-12-30T06:04:48Z",
  "editions": [
+  {
+   "date": "2026-12-30",
+   "date_long": "Wednesday 30 December 2026",
+   "headlines": [
+    "US officials concede they had no proof of an imminent Cuban attack",
+    "Houthis say Saudi strikes killed 37 in Mocha and order Saudi ports evacuated",
+    "Militant violence killed 3,801 in Pakistan in 2026, the most in a decade"
+   ],
+   "json": "2026-12-30/briefing.json",
+   "pdf": "2026-12-30/World Synthesis 2026-12-30.pdf"
+  },
   {
    "date": "2026-12-29",
    "date_long": "Tuesday 29 December 2026",
@@ -203,12 +214,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-30T03:37:00Z",
-  "stories": 21,
+  "updated": "2026-12-30T06:05:00Z",
+  "stories": 23,
   "headlines": [
-   "Cuba breaks with Washington after US jets bomb a Havana port shipyard",
-   "Putin admits to Finland that a stray Russian cruise missile crossed its border",
-   "El Niño floods and mudslides kill more than 100 in South America as Paraguay's river tops its 1983 record"
+   "Washington concedes it had no proof of an imminent Cuban attack",
+   "Houthis say Saudi strikes killed 37 in Mocha and order seven Saudi ports evacuated",
+   "Militant violence kills 3,801 in Pakistan, its deadliest year in a decade"
   ]
  }
 }
