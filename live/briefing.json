@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-30",
-  "updated": "2026-12-30T21:07:00Z"
+  "updated": "2026-12-30T22:07:00Z"
  },
  "stories": [
   {
@@ -3703,42 +3703,6 @@
    "updated": "2026-12-30T00:08:00Z"
   },
   {
-   "id": "brazil-heat-wave-98-million-red-alert",
-   "region": "americas",
-   "where": "Brazil",
-   "countries": [
-    "Brazil"
-   ],
-   "title": "Brazil's heat wave keeps 98 million people under a red alert until Tuesday night",
-   "text": "The national weather service extended its highest heat warning to 23:59 on Tuesday 29 December for 1,940 municipalities in ten states and the capital district; Rio de Janeiro reached 40°C on 26 December and São Paulo could match its 2014 record of 37.8°C. Hospital visits are up in Rio, and the warning has been lifted in seven states, six of them in the Northeast.",
-   "links": [
-    {
-     "outlet": "Exame",
-     "url": "https://exame.com/brasil/onda-de-calor-coloca-982-milhoes-de-brasileiros-sob-alerta-maximo-ate-terca-feira-29/",
-     "title": "Heat wave puts 98.2 million Brazilians on maximum alert until Tuesday 29",
-     "lang": "Portuguese"
-    },
-    {
-     "outlet": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/calor-intenso-no-rj-eleva-atendimentos-e-amplia-acoes-de-saude/",
-     "title": "Intense heat in Rio raises hospital visits and widens health measures",
-     "lang": "Portuguese"
-    }
-   ],
-   "place": {
-    "lon": -46.6,
-    "lat": -21.5,
-    "label": "Southeast Brazil",
-    "span": 14,
-    "highlight": [
-     "Brazil"
-    ],
-    "secondary": []
-   },
-   "published": "2026-12-29T09:07:00Z",
-   "updated": "2026-12-29T09:07:00Z"
-  },
-  {
    "id": "fiji-el-nino-drought-water-exports",
    "region": "oceania",
    "where": "Fiji",
@@ -4142,6 +4106,34 @@
    },
    "published": "2026-12-30T21:07:00Z",
    "updated": "2026-12-30T21:07:00Z"
+  },
+  {
+   "id": "kinshasa-floods-115-dead-ndjili",
+   "region": "africa",
+   "where": "Kinshasa, DR Congo",
+   "countries": [
+    "Dem. Rep. Congo"
+   ],
+   "title": "Floods kill at least 115 in Kinshasa as the Ndjili river overflows",
+   "text": "Days of torrential rain from Monday 21 December to Thursday 24 December flooded Congo's capital, killing at least 115 people with 12 missing and affecting about 5,600 households, according to the health ministry as reported by Al Jazeera. The governor blamed collapsing walls, landslides and overflowing rivers; the weather agency expects heavy rain until at least February, and at least 10 health facilities and many wells and latrines were damaged.",
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+     "title": "Floods kill at least 115 in DR Congo's capital, affecting 5,600 households"
+    }
+   ],
+   "place": {
+    "lon": 15.31,
+    "lat": -4.33,
+    "label": "Kinshasa",
+    "span": 8,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ]
+   },
+   "published": "2026-12-30T22:07:00Z",
+   "updated": "2026-12-30T22:07:00Z"
   }
  ],
  "swiss": [
