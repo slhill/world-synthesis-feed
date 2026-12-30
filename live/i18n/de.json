@@ -558,18 +558,6 @@
    "place.label": "Pyhäjärvi"
   }
  },
- "nairobi-bar-drunken-lectures-constitution": {
-  "src": "4d2563629ccf66d2",
-  "text": {
-   "kicker": "Ostafrika · Kenia",
-   "title": "Ein Professor für Verfassungsrecht in einer Bar in Nairobi",
-   "facts.0": "Um halb sechs am Abend ist The Beer District, eine Bar in Nairobis Viertel Westlands, schon voll, und zwischen den Cocktails liegen Bücher über Verfassungsrecht.",
-   "facts.1": "Die Leute sind zu einer „Drunken Lecture“ gekommen, einer Vorlesung beim Trinken. Mutinda Kilonzo hat die Abende im Februar 2025 mit ins Leben gerufen, um Wissen dorthin zu bringen, wo die Menschen ohnehin zusammenkommen. Wer kommt, muss reden, nicht nur zuhören; jeder Tisch streitet vor der Vorlesung über eine Frage. An dem Abend, als RFI dort war, ging es um Amtsenthebung und darum, warum Kenias Vizepräsident abgesetzt wurde. „Erstens war er eine Nervensäge. Zweitens war er nicht mehr nützlich“, begann ein junger Gast. Es sprach der Rechtsprofessor Migai Akech. Esther Kanana, 29, im Anwaltsberuf tätig, sagt, am ehrlichsten seien Menschen, wenn sie betrunken sind. Israel Kaero, 21, im Studium und bei den Protesten von 2024 dabei, sagt, viele Aktivisten hätten noch immer Angst, sich zu äußern.",
-   "links.0.title": "Orte und Leben: Nairobis „Drunken Lectures“, ein Raum für politische Debatten",
-   "links.1.title": "Pints und PowerPoints",
-   "place.label": "Nairobi"
-  }
- },
  "seehaus-family-table-young-prisoners": {
   "src": "cbcba13f2bfae1ab",
   "text": {
@@ -580,22 +568,6 @@
    "links.0.title": "Diese Familie teilt ihr Zuhause mit jungen Straftätern",
    "links.1.title": "Das deutsche Gefängnis ohne Gitter, in dem eine Familie mit jungen Straftätern lebt",
    "place.label": "Bei Stuttgart"
-  }
- },
- "kinshasa-families-search-for-missing": {
-  "src": "200b41191076df9f",
-  "text": {
-   "kicker": "Zentralafrika · DR Kongo",
-   "title": "Kinshasas Familien suchen noch immer selbst nach den Vermissten",
-   "facts.0": "Am Sonntag, dem 27. Dezember, suchten Familien in Kinshasa noch immer in Flüssen und Teichen nach Angehörigen, die sie im Regen mit mindestens 115 Toten verloren hatten.",
-   "facts.1": "Théo Mbuyi hat keine Nachricht von sieben Angehörigen, einem Paar und dessen fünf Kindern, und sagte RFI, er habe keinerlei Bemühungen des Staates gesehen, sie zu finden. In Matadi Kibala, wo die Müllkippe der Stadt auf die Menschen rutschte, die im Tal lebten, wurden am Samstag, dem 26. Dezember, noch Leichen geborgen. Der Zivilschutz versprach würdige Begräbnisse. Die Regierung sagt, mindestens 4.000 Haushalte müssten umgesiedelt werden, und hatte bis Freitag, den 25. Dezember, nicht gesagt, wohin. Die amtlichen Zahlen der Vermissten reichen von 12 bis 15.",
-   "marks.0.words": "von 12 bis 15",
-   "marks.0.note": "Die Bilanz der Regierung nannte 12 Vermisste; Radio Okapi zitiert die vorläufige Bilanz von Gouverneur Daniel Bumba mit 115 Toten und 15 Vermissten.",
-   "links.0.title": "Kinshasa: Familien der Vermissten prangern die Untätigkeit der Behörden an",
-   "links.1.title": "In Matadi Kibala begrub die Müllkippe die Flutopfer im Tal",
-   "links.2.title": "Sintflutartige Regenfälle in Kinshasa: Regierung organisiert Nothilfe für mindestens 4.000 Haushalte",
-   "links.3.title": "Nach dem Regen in Kinshasa verschüttete Haushalte: Regierung will den Standort Boma verlegen",
-   "place.label": "Kinshasa"
   }
  },
  "leverkusen-apartment-block-collapse-eleven-missing": {
@@ -1424,13 +1396,15 @@
   }
  },
  "fiji-el-nino-drought-water-exports": {
-  "src": "295c3b91a7fab672",
+  "src": "d7c3df2f51d53921",
   "text": {
    "where": "Fidschi",
    "title": "Dürre in Fidschi lässt Gemeinden ohne Trinkwasser, während der Export von Flaschenwasser weitergeht",
-   "text": "Die Regierung sagt, der Wasserstand sei auf den meisten Inseln niedrig, viele Gemeinden hätten kein Trinkwasser; Deutschland schickte Flaschenwasser. Landbesitzer fragen, warum ausländische Firmen Wasser exportieren dürfen, dessen Menge 2025 laut Weltbank 79 Millionen Gallonen überstieg.",
-   "links.0.title": "Fidschi leidet unter Dürre trotz Exports von Luxuswasser",
-   "place.label": "Fidschi"
+   "text": "Die Regierung sagt, die Wasserstände seien auf den meisten Inseln niedrig und viele Gemeinden hätten kein Trinkwasser; Deutschland hat Flaschenwasser geschickt. Landbesitzer fragen, warum ausländische Firmen Wasser exportieren dürfen; 2025 waren es laut Weltbank mehr als 79 Millionen Gallonen.",
+   "links.0.title": "Fidschi leidet trotz Luxuswasser-Exporten unter Dürre",
+   "place.label": "Fidschi",
+   "connection.words": "die Wasserstände seien auf den meisten Inseln niedrig",
+   "connection.note": "Die AFP führt Fidschis Dürre auf das derzeitige El-Niño-Phänomen zurück, das den Regen der Regenzeit fernhält. Derselbe El Niño wird mit den Überschwemmungen in Paraguay in Verbindung gebracht."
   }
  },
  "brazil-lula-picks-marco-aurelio-carvalho-justice": {
@@ -1565,6 +1539,71 @@
    "text": "Starke Dünung beschädigte am 25. Dezember Häuser in Playa Mulatos in La Tola an der Pazifikküste von Nariño, wo die Bewohner sagen, die Erosion schreite seit Jahren voran. Präsident Abelardo de la Espriella wies die nationale Katastrophenschutzbehörde (UNGRD) an zu helfen und sagte, der Entwicklungsplan werde ein nationales Programm gegen Küstenerosion enthalten; eine Zahl betroffener Häuser oder ein Budget nannte er nicht.",
    "links.0.title": "De la Espriella weist UNGRD an, den Notstand durch Küstenerosion in Nariño zu bewältigen",
    "place.label": "La Tola, Nariño"
+  }
+ },
+ "ca-dong-hamlet-carries-school": {
+  "src": "e6a8d22e25465133",
+  "text": {
+   "kicker": "Südostasien · Vietnam",
+   "title": "Der Weiler, der seine Schule den Berg hinauftrug",
+   "facts.0": "Ein halbes Jahr lang schafften die Menschen des Weilers 6A in den Bergen Zentralvietnams Zement, Ziegel und Stahl zu Fuß und mit dem Motorrad bergauf.",
+   "facts.1": "Sieben Kilometer steile Piste und drei Hängebrücken lagen vor ihnen, und ein einziger Sack Zement konnte zwei Tage brauchen, sagte Dorfvorsteher Nguyễn Xuân Chổi der Zeitung VnExpress. Über 100 Haushalte leisteten jeweils mehr als zehn Arbeitstage. Die Ca Dong des Weilers sind in Da Nang gemeldet, doch das Land, auf dem sie leben, gehört zu Quảng Ngãi, was jeden Plan zur Finanzierung einer Schule erschwerte. Die Jüngsten lernten in einem Holzraum, den Termiten zerfressen und Stürme überflutet hatten. Das neue Gebäude, das erste feste im Weiler, wurde am 23. Dezember für 30 Vorschulkinder eröffnet. Der Hoffnungsfonds, eine Hilfsorganisation, die über VnExpress Spenden sammelt, und die Modekette Uniqlo zahlten den größten Teil der Kosten.",
+   "links.0.title": "Weiler der Ca Dong trägt Baumaterial den Berg hinauf, um eine Schule zu bauen",
+   "links.1.title": "Eine Schule tief im Wald von Da Nang: Der Bauunternehmer musste die Arbeiter überreden, sie fertigzustellen",
+   "links.2.title": "Schüler an der Grenze zwischen Da Nang und Quảng Ngãi bekommen eine neue Schule",
+   "place.label": "Trà Vân"
+  }
+ },
+ "gaza-wedding-photographer-lina-al-agha": {
+  "src": "13f04c3ced05a08d",
+  "text": {
+   "kicker": "Naher Osten · Gaza",
+   "title": "Das arbeitsreiche Jahr einer Hochzeitsfotografin in Gaza",
+   "facts.0": "Lina al-Agha, 33, fotografiert Hochzeiten in Chan Junis im Süden des Gazastreifens, und 2026 war eines ihrer arbeitsreichsten Jahre.",
+   "facts.1": "Paare, die ihre Hochzeit im Krieg verschoben hatten, meldeten sich, als sich die Lage entspannte; an manchen Tagen, erzählte sie Al Jazeera, heirateten 20 oder 30 an einem Ort. Manche konnten ihren Gästen nur Linsen anbieten. Ein Bräutigam hatte den Tag damit verbracht, Wasser in Fässern zu schleppen. Ihr eigenes Haus brannte, der Großteil ihrer Ausrüstung ging verloren; ihre Brüder holten später eine Kamera und einen Laptop heraus. Im März bat Suliman Sahmoud sie immer wieder, dafür zu sorgen, dass seine Braut Ghadeer schön aussehe. Im Juli wurde das Bild im Internet geteilt: Er war bei einem israelischen Angriff getötet worden, mit 27 Jahren. Sie glaubt, dass mindestens vier von ihr fotografierte Bräutigame im vergangenen Jahr getötet wurden. «Die Menschen hier verdienen es, Freude zu empfinden», sagte sie.",
+   "links.0.title": "Eine glückliche Erinnerung wird zur Todesanzeige: die Hochzeitsfotos von Gaza",
+   "place.label": "Chan Junis",
+   "image.caption": "Israelische Zerstörung in der al-Seqaly-Straße in Chan Junis, Gaza-Krieg, 11. Juni 2024"
+  }
+ },
+ "landriscina-storyteller-ashes-villa-angela": {
+  "src": "85cdfc337efb0447",
+  "text": {
+   "kicker": "Südamerika · Argentinien",
+   "title": "Die letzte Heimreise eines Geschichtenerzählers nach Villa Ángela",
+   "facts.0": "Um zwei Uhr morgens versammelten sich in Villa Ángela im Norden Argentiniens die ersten Menschen, um auf die Asche eines Geschichtenerzählers zu warten.",
+   "facts.1": "Luis Landriscina starb am 19. Dezember, an seinem 91. Geburtstag. Seine Mutter starb, bevor er zwei war, und Pateneltern zogen ihn in der Stadt auf. Er hatte nur die Grundschule besucht und verdiente sein Geld mit der Reparatur von Haushaltsgeräten. 1964 gewann er mit einem Gedicht über seine italienischen Wurzeln einen Preis beim Folklorefestival von Cosquín. Danach nahm er 56 Alben mit Geschichten vom Land auf und wechselte den Akzent, um zu zeigen, woher jede Figur kam. Auf dem Weg von Buenos Aires hofften Nachbarn mit einer Fahne an einer Mautstelle nur, ihn vorbeifahren zu sehen; die Familie hielt an. Der Abschied am Montag, dem 28. Dezember, fand in der Kirche statt, in der er und Betty Mancebo geheiratet hatten. «Er war ein guter Mann», sagte sie.",
+   "links.0.title": "Betty, Luis Landriscinas Gefährtin fürs Leben, erinnerte eine Woche nach seinem Tod an ihn",
+   "links.1.title": "Wie Villa Ángela endgültig Abschied von Luis Landriscina nahm",
+   "links.2.title": "Luis Landriscinas letzte Reise durch Entre Ríos",
+   "links.3.title": "Luis Landriscina, der dem Landleben eine Stimme gab, ist gestorben",
+   "place.label": "Villa Ángela"
+  }
+ },
+ "nepal-peacekeepers-golan-awaiting-findings": {
+  "src": "1fb5e5b34ead7f82",
+  "text": {
+   "kicker": "Südasien · Nepal",
+   "title": "Nepal äschert einen Blauhelmsoldaten ein und wartet auf die Ergebnisse der UNO",
+   "facts.0": "Am Donnerstag, dem 24. Dezember, wurde Korporal Bikram Singh Karki, 35, am Fluss Mahakali im Westen Nepals mit militärischen Ehren eingeäschert.",
+   "facts.1": "Er war einer von vier nepalesischen Blauhelmsoldaten, die am 16. Dezember getötet wurden, als eine israelische Granate ihren Posten auf dem syrischen Golan traf; 11 weitere wurden verwundet. Er hinterlässt eine Frau und drei Kinder, eines davon neugeboren. Israels erste Erkenntnisse nennen eine falsch eingegebene Geschossgeschwindigkeit als Ursache, und israelische Politiker versprachen Nepal einen ausführlichen Bericht. Nepal will stattdessen eine Untersuchung unter Leitung der UNO. Diese hat eine eingeleitet, aber weder einen Bericht veröffentlicht noch ein Datum genannt. «Mehr als Entschädigung brauchen wir Gerechtigkeit», sagte sein Bruder Padam der AFP.",
+   "links.0.title": "Blauhelmsoldat Karki am Ufer des Mahakali beigesetzt",
+   "links.1.title": "Nepal besteht auf einer UNO-Untersuchung statt einer israelischen zum tödlichen Beschuss der Blauhelme",
+   "links.2.title": "Israel räumt Schuld am Angriff ein, bei dem vier nepalesische Blauhelme starben, sagt der Minister",
+   "links.3.title": "Nepal zieht nach dem israelischen Beschuss Bilanz der Opfer seiner UNO-Friedenseinsätze",
+   "place.label": "Kathmandu"
+  }
+ },
+ "queensland-pitch-drop-nobody-seen-fall": {
+  "src": "357c9ed826c52a96",
+  "text": {
+   "field": "Physik",
+   "where": "Australien · Brisbane",
+   "title": "Neun Tropfen seit 1930, und niemand hat einen fallen sehen",
+   "text": "Hinter Glas vor einem Hörsaal der Universität von Queensland tropft schwarzes Pech, das fest aussieht, durch einen Trichter. Neun Tropfen sind seit 1930 gefallen, und niemand hat je einen fallen sehen. 1988 fiel einer in den wenigen Minuten, in denen die Leute im Raum etwas trinken gegangen waren; 2000 fiel die Kamera aus. Thomas Parnell baute das Experiment 1927 auf, 2027 wird es also 100 Jahre alt. Sein dritter Hüter, Andrew White, erwartet den zehnten Tropfen in den nächsten paar Jahren.",
+   "links.0.title": "Das Pechtropfenexperiment der Universität von Queensland, ein Weltrekord, wird bald 100",
+   "links.1.title": "100 Jahre warten, um einen Tropfen fallen zu sehen",
+   "place.label": "Brisbane"
   }
  }
 }

@@ -558,18 +558,6 @@
    "place.label": "Pyhäjärvi"
   }
  },
- "nairobi-bar-drunken-lectures-constitution": {
-  "src": "4d2563629ccf66d2",
-  "text": {
-   "kicker": "Afrique de l'Est · Kenya",
-   "title": "Un professeur de droit constitutionnel dans un bar de Nairobi",
-   "facts.0": "À 17 h 30, The Beer District, un bar du quartier de Westlands, à Nairobi, est déjà plein, et des livres de droit constitutionnel traînent parmi les cocktails.",
-   "facts.1": "On est venu pour une « drunken lecture », une conférence arrosée. Mutinda Kilonzo a contribué à lancer ces soirées en février 2025 pour apporter le savoir aux gens là où ils se retrouvent déjà. Quiconque vient doit parler, et pas seulement écouter ; chaque table débat d'une question avant la conférence. Le soir où RFI était là, il était question de destitution, et des raisons pour lesquelles le vice-président du Kenya a été écarté. « Un, c'était un emmerdeur. Deux, il n'était plus utile », a commencé une jeune personne du public. L'orateur était Migai Akech, professeur de droit. Esther Kanana, 29 ans, qui exerce comme avocate, dit que c'est quand les gens sont saouls qu'ils sont le plus honnêtes. Israel Kaero, 21 ans, qui étudie et a rejoint les manifestations de 2024, dit que beaucoup de militants ont encore peur de s'exprimer.",
-   "links.0.title": "Des lieux, des vies : les « Drunken lectures » à Nairobi au Kenya, un espace de débats politiques",
-   "links.1.title": "Pintes et PowerPoint",
-   "place.label": "Nairobi"
-  }
- },
  "seehaus-family-table-young-prisoners": {
   "src": "cbcba13f2bfae1ab",
   "text": {
@@ -580,22 +568,6 @@
    "links.0.title": "Cette famille partage son foyer avec de jeunes délinquants",
    "links.1.title": "La prison allemande sans barreaux où une famille vit avec de jeunes délinquants",
    "place.label": "Près de Stuttgart"
-  }
- },
- "kinshasa-families-search-for-missing": {
-  "src": "200b41191076df9f",
-  "text": {
-   "kicker": "Afrique centrale · RD Congo",
-   "title": "À Kinshasa, les familles cherchent toujours elles-mêmes les disparus",
-   "facts.0": "Dimanche 27 décembre, des familles de Kinshasa cherchaient encore dans les rivières et les étangs des proches perdus dans les pluies qui ont tué au moins 115 personnes.",
-   "facts.1": "Théo Mbuyi est sans nouvelles de sept proches, un couple et ses cinq enfants, et a dit à RFI n'avoir vu aucun effort de l'État pour les retrouver. À Matadi Kibala, où la décharge de la ville a glissé sur des gens qui vivaient dans la vallée, on sortait encore des corps samedi 26 décembre. La Protection civile a promis des enterrements dignes. Le gouvernement dit qu'au moins 4 000 ménages doivent être relogés et, vendredi 25 décembre, n'avait pas encore dit où. Les décomptes officiels des disparus vont de 12 à 15.",
-   "marks.0.words": "vont de 12 à 15",
-   "marks.0.note": "Le bilan du gouvernement donnait 12 disparus ; Radio Okapi cite le bilan provisoire du gouverneur Daniel Bumba : 115 morts et 15 disparus.",
-   "links.0.title": "Kinshasa : les familles des disparus dénoncent l'inaction des autorités",
-   "links.1.title": "À Matadi Kibala, la décharge a enseveli les sinistrés de la vallée",
-   "links.2.title": "Pluies diluviennes à Kinshasa : le gouvernement organise une réponse d'urgence pour au moins 4 000 ménages",
-   "links.3.title": "Des ménages ensevelis après la pluie à Kinshasa : le gouvernement veut délocaliser le site de Boma",
-   "place.label": "Kinshasa"
   }
  },
  "leverkusen-apartment-block-collapse-eleven-missing": {
@@ -1424,13 +1396,15 @@
   }
  },
  "fiji-el-nino-drought-water-exports": {
-  "src": "295c3b91a7fab672",
+  "src": "d7c3df2f51d53921",
   "text": {
    "where": "Fidji",
-   "title": "La sécheresse prive des communautés fidjiennes d'eau potable alors que les exportations d'eau en bouteille continuent",
-   "text": "Le gouvernement indique que les niveaux d'eau sont bas dans la plupart des îles et que de nombreuses communautés n'ont pas d'eau potable ; l'Allemagne a envoyé de l'eau en bouteille. Des propriétaires fonciers s'interrogent sur le droit de firmes étrangères d'exporter de l'eau, dont le volume a dépassé 79 millions de gallons en 2025 selon la Banque mondiale.",
-   "links.0.title": "Les Fidji frappées par la sécheresse malgré leurs exportations d'eau de luxe",
-   "place.label": "Fidji"
+   "title": "La sécheresse aux Fidji prive des communautés d'eau potable alors que les exportations d'eau en bouteille continuent",
+   "text": "Le gouvernement dit que le niveau de l'eau est bas dans la plupart des îles et que de nombreuses communautés n'ont pas d'eau potable ; l'Allemagne a envoyé de l'eau en bouteille. Des propriétaires terriens demandent pourquoi des entreprises étrangères peuvent exporter de l'eau, un volume qui a dépassé 79 millions de gallons en 2025 selon la Banque mondiale.",
+   "links.0.title": "Les Fidji face à la sécheresse malgré leurs exportations d'eau de luxe",
+   "place.label": "Fidji",
+   "connection.words": "le niveau de l'eau est bas dans la plupart des îles",
+   "connection.note": "L'AFP attribue la sécheresse aux Fidji au phénomène El Niño en cours, qui chasse les pluies de la saison humide. Le même El Niño est lié aux inondations au Paraguay."
   }
  },
  "brazil-lula-picks-marco-aurelio-carvalho-justice": {
@@ -1565,6 +1539,71 @@
    "text": "De fortes houles ont endommagé le 25 décembre des maisons à Playa Mulatos, à La Tola, sur la côte pacifique de Nariño, où les habitants disent que l'érosion progresse depuis des années. Le président Abelardo de la Espriella a ordonné à l'agence nationale des catastrophes (UNGRD) d'aider et déclaré que le plan de développement comprendra un programme national contre l'érosion côtière ; aucun chiffre sur les maisons touchées ni sur le budget n'a été donné.",
    "links.0.title": "De la Espriella ordonne à l'UNGRD de répondre à l'urgence d'érosion côtière à Nariño",
    "place.label": "La Tola, Nariño"
+  }
+ },
+ "ca-dong-hamlet-carries-school": {
+  "src": "e6a8d22e25465133",
+  "text": {
+   "kicker": "Asie du Sud-Est · Vietnam",
+   "title": "Le hameau qui a porté son école en haut de la montagne",
+   "facts.0": "Pendant six mois, les habitants du hameau 6A, dans les montagnes du centre du Vietnam, ont monté du ciment, des briques et de l'acier à pied et à moto.",
+   "facts.1": "Il y avait sept kilomètres de piste escarpée et trois ponts suspendus, et un seul sac de ciment pouvait prendre deux jours, a raconté à VnExpress le chef du hameau, Nguyễn Xuân Chổi. Plus de 100 foyers ont donné chacun plus de dix journées de travail. Les Ca Dong du hameau sont enregistrés à Da Nang, mais la terre où ils vivent relève de Quảng Ngãi, ce qui compliquait tout projet de financer une école. Les plus petits apprenaient dans une salle en bois rongée par les termites et inondée par les tempêtes. Le nouveau bâtiment, le premier en dur du hameau, a ouvert le 23 décembre pour 30 enfants de maternelle. Le Fonds Espoir, une organisation caritative qui collecte des dons par l'intermédiaire de VnExpress, et la chaîne de vêtements Uniqlo ont payé l'essentiel du coût.",
+   "links.0.title": "Un hameau ca dong monte des matériaux dans la montagne pour bâtir une école",
+   "links.1.title": "Une école au fond de la forêt de Da Nang : l'entrepreneur a dû amadouer les ouvriers pour la terminer",
+   "links.2.title": "Les élèves de la limite entre Da Nang et Quảng Ngãi reçoivent une nouvelle école",
+   "place.label": "Trà Vân"
+  }
+ },
+ "gaza-wedding-photographer-lina-al-agha": {
+  "src": "13f04c3ced05a08d",
+  "text": {
+   "kicker": "Moyen-Orient · Gaza",
+   "title": "L'année chargée d'une photographe de mariage à Gaza",
+   "facts.0": "Lina al-Agha, 33 ans, photographie des mariages à Khan Younès, dans le sud de Gaza, et 2026 a été l'une de ses années les plus chargées.",
+   "facts.1": "Des couples qui avaient repoussé leur mariage pendant la guerre se sont décidés quand la situation s'est améliorée ; certains jours, a-t-elle raconté à Al Jazeera, 20 ou 30 se mariaient au même endroit. Certains ne pouvaient offrir que des lentilles à leurs invités. Un marié avait passé la journée à porter de l'eau dans des barils. Sa propre maison a brûlé et elle a perdu presque tout son matériel ; ses frères ont ensuite récupéré un appareil photo et un ordinateur portable. En mars, Suliman Sahmoud lui demandait sans cesse de veiller à ce que sa femme, Ghadeer, soit belle. En juillet, la photo a été partagée en ligne : il avait été tué dans une attaque israélienne, à 27 ans. Elle pense qu'au moins quatre mariés qu'elle a photographiés ont été tués en un an. « Les gens d'ici méritent de ressentir de la joie », dit-elle.",
+   "links.0.title": "Un souvenir heureux devenu faire-part de décès : les photos de mariage de Gaza",
+   "place.label": "Khan Younès",
+   "image.caption": "Destructions israéliennes dans la rue al-Seqaly à Khan Younès, guerre de Gaza, 11 juin 2024"
+  }
+ },
+ "landriscina-storyteller-ashes-villa-angela": {
+  "src": "85cdfc337efb0447",
+  "text": {
+   "kicker": "Amérique du Sud · Argentine",
+   "title": "Le dernier voyage d'un conteur vers Villa Ángela",
+   "facts.0": "Les gens ont commencé à se rassembler à deux heures du matin à Villa Ángela, dans le nord de l'Argentine, pour attendre les cendres d'un conteur.",
+   "facts.1": "Luis Landriscina est mort le 19 décembre, le jour de ses 91 ans. Sa mère est morte avant qu'il ait deux ans, et ses parrain et marraine l'ont élevé dans cette ville. Il n'avait fait que l'école primaire et gagnait sa vie en réparant des appareils ménagers. En 1964, un poème sur ses racines italiennes lui a valu un prix au festival de folklore de Cosquín. Il a ensuite enregistré 56 albums de contes de la campagne, changeant d'accent pour montrer d'où venait chaque personnage. Sur la route depuis Buenos Aires, des voisins munis d'un drapeau, à un péage, espéraient seulement le voir passer ; la famille s'est arrêtée. L'adieu, le lundi 28 décembre, a eu lieu dans l'église où il avait épousé Betty Mancebo. « C'était un homme bon », a-t-elle dit.",
+   "links.0.title": "Betty, la compagne de toujours de Luis Landriscina, l'a évoqué une semaine après sa mort",
+   "links.1.title": "Comment Villa Ángela a dit un dernier adieu à Luis Landriscina",
+   "links.2.title": "Le dernier voyage de Luis Landriscina à travers l'Entre Ríos",
+   "links.3.title": "Mort de Luis Landriscina, qui a donné une voix à la vie des campagnes",
+   "place.label": "Villa Ángela"
+  }
+ },
+ "nepal-peacekeepers-golan-awaiting-findings": {
+  "src": "1fb5e5b34ead7f82",
+  "text": {
+   "kicker": "Asie du Sud · Népal",
+   "title": "Le Népal incinère un Casque bleu et attend les conclusions de l'ONU",
+   "facts.0": "Le jeudi 24 décembre, le caporal Bikram Singh Karki, 35 ans, a été incinéré avec les honneurs militaires au bord de la rivière Mahakali, dans l'ouest du Népal.",
+   "facts.1": "Il était l'un des quatre Casques bleus népalais tués le 16 décembre lorsqu'un obus israélien a touché leur poste dans le Golan syrien ; 11 autres ont été blessés. Il laisse une femme et trois enfants, dont un nouveau-né. Les premières conclusions d'Israël mettent en cause une vitesse d'obus mal saisie, et les dirigeants israéliens ont promis au Népal un rapport détaillé. Le Népal veut plutôt une enquête dirigée par l'ONU. L'ONU en a ouvert une, mais n'a publié aucun rapport ni donné de date. « Plus que d'une indemnisation, nous avons besoin de justice », a dit son frère Padam à l'AFP.",
+   "links.0.title": "Le Casque bleu Karki inhumé au bord de la Mahakali",
+   "links.1.title": "Le Népal insiste pour une enquête de l'ONU plutôt qu'israélienne sur la frappe meurtrière contre les Casques bleus",
+   "links.2.title": "Israël reconnaît sa faute dans l'attaque qui a tué quatre Casques bleus népalais, dit le ministre",
+   "links.3.title": "Le Népal mesure le coût humain du maintien de la paix de l'ONU après la frappe israélienne",
+   "place.label": "Katmandou"
+  }
+ },
+ "queensland-pitch-drop-nobody-seen-fall": {
+  "src": "357c9ed826c52a96",
+  "text": {
+   "field": "Physique",
+   "where": "Australie · Brisbane",
+   "title": "Neuf gouttes depuis 1930, et personne n'en a vu tomber une",
+   "text": "Derrière une vitre, devant un amphithéâtre de l'université du Queensland, de la poix noire, qui semble solide, s'égoutte par un entonnoir. Neuf gouttes sont tombées depuis 1930 et personne n'en a jamais vu tomber une. En 1988, l'une est tombée pendant les quelques minutes où les personnes présentes dans la salle étaient parties boire un verre ; en 2000, la caméra a lâché. Thomas Parnell a installé l'expérience en 1927 : elle aura donc 100 ans en 2027. Son troisième gardien, Andrew White, attend la dixième goutte d'ici deux ans environ.",
+   "links.0.title": "L'expérience de la goutte de poix de l'université du Queensland, record du monde, va avoir 100 ans",
+   "links.1.title": "100 ans à attendre de voir tomber une goutte",
+   "place.label": "Brisbane"
   }
  }
 }

@@ -558,18 +558,6 @@
    "place.label": "Pyhäjärvi"
   }
  },
- "nairobi-bar-drunken-lectures-constitution": {
-  "src": "4d2563629ccf66d2",
-  "text": {
-   "kicker": "África Oriental · Kenia",
-   "title": "Un profesor de derecho constitucional en un bar de Nairobi",
-   "facts.0": "A las cinco y media de la tarde, The Beer District, un bar del barrio de Westlands, en Nairobi, ya está lleno, y entre los cócteles hay libros de derecho constitucional.",
-   "facts.1": "La gente ha venido a una «drunken lecture», una conferencia entre copas. Mutinda Kilonzo ayudó a poner en marcha estas veladas en febrero de 2025 para llevar el conocimiento a la gente allí donde ya se reúne. Quien viene tiene que hablar, no solo escuchar; cada mesa debate una pregunta antes de la conferencia. La noche en que estuvo RFI se habló de la destitución de cargos públicos y de por qué fue apartado el vicepresidente de Kenia. «Uno, era un pesado. Dos, ya no era útil», empezó una de las personas jóvenes del público. Intervenía Migai Akech, docente de derecho. Esther Kanana, de 29 años, que ejerce la abogacía, dice que la gente es más sincera cuando está borracha. Israel Kaero, de 21 años, estudiante que participó en las protestas de 2024, dice que muchos activistas aún tienen miedo de expresarse.",
-   "links.0.title": "Lugares y vidas: las «drunken lectures» de Nairobi, un espacio de debate político",
-   "links.1.title": "Pintas y PowerPoints",
-   "place.label": "Nairobi"
-  }
- },
  "seehaus-family-table-young-prisoners": {
   "src": "cbcba13f2bfae1ab",
   "text": {
@@ -580,22 +568,6 @@
    "links.0.title": "Esta familia comparte su hogar con jóvenes delincuentes",
    "links.1.title": "La prisión alemana sin rejas donde una familia vive con jóvenes delincuentes",
    "place.label": "Cerca de Stuttgart"
-  }
- },
- "kinshasa-families-search-for-missing": {
-  "src": "200b41191076df9f",
-  "text": {
-   "kicker": "África Central · RD Congo",
-   "title": "Las familias de Kinshasa siguen buscando por su cuenta a los desaparecidos",
-   "facts.0": "El domingo 27 de diciembre, familias de Kinshasa seguían buscando en ríos y estanques a parientes perdidos en las lluvias que mataron al menos a 115 personas.",
-   "facts.1": "Théo Mbuyi no tiene noticias de siete familiares, una pareja y sus cinco hijos, y dijo a RFI que no había visto ningún esfuerzo del Estado por encontrarlos. En Matadi Kibala, donde el vertedero de la ciudad se deslizó sobre la gente que vivía en el valle, el sábado 26 de diciembre aún se recuperaban cuerpos. Protección Civil prometió entierros dignos. El Gobierno dice que hay que realojar al menos a 4.000 hogares y, hasta el viernes 25 de diciembre, no había dicho dónde. Los recuentos oficiales de desaparecidos van de 12 a 15.",
-   "marks.0.words": "van de 12 a 15",
-   "marks.0.note": "El balance del Gobierno daba 12 desaparecidos; Radio Okapi cita el balance provisional del gobernador Daniel Bumba: 115 muertos y 15 desaparecidos.",
-   "links.0.title": "Kinshasa: las familias de los desaparecidos denuncian la inacción de las autoridades",
-   "links.1.title": "En Matadi Kibala, el vertedero sepultó a los damnificados del valle",
-   "links.2.title": "Lluvias torrenciales en Kinshasa: el Gobierno organiza una respuesta de emergencia para al menos 4.000 hogares",
-   "links.3.title": "Hogares sepultados tras la lluvia en Kinshasa: el Gobierno quiere trasladar el sitio de Boma",
-   "place.label": "Kinshasa"
   }
  },
  "leverkusen-apartment-block-collapse-eleven-missing": {
@@ -1424,13 +1396,15 @@
   }
  },
  "fiji-el-nino-drought-water-exports": {
-  "src": "295c3b91a7fab672",
+  "src": "d7c3df2f51d53921",
   "text": {
    "where": "Fiyi",
-   "title": "La sequía deja a comunidades de Fiyi sin agua potable mientras siguen las exportaciones de agua embotellada",
-   "text": "El Gobierno dice que los niveles de agua son bajos en la mayor parte de las islas y que muchas comunidades no tienen agua potable; Alemania ha enviado agua embotellada. Los propietarios de la tierra cuestionan que empresas extranjeras puedan exportar agua, cuyo volumen superó los 79 millones de galones en 2025, según el Banco Mundial.",
-   "links.0.title": "Fiyi sufre sequías pese a sus exportaciones de agua de lujo",
-   "place.label": "Fiyi"
+   "title": "La sequía de Fiyi deja a comunidades sin agua potable mientras sigue la exportación de agua embotellada",
+   "text": "El Gobierno dice que los niveles de agua son bajos en la mayor parte de las islas y que muchas comunidades no tienen agua potable; Alemania ha enviado agua embotellada. Los propietarios de tierras cuestionan que empresas extranjeras puedan exportar agua, que superó los 79 millones de galones en 2025 según el Banco Mundial.",
+   "links.0.title": "Fiyi sufre sequías pese a exportar agua de lujo",
+   "place.label": "Fiyi",
+   "connection.words": "los niveles de agua son bajos en la mayor parte de las islas",
+   "connection.note": "La AFP atribuye la sequía de Fiyi al actual fenómeno de El Niño, que está ahuyentando las lluvias de la estación húmeda. El mismo El Niño está vinculado a las inundaciones de Paraguay."
   }
  },
  "brazil-lula-picks-marco-aurelio-carvalho-justice": {
@@ -1565,6 +1539,71 @@
    "text": "Un fuerte oleaje el 25 de diciembre dañó viviendas en Playa Mulatos, en La Tola, en la costa pacífica de Nariño, donde los vecinos dicen que la erosión avanza desde hace años. El presidente Abelardo de la Espriella ordenó a la agencia nacional de desastres (UNGRD) ayudar y dijo que el plan de desarrollo incluirá un programa nacional contra la erosión costera; no se dio cifra de viviendas afectadas ni presupuesto.",
    "links.0.title": "De la Espriella ordena a la UNGRD atender la emergencia por erosión costera en Nariño",
    "place.label": "La Tola, Nariño"
+  }
+ },
+ "ca-dong-hamlet-carries-school": {
+  "src": "e6a8d22e25465133",
+  "text": {
+   "kicker": "Sudeste asiático · Vietnam",
+   "title": "La aldea que subió su escuela a cuestas por la montaña",
+   "facts.0": "Durante medio año, los habitantes de la aldea 6A, en las montañas del centro de Vietnam, subieron cemento, ladrillos y acero a pie y en moto.",
+   "facts.1": "Había siete kilómetros de empinado camino de tierra y tres puentes colgantes, y un saco de cemento podía tardar dos días, contó a VnExpress el jefe de la aldea, Nguyễn Xuân Chổi. Más de 100 hogares aportaron más de diez jornadas de trabajo cada uno. Los ca dong de la aldea están empadronados en Da Nang, pero la tierra en la que viven pertenece a Quảng Ngãi, lo que enredaba cualquier plan para costear una escuela. Los más pequeños aprendían en un aula de madera comida por las termitas e inundada por las tormentas. El nuevo edificio, el primero sólido de la aldea, se inauguró el 23 de diciembre para 30 preescolares. El Fondo Esperanza, una organización benéfica que recauda dinero a través de VnExpress, y la cadena de ropa Uniqlo pagaron la mayor parte del coste.",
+   "links.0.title": "Una aldea ca dong sube materiales a la montaña para construir una escuela",
+   "links.1.title": "Una escuela en lo profundo del bosque de Da Nang: el contratista tuvo que convencer a los obreros para terminarla",
+   "links.2.title": "Los alumnos del límite entre Da Nang y Quảng Ngãi reciben una escuela nueva",
+   "place.label": "Trà Vân"
+  }
+ },
+ "gaza-wedding-photographer-lina-al-agha": {
+  "src": "13f04c3ced05a08d",
+  "text": {
+   "kicker": "Oriente Medio · Gaza",
+   "title": "El año ajetreado de una fotógrafa de bodas en Gaza",
+   "facts.0": "Lina al-Agha, de 33 años, fotografía bodas en Jan Yunis, en el sur de Gaza, y 2026 ha sido uno de sus años con más trabajo.",
+   "facts.1": "Las parejas que habían aplazado la boda durante la guerra se decidieron cuando la situación se alivió; algunos días, contó a Al Jazeera, se casaban 20 o 30 en un mismo lugar. Algunas solo podían ofrecer lentejas a sus invitados. Un novio había pasado el día acarreando agua en barriles. La propia casa de Lina se quemó y perdió la mayor parte de su equipo; sus hermanos rescataron después una cámara y un portátil. En marzo, Suliman Sahmoud le pedía una y otra vez que se asegurara de que su novia, Ghadeer, saliera guapa. En julio la foto se compartió en internet: había muerto en un ataque israelí, a los 27 años. Ella cree que al menos cuatro novios a los que fotografió murieron en ataques en el último año. «La gente de aquí merece sentir alegría», dijo.",
+   "links.0.title": "Un recuerdo feliz convertido en esquela: las fotos de boda de Gaza",
+   "place.label": "Jan Yunis",
+   "image.caption": "Destrucción israelí en la calle al-Seqaly de Jan Yunis, guerra de Gaza, 11 de junio de 2024"
+  }
+ },
+ "landriscina-storyteller-ashes-villa-angela": {
+  "src": "85cdfc337efb0447",
+  "text": {
+   "kicker": "Sudamérica · Argentina",
+   "title": "El último viaje de un cuentista a su Villa Ángela",
+   "facts.0": "La gente empezó a reunirse a las dos de la madrugada en Villa Ángela, en el norte de Argentina, para esperar las cenizas de un cuentista.",
+   "facts.1": "Luis Landriscina murió el 19 de diciembre, el día en que cumplía 91 años. Su madre murió antes de que él cumpliera dos, y sus padrinos lo criaron en el pueblo. Solo hizo la escuela primaria y se ganaba la vida reparando electrodomésticos. En 1964, un poema sobre sus raíces italianas le valió un premio en el festival folclórico de Cosquín. Después grabó 56 álbumes de cuentos camperos, en los que cambiaba la tonada para mostrar de dónde venía cada personaje. En el camino desde Buenos Aires, unos vecinos con una bandera en un peaje solo esperaban verlo pasar; la familia se detuvo. La despedida, el lunes 28 de diciembre, fue en la iglesia donde se había casado con Betty Mancebo. «Fue un hombre bueno», dijo ella.",
+   "links.0.title": "Betty, la compañera eterna de Luis Landriscina, lo recordó a una semana de su muerte",
+   "links.1.title": "Cómo fue el último adiós de Villa Ángela a Luis Landriscina",
+   "links.2.title": "El último viaje de Luis Landriscina por Entre Ríos",
+   "links.3.title": "Murió Luis Landriscina, que le puso voz a la vida del campo",
+   "place.label": "Villa Ángela"
+  }
+ },
+ "nepal-peacekeepers-golan-awaiting-findings": {
+  "src": "1fb5e5b34ead7f82",
+  "text": {
+   "kicker": "Asia meridional · Nepal",
+   "title": "Nepal incinera a un casco azul y espera las conclusiones de la ONU",
+   "facts.0": "El jueves 24 de diciembre, el cabo Bikram Singh Karki, de 35 años, fue incinerado con honores militares a orillas del río Mahakali, en el oeste de Nepal.",
+   "facts.1": "Era uno de los cuatro cascos azules nepalíes muertos el 16 de diciembre cuando un proyectil israelí alcanzó su puesto en el Golán sirio; otros 11 resultaron heridos. Deja esposa y tres hijos, uno de ellos recién nacido. Las primeras conclusiones de Israel lo atribuyen a una velocidad del proyectil mal introducida, y los dirigentes israelíes prometieron a Nepal un informe detallado. Nepal quiere, en cambio, una investigación dirigida por la ONU. La ONU ha abierto una, pero no ha publicado ningún informe ni ha dado fecha. «Más que una indemnización, necesitamos justicia», dijo a la AFP su hermano Padam.",
+   "links.0.title": "El casco azul Karki, despedido a orillas del Mahakali",
+   "links.1.title": "Nepal insiste en una investigación de la ONU frente a la israelí sobre el ataque mortal a los cascos azules",
+   "links.2.title": "Israel admite su culpa en el ataque que mató a cuatro cascos azules nepalíes, dice el ministro",
+   "links.3.title": "Nepal hace balance del coste humano de las misiones de paz de la ONU tras el ataque israelí",
+   "place.label": "Katmandú"
+  }
+ },
+ "queensland-pitch-drop-nobody-seen-fall": {
+  "src": "357c9ed826c52a96",
+  "text": {
+   "field": "Física",
+   "where": "Australia · Brisbane",
+   "title": "Nueve gotas desde 1930, y nadie ha visto caer ninguna",
+   "text": "Tras un cristal, a la puerta de un aula magna de la Universidad de Queensland, una brea negra que parece sólida gotea por un embudo. Desde 1930 han caído nueve gotas y nadie ha visto nunca caer una. En 1988 una cayó en los pocos minutos en que quienes estaban en la sala habían ido a beber algo; en 2000 falló la cámara. Thomas Parnell montó el experimento en 1927, así que cumplirá 100 años en 2027. Su tercer custodio, Andrew White, espera la décima gota en un par de años.",
+   "links.0.title": "El experimento de la gota de brea de la Universidad de Queensland, récord mundial, está a punto de cumplir 100 años",
+   "links.1.title": "100 años esperando ver caer una gota",
+   "place.label": "Brisbane"
   }
  }
 }
