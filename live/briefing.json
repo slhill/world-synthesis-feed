@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-29",
-  "updated": "2026-12-30T00:08:00Z"
+  "updated": "2026-12-30T01:07:00Z"
  },
  "stories": [
   {
@@ -2581,6 +2581,43 @@
    },
    "published": "2026-12-29T08:07:00Z",
    "updated": "2026-12-29T08:07:00Z"
+  },
+  {
+   "id": "niger-mahamid-arabs-expelled-yobe-nigeria",
+   "region": "africa",
+   "where": "Niger / Nigeria",
+   "countries": [
+    "Niger",
+    "Nigeria"
+   ],
+   "title": "Niger's expulsion of Mahamid Arab herders sends about 13,000 to Nigeria's Yobe state before a 31 December deadline",
+   "text": "Niger's military government ordered members of the Mahamid Arab community, traditionally nomadic herders with ties to Chad and Sudan, to leave by 31 December, saying it targets people suspected of arms trafficking; the community denies backing armed groups. Yobe state counts 12,998 arrivals from 1,878 households, most in informal camps with little water or shelter, while UNHCR puts those who have fled to Nigeria and Chad at no fewer than 14,759 and warns that withdrawn identity papers could leave thousands stateless. Nigeria's counter-terrorism centre says it found no terrorists among the arrivals.",
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
+     "title": "Why Mahamid Arabs are fleeing Niger for Nigeria"
+    },
+    {
+     "outlet": "Africanews",
+     "url": "https://africanews.com/2026/12/17/thousands-of-arab-nomads-expelled-by-niger-flee-to-nigeria",
+     "title": "Thousands of Arab nomads expelled by Niger flee to Nigeria"
+    }
+   ],
+   "place": {
+    "lon": 11.93,
+    "lat": 12.89,
+    "label": "Geidam, Yobe",
+    "span": 14,
+    "highlight": [
+     "Nigeria"
+    ],
+    "secondary": [
+     "Niger"
+    ]
+   },
+   "published": "2026-12-30T01:07:00Z",
+   "updated": "2026-12-30T01:07:00Z"
   },
   {
    "id": "nigeria-niger-state-lapai-truck-crash-41-dead",
