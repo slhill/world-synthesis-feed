@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-29",
-  "updated": "2026-12-30T01:07:00Z"
+  "updated": "2026-12-30T02:07:00Z"
  },
  "stories": [
   {
@@ -2484,6 +2484,38 @@
    },
    "published": "2026-12-29T03:25:00Z",
    "updated": "2026-12-29T05:36:00Z"
+  },
+  {
+   "id": "brazil-mpox-vaccine-shortage-sao-paulo",
+   "region": "americas",
+   "where": "Brazil",
+   "field": "Health",
+   "title": "Mpox vaccine runs short in São Paulo, with waits of up to seven hours",
+   "text": "At least ten public services in São Paulo have run out of the mpox vaccine, which is limited to people with HIV, PrEP users, laboratory staff and adults 18–49 after high-risk exposure. Brazil has 3,379 confirmed cases and at least five deaths in 2026; the health ministry says 127,000 more doses secured through PAHO arrive from January, and eight civil-society groups say unclear stock information sends people from site to site.",
+   "links": [
+    {
+     "outlet": "O Tempo",
+     "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/21/falta-de-vacina-contra-mpox-leva-pessoas-a-formar-fila-em-hospital-de-sao-paulo",
+     "title": "Mpox vaccine shortage leads people to queue at a São Paulo hospital",
+     "lang": "Portuguese"
+    },
+    {
+     "outlet": "Latin Times",
+     "url": "https://www.latintimes.com/brazil-mpox-vaccine-shortage-sao-paulo-waits-603336",
+     "title": "Brazil mpox vaccine shortage: São Paulo waits"
+    }
+   ],
+   "place": {
+    "lon": -46.63,
+    "lat": -23.55,
+    "label": "São Paulo",
+    "span": 8,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "published": "2026-12-30T02:07:00Z",
+   "updated": "2026-12-30T02:07:00Z"
   }
  ],
  "roundup": [
@@ -4375,6 +4407,32 @@
      "Colombia"
     ]
    }
+  },
+  {
+   "id": "narino-coastal-erosion-la-tola",
+   "region": "americas",
+   "where": "Nariño",
+   "title": "Pacific swells damage homes in Nariño as president orders disaster-agency response",
+   "text": "Strong swells on 25 December damaged homes at Playa Mulatos in La Tola, on Nariño's Pacific coast, where residents say erosion has advanced for years. President Abelardo de la Espriella ordered the national disaster agency (UNGRD) to help and said the development plan will include a national programme against coastal erosion; no figure for affected homes or budget was given.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://infobae.com/colombia/2026/12/27/abelardo-de-la-espriella-ordeno-a-la-ungrd-atender-emergencia-por-erosion-costera-en-narino-y-anuncio-plan-nacional",
+     "title": "De la Espriella orders UNGRD to attend coastal erosion emergency in Nariño",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -78.4,
+    "lat": 2.4,
+    "label": "La Tola, Nariño",
+    "span": 7,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-30T02:07:00Z",
+   "updated": "2026-12-30T02:07:00Z"
   }
  ],
  "markets": [
