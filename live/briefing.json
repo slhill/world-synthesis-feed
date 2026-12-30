@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-30",
-  "updated": "2026-12-30T09:09:00Z"
+  "updated": "2026-12-30T11:08:00Z"
  },
  "stories": [
   {
@@ -2646,6 +2646,42 @@
   }
  ],
  "business": [
+  {
+   "id": "banks-pause-online-services-cyber-threat-belgium-india",
+   "region": "world",
+   "field": "Banking",
+   "where": "Belgium and India",
+   "countries": [
+    "Belgium",
+    "India"
+   ],
+   "title": "Banks in Belgium and India switch off online services as a precaution against cyberattacks",
+   "text": "Belgium's Bank Delen and Bank Van Breda have taken their apps or websites offline at night, and India's state-owned Bank of India has suspended internet banking and QR payments 'until further notice' since Thursday 24 December. All say the steps are preventive; Delen and Van Breda say no one gained access to customer data, and no source names who is behind the threats.",
+   "links": [
+    {
+     "outlet": "Brussels Times",
+     "url": "https://www.brusselstimes.com/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises",
+     "title": "Belgian banks disable apps overnight as cyber threat rises"
+    },
+    {
+     "outlet": "Siasat",
+     "url": "https://www.siasat.com/bank-of-india-suspends-digital-services-over-cyberattack-threats-3607512/",
+     "title": "Bank of India suspends digital services over cyberattack threats"
+    }
+   ],
+   "place": {
+    "lon": 4.4,
+    "lat": 50.85,
+    "label": "Brussels",
+    "span": 30,
+    "highlight": [
+     "Belgium",
+     "India"
+    ]
+   },
+   "published": "2026-12-30T11:08:00Z",
+   "updated": "2026-12-30T11:08:00Z"
+  },
   {
    "id": "spain-inflation-3-5-december-fuel",
    "region": "europe",
