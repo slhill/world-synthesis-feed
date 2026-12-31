@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-31",
-  "updated": "2026-12-31T10:08:00Z"
+  "updated": "2026-12-31T12:13:00Z"
  },
  "stories": [
   {
@@ -2628,6 +2628,38 @@
    },
    "published": "2026-12-31T02:07:00Z",
    "updated": "2026-12-31T02:07:00Z"
+  },
+  {
+   "id": "agoa-south-africa-rwanda-exit-1-january",
+   "region": "africa",
+   "where": "South Africa · Rwanda",
+   "title": "South Africa and Rwanda lose US duty-free trade access on 1 January",
+   "text": "The US ends both countries' place in the African Growth and Opportunity Act from 1 January 2027, a step announced on 2 November. South Africa sent about $1.7 billion of goods under it in 2025, including car parts, citrus and wine, roughly a tenth of its exports to the US; Pretoria says it will back affected sectors and look for other markets, and Washington cites rights and foreign-policy grounds that South Africa rejects.",
+   "field": "Trade",
+   "links": [
+    {
+     "outlet": "USTR (US government)",
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-issues-statement-president-trumps-intent-terminate-rwanda-and-south-africa-agoa",
+     "title": "Ambassador Greer issues statement on terminating Rwanda and South Africa from AGOA"
+    },
+    {
+     "outlet": "Nation (Kenya)",
+     "url": "https://nation.africa/kenya/news/africa/us-pulls-plug-on-south-africa-and-rwanda-under-agoa-5647128",
+     "title": "US pulls plug on South Africa and Rwanda under AGOA"
+    }
+   ],
+   "place": {
+    "lon": 25,
+    "lat": -15,
+    "label": "South Africa and Rwanda",
+    "span": 40,
+    "highlight": [
+     "South Africa",
+     "Rwanda"
+    ]
+   },
+   "published": "2026-12-31T12:13:00Z",
+   "updated": "2026-12-31T12:13:00Z"
   }
  ],
  "science": [
@@ -4557,71 +4589,6 @@
    "updated": "2026-12-31T01:09:00Z",
    "correction": "An earlier version gave the toll as four dead and four missing; all eight have now been found dead.",
    "corrected": "2026-12-30T09:09:00Z"
-  },
-  {
-   "id": "ukraine-drone-strikes-shostka-barvinkove-truce",
-   "region": "europe",
-   "where": "Ukraine · Russia",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "title": "Russia fires ballistic missiles at Kyiv hours before a New Year truce",
-   "text": "Explosions hit two sites on the eastern bank of the Dnipro shortly after midnight on 30 December, Kyiv's mayor says; a 48-hour truce starts that evening. Ukraine's foreign minister says it has agreed new interceptor supplies with unnamed countries, after Russian drones killed seven people on 28 December.",
-   "links": [
-    {
-     "outlet": "Arab News",
-     "url": "https://arabnews.pk/world/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-3011446",
-     "title": "Russia fires missiles on Kyiv, hours before New Year truce"
-    },
-    {
-     "outlet": "Arab News",
-     "url": "https://www.arabnews.com/world/ukrainian-foreign-minister-says-agreement-reached-to-secure-new-air-defense-interceptors-3018238",
-     "title": "Ukrainian foreign minister says agreement reached to secure new air defense interceptors"
-    }
-   ],
-   "place": {
-    "lon": 35.0,
-    "lat": 50.0,
-    "label": "Kharkiv and Sumy",
-    "span": 10,
-    "highlight": [
-     "Ukraine"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   },
-   "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-30T00:08:00Z"
-  },
-  {
-   "id": "msf-suspends-boma-maruwa-clinics-south-sudan",
-   "region": "africa",
-   "where": "South Sudan",
-   "countries": [
-    "South Sudan"
-   ],
-   "title": "MSF closes two South Sudan clinics for six weeks after staff are held at gunpoint",
-   "text": "Doctors Without Borders (MSF) has suspended its clinics at Boma and Maruwa, in the south-east near the Ethiopian border, for at least six weeks after staff were held at gunpoint and harassed on 28 November and 18 December. Its country coordinator says communities will go without essential care until the authorities give credible and sustained security guarantees; the report does not say who carried out the attacks.",
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks",
-     "title": "MSF suspends South Sudan clinics after staff attacks"
-    }
-   ],
-   "place": {
-    "lon": 34.37,
-    "lat": 6.81,
-    "label": "Boma",
-    "span": 8,
-    "highlight": [
-     "South Sudan"
-    ]
-   },
-   "published": "2026-12-29T22:08:00Z",
-   "updated": "2026-12-29T22:08:00Z"
   },
   {
    "id": "ireland-philomena-lee-dies-93",
