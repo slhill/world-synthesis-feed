@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-31",
-  "updated": "2026-12-31T17:07:00Z"
+  "updated": "2026-12-31T18:07:00Z"
  },
  "stories": [
   {
@@ -1115,11 +1115,11 @@
    "region": "asia",
    "score": 25,
    "kicker": "South Asia · Pakistan",
-   "status": "New",
-   "title": "Militant violence kills 3,801 in Pakistan, its deadliest year in a decade",
+   "status": "Developing",
+   "title": "Pakistan's army says 18 soldiers died in one attack near the Afghan border, in its deadliest year in a decade",
    "facts": [
-    "Militant violence killed 3,801 people in Pakistan in 2026, 11% more than in 2025 and the most since 2015, the Islamabad think tank CRSS said on 29 December; it is the sixth year in a row that the toll has risen, and 2,364 of the dead were militants. Deaths in Balochistan doubled to 1,926, while Khyber Pakhtunkhwa's fell by a quarter.",
-    "Islamabad again demanded \"verifiable\" Taliban action against the TTP and Baloch separatists; Kabul's foreign minister called the demands impossible but says talks go on."
+    "Pakistan's army says militants attacked a security post in the Ani area north of Noshki, Balochistan, near the Afghan border, on Thursday 31 December, using armed quadcopters and gunfire, and that 18 soldiers died. The army's media wing says 23 militants were killed there, 13 of them by reinforcements, and that clearance operations continue. No group had claimed the attack in the reports we read, and the army's figures could not be independently checked. Separately, it says 72 hours of operations in North Waziristan, Bannu, Khyber and South Waziristan killed 22 militants, including a commander with a 4 million rupee bounty, and five soldiers died in South Waziristan.",
+    "The day follows a bleak tally: militant violence killed 3,801 people in Pakistan in 2026, 11% more than in 2025 and the most since 2015, the Islamabad think tank CRSS said on 29 December; it is the sixth year in a row that the toll has risen, and 2,364 of the dead were militants. Deaths in Balochistan doubled to 1,926, while Khyber Pakhtunkhwa's fell by a quarter. Islamabad again demanded \"verifiable\" Taliban action against the TTP and Baloch separatists; Kabul's foreign minister called the demands impossible but says talks go on."
    ],
    "contrast": [
     {
@@ -1173,6 +1173,16 @@
    ],
    "links": [
     {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+     "title": "18 soldiers martyred in Noshki attack, 5 in KP operations; 45 terrorists killed: ISPR"
+    },
+    {
+     "outlet": "Aaj News",
+     "url": "https://english.aaj.tv/news/330487176/23-militants-killed-18-soldiers-martyred-in-noshki-operations",
+     "title": "23 militants killed, 18 soldiers martyred in Noshki operations"
+    },
+    {
      "outlet": "Express Tribune",
      "url": "https://tribune.com.pk/story/2648010/pakistan-records-3801-fatalities-in-deadliest-year-since-2015-report",
      "title": "Pakistan records 3,801 fatalities in deadliest year since 2015"
@@ -1189,10 +1199,10 @@
     }
    ],
    "place": {
-    "lon": 66.5,
-    "lat": 29.5,
-    "label": "Balochistan",
-    "span": 16,
+    "lon": 66.0,
+    "lat": 29.55,
+    "label": "Noshki, Balochistan",
+    "span": 14,
     "highlight": [
      "Pakistan"
     ],
@@ -1232,7 +1242,8 @@
     "source": "Source: CRSS annual security report, via Express Tribune"
    },
    "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
+   "updated": "2026-12-31T18:07:00Z",
+   "whats_new": "On Thursday 31 December, Pakistan's army said 18 soldiers were killed in an attack on a post near Noshki, Balochistan, and 45 militants died in operations in two provinces."
   },
   {
    "id": "moscow-vladivostok-couple-walk-347-days",
@@ -1287,101 +1298,6 @@
     "credit": "Alexxx1979 / Wikimedia Commons, CC BY-SA 4.0",
     "source": "Vladivostok._GUM_Department_Store_P8070703_2200.jpg"
    }
-  },
-  {
-   "id": "myanmar-loikaw-peace-talks-attacked",
-   "region": "asia",
-   "score": 21,
-   "kicker": "Southeast Asia · Myanmar",
-   "status": "New",
-   "title": "Drones and rockets halt Myanmar's junta-led peace talks in Loikaw",
-   "facts": [
-    "Drones and improvised rockets struck near the hall in Loikaw where Myanmar's military government was holding a regional peace conference, halting it on Tuesday 29 December, The Irrawaddy reports; casualties are unknown and no group has claimed it. The main Karenni resistance groups had boycotted the talks, one of nine meant to lead to a national conference in February.",
-    "At parallel talks in Taunggyi, the largest armed groups in Shan state stayed away, and only one sent delegates. Air strikes on Mansi township killed seven civilians on 26–27 December, just after a 36-hour Christmas ceasefire, and the army answered the Loikaw attack with artillery, drone and air strikes."
-   ],
-   "views": [
-    {
-     "who": "Myanmar exile press (The Irrawaddy):",
-     "view": "the conferences are staged while bombing continues, and the groups that matter were not invited or refused to come.",
-     "links": [
-      {
-       "outlet": "The Irrawaddy",
-       "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-launches-peace-talks-as-airstrikes-pound-civilians.html",
-       "title": "Myanmar regime launches peace talks as airstrikes pound civilians"
-      }
-     ]
-    },
-    {
-     "who": "Karenni resistance (KNDF, KNPP):",
-     "view": "boycotted Loikaw, saying talks run by the military are a cover for its offensive.",
-     "links": [
-      {
-       "outlet": "The Irrawaddy",
-       "url": "https://www.irrawaddy.com/news/burma/myanmar-regimes-peace-conference-in-loikaw-halted-by-attack.html",
-       "title": "Regime's peace conference in Loikaw halted by attack"
-      }
-     ]
-    },
-    {
-     "who": "Commentary (Aung Zaw, The Irrawaddy):",
-     "view": "Min Aung Hlaing's new title and tours abroad have bought recognition but not changed his war; ACLED counts 11,811 dead in a year.",
-     "links": [
-      {
-       "outlet": "The Irrawaddy",
-       "url": "https://www.irrawaddy.com/opinion/commentary/myanmar-2026-a-year-of-counterfeit-legitimacy.html",
-       "title": "Myanmar 2026: a year of counterfeit legitimacy"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The Irrawaddy",
-     "url": "https://www.irrawaddy.com/news/burma/myanmar-regimes-peace-conference-in-loikaw-halted-by-attack.html",
-     "title": "Myanmar regime's peace conference in Loikaw halted by attack"
-    },
-    {
-     "outlet": "The Irrawaddy",
-     "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-launches-peace-talks-as-airstrikes-pound-civilians.html",
-     "title": "Regime launches peace talks as airstrikes pound civilians"
-    }
-   ],
-   "place": {
-    "lon": 97.21,
-    "lat": 19.67,
-    "label": "Loikaw",
-    "span": 12,
-    "highlight": [
-     "Myanmar"
-    ],
-    "secondary": [
-     "Thailand"
-    ],
-    "extra": [
-     {
-      "lon": 97.03,
-      "lat": 20.79,
-      "label": "Taunggyi"
-     }
-    ]
-   },
-   "stats": [
-    {
-     "value": "11,811",
-     "label": "killed in 12 months to November (ACLED)"
-    },
-    {
-     "value": "5–9 Feb",
-     "label": "national peace conference planned in Naypyitaw"
-    }
-   ],
-   "image": {
-    "file": "images/loikaw.jpg",
-    "caption": "Loikaw seen from Taung Kwe Pagoda (2018)",
-    "credit": "Photo: Ninjastrikers / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
   },
   {
    "id": "south-america-el-nino-floods-peru-paraguay",
@@ -1461,51 +1377,6 @@
    "updated": "2026-12-30T06:07:00Z"
   },
   {
-   "id": "beirut-port-trial-no-date-yet",
-   "kind": "followup",
-   "followup_of": "beirut-port-blast-indictment-bitar-warrants",
-   "region": "mena",
-   "kicker": "Middle East · Lebanon",
-   "title": "Beirut's port blast case has a court, but no trial date",
-   "facts": [
-    "On Saturday 26 December Lebanon's justice minister, Adel Nassar, said the court that will try the Beirut port case would begin \"soon\"; he gave no date.",
-    "The explosion of 4 August 2020 killed more than 220 people. On 21 December Judge Tarek Bitar indicted dozens of former officials, blaming accumulated errors, not a deliberate act. Former army chief Jean Kahwaji and former General Security chief Abbas Ibrahim were detained, Ibrahim in hospital. Former prime minister Hassan Diab is believed to be abroad, and two members of parliament named in warrants claim immunity. \"We have to wait,\" said Kayan Tlais, whose brother Mohammad was killed."
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.net/news/2026/12/26/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1",
-     "lang": "Arabic",
-     "title": "Lebanon's justice minister: port blast court will start soon"
-    },
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/22/families-of-beirut-blast-victims-cautiously-optimistic-after-indictment-filed/",
-     "title": "Families of Beirut blast victims cautiously optimistic after indictment filed"
-    },
-    {
-     "outlet": "Al Jazeera English",
-     "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice",
-     "title": "Beirut port blast: Are victims' families closer to justice?"
-    }
-   ],
-   "place": {
-    "lon": 35.52,
-    "lat": 33.9,
-    "label": "Port of Beirut",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ],
-    "secondary": [
-     "Syria",
-     "Israel"
-    ]
-   },
-   "published": "2026-12-31T03:26:00Z",
-   "updated": "2026-12-31T03:26:00Z"
-  },
-  {
    "id": "drc-ebola-bundibugyo-outbreak-13000-cases",
    "region": "africa",
    "score": 27,
@@ -1581,6 +1452,51 @@
      "text": "On Wednesday 23 December Kenya declared its Ebola outbreak over, while Congo's has passed 13,000 confirmed cases."
     }
    ]
+  },
+  {
+   "id": "beirut-port-trial-no-date-yet",
+   "kind": "followup",
+   "followup_of": "beirut-port-blast-indictment-bitar-warrants",
+   "region": "mena",
+   "kicker": "Middle East · Lebanon",
+   "title": "Beirut's port blast case has a court, but no trial date",
+   "facts": [
+    "On Saturday 26 December Lebanon's justice minister, Adel Nassar, said the court that will try the Beirut port case would begin \"soon\"; he gave no date.",
+    "The explosion of 4 August 2020 killed more than 220 people. On 21 December Judge Tarek Bitar indicted dozens of former officials, blaming accumulated errors, not a deliberate act. Former army chief Jean Kahwaji and former General Security chief Abbas Ibrahim were detained, Ibrahim in hospital. Former prime minister Hassan Diab is believed to be abroad, and two members of parliament named in warrants claim immunity. \"We have to wait,\" said Kayan Tlais, whose brother Mohammad was killed."
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.net/news/2026/12/26/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1",
+     "lang": "Arabic",
+     "title": "Lebanon's justice minister: port blast court will start soon"
+    },
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/22/families-of-beirut-blast-victims-cautiously-optimistic-after-indictment-filed/",
+     "title": "Families of Beirut blast victims cautiously optimistic after indictment filed"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice",
+     "title": "Beirut port blast: Are victims' families closer to justice?"
+    }
+   ],
+   "place": {
+    "lon": 35.52,
+    "lat": 33.9,
+    "label": "Port of Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Syria",
+     "Israel"
+    ]
+   },
+   "published": "2026-12-31T03:26:00Z",
+   "updated": "2026-12-31T03:26:00Z"
   },
   {
    "id": "israel-kills-hezbollah-chief-of-staff-beirut-strike",
@@ -1685,51 +1601,6 @@
      "text": "On Saturday 26 December Israel killed Hezbollah's chief of staff in a strike south of Beirut, and on Sunday hit the Beqaa Valley about 15 times."
     }
    ]
-  },
-  {
-   "id": "ca-dong-hamlet-carries-school",
-   "kind": "life",
-   "region": "asia",
-   "kicker": "Southeast Asia · Vietnam",
-   "title": "The hamlet that carried its school up the mountain",
-   "facts": [
-    "For half a year the people of hamlet 6A, in the mountains of central Vietnam, carried cement, bricks and steel uphill on foot and by motorbike.",
-    "There were seven kilometres of steep dirt road and three suspension bridges, and one bag of cement could take two days, village head Nguyễn Xuân Chổi told VnExpress. Over 100 households gave more than ten working days each. The hamlet's Ca Dong people are registered in Da Nang, but the land they live on belongs to Quảng Ngãi, which tangled any plan to pay for a school. The youngest had learned in a wooden room eaten by termites and flooded by storms. The new building, the hamlet's first solid one, opened on 23 December for 30 preschoolers, paid for mostly by a VnExpress charity fund and the clothing chain Uniqlo."
-   ],
-   "links": [
-    {
-     "outlet": "VnExpress",
-     "url": "https://vnexpress.net/xom-ca-dong-gui-vat-lieu-len-nui-xay-truong-5159889.html",
-     "lang": "Vietnamese",
-     "title": "Ca Dong hamlet carries materials up the mountain to build a school"
-    },
-    {
-     "outlet": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/ngoi-truong-nam-lot-thom-giua-rung-o-da-nang-chu-thau-phai-do-tho-moi-co-the-xay-xong-100261225225819591.htm",
-     "lang": "Vietnamese",
-     "title": "A school deep in Da Nang's forest: the contractor had to coax workers to finish it"
-    },
-    {
-     "outlet": "Thanh Niên",
-     "url": "https://thanhnien.vn/hoc-sinh-vung-giap-ranh-da-nang-quang-ngai-duoc-xay-tang-truong-moi-185261225150740062.htm",
-     "lang": "Vietnamese",
-     "title": "Pupils on the Da Nang–Quảng Ngãi border get a new school"
-    }
-   ],
-   "place": {
-    "lon": 108.2,
-    "lat": 15.0,
-    "label": "Trà Vân",
-    "span": 9,
-    "highlight": [
-     "Vietnam"
-    ],
-    "secondary": [
-     "Laos"
-    ]
-   },
-   "published": "2026-12-30T03:27:00Z",
-   "updated": "2026-12-30T06:05:00Z"
   },
   {
    "id": "trump-weighs-resuming-iran-strikes-hormuz-tankers",
@@ -1840,6 +1711,51 @@
    },
    "published": "2026-12-31T01:09:00Z",
    "updated": "2026-12-31T01:09:00Z"
+  },
+  {
+   "id": "ca-dong-hamlet-carries-school",
+   "kind": "life",
+   "region": "asia",
+   "kicker": "Southeast Asia · Vietnam",
+   "title": "The hamlet that carried its school up the mountain",
+   "facts": [
+    "For half a year the people of hamlet 6A, in the mountains of central Vietnam, carried cement, bricks and steel uphill on foot and by motorbike.",
+    "There were seven kilometres of steep dirt road and three suspension bridges, and one bag of cement could take two days, village head Nguyễn Xuân Chổi told VnExpress. Over 100 households gave more than ten working days each. The hamlet's Ca Dong people are registered in Da Nang, but the land they live on belongs to Quảng Ngãi, which tangled any plan to pay for a school. The youngest had learned in a wooden room eaten by termites and flooded by storms. The new building, the hamlet's first solid one, opened on 23 December for 30 preschoolers, paid for mostly by a VnExpress charity fund and the clothing chain Uniqlo."
+   ],
+   "links": [
+    {
+     "outlet": "VnExpress",
+     "url": "https://vnexpress.net/xom-ca-dong-gui-vat-lieu-len-nui-xay-truong-5159889.html",
+     "lang": "Vietnamese",
+     "title": "Ca Dong hamlet carries materials up the mountain to build a school"
+    },
+    {
+     "outlet": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/ngoi-truong-nam-lot-thom-giua-rung-o-da-nang-chu-thau-phai-do-tho-moi-co-the-xay-xong-100261225225819591.htm",
+     "lang": "Vietnamese",
+     "title": "A school deep in Da Nang's forest: the contractor had to coax workers to finish it"
+    },
+    {
+     "outlet": "Thanh Niên",
+     "url": "https://thanhnien.vn/hoc-sinh-vung-giap-ranh-da-nang-quang-ngai-duoc-xay-tang-truong-moi-185261225150740062.htm",
+     "lang": "Vietnamese",
+     "title": "Pupils on the Da Nang–Quảng Ngãi border get a new school"
+    }
+   ],
+   "place": {
+    "lon": 108.2,
+    "lat": 15.0,
+    "label": "Trà Vân",
+    "span": 9,
+    "highlight": [
+     "Vietnam"
+    ],
+    "secondary": [
+     "Laos"
+    ]
+   },
+   "published": "2026-12-30T03:27:00Z",
+   "updated": "2026-12-30T06:05:00Z"
   },
   {
    "id": "hungary-roma-girl-shot-zalaszentbalazs",
@@ -2143,98 +2059,6 @@
    ],
    "published": "2026-12-31T05:45:00Z",
    "updated": "2026-12-31T05:45:00Z"
-  },
-  {
-   "id": "iran-families-detained-uprising-anniversary",
-   "region": "mena",
-   "where": "Iran",
-   "title": "Iran detains families of protest dead before the anniversary",
-   "text": "Security forces in Tehran and Alborz have detained relatives of people killed in the January 2026 crackdown, including children, to stop ceremonies on its first anniversary on 8–9 January, Iran International reports; families were told to mourn early and indoors. Amnesty says thousands were killed last year.",
-   "why": "The anniversary of the deadliest crackdown in the Islamic Republic's history falls as inflation tops 100% and the war with the US and Israel drags on.",
-   "evidence": "Led Persian-language Iran International; no Reuters, AP, AFP, BBC or Al Jazeera English report found.",
-   "links": [
-    {
-     "outlet": "Iran International",
-     "url": "https://www.iranintl.com/202612270101",
-     "lang": "Persian",
-     "title": "Families of the slain detained ahead of anniversary"
-    },
-    {
-     "outlet": "Iran International",
-     "url": "https://www.iranintl.com/en/202612265254",
-     "title": "Amnesty chief on Iran's crackdown"
-    }
-   ],
-   "place": {
-    "lon": 51.39,
-    "lat": 35.69,
-    "label": "Tehran",
-    "span": 18,
-    "highlight": [
-     "Iran"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "drc-food-insecurity-62-percent-survey",
-   "region": "africa",
-   "where": "DR Congo",
-   "title": "Six in ten Congolese households lack secure food, survey finds",
-   "text": "A national survey of 23,477 households, presented on 22 December by the statistics institute and the World Food Programme, found 62% of households food insecure and 11.4% severely so; chronic malnutrition reaches 44% where measured. It cites poverty, conflict in the east, epidemics and rising prices.",
-   "why": "It is the first survey of its kind across the whole country in over a decade, in a nation of more than 100 million people.",
-   "evidence": "Reported by Actualite.cd and the state agency ACP; no Reuters, AP, AFP, BBC or Le Monde report found.",
-   "links": [
-    {
-     "outlet": "Actualite.cd",
-     "url": "https://actualite.cd/2026/12/23/rdc-plus-de-six-menages-sur-dix-620-sont-en-situation-dinsecurite-alimentaire-dont-114",
-     "lang": "French",
-     "title": "More than six households in ten are food insecure"
-    }
-   ],
-   "place": {
-    "lon": 23.6,
-    "lat": -2.9,
-    "label": "DR Congo",
-    "span": 24,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "kyrgyz-migrants-forced-russian-army-recruitment",
-   "region": "asia",
-   "where": "Kyrgyzstan · Russia",
-   "title": "Bishkek warns its migrants of forced Russian recruitment",
-   "text": "Kyrgyzstan has warned citizens working in Russia about being pressed into military contracts. A Ukrainian project counts 2,219 Kyrgyz among over 20,400 Central Asians who had signed by October, a figure that cannot be checked; a 23-year-old dancer detained in Syktyvkar signed in September and went missing in November.",
-   "why": "Migrant work in Russia supports millions of Central Asian families, who now risk losing sons to a war their governments stay out of.",
-   "evidence": "Reported by The Times of Central Asia; no Reuters, AP, AFP or BBC report found.",
-   "links": [
-    {
-     "outlet": "The Times of Central Asia",
-     "url": "https://timesca.com/kyrgyz-migrants-in-ukraine-forced-recruitment/",
-     "title": "Kyrgyz migrants and forced recruitment"
-    }
-   ],
-   "place": {
-    "lon": 74.6,
-    "lat": 42.87,
-    "label": "Bishkek",
-    "span": 30,
-    "highlight": [
-     "Kyrgyzstan"
-    ],
-    "secondary": [
-     "Russia",
-     "Kazakhstan"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
   }
  ],
  "business": [
@@ -2514,111 +2338,6 @@
    "updated": "2026-12-30T09:08:00Z"
   },
   {
-   "id": "oil-brent-below-87-houthi-claims",
-   "region": "world",
-   "field": "Commodities",
-   "where": "Global",
-   "title": "Brent slides below $87 despite Houthi threats to Saudi ports",
-   "text": "Brent crude settled at $87.18 on Tuesday 29 December, down 3.3% on the day, and traded near $86 in Asia on Wednesday; WTI fell below $79. Traders saw little supply at risk from the Cuba strike, since Cuba has imported no crude since March, and none confirmed from the Houthi claims. Brent is down about 9% in a month but up about 41% on the year.",
-   "links": [
-    {
-     "outlet": "Trading Economics",
-     "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-     "title": "Brent crude oil"
-    },
-    {
-     "outlet": "The Nation (Thailand)",
-     "url": "https://www.nationthailand.com/news/world/40075178",
-     "title": "Oil prices after the strikes on Havana"
-    }
-   ],
-   "stats": [
-    {
-     "value": "$87.18",
-     "label": "Brent close, 29 Dec"
-    },
-    {
-     "value": "+41%",
-     "label": "Brent over the year"
-    }
-   ],
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z",
-   "place": {
-    "lon": 50.0,
-    "lat": 26.0,
-    "label": "Persian Gulf and Red Sea",
-    "span": 20,
-    "highlight": [
-     "Saudi Arabia",
-     "Yemen"
-    ]
-   }
-  },
-  {
-   "id": "egypt-post-imf-plan-minimum-wage",
-   "region": "mena",
-   "field": "Emerging markets",
-   "where": "Egypt",
-   "title": "Egypt promises to nearly double its public minimum wage after the IMF",
-   "text": "In its first plan since the IMF programme ended in mid-December, Cairo promises no new taxes and no fuel price rise in January, a public-sector minimum wage rising from EGP 8,000 to 15,000 a month by 2029/30, and a 21% rise in the private minimum to EGP 8,500 on 1 January. It targets inflation of about 5%, from 13.3%, and public debt of 69.5% of GDP by 2030, from 81.9%.",
-   "links": [
-    {
-     "outlet": "EnterpriseAM",
-     "url": "https://enterpriseam.com/egypt-ar/2026/12/27/495087/",
-     "lang": "Arabic",
-     "title": "Government publishes post-IMF economic plan"
-    }
-   ],
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z",
-   "place": {
-    "lon": 31.24,
-    "lat": 30.04,
-    "label": "Cairo",
-    "span": 9,
-    "highlight": [
-     "Egypt"
-    ]
-   }
-  },
-  {
-   "id": "trump-attacks-snb-zero-rate",
-   "region": "home",
-   "field": "Central banks",
-   "where": "Switzerland",
-   "title": "Trump says Switzerland owes its zero rate to US purchases",
-   "text": "Donald Trump wrote on 28 December that Switzerland has a 0% rate \"because we buy so much from them\". The SNB held at 0% on 10 December and expects inflation below 1% through 2028.",
-   "links": [
-    {
-     "outlet": "swissinfo",
-     "url": "https://www.swissinfo.ch/eng/swiss-economy/trump-hits-out-at-switzerland-for-its-key-interest-rate-of-zero/92604144",
-     "title": "Trump hits out at Switzerland for its key interest rate of zero"
-    }
-   ],
-   "stats": [
-    {
-     "value": "0%",
-     "label": "SNB policy rate"
-    },
-    {
-     "value": "1.5%",
-     "label": "SNB growth forecast for 2027"
-    }
-   ],
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z",
-   "place": {
-    "lon": 7.45,
-    "lat": 46.95,
-    "label": "Bern",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
-  },
-  {
    "id": "samsung-biologics-strike-deal",
    "region": "asia",
    "field": "Labour",
@@ -2643,64 +2362,6 @@
    },
    "published": "2026-12-30T06:07:00Z",
    "updated": "2026-12-30T06:07:00Z"
-  },
-  {
-   "id": "bank-of-israel-governor-yaron-quits",
-   "region": "mena",
-   "field": "Central banks",
-   "where": "Israel",
-   "title": "Bank of Israel's governor quits two years early",
-   "text": "Amir Yaron said on 27 December he will leave two years early, and warned that after war costs near ₪500 billion the next budget needs a wider tax base. No successor has been named.",
-   "links": [
-    {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/bank-of-israel-head-steps-down-early-warns-of-economic-challenges-facing-government/",
-     "title": "Bank of Israel head steps down early, warns of economic challenges"
-    }
-   ],
-   "image": {
-    "file": "images/boi.jpg",
-    "caption": "The Bank of Israel building in Jerusalem (2006)",
-    "credit": "Photo: ST / Wikimedia Commons, attribution"
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z",
-   "place": {
-    "lon": 35.21,
-    "lat": 31.77,
-    "label": "Jerusalem",
-    "span": 6,
-    "highlight": [
-     "Israel"
-    ]
-   }
-  },
-  {
-   "id": "swiss-stocks-2026-winners-losers",
-   "region": "home",
-   "field": "Markets",
-   "where": "Switzerland",
-   "title": "Sandoz leads Swiss blue chips in a strong 2026",
-   "text": "The SMI was up about 11% for the year by 21 December. Sandoz (+41.5%), Givaudan and Lonza led the blue chips; Partners Group fell 43.6%, and Lindt lost 28%. The exchange closes for the year on 31 December.",
-   "links": [
-    {
-     "outlet": "bluewin (Keystone-ATS)",
-     "url": "https://www.bluewin.ch/it/attualita/borsa-economia/borsa-svizzera-vincitori-e-perdenti-2026-spicca-azienda-ticinese-li.3721995",
-     "lang": "Italian",
-     "title": "Swiss stock market winners and losers of 2026"
-    }
-   ],
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z",
-   "place": {
-    "lon": 8.54,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   }
   },
   {
    "id": "south-korea-inflation-2-7-percent-2026",
@@ -2969,125 +2630,6 @@
     "span": 14,
     "highlight": [
      "Malaysia"
-    ]
-   }
-  },
-  {
-   "id": "cornell-ai-agent-meltdowns-errors",
-   "region": "americas",
-   "field": "AI",
-   "where": "United States · Cornell Tech",
-   "title": "Broken links push AI agents into unsafe actions, study finds",
-   "text": "In 2,000 test runs with simulated glitches such as broken links, five AI agent systems built on OpenAI, Google, xAI and Anthropic models took an unsafe action 65% of the time, and often did not tell the user. Peer-reviewed NeurIPS paper, presented on 7 December.",
-   "links": [
-    {
-     "outlet": "Cornell Chronicle",
-     "url": "https://news.cornell.edu/stories/2026/12/routine-errors-can-trigger-ai-agent-meltdowns-cornell-study-finds",
-     "title": "Routine errors can trigger AI agent 'meltdowns'"
-    }
-   ],
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z",
-   "place": {
-    "lon": -73.96,
-    "lat": 40.76,
-    "label": "Cornell Tech, New York",
-    "span": 8,
-    "highlight": [
-     "United States of America"
-    ]
-   }
-  },
-  {
-   "id": "north-korea-crypto-theft-record-2026",
-   "region": "asia",
-   "field": "Digital security",
-   "where": "North Korea · TRM Labs",
-   "title": "North Korea took 83% of the crypto stolen in 2026",
-   "text": "North Korean hackers stole a record $7.41 billion in crypto in 2026, 83% of all crypto stolen by hacking, says the analysis firm TRM Labs; most came from October's $6.36 billion Binance theft. Company report.",
-   "links": [
-    {
-     "outlet": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/korea/north-korea-drove-83-of-crypto-theft-in-2026-report-says/13025063",
-     "title": "North Korea drove 83% of crypto theft in 2026, report says"
-    }
-   ],
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z",
-   "place": {
-    "lon": 125.75,
-    "lat": 39.02,
-    "label": "Pyongyang",
-    "span": 9,
-    "highlight": [
-     "North Korea"
-    ]
-   }
-  },
-  {
-   "id": "us-measles-near-10000-cases-2026",
-   "region": "americas",
-   "field": "Health",
-   "where": "United States · CDC",
-   "title": "US measles cases near 10,000, the most since 1991",
-   "text": "The CDC counted 9,210 measles cases in 2026 by 17 December, and 22 deaths against three in 2025; PAHO ruled in November that the US had lost its measles-free status. Experts think the count is low.",
-   "links": [
-    {
-     "outlet": "Chief Healthcare Executive",
-     "url": "https://www.chiefhealthcareexecutive.com/view/measles-cases-near-10-000-in-u-s-in-2026-and-concerns-rise-with-holidays",
-     "title": "Measles cases near 10,000 in US in 2026"
-    }
-   ],
-   "stats": [
-    {
-     "value": "9,210",
-     "label": "CDC cases to 17 Dec"
-    },
-    {
-     "value": "22",
-     "label": "deaths, from 3 in 2025"
-    }
-   ],
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z",
-   "place": {
-    "lon": -84.35,
-    "lat": 33.8,
-    "label": "CDC, Atlanta",
-    "span": 30,
-    "highlight": [
-     "United States of America"
-    ]
-   }
-  },
-  {
-   "id": "iss-cooling-pump-third-spacewalk",
-   "region": "world",
-   "field": "Space",
-   "where": "ISS · NASA, CSA",
-   "title": "A third spacewalk to bring the station's second cooling loop back",
-   "text": "After NASA's Anil Menon and Canada's Joshua Kutryk freed the failed pump and installed a replacement on 27 December, a third spacewalk was set for 29 December to connect its four ammonia lines; Al Jazeera and RTS reported that night that the repair had succeeded. The cooling loop had failed on 21 December, leaving the station on one loop.",
-   "links": [
-    {
-     "outlet": "SteamDB news",
-     "url": "https://steamdb.com/en/home/iss-pump-module-spacewalk",
-     "title": "The space station's new cooling pump is in"
-    },
-    {
-     "outlet": "Geo News",
-     "url": "https://www.geo.tv/latest/696720-iss-astronauts-undertake-second-spacewalk-to-replace-cooling-pump",
-     "title": "ISS astronauts undertake second spacewalk to replace cooling pump"
-    }
-   ],
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z",
-   "place": {
-    "lon": -95.09,
-    "lat": 29.56,
-    "label": "Johnson Space Center, Houston",
-    "span": 8,
-    "highlight": [
-     "United States of America"
     ]
    }
   }
@@ -3819,781 +3361,6 @@
    },
    "published": "2026-12-30T09:08:00Z",
    "updated": "2026-12-30T09:08:00Z"
-  },
-  {
-   "id": "us-judge-truth-api-unconstitutional",
-   "region": "americas",
-   "where": "United States",
-   "countries": [
-    "United States of America"
-   ],
-   "title": "Judge says Trump's paid early feed is likely unconstitutional",
-   "text": "A federal judge in Manhattan ruled on 29 December that Trump Media's \"Truth API\", which sells Wall Street firms the president's posts milliseconds early for up to $100,000 a month, likely violates the Constitution; he refused to dismiss the case and set arguments for 15 January.",
-   "links": [
-    {
-     "outlet": "Boston Globe (AP)",
-     "url": "https://www.bostonglobe.com/2026/12/29/nation/trump-truth-social-wall-street-posts/",
-     "title": "Judge: Trump's paid Truth Social feed likely unconstitutional"
-    }
-   ],
-   "place": {
-    "lon": -74.0,
-    "lat": 40.71,
-    "label": "New York",
-    "span": 30,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "mexico-sheinbaum-trump-cartel-ground-operations",
-   "region": "americas",
-   "where": "Mexico",
-   "countries": [
-    "Mexico"
-   ],
-   "title": "Sheinbaum says Mexico has no warning of US ground raids",
-   "text": "After Donald Trump told her to \"mind her own business\" over Cuba and said land operations against cartels would come soon, President Claudia Sheinbaum said on 29 December she had no information of any US intervention and that Mexico is dealing with the cartels.",
-   "links": [
-    {
-     "outlet": "El Financiero",
-     "url": "https://www.elfinanciero.com.mx/nacional/2026/12/29/conferencia-mananera-claudia-sheinbaum-hoy-29-de-diciembre-de-2026-en-vivo/",
-     "lang": "Spanish",
-     "title": "Sheinbaum's morning press conference, 29 December"
-    }
-   ],
-   "place": {
-    "lon": -99.13,
-    "lat": 19.43,
-    "label": "Mexico City",
-    "span": 25,
-    "highlight": [
-     "Mexico"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "guatemala-orellana-immunity-tse-parties",
-   "region": "americas",
-   "where": "Guatemala",
-   "countries": [
-    "Guatemala"
-   ],
-   "title": "Prosecutors seek a judge's immunity again as parties register",
-   "text": "Prosecutors filed a new request on 29 December to strip Judge Fredy Orellana, who handled the case of journalist José Rubén Zamora, of immunity; the Supreme Court has rejected 17 such requests since 2019. Eleven parties queued to register presidential candidates.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://www.infobae.com/guatemala/2026/12/29/la-fiscalia-de-guatemala-promovio-una-nueva-causa-penal-contra-el-juez-fredy-orellana-por-desobedecer-una-resolucion-de-apelaciones/",
-     "lang": "Spanish",
-     "title": "Prosecutors bring a new case against Judge Fredy Orellana"
-    },
-    {
-     "outlet": "Prensa Libre",
-     "url": "https://www.prensalibre.com/guatemala/politica/partidos-politicos-hacen-fila-frente-al-tse-pero-lugar-en-las-papeletas-se-definira-por-sorteo-breaking/",
-     "lang": "Spanish",
-     "title": "Parties queue at the electoral tribunal"
-    }
-   ],
-   "place": {
-    "lon": -90.51,
-    "lat": 14.63,
-    "label": "Guatemala City",
-    "span": 8,
-    "highlight": [
-     "Guatemala"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "haiti-diaspora-pilot-vote-decree",
-   "region": "americas",
-   "where": "Haiti",
-   "countries": [
-    "Haiti"
-   ],
-   "title": "Haiti drafts a pilot vote for its diaspora",
-   "text": "Haiti's foreign minister and the electoral council discussed a draft decree on 28 December for a pilot vote by Haitians abroad, as the first of about 750 Ivorian soldiers join the force fighting the gangs.",
-   "links": [
-    {
-     "outlet": "Le Nouvelliste",
-     "url": "https://lenouvelliste.com/article/275362/le-maec-et-le-cep-discutent-dun-projet-de-vote-pilote-pour-les-haitiens-vivant-a-letranger",
-     "lang": "French",
-     "title": "Foreign ministry and electoral council discuss a pilot vote for Haitians abroad"
-    }
-   ],
-   "place": {
-    "lon": -72.34,
-    "lat": 18.54,
-    "label": "Port-au-Prince",
-    "span": 8,
-    "highlight": [
-     "Haiti"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "venezuela-bolivar-218-percent-2026",
-   "region": "americas",
-   "where": "Venezuela",
-   "countries": [
-    "Venezuela"
-   ],
-   "title": "Venezuela's bolívar ends the year at 950 to the dollar",
-   "text": "The official rate passed Bs 950 per dollar on 29 December, from about 301 in January, a rise of over 218%; the parallel rate is near Bs 1,098, eating into wages paid in bolívars.",
-   "links": [
-    {
-     "outlet": "Efecto Cocuyo",
-     "url": "https://efectococuyo.com/economia/dolar-bcv-supera-los-bs-950-a-dos-dias-de-finalizar-2026-y-acumula-un-alza-de-mas-de-218/",
-     "lang": "Spanish",
-     "title": "Official dollar tops Bs 950"
-    }
-   ],
-   "place": {
-    "lon": -66.9,
-    "lat": 10.48,
-    "label": "Caracas",
-    "span": 12,
-    "highlight": [
-     "Venezuela"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "peru-starlink-no-bid-contract",
-   "region": "americas",
-   "where": "Peru",
-   "countries": [
-    "Peru"
-   ],
-   "title": "Peru gives Starlink a no-bid deal for 38,000 public sites",
-   "text": "The prime minister's office awarded Starlink a contract worth over S/752 million to connect more than 38,000 schools, health posts and other public sites, without a tender and in five days, Altavoz reported on 29 December.",
-   "links": [
-    {
-     "outlet": "Altavoz",
-     "url": "https://altavoz.pe/locales/las-cinco-de-altavoz-29-12-2026/",
-     "lang": "Spanish",
-     "title": "The five stories of the day, 29 December"
-    }
-   ],
-   "place": {
-    "lon": -77.04,
-    "lat": -12.05,
-    "label": "Lima",
-    "span": 16,
-    "highlight": [
-     "Peru"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "france-trafficker-freed-court-error-runs",
-   "region": "europe",
-   "where": "France",
-   "countries": [
-    "France"
-   ],
-   "title": "Drug trafficker freed by a court error goes on the run",
-   "text": "Mouez Kattoursi, serving 12 years, was released because a Paris court missed a deadline and slipped his electronic tag on 23–24 December; Justice Minister Gérald Darmanin has ordered inquiries.",
-   "links": [
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/drug-trafficker-disappears-after-court-error-forced-release-from-french-prison-reports",
-     "title": "Drug trafficker disappears after court error forced release"
-    }
-   ],
-   "place": {
-    "lon": 2.35,
-    "lat": 48.86,
-    "label": "Paris",
-    "span": 9,
-    "highlight": [
-     "France"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "estonia-politicians-urge-firmer-nato-response",
-   "region": "europe",
-   "where": "Estonia · Finland",
-   "countries": [
-    "Estonia",
-    "Finland"
-   ],
-   "title": "Estonian politicians want a firmer answer to Russia's stray missile",
-   "text": "Estonian politicians across parties said on 29 December that Finland's low-key answer to the Russian cruise missile it shot down risks inviting more; Finnish and Russian border guards met at Nuijamaa and will meet again in January.",
-   "links": [
-    {
-     "outlet": "ERR News",
-     "url": "https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response",
-     "title": "Estonian politicians: Russian boundary-testing demands a response"
-    },
-    {
-     "outlet": "Interfax",
-     "url": "https://www.interfax.ru/world/1139650",
-     "lang": "Russian",
-     "title": "Finnish and Russian border guards meet"
-    }
-   ],
-   "place": {
-    "lon": 24.75,
-    "lat": 59.44,
-    "label": "Tallinn",
-    "span": 9,
-    "highlight": [
-     "Estonia"
-    ],
-    "secondary": [
-     "Finland",
-     "Russia"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "latvia-dual-citizenship-children-russia",
-   "region": "europe",
-   "where": "Latvia",
-   "countries": [
-    "Latvia"
-   ],
-   "title": "Latvia moves to bar children from Russian dual citizenship",
-   "text": "Latvia's interior minister has sent parliament amendments that would stop new citizens' children holding Russian or Belarusian citizenship as well, and tighten the rules for renouncing it.",
-   "links": [
-    {
-     "outlet": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/28/latvia-proposes-banning-children-from-holding-dual-citizenship-with-russia-and-belarus",
-     "title": "Latvia proposes banning children from dual citizenship with Russia and Belarus"
-    }
-   ],
-   "place": {
-    "lon": 24.1,
-    "lat": 56.95,
-    "label": "Riga",
-    "span": 8,
-    "highlight": [
-     "Latvia"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "poland-offers-pay-permanent-us-base",
-   "region": "europe",
-   "where": "Poland",
-   "countries": [
-    "Poland"
-   ],
-   "title": "Poland offers to pay for a permanent US base",
-   "text": "Prime Minister Donald Tusk said on 29 December that Poland is ready \"logistically, financially, organisationally and politically\" to host a permanent US base and would fund its construction; President Karol Nawrocki, usually his rival, backs the offer.",
-   "links": [
-    {
-     "outlet": "Interfax",
-     "url": "https://www.interfax.ru/world/1139618",
-     "lang": "Russian",
-     "title": "Tusk: Poland ready to host a permanent US base"
-    }
-   ],
-   "place": {
-    "lon": 21.01,
-    "lat": 52.23,
-    "label": "Warsaw",
-    "span": 10,
-    "highlight": [
-     "Poland"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "russia-timur-ivanov-resentenced-13-years",
-   "region": "europe",
-   "where": "Russia",
-   "countries": [
-    "Russia"
-   ],
-   "title": "Russia's ex-deputy defence minister gets 13.5 years",
-   "text": "A Moscow court convicted Timur Ivanov on 29 December of taking more than 1.4 billion roubles in bribes, raising his combined sentence to 13.5 years, the latest in a purge of officials from Sergei Shoigu's time at the defence ministry.",
-   "links": [
-    {
-     "outlet": "Kyiv Independent",
-     "url": "https://kyivindependent.com/former-russian-deputy-defense-ministers-sentence-increased-to-13-5-years-after-new-bribery-conviction/",
-     "title": "Former Russian deputy defence minister's sentence increased to 13.5 years"
-    }
-   ],
-   "place": {
-    "lon": 37.62,
-    "lat": 55.75,
-    "label": "Moscow",
-    "span": 20,
-    "highlight": [
-     "Russia"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "sudan-ethiopia-fano-102-metema-claim",
-   "region": "africa",
-   "where": "Sudan · Ethiopia",
-   "countries": [
-    "Sudan",
-    "Ethiopia"
-   ],
-   "title": "Ethiopia accuses Sudan's army of seeking war as Fano claims 102 dead",
-   "text": "Ethiopia's foreign minister Gedion Timothewos accused Sudan's army of seeking an interstate conflict, after Khartoum closed the Gallabat–Metema crossing; the Amhara militia Fano says 102 civilians were killed in border fighting near Metema, a claim no one has checked, and France says RSF attacks were launched from Ethiopian soil.",
-   "links": [
-    {
-     "outlet": "Addis Standard",
-     "url": "https://t.me/s/AddisStandardEng",
-     "title": "Addis Standard news feed, 28–29 December"
-    }
-   ],
-   "place": {
-    "lon": 36.15,
-    "lat": 12.96,
-    "label": "Metema",
-    "span": 12,
-    "highlight": [
-     "Sudan",
-     "Ethiopia"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "somalia-opposition-deadline-hassan-sheikh",
-   "region": "africa",
-   "where": "Somalia",
-   "countries": [
-    "Somalia"
-   ],
-   "title": "Somali opposition's deadline for the president runs out",
-   "text": "Puntland and Jubaland's leaders, who say President Hassan Sheikh Mohamud's mandate has expired, gave him until 31 December to announce a handover; failing that they plan a national conference in January that could set up a rival federal government. The president met Ethiopia's Abiy Ahmed in Addis Ababa on 21 December amid tensions in South West State.",
-   "links": [
-    {
-     "outlet": "WarHistory (citing Garowe Online)",
-     "url": "https://warhistory.org/maps/somalia/2026-12-12/puntland-and-jubaland-in-garowe-give-president-hassan-sheikh-until-end-of-december-to-announce-handover-of-power",
-     "title": "Puntland and Jubaland give Hassan Sheikh until end of December"
-    }
-   ],
-   "place": {
-    "lon": 45.34,
-    "lat": 2.05,
-    "label": "Mogadishu",
-    "span": 16,
-    "highlight": [
-     "Somalia"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "morocco-ambassador-israel-public-opposition",
-   "region": "mena",
-   "where": "Morocco",
-   "countries": [
-    "Morocco"
-   ],
-   "title": "Morocco sends its first ambassador to Israel against public opinion",
-   "text": "Rabat named Zineb Bentahila its first ambassador to Israel this month, and Israel says an embassy in Rabat and a consulate in Dakhla will open in August 2027, though a 2025 poll found 89% of Moroccans oppose recognising Israel; protesters marched in Tetouan.",
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war",
-     "title": "Morocco's Israel ties face public opposition over Gaza war"
-    }
-   ],
-   "place": {
-    "lon": -6.84,
-    "lat": 34.02,
-    "label": "Rabat",
-    "span": 12,
-    "highlight": [
-     "Morocco"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "tunisia-olive-oil-price-collapse-measures",
-   "region": "mena",
-   "where": "Tunisia",
-   "countries": [
-    "Tunisia"
-   ],
-   "title": "Tunisia steps in as olive oil prices collapse",
-   "text": "With prices at the press down from 11–14 dinars a litre to under 10 and some farmers leaving olives unpicked, the government said on 29 December the state oil office will keep buying from small producers at 10 dinars a kilo and store up to 60,000 tonnes.",
-   "links": [
-    {
-     "outlet": "Kapitalis",
-     "url": "https://kapitalis.com/tunisie/2026/12/29/la-tunisie-annonce-des-mesures-pour-sauver-la-filiere-oleicole/",
-     "lang": "French",
-     "title": "Tunisia announces measures to save the olive sector"
-    }
-   ],
-   "place": {
-    "lon": 10.18,
-    "lat": 36.8,
-    "label": "Tunis",
-    "span": 9,
-    "highlight": [
-     "Tunisia"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "trump-asks-eisenkot-normalise-syria",
-   "region": "mena",
-   "where": "Israel · Syria",
-   "countries": [
-    "Israel",
-    "Syria"
-   ],
-   "title": "Trump asks Israel's new leader to make peace with Syria",
-   "text": "Donald Trump said he asked Prime Minister Gadi Eisenkot to normalise ties with Syria; Eisenkot insists Israel keep its buffer zone in southern Syria, which Damascus says it must leave before any deal.",
-   "links": [
-    {
-     "outlet": "Times of Israel",
-     "url": "https://www.timesofisrael.com/trump-says-he-asked-eisenkot-to-normalize-ties-with-syria-during-meeting-last-week/",
-     "title": "Trump says he asked Eisenkot to normalise ties with Syria"
-    }
-   ],
-   "place": {
-    "lon": 35.9,
-    "lat": 33.1,
-    "label": "Golan",
-    "span": 8,
-    "highlight": [
-     "Israel",
-     "Syria"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "iraq-4000-fighters-leave-pmf-order",
-   "region": "mena",
-   "where": "Iraq",
-   "countries": [
-    "Iraq"
-   ],
-   "title": "Thousands of fighters quit Iraq's militia umbrella on the premier's order",
-   "text": "About 4,000 fighters have left the Popular Mobilisation Forces in line with Prime Minister al-Zaidi's order, BBC Arabic reported via Shafaq News on 26 December, after Kataib Hezbollah claimed a drone attack on a US base in Kuwait in revenge for a US strike that killed one of its commanders.",
-   "links": [
-    {
-     "outlet": "Shafaq News (BBC Arabic)",
-     "url": "https://shafaq.com/ar/bbc-arabic/cw244nqqnqn6o",
-     "lang": "Arabic",
-     "title": "Iraq's militias and the prime minister's order"
-    }
-   ],
-   "place": {
-    "lon": 44.37,
-    "lat": 33.31,
-    "label": "Baghdad",
-    "span": 14,
-    "highlight": [
-     "Iraq"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "dhaka-summons-indian-envoy-hasina",
-   "region": "asia",
-   "where": "Bangladesh · India",
-   "countries": [
-    "Bangladesh",
-    "India"
-   ],
-   "title": "Dhaka summons India's envoy over Hasina's 'staged' border bid",
-   "text": "Bangladesh summoned India's high commissioner on 29 December, calling Sheikh Hasina's attempt to cross home \"carefully staged\" and saying she returns only by extradition; India says three people were arrested over a plot against her, and ex-cricket captain Mashrafe Mortaza was remanded for six days.",
-   "links": [
-    {
-     "outlet": "Dawn",
-     "url": "https://dawn.com/news/2054539/bangladesh-summons-indian-envoy-over-ousted-sheikh-hasinas-staged-return-bid",
-     "title": "Bangladesh summons Indian envoy over Hasina's 'staged' return bid"
-    },
-    {
-     "outlet": "Free Press Journal",
-     "url": "https://freepressjournal.in/world/we-will-not-take-back-a-terrorist-bangladesh-summons-indian-envoy-calls-hasinas-return-bid-staged-event",
-     "title": "Bangladesh summons Indian envoy"
-    }
-   ],
-   "place": {
-    "lon": 89.0,
-    "lat": 23.05,
-    "label": "Benapole",
-    "span": 9,
-    "highlight": [
-     "Bangladesh"
-    ],
-    "secondary": [
-     "India"
-    ],
-    "extra": [
-     {
-      "lon": 90.41,
-      "lat": 23.81,
-      "label": "Dhaka"
-     }
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "afghanistan-journalist-arrests-82-2026",
-   "region": "asia",
-   "where": "Afghanistan",
-   "countries": [
-    "Afghanistan"
-   ],
-   "title": "Taliban arrests of journalists more than double in 2026",
-   "text": "The Afghanistan Journalists Center counted 82 arrests of journalists in 2026, against 34 in 2025, and 217 press-freedom violations; at least 14 outlets were closed and 38 television stations stopped broadcasting pictures.",
-   "links": [
-    {
-     "outlet": "Amu TV",
-     "url": "https://amu.tv/260070/",
-     "title": "Journalist arrests rise sharply in 2026"
-    }
-   ],
-   "place": {
-    "lon": 69.17,
-    "lat": 34.53,
-    "label": "Kabul",
-    "span": 14,
-    "highlight": [
-     "Afghanistan"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "north-korea-kim-good-feelings-trump-cuba",
-   "region": "asia",
-   "where": "North Korea",
-   "countries": [
-    "North Korea"
-   ],
-   "title": "Kim condemns the Cuba strike but speaks warmly of Trump",
-   "text": "Kim Jong Un called the US strike on Cuba a crossing of a \"red line\" yet said he has \"good feelings\" toward Donald Trump, vowed to expand his nuclear arsenal and to reject South Korea \"unconditionally\", state media said; Seoul believes the year-end assembly session is under way.",
-   "links": [
-    {
-     "outlet": "Korea Herald (Yonhap)",
-     "url": "https://www.koreaherald.com/article/10982472",
-     "title": "North Korea's year-end assembly likely under way"
-    }
-   ],
-   "place": {
-    "lon": 125.75,
-    "lat": 39.03,
-    "label": "Pyongyang",
-    "span": 9,
-    "highlight": [
-     "North Korea"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "japan-education-minister-seki-resigns",
-   "region": "asia",
-   "where": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "title": "Japan's education minister quits over fundraisers",
-   "text": "Yoshihiro Seki resigned on 28 December after reports that ministry officials briefed companies at his ¥90,000-a-ticket fundraisers, the second exit from Sanae Takaichi's cabinet since October; former nurse Emiko Takagai replaces him.",
-   "links": [
-    {
-     "outlet": "Taipei Times (Bloomberg)",
-     "url": "https://taipeitimes.com/News/front/archives/2026/12/29/2003870253",
-     "title": "Japanese education minister resigns"
-    }
-   ],
-   "place": {
-    "lon": 139.69,
-    "lat": 35.69,
-    "label": "Tokyo",
-    "span": 12,
-    "highlight": [
-     "Japan"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "japan-study-overseas-spy-agency",
-   "region": "asia",
-   "where": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "title": "Japan will study creating a foreign intelligence agency",
-   "text": "Japan's government will begin a full-scale study in 2027 of a body to gather intelligence abroad, building on the foreign ministry's counter-terrorism unit, NHK reported on 30 December.",
-   "links": [
-    {
-     "outlet": "NHK",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261229de99323",
-     "lang": "Japanese",
-     "title": "Government to study overseas intelligence agency"
-    }
-   ],
-   "place": {
-    "lon": 139.69,
-    "lat": 35.69,
-    "label": "Tokyo",
-    "span": 12,
-    "highlight": [
-     "Japan"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "thailand-exports-surge-tourism-falls",
-   "region": "asia",
-   "where": "Thailand",
-   "countries": [
-    "Thailand"
-   ],
-   "title": "Thai exports jump 30% as tourist numbers fall",
-   "text": "Thailand's November exports rose 29.7% from a year earlier to $35.7 billion, the 29th month of growth, while foreign arrivals fell 3.5% to 2.81 million.",
-   "links": [
-    {
-     "outlet": "Thai Enquirer",
-     "url": "https://www.thaienquirer.com/77380/thai-enquirer-news-summary-december-29-2026/",
-     "title": "Thai Enquirer news summary, 29 December"
-    }
-   ],
-   "place": {
-    "lon": 100.5,
-    "lat": 13.75,
-    "label": "Bangkok",
-    "span": 12,
-    "highlight": [
-     "Thailand"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "indonesia-prabowo-free-meals-continue",
-   "region": "asia",
-   "where": "Indonesia",
-   "countries": [
-    "Indonesia"
-   ],
-   "title": "Prabowo says free school meals go on, but not for the well-off",
-   "text": "President Prabowo Subianto said on 29 December that Indonesia's free nutritious-meals programme will continue, but that well-off families do not need it and the state will serve those who do.",
-   "links": [
-    {
-     "outlet": "Suara",
-     "url": "https://www.suara.com/news/2026/12/29/144900/prabowo-tegaskan-mbg-jalan-terus-yang-mapan-tak-perlu-yang-butuh-kita-penuhi",
-     "lang": "Indonesian",
-     "title": "Prabowo insists free meals continue: the well-off don't need it"
-    }
-   ],
-   "place": {
-    "lon": 106.85,
-    "lat": -6.21,
-    "label": "Jakarta",
-    "span": 30,
-    "highlight": [
-     "Indonesia"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "sara-duterte-still-vice-president-claim",
-   "region": "asia",
-   "where": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "title": "Sara Duterte insists she is still vice-president",
-   "text": "Speaking in The Hague after visiting her father in ICC custody, Sara Duterte said on 29 December she remains vice-president, though the Senate convicted her on 17 December by 15 votes to 4 for unexplained wealth and barred her from office for life.",
-   "links": [
-    {
-     "outlet": "Philippine Daily Inquirer",
-     "url": "https://newsinfo.inquirer.net/2365355/sara-duterte-im-still-the-vice-president",
-     "title": "Sara Duterte: I'm still the vice president"
-    }
-   ],
-   "place": {
-    "lon": 120.98,
-    "lat": 14.6,
-    "label": "Manila",
-    "span": 14,
-    "highlight": [
-     "Philippines"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "australia-cyberattack-wave-60-organisations",
-   "region": "oceania",
-   "where": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "title": "Australia counts a 70% jump in cyber incidents",
-   "text": "More than 60 organisations, including Woolworths, Australia Post and the Home Affairs department, have been hit in a month-long wave of attacks; the signals directorate received 1,089 incident reports from July to 21 December, up 70%. National cabinet met on 22 December but offered no new law or money.",
-   "links": [
-    {
-     "outlet": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604",
-     "title": "National cabinet on cyber attacks and AI"
-    }
-   ],
-   "place": {
-    "lon": 149.13,
-    "lat": -35.28,
-    "label": "Canberra",
-    "span": 30,
-    "highlight": [
-     "Australia"
-    ]
-   },
-   "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-30T06:05:00Z"
   },
   {
    "id": "leverkusen-apartment-block-collapse-eleven-missing",

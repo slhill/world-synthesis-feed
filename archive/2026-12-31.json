@@ -617,7 +617,195 @@
      "text": "On Friday 25 December Hasina's Awami League said she will cross at Benapole on Monday 28 December, after the 25–27 window passed without her."
     }
    ]
+  },
+  {
+   "id": "myanmar-loikaw-peace-talks-attacked",
+   "region": "asia",
+   "score": 21,
+   "kicker": "Southeast Asia · Myanmar",
+   "status": "New",
+   "title": "Drones and rockets halt Myanmar's junta-led peace talks in Loikaw",
+   "facts": [
+    "Drones and improvised rockets struck near the hall in Loikaw where Myanmar's military government was holding a regional peace conference, halting it on Tuesday 29 December, The Irrawaddy reports; casualties are unknown and no group has claimed it. The main Karenni resistance groups had boycotted the talks, one of nine meant to lead to a national conference in February.",
+    "At parallel talks in Taunggyi, the largest armed groups in Shan state stayed away, and only one sent delegates. Air strikes on Mansi township killed seven civilians on 26–27 December, just after a 36-hour Christmas ceasefire, and the army answered the Loikaw attack with artillery, drone and air strikes."
+   ],
+   "views": [
+    {
+     "who": "Myanmar exile press (The Irrawaddy):",
+     "view": "the conferences are staged while bombing continues, and the groups that matter were not invited or refused to come.",
+     "links": [
+      {
+       "outlet": "The Irrawaddy",
+       "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-launches-peace-talks-as-airstrikes-pound-civilians.html",
+       "title": "Myanmar regime launches peace talks as airstrikes pound civilians"
+      }
+     ]
+    },
+    {
+     "who": "Karenni resistance (KNDF, KNPP):",
+     "view": "boycotted Loikaw, saying talks run by the military are a cover for its offensive.",
+     "links": [
+      {
+       "outlet": "The Irrawaddy",
+       "url": "https://www.irrawaddy.com/news/burma/myanmar-regimes-peace-conference-in-loikaw-halted-by-attack.html",
+       "title": "Regime's peace conference in Loikaw halted by attack"
+      }
+     ]
+    },
+    {
+     "who": "Commentary (Aung Zaw, The Irrawaddy):",
+     "view": "Min Aung Hlaing's new title and tours abroad have bought recognition but not changed his war; ACLED counts 11,811 dead in a year.",
+     "links": [
+      {
+       "outlet": "The Irrawaddy",
+       "url": "https://www.irrawaddy.com/opinion/commentary/myanmar-2026-a-year-of-counterfeit-legitimacy.html",
+       "title": "Myanmar 2026: a year of counterfeit legitimacy"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/burma/myanmar-regimes-peace-conference-in-loikaw-halted-by-attack.html",
+     "title": "Myanmar regime's peace conference in Loikaw halted by attack"
+    },
+    {
+     "outlet": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-launches-peace-talks-as-airstrikes-pound-civilians.html",
+     "title": "Regime launches peace talks as airstrikes pound civilians"
+    }
+   ],
+   "place": {
+    "lon": 97.21,
+    "lat": 19.67,
+    "label": "Loikaw",
+    "span": 12,
+    "highlight": [
+     "Myanmar"
+    ],
+    "secondary": [
+     "Thailand"
+    ],
+    "extra": [
+     {
+      "lon": 97.03,
+      "lat": 20.79,
+      "label": "Taunggyi"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "11,811",
+     "label": "killed in 12 months to November (ACLED)"
+    },
+    {
+     "value": "5–9 Feb",
+     "label": "national peace conference planned in Naypyitaw"
+    }
+   ],
+   "image": {
+    "file": "../live/images/loikaw.jpg",
+    "caption": "Loikaw seen from Taung Kwe Pagoda (2018)",
+    "credit": "Photo: Ninjastrikers / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-30T06:05:00Z",
+   "updated": "2026-12-30T06:05:00Z"
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "iran-families-detained-uprising-anniversary",
+   "region": "mena",
+   "where": "Iran",
+   "title": "Iran detains families of protest dead before the anniversary",
+   "text": "Security forces in Tehran and Alborz have detained relatives of people killed in the January 2026 crackdown, including children, to stop ceremonies on its first anniversary on 8–9 January, Iran International reports; families were told to mourn early and indoors. Amnesty says thousands were killed last year.",
+   "why": "The anniversary of the deadliest crackdown in the Islamic Republic's history falls as inflation tops 100% and the war with the US and Israel drags on.",
+   "evidence": "Led Persian-language Iran International; no Reuters, AP, AFP, BBC or Al Jazeera English report found.",
+   "links": [
+    {
+     "outlet": "Iran International",
+     "url": "https://www.iranintl.com/202612270101",
+     "lang": "Persian",
+     "title": "Families of the slain detained ahead of anniversary"
+    },
+    {
+     "outlet": "Iran International",
+     "url": "https://www.iranintl.com/en/202612265254",
+     "title": "Amnesty chief on Iran's crackdown"
+    }
+   ],
+   "place": {
+    "lon": 51.39,
+    "lat": 35.69,
+    "label": "Tehran",
+    "span": 18,
+    "highlight": [
+     "Iran"
+    ]
+   },
+   "published": "2026-12-30T06:05:00Z",
+   "updated": "2026-12-30T06:05:00Z"
+  },
+  {
+   "id": "drc-food-insecurity-62-percent-survey",
+   "region": "africa",
+   "where": "DR Congo",
+   "title": "Six in ten Congolese households lack secure food, survey finds",
+   "text": "A national survey of 23,477 households, presented on 22 December by the statistics institute and the World Food Programme, found 62% of households food insecure and 11.4% severely so; chronic malnutrition reaches 44% where measured. It cites poverty, conflict in the east, epidemics and rising prices.",
+   "why": "It is the first survey of its kind across the whole country in over a decade, in a nation of more than 100 million people.",
+   "evidence": "Reported by Actualite.cd and the state agency ACP; no Reuters, AP, AFP, BBC or Le Monde report found.",
+   "links": [
+    {
+     "outlet": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/23/rdc-plus-de-six-menages-sur-dix-620-sont-en-situation-dinsecurite-alimentaire-dont-114",
+     "lang": "French",
+     "title": "More than six households in ten are food insecure"
+    }
+   ],
+   "place": {
+    "lon": 23.6,
+    "lat": -2.9,
+    "label": "DR Congo",
+    "span": 24,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ]
+   },
+   "published": "2026-12-30T06:05:00Z",
+   "updated": "2026-12-30T06:05:00Z"
+  },
+  {
+   "id": "kyrgyz-migrants-forced-russian-army-recruitment",
+   "region": "asia",
+   "where": "Kyrgyzstan · Russia",
+   "title": "Bishkek warns its migrants of forced Russian recruitment",
+   "text": "Kyrgyzstan has warned citizens working in Russia about being pressed into military contracts. A Ukrainian project counts 2,219 Kyrgyz among over 20,400 Central Asians who had signed by October, a figure that cannot be checked; a 23-year-old dancer detained in Syktyvkar signed in September and went missing in November.",
+   "why": "Migrant work in Russia supports millions of Central Asian families, who now risk losing sons to a war their governments stay out of.",
+   "evidence": "Reported by The Times of Central Asia; no Reuters, AP, AFP or BBC report found.",
+   "links": [
+    {
+     "outlet": "The Times of Central Asia",
+     "url": "https://timesca.com/kyrgyz-migrants-in-ukraine-forced-recruitment/",
+     "title": "Kyrgyz migrants and forced recruitment"
+    }
+   ],
+   "place": {
+    "lon": 74.6,
+    "lat": 42.87,
+    "label": "Bishkek",
+    "span": 30,
+    "highlight": [
+     "Kyrgyzstan"
+    ],
+    "secondary": [
+     "Russia",
+     "Kazakhstan"
+    ]
+   },
+   "published": "2026-12-30T06:05:00Z",
+   "updated": "2026-12-30T06:05:00Z"
+  }
+ ]
 }
