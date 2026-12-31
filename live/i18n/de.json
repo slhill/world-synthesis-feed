@@ -737,29 +737,6 @@
    "place.label": "Pueblo Rico, Risaralda"
   }
  },
- "spain-inflation-3-5-december-fuel": {
-  "src": "8d69249d499d122d",
-  "text": {
-   "field": "Preise",
-   "where": "Spanien",
-   "title": "Spaniens Inflation sinkt auf 3,5 %, weil Kraftstoff und Strom billiger werden",
-   "text": "Spaniens Statistikamt bezifferte die Jahresinflation im Dezember in einer ersten Schätzung auf 3,5 %, den niedrigsten Wert seit Juni, weil Benzin, Diesel und Strom weniger kosten als ein Jahr zuvor.",
-   "links.0.title": "Inflation schwächt sich im Dezember ab und schließt das Jahr bei 3,5 %",
-   "links.1.title": "Inflation sinkt im Dezember wegen der Kraftstoffe auf 3,5 %",
-   "place.label": "Madrid"
-  }
- },
- "turkey-says-russian-s400-left-country": {
-  "src": "cad1b4da2b041c0e",
-  "text": {
-   "where": "Türkei",
-   "title": "Türkei sagt, ihre russischen S-400-Luftabwehrsysteme hätten das Land verlassen",
-   "text": "Das türkische Verteidigungsministerium teilte am Mittwoch, dem 30. Dezember, mit, die russischen S-400-Systeme hätten türkisches Staatsgebiet verlassen, und man habe dem US-Verteidigungsminister geschrieben. Wohin sie gingen, sagte es nicht; Präsident Erdoğan hatte von Gesprächen mit Indonesien über eine Übergabe gesprochen. Der US-Kongress hat ihren Abzug zur Bedingung dafür gemacht, seine Sperre für den Kauf von F-35-Jets durch die Türkei aufzuheben; Washington hat das noch nicht bestätigt.",
-   "links.0.title": "Türkei sagt, ihre russischen S-400 hätten das Land verlassen, ein wichtiges Hindernis für F-35-Jets ist damit ausgeräumt",
-   "links.1.title": "Türkei sagt, ihre russischen S-400-Verteidigungssysteme hätten das Land verlassen",
-   "place.label": "Ankara"
-  }
- },
  "kof-barometer-december-103-9": {
   "src": "42fddc573040e928",
   "text": {
@@ -1614,6 +1591,27 @@
    "text": "Bewaffnete griffen am Morgen des Donnerstags, 31. Dezember, einen Armeestützpunkt in Miranda mit Drohnen an, die selbstgebaute Mörsergranaten abwerfen; die Armee sagt, sechs Soldaten seien verletzt worden, keiner schwer, und macht die Splittergruppe Dagoberto Ramos verantwortlich. Indigene Behörden (Çxhab Wala Kiwe) sagen, sie hätten keine Zahlen zu verletzten Zivilisten und der Beschuss der Drohnen erhöhe das Risiko für nahe Häuser; zwei Häuser wurden von Kugeln getroffen.",
    "links.0.title": "Sechs Soldaten bei Angriffen mit Sprengstoffdrohnen auf die Armee in Miranda, Cauca verwundet",
    "place.label": "Miranda, Cauca"
+  }
+ },
+ "peru-san-gaban-mudslide-el-nino-andes": {
+  "src": "95e7389c893f0d69",
+  "text": {
+   "kicker": "Amerika · Peru und El Niño",
+   "status": "Entwickelt sich",
+   "title": "Schlammlawine von San Gabán tötet in Peru 73 Menschen, während El-Niño-Regen Ecuador und Bolivien treffen",
+   "whats_new": "Perus regionales Notfallzentrum meldete am Freitag, 25. Dezember, 73 Tote und rund 50 Vermisste nach der Schlammlawine von San Gabán, während in Ecuador die Zahl der Toten durch die Regenfälle am 28. Dezember 108 erreichte.",
+   "facts.0": "Eine Schlammlawine verschüttete in der Nacht zum Dienstag, 22. Dezember, bei Chacaneque im Distrikt San Gabán in der Region Puno rund zwei Kilometer der Interozeanischen Fernstraße und riss zwei Überlandbusse und weitere Fahrzeuge in einen Fluss. Perus regionales Notfallzentrum zählte am 25. Dezember 73 Tote, etwa 60 Verletzte und rund 50 Vermisste; 51 Leichen waren identifiziert und den Familien übergeben, sechs der Toten sollen Kinder sein, und der Ort war ohne Trinkwasser und Internet abgeschnitten. Mehr als 250 Retter, darunter Feuerwehrleute, Bergleute und Anwohner, suchten auf instabilem Boden; eine Gruppe von 30 Eingeschlossenen wurde gerettet.",
+   "facts.1": "Perus Behörden bringen die Regenfälle mit El Niño in Verbindung. Ecuadors Katastrophenschutzbehörde zählt seit Beginn der Regenfälle am 29. August 108 Tote und 382.624 Betroffene, davon 190.494 Vertriebene; bis zum 1. Januar wird weiterer Regen erwartet. In Bolivien wurden 26 Bergleute nach mehr als 40 Stunden lebend aus einer überfluteten Goldmine in Sorata geholt, ein Arbeiter starb. Perus Finanzminister warnte, El Niño könne im kommenden Jahr bis zu 1,5 % der Wirtschaftsleistung kosten.",
+   "views.0.who": "Peruanische Presse (Expreso, El Búho):",
+   "views.0.view": "Angehörige und der örtliche Bürgermeister sagen, dem Ort fehlten Hubschrauber, schweres Gerät, Nahrung und Wasser, und fordern eine Luftbrücke.",
+   "views.0.links.0.title": "Tragödie in Puno: Zahl der Toten nach dem Erdrutsch von San Gabán steigt auf 73, Rettung geht weiter",
+   "views.1.who": "Ecuadorianische Presse (Extra):",
+   "views.1.view": "Zählt Tote und Vertriebene der Regenfälle nach Provinz auf, angeführt von Manabí und Esmeraldas, und vermerkt, dass die Flüsse an der Küste bis zum 4. Januar über dem Normalpegel bleiben.",
+   "views.1.links.0.title": "El Niño in Ecuador: 108 Tote und mehr als 382.000 Betroffene",
+   "links.0.title": "Zahl der Toten nach Erdrutsch in Peru steigt auf 64, Rettung geht weiter",
+   "links.1.title": "Tragödie in Puno: Zahl der Toten nach dem Erdrutsch von San Gabán steigt auf 73",
+   "links.2.title": "El Niño in Ecuador: 108 Tote und mehr als 382.000 Betroffene",
+   "place.label": "San Gabán, Puno"
   }
  }
 }

@@ -737,29 +737,6 @@
    "place.label": "Pueblo Rico, Risaralda"
   }
  },
- "spain-inflation-3-5-december-fuel": {
-  "src": "8d69249d499d122d",
-  "text": {
-   "field": "Precios",
-   "where": "España",
-   "title": "La inflación en España baja al 3,5% por el abaratamiento de los carburantes y la electricidad",
-   "text": "El instituto de estadística de España situó la inflación anual en el 3,5% en diciembre en su primera estimación, la más baja desde junio, porque la gasolina, el diésel y la electricidad cuestan menos que un año antes.",
-   "links.0.title": "La inflación se modera en diciembre y cierra el año en el 3,5%",
-   "links.1.title": "La inflación se modera al 3,5% en diciembre por los carburantes",
-   "place.label": "Madrid"
-  }
- },
- "turkey-says-russian-s400-left-country": {
-  "src": "cad1b4da2b041c0e",
-  "text": {
-   "where": "Turquía",
-   "title": "Turquía dice que sus sistemas antiaéreos rusos S-400 han salido del país",
-   "text": "El Ministerio de Defensa de Turquía dijo el miércoles 30 de diciembre que sus sistemas rusos S-400 han salido del territorio turco y que ha escrito al secretario de Defensa de Estados Unidos. No dijo adónde fueron; el presidente Erdogan ha hablado de conversaciones con Indonesia sobre una transferencia. El Congreso estadounidense condicionó el levantamiento del veto a que Turquía compre cazas F-35 a su retirada, y Washington aún no lo ha confirmado.",
-   "links.0.title": "Turquía dice que sus S-400 rusos han salido del país, lo que despeja un obstáculo clave para los F-35",
-   "links.1.title": "Turquía dice que sus sistemas de defensa rusos S-400 han salido del país",
-   "place.label": "Ankara"
-  }
- },
  "kof-barometer-december-103-9": {
   "src": "42fddc573040e928",
   "text": {
@@ -1614,6 +1591,27 @@
    "text": "Hombres armados atacaron una base del ejército en Miranda en la mañana del jueves 31 de diciembre con drones que lanzan morteros caseros; el ejército dice que seis soldados resultaron heridos, ninguno de gravedad, y culpa al grupo disidente Dagoberto Ramos. Las autoridades indígenas (Çxhab Wala Kiwe) dicen que no tienen un recuento de civiles heridos y que los disparos contra los drones aumentan el riesgo para las viviendas cercanas; dos casas fueron alcanzadas por balas.",
    "links.0.title": "Seis soldados heridos en ataques con drones explosivos contra el ejército en Miranda, Cauca",
    "place.label": "Miranda, Cauca"
+  }
+ },
+ "peru-san-gaban-mudslide-el-nino-andes": {
+  "src": "95e7389c893f0d69",
+  "text": {
+   "kicker": "Américas · Perú y El Niño",
+   "status": "En desarrollo",
+   "title": "El huaico de San Gabán deja 73 muertos en Perú mientras las lluvias de El Niño golpean a Ecuador y Bolivia",
+   "whats_new": "El centro regional de emergencias de Perú elevó a 73 los muertos del huaico de San Gabán y a unos 50 los desaparecidos el viernes 25 de diciembre, mientras que en Ecuador el balance de las lluvias llegó a 108 muertos el 28 de diciembre.",
+   "facts.0": "Un huaico en la noche del lunes 21 de diciembre sepultó unos dos kilómetros de la carretera Interoceánica en Chacaneque, distrito de San Gabán, región de Puno, y arrastró a un río dos buses interprovinciales y otros vehículos. El centro regional de emergencias de Perú contabilizó el 25 de diciembre 73 muertos, unos 60 heridos y alrededor de 50 desaparecidos; 51 cuerpos habían sido identificados y entregados a sus familias, seis de los fallecidos serían niños, y el pueblo quedó aislado, sin agua potable ni internet. Más de 250 rescatistas, entre ellos bomberos, mineros y vecinos, buscaron sobre terreno inestable; un grupo de 30 personas varadas fue sacado.",
+   "facts.1": "Las autoridades peruanas vinculan las lluvias con El Niño. La agencia de gestión de riesgos de Ecuador cuenta 108 muertos y 382.624 afectados, 190.494 de ellos desplazados, desde que comenzaron las lluvias el 29 de agosto, con más lluvia prevista hasta el 1 de enero. En Bolivia, 26 mineros fueron rescatados con vida de una mina de oro inundada en Sorata tras más de 40 horas, y un trabajador murió. El ministro de Economía de Perú ha advertido de que El Niño podría costar hasta el 1,5 % del PIB el próximo año.",
+   "views.0.who": "Prensa peruana (Expreso, El Búho):",
+   "views.0.view": "Familiares y el alcalde local dicen que al pueblo le faltan helicópteros, maquinaria pesada, comida y agua, y piden un puente aéreo.",
+   "views.0.links.0.title": "Tragedia en Puno: sube a 73 el saldo de fallecidos por huaico en San Gabán mientras continúa el rescate",
+   "views.1.who": "Prensa ecuatoriana (Extra):",
+   "views.1.view": "Cuenta los muertos y desplazados por las lluvias por provincia, con Manabí y Esmeraldas a la cabeza, y señala que los caudales de los ríos de la costa seguirán por encima de lo normal hasta el 4 de enero.",
+   "views.1.links.0.title": "El Niño en Ecuador: 108 fallecidos y más de 382.000 personas impactadas",
+   "links.0.title": "El saldo de muertos por el deslizamiento en Perú sube a 64 mientras continúa el rescate",
+   "links.1.title": "Tragedia en Puno: sube a 73 el saldo de fallecidos por huaico en San Gabán",
+   "links.2.title": "El Niño en Ecuador: 108 fallecidos y más de 382.000 personas impactadas",
+   "place.label": "San Gabán, Puno"
   }
  }
 }

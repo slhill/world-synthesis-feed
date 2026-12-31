@@ -737,29 +737,6 @@
    "place.label": "Pueblo Rico, Risaralda"
   }
  },
- "spain-inflation-3-5-december-fuel": {
-  "src": "8d69249d499d122d",
-  "text": {
-   "field": "Prix",
-   "where": "Espagne",
-   "title": "L'inflation espagnole retombe à 3,5 % grâce à des carburants et une électricité moins chers",
-   "text": "L'institut de statistique espagnol a chiffré l'inflation annuelle à 3,5 % en décembre dans sa première estimation, son plus bas niveau depuis juin, car l'essence, le gazole et l'électricité coûtent moins cher qu'un an plus tôt.",
-   "links.0.title": "L'inflation se modère en décembre et clôt l'année à 3,5 %",
-   "links.1.title": "L'inflation se modère à 3,5 % en décembre grâce aux carburants",
-   "place.label": "Madrid"
-  }
- },
- "turkey-says-russian-s400-left-country": {
-  "src": "cad1b4da2b041c0e",
-  "text": {
-   "where": "Turquie",
-   "title": "La Turquie dit que ses systèmes antiaériens russes S-400 ont quitté le pays",
-   "text": "Le ministère turc de la Défense a indiqué le mercredi 30 décembre que ses systèmes russes S-400 ont quitté le territoire turc et qu'il a écrit au secrétaire américain à la Défense. Il n'a pas dit où ils sont allés ; le président Erdoğan a évoqué des discussions avec l'Indonésie sur un transfert. Le Congrès américain a fait de leur retrait une condition à la levée de son veto sur l'achat d'avions F-35 par la Turquie, et Washington ne l'a pas encore confirmé.",
-   "links.0.title": "La Turquie dit que ses S-400 russes ont quitté le pays, levant un obstacle clé pour les F-35",
-   "links.1.title": "La Turquie dit que ses systèmes de défense russes S-400 ont quitté le pays",
-   "place.label": "Ankara"
-  }
- },
  "kof-barometer-december-103-9": {
   "src": "42fddc573040e928",
   "text": {
@@ -1614,6 +1591,27 @@
    "text": "Des hommes armés ont attaqué une base de l'armée à Miranda dans la matinée du jeudi 31 décembre avec des drones larguant des mortiers artisanaux ; l'armée dit que six soldats ont été blessés, aucun gravement, et accuse le groupe dissident Dagoberto Ramos. Les autorités indigènes (Çxhab Wala Kiwe) disent n'avoir aucun décompte de civils blessés et que les tirs contre les drones accroissent le risque pour les habitations voisines ; deux maisons ont été touchées par des balles.",
    "links.0.title": "Six soldats blessés dans des attaques de drones explosifs contre l'armée à Miranda, Cauca",
    "place.label": "Miranda, Cauca"
+  }
+ },
+ "peru-san-gaban-mudslide-el-nino-andes": {
+  "src": "95e7389c893f0d69",
+  "text": {
+   "kicker": "Amériques · Pérou et El Niño",
+   "status": "En cours",
+   "title": "La coulée de boue de San Gabán fait 73 morts au Pérou, tandis que les pluies d'El Niño frappent l'Équateur et la Bolivie",
+   "whats_new": "Le centre régional d'urgence du Pérou a porté à 73 le nombre de morts de la coulée de boue de San Gabán et à une cinquantaine celui des disparus le vendredi 25 décembre, tandis qu'en Équateur le bilan des pluies atteignait 108 morts le 28 décembre.",
+   "facts.0": "Une coulée de boue, dans la nuit du lundi 21 décembre, a enseveli environ deux kilomètres de la route Interocéanique à Chacaneque, dans le district de San Gabán, région de Puno, et emporté dans une rivière deux bus interurbains et d'autres véhicules. Le centre régional d'urgence du Pérou comptait le 25 décembre 73 morts, une soixantaine de blessés et environ 50 disparus ; 51 corps avaient été identifiés et rendus aux familles, six des morts seraient des enfants, et la localité était coupée du monde, sans eau potable ni internet. Plus de 250 sauveteurs, pompiers, mineurs et habitants, ont fouillé un terrain instable ; un groupe de 30 personnes bloquées a été sorti.",
+   "facts.1": "Les autorités péruviennes lient ces pluies à El Niño. L'agence équatorienne de gestion des risques compte 108 morts et 382 624 personnes touchées, dont 190 494 déplacées, depuis le début des pluies le 29 août, avec de nouvelles pluies attendues jusqu'au 1er janvier. En Bolivie, 26 mineurs ont été sortis vivants d'une mine d'or inondée à Sorata après plus de 40 heures, et un ouvrier est mort. Le ministre péruvien des Finances a averti qu'El Niño pourrait coûter jusqu'à 1,5 % du PIB l'an prochain.",
+   "views.0.who": "Presse péruvienne (Expreso, El Búho) :",
+   "views.0.view": "Des proches et le maire local disent que la ville manque d'hélicoptères, d'engins lourds, de nourriture et d'eau, et réclament un pont aérien.",
+   "views.0.links.0.title": "Tragédie à Puno : le bilan du glissement de San Gabán monte à 73 morts alors que les secours continuent",
+   "views.1.who": "Presse équatorienne (Extra) :",
+   "views.1.view": "Décompte les morts et les déplacés des pluies par province, Manabí et Esmeraldas en tête, et note que le débit des fleuves de la côte restera supérieur à la normale jusqu'au 4 janvier.",
+   "views.1.links.0.title": "El Niño en Équateur : 108 morts et plus de 382 000 personnes touchées",
+   "links.0.title": "Le bilan du glissement de terrain au Pérou monte à 64 morts alors que les secours se poursuivent",
+   "links.1.title": "Tragédie à Puno : le bilan du glissement de San Gabán monte à 73 morts",
+   "links.2.title": "El Niño en Équateur : 108 morts et plus de 382 000 personnes touchées",
+   "place.label": "San Gabán, Puno"
   }
  }
 }
