@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-31",
-  "updated": "2026-12-31T12:13:00Z"
+  "updated": "2026-12-31T13:08:00Z"
  },
  "stories": [
   {
@@ -187,10 +187,10 @@
    "region": "asia",
    "score": 30,
    "kicker": "Asia · Kashmir",
-   "status": "Day 6",
-   "title": "About 60 feared buried as avalanche hits a Gurez village in Kashmir",
+   "status": "Developing",
+   "title": "More than 65 dead in Gurez avalanche, India's science minister says; alert came late",
    "facts": [
-    "An avalanche struck GG Sheikh village, in the Tulail area of Gurez valley in Bandipora district, on Thursday 31 December. Chief Minister Omar Abdullah of Indian-administered Kashmir said the toll is \"yet to be ascertained\" but that all indications are that it will be around 60; Reuters quoted an official saying at least 60 were feared buried. Reports say several houses and an army establishment were buried. No rescue or recovery figures had been given. Heavy snow, blocked roads and cut communications are slowing access, and National Disaster Response Force teams are being sent, with the army and air force already running air relief in Gurez.",
+    "Union science minister Jitendra Singh said on Thursday 31 December that more than 65 people had died when an avalanche struck GG Sheikh village, in the Tulail area of Gurez valley, Bandipora district. He said news reached authorities late because communication networks were down and villagers could report it only after reaching a spot with mobile signal; the avalanche may have come two or three days earlier. Chief Minister Omar Abdullah had said earlier that the toll was expected to be around 60, while other reports on Thursday still gave 28 dead and dozens missing, the figure for the wider snow emergency since 26 December. Bad weather is hampering helicopters and the recovery of bodies. The air force says 36 people were flown from Gurez to Sonarwein by mid-afternoon, and a National Disaster Response Force team is waiting to be flown in. Prime Minister Narendra Modi announced Rs 2 lakh for the family of each person who died and Rs 50,000 for each injured person.",
     "The village lies in a valley where avalanches had already killed 11 civilians in three Tulail villages; all 11 bodies were recovered by Tuesday 29 December. Across Kashmir, Ladakh and Himachal Pradesh at least 28 people had died since Saturday 26 December in avalanches, falling rock and snow, in what Al Jazeera calls the heaviest snowfall in decades (about 396 cm at Sonamarg). More than 1,000 stranded people have been escorted out of Sonamarg. Abdullah has said authorities did not expect 10 to 13 feet of snow. A cold wave is forecast to last about four more days. Across the Line of Control, three people died in avalanches in Pakistan's Astore district and thousands are stranded in Gilgit-Baltistan."
    ],
    "views": [
@@ -238,6 +238,11 @@
     }
    ],
    "links": [
+    {
+     "outlet": "DNP India",
+     "url": "https://www.dnpindia.in/world/gurez-avalanche-villagers-mobile-signal/626517/",
+     "title": "Gurez avalanche: delayed alert after communication breakdown"
+    },
     {
      "outlet": "Kashmir Life",
      "url": "https://kashmirlife.net/gurez-avalanche-around-60-feared-dead-in-gg-sheikh-village-says-omar-abdullah-468091/",
@@ -315,8 +320,8 @@
    },
    "stats": [
     {
-     "value": "~60",
-     "label": "feared buried in GG Sheikh, Gurez (unconfirmed)"
+     "value": "65+",
+     "label": "dead, says science minister (not independently confirmed)"
     },
     {
      "value": "28",
@@ -354,7 +359,7 @@
     },
     {
      "date": "31 Dec",
-     "text": "Avalanche hits GG Sheikh village; about 60 feared dead"
+     "text": "Minister says 65+ dead in GG Sheikh; alert came late"
     }
    ],
    "image": {
@@ -363,9 +368,13 @@
     "credit": "Photo: Zahid samoon / Wikimedia Commons, CC BY 3.0"
    },
    "published": "2026-12-27T05:45:00Z",
-   "updated": "2026-12-31T10:08:00Z",
-   "whats_new": "On Thursday 31 December, an avalanche hit GG Sheikh village in Gurez, and Chief Minister Omar Abdullah said around 60 people are feared dead.",
+   "updated": "2026-12-31T13:08:00Z",
+   "whats_new": "On Thursday 31 December, India's science minister Jitendra Singh said more than 65 people had died in the Gurez avalanche, and that the alert came late after communications failed.",
    "updates": [
+    {
+     "time": "2026-12-31T10:08:00Z",
+     "text": "On Thursday 31 December, an avalanche hit GG Sheikh village in Gurez, and Chief Minister Omar Abdullah said around 60 people are feared dead."
+    },
     {
      "time": "2026-12-30T09:08:00Z",
      "text": "On Tuesday 29 December, six more bodies were recovered in the Gurez valley, taking the toll across Jammu and Kashmir to 23."
@@ -375,8 +384,14 @@
      "text": "On Monday 28 December, the bodies of four soldiers were recovered from an avalanche in Kupwara, taking the toll across Kashmir and Ladakh to at least 18."
     }
    ],
-   "dek": "Chief Minister Omar Abdullah says the toll in GG Sheikh, in Bandipora district, is not yet known but is expected to be around 60. It follows the heaviest snowfall in decades.",
-   "marks": null
+   "dek": "Jitendra Singh says news of the avalanche reached authorities late after communications broke down. Bad weather is slowing helicopters and the recovery of bodies.",
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "more than 65 people had died",
+     "note": "Other reports on Thursday still gave 28 dead and dozens missing; no independent count of the village toll exists yet."
+    }
+   ]
   },
   {
    "id": "yemen-saudi-strikes-ras-isa-houthi-taiz-siege",
@@ -4497,43 +4512,6 @@
    },
    "published": "2026-12-30T06:05:00Z",
    "updated": "2026-12-30T06:05:00Z"
-  },
-  {
-   "id": "niger-mahamid-arabs-expelled-yobe-nigeria",
-   "region": "africa",
-   "where": "Niger / Nigeria",
-   "countries": [
-    "Niger",
-    "Nigeria"
-   ],
-   "title": "Niger's expulsion of Mahamid Arab herders sends about 13,000 to Nigeria's Yobe state before a 31 December deadline",
-   "text": "Niger's military government ordered members of the Mahamid Arab community, traditionally nomadic herders with ties to Chad and Sudan, to leave by 31 December, saying it targets people suspected of arms trafficking; the community denies backing armed groups. Yobe state counts 12,998 arrivals from 1,878 households, most in informal camps with little water or shelter, while UNHCR puts those who have fled to Nigeria and Chad at no fewer than 14,759 and warns that withdrawn identity papers could leave thousands stateless. Nigeria's counter-terrorism centre says it found no terrorists among the arrivals.",
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
-     "title": "Why Mahamid Arabs are fleeing Niger for Nigeria"
-    },
-    {
-     "outlet": "Africanews",
-     "url": "https://africanews.com/2026/12/17/thousands-of-arab-nomads-expelled-by-niger-flee-to-nigeria",
-     "title": "Thousands of Arab nomads expelled by Niger flee to Nigeria"
-    }
-   ],
-   "place": {
-    "lon": 11.93,
-    "lat": 12.89,
-    "label": "Geidam, Yobe",
-    "span": 14,
-    "highlight": [
-     "Nigeria"
-    ],
-    "secondary": [
-     "Niger"
-    ]
-   },
-   "published": "2026-12-30T01:07:00Z",
-   "updated": "2026-12-30T01:07:00Z"
   },
   {
    "id": "leverkusen-apartment-block-collapse-eleven-missing",
