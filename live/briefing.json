@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-30",
-  "updated": "2026-12-30T22:07:00Z"
+  "updated": "2026-12-31T00:08:00Z"
  },
  "stories": [
   {
@@ -871,6 +871,71 @@
    "updated": "2026-12-30T06:05:00Z"
   },
   {
+   "id": "drc-ebola-bundibugyo-outbreak-13000-cases",
+   "region": "africa",
+   "score": 27,
+   "kicker": "Africa · DR Congo · Ebola",
+   "status": "Developing",
+   "title": "Ebola outbreak in eastern DR Congo passes 13,000 confirmed cases, as Kenya declares itself free",
+   "facts": [
+    "The Bundibugyo-strain Ebola outbreak in the east of the Democratic Republic of the Congo has reached 13,392 confirmed cases and 6,710 deaths, according to the European disease agency ECDC's update with data to 15 December. Ituri province has most cases (8,647), then North Kivu (3,982); 69 of 178 health zones in eight provinces are affected. About 3,780 patients have recovered, and 74% of identified contacts are being followed. Congo's figures are still being reviewed and harmonised. Reported cases rose by 435 in the week to 8 December.",
+    "The World Health Organization warns the outbreak is likely to worsen, with armed clashes hampering the response; the Al Jazeera report puts the count at 13,759 cases and 6,917 deaths, making it the second-largest Ebola outbreak on record. Uganda has had 20 cases and was declared free in August.",
+    "On Wednesday 23 December Kenya declared its outbreak over after 42 days without a new case: nine cases and two deaths, all traced to one man who came back from Congo through Uganda and was confirmed on 6 October. Health Secretary Aden Duale said the end of Kenya's outbreak does not mean the threat is over; Kenya will keep stepped-up checks at entry points for 90 more days."
+   ],
+   "views": [
+    {
+     "who": "Kenya's health ministry (Aden Duale):",
+     "view": "says new cases could still be imported while Congo's outbreak is evolving, so surveillance continues for 90 days.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+       "title": "Kenya officially Ebola-free after 42 days with no new case"
+      }
+     ]
+    },
+    {
+     "who": "WHO:",
+     "view": "says Kenya's status matters for regional health security because it is a travel hub, but warns Ebola remains active in the region and insecurity is slowing the response in Congo.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+       "title": "Kenya officially Ebola-free after 42 days with no new case"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "title": "Ebola disease outbreak caused by Bundibugyo virus, multi-country, 2026: update of 17 December"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+     "title": "Kenya officially Ebola-free after 42 days with no new case"
+    }
+   ],
+   "place": {
+    "lon": 29.5,
+    "lat": 2.0,
+    "label": "Ituri and North Kivu, DR Congo",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda",
+     "Kenya"
+    ]
+   },
+   "whats_new": "On Wednesday 23 December Kenya declared its Ebola outbreak over, while Congo's has passed 13,000 confirmed cases.",
+   "published": "2026-12-31T00:08:00Z",
+   "updated": "2026-12-31T00:08:00Z"
+  },
+  {
    "id": "israel-kills-hezbollah-chief-of-staff-beirut-strike",
    "region": "mena",
    "score": 26,
@@ -878,7 +943,7 @@
    "status": "Developing",
    "title": "Israel strikes a bus near Tripoli after killing Hezbollah's military chief; Lebanon's army finds no arms",
    "facts": [
-    "On Wednesday 30 December Israel struck a passenger bus with Syrian plates on a highway near Tripoli, in northern Lebanon, which its army says carried a weapons shipment for Hezbollah. Lebanon's civil defence and news agency report no one hurt; the Lebanese army's first inspection found no weapons and it is questioning two Syrians who fled the bus before it was hit. Hezbollah denies there were arms aboard and calls the strike an attempt to impose new terms. It comes a day before the UN peacekeeping mission Unifil ends.",
+    "On Wednesday 30 December Israel struck a passenger bus with Syrian plates on a highway near Tripoli, in northern Lebanon, which its army says carried a weapons shipment for Hezbollah. Lebanon's civil defence and news agency report no one hurt; the Lebanese army's first inspection found no weapons and it is questioning two Syrians who fled the bus before it was hit. Hezbollah denies there were arms aboard and calls the strike an attempt to impose new terms. It comes as the UN peacekeeping mission Unifil's mandate ends on 31 December; a drawdown starts on 1 January 2027, and the Security Council has authorised limited tasks such as mine clearance and support to Lebanon's army and navy through the end of 2027.",
     "Israel's air force killed Hezbollah's chief of staff, known as Abu Issa, in a strike on Saturday 26 December on an apartment building at Dohet al-Hoss, south of Beirut, Lebanon's news agency and Israel's military say. Hezbollah confirmed his death on Sunday 27 December and held a public funeral in the south; it has not announced a response. Reports give his name as Mohammad Ali Sharaf or Bilal Abu Issa. He took over after Israel killed his predecessor, Haytham Ali Tabatabai, in Beirut in November 2025.",
     "On Sunday 27 December Israel followed with about 15 strikes in the eastern Beqaa Valley, hitting what its army calls an underground missile factory near Janta and a weapons depot at Nabi Chit, where it had warned residents to leave. No casualty figures have been given for the Beqaa strikes. Lebanese President Joseph Aoun called the Beirut strike \"unacceptable\" and the Beqaa strikes a \"dangerous escalation\" that breaks the US-backed framework of June, which ties Israeli withdrawal to Hezbollah's disarmament; he says Lebanon will keep to diplomacy. Israel says it is on alert for a reply."
    ],
@@ -966,13 +1031,52 @@
     ]
    },
    "published": "2026-12-29T11:08:00Z",
-   "updated": "2026-12-30T20:08:00Z",
+   "updated": "2026-12-31T00:08:00Z",
    "updates": [
     {
      "time": "2026-12-29T11:08:00Z",
      "text": "On Saturday 26 December Israel killed Hezbollah's chief of staff in a strike south of Beirut, and on Sunday hit the Beqaa Valley about 15 times."
     }
    ]
+  },
+  {
+   "id": "gaza-wedding-photographer-lina-al-agha",
+   "kind": "life",
+   "region": "mena",
+   "kicker": "Middle East · Gaza",
+   "title": "A wedding photographer's busy year in Gaza",
+   "facts": [
+    "Lina al-Agha, 33, photographs weddings in Khan Younis, in southern Gaza, and 2026 has been one of her busiest years.",
+    "Couples who had put it off during the war came forward once conditions eased; on some days, she told Al Jazeera, 20 or 30 married in one place. Some could offer their guests only lentils. One groom had spent the day carrying water in barrels. Her own home was burned and most of her equipment lost; her brothers later got a camera and a laptop out. In March Suliman Sahmoud kept asking her to make sure his bride, Ghadeer, looked beautiful. In July the picture was shared online: he had been killed in an Israeli attack, at 27. She believes at least four grooms she photographed were killed in the past year. \"People here deserve to feel joy,\" she said."
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza",
+     "title": "A happy memory turned into an obituary: the wedding photos of Gaza"
+    }
+   ],
+   "place": {
+    "lon": 34.3,
+    "lat": 31.35,
+    "label": "Khan Younis",
+    "span": 6,
+    "highlight": [
+     "Palestine"
+    ],
+    "secondary": [
+     "Israel",
+     "Egypt"
+    ]
+   },
+   "published": "2026-12-30T03:27:00Z",
+   "updated": "2026-12-30T03:27:00Z",
+   "image": {
+    "file": "images/gaza-wedding-photographer-lina-al-agha.jpg",
+    "caption": "Israeli destruction on al-Seqaly Street in Khan Younis, Gaza War, June 11, 2024",
+    "credit": "Rawanmurad2025 / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Israeli_destruction_on_al-Seqaly_Street_in_Khan_Younis,_Gaza_War,_June_11_2024.jpg"
+   }
   },
   {
    "id": "sudan-ethiopia-gallabat-declaration-of-war",
@@ -1143,45 +1247,6 @@
    ]
   },
   {
-   "id": "gaza-wedding-photographer-lina-al-agha",
-   "kind": "life",
-   "region": "mena",
-   "kicker": "Middle East · Gaza",
-   "title": "A wedding photographer's busy year in Gaza",
-   "facts": [
-    "Lina al-Agha, 33, photographs weddings in Khan Younis, in southern Gaza, and 2026 has been one of her busiest years.",
-    "Couples who had put it off during the war came forward once conditions eased; on some days, she told Al Jazeera, 20 or 30 married in one place. Some could offer their guests only lentils. One groom had spent the day carrying water in barrels. Her own home was burned and most of her equipment lost; her brothers later got a camera and a laptop out. In March Suliman Sahmoud kept asking her to make sure his bride, Ghadeer, looked beautiful. In July the picture was shared online: he had been killed in an Israeli attack, at 27. She believes at least four grooms she photographed were killed in the past year. \"People here deserve to feel joy,\" she said."
-   ],
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza",
-     "title": "A happy memory turned into an obituary: the wedding photos of Gaza"
-    }
-   ],
-   "place": {
-    "lon": 34.3,
-    "lat": 31.35,
-    "label": "Khan Younis",
-    "span": 6,
-    "highlight": [
-     "Palestine"
-    ],
-    "secondary": [
-     "Israel",
-     "Egypt"
-    ]
-   },
-   "published": "2026-12-30T03:27:00Z",
-   "updated": "2026-12-30T03:27:00Z",
-   "image": {
-    "file": "images/gaza-wedding-photographer-lina-al-agha.jpg",
-    "caption": "Israeli destruction on al-Seqaly Street in Khan Younis, Gaza War, June 11, 2024",
-    "credit": "Rawanmurad2025 / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Israeli_destruction_on_al-Seqaly_Street_in_Khan_Younis,_Gaza_War,_June_11_2024.jpg"
-   }
-  },
-  {
    "id": "los-bronces-acid-leaks-mapocho-santiago-water",
    "region": "americas",
    "score": 25,
@@ -1284,6 +1349,57 @@
    },
    "published": "2026-12-29T14:09:00Z",
    "updated": "2026-12-29T14:09:00Z"
+  },
+  {
+   "id": "landriscina-storyteller-ashes-villa-angela",
+   "kind": "life",
+   "region": "americas",
+   "kicker": "South America · Argentina",
+   "title": "A storyteller's last journey home to Villa Ángela",
+   "facts": [
+    "People began gathering at two in the morning in Villa Ángela, in northern Argentina, to wait for a storyteller's ashes.",
+    "Luis Landriscina died on 19 December, the day he turned 91. His mother died before he was two, and godparents raised him in the town. He had only primary schooling and repaired household appliances for a living. In 1964 a poem about his Italian roots won him a prize at the Cosquín folk festival. He went on to record 56 albums of country tales, changing his accent to show where each character came from. On the way from Buenos Aires, neighbours with a flag at a toll booth hoped only to see him pass; the family pulled over. The farewell, on Monday 28 December, was in the church where he and Betty Mancebo had married. \"He was a good man,\" she said."
+   ],
+   "links": [
+    {
+     "outlet": "La Nación",
+     "url": "https://www.lanacion.com.ar/espectaculos/betty-la-companera-eterna-de-luis-landriscina-lo-recordo-a-una-semana-de-su-muerte-un-hombre-bueno-nid29122026/",
+     "lang": "Spanish",
+     "title": "Betty, Luis Landriscina's lifelong companion, remembered him a week after his death"
+    },
+    {
+     "outlet": "Noticiero 9",
+     "url": "https://www.noticiero9.com.ar/38164-como-fue-el-ultimo-adios-a-luis-landriscina-en-villa-angela",
+     "lang": "Spanish",
+     "title": "How Villa Ángela said its last goodbye to Luis Landriscina"
+    },
+    {
+     "outlet": "Elonce",
+     "url": "https://www.elonce.com/sociedad/cortejo-cenizas-luis-landriscina-paso-entre-rios-concordia.htm",
+     "lang": "Spanish",
+     "title": "Luis Landriscina's last journey through Entre Ríos"
+    },
+    {
+     "outlet": "El Día",
+     "url": "https://www.eldia.com/espectaculos/murio-luis-landriscina-maestro-del-humor-costumbrista-espectaculos_1797702434",
+     "lang": "Spanish",
+     "title": "Luis Landriscina, who gave a voice to country life, has died"
+    }
+   ],
+   "place": {
+    "lon": -60.71,
+    "lat": -27.57,
+    "label": "Villa Ángela",
+    "span": 16,
+    "highlight": [
+     "Argentina"
+    ],
+    "secondary": [
+     "Paraguay"
+    ]
+   },
+   "published": "2026-12-30T03:27:00Z",
+   "updated": "2026-12-30T03:27:00Z"
   },
   {
    "id": "spain-king-nominates-feijoo-investiture",
@@ -1419,57 +1535,6 @@
    "published": "2026-12-29T05:36:00Z",
    "updated": "2026-12-29T15:08:00Z",
    "whats_new": "On Tuesday afternoon the King asked Feijóo to stand for investiture and Feijóo accepted, El País reports."
-  },
-  {
-   "id": "landriscina-storyteller-ashes-villa-angela",
-   "kind": "life",
-   "region": "americas",
-   "kicker": "South America · Argentina",
-   "title": "A storyteller's last journey home to Villa Ángela",
-   "facts": [
-    "People began gathering at two in the morning in Villa Ángela, in northern Argentina, to wait for a storyteller's ashes.",
-    "Luis Landriscina died on 19 December, the day he turned 91. His mother died before he was two, and godparents raised him in the town. He had only primary schooling and repaired household appliances for a living. In 1964 a poem about his Italian roots won him a prize at the Cosquín folk festival. He went on to record 56 albums of country tales, changing his accent to show where each character came from. On the way from Buenos Aires, neighbours with a flag at a toll booth hoped only to see him pass; the family pulled over. The farewell, on Monday 28 December, was in the church where he and Betty Mancebo had married. \"He was a good man,\" she said."
-   ],
-   "links": [
-    {
-     "outlet": "La Nación",
-     "url": "https://www.lanacion.com.ar/espectaculos/betty-la-companera-eterna-de-luis-landriscina-lo-recordo-a-una-semana-de-su-muerte-un-hombre-bueno-nid29122026/",
-     "lang": "Spanish",
-     "title": "Betty, Luis Landriscina's lifelong companion, remembered him a week after his death"
-    },
-    {
-     "outlet": "Noticiero 9",
-     "url": "https://www.noticiero9.com.ar/38164-como-fue-el-ultimo-adios-a-luis-landriscina-en-villa-angela",
-     "lang": "Spanish",
-     "title": "How Villa Ángela said its last goodbye to Luis Landriscina"
-    },
-    {
-     "outlet": "Elonce",
-     "url": "https://www.elonce.com/sociedad/cortejo-cenizas-luis-landriscina-paso-entre-rios-concordia.htm",
-     "lang": "Spanish",
-     "title": "Luis Landriscina's last journey through Entre Ríos"
-    },
-    {
-     "outlet": "El Día",
-     "url": "https://www.eldia.com/espectaculos/murio-luis-landriscina-maestro-del-humor-costumbrista-espectaculos_1797702434",
-     "lang": "Spanish",
-     "title": "Luis Landriscina, who gave a voice to country life, has died"
-    }
-   ],
-   "place": {
-    "lon": -60.71,
-    "lat": -27.57,
-    "label": "Villa Ángela",
-    "span": 16,
-    "highlight": [
-     "Argentina"
-    ],
-    "secondary": [
-     "Paraguay"
-    ]
-   },
-   "published": "2026-12-30T03:27:00Z",
-   "updated": "2026-12-30T03:27:00Z"
   },
   {
    "id": "bangladesh-fortifies-border-hasina-window",
@@ -1710,6 +1775,55 @@
    ]
   },
   {
+   "id": "nepal-peacekeepers-golan-awaiting-findings",
+   "kind": "followup",
+   "followup_of": "israeli-shell-kills-two-nepalese-un-peacekeepers-golan",
+   "region": "asia",
+   "kicker": "South Asia · Nepal",
+   "title": "Nepal cremates a peacekeeper and waits for the UN's findings",
+   "facts": [
+    "On Thursday 24 December Corporal Bikram Singh Karki, 35, was cremated with military honours beside the Mahakali river in western Nepal.",
+    "He was one of four Nepali UN peacekeepers killed on 16 December when an Israeli shell hit their post in Syria's Golan; 11 others were wounded. He left a wife and three children, one of them newborn. Israel's early findings blame a wrongly entered shell speed, and Israeli leaders promised Nepal a detailed report. Nepal wants a UN-led inquiry instead. The UN has opened one, but has published no report and given no date. \"More than compensation, we need justice,\" his brother Padam told AFP."
+   ],
+   "links": [
+    {
+     "outlet": "OnlineKhabar",
+     "url": "https://english.onlinekhabar.com/peacekeeper-bikram-banks-of-mahakali.html",
+     "title": "Peacekeeper Karki laid to rest on banks of Mahakali"
+    },
+    {
+     "outlet": "Annapurna Express",
+     "url": "https://theannapurnaexpress.com/story/69894/",
+     "title": "Nepal insists on UN investigation over Israeli probe into deadly strike on peacekeepers"
+    },
+    {
+     "outlet": "Kathmandu Post",
+     "url": "https://kathmandupost.com/national/2026/12/23/israel-admits-fault-in-attack-that-killed-four-nepali-peacekeepers-minister-says",
+     "title": "Israel admits fault in attack that killed four Nepali peacekeepers, minister says"
+    },
+    {
+     "outlet": "Philstar (AFP)",
+     "url": "https://www.philstar.com/world/2026/12/24/2578917/nepal-counts-human-cost-un-peacekeeping-after-israel-strike",
+     "title": "Nepal counts human cost of UN peacekeeping after Israel strike"
+    }
+   ],
+   "place": {
+    "lon": 85.32,
+    "lat": 27.71,
+    "label": "Kathmandu",
+    "span": 9,
+    "highlight": [
+     "Nepal"
+    ],
+    "secondary": [
+     "India",
+     "China"
+    ]
+   },
+   "published": "2026-12-30T03:27:00Z",
+   "updated": "2026-12-30T03:27:00Z"
+  },
+  {
    "id": "kashmir-snow-avalanches-nine-dead",
    "region": "asia",
    "score": 23,
@@ -1874,55 +1988,6 @@
      "text": "On Monday 28 December, the bodies of four soldiers were recovered from an avalanche in Kupwara, taking the toll across Kashmir and Ladakh to at least 18."
     }
    ]
-  },
-  {
-   "id": "nepal-peacekeepers-golan-awaiting-findings",
-   "kind": "followup",
-   "followup_of": "israeli-shell-kills-two-nepalese-un-peacekeepers-golan",
-   "region": "asia",
-   "kicker": "South Asia · Nepal",
-   "title": "Nepal cremates a peacekeeper and waits for the UN's findings",
-   "facts": [
-    "On Thursday 24 December Corporal Bikram Singh Karki, 35, was cremated with military honours beside the Mahakali river in western Nepal.",
-    "He was one of four Nepali UN peacekeepers killed on 16 December when an Israeli shell hit their post in Syria's Golan; 11 others were wounded. He left a wife and three children, one of them newborn. Israel's early findings blame a wrongly entered shell speed, and Israeli leaders promised Nepal a detailed report. Nepal wants a UN-led inquiry instead. The UN has opened one, but has published no report and given no date. \"More than compensation, we need justice,\" his brother Padam told AFP."
-   ],
-   "links": [
-    {
-     "outlet": "OnlineKhabar",
-     "url": "https://english.onlinekhabar.com/peacekeeper-bikram-banks-of-mahakali.html",
-     "title": "Peacekeeper Karki laid to rest on banks of Mahakali"
-    },
-    {
-     "outlet": "Annapurna Express",
-     "url": "https://theannapurnaexpress.com/story/69894/",
-     "title": "Nepal insists on UN investigation over Israeli probe into deadly strike on peacekeepers"
-    },
-    {
-     "outlet": "Kathmandu Post",
-     "url": "https://kathmandupost.com/national/2026/12/23/israel-admits-fault-in-attack-that-killed-four-nepali-peacekeepers-minister-says",
-     "title": "Israel admits fault in attack that killed four Nepali peacekeepers, minister says"
-    },
-    {
-     "outlet": "Philstar (AFP)",
-     "url": "https://www.philstar.com/world/2026/12/24/2578917/nepal-counts-human-cost-un-peacekeeping-after-israel-strike",
-     "title": "Nepal counts human cost of UN peacekeeping after Israel strike"
-    }
-   ],
-   "place": {
-    "lon": 85.32,
-    "lat": 27.71,
-    "label": "Kathmandu",
-    "span": 9,
-    "highlight": [
-     "Nepal"
-    ],
-    "secondary": [
-     "India",
-     "China"
-    ]
-   },
-   "published": "2026-12-30T03:27:00Z",
-   "updated": "2026-12-30T03:27:00Z"
   },
   {
    "id": "chhangru-couple-guards-empty-village",
@@ -3515,38 +3580,6 @@
    "updated": "2026-12-29T18:07:00Z"
   },
   {
-   "id": "mongolia-enthrones-boy-bogd-gegeen",
-   "region": "asia",
-   "where": "Mongolia",
-   "countries": [
-    "Mongolia",
-    "China"
-   ],
-   "title": "Mongolia enthrones an 11-year-old as its Buddhist spiritual leader; no minister attends",
-   "text": "A boy of 11 was enthroned on Tuesday 29 December at Gandantegchinlen Monastery in Ulaanbaatar as the 10th Jebtsundamba Khutuktu, whom the Dalai Lama endorsed in 2023; no Mongolian government official came, which the report reads as a wish not to anger Beijing. China's foreign ministry said it had \"noted\" the ceremony and urged Mongolians to oppose \"external forces\".",
-   "links": [
-    {
-     "outlet": "TAFS",
-     "url": "https://tafs.uz/en/2026/12/29/11-year-old-boy-becomes-mongolias-new-spiritual-leader-without-government-involvement",
-     "title": "11-year-old boy becomes Mongolia's new spiritual leader, without government involvement"
-    }
-   ],
-   "place": {
-    "lon": 106.9,
-    "lat": 47.9,
-    "label": "Ulaanbaatar",
-    "span": 9,
-    "highlight": [
-     "Mongolia"
-    ],
-    "secondary": [
-     "China"
-    ]
-   },
-   "published": "2026-12-29T11:08:00Z",
-   "updated": "2026-12-29T11:08:00Z"
-  },
-  {
    "id": "niger-mahamid-arabs-expelled-yobe-nigeria",
    "region": "africa",
    "where": "Niger / Nigeria",
@@ -3582,39 +3615,6 @@
    },
    "published": "2026-12-30T01:07:00Z",
    "updated": "2026-12-30T01:07:00Z"
-  },
-  {
-   "id": "nigeria-niger-state-lapai-truck-crash-41-dead",
-   "region": "africa",
-   "where": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "title": "Truck carrying 112 people crashes in Niger State, killing at least 41",
-   "text": "A truck carrying 112 passengers went out of control on the Lapai–Lambata road in Nigeria's Niger State on Monday morning, 28 December, killing at least 41 and injuring 71, according to the Federal Road Safety Corps. Its state commander, Aishatu Sa'adu, said the cause was not yet confirmed; local sources point to brake failure, while an early finding cited by another report blames speeding. The dead were taken to Suleja General Hospital.",
-   "links": [
-    {
-     "outlet": "Xinhua",
-     "url": "https://english.news.cn/20261229/c3756afbbf11497280af07495051d6e5/c.html",
-     "title": "41 killed, 71 injured in truck crash in central Nigeria"
-    },
-    {
-     "outlet": "The Irish Times",
-     "url": "https://www.irishtimes.com/world/africa/2026/12/29/truck-crash-reportedly-kills-at-least-41-people-in-nigeria/",
-     "title": "Truck crash reportedly kills at least 41 people in Nigeria"
-    }
-   ],
-   "place": {
-    "lon": 6.57,
-    "lat": 9.03,
-    "label": "Lapai, Niger State",
-    "span": 8,
-    "highlight": [
-     "Nigeria"
-    ]
-   },
-   "published": "2026-12-29T10:07:00Z",
-   "updated": "2026-12-29T10:07:00Z"
   },
   {
    "id": "leverkusen-apartment-block-collapse-eleven-missing",
