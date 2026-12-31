@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-31",
-  "updated": "2026-12-31T13:08:00Z"
+  "updated": "2026-12-31T14:08:00Z"
  },
  "stories": [
   {
@@ -19,7 +19,7 @@
    "whats_new": "The second holiday truce began at 23:01 Kyiv time on Wednesday 30 December, with no violations reported by early Thursday.",
    "facts": [
     "The second of three US-brokered holiday truces began at 23:01 Kyiv time on Wednesday 30 December and runs to 23:01 on Friday; no violations had been reported by early Thursday. Hours before, Russia fired some 55 missiles and 350 drones at the grid: Kryvyi Rih and Kharkiv lost all power, and 223 miners trapped underground in Kryvyi Rih were all brought up by midday.",
-    "Russia says a Ukrainian strike on Lgov killed 18. Each side freed 350 prisoners on Wednesday, with 350 more due on Thursday and a 500-for-500 swap agreed for 7 January; both now hold equal numbers of captives for the first time."
+    "Russia says a Ukrainian drone strike on Lgov, in the Kursk region, on Wednesday 30 December killed 23 people and hurt about 40; the governor reports a grocery store, a police station and a bus stop hit, and Moscow accuses Kyiv of trying to derail the truce. We found no Ukrainian response. Each side freed 350 prisoners on Wednesday, with 350 more due on Thursday and a 500-for-500 swap agreed for 7 January; both now hold equal numbers of captives for the first time."
    ],
    "contrast": [
     {
@@ -163,10 +163,15 @@
      "url": "https://24tv.ua/masshtabniy-obmin-polonenimi-16-grudnya-2026-zayavi-podiyi-skilki_n3227303",
      "lang": "Ukrainian",
      "title": "Prisoner exchange of 30–31 December: statements and events"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/30/at-least-21-dead-after-ukraine-strikes-kursk-region-a812641",
+     "title": "At Least 21 Dead After Ukraine Strikes Kursk Region"
     }
    ],
    "published": "2026-12-30T06:05:00Z",
-   "updated": "2026-12-31T05:45:00Z",
+   "updated": "2026-12-31T14:07:00Z",
    "updates": [
     {
      "time": "2026-12-31T01:09:00Z",
@@ -1801,6 +1806,78 @@
    "updated": "2026-12-31T01:09:00Z"
   },
   {
+   "id": "hungary-roma-girl-shot-zalaszentbalazs",
+   "region": "europe",
+   "score": 22,
+   "kicker": "Europe · Hungary",
+   "status": "New",
+   "title": "Man shoots dead a nine-year-old Roma girl in a Hungarian village; police probe a racist motive",
+   "facts": [
+    "A 56-year-old man shot a nine-year-old Roma girl in the head on the evening of Wednesday 30 December in Zalaszentbalázs, a village of about 900 people in south-western Hungary. Prime Minister Péter Magyar says he entered a neighbour's house without warning. The man was detained and has not given a statement; police found at least four illegally held firearms on a neighbouring property he controlled, and early findings suggest he was drunk.",
+    "The European Roma Rights Centre says he posted racist threats on Facebook on 29 December, that a relative reported them to police, and that officers who looked for him on 30 December did not find him at home. It is filing a complaint asking what protection the family was given. Magyar, who cut short a ski holiday in Austria to visit, called the killing \"horrific\" and urged calm; he promised to examine whether police made mistakes. The interior minister has sent more police to the village and ordered monitoring of social media for threats. Police are investigating homicide and whether the motive was racist, and a public gathering is planned for 1 January."
+   ],
+   "views": [
+    {
+     "who": "Hungary's government (PM Péter Magyar, Interior Ministry):",
+     "view": "calls the killing unacceptable, promises a full inquiry including into police handling of the earlier threat report, and urges calm.",
+     "links": [
+      {
+       "outlet": "Euronews",
+       "url": "https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing",
+       "title": "Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing"
+      }
+     ]
+    },
+    {
+     "who": "Roma rights groups (ERRC, Uccu Foundation):",
+     "view": "say anti-Roma hatred and online threats must not be played down, and ask whether police should have protected the family after the threats were reported.",
+     "links": [
+      {
+       "outlet": "European Roma Rights Centre",
+       "url": "https://www.errc.org/news/nine-year-old-romani-girl-shot-dead-in-suspected-racist-attack-in-zalaszentbalazs-hungary",
+       "title": "Nine-year-old Romani girl shot dead in suspected racist attack in Zalaszentbalázs, Hungary"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing",
+     "title": "Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing"
+    },
+    {
+     "outlet": "European Roma Rights Centre",
+     "url": "https://www.errc.org/news/nine-year-old-romani-girl-shot-dead-in-suspected-racist-attack-in-zalaszentbalazs-hungary",
+     "title": "Nine-year-old Romani girl shot dead in suspected racist attack in Zalaszentbalázs, Hungary"
+    },
+    {
+     "outlet": "U.S. News (AP)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-31/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary",
+     "title": "Man Shoots Dead a Nine-Year-Old Roma Girl in Hungary"
+    }
+   ],
+   "place": {
+    "lon": 17.1,
+    "lat": 46.8,
+    "label": "Zalaszentbalázs",
+    "span": 7,
+    "highlight": [
+     "Hungary"
+    ]
+   },
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "whether the motive was racist",
+     "note": "Police have not said whether the shooting was racially motivated; that is still being investigated."
+    }
+   ],
+   "no_photo": "A village with no photo of the exact place; none shown out of respect for the victim.",
+   "published": "2026-12-31T14:07:00Z",
+   "updated": "2026-12-31T14:07:00Z"
+  },
+  {
    "id": "gaza-wedding-photographer-lina-al-agha",
    "kind": "life",
    "region": "mena",
@@ -2945,38 +3022,6 @@
      "United States of America"
     ]
    }
-  },
-  {
-   "id": "brazil-mpox-vaccine-shortage-sao-paulo",
-   "region": "americas",
-   "where": "Brazil",
-   "field": "Health",
-   "title": "Mpox vaccine runs short in São Paulo, with waits of up to seven hours",
-   "text": "At least ten public services in São Paulo have run out of the mpox vaccine, which is limited to people with HIV, PrEP users, laboratory staff and adults 18–49 after high-risk exposure. Brazil has 3,379 confirmed cases and at least five deaths in 2026; the health ministry says 127,000 more doses secured through PAHO arrive from January, and eight civil-society groups say unclear stock information sends people from site to site.",
-   "links": [
-    {
-     "outlet": "O Tempo",
-     "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/21/falta-de-vacina-contra-mpox-leva-pessoas-a-formar-fila-em-hospital-de-sao-paulo",
-     "title": "Mpox vaccine shortage leads people to queue at a São Paulo hospital",
-     "lang": "Portuguese"
-    },
-    {
-     "outlet": "Latin Times",
-     "url": "https://www.latintimes.com/brazil-mpox-vaccine-shortage-sao-paulo-waits-603336",
-     "title": "Brazil mpox vaccine shortage: São Paulo waits"
-    }
-   ],
-   "place": {
-    "lon": -46.63,
-    "lat": -23.55,
-    "label": "São Paulo",
-    "span": 8,
-    "highlight": [
-     "Brazil"
-    ]
-   },
-   "published": "2026-12-30T02:07:00Z",
-   "updated": "2026-12-30T02:07:00Z"
   },
   {
    "id": "queensland-pitch-drop-nobody-seen-fall",
