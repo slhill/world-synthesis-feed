@@ -104,6 +104,281 @@
    },
    "published": "2026-12-29T14:09:00Z",
    "updated": "2026-12-29T14:09:00Z"
+  },
+  {
+   "id": "spain-king-nominates-feijoo-investiture",
+   "region": "europe",
+   "score": 22,
+   "kicker": "Europe · Spain",
+   "status": "Nominated",
+   "title": "Spain's king asks Feijóo to form a government, and he accepts",
+   "facts": [
+    "On Tuesday 29 December King Felipe VI ended his consultations with the parties and, according to El País, asked People's Party (PP) leader Alberto Núñez Feijóo to seek the premiership; Feijóo accepted. The PP won the 29 November election with 132 of 350 seats; the Socialists of acting prime minister Pedro Sánchez took 116 and Vox rose from 33 to 52. Three small parties (Frente Amplio, PNV and Compromís) told the King they reject a PP–Vox government.",
+    "With Vox and the small UPN, Feijóo can count on 186 votes, above the 176 needed. Vox leader Santiago Abascal says the investiture \"is done\" and that his party will vote yes without entering government, though no policy pact has been signed. The PP wants a vote in the week of 11 January, before the EU summit on the 2028–34 budget on 21–22 January."
+   ],
+   "views": [
+    {
+     "who": "Spanish right-leaning press (Vozpópuli):",
+     "view": "treats the nomination as a formality after Vox's pledge of support.",
+     "links": [
+      {
+       "outlet": "Vozpópuli",
+       "url": "https://www.vozpopuli.com/espana/politica/felipe-vi-convoca-a-los-partidos-politicos-a-la-ronda-de-consultas-para-la-investidura-el-28-y-29-de-diciembre-en-zarzuela.html",
+       "title": "Felipe VI calls the parties to consultations on 28 and 29 December",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Spanish press (El Independiente):",
+     "view": "the PP is pressing Vox to settle its demands quickly so Feijóo reaches the EU summit as prime minister.",
+     "links": [
+      {
+       "outlet": "El Independiente",
+       "url": "https://www.elindependiente.com/espana/2026/12/27/la-presion-de-feijoo-a-vox-para-llegar-al-consejo-europeo-del-dia-21-investido-presidente-del-gobierno/amp/",
+       "title": "Feijóo presses Vox to reach the 21 January European Council as prime minister",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Catalan press (Ara):",
+     "view": "recalls that Sánchez asked the EU to delay the summit so his successor could attend.",
+     "links": [
+      {
+       "outlet": "Ara",
+       "url": "https://en.ara.cat/politics/when-will-alberto-nunez-feijoo-s-investiture-be_1_5952908.html",
+       "title": "When will Alberto Núñez Feijóo's investiture be?"
+      }
+     ]
+    },
+    {
+     "who": "Spanish left-leaning press (elDiario.es):",
+     "view": "the future partners already split on Cuba: Feijóo urged restraint and respect for international law, Abascal celebrated the strike.",
+     "links": [
+      {
+       "outlet": "elDiario.es",
+       "url": "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html",
+       "title": "How we covered the US attack on Cuba on 28 December",
+       "lang": "Spanish"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Vozpópuli",
+     "url": "https://www.vozpopuli.com/espana/politica/felipe-vi-convoca-a-los-partidos-politicos-a-la-ronda-de-consultas-para-la-investidura-el-28-y-29-de-diciembre-en-zarzuela.html",
+     "title": "Felipe VI calls the parties to consultations on 28 and 29 December",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "El Independiente",
+     "url": "https://www.elindependiente.com/espana/2026/12/27/la-presion-de-feijoo-a-vox-para-llegar-al-consejo-europeo-del-dia-21-investido-presidente-del-gobierno/amp/",
+     "title": "Feijóo presses Vox to reach the 21 January European Council as prime minister",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Ara",
+     "url": "https://en.ara.cat/politics/when-will-alberto-nunez-feijoo-s-investiture-be_1_5952908.html",
+     "title": "When will Alberto Núñez Feijóo's investiture be?"
+    },
+    {
+     "outlet": "Prensa Mercosur",
+     "url": "https://prensamercosur.org/2026/12/06/en-el-dia-despues-de-que-espana-hablara/",
+     "title": "The day after Spain spoke",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -3.7,
+    "lat": 40.42,
+    "label": "Madrid",
+    "span": 9,
+    "highlight": [
+     "Spain"
+    ]
+   },
+   "seats": {
+    "title": "Congress of Deputies, 350 seats",
+    "total": 350,
+    "majority": 176,
+    "parties": [
+     {
+      "name": "PP",
+      "seats": 132
+     },
+     {
+      "name": "Vox",
+      "seats": 52,
+      "color": "#6f8a5a"
+     },
+     {
+      "name": "UPN",
+      "seats": 2,
+      "color": "#9aa7b4"
+     },
+     {
+      "name": "Others",
+      "seats": 48,
+      "color": "#c9c3b8"
+     },
+     {
+      "name": "PSOE",
+      "seats": 116,
+      "color": "#b5655b"
+     }
+    ],
+    "source": "Source: 29 November election results (Prensa Mercosur)"
+   },
+   "image": {
+    "file": "../live/images/2026-12-29-congreso.jpg",
+    "caption": "The Palacio de las Cortes, seat of Spain's Congress of Deputies, Madrid (2018)",
+    "credit": "Photo: Zaqarbal / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "published": "2026-12-29T05:36:00Z",
+   "updated": "2026-12-29T15:08:00Z",
+   "whats_new": "On Tuesday afternoon the King asked Feijóo to stand for investiture and Feijóo accepted, El País reports."
+  },
+  {
+   "id": "chhangru-couple-guards-empty-village",
+   "kind": "life",
+   "region": "asia",
+   "kicker": "South Asia · Nepal",
+   "title": "The couple who guard an empty village from bears",
+   "facts": [
+    "Every day in winter Rayasingh Aitwal, 68, and his wife Anita, 50, check the empty houses of Chhangru, in Nepal's far north-west.",
+    "The village has about 125 households. Most people leave before the snow, a walk of about a week that passes through India because the trail on Nepal's side is broken, and return around April. For 11 years the couple have stayed, with four dogs. Snow lies two to four feet deep and the taps freeze. At night he lights fires. Thieves used to be the worry; now it is bears, which break in for the stored maize. At first he had only gifts of money or food. The municipality now pays him 15,000 rupees a month. Going down would mean paying rent, Anita told the Kathmandu Post; by staying they earn a little for their sons' schooling."
+   ],
+   "links": [
+    {
+     "outlet": "Kathmandu Post",
+     "url": "https://kathmandupost.com/national/2026/12/28/a-village-falls-silent-one-couple-keeps-watch",
+     "title": "A village falls silent. One couple keeps watch"
+    },
+    {
+     "outlet": "Kantipur",
+     "url": "https://ekantipur.com/news/2026/12/10/after-the-kuncha-moved-tinker-became-unmanned-only-a-watchman-remained-in-chhangru-28-25.html",
+     "lang": "Nepali",
+     "title": "After the winter move, Tinkar is empty and Chhangru is left to a watchman"
+    },
+    {
+     "outlet": "Kathmandu Post",
+     "url": "https://kathmandupost.com/sudurpaschim-province/2026/11/09/the-two-nepali-border-villages-that-empty-for-six-months-every-year",
+     "title": "The two Nepali border villages that empty for six months every year"
+    }
+   ],
+   "place": {
+    "lon": 80.87,
+    "lat": 30.13,
+    "label": "Chhangru",
+    "span": 8,
+    "highlight": [
+     "Nepal"
+    ],
+    "secondary": [
+     "India",
+     "China"
+    ]
+   },
+   "published": "2026-12-29T03:25:00Z",
+   "updated": "2026-12-29T03:25:00Z",
+   "no_photo": "No photo of Chhangru could be obtained, and one of another mountain village would mislead."
+  },
+  {
+   "id": "copacabana-new-year-tata-tancredo-statue",
+   "kind": "life",
+   "region": "americas",
+   "kicker": "South America · Brazil",
+   "title": "The priest behind Copacabana's New Year's Eve",
+   "facts": [
+    "On Monday 28 December religious leaders walked the Copacabana seafront with a dead priest's portrait on a tripod nearly three metres tall.",
+    "They were collecting signatures for a statue of Tata Tancredo, an Umbanda priest and samba composer born in 1904. The historian Luiz Antonio Simas credits him with urging worshippers onto Rio's beaches on the last night of the year. By the early 1950s it was a custom: they wore white, left offerings for Iemanjá, the goddess of the sea, and jumped seven waves. A hotel's fireworks came in 1987, then the big concerts. The mayor promised a statue in January 2026, after complaints about a gospel stage at the city's party. There is none yet, and the city did not answer Agência Brasil. \"Before, Copacabana had nothing,\" said Luis Eduardo da Silva, 60, who was passing."
+   ],
+   "links": [
+    {
+     "outlet": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
+     "lang": "Portuguese",
+     "title": "March in Rio demands a statue in memory of a forerunner of the New Year's Eve party"
+    },
+    {
+     "outlet": "Brasil de Fato",
+     "url": "https://www.brasildefato.com.br/2023/12/29/reveillon-no-rio-saiba-a-historia-da-festa-que-comecou-com-a-umbanda/",
+     "lang": "Portuguese",
+     "title": "New Year's Eve in Rio: the story of the party that began with Umbanda"
+    },
+    {
+     "outlet": "Sopa Cultural",
+     "url": "https://sopacultural.com/rio-veste-branco-mas-ainda-nao-ergueu-a-estatua-de-quem-levou-o-axe-a-copacabana/",
+     "lang": "Portuguese",
+     "title": "Rio wears white but has not yet raised the statue"
+    }
+   ],
+   "place": {
+    "lon": -43.18,
+    "lat": -22.97,
+    "label": "Copacabana",
+    "span": 14,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "published": "2026-12-29T03:25:00Z",
+   "updated": "2026-12-29T03:25:00Z",
+   "image": {
+    "file": "../live/images/copacabana-new-year-tata-tancredo-statue.jpg",
+    "caption": "Copacabana Beach - Rio de Janeiro, Brazil (2012)",
+    "credit": "[www.flickr.com/photos/26912057@N02/ bisonlux] / Wikimedia Commons, CC BY 2.0",
+    "source": "Praia_de_Copacabana_-_Rio_de_Janeiro,_Brasil.jpg"
+   }
+  },
+  {
+   "id": "un-caretaker-pollard-no-vote-date",
+   "kind": "followup",
+   "followup_of": "un-no-secretary-general-pollard-caretaker",
+   "region": "world",
+   "kicker": "United Nations · New York",
+   "title": "No date is set to choose the UN's next chief; a caretaker starts on 1 January",
+   "facts": [
+    "No date had been set for another vote on who will lead the United Nations, AFP reported on 25 December.",
+    "Eleven rounds in the Security Council failed to produce a successor to António Guterres, whose term ends on 31 December. On 23 December the General Assembly swore in Catherine Pollard, 66, of Guyana, as caretaker from 1 January to 28 February. She is the first woman to head the UN, with the full powers of the office, but the Council says she may not be a candidate for the permanent post. Richard Gowan of the International Crisis Group called a choice within two months \"distinctly optimistic\"."
+   ],
+   "links": [
+    {
+     "outlet": "La Nación, Paraguay (AFP)",
+     "url": "https://www.lanacion.com.py/mundo/2026/12/25/catherine-pollard-asume-como-primera-jefa-interina-de-la-onu-ante-el-bloqueo-para-elegir-sucesor/",
+     "lang": "Spanish",
+     "title": "Catherine Pollard becomes the UN's first interim chief amid deadlock over a successor"
+    },
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169065",
+     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General"
+    },
+    {
+     "outlet": "ABC News, US (AP)",
+     "url": "https://abcnews.com/US/wireStory/set-give-final-approval-catherine-pollard-caretaker-secretary-139152780",
+     "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961"
+    }
+   ],
+   "place": {
+    "lon": -73.97,
+    "lat": 40.75,
+    "label": "UN, New York",
+    "span": 14,
+    "highlight": [
+     "United States of America"
+    ]
+   },
+   "published": "2026-12-29T03:25:00Z",
+   "updated": "2026-12-29T03:25:00Z",
+   "image": {
+    "file": "../live/images/un-caretaker-pollard-no-vote-date-2.jpg",
+    "caption": "The United Nations headquarters in Manhattan, seen from Gantry Plaza State Park (2021)",
+    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Midtown_Manhattan_Skyline_004_(cropped).jpg"
+   }
   }
  ],
  "missing": []

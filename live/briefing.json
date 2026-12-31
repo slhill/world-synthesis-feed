@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-30",
-  "updated": "2026-12-31T03:07:00Z"
+  "updated": "2026-12-31T03:30:00Z"
  },
  "stories": [
   {
@@ -842,49 +842,58 @@
    "updated": "2026-12-30T06:07:00Z"
   },
   {
-   "id": "ca-dong-hamlet-carries-school",
+   "id": "moscow-vladivostok-couple-walk-347-days",
    "kind": "life",
-   "region": "asia",
-   "kicker": "Southeast Asia · Vietnam",
-   "title": "The hamlet that carried its school up the mountain",
+   "region": "europe",
+   "kicker": "Russia · Vladivostok",
+   "title": "Moscow to Vladivostok on foot, in 347 days",
    "facts": [
-    "For half a year the people of hamlet 6A, in the mountains of central Vietnam, carried cement, bricks and steel uphill on foot and by motorbike.",
-    "There were seven kilometres of steep dirt road and three suspension bridges, and one bag of cement could take two days, village head Nguyễn Xuân Chổi told VnExpress. Over 100 households gave more than ten working days each. The hamlet's Ca Dong people are registered in Da Nang, but the land they live on belongs to Quảng Ngãi, which tangled any plan to pay for a school. The youngest had learned in a wooden room eaten by termites and flooded by storms. The new building, the hamlet's first solid one, opened on 23 December for 30 preschoolers, paid for mostly by a VnExpress charity fund and the clothing chain Uniqlo."
+    "Pavel Shabalin and Tamara Pogosyan walked out of Red Square on 19 January and into Vladivostok, in Russia's Far East, on 31 December.",
+    "Pavel had asked an AI program whether two people could do it without training; it put the chances at practically nil. They set off with a route only as far as Vladimir. On the second day they posted 10 kg of luggage home and put the rest on a cart. They kept working remotely and spent some 500,000 roubles. Strangers fed them and put them up; some met them dressed as mice, or a bear. At Khabarovsk, guards offered to drive them over the Amur bridge. They crossed on the ice instead, despite a warning from the emergency service. Local media put the distance at 9,670 km. In Vladivostok a car importer gave them a Honda."
    ],
    "links": [
     {
-     "outlet": "VnExpress",
-     "url": "https://vnexpress.net/xom-ca-dong-gui-vat-lieu-len-nui-xay-truong-5159889.html",
-     "lang": "Vietnamese",
-     "title": "Ca Dong hamlet carries materials up the mountain to build a school"
+     "outlet": "MSK1",
+     "url": "https://msk1.ru/text/world/2026/12/26/76859403/",
+     "lang": "Russian",
+     "title": "Two on the roadside: how Pasha and Toma are walking from Moscow to Vladivostok"
     },
     {
-     "outlet": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/ngoi-truong-nam-lot-thom-giua-rung-o-da-nang-chu-thau-phai-do-tho-moi-co-the-xay-xong-100261225225819591.htm",
-     "lang": "Vietnamese",
-     "title": "A school deep in Da Nang's forest: the contractor had to coax workers to finish it"
+     "outlet": "PrimaMedia",
+     "url": "https://primamedia.ru/news/2728794/",
+     "lang": "Russian",
+     "title": "Walkers Pasha and Toma are met like rock stars in central Vladivostok"
     },
     {
-     "outlet": "Thanh Niên",
-     "url": "https://thanhnien.vn/hoc-sinh-vung-giap-ranh-da-nang-quang-ngai-duoc-xay-tang-truong-moi-185261225150740062.htm",
-     "lang": "Vietnamese",
-     "title": "Pupils on the Da Nang–Quảng Ngãi border get a new school"
+     "outlet": "Rodina",
+     "url": "https://rodina-history.ru/2026/12/31/pasha-i-toma-doshli-peshkom-iz-moskvy-vo-vladivostok-pochti-za-god-kak-eto-bylo.html",
+     "lang": "Russian",
+     "title": "Pasha and Toma walked from Moscow to Vladivostok in almost a year"
+    },
+    {
+     "outlet": "Nakhodka.Media",
+     "url": "https://nakhodka.media/news/2728832",
+     "lang": "Russian",
+     "title": "9,670 kilometres in 347 days: Moscow couple reaches Vladivostok on foot"
     }
    ],
    "place": {
-    "lon": 108.2,
-    "lat": 15.0,
-    "label": "Trà Vân",
-    "span": 9,
+    "lon": 131.89,
+    "lat": 43.12,
+    "label": "Vladivostok",
+    "span": 40,
     "highlight": [
-     "Vietnam"
-    ],
-    "secondary": [
-     "Laos"
+     "Russia"
     ]
    },
-   "published": "2026-12-30T03:27:00Z",
-   "updated": "2026-12-30T06:05:00Z"
+   "published": "2026-12-31T03:26:00Z",
+   "updated": "2026-12-31T03:26:00Z",
+   "image": {
+    "file": "images/moscow-vladivostok-couple-walk-347-days.jpg",
+    "caption": "Vladivostok. GUM Department Store",
+    "credit": "Alexxx1979 / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Vladivostok._GUM_Department_Store_P8070703_2200.jpg"
+   }
   },
   {
    "id": "drc-ebola-bundibugyo-outbreak-13000-cases",
@@ -1068,42 +1077,43 @@
    ]
   },
   {
-   "id": "gaza-wedding-photographer-lina-al-agha",
+   "id": "ghana-radio-reporter-screen-reader",
    "kind": "life",
-   "region": "mena",
-   "kicker": "Middle East · Gaza",
-   "title": "A wedding photographer's busy year in Gaza",
+   "region": "africa",
+   "kicker": "West Africa · Ghana",
+   "title": "From the bank to the newsroom, with a screen reader",
    "facts": [
-    "Lina al-Agha, 33, photographs weddings in Khan Younis, in southern Gaza, and 2026 has been one of her busiest years.",
-    "Couples who had put it off during the war came forward once conditions eased; on some days, she told Al Jazeera, 20 or 30 married in one place. Some could offer their guests only lentils. One groom had spent the day carrying water in barrels. Her own home was burned and most of her equipment lost; her brothers later got a camera and a laptop out. In March Suliman Sahmoud kept asking her to make sure his bride, Ghadeer, looked beautiful. In July the picture was shared online: he had been killed in an Israeli attack, at 27. She believes at least four grooms she photographed were killed in the past year. \"People here deserve to feel joy,\" she said."
+    "In the Ultimate FM newsroom in Ghana, Ivan Heathcote-Fumador edits his radio reports at speed, guided by a program that reads the screen to him.",
+    "He was working as a banker when his sight failed, he told MyJoyOnline. In 2012 he went after the station's general manager for a chance. \"For the first time, someone didn't ask me what I could see but asked me what I could do,\" he said. In December 2024 he was the overall winner of a national award for technology reporting. Isaac Normenyo, who reports from the Obuasi area, walks with crutches. Once, at New Edubiase, he went to report on a dilapidated assembly hall; his crutches were seized and he had to crawl. In the North East region, the journalists' association says, no reporter with a disability works at all."
    ],
    "links": [
     {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza",
-     "title": "A happy memory turned into an obituary: the wedding photos of Gaza"
+     "outlet": "MyJoyOnline",
+     "url": "https://www.myjoyonline.com/able-to-tell-pwd-journalists-telling-the-story-despite-it-all/",
+     "title": "Able to tell: PWD journalists telling the story despite it all"
+    },
+    {
+     "outlet": "Ghana Chamber of Telecommunications",
+     "url": "https://www.digitalchambergh.org/ultimate-fms-ivan-heathcote-fumador-tops-winners-of-inaugural-timea-awards-initiative/",
+     "title": "Ultimate FM's Ivan Heathcote-Fumador tops winners of inaugural TIMEA awards"
     }
    ],
    "place": {
-    "lon": 34.3,
-    "lat": 31.35,
-    "label": "Khan Younis",
-    "span": 6,
+    "lon": -1.67,
+    "lat": 6.2,
+    "label": "Obuasi",
+    "span": 7,
     "highlight": [
-     "Palestine"
-    ],
-    "secondary": [
-     "Israel",
-     "Egypt"
+     "Ghana"
     ]
    },
-   "published": "2026-12-30T03:27:00Z",
-   "updated": "2026-12-30T03:27:00Z",
+   "published": "2026-12-31T03:26:00Z",
+   "updated": "2026-12-31T03:26:00Z",
    "image": {
-    "file": "images/gaza-wedding-photographer-lina-al-agha.jpg",
-    "caption": "Israeli destruction on al-Seqaly Street in Khan Younis, Gaza War, June 11, 2024",
-    "credit": "Rawanmurad2025 / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Israeli_destruction_on_al-Seqaly_Street_in_Khan_Younis,_Gaza_War,_June_11_2024.jpg"
+    "file": "images/ghana-radio-reporter-screen-reader.jpg",
+    "caption": "Tutuka is one of the biggest suburbs in Obuasi (2014)",
+    "credit": "Kobebigs / Wikimedia Commons, CC BY-SA 3.0",
+    "source": "Tutuka.jpg"
    }
   },
   {
@@ -1273,192 +1283,6 @@
      "text": "On Saturday 26 December Sudan's foreign minister called the RSF attacks launched from Ethiopian soil a \"declaration of war\" by Ethiopia, which rejected responsibility."
     }
    ]
-  },
-  {
-   "id": "spain-king-nominates-feijoo-investiture",
-   "region": "europe",
-   "score": 22,
-   "kicker": "Europe · Spain",
-   "status": "Nominated",
-   "title": "Spain's king asks Feijóo to form a government, and he accepts",
-   "facts": [
-    "On Tuesday 29 December King Felipe VI ended his consultations with the parties and, according to El País, asked People's Party (PP) leader Alberto Núñez Feijóo to seek the premiership; Feijóo accepted. The PP won the 29 November election with 132 of 350 seats; the Socialists of acting prime minister Pedro Sánchez took 116 and Vox rose from 33 to 52. Three small parties (Frente Amplio, PNV and Compromís) told the King they reject a PP–Vox government.",
-    "With Vox and the small UPN, Feijóo can count on 186 votes, above the 176 needed. Vox leader Santiago Abascal says the investiture \"is done\" and that his party will vote yes without entering government, though no policy pact has been signed. The PP wants a vote in the week of 11 January, before the EU summit on the 2028–34 budget on 21–22 January."
-   ],
-   "views": [
-    {
-     "who": "Spanish right-leaning press (Vozpópuli):",
-     "view": "treats the nomination as a formality after Vox's pledge of support.",
-     "links": [
-      {
-       "outlet": "Vozpópuli",
-       "url": "https://www.vozpopuli.com/espana/politica/felipe-vi-convoca-a-los-partidos-politicos-a-la-ronda-de-consultas-para-la-investidura-el-28-y-29-de-diciembre-en-zarzuela.html",
-       "title": "Felipe VI calls the parties to consultations on 28 and 29 December",
-       "lang": "Spanish"
-      }
-     ]
-    },
-    {
-     "who": "Spanish press (El Independiente):",
-     "view": "the PP is pressing Vox to settle its demands quickly so Feijóo reaches the EU summit as prime minister.",
-     "links": [
-      {
-       "outlet": "El Independiente",
-       "url": "https://www.elindependiente.com/espana/2026/12/27/la-presion-de-feijoo-a-vox-para-llegar-al-consejo-europeo-del-dia-21-investido-presidente-del-gobierno/amp/",
-       "title": "Feijóo presses Vox to reach the 21 January European Council as prime minister",
-       "lang": "Spanish"
-      }
-     ]
-    },
-    {
-     "who": "Catalan press (Ara):",
-     "view": "recalls that Sánchez asked the EU to delay the summit so his successor could attend.",
-     "links": [
-      {
-       "outlet": "Ara",
-       "url": "https://en.ara.cat/politics/when-will-alberto-nunez-feijoo-s-investiture-be_1_5952908.html",
-       "title": "When will Alberto Núñez Feijóo's investiture be?"
-      }
-     ]
-    },
-    {
-     "who": "Spanish left-leaning press (elDiario.es):",
-     "view": "the future partners already split on Cuba: Feijóo urged restraint and respect for international law, Abascal celebrated the strike.",
-     "links": [
-      {
-       "outlet": "elDiario.es",
-       "url": "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html",
-       "title": "How we covered the US attack on Cuba on 28 December",
-       "lang": "Spanish"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "Vozpópuli",
-     "url": "https://www.vozpopuli.com/espana/politica/felipe-vi-convoca-a-los-partidos-politicos-a-la-ronda-de-consultas-para-la-investidura-el-28-y-29-de-diciembre-en-zarzuela.html",
-     "title": "Felipe VI calls the parties to consultations on 28 and 29 December",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "El Independiente",
-     "url": "https://www.elindependiente.com/espana/2026/12/27/la-presion-de-feijoo-a-vox-para-llegar-al-consejo-europeo-del-dia-21-investido-presidente-del-gobierno/amp/",
-     "title": "Feijóo presses Vox to reach the 21 January European Council as prime minister",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "Ara",
-     "url": "https://en.ara.cat/politics/when-will-alberto-nunez-feijoo-s-investiture-be_1_5952908.html",
-     "title": "When will Alberto Núñez Feijóo's investiture be?"
-    },
-    {
-     "outlet": "Prensa Mercosur",
-     "url": "https://prensamercosur.org/2026/12/06/en-el-dia-despues-de-que-espana-hablara/",
-     "title": "The day after Spain spoke",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": -3.7,
-    "lat": 40.42,
-    "label": "Madrid",
-    "span": 9,
-    "highlight": [
-     "Spain"
-    ]
-   },
-   "seats": {
-    "title": "Congress of Deputies, 350 seats",
-    "total": 350,
-    "majority": 176,
-    "parties": [
-     {
-      "name": "PP",
-      "seats": 132
-     },
-     {
-      "name": "Vox",
-      "seats": 52,
-      "color": "#6f8a5a"
-     },
-     {
-      "name": "UPN",
-      "seats": 2,
-      "color": "#9aa7b4"
-     },
-     {
-      "name": "Others",
-      "seats": 48,
-      "color": "#c9c3b8"
-     },
-     {
-      "name": "PSOE",
-      "seats": 116,
-      "color": "#b5655b"
-     }
-    ],
-    "source": "Source: 29 November election results (Prensa Mercosur)"
-   },
-   "image": {
-    "file": "images/2026-12-29-congreso.jpg",
-    "caption": "The Palacio de las Cortes, seat of Spain's Congress of Deputies, Madrid (2018)",
-    "credit": "Photo: Zaqarbal / Wikimedia Commons, CC BY-SA 4.0"
-   },
-   "published": "2026-12-29T05:36:00Z",
-   "updated": "2026-12-29T15:08:00Z",
-   "whats_new": "On Tuesday afternoon the King asked Feijóo to stand for investiture and Feijóo accepted, El País reports."
-  },
-  {
-   "id": "landriscina-storyteller-ashes-villa-angela",
-   "kind": "life",
-   "region": "americas",
-   "kicker": "South America · Argentina",
-   "title": "A storyteller's last journey home to Villa Ángela",
-   "facts": [
-    "People began gathering at two in the morning in Villa Ángela, in northern Argentina, to wait for a storyteller's ashes.",
-    "Luis Landriscina died on 19 December, the day he turned 91. His mother died before he was two, and godparents raised him in the town. He had only primary schooling and repaired household appliances for a living. In 1964 a poem about his Italian roots won him a prize at the Cosquín folk festival. He went on to record 56 albums of country tales, changing his accent to show where each character came from. On the way from Buenos Aires, neighbours with a flag at a toll booth hoped only to see him pass; the family pulled over. The farewell, on Monday 28 December, was in the church where he and Betty Mancebo had married. \"He was a good man,\" she said."
-   ],
-   "links": [
-    {
-     "outlet": "La Nación",
-     "url": "https://www.lanacion.com.ar/espectaculos/betty-la-companera-eterna-de-luis-landriscina-lo-recordo-a-una-semana-de-su-muerte-un-hombre-bueno-nid29122026/",
-     "lang": "Spanish",
-     "title": "Betty, Luis Landriscina's lifelong companion, remembered him a week after his death"
-    },
-    {
-     "outlet": "Noticiero 9",
-     "url": "https://www.noticiero9.com.ar/38164-como-fue-el-ultimo-adios-a-luis-landriscina-en-villa-angela",
-     "lang": "Spanish",
-     "title": "How Villa Ángela said its last goodbye to Luis Landriscina"
-    },
-    {
-     "outlet": "Elonce",
-     "url": "https://www.elonce.com/sociedad/cortejo-cenizas-luis-landriscina-paso-entre-rios-concordia.htm",
-     "lang": "Spanish",
-     "title": "Luis Landriscina's last journey through Entre Ríos"
-    },
-    {
-     "outlet": "El Día",
-     "url": "https://www.eldia.com/espectaculos/murio-luis-landriscina-maestro-del-humor-costumbrista-espectaculos_1797702434",
-     "lang": "Spanish",
-     "title": "Luis Landriscina, who gave a voice to country life, has died"
-    }
-   ],
-   "place": {
-    "lon": -60.71,
-    "lat": -27.57,
-    "label": "Villa Ángela",
-    "span": 16,
-    "highlight": [
-     "Argentina"
-    ],
-    "secondary": [
-     "Paraguay"
-    ]
-   },
-   "published": "2026-12-30T03:27:00Z",
-   "updated": "2026-12-30T03:27:00Z"
   },
   {
    "id": "bangladesh-fortifies-border-hasina-window",
@@ -1699,6 +1523,51 @@
    ]
   },
   {
+   "id": "beirut-port-trial-no-date-yet",
+   "kind": "followup",
+   "followup_of": "beirut-port-blast-indictment-bitar-warrants",
+   "region": "mena",
+   "kicker": "Middle East · Lebanon",
+   "title": "Beirut's port blast case has a court, but no trial date",
+   "facts": [
+    "On Saturday 26 December Lebanon's justice minister, Adel Nassar, said the court that will try the Beirut port case would begin \"soon\"; he gave no date.",
+    "The explosion of 4 August 2020 killed more than 220 people. On 21 December Judge Tarek Bitar indicted dozens of former officials, blaming accumulated errors, not a deliberate act. Former army chief Jean Kahwaji and former General Security chief Abbas Ibrahim were detained, Ibrahim in hospital. Former prime minister Hassan Diab is believed to be abroad, and two members of parliament named in warrants claim immunity. \"We have to wait,\" said Kayan Tlais, whose brother Mohammad was killed."
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.net/news/2026/12/26/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1",
+     "lang": "Arabic",
+     "title": "Lebanon's justice minister: port blast court will start soon"
+    },
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/22/families-of-beirut-blast-victims-cautiously-optimistic-after-indictment-filed/",
+     "title": "Families of Beirut blast victims cautiously optimistic after indictment filed"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice",
+     "title": "Beirut port blast: Are victims' families closer to justice?"
+    }
+   ],
+   "place": {
+    "lon": 35.52,
+    "lat": 33.9,
+    "label": "Port of Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Syria",
+     "Israel"
+    ]
+   },
+   "published": "2026-12-31T03:26:00Z",
+   "updated": "2026-12-31T03:26:00Z"
+  },
+  {
    "id": "kashmir-snow-avalanches-nine-dead",
    "region": "asia",
    "score": 23,
@@ -1865,55 +1734,6 @@
    ]
   },
   {
-   "id": "nepal-peacekeepers-golan-awaiting-findings",
-   "kind": "followup",
-   "followup_of": "israeli-shell-kills-two-nepalese-un-peacekeepers-golan",
-   "region": "asia",
-   "kicker": "South Asia · Nepal",
-   "title": "Nepal cremates a peacekeeper and waits for the UN's findings",
-   "facts": [
-    "On Thursday 24 December Corporal Bikram Singh Karki, 35, was cremated with military honours beside the Mahakali river in western Nepal.",
-    "He was one of four Nepali UN peacekeepers killed on 16 December when an Israeli shell hit their post in Syria's Golan; 11 others were wounded. He left a wife and three children, one of them newborn. Israel's early findings blame a wrongly entered shell speed, and Israeli leaders promised Nepal a detailed report. Nepal wants a UN-led inquiry instead. The UN has opened one, but has published no report and given no date. \"More than compensation, we need justice,\" his brother Padam told AFP."
-   ],
-   "links": [
-    {
-     "outlet": "OnlineKhabar",
-     "url": "https://english.onlinekhabar.com/peacekeeper-bikram-banks-of-mahakali.html",
-     "title": "Peacekeeper Karki laid to rest on banks of Mahakali"
-    },
-    {
-     "outlet": "Annapurna Express",
-     "url": "https://theannapurnaexpress.com/story/69894/",
-     "title": "Nepal insists on UN investigation over Israeli probe into deadly strike on peacekeepers"
-    },
-    {
-     "outlet": "Kathmandu Post",
-     "url": "https://kathmandupost.com/national/2026/12/23/israel-admits-fault-in-attack-that-killed-four-nepali-peacekeepers-minister-says",
-     "title": "Israel admits fault in attack that killed four Nepali peacekeepers, minister says"
-    },
-    {
-     "outlet": "Philstar (AFP)",
-     "url": "https://www.philstar.com/world/2026/12/24/2578917/nepal-counts-human-cost-un-peacekeeping-after-israel-strike",
-     "title": "Nepal counts human cost of UN peacekeeping after Israel strike"
-    }
-   ],
-   "place": {
-    "lon": 85.32,
-    "lat": 27.71,
-    "label": "Kathmandu",
-    "span": 9,
-    "highlight": [
-     "Nepal"
-    ],
-    "secondary": [
-     "India",
-     "China"
-    ]
-   },
-   "published": "2026-12-30T03:27:00Z",
-   "updated": "2026-12-30T03:27:00Z"
-  },
-  {
    "id": "trump-weighs-resuming-iran-strikes-hormuz-tankers",
    "region": "mena",
    "score": 27,
@@ -2024,38 +1844,178 @@
    "updated": "2026-12-31T01:09:00Z"
   },
   {
-   "id": "chhangru-couple-guards-empty-village",
+   "id": "ca-dong-hamlet-carries-school",
    "kind": "life",
    "region": "asia",
-   "kicker": "South Asia · Nepal",
-   "title": "The couple who guard an empty village from bears",
+   "kicker": "Southeast Asia · Vietnam",
+   "title": "The hamlet that carried its school up the mountain",
    "facts": [
-    "Every day in winter Rayasingh Aitwal, 68, and his wife Anita, 50, check the empty houses of Chhangru, in Nepal's far north-west.",
-    "The village has about 125 households. Most people leave before the snow, a walk of about a week that passes through India because the trail on Nepal's side is broken, and return around April. For 11 years the couple have stayed, with four dogs. Snow lies two to four feet deep and the taps freeze. At night he lights fires. Thieves used to be the worry; now it is bears, which break in for the stored maize. At first he had only gifts of money or food. The municipality now pays him 15,000 rupees a month. Going down would mean paying rent, Anita told the Kathmandu Post; by staying they earn a little for their sons' schooling."
+    "For half a year the people of hamlet 6A, in the mountains of central Vietnam, carried cement, bricks and steel uphill on foot and by motorbike.",
+    "There were seven kilometres of steep dirt road and three suspension bridges, and one bag of cement could take two days, village head Nguyễn Xuân Chổi told VnExpress. Over 100 households gave more than ten working days each. The hamlet's Ca Dong people are registered in Da Nang, but the land they live on belongs to Quảng Ngãi, which tangled any plan to pay for a school. The youngest had learned in a wooden room eaten by termites and flooded by storms. The new building, the hamlet's first solid one, opened on 23 December for 30 preschoolers, paid for mostly by a VnExpress charity fund and the clothing chain Uniqlo."
    ],
    "links": [
     {
-     "outlet": "Kathmandu Post",
-     "url": "https://kathmandupost.com/national/2026/12/28/a-village-falls-silent-one-couple-keeps-watch",
-     "title": "A village falls silent. One couple keeps watch"
+     "outlet": "VnExpress",
+     "url": "https://vnexpress.net/xom-ca-dong-gui-vat-lieu-len-nui-xay-truong-5159889.html",
+     "lang": "Vietnamese",
+     "title": "Ca Dong hamlet carries materials up the mountain to build a school"
     },
     {
-     "outlet": "Kantipur",
-     "url": "https://ekantipur.com/news/2026/12/10/after-the-kuncha-moved-tinker-became-unmanned-only-a-watchman-remained-in-chhangru-28-25.html",
-     "lang": "Nepali",
-     "title": "After the winter move, Tinkar is empty and Chhangru is left to a watchman"
+     "outlet": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/ngoi-truong-nam-lot-thom-giua-rung-o-da-nang-chu-thau-phai-do-tho-moi-co-the-xay-xong-100261225225819591.htm",
+     "lang": "Vietnamese",
+     "title": "A school deep in Da Nang's forest: the contractor had to coax workers to finish it"
     },
     {
-     "outlet": "Kathmandu Post",
-     "url": "https://kathmandupost.com/sudurpaschim-province/2026/11/09/the-two-nepali-border-villages-that-empty-for-six-months-every-year",
-     "title": "The two Nepali border villages that empty for six months every year"
+     "outlet": "Thanh Niên",
+     "url": "https://thanhnien.vn/hoc-sinh-vung-giap-ranh-da-nang-quang-ngai-duoc-xay-tang-truong-moi-185261225150740062.htm",
+     "lang": "Vietnamese",
+     "title": "Pupils on the Da Nang–Quảng Ngãi border get a new school"
     }
    ],
    "place": {
-    "lon": 80.87,
-    "lat": 30.13,
-    "label": "Chhangru",
-    "span": 8,
+    "lon": 108.2,
+    "lat": 15.0,
+    "label": "Trà Vân",
+    "span": 9,
+    "highlight": [
+     "Vietnam"
+    ],
+    "secondary": [
+     "Laos"
+    ]
+   },
+   "published": "2026-12-30T03:27:00Z",
+   "updated": "2026-12-30T06:05:00Z"
+  },
+  {
+   "id": "gaza-wedding-photographer-lina-al-agha",
+   "kind": "life",
+   "region": "mena",
+   "kicker": "Middle East · Gaza",
+   "title": "A wedding photographer's busy year in Gaza",
+   "facts": [
+    "Lina al-Agha, 33, photographs weddings in Khan Younis, in southern Gaza, and 2026 has been one of her busiest years.",
+    "Couples who had put it off during the war came forward once conditions eased; on some days, she told Al Jazeera, 20 or 30 married in one place. Some could offer their guests only lentils. One groom had spent the day carrying water in barrels. Her own home was burned and most of her equipment lost; her brothers later got a camera and a laptop out. In March Suliman Sahmoud kept asking her to make sure his bride, Ghadeer, looked beautiful. In July the picture was shared online: he had been killed in an Israeli attack, at 27. She believes at least four grooms she photographed were killed in the past year. \"People here deserve to feel joy,\" she said."
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza",
+     "title": "A happy memory turned into an obituary: the wedding photos of Gaza"
+    }
+   ],
+   "place": {
+    "lon": 34.3,
+    "lat": 31.35,
+    "label": "Khan Younis",
+    "span": 6,
+    "highlight": [
+     "Palestine"
+    ],
+    "secondary": [
+     "Israel",
+     "Egypt"
+    ]
+   },
+   "published": "2026-12-30T03:27:00Z",
+   "updated": "2026-12-30T03:27:00Z",
+   "image": {
+    "file": "images/gaza-wedding-photographer-lina-al-agha.jpg",
+    "caption": "Israeli destruction on al-Seqaly Street in Khan Younis, Gaza War, June 11, 2024",
+    "credit": "Rawanmurad2025 / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "Israeli_destruction_on_al-Seqaly_Street_in_Khan_Younis,_Gaza_War,_June_11_2024.jpg"
+   }
+  },
+  {
+   "id": "landriscina-storyteller-ashes-villa-angela",
+   "kind": "life",
+   "region": "americas",
+   "kicker": "South America · Argentina",
+   "title": "A storyteller's last journey home to Villa Ángela",
+   "facts": [
+    "People began gathering at two in the morning in Villa Ángela, in northern Argentina, to wait for a storyteller's ashes.",
+    "Luis Landriscina died on 19 December, the day he turned 91. His mother died before he was two, and godparents raised him in the town. He had only primary schooling and repaired household appliances for a living. In 1964 a poem about his Italian roots won him a prize at the Cosquín folk festival. He went on to record 56 albums of country tales, changing his accent to show where each character came from. On the way from Buenos Aires, neighbours with a flag at a toll booth hoped only to see him pass; the family pulled over. The farewell, on Monday 28 December, was in the church where he and Betty Mancebo had married. \"He was a good man,\" she said."
+   ],
+   "links": [
+    {
+     "outlet": "La Nación",
+     "url": "https://www.lanacion.com.ar/espectaculos/betty-la-companera-eterna-de-luis-landriscina-lo-recordo-a-una-semana-de-su-muerte-un-hombre-bueno-nid29122026/",
+     "lang": "Spanish",
+     "title": "Betty, Luis Landriscina's lifelong companion, remembered him a week after his death"
+    },
+    {
+     "outlet": "Noticiero 9",
+     "url": "https://www.noticiero9.com.ar/38164-como-fue-el-ultimo-adios-a-luis-landriscina-en-villa-angela",
+     "lang": "Spanish",
+     "title": "How Villa Ángela said its last goodbye to Luis Landriscina"
+    },
+    {
+     "outlet": "Elonce",
+     "url": "https://www.elonce.com/sociedad/cortejo-cenizas-luis-landriscina-paso-entre-rios-concordia.htm",
+     "lang": "Spanish",
+     "title": "Luis Landriscina's last journey through Entre Ríos"
+    },
+    {
+     "outlet": "El Día",
+     "url": "https://www.eldia.com/espectaculos/murio-luis-landriscina-maestro-del-humor-costumbrista-espectaculos_1797702434",
+     "lang": "Spanish",
+     "title": "Luis Landriscina, who gave a voice to country life, has died"
+    }
+   ],
+   "place": {
+    "lon": -60.71,
+    "lat": -27.57,
+    "label": "Villa Ángela",
+    "span": 16,
+    "highlight": [
+     "Argentina"
+    ],
+    "secondary": [
+     "Paraguay"
+    ]
+   },
+   "published": "2026-12-30T03:27:00Z",
+   "updated": "2026-12-30T03:27:00Z"
+  },
+  {
+   "id": "nepal-peacekeepers-golan-awaiting-findings",
+   "kind": "followup",
+   "followup_of": "israeli-shell-kills-two-nepalese-un-peacekeepers-golan",
+   "region": "asia",
+   "kicker": "South Asia · Nepal",
+   "title": "Nepal cremates a peacekeeper and waits for the UN's findings",
+   "facts": [
+    "On Thursday 24 December Corporal Bikram Singh Karki, 35, was cremated with military honours beside the Mahakali river in western Nepal.",
+    "He was one of four Nepali UN peacekeepers killed on 16 December when an Israeli shell hit their post in Syria's Golan; 11 others were wounded. He left a wife and three children, one of them newborn. Israel's early findings blame a wrongly entered shell speed, and Israeli leaders promised Nepal a detailed report. Nepal wants a UN-led inquiry instead. The UN has opened one, but has published no report and given no date. \"More than compensation, we need justice,\" his brother Padam told AFP."
+   ],
+   "links": [
+    {
+     "outlet": "OnlineKhabar",
+     "url": "https://english.onlinekhabar.com/peacekeeper-bikram-banks-of-mahakali.html",
+     "title": "Peacekeeper Karki laid to rest on banks of Mahakali"
+    },
+    {
+     "outlet": "Annapurna Express",
+     "url": "https://theannapurnaexpress.com/story/69894/",
+     "title": "Nepal insists on UN investigation over Israeli probe into deadly strike on peacekeepers"
+    },
+    {
+     "outlet": "Kathmandu Post",
+     "url": "https://kathmandupost.com/national/2026/12/23/israel-admits-fault-in-attack-that-killed-four-nepali-peacekeepers-minister-says",
+     "title": "Israel admits fault in attack that killed four Nepali peacekeepers, minister says"
+    },
+    {
+     "outlet": "Philstar (AFP)",
+     "url": "https://www.philstar.com/world/2026/12/24/2578917/nepal-counts-human-cost-un-peacekeeping-after-israel-strike",
+     "title": "Nepal counts human cost of UN peacekeeping after Israel strike"
+    }
+   ],
+   "place": {
+    "lon": 85.32,
+    "lat": 27.71,
+    "label": "Kathmandu",
+    "span": 9,
     "highlight": [
      "Nepal"
     ],
@@ -2064,104 +2024,8 @@
      "China"
     ]
    },
-   "published": "2026-12-29T03:25:00Z",
-   "updated": "2026-12-29T03:25:00Z",
-   "no_photo": "No photo of Chhangru could be obtained, and one of another mountain village would mislead."
-  },
-  {
-   "id": "copacabana-new-year-tata-tancredo-statue",
-   "kind": "life",
-   "region": "americas",
-   "kicker": "South America · Brazil",
-   "title": "The priest behind Copacabana's New Year's Eve",
-   "facts": [
-    "On Monday 28 December religious leaders walked the Copacabana seafront with a dead priest's portrait on a tripod nearly three metres tall.",
-    "They were collecting signatures for a statue of Tata Tancredo, an Umbanda priest and samba composer born in 1904. The historian Luiz Antonio Simas credits him with urging worshippers onto Rio's beaches on the last night of the year. By the early 1950s it was a custom: they wore white, left offerings for Iemanjá, the goddess of the sea, and jumped seven waves. A hotel's fireworks came in 1987, then the big concerts. The mayor promised a statue in January 2026, after complaints about a gospel stage at the city's party. There is none yet, and the city did not answer Agência Brasil. \"Before, Copacabana had nothing,\" said Luis Eduardo da Silva, 60, who was passing."
-   ],
-   "links": [
-    {
-     "outlet": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
-     "lang": "Portuguese",
-     "title": "March in Rio demands a statue in memory of a forerunner of the New Year's Eve party"
-    },
-    {
-     "outlet": "Brasil de Fato",
-     "url": "https://www.brasildefato.com.br/2023/12/29/reveillon-no-rio-saiba-a-historia-da-festa-que-comecou-com-a-umbanda/",
-     "lang": "Portuguese",
-     "title": "New Year's Eve in Rio: the story of the party that began with Umbanda"
-    },
-    {
-     "outlet": "Sopa Cultural",
-     "url": "https://sopacultural.com/rio-veste-branco-mas-ainda-nao-ergueu-a-estatua-de-quem-levou-o-axe-a-copacabana/",
-     "lang": "Portuguese",
-     "title": "Rio wears white but has not yet raised the statue"
-    }
-   ],
-   "place": {
-    "lon": -43.18,
-    "lat": -22.97,
-    "label": "Copacabana",
-    "span": 14,
-    "highlight": [
-     "Brazil"
-    ]
-   },
-   "published": "2026-12-29T03:25:00Z",
-   "updated": "2026-12-29T03:25:00Z",
-   "image": {
-    "file": "images/copacabana-new-year-tata-tancredo-statue.jpg",
-    "caption": "Copacabana Beach - Rio de Janeiro, Brazil (2012)",
-    "credit": "[www.flickr.com/photos/26912057@N02/ bisonlux] / Wikimedia Commons, CC BY 2.0",
-    "source": "Praia_de_Copacabana_-_Rio_de_Janeiro,_Brasil.jpg"
-   }
-  },
-  {
-   "id": "un-caretaker-pollard-no-vote-date",
-   "kind": "followup",
-   "followup_of": "un-no-secretary-general-pollard-caretaker",
-   "region": "world",
-   "kicker": "United Nations · New York",
-   "title": "No date is set to choose the UN's next chief; a caretaker starts on 1 January",
-   "facts": [
-    "No date had been set for another vote on who will lead the United Nations, AFP reported on 25 December.",
-    "Eleven rounds in the Security Council failed to produce a successor to António Guterres, whose term ends on 31 December. On 23 December the General Assembly swore in Catherine Pollard, 66, of Guyana, as caretaker from 1 January to 28 February. She is the first woman to head the UN, with the full powers of the office, but the Council says she may not be a candidate for the permanent post. Richard Gowan of the International Crisis Group called a choice within two months \"distinctly optimistic\"."
-   ],
-   "links": [
-    {
-     "outlet": "La Nación, Paraguay (AFP)",
-     "url": "https://www.lanacion.com.py/mundo/2026/12/25/catherine-pollard-asume-como-primera-jefa-interina-de-la-onu-ante-el-bloqueo-para-elegir-sucesor/",
-     "lang": "Spanish",
-     "title": "Catherine Pollard becomes the UN's first interim chief amid deadlock over a successor"
-    },
-    {
-     "outlet": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1169065",
-     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General"
-    },
-    {
-     "outlet": "ABC News, US (AP)",
-     "url": "https://abcnews.com/US/wireStory/set-give-final-approval-catherine-pollard-caretaker-secretary-139152780",
-     "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961"
-    }
-   ],
-   "place": {
-    "lon": -73.97,
-    "lat": 40.75,
-    "label": "UN, New York",
-    "span": 14,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "published": "2026-12-29T03:25:00Z",
-   "updated": "2026-12-29T03:25:00Z",
-   "image": {
-    "file": "images/un-caretaker-pollard-no-vote-date-2.jpg",
-    "caption": "The United Nations headquarters in Manhattan, seen from Gantry Plaza State Park (2021)",
-    "credit": "Kidfly182 / Wikimedia Commons, CC BY-SA 4.0",
-    "source": "Midtown_Manhattan_Skyline_004_(cropped).jpg"
-   }
+   "published": "2026-12-30T03:27:00Z",
+   "updated": "2026-12-30T03:27:00Z"
   }
  ],
  "missing": [
@@ -2519,33 +2383,6 @@
      "Switzerland"
     ]
    }
-  },
-  {
-   "id": "russia-electronics-vat-levy-2027",
-   "region": "europe",
-   "field": "Prices",
-   "where": "Russia",
-   "title": "Russian shoppers rush to buy electronics before new charges take effect",
-   "text": "From 1 January, purchases from foreign online shops carry 22% VAT even under €200, and a new technology levy of 250–496 rubles per smartphone began on 27 December. One economist expects at most 5% on prices from the charges; another warns global chip shortages could push a 100,000-ruble phone toward 140,000.",
-   "links": [
-    {
-     "outlet": "Fontanka",
-     "url": "https://www.fontanka.ru/2026/12/25/76856110/",
-     "title": "What will happen to electronics prices in Russia in 2027",
-     "lang": "Russian"
-    }
-   ],
-   "place": {
-    "lon": 37.6,
-    "lat": 55.75,
-    "label": "Moscow",
-    "span": 30,
-    "highlight": [
-     "Russia"
-    ]
-   },
-   "published": "2026-12-29T15:08:00Z",
-   "updated": "2026-12-29T15:08:00Z"
   },
   {
    "id": "south-korea-inflation-2-7-percent-2026",
@@ -3798,51 +3635,6 @@
    "updated": "2026-12-30T00:08:00Z"
   },
   {
-   "id": "fiji-el-nino-drought-water-exports",
-   "region": "oceania",
-   "where": "Fiji",
-   "title": "Fiji's drought leaves communities without drinking water as bottled-water exports continue",
-   "text": "The government says water levels are low across most of the islands and many communities have no drinking water; Germany has sent bottled water. Landowners question why foreign firms may export water, which topped 79 million gallons in 2025 per the World Bank.",
-   "countries": [
-    "Fiji"
-   ],
-   "links": [
-    {
-     "outlet": "Hawaiʻi Public Radio",
-     "url": "https://www.hawaiipublicradio.org/pacific-news-minute/2026-12-23/pacific-news-minute-fiji-faces-droughts-despite-luxury-water-exports",
-     "title": "Fiji faces droughts despite luxury water exports"
-    }
-   ],
-   "place": {
-    "lon": 178.0,
-    "lat": -17.8,
-    "label": "Fiji",
-    "span": 12,
-    "highlight": [
-     "Fiji"
-    ]
-   },
-   "published": "2026-12-29T15:08:00Z",
-   "updated": "2026-12-29T15:08:00Z",
-   "connection": {
-    "words": "water levels are low across most of the islands",
-    "note": "AFP puts Fiji's drought down to the El Niño now under way, which is driving off the wet-season rain. The same El Niño is linked to the floods in Paraguay.",
-    "to": [
-     "south-america-el-nino-floods-peru-paraguay"
-    ],
-    "links": [
-     {
-      "outlet": "AFP, via Yahoo News",
-      "url": "https://www.yahoo.com/news/world/articles/fiji-exports-luxury-water-even-025419202.html"
-     },
-     {
-      "outlet": "Brussels Times",
-      "url": "https://www.brusselstimes.com/news-contents/world-news/2463993/floods-claim-28-lives-as-paraguays-main-river-hits-record-level"
-     }
-    ]
-   }
-  },
-  {
    "id": "ivory-coast-first-troops-haiti-gang-force",
    "region": "americas",
    "where": "Haiti",
@@ -4351,6 +4143,40 @@
    },
    "published": "2026-12-31T03:07:00Z",
    "updated": "2026-12-31T03:07:00Z"
+  },
+  {
+   "id": "cape-otway-lighthouse-tobacco-in-wall",
+   "region": "oceania",
+   "where": "Australia · Cape Otway",
+   "title": "The lighthouse wall held a chew of tobacco for whoever came next",
+   "text": "Restorers opening wall panels at Cape Otway, the oldest lighthouse still standing on the Australian mainland, found two time capsules left by the workers of 1889 and 1939. Inside were a newspaper, a pencil, a list of names and a small wad of chewing tobacco, with a written invitation to try some. Nobody has, says the site's manager, Shannon McCartney. She would like the present crew to add their names before it all goes back into the wall for the next people to find.",
+   "countries": [
+    "Australia"
+   ],
+   "links": [
+    {
+     "outlet": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-31/cape-otway-lighthouse-renovation-oldest-light-station/107507604",
+     "title": "After 178 years, oldest lighthouse on Australian mainland gets restoration"
+    }
+   ],
+   "place": {
+    "lon": 143.51,
+    "lat": -38.86,
+    "label": "Cape Otway",
+    "span": 12,
+    "highlight": [
+     "Australia"
+    ]
+   },
+   "published": "2026-12-31T03:26:00Z",
+   "updated": "2026-12-31T03:26:00Z",
+   "image": {
+    "file": "images/cape-otway-lighthouse-tobacco-in-wall.jpg",
+    "caption": "Cape Otway, Victoria, Australia",
+    "credit": "csett86 (Christoph Settgast, Germany) / Wikimedia Commons, CC BY-SA 2.0",
+    "source": "Cape_Otway.jpg"
+   }
   }
  ],
  "swiss": [
@@ -5435,5 +5261,5 @@
   ],
   "source": "Source: Federal Office of Public Health, via LFM"
  },
- "closing": "queensland-pitch-drop-nobody-seen-fall"
+ "closing": "cape-otway-lighthouse-tobacco-in-wall"
 }
