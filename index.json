@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T06:04:48Z",
+ "updated": "2026-12-31T05:45:18Z",
  "editions": [
+  {
+   "date": "2026-12-31",
+   "date_long": "Thursday 31 December 2026",
+   "headlines": [
+    "Ukraine truce takes hold after a barrage blacks out the grid",
+    "Houthis declare a Riyadh tower a target",
+    "Drones kill an Al Jazeera cameraman in Sudan"
+   ],
+   "json": "2026-12-31/briefing.json",
+   "pdf": "2026-12-31/World Synthesis 2026-12-31.pdf"
+  },
   {
    "date": "2026-12-30",
    "date_long": "Wednesday 30 December 2026",
@@ -214,12 +225,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2026-12-31T03:30:00Z",
-  "stories": 19,
+  "updated": "2026-12-31T05:45:00Z",
+  "stories": 20,
   "headlines": [
-   "Trump says Rubio is in daily talks with Cuba's leaders; Havana says none have taken place",
-   "Houthis say Saudi strikes killed 37 in Mocha; an explosion is heard in Riyadh after they threaten a tower",
-   "Militant violence kills 3,801 in Pakistan, its deadliest year in a decade"
+   "A New Year truce takes hold after Russia's barrage blacks out much of Ukraine",
+   "Houthis declare a Riyadh skyscraper a target; the coalition says it downed a missile",
+   "Drones kill an Al Jazeera cameraman in Sudan's Gedaref"
   ]
  }
 }
