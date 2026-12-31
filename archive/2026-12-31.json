@@ -712,6 +712,83 @@
    },
    "published": "2026-12-30T06:05:00Z",
    "updated": "2026-12-30T06:05:00Z"
+  },
+  {
+   "id": "south-america-el-nino-floods-peru-paraguay",
+   "region": "americas",
+   "score": 30,
+   "kicker": "Americas · El Niño floods",
+   "status": "Developing",
+   "title": "El Niño floods and mudslides kill more than 100 in South America as Paraguay's river tops its 1983 record",
+   "facts": [
+    "In Peru a mudslide buried the Interoceanic highway at San Gabán, in Puno, with passengers still inside vehicles; the count of dead has been put at 61 (civil defence, 24 December), 64 (prosecutors) and 70 to 73 (local officials), with about 50 to 60 missing. Transport companies gave no full passenger lists, so the search relies on relatives' accounts. Soldiers and a helicopter air bridge are working there; families spent Christmas searching the mud.",
+    "In Paraguay the Paraguay river has passed its 1983 record of 9.01 metres at Asunción and stood at 9.23 metres by 28 December. At least 30 people have died, two of them drowned in the capital that day, and the government declared a 120-day climate catastrophe across nearly the whole country; the city's emergency portal counts at least 40,978 people displaced in Asunción alone, and President Pedro Alliana puts the families affected nationwide at more than 49,800. More than 9,000 people were evacuated in north-eastern Argentina, and in Bolivia a gold mine near Sorata was flooded, with 26 miners rescued on 23 December and one body found; reports differ on how many were trapped. Ecuador counts 88 dead and more than 300,000 affected since August. Peru and Ecuador declared 90-day emergencies, and Peru reports 196,562 dengue cases and 296 deaths this year. The World Meteorological Organization expects above-normal rain in eastern South America through the first quarter of 2027."
+   ],
+   "views": [
+    {
+     "who": "Peruvian press (Infobae Perú):",
+     "view": "The toll is uncertain because bus companies did not hand over passenger lists, and the town's mayor wants more aircraft to reach the cut-off area.",
+     "links": [
+      {
+       "outlet": "Infobae",
+       "url": "https://infobae.com/peru/2026/12/25/tragedia-en-puno-victimas-del-huaico-mortal-en-san-gaban-se-incrementa-a-70-fallecidos-y-mas-de-50-desaparecidos",
+       "title": "Tragedy in Puno: San Gabán mudslide victims rise to 70 dead and more than 50 missing",
+       "lang": "Spanish"
+      }
+     ]
+    },
+    {
+     "who": "Paraguay's government (via La Nación, Argentina):",
+     "view": "The president decreed a 120-day climate catastrophe, with the river forecast to rise above 9.5 metres in Asunción.",
+     "links": [
+      {
+       "outlet": "La Nación",
+       "url": "https://www.lanacion.com.ar/el-mundo/colectivos-sepultados-en-lodo-mineros-atrapados-evacuados-y-muchas-muertes-el-nino-hace-estragos-en-nid23122026/",
+       "title": "Buses buried in mud, trapped miners, evacuations and many deaths: El Niño wreaks havoc",
+       "lang": "Spanish"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://infobae.com/peru/2026/12/25/tragedia-en-puno-victimas-del-huaico-mortal-en-san-gaban-se-incrementa-a-70-fallecidos-y-mas-de-50-desaparecidos",
+     "title": "Tragedy in Puno: San Gabán mudslide victims rise to 70 dead and more than 50 missing",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "La Nación (Argentina)",
+     "url": "https://www.lanacion.com.ar/el-mundo/colectivos-sepultados-en-lodo-mineros-atrapados-evacuados-y-muchas-muertes-el-nino-hace-estragos-en-nid23122026/",
+     "title": "Buses buried in mud, trapped miners, evacuations and many deaths: El Niño wreaks havoc",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "Primicias",
+     "url": "https://www.primicias.ec/internacional/fenomeno-elnino-impactos-america-latina-peru-paraguay-diciembre2026-140307/",
+     "title": "El Niño's impacts across Latin America: Peru, Paraguay",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -62,
+    "lat": -20,
+    "label": "Peru, Bolivia, Paraguay",
+    "span": 40,
+    "highlight": [
+     "Peru",
+     "Paraguay",
+     "Bolivia"
+    ],
+    "secondary": [
+     "Argentina",
+     "Ecuador",
+     "Chile",
+     "Brazil"
+    ]
+   },
+   "published": "2026-12-29T14:09:00Z",
+   "updated": "2026-12-30T06:07:00Z"
   }
  ],
  "missing": [
