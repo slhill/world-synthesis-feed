@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-31",
-  "updated": "2026-12-31T05:45:00Z"
+  "updated": "2026-12-31T06:10:00Z"
  },
  "stories": [
   {
@@ -2110,7 +2110,50 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 46.7,
+    "lat": 24.7,
+    "label": "Riyadh",
+    "span": 12,
+    "highlight": [
+     "Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "trump-signs-chinese-car-ban-2042",
+   "region": "americas",
+   "field": "Trade",
+   "where": "United States",
+   "title": "Trump signs law keeping Chinese cars out of the US until at least 2042",
+   "text": "President Donald Trump signed the Connected Vehicle Security Act on Wednesday 30 December, turning a 2025 Commerce Department rule into law: vehicles tied to China are barred for at least 15 years, and the Commerce Department can extend the ban. US carmakers' lobby backed it; Beijing called it protectionist and had summoned GM and other US carmakers over the bill. Critics say it shuts out cheap electric cars.",
+   "links": [
+    {
+     "outlet": "WTVB (AP)",
+     "url": "https://wtvbam.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042"
+    },
+    {
+     "outlet": "The Next Web",
+     "url": "https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress",
+     "title": "Congress passes a 15-year ban on Chinese cars, and Trump may sign Monday"
+    }
+   ],
+   "place": {
+    "lon": -98,
+    "lat": 39.5,
+    "label": "United States",
+    "span": 40,
+    "highlight": [
+     "United States of America"
+    ],
+    "secondary": [
+     "China"
+    ]
+   },
+   "published": "2026-12-31T06:08:00Z",
+   "updated": "2026-12-31T06:08:00Z"
   },
   {
    "id": "fed-minutes-more-hikes-wall-street",
@@ -2127,7 +2170,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": -77.04,
+    "lat": 38.89,
+    "label": "Washington, D.C.",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "woolworths-cyberattack-1-billion-sales",
@@ -2164,7 +2216,19 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 151.2,
+    "lat": -33.87,
+    "label": "Sydney",
+    "span": 30,
+    "highlight": [
+     "Australia"
+    ],
+    "secondary": [
+     "New Zealand"
+    ]
+   }
   },
   {
    "id": "bangladesh-inflation-below-8-rate-cut",
@@ -2181,7 +2245,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 90.41,
+    "lat": 23.81,
+    "label": "Dhaka",
+    "span": 8,
+    "highlight": [
+     "Bangladesh"
+    ]
+   }
   },
   {
    "id": "smi-ends-2026-up-14-percent",
@@ -2199,7 +2272,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 8.54,
+    "lat": 47.37,
+    "label": "Zurich",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "banks-pause-online-services-cyber-threat-belgium-india",
@@ -2535,7 +2617,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": -76.77,
+    "lat": 39.11,
+    "label": "Fort Meade, Maryland",
+    "span": 30,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "mendoza-hospital-closed-meningitis",
@@ -2563,7 +2654,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": -68.84,
+    "lat": -32.89,
+    "label": "Mendoza",
+    "span": 12,
+    "highlight": [
+     "Argentina"
+    ]
+   }
   },
   {
    "id": "osaka-strawberry-leaf-parkinsons-mice",
@@ -2580,7 +2680,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 135.5,
+    "lat": 34.69,
+    "label": "Osaka",
+    "span": 10,
+    "highlight": [
+     "Japan"
+    ]
+   }
   },
   {
    "id": "mars-life-salt-crusts-pnas-nexus",
@@ -2597,7 +2706,13 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 0,
+    "lat": 0,
+    "label": "Mars study (no place on Earth)",
+    "span": 60
+   }
   },
   {
    "id": "borneo-zombie-ant-cadavers-persist",
@@ -2624,7 +2739,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 114.5,
+    "lat": 4.5,
+    "label": "Borneo",
+    "span": 14,
+    "highlight": [
+     "Malaysia"
+    ]
+   }
   },
   {
    "id": "cornell-ai-agent-meltdowns-errors",
@@ -2867,7 +2991,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": -79.0,
+    "lat": -2.9,
+    "label": "Cuenca",
+    "span": 8,
+    "highlight": [
+     "Ecuador"
+    ]
+   }
   },
   {
    "id": "brazil-moraes-keeps-bolsonaro-sentence",
@@ -2887,7 +3020,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": -47.93,
+    "lat": -15.8,
+    "label": "Brasília",
+    "span": 30,
+    "highlight": [
+     "Brazil"
+    ]
+   }
   },
   {
    "id": "merz-new-year-address-division",
@@ -2907,7 +3049,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 13.4,
+    "lat": 52.52,
+    "label": "Berlin",
+    "span": 9,
+    "highlight": [
+     "Germany"
+    ]
+   }
   },
   {
    "id": "baltics-drop-vienna-new-year-concert",
@@ -2928,7 +3079,18 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 24.1,
+    "lat": 57.0,
+    "label": "Baltic states",
+    "span": 9,
+    "highlight": [
+     "Estonia",
+     "Latvia",
+     "Lithuania"
+    ]
+   }
   },
   {
    "id": "armenia-russia-gas-independence",
@@ -2947,7 +3109,19 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 44.51,
+    "lat": 40.18,
+    "label": "Yerevan",
+    "span": 6,
+    "highlight": [
+     "Armenia"
+    ],
+    "secondary": [
+     "Russia"
+    ]
+   }
   },
   {
    "id": "cameroon-lake-chad-ambush-12-soldiers",
@@ -2969,7 +3143,20 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 14.3,
+    "lat": 12.9,
+    "label": "Lake Chad",
+    "span": 10,
+    "highlight": [
+     "Cameroon"
+    ],
+    "secondary": [
+     "Nigeria",
+     "Chad"
+    ]
+   }
   },
   {
    "id": "trump-somalia-remittance-ban-plan",
@@ -3023,7 +3210,19 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 56.4,
+    "lat": 26.6,
+    "label": "Strait of Hormuz",
+    "span": 9,
+    "highlight": [
+     "Iran"
+    ],
+    "secondary": [
+     "Oman"
+    ]
+   }
   },
   {
    "id": "iraq-kataib-hezbollah-state-control",
@@ -3042,7 +3241,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 44.37,
+    "lat": 33.31,
+    "label": "Baghdad",
+    "span": 12,
+    "highlight": [
+     "Iraq"
+    ]
+   }
   },
   {
    "id": "syria-israel-daraa-abidin-incursion",
@@ -3062,7 +3270,19 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 36.1,
+    "lat": 32.62,
+    "label": "Daraa",
+    "span": 5,
+    "highlight": [
+     "Syria"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   }
   },
   {
    "id": "libya-hor-budget-vote-182-billion",
@@ -3081,7 +3301,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 20.07,
+    "lat": 32.12,
+    "label": "Benghazi",
+    "span": 14,
+    "highlight": [
+     "Libya"
+    ]
+   }
   },
   {
    "id": "morocco-rabat-archbishop-resigns",
@@ -3101,7 +3330,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": -6.84,
+    "lat": 34.02,
+    "label": "Rabat",
+    "span": 7,
+    "highlight": [
+     "Morocco"
+    ]
+   }
   },
   {
    "id": "bangladesh-troops-southwest-awami-arrests",
@@ -3120,7 +3358,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 89.2,
+    "lat": 22.8,
+    "label": "Khulna",
+    "span": 7,
+    "highlight": [
+     "Bangladesh"
+    ]
+   }
   },
   {
    "id": "pakistan-ispr-record-militants-killed",
@@ -3140,7 +3387,19 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 73.05,
+    "lat": 33.6,
+    "label": "Rawalpindi",
+    "span": 14,
+    "highlight": [
+     "Pakistan"
+    ],
+    "secondary": [
+     "Afghanistan"
+    ]
+   }
   },
   {
    "id": "north-korea-mobile-icbm-units-january",
@@ -3161,7 +3420,19 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 125.75,
+    "lat": 39.02,
+    "label": "Pyongyang",
+    "span": 9,
+    "highlight": [
+     "North Korea"
+    ],
+    "secondary": [
+     "South Korea"
+    ]
+   }
   },
   {
    "id": "south-korea-lee-approval-chief-justice-poll",
@@ -3181,7 +3452,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 126.98,
+    "lat": 37.57,
+    "label": "Seoul",
+    "span": 8,
+    "highlight": [
+     "South Korea"
+    ]
+   }
   },
   {
    "id": "taiwan-lai-rejects-trump-text",
@@ -3200,7 +3480,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 121.56,
+    "lat": 25.04,
+    "label": "Taipei",
+    "span": 6,
+    "highlight": [
+     "Taiwan"
+    ]
+   }
   },
   {
    "id": "java-trenggalek-earthquake-6-8",
@@ -3225,7 +3514,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 111.7,
+    "lat": -8.2,
+    "label": "Trenggalek, Java",
+    "span": 9,
+    "highlight": [
+     "Indonesia"
+    ]
+   }
   },
   {
    "id": "philippines-firecracker-injuries-244",
@@ -3244,7 +3542,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 121.0,
+    "lat": 14.6,
+    "label": "Manila",
+    "span": 10,
+    "highlight": [
+     "Philippines"
+    ]
+   }
   },
   {
    "id": "phuket-iranian-passengers-stranded-mahan-air",
@@ -4097,36 +4404,6 @@
    "updated": "2026-12-30T06:05:00Z"
   },
   {
-   "id": "brazil-lula-picks-marco-aurelio-carvalho-justice",
-   "region": "americas",
-   "where": "Brazil",
-   "countries": [
-    "Brazil"
-   ],
-   "title": "Lula picks his son's lawyer, Marco Aurélio de Carvalho, as Brazil's next justice minister",
-   "text": "President Luiz Inácio Lula da Silva has chosen the lawyer Marco Aurélio de Carvalho to run the Justice Ministry from 2027, according to Brazilian press reports; the official announcement is expected in the coming weeks. Carvalho leads the Prerrogativas group of jurists, which opposed the Lava Jato methods, and defends Lula's eldest son; justices of the Supreme Court and the Superior Court of Justice had objected, citing his support for fixed terms for Supreme Court judges.",
-   "links": [
-    {
-     "outlet": "Correio Braziliense",
-     "url": "https://www.correiobraziliense.com.br/politica/2026/12/7559172-lula-define-marco-aurelio-de-carvalho-no-comando-do-ministerio-da-justica.html",
-     "lang": "Portuguese",
-     "title": "Lula picks Marco Aurélio de Carvalho to lead the Ministry of Justice"
-    }
-   ],
-   "place": {
-    "lon": -47.88,
-    "lat": -15.79,
-    "label": "Brasília",
-    "span": 9,
-    "highlight": [
-     "Brazil"
-    ],
-    "secondary": []
-   },
-   "published": "2026-12-29T18:07:00Z",
-   "updated": "2026-12-29T18:07:00Z"
-  },
-  {
    "id": "niger-mahamid-arabs-expelled-yobe-nigeria",
    "region": "africa",
    "where": "Niger / Nigeria",
@@ -4759,7 +5036,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 7.2,
+    "lat": 46.5,
+    "label": "Swiss Alps",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "swiss-new-rules-1-january-2027",
@@ -4776,7 +5062,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "swiss-ski-resorts-overrun-christmas",
@@ -4793,7 +5088,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 7.75,
+    "lat": 46.1,
+    "label": "Valais",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "kof-barometer-december-103-9",
@@ -5034,7 +5338,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 0.2,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vaud-new-year-storm-gusts",
@@ -5051,7 +5364,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": 6.6,
+    "lat": 46.6,
+    "label": "Vaud",
+    "span": 1,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "lausanne-rejects-four-day-week-staff",
@@ -5240,7 +5562,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": -76.07,
+    "lat": 4.4,
+    "label": "Zarzal, Valle del Cauca",
+    "span": 3,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "ombudsman-protection-cuts-costing-lives",
@@ -5257,7 +5588,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 14,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "medellin-uraba-tunnels-excavation-complete",
@@ -5274,7 +5614,16 @@
     }
    ],
    "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2026-12-31T05:45:00Z",
+   "place": {
+    "lon": -76.2,
+    "lat": 6.5,
+    "label": "Medellín–Urabá road",
+    "span": 3,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "arauca-journalist-hurtado-attack-escort-killed",
