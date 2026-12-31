@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-31",
-  "updated": "2026-12-31T19:07:00Z"
+  "updated": "2026-12-31T20:07:00Z"
  },
  "stories": [
   {
@@ -2616,6 +2616,34 @@
  ],
  "roundup": [
   {
+   "id": "eisenkot-hotel-netanyahu-keeps-residence",
+   "region": "mena",
+   "where": "Israel",
+   "title": "Israel's new prime minister lives in a hotel as Netanyahu keeps the official residence",
+   "text": "Gadi Eisenkot has not moved into the prime minister's residence because Netanyahu, who first said he would leave on 10 January, has not left. Netanyahu says his private home needs work to meet the security standards set for former prime ministers.",
+   "countries": [
+    "Israel"
+   ],
+   "links": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence",
+     "title": "Israel's Eisenkot staying in hotel as Netanyahu refuses to leave PM's residence"
+    }
+   ],
+   "place": {
+    "lon": 35.22,
+    "lat": 31.78,
+    "label": "Jerusalem",
+    "span": 6,
+    "highlight": [
+     "Israel"
+    ]
+   },
+   "published": "2026-12-31T20:07:00Z",
+   "updated": "2026-12-31T20:07:00Z"
+  },
+  {
    "id": "turkey-erzurum-tour-bus-crash-23-dead",
    "region": "mena",
    "where": "Türkiye",
@@ -3398,35 +3426,6 @@
    "corrected": "2026-12-30T09:09:00Z"
   },
   {
-   "id": "ireland-philomena-lee-dies-93",
-   "region": "europe",
-   "where": "Ireland",
-   "countries": [
-    "Ireland",
-    "United Kingdom"
-   ],
-   "title": "Philomena Lee, who searched 50 years for the son taken from her, dies at 93",
-   "text": "Philomena Lee, from Newcastle West in County Limerick, was sent at 18 to the Sean Ross Abbey mother and baby home, where her son was adopted to a US couple without her consent in the 1950s; she searched for him for 50 years and learned he had died in 1995. Her story became a book and the Oscar-nominated film *Philomena*, and in 2014 she launched a campaign to open about 60,000 adoption files. Her family said they were \"utterly heartbroken\".",
-   "links": [
-    {
-     "outlet": "The Irish Times",
-     "url": "https://www.irishtimes.com/ireland/social-affairs/2026/12/30/mother-and-baby-home-survivor-philomena-lee-dies-aged-93/",
-     "title": "Mother and baby home survivor Philomena Lee dies aged 93"
-    }
-   ],
-   "place": {
-    "lon": -8.5,
-    "lat": 52.7,
-    "label": "Roscrea",
-    "span": 8,
-    "highlight": [
-     "Ireland"
-    ]
-   },
-   "published": "2026-12-30T07:08:00Z",
-   "updated": "2026-12-30T07:08:00Z"
-  },
-  {
    "id": "lagos-seyi-vibez-concert-three-dead",
    "region": "africa",
    "where": "Nigeria",
@@ -3703,6 +3702,32 @@
   }
  ],
  "swiss": [
+  {
+   "id": "crans-montana-fire-chief-vocat-resigns",
+   "region": "home",
+   "where": "Valais",
+   "title": "Crans-Montana's fire chief resigns a year after the bar fire",
+   "text": "David Vocat, who led the first rescue at the Le Constellation bar where 41 people died, announced on Wednesday 30 December that he will leave at the end of March; he is on sick leave. Swiss-French media link the move to strained relations with the commune, which reportedly barred him from speaking publicly around the anniversary.",
+   "links": [
+    {
+     "outlet": "Blick",
+     "url": "https://www.blick.ch/fr/suisse/romande/le-chef-des-pompiers-de-crans-montana-demissionne-un-an-apres-le-drame/qf8c5c7",
+     "title": "Crans-Montana's fire chief resigns a year after the tragedy",
+     "lang": "French"
+    }
+   ],
+   "place": {
+    "lon": 7.48,
+    "lat": 46.31,
+    "label": "Crans-Montana",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2026-12-31T20:07:00Z",
+   "updated": "2026-12-31T20:07:00Z"
+  },
   {
    "id": "magic-pass-cyberattack-customer-data",
    "region": "home",
@@ -4223,6 +4248,32 @@
   }
  ],
  "colombia": [
+  {
+   "id": "miranda-cauca-drones-base-six-soldiers",
+   "region": "americas",
+   "where": "Cauca",
+   "title": "Explosive drones wound six soldiers at a base in Miranda, Cauca",
+   "text": "Armed men attacked an army base in Miranda on the morning of Thursday 31 December with drones that drop homemade mortars; the army says six soldiers were hurt, none seriously, and blames the Dagoberto Ramos dissident group. Indigenous authorities (Çxhab Wala Kiwe) say they have no count of civilian injuries and that fire at the drones raises the risk for nearby homes; two houses were hit by bullets.",
+   "links": [
+    {
+     "outlet": "El País (Cali)",
+     "url": "https://www.elpais.com.co/judicial/seis-soldados-heridos-dejan-ataques-con-drones-explosivos-contra-el-ejercito-en-miranda-cauca-3137.html",
+     "title": "Six soldiers wounded in explosive-drone attacks on the army in Miranda, Cauca",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -76.2,
+    "lat": 3.25,
+    "label": "Miranda, Cauca",
+    "span": 5,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2026-12-31T20:07:00Z",
+   "updated": "2026-12-31T20:07:00Z"
+  },
   {
    "id": "cali-ex-comptroller-ordonez-killed-zarzal",
    "region": "americas",
