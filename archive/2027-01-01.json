@@ -365,7 +365,439 @@
      "text": "On Wednesday 23 December Kenya declared its Ebola outbreak over, while Congo's has passed 13,000 confirmed cases."
     }
    ]
+  },
+  {
+   "id": "sudan-ethiopia-gallabat-declaration-of-war",
+   "region": "africa",
+   "score": 28,
+   "kicker": "Africa · Sudan and Ethiopia",
+   "status": "Day 7",
+   "title": "Drones kill an Al Jazeera cameraman in Sudan's Gedaref",
+   "whats_new": "A drone strike on a hotel in Gedaref killed Al Jazeera cameraman Eltayib Hassan, and Ethiopia accused Sudan's army of shelling Metema and said Eritrean troops are inside Sudan.",
+   "facts": [
+    "Drones struck the Al Rabwa hotel in Gedaref, eastern Sudan, near the Ethiopian border, and killed Al Jazeera cameraman Eltayib Hassan; the first drone hit his room and a second killed him as colleagues tried to carry him out. No one has claimed it. A military source told Al Jazeera that RSF drones crossed from Ethiopia on Wednesday 30 December and hit several sites in the city.",
+    "Ethiopia's foreign ministry called a British statement that the RSF attacked from Ethiopian soil \"one-sided\", and claimed that Eritrean brigades are deployed inside Sudan; it gave no evidence. Russia and China blocked a Security Council statement naming Ethiopia, Sudan Tribune reports."
+   ],
+   "contrast": [
+    {
+     "who": "Sudan's government",
+     "says": "Ethiopia lets the RSF attack from its soil: an act of aggression"
+    },
+    {
+     "who": "Ethiopia",
+     "says": "It plays no part, and Sudan's army and Eritrea are the ones escalating"
+    }
+   ],
+   "views": [
+    {
+     "who": "Sudanese government (via Sudan Tribune):",
+     "view": "Kamil Idris says Khartoum has \"conclusive evidence\" of attacks from Ethiopia and wants the Council to act openly, not behind closed doors.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322908",
+       "title": "Sudan prime minister urges open UN Security Council session on 'Ethiopia attacks'"
+      },
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322886",
+       "title": "Russia and China block UN statement naming Ethiopia in RSF attacks"
+      }
+     ]
+    },
+    {
+     "who": "Ethiopian government (foreign ministry, via Sudan Tribune):",
+     "view": "statements like London's \"only embolden\" Sudan's army; it says the TPLF's forces have also moved to the border.",
+     "links": [
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322936",
+       "title": "Ethiopia slams UK statement on Sudan border fighting as one-sided"
+      }
+     ]
+    },
+    {
+     "who": "Al Jazeera (Qatar, via The National):",
+     "view": "its correspondent calls it \"a focused attack\" on the crew's room; drones were still hitting the city.",
+     "links": [
+      {
+       "outlet": "The National",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-sudan/",
+       "title": "Al Jazeera cameraman killed in drone attack on hotel in Sudan"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 35.38,
+    "lat": 14.03,
+    "label": "Gedaref",
+    "span": 9,
+    "highlight": [
+     "Sudan",
+     "Ethiopia"
+    ],
+    "secondary": [
+     "Eritrea"
+    ],
+    "extra": [
+     {
+      "lon": 36.2,
+      "lat": 12.96,
+      "label": "Metema"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "date": "27 Dec",
+     "text": "Sudan calls Ethiopia an \"aggressor state\" and closes the border"
+    },
+    {
+     "date": "28 Dec",
+     "text": "Security Council meets behind closed doors"
+    },
+    {
+     "date": "29 Dec",
+     "text": "Arab League backs Sudan"
+    },
+    {
+     "date": "30 Dec",
+     "text": "Drones hit Gedaref; Ethiopia rejects London's statement"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-sudan/",
+     "title": "Al Jazeera cameraman killed in drone attack on hotel in Sudan"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322921",
+     "title": "RSF drones hit military, civilian sites in Sudan's Gedaref at dawn, sources say"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322936",
+     "title": "Ethiopia slams UK statement on Sudan border fighting as one-sided"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322886",
+     "title": "Russia and China block UN statement naming Ethiopia in RSF attacks"
+    }
+   ],
+   "published": "2026-12-26T21:08:00Z",
+   "updated": "2026-12-31T05:45:00Z",
+   "updates": [
+    {
+     "time": "2026-12-30T13:08:00Z",
+     "text": "On Tuesday 29 December the Arab League backed Sudan's complaint, and on Wednesday 30 December Ethiopia rejected it and accused Sudan's army of arming rebels."
+    },
+    {
+     "time": "2026-12-29T05:36:00Z",
+     "text": "On Monday 28 December the Security Council moved Sudan's complaint to closed consultations, Sudan's envoy protested, and the IOM said more than 6,000 people had fled Gallabat."
+    },
+    {
+     "time": "2026-12-28T05:35:00Z",
+     "text": "On Sunday 27 December Sudan's security council declared Ethiopia an \"aggressor state\", recalled its ambassador and closed the Gallabat–Metema crossing; Egypt said aggression against Sudan is aggression against Egypt."
+    },
+    {
+     "time": "2026-12-27T18:08:00Z",
+     "text": "On Sunday 27 December the UN migration agency said about 4,975 people have fled Gallabat as the army and the RSF fought there, a day after Sudan called Ethiopia's role a \"declaration of war\"."
+    },
+    {
+     "time": "2026-12-27T05:45:00Z",
+     "text": "On Saturday 26 December Sudan's foreign minister called the RSF attacks launched from Ethiopian soil a \"declaration of war\" by Ethiopia, which rejected responsibility and called for a ceasefire."
+    },
+    {
+     "time": "2026-12-26T21:08:00Z",
+     "text": "On Saturday 26 December Sudan's foreign minister called the RSF attacks launched from Ethiopian soil a \"declaration of war\" by Ethiopia, which rejected responsibility."
+    }
+   ]
+  },
+  {
+   "id": "unifil-mandate-ends-lebanon-withdrawal",
+   "region": "mena",
+   "score": 25,
+   "kicker": "Middle East · Lebanon",
+   "status": "Mandate ends 31 Dec",
+   "title": "UN peacekeeping mandate in Lebanon ends after 48 years",
+   "facts": [
+    "UNIFIL's mandate expires on Thursday 31 December, 48 years after the Security Council created it following Israel's 1978 invasion. A drawdown of up to a year begins; the United States, which pushed for the end, says every peacekeeper will leave by the end of 2027, and no replacement is planned. A residual force keeps demining and supporting the Lebanese army south of the Litani.",
+    "Guterres, whose own term ends the same day, called on Israel to leave all areas north of the Blue Line, where its troops hold a strip about 10 km deep, and on armed groups to disarm. UN peacekeeping chief Jean-Pierre Lacroix says the risk of a security vacuum \"is real\"."
+   ],
+   "views": [
+    {
+     "who": "Lebanese government and Hezbollah (via Libnanews):",
+     "view": "prime minister Nawaf Salam welcomed the drawdown resolution; Hezbollah and its ally Amal reject it.",
+     "links": [
+      {
+       "outlet": "Libnanews",
+       "url": "https://libnanews.com/revue-de-presse-du-30-decembre-2026-le-liban-entre-crise-politique-fin-de-mandat-de-la-finul-et-reveillon/",
+       "lang": "French",
+       "title": "Press review, 30 December: Lebanon between political crisis, the end of UNIFIL's mandate and New Year's Eve"
+      }
+     ]
+    },
+    {
+     "who": "Lebanese press (Ad Diyar, Annahar, via Libnanews):",
+     "view": "Ad Diyar says Washington is seeking a coalition to follow, with 7 of 15 invited states agreeing in principle; Annahar notes the top defence council has not met since March.",
+     "links": [
+      {
+       "outlet": "Libnanews",
+       "url": "https://libnanews.com/revue-de-presse-du-30-decembre-2026-le-liban-entre-crise-politique-fin-de-mandat-de-la-finul-et-reveillon/",
+       "lang": "French",
+       "title": "Press review, 30 December: Lebanon between political crisis, the end of UNIFIL's mandate and New Year's Eve"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 35.14,
+    "lat": 33.12,
+    "label": "Naqoura",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Israel",
+     "Syria"
+    ]
+   },
+   "stats": [
+    {
+     "value": "48",
+     "label": "years of UNIFIL in south Lebanon"
+    },
+    {
+     "value": "346",
+     "label": "peacekeepers killed since 1978"
+    },
+    {
+     "value": "~7,500",
+     "label": "troops from 45 countries"
+    }
+   ],
+   "image": {
+    "file": "../live/images/unifil-btr.jpg",
+    "caption": "An armoured vehicle of UNIFIL's Indonesian contingent at a parade in southern Lebanon (2020)",
+    "credit": "Indonesian Embassy in Beirut / Wikimedia Commons, public domain"
+   },
+   "links": [
+    {
+     "outlet": "Arab News (AP)",
+     "url": "https://www.arabnews.com/middle-east/un-chief-calls-for-israeli-withdrawal-from-lebanon-as-peacekeeping-mandate-expires-after-48-years-3018355",
+     "title": "UN chief calls for Israeli withdrawal from Lebanon as peacekeeping mandate expires after 48 years"
+    },
+    {
+     "outlet": "Libnanews",
+     "url": "https://libnanews.com/revue-de-presse-du-30-decembre-2026-le-liban-entre-crise-politique-fin-de-mandat-de-la-finul-et-reveillon/",
+     "lang": "French",
+     "title": "Press review, 30 December: Lebanon between political crisis, the end of UNIFIL's mandate and New Year's Eve"
+    },
+    {
+     "outlet": "Anadolu Agency (state)",
+     "url": "https://aa.com.tr/en/middle-east/unifil-outlines-tasks-for-2027-withdrawal-from-lebanon/4164583",
+     "title": "UNIFIL outlines tasks for 2027 withdrawal from Lebanon"
+    }
+   ],
+   "published": "2026-12-31T05:45:00Z",
+   "updated": "2026-12-31T05:45:00Z"
+  },
+  {
+   "id": "india-delimitation-commission-seats-redraw",
+   "region": "asia",
+   "score": 23,
+   "kicker": "Asia · India",
+   "status": "New",
+   "title": "India sets up a commission to redraw every parliamentary seat",
+   "facts": [
+    "India's law ministry on Wednesday 30 December set up a Delimitation Commission under the Delimitation Act 2026, chaired by retired Supreme Court judge Satish Chandra Sharma, with Chief Election Commissioner Gyanesh Kumar and each state's election commissioner as members, for two years. A constitutional amendment raises the ceiling on Lok Sabha seats from 550 to 850 and on state assemblies from 500 to 650. The first redraw adds 50% to every state's seats but freezes each state's share of the Lok Sabha until 2051, and it must come before one third of seats can be reserved for women.",
+    "The Supreme Court hears challenges to the act on 6 January; petitioners object to Justice Sharma because his son was standing counsel for the Election Commission."
+   ],
+   "views": [
+    {
+     "who": "Indian government (law minister, via Northeast Now):",
+     "view": "Arjun Ram Meghwal calls it another step towards the women's reservation law.",
+     "links": [
+      {
+       "outlet": "Northeast Now",
+       "url": "https://nenow.in/top-news/centre-constitutes-delimitation-commission-appoints-former-sc-judge-satish-chandra-sharma-as-chairperson.html",
+       "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson"
+      }
+     ]
+    },
+    {
+     "who": "Congress party (Northeast Now, LawChakra):",
+     "view": "Mallikarjun Kharge and Manish Tewari say the commission could be a \"rubber stamp\" for the executive, built to help the ruling party.",
+     "links": [
+      {
+       "outlet": "Northeast Now",
+       "url": "https://nenow.in/top-news/centre-constitutes-delimitation-commission-appoints-former-sc-judge-satish-chandra-sharma-as-chairperson.html",
+       "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson"
+      },
+      {
+       "outlet": "LawChakra",
+       "url": "https://lawchakra.in/legal-updates/delimitation-commission/",
+       "title": "Delimitation Commission constituted, Justice Satish Chandra Sharma named chairperson"
+      }
+     ]
+    },
+    {
+     "who": "Tamil Nadu Congress (via LawChakra):",
+     "view": "questions why the chief election commissioner and Justice Sharma hold these roles; southern states have long feared losing weight.",
+     "links": [
+      {
+       "outlet": "LawChakra",
+       "url": "https://lawchakra.in/legal-updates/delimitation-commission/",
+       "title": "Delimitation Commission constituted, Justice Satish Chandra Sharma named chairperson"
+      }
+     ]
+    }
+   ],
+   "place": {
+    "lon": 77.21,
+    "lat": 28.61,
+    "label": "New Delhi",
+    "span": 30,
+    "highlight": [
+     "India"
+    ]
+   },
+   "chart": {
+    "title": "Maximum Lok Sabha seats",
+    "bars": [
+     {
+      "label": "Before",
+      "value": 550
+     },
+     {
+      "label": "After amendment",
+      "value": 850,
+      "highlight": true
+     }
+    ],
+    "source": "Source: Constitution (107th Amendment) Act 2026, via Northeast Now"
+   },
+   "image": {
+    "file": "../live/images/lok-sabha.jpg",
+    "caption": "The Lok Sabha chamber in India's new Parliament building, New Delhi (2023)",
+    "credit": "Press Information Bureau, Government of India, GODL-India"
+   },
+   "links": [
+    {
+     "outlet": "Northeast Now",
+     "url": "https://nenow.in/top-news/centre-constitutes-delimitation-commission-appoints-former-sc-judge-satish-chandra-sharma-as-chairperson.html",
+     "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson"
+    },
+    {
+     "outlet": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/nation/centre-constitutes-delimitation-commission-under-2026-act-2018780",
+     "title": "Delimitation Commission formed to redraw LS, Assembly seats"
+    },
+    {
+     "outlet": "LawChakra",
+     "url": "https://lawchakra.in/legal-updates/delimitation-commission/",
+     "title": "Delimitation Commission constituted, Justice Satish Chandra Sharma named chairperson"
+    }
+   ],
+   "published": "2026-12-31T05:45:00Z",
+   "updated": "2026-12-31T05:45:00Z"
   }
  ],
- "missing": []
+ "missing": [
+  {
+   "id": "afghanistan-15-million-hunger-ipc",
+   "region": "asia",
+   "where": "Afghanistan",
+   "title": "15.7 million Afghans face crisis-level hunger this winter",
+   "text": "Data for Afghanistan, using WFP prices and the IPC scale, says 15.75 million people face crisis-level hunger or worse until April, in all 34 provinces; Daikundi (65%) is worst. A day's unskilled wage buys 9.4 kg of flour.",
+   "why": "More people than most of today's wars touch.",
+   "evidence": "Led Amu TV; absent from the international wires.",
+   "place": {
+    "lon": 66.0,
+    "lat": 33.9,
+    "label": "Daikundi",
+    "span": 14,
+    "highlight": [
+     "Afghanistan"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "Amu TV",
+     "url": "https://amu.tv/260100",
+     "title": "15.7 million Afghans face hunger in coming months, report says"
+    }
+   ],
+   "published": "2026-12-31T05:45:00Z",
+   "updated": "2026-12-31T05:45:00Z"
+  },
+  {
+   "id": "mozambique-niassa-6000-displaced",
+   "region": "africa",
+   "where": "Mozambique · Niassa",
+   "title": "Nearly 6,000 flee Niassa after the Christmas killings",
+   "text": "UN figures relayed by Lusa count almost 6,000 people displaced in Niassa after the Christmas beheadings, 4,785 of them in Nipepe, with no aid yet. Portugal added €250,000 in aid. The insurgency has killed more than 6,600 people since 2017.",
+   "why": "The insurgency is spreading beyond Cabo Delgado.",
+   "evidence": "Lusa and Observador only; little in English.",
+   "place": {
+    "lon": 36.6,
+    "lat": -13.4,
+    "label": "Nipepe",
+    "span": 9,
+    "highlight": [
+     "Mozambique"
+    ],
+    "secondary": [
+     "Malawi",
+     "Tanzania"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/30/portugal-reforca-ajuda-a-mocambique-em-100-000-euros-para-apoiar-vitimas-de-terrorismo/",
+     "lang": "Portuguese",
+     "title": "Portugal adds €100,000 in aid to Mozambique for victims of terrorism"
+    }
+   ],
+   "published": "2026-12-31T05:45:00Z",
+   "updated": "2026-12-31T05:45:00Z"
+  },
+  {
+   "id": "thailand-krabi-trafficking-rohingya-ransom",
+   "region": "asia",
+   "where": "Thailand · Krabi",
+   "title": "Thai police widen an island ransom-camp inquiry to 70 suspects",
+   "text": "Krabi police have 21 arrest warrants and over 70 suspects after 240 people, many Bangladeshi and Rohingya, were found held for ransom on islands; one boat is linked to the 2015 trafficking scandal.",
+   "why": "It echoes the 2015 jungle-camp graves.",
+   "evidence": "Led Khaosod and the Bangkok Post; no wire coverage.",
+   "place": {
+    "lon": 99.2,
+    "lat": 7.9,
+    "label": "Krabi",
+    "span": 9,
+    "highlight": [
+     "Thailand"
+    ],
+    "secondary": [
+     "Myanmar",
+     "Malaysia"
+    ]
+   },
+   "links": [
+    {
+     "outlet": "ASEAN NOW (Khaosod)",
+     "url": "https://aseannow.com/thailand-news/krabi-trafficking-warrants-rise-to-21-as-probe-widens-to-70-r5929",
+     "title": "Krabi trafficking warrants rise to 21 as probe widens to 70"
+    }
+   ],
+   "published": "2026-12-31T05:45:00Z",
+   "updated": "2026-12-31T05:45:00Z"
+  }
+ ]
 }

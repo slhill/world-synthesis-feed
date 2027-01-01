@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-01",
-  "updated": "2027-01-01T16:07:00Z"
+  "updated": "2027-01-01T22:07:00Z"
  },
  "stories": [
   {
@@ -856,276 +856,6 @@
    "updated": "2027-01-01T03:30:00Z"
   },
   {
-   "id": "sudan-ethiopia-gallabat-declaration-of-war",
-   "region": "africa",
-   "score": 28,
-   "kicker": "Africa · Sudan and Ethiopia",
-   "status": "Day 7",
-   "title": "Drones kill an Al Jazeera cameraman in Sudan's Gedaref",
-   "whats_new": "A drone strike on a hotel in Gedaref killed Al Jazeera cameraman Eltayib Hassan, and Ethiopia accused Sudan's army of shelling Metema and said Eritrean troops are inside Sudan.",
-   "facts": [
-    "Drones struck the Al Rabwa hotel in Gedaref, eastern Sudan, near the Ethiopian border, and killed Al Jazeera cameraman Eltayib Hassan; the first drone hit his room and a second killed him as colleagues tried to carry him out. No one has claimed it. A military source told Al Jazeera that RSF drones crossed from Ethiopia on Wednesday 30 December and hit several sites in the city.",
-    "Ethiopia's foreign ministry called a British statement that the RSF attacked from Ethiopian soil \"one-sided\", and claimed that Eritrean brigades are deployed inside Sudan; it gave no evidence. Russia and China blocked a Security Council statement naming Ethiopia, Sudan Tribune reports."
-   ],
-   "contrast": [
-    {
-     "who": "Sudan's government",
-     "says": "Ethiopia lets the RSF attack from its soil: an act of aggression"
-    },
-    {
-     "who": "Ethiopia",
-     "says": "It plays no part, and Sudan's army and Eritrea are the ones escalating"
-    }
-   ],
-   "views": [
-    {
-     "who": "Sudanese government (via Sudan Tribune):",
-     "view": "Kamil Idris says Khartoum has \"conclusive evidence\" of attacks from Ethiopia and wants the Council to act openly, not behind closed doors.",
-     "links": [
-      {
-       "outlet": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322908",
-       "title": "Sudan prime minister urges open UN Security Council session on 'Ethiopia attacks'"
-      },
-      {
-       "outlet": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322886",
-       "title": "Russia and China block UN statement naming Ethiopia in RSF attacks"
-      }
-     ]
-    },
-    {
-     "who": "Ethiopian government (foreign ministry, via Sudan Tribune):",
-     "view": "statements like London's \"only embolden\" Sudan's army; it says the TPLF's forces have also moved to the border.",
-     "links": [
-      {
-       "outlet": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322936",
-       "title": "Ethiopia slams UK statement on Sudan border fighting as one-sided"
-      }
-     ]
-    },
-    {
-     "who": "Al Jazeera (Qatar, via The National):",
-     "view": "its correspondent calls it \"a focused attack\" on the crew's room; drones were still hitting the city.",
-     "links": [
-      {
-       "outlet": "The National",
-       "url": "https://www.thenationalnews.com/news/mena/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-sudan/",
-       "title": "Al Jazeera cameraman killed in drone attack on hotel in Sudan"
-      }
-     ]
-    }
-   ],
-   "place": {
-    "lon": 35.38,
-    "lat": 14.03,
-    "label": "Gedaref",
-    "span": 9,
-    "highlight": [
-     "Sudan",
-     "Ethiopia"
-    ],
-    "secondary": [
-     "Eritrea"
-    ],
-    "extra": [
-     {
-      "lon": 36.2,
-      "lat": 12.96,
-      "label": "Metema"
-     }
-    ]
-   },
-   "timeline": [
-    {
-     "date": "27 Dec",
-     "text": "Sudan calls Ethiopia an \"aggressor state\" and closes the border"
-    },
-    {
-     "date": "28 Dec",
-     "text": "Security Council meets behind closed doors"
-    },
-    {
-     "date": "29 Dec",
-     "text": "Arab League backs Sudan"
-    },
-    {
-     "date": "30 Dec",
-     "text": "Drones hit Gedaref; Ethiopia rejects London's statement"
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-sudan/",
-     "title": "Al Jazeera cameraman killed in drone attack on hotel in Sudan"
-    },
-    {
-     "outlet": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322921",
-     "title": "RSF drones hit military, civilian sites in Sudan's Gedaref at dawn, sources say"
-    },
-    {
-     "outlet": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322936",
-     "title": "Ethiopia slams UK statement on Sudan border fighting as one-sided"
-    },
-    {
-     "outlet": "Sudan Tribune",
-     "url": "https://sudantribune.com/article/322886",
-     "title": "Russia and China block UN statement naming Ethiopia in RSF attacks"
-    }
-   ],
-   "published": "2026-12-26T21:08:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "updates": [
-    {
-     "time": "2026-12-30T13:08:00Z",
-     "text": "On Tuesday 29 December the Arab League backed Sudan's complaint, and on Wednesday 30 December Ethiopia rejected it and accused Sudan's army of arming rebels."
-    },
-    {
-     "time": "2026-12-29T05:36:00Z",
-     "text": "On Monday 28 December the Security Council moved Sudan's complaint to closed consultations, Sudan's envoy protested, and the IOM said more than 6,000 people had fled Gallabat."
-    },
-    {
-     "time": "2026-12-28T05:35:00Z",
-     "text": "On Sunday 27 December Sudan's security council declared Ethiopia an \"aggressor state\", recalled its ambassador and closed the Gallabat–Metema crossing; Egypt said aggression against Sudan is aggression against Egypt."
-    },
-    {
-     "time": "2026-12-27T18:08:00Z",
-     "text": "On Sunday 27 December the UN migration agency said about 4,975 people have fled Gallabat as the army and the RSF fought there, a day after Sudan called Ethiopia's role a \"declaration of war\"."
-    },
-    {
-     "time": "2026-12-27T05:45:00Z",
-     "text": "On Saturday 26 December Sudan's foreign minister called the RSF attacks launched from Ethiopian soil a \"declaration of war\" by Ethiopia, which rejected responsibility and called for a ceasefire."
-    },
-    {
-     "time": "2026-12-26T21:08:00Z",
-     "text": "On Saturday 26 December Sudan's foreign minister called the RSF attacks launched from Ethiopian soil a \"declaration of war\" by Ethiopia, which rejected responsibility."
-    }
-   ]
-  },
-  {
-   "id": "unifil-mandate-ends-lebanon-withdrawal",
-   "region": "mena",
-   "score": 25,
-   "kicker": "Middle East · Lebanon",
-   "status": "Mandate ends 31 Dec",
-   "title": "UN peacekeeping mandate in Lebanon ends after 48 years",
-   "facts": [
-    "UNIFIL's mandate expires on Thursday 31 December, 48 years after the Security Council created it following Israel's 1978 invasion. A drawdown of up to a year begins; the United States, which pushed for the end, says every peacekeeper will leave by the end of 2027, and no replacement is planned. A residual force keeps demining and supporting the Lebanese army south of the Litani.",
-    "Guterres, whose own term ends the same day, called on Israel to leave all areas north of the Blue Line, where its troops hold a strip about 10 km deep, and on armed groups to disarm. UN peacekeeping chief Jean-Pierre Lacroix says the risk of a security vacuum \"is real\"."
-   ],
-   "views": [
-    {
-     "who": "Lebanese government and Hezbollah (via Libnanews):",
-     "view": "prime minister Nawaf Salam welcomed the drawdown resolution; Hezbollah and its ally Amal reject it.",
-     "links": [
-      {
-       "outlet": "Libnanews",
-       "url": "https://libnanews.com/revue-de-presse-du-30-decembre-2026-le-liban-entre-crise-politique-fin-de-mandat-de-la-finul-et-reveillon/",
-       "lang": "French",
-       "title": "Press review, 30 December: Lebanon between political crisis, the end of UNIFIL's mandate and New Year's Eve"
-      }
-     ]
-    },
-    {
-     "who": "Lebanese press (Ad Diyar, Annahar, via Libnanews):",
-     "view": "Ad Diyar says Washington is seeking a coalition to follow, with 7 of 15 invited states agreeing in principle; Annahar notes the top defence council has not met since March.",
-     "links": [
-      {
-       "outlet": "Libnanews",
-       "url": "https://libnanews.com/revue-de-presse-du-30-decembre-2026-le-liban-entre-crise-politique-fin-de-mandat-de-la-finul-et-reveillon/",
-       "lang": "French",
-       "title": "Press review, 30 December: Lebanon between political crisis, the end of UNIFIL's mandate and New Year's Eve"
-      }
-     ]
-    }
-   ],
-   "place": {
-    "lon": 35.14,
-    "lat": 33.12,
-    "label": "Naqoura",
-    "span": 6,
-    "highlight": [
-     "Lebanon"
-    ],
-    "secondary": [
-     "Israel",
-     "Syria"
-    ]
-   },
-   "stats": [
-    {
-     "value": "48",
-     "label": "years of UNIFIL in south Lebanon"
-    },
-    {
-     "value": "346",
-     "label": "peacekeepers killed since 1978"
-    },
-    {
-     "value": "~7,500",
-     "label": "troops from 45 countries"
-    }
-   ],
-   "image": {
-    "file": "images/unifil-btr.jpg",
-    "caption": "An armoured vehicle of UNIFIL's Indonesian contingent at a parade in southern Lebanon (2020)",
-    "credit": "Indonesian Embassy in Beirut / Wikimedia Commons, public domain"
-   },
-   "links": [
-    {
-     "outlet": "Arab News (AP)",
-     "url": "https://www.arabnews.com/middle-east/un-chief-calls-for-israeli-withdrawal-from-lebanon-as-peacekeeping-mandate-expires-after-48-years-3018355",
-     "title": "UN chief calls for Israeli withdrawal from Lebanon as peacekeeping mandate expires after 48 years"
-    },
-    {
-     "outlet": "Libnanews",
-     "url": "https://libnanews.com/revue-de-presse-du-30-decembre-2026-le-liban-entre-crise-politique-fin-de-mandat-de-la-finul-et-reveillon/",
-     "lang": "French",
-     "title": "Press review, 30 December: Lebanon between political crisis, the end of UNIFIL's mandate and New Year's Eve"
-    },
-    {
-     "outlet": "Anadolu Agency (state)",
-     "url": "https://aa.com.tr/en/middle-east/unifil-outlines-tasks-for-2027-withdrawal-from-lebanon/4164583",
-     "title": "UNIFIL outlines tasks for 2027 withdrawal from Lebanon"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
-  },
-  {
-   "id": "stradbroke-island-weather-walker-baz",
-   "kind": "life",
-   "region": "oceania",
-   "kicker": "Australia · Queensland",
-   "title": "The man who walks up the hill to read the weather",
-   "facts": [
-    "At nine every morning Barry Brown, known as Baz, sets off up the path to Point Lookout, on an island off Brisbane, to read the weather.",
-    "A white box holds the thermometers, with the night's lowest and highest readings. Next comes the rain gauge, \"probably the most important one\", and then a climb to judge the visibility and the swell. Kangaroos and ospreys turn up along the way. By ten he has sent his figures to the Bureau of Meteorology. The last observer on North Stradbroke Island, or Minjerribah, retired five years ago and asked on local social media for a volunteer. Brown is one of 170 across Australia who still do this daily, for a small wage. \"In any weather, I've got to go up and do the weather,\" he told ABC News. \"I'm a real data guy.\""
-   ],
-   "links": [
-    {
-     "outlet": "ABC News",
-     "url": "https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836",
-     "title": "Baz's workday in paradise is over by 10am, but he never gets a day off"
-    }
-   ],
-   "place": {
-    "lon": 153.54,
-    "lat": -27.43,
-    "label": "Point Lookout",
-    "span": 14,
-    "highlight": [
-     "Australia"
-    ]
-   },
-   "published": "2027-01-01T03:30:00Z",
-   "updated": "2027-01-01T03:30:00Z"
-  },
-  {
    "id": "trump-liberate-cuba-us-military-buildup",
    "region": "americas",
    "score": 24,
@@ -1398,140 +1128,33 @@
    ]
   },
   {
-   "id": "quilombo-santa-rosa-kitchen-water-lemons",
+   "id": "stradbroke-island-weather-walker-baz",
    "kind": "life",
-   "region": "americas",
-   "kicker": "South America · Brazil",
-   "title": "Lemon trees watered from the kitchen sink",
+   "region": "oceania",
+   "kicker": "Australia · Queensland",
+   "title": "The man who walks up the hill to read the weather",
    "facts": [
-    "Edilene Monteiro switches on a pump, and water from her kitchen, bathroom and laundry runs out to her fruit trees in Brazil's dry north-east.",
-    "She grew up short of water in Quilombo Santa Rosa, an Afro-Brazilian community in Paraíba state. Once they walked two kilometres to a farmer's reservoir, and he refused them. \"That's why I'm in this fight,\" she told the BBC. Hers is one of nine families testing the system, installed two years ago and developed with a government research institute. One buried tank traps the kitchen grease; gravel, bacteria and sand clean the rest. Nobody may drink it, but it is fit for crops and animals. She no longer carries buckets. \"Many think it's ridiculous,\" she said, \"but for me it's a victory to have lemons, guavas, tamarinds.\" At weekends her porch is a restaurant."
+    "At nine every morning Barry Brown, known as Baz, sets off up the path to Point Lookout, on an island off Brisbane, to read the weather.",
+    "A white box holds the thermometers, with the night's lowest and highest readings. Next comes the rain gauge, \"probably the most important one\", and then a climb to judge the visibility and the swell. Kangaroos and ospreys turn up along the way. By ten he has sent his figures to the Bureau of Meteorology. The last observer on North Stradbroke Island, or Minjerribah, retired five years ago and asked on local social media for a volunteer. Brown is one of 170 across Australia who still do this daily, for a small wage. \"In any weather, I've got to go up and do the weather,\" he told ABC News. \"I'm a real data guy.\""
    ],
    "links": [
     {
-     "outlet": "BBC News Mundo (via Yahoo)",
-     "url": "https://es-us.noticias.yahoo.com/agua-gris-pueblo-usando-evitar-175959122.html",
-     "lang": "Spanish",
-     "title": "What grey water is and how one community uses it to escape the worst of drought"
-    },
-    {
-     "outlet": "BBC News Mundo (via Acento)",
-     "url": "https://acento.com.do/bbc-news-mundo/que-es-el-agua-gris-y-como-un-pueblo-la-esta-usando-para-evitar-los-peores-efectos-de-la-sequia-9817348.html",
-     "lang": "Spanish",
-     "title": "What grey water is and how one community uses it to escape the worst of drought"
+     "outlet": "ABC News",
+     "url": "https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836",
+     "title": "Baz's workday in paradise is over by 10am, but he never gets a day off"
     }
    ],
    "place": {
-    "lon": -36.5,
-    "lat": -7.2,
-    "label": "Paraíba",
-    "span": 16,
+    "lon": 153.54,
+    "lat": -27.43,
+    "label": "Point Lookout",
+    "span": 14,
     "highlight": [
-     "Brazil"
+     "Australia"
     ]
    },
    "published": "2027-01-01T03:30:00Z",
    "updated": "2027-01-01T03:30:00Z"
-  },
-  {
-   "id": "india-delimitation-commission-seats-redraw",
-   "region": "asia",
-   "score": 23,
-   "kicker": "Asia · India",
-   "status": "New",
-   "title": "India sets up a commission to redraw every parliamentary seat",
-   "facts": [
-    "India's law ministry on Wednesday 30 December set up a Delimitation Commission under the Delimitation Act 2026, chaired by retired Supreme Court judge Satish Chandra Sharma, with Chief Election Commissioner Gyanesh Kumar and each state's election commissioner as members, for two years. A constitutional amendment raises the ceiling on Lok Sabha seats from 550 to 850 and on state assemblies from 500 to 650. The first redraw adds 50% to every state's seats but freezes each state's share of the Lok Sabha until 2051, and it must come before one third of seats can be reserved for women.",
-    "The Supreme Court hears challenges to the act on 6 January; petitioners object to Justice Sharma because his son was standing counsel for the Election Commission."
-   ],
-   "views": [
-    {
-     "who": "Indian government (law minister, via Northeast Now):",
-     "view": "Arjun Ram Meghwal calls it another step towards the women's reservation law.",
-     "links": [
-      {
-       "outlet": "Northeast Now",
-       "url": "https://nenow.in/top-news/centre-constitutes-delimitation-commission-appoints-former-sc-judge-satish-chandra-sharma-as-chairperson.html",
-       "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson"
-      }
-     ]
-    },
-    {
-     "who": "Congress party (Northeast Now, LawChakra):",
-     "view": "Mallikarjun Kharge and Manish Tewari say the commission could be a \"rubber stamp\" for the executive, built to help the ruling party.",
-     "links": [
-      {
-       "outlet": "Northeast Now",
-       "url": "https://nenow.in/top-news/centre-constitutes-delimitation-commission-appoints-former-sc-judge-satish-chandra-sharma-as-chairperson.html",
-       "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson"
-      },
-      {
-       "outlet": "LawChakra",
-       "url": "https://lawchakra.in/legal-updates/delimitation-commission/",
-       "title": "Delimitation Commission constituted, Justice Satish Chandra Sharma named chairperson"
-      }
-     ]
-    },
-    {
-     "who": "Tamil Nadu Congress (via LawChakra):",
-     "view": "questions why the chief election commissioner and Justice Sharma hold these roles; southern states have long feared losing weight.",
-     "links": [
-      {
-       "outlet": "LawChakra",
-       "url": "https://lawchakra.in/legal-updates/delimitation-commission/",
-       "title": "Delimitation Commission constituted, Justice Satish Chandra Sharma named chairperson"
-      }
-     ]
-    }
-   ],
-   "place": {
-    "lon": 77.21,
-    "lat": 28.61,
-    "label": "New Delhi",
-    "span": 30,
-    "highlight": [
-     "India"
-    ]
-   },
-   "chart": {
-    "title": "Maximum Lok Sabha seats",
-    "bars": [
-     {
-      "label": "Before",
-      "value": 550
-     },
-     {
-      "label": "After amendment",
-      "value": 850,
-      "highlight": true
-     }
-    ],
-    "source": "Source: Constitution (107th Amendment) Act 2026, via Northeast Now"
-   },
-   "image": {
-    "file": "images/lok-sabha.jpg",
-    "caption": "The Lok Sabha chamber in India's new Parliament building, New Delhi (2023)",
-    "credit": "Press Information Bureau, Government of India, GODL-India"
-   },
-   "links": [
-    {
-     "outlet": "Northeast Now",
-     "url": "https://nenow.in/top-news/centre-constitutes-delimitation-commission-appoints-former-sc-judge-satish-chandra-sharma-as-chairperson.html",
-     "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson"
-    },
-    {
-     "outlet": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/nation/centre-constitutes-delimitation-commission-under-2026-act-2018780",
-     "title": "Delimitation Commission formed to redraw LS, Assembly seats"
-    },
-    {
-     "outlet": "LawChakra",
-     "url": "https://lawchakra.in/legal-updates/delimitation-commission/",
-     "title": "Delimitation Commission constituted, Justice Satish Chandra Sharma named chairperson"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
   },
   {
    "id": "pakistan-deadliest-year-crss-3801",
@@ -1669,53 +1292,6 @@
    "whats_new": "On Thursday 31 December, Pakistan's army said 18 soldiers were killed in an attack on a post near Noshki, Balochistan, and 45 militants died in operations in two provinces."
   },
   {
-   "id": "los-bronces-leaks-stopped-mine-shut",
-   "kind": "followup",
-   "followup_of": "los-bronces-acid-leaks-mapocho-santiago-water",
-   "region": "americas",
-   "kicker": "Americas · Chile",
-   "title": "Chile says the Los Bronces acid leaks have stopped; the mine stays shut",
-   "facts": [
-    "On Thursday 31 December Chile's mining minister, Daniel Mas, said no acid is now leaking from the Los Bronces copper mine, above Santiago.",
-    "From late November, acidic liquid from the Anglo American mine ran into a stream feeding the Mapocho river. Mas says tap water is safe and has not been rationed. The health alert and farm emergency remain, and the mine is stopped until mid-January. Sixteen of 22 required works are done. Anglo American has set aside $100 million for those affected. Swans, ducks and fish died in a golf-club lagoon; tests found a trace of bird flu, but the cause is not settled."
-   ],
-   "links": [
-    {
-     "outlet": "Diario Financiero",
-     "url": "https://www.df.cl/economia-y-politica/pais/mas-insiste-en-que-la-emergencia-ambiental-por-los-bronces-esta-controlada",
-     "lang": "Spanish",
-     "title": "Minister insists the Los Bronces emergency is under control, but alerts stay"
-    },
-    {
-     "outlet": "CNN Chile",
-     "url": "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/",
-     "lang": "Spanish",
-     "title": "Government says no new leaks at Los Bronces and reports signs of bird flu in golf-club birds"
-    },
-    {
-     "outlet": "Minería & Energía",
-     "url": "https://mineriaenergia.com/anglo-american-destina-us-100-millones-a-afectados-por-los-bronces/",
-     "lang": "Spanish",
-     "title": "Anglo American sets aside US$100 million for those affected by Los Bronces"
-    }
-   ],
-   "place": {
-    "lon": -70.29,
-    "lat": -33.15,
-    "label": "Los Bronces mine",
-    "span": 8,
-    "highlight": [
-     "Chile"
-    ],
-    "secondary": [
-     "Argentina"
-    ]
-   },
-   "published": "2027-01-01T03:30:00Z",
-   "updated": "2027-01-01T03:30:00Z",
-   "no_photo": "The one free photo found could not be confirmed as showing the mine."
-  },
-  {
    "id": "hungary-roma-girl-shot-zalaszentbalazs",
    "region": "europe",
    "score": 22,
@@ -1786,6 +1362,89 @@
    "no_photo": "A village with no photo of the exact place; none shown out of respect for the victim.",
    "published": "2026-12-31T14:07:00Z",
    "updated": "2026-12-31T14:07:00Z"
+  },
+  {
+   "id": "quilombo-santa-rosa-kitchen-water-lemons",
+   "kind": "life",
+   "region": "americas",
+   "kicker": "South America · Brazil",
+   "title": "Lemon trees watered from the kitchen sink",
+   "facts": [
+    "Edilene Monteiro switches on a pump, and water from her kitchen, bathroom and laundry runs out to her fruit trees in Brazil's dry north-east.",
+    "She grew up short of water in Quilombo Santa Rosa, an Afro-Brazilian community in Paraíba state. Once they walked two kilometres to a farmer's reservoir, and he refused them. \"That's why I'm in this fight,\" she told the BBC. Hers is one of nine families testing the system, installed two years ago and developed with a government research institute. One buried tank traps the kitchen grease; gravel, bacteria and sand clean the rest. Nobody may drink it, but it is fit for crops and animals. She no longer carries buckets. \"Many think it's ridiculous,\" she said, \"but for me it's a victory to have lemons, guavas, tamarinds.\" At weekends her porch is a restaurant."
+   ],
+   "links": [
+    {
+     "outlet": "BBC News Mundo (via Yahoo)",
+     "url": "https://es-us.noticias.yahoo.com/agua-gris-pueblo-usando-evitar-175959122.html",
+     "lang": "Spanish",
+     "title": "What grey water is and how one community uses it to escape the worst of drought"
+    },
+    {
+     "outlet": "BBC News Mundo (via Acento)",
+     "url": "https://acento.com.do/bbc-news-mundo/que-es-el-agua-gris-y-como-un-pueblo-la-esta-usando-para-evitar-los-peores-efectos-de-la-sequia-9817348.html",
+     "lang": "Spanish",
+     "title": "What grey water is and how one community uses it to escape the worst of drought"
+    }
+   ],
+   "place": {
+    "lon": -36.5,
+    "lat": -7.2,
+    "label": "Paraíba",
+    "span": 16,
+    "highlight": [
+     "Brazil"
+    ]
+   },
+   "published": "2027-01-01T03:30:00Z",
+   "updated": "2027-01-01T03:30:00Z"
+  },
+  {
+   "id": "los-bronces-leaks-stopped-mine-shut",
+   "kind": "followup",
+   "followup_of": "los-bronces-acid-leaks-mapocho-santiago-water",
+   "region": "americas",
+   "kicker": "Americas · Chile",
+   "title": "Chile says the Los Bronces acid leaks have stopped; the mine stays shut",
+   "facts": [
+    "On Thursday 31 December Chile's mining minister, Daniel Mas, said no acid is now leaking from the Los Bronces copper mine, above Santiago.",
+    "From late November, acidic liquid from the Anglo American mine ran into a stream feeding the Mapocho river. Mas says tap water is safe and has not been rationed. The health alert and farm emergency remain, and the mine is stopped until mid-January. Sixteen of 22 required works are done. Anglo American has set aside $100 million for those affected. Swans, ducks and fish died in a golf-club lagoon; tests found a trace of bird flu, but the cause is not settled."
+   ],
+   "links": [
+    {
+     "outlet": "Diario Financiero",
+     "url": "https://www.df.cl/economia-y-politica/pais/mas-insiste-en-que-la-emergencia-ambiental-por-los-bronces-esta-controlada",
+     "lang": "Spanish",
+     "title": "Minister insists the Los Bronces emergency is under control, but alerts stay"
+    },
+    {
+     "outlet": "CNN Chile",
+     "url": "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/",
+     "lang": "Spanish",
+     "title": "Government says no new leaks at Los Bronces and reports signs of bird flu in golf-club birds"
+    },
+    {
+     "outlet": "Minería & Energía",
+     "url": "https://mineriaenergia.com/anglo-american-destina-us-100-millones-a-afectados-por-los-bronces/",
+     "lang": "Spanish",
+     "title": "Anglo American sets aside US$100 million for those affected by Los Bronces"
+    }
+   ],
+   "place": {
+    "lon": -70.29,
+    "lat": -33.15,
+    "label": "Los Bronces mine",
+    "span": 8,
+    "highlight": [
+     "Chile"
+    ],
+    "secondary": [
+     "Argentina"
+    ]
+   },
+   "published": "2027-01-01T03:30:00Z",
+   "updated": "2027-01-01T03:30:00Z",
+   "no_photo": "The one free photo found could not be confirmed as showing the mine."
   },
   {
    "id": "ghana-radio-reporter-screen-reader",
@@ -1995,96 +1654,6 @@
    },
    "published": "2027-01-01T06:00:00Z",
    "updated": "2027-01-01T06:00:00Z"
-  },
-  {
-   "id": "afghanistan-15-million-hunger-ipc",
-   "region": "asia",
-   "where": "Afghanistan",
-   "title": "15.7 million Afghans face crisis-level hunger this winter",
-   "text": "Data for Afghanistan, using WFP prices and the IPC scale, says 15.75 million people face crisis-level hunger or worse until April, in all 34 provinces; Daikundi (65%) is worst. A day's unskilled wage buys 9.4 kg of flour.",
-   "why": "More people than most of today's wars touch.",
-   "evidence": "Led Amu TV; absent from the international wires.",
-   "place": {
-    "lon": 66.0,
-    "lat": 33.9,
-    "label": "Daikundi",
-    "span": 14,
-    "highlight": [
-     "Afghanistan"
-    ]
-   },
-   "links": [
-    {
-     "outlet": "Amu TV",
-     "url": "https://amu.tv/260100",
-     "title": "15.7 million Afghans face hunger in coming months, report says"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
-  },
-  {
-   "id": "mozambique-niassa-6000-displaced",
-   "region": "africa",
-   "where": "Mozambique · Niassa",
-   "title": "Nearly 6,000 flee Niassa after the Christmas killings",
-   "text": "UN figures relayed by Lusa count almost 6,000 people displaced in Niassa after the Christmas beheadings, 4,785 of them in Nipepe, with no aid yet. Portugal added €250,000 in aid. The insurgency has killed more than 6,600 people since 2017.",
-   "why": "The insurgency is spreading beyond Cabo Delgado.",
-   "evidence": "Lusa and Observador only; little in English.",
-   "place": {
-    "lon": 36.6,
-    "lat": -13.4,
-    "label": "Nipepe",
-    "span": 9,
-    "highlight": [
-     "Mozambique"
-    ],
-    "secondary": [
-     "Malawi",
-     "Tanzania"
-    ]
-   },
-   "links": [
-    {
-     "outlet": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/30/portugal-reforca-ajuda-a-mocambique-em-100-000-euros-para-apoiar-vitimas-de-terrorismo/",
-     "lang": "Portuguese",
-     "title": "Portugal adds €100,000 in aid to Mozambique for victims of terrorism"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
-  },
-  {
-   "id": "thailand-krabi-trafficking-rohingya-ransom",
-   "region": "asia",
-   "where": "Thailand · Krabi",
-   "title": "Thai police widen an island ransom-camp inquiry to 70 suspects",
-   "text": "Krabi police have 21 arrest warrants and over 70 suspects after 240 people, many Bangladeshi and Rohingya, were found held for ransom on islands; one boat is linked to the 2015 trafficking scandal.",
-   "why": "It echoes the 2015 jungle-camp graves.",
-   "evidence": "Led Khaosod and the Bangkok Post; no wire coverage.",
-   "place": {
-    "lon": 99.2,
-    "lat": 7.9,
-    "label": "Krabi",
-    "span": 9,
-    "highlight": [
-     "Thailand"
-    ],
-    "secondary": [
-     "Myanmar",
-     "Malaysia"
-    ]
-   },
-   "links": [
-    {
-     "outlet": "ASEAN NOW (Khaosod)",
-     "url": "https://aseannow.com/thailand-news/krabi-trafficking-warrants-rise-to-21-as-probe-widens-to-70-r5929",
-     "title": "Krabi trafficking warrants rise to 21 as probe widens to 70"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z"
   }
  ],
  "business": [
@@ -2308,223 +1877,6 @@
     "span": 14,
     "highlight": [
      "Philippines"
-    ]
-   }
-  },
-  {
-   "id": "oil-jumps-houthi-riyadh-tower-year-end",
-   "region": "world",
-   "field": "Commodities",
-   "where": "Global",
-   "title": "Oil jumps 3.6% on the Houthi threat to Riyadh",
-   "text": "Brent rose 3.6% to $87.37 and WTI 3.7% to $79.15 in Asia on Thursday, the last session of 2026, after the Houthi threat to Riyadh and a strike on a tanker at Jizan; both had fallen about 3% on Wednesday on a surprise rise in US crude stocks. Brent ends the year up about 44%.",
-   "stats": [
-    {
-     "value": "$87.37",
-     "label": "Brent, Thu in Asia"
-    },
-    {
-     "value": "+44%",
-     "label": "Brent in 2026"
-    }
-   ],
-   "links": [
-    {
-     "outlet": "The National",
-     "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/",
-     "title": "Oil rises after Houthi threat to Riyadh tower on final trading day of 2026"
-    },
-    {
-     "outlet": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40456135/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh",
-     "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 46.7,
-    "lat": 24.7,
-    "label": "Riyadh",
-    "span": 12,
-    "highlight": [
-     "Saudi Arabia"
-    ]
-   },
-   "connection": {
-    "words": "the Houthi threat to Riyadh",
-    "note": "Oil rose more than 3% after the Houthis threatened a Riyadh tower, The National reports. Part of the gain made up for a fall the day before.",
-    "to": [
-     "yemen-saudi-strikes-ras-isa-houthi-taiz-siege"
-    ],
-    "links": [
-     {
-      "outlet": "The National",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/",
-      "title": "Oil rises after Houthi threat to Riyadh tower on final trading day of 2026"
-     }
-    ]
-   }
-  },
-  {
-   "id": "trump-signs-chinese-car-ban-2042",
-   "region": "americas",
-   "field": "Trade",
-   "where": "United States",
-   "title": "Trump signs law keeping Chinese cars out of the US until at least 2042",
-   "text": "President Donald Trump signed the Connected Vehicle Security Act on Wednesday 30 December, turning a 2025 Commerce Department rule into law: vehicles tied to China are barred for at least 15 years, and the Commerce Department can extend the ban. US carmakers' lobby backed it; Beijing called it protectionist and had summoned GM and other US carmakers over the bill. Critics say it shuts out cheap electric cars.",
-   "links": [
-    {
-     "outlet": "WTVB (AP)",
-     "url": "https://wtvbam.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
-     "title": "Trump signs legislation to ban Chinese cars through at least 2042"
-    },
-    {
-     "outlet": "The Next Web",
-     "url": "https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress",
-     "title": "Congress passes a 15-year ban on Chinese cars, and Trump may sign Monday"
-    }
-   ],
-   "place": {
-    "lon": -98,
-    "lat": 39.5,
-    "label": "United States",
-    "span": 40,
-    "highlight": [
-     "United States of America"
-    ],
-    "secondary": [
-     "China"
-    ]
-   },
-   "published": "2026-12-31T06:08:00Z",
-   "updated": "2026-12-31T06:08:00Z"
-  },
-  {
-   "id": "fed-minutes-more-hikes-wall-street",
-   "region": "americas",
-   "field": "Central banks",
-   "where": "United States",
-   "title": "Fed minutes point to more rate rises",
-   "text": "Minutes of the Fed's December meeting show all members backed the rise to 4.00–4.25% and judged further increases likely, citing inflation from heavy AI investment. The S&P 500 fell 0.8% to 7,328, a third daily loss; the 10-year yield is 5.07%.",
-   "links": [
-    {
-     "outlet": "Babypips",
-     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30",
-     "title": "Daily financial and forex market recap, 30 December"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": -77.04,
-    "lat": 38.89,
-    "label": "Washington, D.C.",
-    "span": 30,
-    "highlight": [
-     "United States of America"
-    ]
-   }
-  },
-  {
-   "id": "woolworths-cyberattack-1-billion-sales",
-   "region": "oceania",
-   "field": "Companies",
-   "where": "Australia · New Zealand",
-   "title": "Woolworths puts its cyberattack losses at A$1 billion",
-   "text": "Australia's biggest supermarket group says sales from 8 to 30 December fell by about A$1 billion after attackers breached its systems; online shopping should return by late January.",
-   "chart": {
-    "title": "Sales lost to the attack, 8–30 Dec",
-    "unit": "m",
-    "bars": [
-     {
-      "label": "Australian Food",
-      "value": 860,
-      "highlight": true
-     },
-     {
-      "label": "NZ Food (NZ$)",
-      "value": 90
-     },
-     {
-      "label": "Big W",
-      "value": 80
-     }
-    ],
-    "source": "Source: Woolworths, via ABC; A$ millions unless stated"
-   },
-   "links": [
-    {
-     "outlet": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
-     "title": "Woolworths reveals cyber attack cost rises to $1 billion"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 151.2,
-    "lat": -33.87,
-    "label": "Sydney",
-    "span": 30,
-    "highlight": [
-     "Australia"
-    ],
-    "secondary": [
-     "New Zealand"
-    ]
-   }
-  },
-  {
-   "id": "bangladesh-inflation-below-8-rate-cut",
-   "region": "asia",
-   "field": "Emerging markets",
-   "where": "Bangladesh",
-   "title": "Bangladesh cuts rates as inflation dips below 8%",
-   "text": "Inflation has fallen below 8% for the first time in 52 months, and the central bank cuts its policy rate by half a point to 9% from 3 January, though growth is expected to reach 3.5% at best this fiscal year.",
-   "links": [
-    {
-     "outlet": "The Daily Star",
-     "url": "https://www.thedailystar.net/news/bangladesh/news/another-lean-year-ahead-4374106",
-     "title": "Another lean year ahead"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 90.41,
-    "lat": 23.81,
-    "label": "Dhaka",
-    "span": 8,
-    "highlight": [
-     "Bangladesh"
-    ]
-   }
-  },
-  {
-   "id": "smi-ends-2026-up-14-percent",
-   "region": "home",
-   "field": "Swiss markets",
-   "where": "Switzerland",
-   "title": "Swiss blue chips end 2026 up nearly 14%",
-   "text": "The SMI closed its last session of the year flat at 15,105.53, up 13.85% in 2026, below its record of 15,192.58 in November. Lombard Odier expects the Cuba strike to move markets little; ZKB says 2027 depends on whether rate expectations peaked in December.",
-   "links": [
-    {
-     "outlet": "finanzen.ch",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-schluss-smi-beendet-sehr-gutes-boersenjahr-unverandert-1036856831",
-     "lang": "German",
-     "title": "Swiss shares close: SMI ends a very good year unchanged"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 8.54,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
     ]
    }
   },
@@ -2828,155 +2180,6 @@
    },
    "published": "2027-01-01T03:30:00Z",
    "updated": "2027-01-01T06:00:00Z"
-  },
-  {
-   "id": "nsa-names-cryptography-at-risk-ai",
-   "region": "americas",
-   "field": "Computing · Security",
-   "where": "United States · NSA",
-   "title": "US names the encryption most at risk from AI-found weaknesses",
-   "text": "US officials said on Wednesday that DSA, some older Diffie-Hellman and pairing-based elliptic-curve schemes must be replaced at once, and the widely used P-256 and Ed25519 phased out quickly, after OpenAI and Anthropic said unreleased models found flaws in the underlying mathematics. A government advisory and company claims, with no public paper.",
-   "why": "Banks, phones and websites worldwide rely on the algorithms named.",
-   "links": [
-    {
-     "outlet": "Nextgov/FCW",
-     "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
-     "title": "US officials detail cryptography most at risk from recent AI labs' discoveries"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": -76.77,
-    "lat": 39.11,
-    "label": "Fort Meade, Maryland",
-    "span": 30,
-    "highlight": [
-     "United States of America"
-    ]
-   }
-  },
-  {
-   "id": "mendoza-hospital-closed-meningitis",
-   "region": "americas",
-   "field": "Health",
-   "where": "Argentina · Mendoza",
-   "title": "Mendoza closes a hospital after new infections follow a meningitis outbreak",
-   "text": "Mendoza's health ministry shut the Hospital Privado, a main hospital for pensioners, saying it could not guarantee safe care after new hospital-acquired infections followed a meningitis outbreak linked to one anaesthesia procedure. A prosecutor is investigating.",
-   "stats": [
-    {
-     "value": "5",
-     "label": "meningitis cases"
-    },
-    {
-     "value": "3",
-     "label": "deaths"
-    }
-   ],
-   "links": [
-    {
-     "outlet": "MDZ Online",
-     "url": "https://www.mdzol.com/sociedad/2026/12/30/a-mas-de-dos-meses-del-brote-de-meningitis-el-gobierno-clausuro-el-hospital-privado-2005647.html",
-     "lang": "Spanish",
-     "title": "Two months after the meningitis outbreak, the government closes Hospital Privado"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": -68.84,
-    "lat": -32.89,
-    "label": "Mendoza",
-    "span": 12,
-    "highlight": [
-     "Argentina"
-    ]
-   }
-  },
-  {
-   "id": "osaka-strawberry-leaf-parkinsons-mice",
-   "region": "asia",
-   "field": "Neuroscience",
-   "where": "Japan · Osaka Metropolitan University",
-   "title": "Strawberry-leaf extract protects neurons in Parkinson's mice",
-   "text": "Akiko Kojima-Yuasa's team reports in Frontiers in Nutrition that the extract switched on cells' Nrf2 defences; treated mice moved better and lost fewer neurons. Cells and mice only, nothing yet about people.",
-   "links": [
-    {
-     "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-     "title": "Strawberry leaf extract and Parkinson's disease"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 135.5,
-    "lat": 34.69,
-    "label": "Osaka",
-    "span": 10,
-    "highlight": [
-     "Japan"
-    ]
-   }
-  },
-  {
-   "id": "mars-life-salt-crusts-pnas-nexus",
-   "region": "world",
-   "field": "Space",
-   "where": "Mars · PNAS Nexus",
-   "title": "Where microbes could still survive on Mars",
-   "text": "Dirk Schulze-Makuch and Kai Finster propose salt deposits, lava tubes and the deep subsurface as places to look for life. A perspective article, not an experiment.",
-   "links": [
-    {
-     "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-     "title": "Where life could hide on Mars"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 0,
-    "lat": 0,
-    "label": "Mars study (no place on Earth)",
-    "span": 60
-   }
-  },
-  {
-   "id": "borneo-zombie-ant-cadavers-persist",
-   "region": "asia",
-   "field": "Ecology",
-   "where": "Malaysia · Borneo",
-   "title": "'Zombie ant' remains last at least ten months in Borneo",
-   "text": "Field surveys in Malaysian Borneo by Queen Mary University of London, the Czech Academy of Sciences and Kew found that insects killed by Ophiocordyceps fungi stay in place for at least ten months, keeping spores in the forest. Peer-reviewed, in PeerJ.",
-   "stats": [
-    {
-     "value": "10+",
-     "label": "months the infected bodies persist"
-    },
-    {
-     "value": "60%+",
-     "label": "of infected arthropods were ants"
-    }
-   ],
-   "links": [
-    {
-     "outlet": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-     "title": "Zombie-ant cadavers persist at least 10 months"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 114.5,
-    "lat": 4.5,
-    "label": "Borneo",
-    "span": 14,
-    "highlight": [
-     "Malaysia"
-    ]
-   }
   }
  ],
  "roundup": [
@@ -3542,263 +2745,6 @@
    }
   },
   {
-   "id": "turkey-erzurum-tour-bus-crash-23-dead",
-   "region": "mena",
-   "where": "Türkiye",
-   "title": "Tour bus plunges down an embankment in Erzurum, killing 23",
-   "text": "A bus in a seven-vehicle tour convoy from Diyarbakır to Georgia left an icy highway in Tortum district, Erzurum, around 02:30 on Thursday 31 December and fell about 50 metres, local media say. Interior Minister Mustafa Çiftçi says 23 people died and 25 were hurt.",
-   "countries": [
-    "Turkey"
-   ],
-   "links": [
-    {
-     "outlet": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/world/5358714-bus-crash-kills-23-injures-25-eastern-t%C3%BCrkiye",
-     "title": "Bus Crash Kills 23, Injures 25 in Eastern Türkiye"
-    },
-    {
-     "outlet": "Xinhua (state)",
-     "url": "https://english.news.cn/20261231/39178ee346b04fab9156073c67fbd4b5/c.html",
-     "title": "Tour bus crash kills 23, injures 25 in eastern Türkiye"
-    }
-   ],
-   "place": {
-    "lon": 41.55,
-    "lat": 40.55,
-    "label": "Tortum, Erzurum",
-    "span": 7,
-    "highlight": [
-     "Turkey"
-    ]
-   },
-   "published": "2026-12-31T09:07:00Z",
-   "updated": "2026-12-31T09:07:00Z"
-  },
-  {
-   "id": "california-atmospheric-rivers-flood-risk",
-   "region": "americas",
-   "where": "United States",
-   "title": "Storm forces the first postponement of the Rose Parade",
-   "text": "Pasadena's Rose Parade moves from 1 to 2 January for the first time, as atmospheric-river storms bring a blizzard warning to the Sierra Nevada, with up to 12 feet of snow, and evacuation warnings for Los Angeles County's fire scars until Saturday. Yosemite is closed.",
-   "countries": [
-    "United States of America"
-   ],
-   "links": [
-    {
-     "outlet": "WAFB",
-     "url": "https://www.wafb.com/2026/12/30/rose-parade-postponed-powerful-storm-threatens-southern-california/",
-     "title": "Rose Parade postponed as powerful storm threatens Southern California"
-    },
-    {
-     "outlet": "Fox Weather",
-     "url": "https://www.foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions",
-     "title": "Atmospheric river storms blast California"
-    }
-   ],
-   "place": {
-    "lon": -119.7,
-    "lat": 34.42,
-    "label": "Santa Barbara",
-    "span": 8,
-    "highlight": [
-     "United States of America"
-    ]
-   },
-   "published": "2026-12-30T07:08:00Z",
-   "updated": "2026-12-31T05:45:00Z"
-  },
-  {
-   "id": "ecuador-air-force-plane-cuenca-airport",
-   "region": "americas",
-   "where": "Ecuador",
-   "title": "Air force plane hits Cuenca's airport terminal, killing two",
-   "text": "An Ecuadorian air force King Air used for medical evacuations lost control on landing at Cuenca on Wednesday, left the runway, struck the terminal's south wall and caught fire; two of the five crew died.",
-   "countries": [
-    "Ecuador"
-   ],
-   "links": [
-    {
-     "outlet": "El Mercurio",
-     "url": "https://elmercurio.com.ec/cuenca/2026/12/30/avioneta-cuenca-fallecidos-identificados/",
-     "lang": "Spanish",
-     "title": "Two crew of the plane that crashed in Cuenca died"
-    },
-    {
-     "outlet": "Diario Libre (EFE)",
-     "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/30/al-menos-dos-fallecidos-en-accidente-de-aeronave/3762698",
-     "lang": "Spanish",
-     "title": "At least two dead in armed forces aircraft accident in Ecuador"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": -79.0,
-    "lat": -2.9,
-    "label": "Cuenca",
-    "span": 8,
-    "highlight": [
-     "Ecuador"
-    ]
-   }
-  },
-  {
-   "id": "brazil-moraes-keeps-bolsonaro-sentence",
-   "region": "americas",
-   "where": "Brazil",
-   "title": "Judge refuses to cut Bolsonaro's 27-year sentence",
-   "text": "Supreme Court justice Alexandre de Moraes refused on Wednesday to apply a new sentencing law to Jair Bolsonaro, ruling that he led a criminal organisation rather than acting within a crowd; the defence had sought 22 years instead of 27 years and 3 months.",
-   "countries": [
-    "Brazil"
-   ],
-   "links": [
-    {
-     "outlet": "Agência Brasil (state)",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
-     "lang": "Portuguese",
-     "title": "Moraes denies applying the sentencing law and keeps Bolsonaro's sentence"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": -47.93,
-    "lat": -15.8,
-    "label": "Brasília",
-    "span": 30,
-    "highlight": [
-     "Brazil"
-    ]
-   }
-  },
-  {
-   "id": "merz-new-year-address-division",
-   "region": "europe",
-   "where": "Germany",
-   "title": "Merz asks Germans for patience and warns against division",
-   "text": "In his New Year address Chancellor Friedrich Merz says reforms of health, care and pensions will come \"in many small steps\", promises continued support for Ukraine and says radical forces, xenophobia and antisemitism must get no room.",
-   "countries": [
-    "Germany"
-   ],
-   "links": [
-    {
-     "outlet": "t-online",
-     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html",
-     "lang": "German",
-     "title": "Merz in New Year address: 'Allow no division'"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 13.4,
-    "lat": 52.52,
-    "label": "Berlin",
-    "span": 9,
-    "highlight": [
-     "Germany"
-    ]
-   }
-  },
-  {
-   "id": "baltics-drop-vienna-new-year-concert",
-   "region": "europe",
-   "where": "Estonia · Latvia · Lithuania",
-   "title": "Baltic broadcasters drop Vienna's New Year concert",
-   "text": "Estonia's ERR, followed by Latvia, Lithuania and Ukraine, cancelled live broadcasts of the Vienna Philharmonic's 1 January concert because its conductor, Russia's Tugan Sokhiev, has not clearly condemned the war; he left the Bolshoi in 2022.",
-   "countries": [
-    "Estonia",
-    "Latvia",
-    "Lithuania"
-   ],
-   "links": [
-    {
-     "outlet": "Eurovoix",
-     "url": "https://eurovoix.com/2026/12/30/estonia-err-cancels-broadcast-of-vienna-new-years-concert-2027/",
-     "title": "Estonia: ERR cancels broadcast of Vienna New Year's Concert 2027"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 24.1,
-    "lat": 57.0,
-    "label": "Baltic states",
-    "span": 9,
-    "highlight": [
-     "Estonia",
-     "Latvia",
-     "Lithuania"
-    ]
-   }
-  },
-  {
-   "id": "armenia-russia-gas-independence",
-   "region": "europe",
-   "where": "Armenia",
-   "title": "Armenian minister refuses to trade independence for cheap gas",
-   "text": "After Moscow signalled higher gas prices, economy minister Gevorg Papoyan said he would not sacrifice Armenia's independence for cheap gas; fruit and vegetable exports have fallen about 45% since Russia's import ban in May.",
-   "countries": [
-    "Armenia"
-   ],
-   "links": [
-    {
-     "outlet": "JAMnews",
-     "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-28-31-december-2026/",
-     "title": "News in Azerbaijan, Armenia, Georgia, 28–31 December"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 44.51,
-    "lat": 40.18,
-    "label": "Yerevan",
-    "span": 6,
-    "highlight": [
-     "Armenia"
-    ],
-    "secondary": [
-     "Russia"
-    ]
-   }
-  },
-  {
-   "id": "cameroon-lake-chad-ambush-12-soldiers",
-   "region": "africa",
-   "where": "Cameroon",
-   "title": "Jihadist ambush kills 12 Cameroonian soldiers on Lake Chad",
-   "text": "Cameroon's defence ministry confirmed on Tuesday that 12 soldiers died when Boko Haram or ISWAP fighters ambushed boats near Tumbum-Ali on 26 December; it says about 50 attackers were killed.",
-   "countries": [
-    "Cameroon",
-    "Nigeria",
-    "Chad"
-   ],
-   "links": [
-    {
-     "outlet": "Points Chauds",
-     "url": "https://pointschauds.info/cameroun-12-soldats-tues-dans-une-embuscade-de-boko-haram-sur-le-lac-tchad-yaounde-confirme/",
-     "lang": "French",
-     "title": "Cameroon: 12 soldiers killed in Boko Haram ambush on Lake Chad, Yaoundé confirms"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 14.3,
-    "lat": 12.9,
-    "label": "Lake Chad",
-    "span": 10,
-    "highlight": [
-     "Cameroon"
-    ],
-    "secondary": [
-     "Nigeria",
-     "Chad"
-    ]
-   }
-  },
-  {
    "id": "trump-somalia-remittance-ban-plan",
    "region": "africa",
    "where": "Somalia",
@@ -3831,372 +2777,6 @@
    },
    "published": "2026-12-30T21:07:00Z",
    "updated": "2027-01-01T09:07:00Z"
-  },
-  {
-   "id": "iran-hormuz-mine-claims-us-denial",
-   "region": "mena",
-   "where": "Iran",
-   "title": "Iran says tankers hit mines in Hormuz; Washington says it lies",
-   "text": "Iran's navy says four tankers caught fire after hitting mines near Musandam and the Revolutionary Guards claim two more; no ships were named, and US Treasury Secretary Scott Bessent called the Guards liars. Donald Trump met his security team on Wednesday to weigh renewed strikes.",
-   "countries": [
-    "Iran",
-    "Oman"
-   ],
-   "links": [
-    {
-     "outlet": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
-     "title": "Iran's Navy says four tankers hit mines in Hormuz overnight, Guards claim two more"
-    },
-    {
-     "outlet": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-     "title": "Middle East war live: another tanker struck in the Strait of Hormuz"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 56.4,
-    "lat": 26.6,
-    "label": "Strait of Hormuz",
-    "span": 9,
-    "highlight": [
-     "Iran"
-    ],
-    "secondary": [
-     "Oman"
-    ]
-   }
-  },
-  {
-   "id": "iraq-kataib-hezbollah-state-control",
-   "region": "mena",
-   "where": "Iraq",
-   "title": "Kataib Hezbollah agrees to put armed factions under the state",
-   "text": "Kataib Hezbollah agreed to bring armed factions under state command by 30 June.",
-   "countries": [
-    "Iraq"
-   ],
-   "links": [
-    {
-     "outlet": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-     "title": "Middle East war live: another tanker struck in the Strait of Hormuz"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 44.37,
-    "lat": 33.31,
-    "label": "Baghdad",
-    "span": 12,
-    "highlight": [
-     "Iraq"
-    ]
-   }
-  },
-  {
-   "id": "syria-israel-daraa-abidin-incursion",
-   "region": "mena",
-   "where": "Syria",
-   "title": "Damascus protests an Israeli raid in Daraa's countryside",
-   "text": "Israeli troops swept the village of Abidin in western Daraa after a patrol came under fire on Wednesday; local media say one civilian was killed and two young men taken. Syria asked the Security Council to act.",
-   "countries": [
-    "Syria"
-   ],
-   "links": [
-    {
-     "outlet": "Al-Modon",
-     "url": "https://www.almodon.com/arabworld/2026/12/30/%D8%B4%D9%87%D9%8A%D8%AF-%D9%88%D9%85%D8%AE%D8%AA%D8%B7%D9%81%D8%A7%D9%86-%D8%A8%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7",
-     "lang": "Arabic",
-     "title": "One killed and two abducted in Israeli escalation in Daraa's countryside"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 36.1,
-    "lat": 32.62,
-    "label": "Daraa",
-    "span": 5,
-    "highlight": [
-     "Syria"
-    ],
-    "secondary": [
-     "Israel"
-    ]
-   }
-  },
-  {
-   "id": "libya-hor-budget-vote-182-billion",
-   "region": "mena",
-   "where": "Libya",
-   "title": "Libya's parliament sets a budget vote for 11 January",
-   "text": "The House of Representatives will vote on a 2027 budget capped at 182 billion dinars, with backing from the rival High Council of State; the National Oil Corporation says it met about 90% of its 2026 output targets.",
-   "countries": [
-    "Libya"
-   ],
-   "links": [
-    {
-     "outlet": "Libya Observer",
-     "url": "https://libyaobserver.ly/inbrief/hor-sets-january-11-2027-budget-vote-spending-capped-lyd-182-billion",
-     "title": "HoR sets January 11 budget vote, spending capped at LYD 182 billion"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 20.07,
-    "lat": 32.12,
-    "label": "Benghazi",
-    "span": 14,
-    "highlight": [
-     "Libya"
-    ]
-   }
-  },
-  {
-   "id": "morocco-rabat-archbishop-resigns",
-   "region": "mena",
-   "where": "Morocco",
-   "title": "Archbishop of Rabat resigns after abuse accusations",
-   "text": "The Vatican accepted the resignation of Cardinal Cristóbal López Romero, 74, after at least five people accused him of sexual violence; he had stepped aside in July.",
-   "countries": [
-    "Morocco"
-   ],
-   "links": [
-    {
-     "outlet": "Hespress FR",
-     "url": "https://fr.hespress.com/502347-demission-de-larcheveque-de-rabat-apres-des-accusations-de-violences-sexuelles.html",
-     "lang": "French",
-     "title": "Resignation of the Archbishop of Rabat after accusations of sexual violence"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": -6.84,
-    "lat": 34.02,
-    "label": "Rabat",
-    "span": 7,
-    "highlight": [
-     "Morocco"
-    ]
-   }
-  },
-  {
-   "id": "bangladesh-troops-southwest-awami-arrests",
-   "region": "asia",
-   "where": "Bangladesh",
-   "title": "Troops deploy in Bangladesh's south-west after Hasina's bid to return",
-   "text": "Soldiers now patrol Jashore, Gopalganj, Khulna and nearby districts, and police have arrested at least 130 people in Jashore, 100 of them from the banned Awami League, over the killing of a police officer.",
-   "countries": [
-    "Bangladesh"
-   ],
-   "links": [
-    {
-     "outlet": "The Daily Star",
-     "url": "https://www.thedailystar.net/news/bangladesh/news/troops-patrol-police-step-raids-4374166",
-     "title": "Troops on patrol, police step up raids"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 89.2,
-    "lat": 22.8,
-    "label": "Khulna",
-    "span": 7,
-    "highlight": [
-     "Bangladesh"
-    ]
-   }
-  },
-  {
-   "id": "pakistan-ispr-record-militants-killed",
-   "region": "asia",
-   "where": "Pakistan",
-   "title": "Pakistan's army says it killed a record 4,813 militants",
-   "text": "The military's ISPR says 77,610 operations in 2026 killed 4,813 militants, 85% more than in 2025, including 871 in 163 strikes inside Afghanistan; 534 civilians and 874 security personnel died in attacks.",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ],
-   "links": [
-    {
-     "outlet": "Dawn",
-     "url": "https://www.dawn.com/news/2054926/record-number-of-terrorists-killed-in-security-ops-in-2026-ispr",
-     "title": "Record number of terrorists killed in security ops in 2026: ISPR"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 73.05,
-    "lat": 33.6,
-    "label": "Rawalpindi",
-    "span": 14,
-    "highlight": [
-     "Pakistan"
-    ],
-    "secondary": [
-     "Afghanistan"
-    ]
-   }
-  },
-  {
-   "id": "north-korea-mobile-icbm-units-january",
-   "region": "asia",
-   "where": "North Korea",
-   "title": "Kim puts two mobile ICBM units on duty from January",
-   "text": "Kim Jong Un told the Supreme People's Assembly that two new strategic missile units will put mobile ICBMs on combat duty from January; Seoul's analysts doubt the warheads can yet survive re-entry.",
-   "countries": [
-    "North Korea",
-    "South Korea"
-   ],
-   "links": [
-    {
-     "outlet": "Seoul Shinmun",
-     "url": "https://seoul.co.kr/news/politics/north/2026/12/31/20261231003001",
-     "lang": "Korean",
-     "title": "Kim flaunts ICBM combat posture; re-entry capability unknown"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 125.75,
-    "lat": 39.02,
-    "label": "Pyongyang",
-    "span": 9,
-    "highlight": [
-     "North Korea"
-    ],
-    "secondary": [
-     "South Korea"
-    ]
-   }
-  },
-  {
-   "id": "south-korea-lee-approval-chief-justice-poll",
-   "region": "asia",
-   "where": "South Korea",
-   "title": "President Lee's approval falls to 28.9%",
-   "text": "A Realmeter poll finds 63% want the Constitutional Court to reject the impeachment of Chief Justice Cho Hee-dae and 68.8% support the students protesting against it.",
-   "countries": [
-    "South Korea"
-   ],
-   "links": [
-    {
-     "outlet": "inews24",
-     "url": "https://www.inews24.com/view/9993941",
-     "lang": "Korean",
-     "title": "Lee and the Democratic Party both in the 20% range; 63% say reject Cho impeachment"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 126.98,
-    "lat": 37.57,
-    "label": "Seoul",
-    "span": 8,
-    "highlight": [
-     "South Korea"
-    ]
-   }
-  },
-  {
-   "id": "taiwan-lai-rejects-trump-text",
-   "region": "asia",
-   "where": "Taiwan",
-   "title": "Lai answers Trump's camp: \"Taiwan is Taiwan\"",
-   "text": "President Lai Ching-te and his premier rejected a text sent to US lawmakers on Donald Trump's behalf that said Taiwan \"is China\" and warned that a chip-export bill could start a world war.",
-   "countries": [
-    "Taiwan"
-   ],
-   "links": [
-    {
-     "outlet": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870311",
-     "title": "Lai defends Taiwan after Trump text"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 121.56,
-    "lat": 25.04,
-    "label": "Taipei",
-    "span": 6,
-    "highlight": [
-     "Taiwan"
-    ]
-   }
-  },
-  {
-   "id": "java-trenggalek-earthquake-6-8",
-   "region": "asia",
-   "where": "Indonesia",
-   "title": "Magnitude 6.8 quake off Java damages 13 houses",
-   "text": "The quake struck 178 km south-east of Trenggalek on Thursday morning at a depth of 10 km; BMKG ruled out a tsunami, no one died, and the railway halted 15 trains for checks.",
-   "countries": [
-    "Indonesia"
-   ],
-   "links": [
-    {
-     "outlet": "Antara (state)",
-     "url": "https://en.antaranews.com/news/452141/magnitude-68-earthquake-hits-trenggalek-no-tsunami-threat-bmkg",
-     "title": "Magnitude 6.8 earthquake hits Trenggalek, no tsunami threat"
-    },
-    {
-     "outlet": "Jawa Pos",
-     "url": "https://www.jawapos.com/berita-daerah/2612310239/efek-gempa-trenggalek-13-rumah-dan-6-fasum-di-5-daerah-di-jatim-rusak?page=all",
-     "lang": "Indonesian",
-     "title": "Trenggalek quake: 13 houses and 6 public buildings damaged"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 111.7,
-    "lat": -8.2,
-    "label": "Trenggalek, Java",
-    "span": 9,
-    "highlight": [
-     "Indonesia"
-    ]
-   }
-  },
-  {
-   "id": "philippines-firecracker-injuries-244",
-   "region": "asia",
-   "where": "Philippines",
-   "title": "Firecracker injuries up 35% before New Year in the Philippines",
-   "text": "The health department logged 244 injuries by early Thursday, mostly boys aged 10 to 14, and one death after an incident at a fireworks shop in Bulacan; about 40% of victims were bystanders.",
-   "countries": [
-    "Philippines"
-   ],
-   "links": [
-    {
-     "outlet": "GMA News",
-     "url": "https://www.gmanetwork.com/news/topstories/nation/1014198/doh-244-firecracker-related-injuries-as-of-3-a-m-dec-31-2026/story/",
-     "title": "DOH: 244 firecracker-related injuries as of 3 a.m., Dec. 31, 2026"
-    }
-   ],
-   "published": "2026-12-31T05:45:00Z",
-   "updated": "2026-12-31T05:45:00Z",
-   "place": {
-    "lon": 121.0,
-    "lat": 14.6,
-    "label": "Manila",
-    "span": 10,
-    "highlight": [
-     "Philippines"
-    ]
-   }
   },
   {
    "id": "gaza-strikes-new-year-day-13-killed",
