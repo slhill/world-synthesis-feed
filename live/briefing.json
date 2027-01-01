@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-01",
-  "updated": "2027-01-01T07:07:00Z"
+  "updated": "2027-01-01T09:07:00Z"
  },
  "stories": [
   {
@@ -3930,13 +3930,18 @@
    "id": "trump-somalia-remittance-ban-plan",
    "region": "africa",
    "where": "Somalia",
-   "title": "Somaliland asks to be spared a US ban on remittances",
-   "text": "Somaliland's central bank asked Washington to exempt it from Donald Trump's planned ban on money transfers from the US to Somalia, after Mogadishu asked him to drop it; Somalia received $6.78 billion in remittances in 2025.",
+   "title": "Trump signs an order banning money transfers from the US to Somalia",
+   "text": "Donald Trump signed the order on Wednesday 30 December, barring direct and indirect transfers to Somalia from or through the US, with exemptions for official US business and some humanitarian and commercial payments licensed by the Treasury. The White House cites al-Shabaab financing but has given no figures; Somali aid workers warn of a blow to families in a country already facing acute hunger. Somaliland's central bank has asked to be exempted.",
    "countries": [
     "Somalia",
     "Somaliland"
    ],
    "links": [
+    {
+     "outlet": "allAfrica",
+     "url": "https://allafrica.com/stories/202701010017.html",
+     "title": "Somalis fear humanitarian fallout from Trump's remittance ban"
+    },
     {
      "outlet": "Dawan Africa",
      "url": "https://www.dawan.africa/news/somaliland-bank-seeks-exemption-from-us-remittance-ban",
@@ -3953,7 +3958,7 @@
     ]
    },
    "published": "2026-12-30T21:07:00Z",
-   "updated": "2026-12-31T05:45:00Z"
+   "updated": "2027-01-01T09:07:00Z"
   },
   {
    "id": "iran-hormuz-mine-claims-us-denial",
@@ -4375,40 +4380,6 @@
    "updated": "2026-12-31T01:09:00Z",
    "correction": "An earlier version gave the toll as four dead and four missing; all eight have now been found dead.",
    "corrected": "2026-12-30T09:09:00Z"
-  },
-  {
-   "id": "dudinka-arctic-town-heat-water-outage",
-   "region": "europe",
-   "where": "Russia",
-   "countries": [
-    "Russia"
-   ],
-   "title": "Arctic town of Dudinka spends days without heat and water at -25°C",
-   "text": "After a power-line failure at its boiler house overnight on 22 December, all of Dudinka's 126 apartment blocks, about 19,000 people, lost heat in temperatures near -25°C. Residents melted snow for water and pipes burst when heat returned. The town declared an emergency, water is being trucked in, and investigators opened a negligence case.",
-   "links": [
-    {
-     "outlet": "Meduza",
-     "url": "https://meduza.io/en/feature/2026/12/23/residents-of-russian-arctic-town-left-without-heat-and-water-for-second-day-in-subzero-temperatures-they-re-melting-snow-to-get-by",
-     "title": "Residents of Russian Arctic town left without heat and water for second day in subzero temperatures"
-    },
-    {
-     "outlet": "Radio Svoboda",
-     "url": "https://www.svoboda.org/a/u-nas-apokalipsis-kak-zamerzaet-zapolyarnaya-dudinka/33926494.html",
-     "lang": "Russian",
-     "title": "'It's an apocalypse here!' How Arctic Dudinka is freezing"
-    }
-   ],
-   "place": {
-    "lon": 86.18,
-    "lat": 69.4,
-    "label": "Dudinka",
-    "span": 14,
-    "highlight": [
-     "Russia"
-    ]
-   },
-   "published": "2026-12-30T19:08:00Z",
-   "updated": "2026-12-30T19:08:00Z"
   },
   {
    "id": "kinshasa-floods-115-dead-ndjili",
