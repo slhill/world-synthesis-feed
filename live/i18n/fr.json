@@ -752,18 +752,6 @@
    "place.label": "Zurich"
   }
  },
- "banks-pause-online-services-cyber-threat-belgium-india": {
-  "src": "8ffd7216f711de8c",
-  "text": {
-   "field": "Banque",
-   "where": "Belgique et Inde",
-   "title": "Des banques en Belgique et en Inde coupent leurs services en ligne par précaution face aux cyberattaques",
-   "text": "En Belgique, Bank Delen et Bank Van Breda ont mis leurs applications ou sites hors service la nuit, et la Bank of India, banque publique indienne, a suspendu « jusqu'à nouvel ordre » la banque en ligne et les paiements par QR code depuis le jeudi 24 décembre. Toutes disent que ces mesures sont préventives ; Delen et Van Breda affirment que personne n'a eu accès aux données des clients, et aucune source ne dit qui est derrière les menaces.",
-   "links.0.title": "Des banques belges désactivent leurs applications la nuit face à la menace cyber",
-   "links.1.title": "La Bank of India suspend ses services numériques face aux menaces de cyberattaques",
-   "place.label": "Bruxelles"
-  }
- },
  "lagos-seyi-vibez-concert-three-dead": {
   "src": "87b3324080199859",
   "text": {
@@ -1616,6 +1604,27 @@
    "links.1.title": "Tragédie à Puno : le bilan du glissement de San Gabán monte à 73 morts",
    "links.2.title": "El Niño en Équateur : 108 morts et plus de 382 000 personnes touchées",
    "place.label": "San Gabán, Puno"
+  }
+ },
+ "trump-canada-auto-tariff-35-percent": {
+  "src": "232ea6272f133316",
+  "text": {
+   "field": "Commerce",
+   "where": "Canada",
+   "title": "Trump porte à 35 % les droits de douane sur les voitures et pièces canadiennes, alors que les négociations piétinent",
+   "text": "Le président Donald Trump a relevé de 25 % à 35 % les droits de douane américains sur les voitures de tourisme et les pièces automobiles venues du Canada le 31 décembre ; selon le pacte commercial nord-américain, seule la part de contenu non américain est taxée, et le taux s'applique une semaine après un avis au Federal Register. Le premier ministre Mark Carney a jugé la mesure injustifiée et contraire à l'accord, et affirmé que le Canada « n'hésitera pas » à réagir ; le premier ministre de l'Ontario, Doug Ford, a demandé une taxe équivalente de 35 % sur les véhicules américains.",
+   "links.0.title": "Trump porte à 35 % les droits sur les voitures du Canada, contre 25 %",
+   "place.label": "Ontario"
+  }
+ },
+ "panama-martinelli-odebrecht-10-years": {
+  "src": "6c7e46e3ba0a1aef",
+  "text": {
+   "where": "Panama",
+   "title": "Un tribunal panaméen condamne l'ex-président Martinelli à 10 ans de prison pour le blanchiment d'argent d'Odebrecht",
+   "text": "Un tribunal panaméen a condamné l'ancien président Ricardo Martinelli pour avoir blanchi des pots-de-vin du constructeur brésilien Odebrecht, à 10 ans de prison et 11,2 millions de dollars d'amende ; dix autres accusés ont été condamnés et onze acquittés. Martinelli, qui nie les faits, a suivi le procès depuis la Colombie, où il bénéficie de l'asile depuis mai 2025 : il ne ira donc pas en prison pour l'instant. L'ancien vice-président Juan Carlos Varela et les fils de Martinelli seront jugés séparément, sans date fixée.",
+   "links.0.title": "L'ex-président panaméen Martinelli condamné à 10 ans de prison dans le scandale de corruption Odebrecht",
+   "place.label": "Panama"
   }
  }
 }

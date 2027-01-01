@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2026-12-31",
-  "updated": "2026-12-31T23:07:00Z"
+  "updated": "2027-01-01T02:08:00Z"
  },
  "stories": [
   {
@@ -2378,42 +2378,6 @@
    }
   },
   {
-   "id": "banks-pause-online-services-cyber-threat-belgium-india",
-   "region": "world",
-   "field": "Banking",
-   "where": "Belgium and India",
-   "countries": [
-    "Belgium",
-    "India"
-   ],
-   "title": "Banks in Belgium and India switch off online services as a precaution against cyberattacks",
-   "text": "Belgium's Bank Delen and Bank Van Breda have taken their apps or websites offline at night, and India's state-owned Bank of India has suspended internet banking and QR payments 'until further notice' since Thursday 24 December. All say the steps are preventive; Delen and Van Breda say no one gained access to customer data, and no source names who is behind the threats.",
-   "links": [
-    {
-     "outlet": "Brussels Times",
-     "url": "https://www.brusselstimes.com/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises",
-     "title": "Belgian banks disable apps overnight as cyber threat rises"
-    },
-    {
-     "outlet": "Siasat",
-     "url": "https://www.siasat.com/bank-of-india-suspends-digital-services-over-cyberattack-threats-3607512/",
-     "title": "Bank of India suspends digital services over cyberattack threats"
-    }
-   ],
-   "place": {
-    "lon": 4.4,
-    "lat": 50.85,
-    "label": "Brussels",
-    "span": 30,
-    "highlight": [
-     "Belgium",
-     "India"
-    ]
-   },
-   "published": "2026-12-30T11:08:00Z",
-   "updated": "2026-12-30T11:08:00Z"
-  },
-  {
    "id": "south-korea-inflation-2-7-percent-2026",
    "region": "asia",
    "field": "Prices",
@@ -2499,6 +2463,35 @@
    },
    "published": "2026-12-31T12:13:00Z",
    "updated": "2026-12-31T12:13:00Z"
+  },
+  {
+   "id": "trump-canada-auto-tariff-35-percent",
+   "region": "americas",
+   "field": "Trade",
+   "where": "Canada",
+   "title": "Trump raises the tariff on Canadian cars and parts to 35% as trade talks stall",
+   "text": "President Donald Trump raised the US duty on passenger cars and car parts from Canada from 25% to 35% on 31 December; under the North American trade pact only the non-US content is taxed, and the rate applies a week after a Federal Register notice. Prime Minister Mark Carney called it unjustified and a breach of the agreement and said Canada \"will not hesitate\" to act; Ontario's premier Doug Ford urged a matching 35% tariff on US vehicles.",
+   "links": [
+    {
+     "outlet": "Deseret News (AP)",
+     "url": "https://www.deseret.com/politics/2026/12/31/trump-adds-tariffs-to-cars-from-canada/",
+     "title": "Trump boosts tariff on autos from Canada to 35% from 25%"
+    }
+   ],
+   "place": {
+    "lon": -79.4,
+    "lat": 43.7,
+    "label": "Ontario",
+    "span": 30,
+    "highlight": [
+     "Canada"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   },
+   "published": "2027-01-01T02:08:00Z",
+   "updated": "2027-01-01T02:08:00Z"
   }
  ],
  "science": [
@@ -3731,6 +3724,37 @@
     "credit": "csett86 (Christoph Settgast, Germany) / Wikimedia Commons, CC BY-SA 2.0",
     "source": "Cape_Otway.jpg"
    }
+  },
+  {
+   "id": "panama-martinelli-odebrecht-10-years",
+   "region": "americas",
+   "where": "Panama",
+   "title": "Panama court gives ex-president Martinelli 10 years for Odebrecht money laundering",
+   "text": "A Panamanian court convicted former president Ricardo Martinelli of laundering bribes from the Brazilian builder Odebrecht, sentencing him to 10 years and a $11.2 million fine; ten others were convicted and eleven acquitted. Martinelli, who denies the charges, followed the trial from Colombia, where he has had asylum since May 2025, so he will not go to prison for now. Ex-vice president Juan Carlos Varela and Martinelli's sons will be tried separately, with no date set.",
+   "countries": [
+    "Panama"
+   ],
+   "links": [
+    {
+     "outlet": "The Philadelphia Inquirer (AP)",
+     "url": "https://www.inquirer.com/news/nation-world/panama-martinelli-sentence-odenbrecht-bribery-20261231.html",
+     "title": "Panama's ex-President Martinelli sentenced to 10 years in prison in Odebrecht bribery scandal"
+    }
+   ],
+   "place": {
+    "lon": -79.52,
+    "lat": 8.98,
+    "label": "Panama City",
+    "span": 9,
+    "highlight": [
+     "Panama"
+    ],
+    "secondary": [
+     "Colombia"
+    ]
+   },
+   "published": "2027-01-01T02:08:00Z",
+   "updated": "2027-01-01T02:08:00Z"
   }
  ],
  "swiss": [
