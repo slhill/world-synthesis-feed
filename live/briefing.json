@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-01",
-  "updated": "2027-01-01T06:00:00Z"
+  "updated": "2027-01-01T06:07:00Z"
  },
  "stories": [
   {
@@ -2065,51 +2065,6 @@
    },
    "published": "2026-12-31T03:26:00Z",
    "updated": "2026-12-31T03:26:00Z"
-  },
-  {
-   "id": "ca-dong-hamlet-carries-school",
-   "kind": "life",
-   "region": "asia",
-   "kicker": "Southeast Asia · Vietnam",
-   "title": "The hamlet that carried its school up the mountain",
-   "facts": [
-    "For half a year the people of hamlet 6A, in the mountains of central Vietnam, carried cement, bricks and steel uphill on foot and by motorbike.",
-    "There were seven kilometres of steep dirt road and three suspension bridges, and one bag of cement could take two days, village head Nguyễn Xuân Chổi told VnExpress. Over 100 households gave more than ten working days each. The hamlet's Ca Dong people are registered in Da Nang, but the land they live on belongs to Quảng Ngãi, which tangled any plan to pay for a school. The youngest had learned in a wooden room eaten by termites and flooded by storms. The new building, the hamlet's first solid one, opened on 23 December for 30 preschoolers, paid for mostly by a VnExpress charity fund and the clothing chain Uniqlo."
-   ],
-   "links": [
-    {
-     "outlet": "VnExpress",
-     "url": "https://vnexpress.net/xom-ca-dong-gui-vat-lieu-len-nui-xay-truong-5159889.html",
-     "lang": "Vietnamese",
-     "title": "Ca Dong hamlet carries materials up the mountain to build a school"
-    },
-    {
-     "outlet": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/ngoi-truong-nam-lot-thom-giua-rung-o-da-nang-chu-thau-phai-do-tho-moi-co-the-xay-xong-100261225225819591.htm",
-     "lang": "Vietnamese",
-     "title": "A school deep in Da Nang's forest: the contractor had to coax workers to finish it"
-    },
-    {
-     "outlet": "Thanh Niên",
-     "url": "https://thanhnien.vn/hoc-sinh-vung-giap-ranh-da-nang-quang-ngai-duoc-xay-tang-truong-moi-185261225150740062.htm",
-     "lang": "Vietnamese",
-     "title": "Pupils on the Da Nang–Quảng Ngãi border get a new school"
-    }
-   ],
-   "place": {
-    "lon": 108.2,
-    "lat": 15.0,
-    "label": "Trà Vân",
-    "span": 9,
-    "highlight": [
-     "Vietnam"
-    ],
-    "secondary": [
-     "Laos"
-    ]
-   },
-   "published": "2026-12-30T03:27:00Z",
-   "updated": "2026-12-30T06:05:00Z"
   }
  ],
  "missing": [
@@ -2300,7 +2255,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 127.0,
+    "lat": 37.5,
+    "label": "Seoul",
+    "span": 8,
+    "highlight": [
+     "South Korea"
+    ]
+   }
   },
   {
    "id": "wall-street-ends-2026-copper-tariff",
@@ -2317,7 +2281,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": -74.01,
+    "lat": 40.71,
+    "label": "New York",
+    "span": 35,
+    "highlight": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "swiss-franc-half-safe-haven-2026",
@@ -2334,7 +2307,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "indonesia-danantara-dsi-commodity-exports",
@@ -2352,7 +2334,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 106.85,
+    "lat": -6.2,
+    "label": "Jakarta",
+    "span": 20,
+    "highlight": [
+     "Indonesia"
+    ]
+   }
   },
   {
    "id": "sudan-2027-budget-inflation-target",
@@ -2369,7 +2360,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 32.53,
+    "lat": 15.5,
+    "label": "Khartoum",
+    "span": 14,
+    "highlight": [
+     "Sudan"
+    ]
+   }
   },
   {
    "id": "hungary-refunds-mining-levy-wealth-tax",
@@ -2387,7 +2387,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 19.04,
+    "lat": 47.5,
+    "label": "Budapest",
+    "span": 8,
+    "highlight": [
+     "Hungary"
+    ]
+   }
   },
   {
    "id": "philippines-reenacted-budget-2027",
@@ -2404,7 +2413,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 120.98,
+    "lat": 14.6,
+    "label": "Manila",
+    "span": 14,
+    "highlight": [
+     "Philippines"
+    ]
+   }
   },
   {
    "id": "oil-jumps-houthi-riyadh-tower-year-end",
@@ -2776,7 +2794,16 @@
    ],
    "why": "An X-ray finding alone may not explain shoulder pain.",
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 24.94,
+    "lat": 60.17,
+    "label": "Helsinki",
+    "span": 10,
+    "highlight": [
+     "Finland"
+    ]
+   }
   },
   {
    "id": "eu-fp10-research-budget-2027",
@@ -2820,7 +2847,16 @@
    ],
    "why": "The programme funds much of Switzerland's and Europe's academic research.",
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 4.37,
+    "lat": 50.85,
+    "label": "Brussels",
+    "span": 14,
+    "highlight": [
+     "Belgium"
+    ]
+   }
   },
   {
    "id": "eth-food-waste-protein-co2-capture",
@@ -2843,7 +2879,16 @@
    },
    "why": "Cheaper materials from waste could cut the cost of removing CO2 from the air.",
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 8.54,
+    "lat": 47.38,
+    "label": "Zurich",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "china-mers-urumqi-relative-antibodies",
@@ -2888,7 +2933,16 @@
    ],
    "why": "This is state media's own ranking; the device's trial results were not given.",
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 116.4,
+    "lat": 39.9,
+    "label": "Beijing",
+    "span": 35,
+    "highlight": [
+     "China"
+    ]
+   }
   },
   {
    "id": "india-skyroot-vikram-1-space-year",
@@ -2906,7 +2960,16 @@
    ],
    "why": "India now counts about 400 space start-ups in an $8.4 billion space economy.",
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 80.2,
+    "lat": 13.7,
+    "label": "Sriharikota",
+    "span": 35,
+    "highlight": [
+     "India"
+    ]
+   }
   },
   {
    "id": "mud-ghost-spider-phuket",
@@ -3134,7 +3197,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": -47.93,
+    "lat": -15.8,
+    "label": "Brasília",
+    "span": 35,
+    "highlight": [
+     "Brazil"
+    ]
+   }
   },
   {
    "id": "macron-last-new-year-address",
@@ -3154,7 +3226,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 2.35,
+    "lat": 48.86,
+    "label": "Paris",
+    "span": 12,
+    "highlight": [
+     "France"
+    ]
+   }
   },
   {
    "id": "denmark-king-greenland-europe-stood-together",
@@ -3175,7 +3256,17 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 12.57,
+    "lat": 55.68,
+    "label": "Copenhagen",
+    "span": 40,
+    "highlight": [
+     "Denmark",
+     "Greenland"
+    ]
+   }
   },
   {
    "id": "poland-nawrocki-tusk-us-base-minutes",
@@ -3201,7 +3292,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 21.01,
+    "lat": 52.23,
+    "label": "Warsaw",
+    "span": 10,
+    "highlight": [
+     "Poland"
+    ]
+   }
   },
   {
    "id": "serbia-saicic-oath-soskic-government",
@@ -3227,7 +3327,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 20.46,
+    "lat": 44.82,
+    "label": "Belgrade",
+    "span": 8,
+    "highlight": [
+     "Serbia"
+    ]
+   }
   },
   {
    "id": "kazakhstan-frees-emelianova-france",
@@ -3247,7 +3356,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 71.43,
+    "lat": 51.13,
+    "label": "Astana",
+    "span": 30,
+    "highlight": [
+     "Kazakhstan"
+    ]
+   }
   },
   {
    "id": "nigeria-tinubu-new-year-tax-election",
@@ -3271,7 +3389,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 7.49,
+    "lat": 9.06,
+    "label": "Abuja",
+    "span": 12,
+    "highlight": [
+     "Nigeria"
+    ]
+   }
   },
   {
    "id": "mozambique-north-73000-displaced-iom",
@@ -3291,7 +3418,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 39.0,
+    "lat": -12.9,
+    "label": "Cabo Delgado",
+    "span": 10,
+    "highlight": [
+     "Mozambique"
+    ]
+   }
   },
   {
    "id": "eisenkot-hotel-netanyahu-keeps-residence",
@@ -3339,7 +3475,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 44.36,
+    "lat": 33.31,
+    "label": "Baghdad",
+    "span": 12,
+    "highlight": [
+     "Iraq"
+    ]
+   }
   },
   {
    "id": "morocco-dams-two-years-water",
@@ -3359,7 +3504,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": -6.85,
+    "lat": 34.02,
+    "label": "Rabat",
+    "span": 12,
+    "highlight": [
+     "Morocco"
+    ]
+   }
   },
   {
    "id": "xi-new-year-message-taiwan-softer",
@@ -3384,7 +3538,19 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 121.56,
+    "lat": 25.04,
+    "label": "Taipei",
+    "span": 30,
+    "highlight": [
+     "Taiwan"
+    ],
+    "secondary": [
+     "China"
+    ]
+   }
   },
   {
    "id": "thailand-new-year-road-deaths-fall",
@@ -3403,7 +3569,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 100.5,
+    "lat": 13.75,
+    "label": "Bangkok",
+    "span": 12,
+    "highlight": [
+     "Thailand"
+    ]
+   }
   },
   {
    "id": "solomon-islands-pm-fiji-holiday",
@@ -3423,7 +3598,19 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 159.95,
+    "lat": -9.43,
+    "label": "Honiara",
+    "span": 20,
+    "highlight": [
+     "Solomon Is."
+    ],
+    "secondary": [
+     "Fiji"
+    ]
+   }
   },
   {
    "id": "turkey-erzurum-tour-bus-crash-23-dead",
@@ -4388,7 +4575,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 7.4,
+    "lat": 46.27,
+    "label": "Grône",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "storm-eric-switzerland-new-year",
@@ -4405,7 +4601,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 8.23,
+    "lat": 46.8,
+    "label": "Switzerland",
+    "span": 6,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "parmelin-takes-responsibility-us-tariff-talks",
@@ -4422,7 +4627,19 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 7.44,
+    "lat": 46.95,
+    "label": "Bern",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ],
+    "secondary": [
+     "United States of America"
+    ]
+   }
   },
   {
    "id": "crans-montana-fire-chief-vocat-resigns",
@@ -4657,7 +4874,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 1.5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vaud-pays-denhaut-snow-warning",
@@ -4674,7 +4900,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 7.14,
+    "lat": 46.47,
+    "label": "Château-d'Œx",
+    "span": 1.5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "vaud-starts-2027-without-budget",
@@ -4691,7 +4926,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": 6.63,
+    "lat": 46.52,
+    "label": "Lausanne",
+    "span": 1.5,
+    "highlight": [
+     "Switzerland"
+    ]
+   }
   },
   {
    "id": "lausanne-city-cyberattack-wasp",
@@ -4893,7 +5137,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 14,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "colombia-petrol-vat-19-percent",
@@ -4910,7 +5163,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 14,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "colombian-peso-only-latam-gain-2026",
@@ -4927,7 +5189,16 @@
     }
    ],
    "published": "2027-01-01T06:00:00Z",
-   "updated": "2027-01-01T06:00:00Z"
+   "updated": "2027-01-01T06:00:00Z",
+   "place": {
+    "lon": -74.07,
+    "lat": 4.71,
+    "label": "Bogotá",
+    "span": 14,
+    "highlight": [
+     "Colombia"
+    ]
+   }
   },
   {
    "id": "miranda-cauca-drones-base-six-soldiers",
