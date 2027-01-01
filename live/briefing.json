@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-01",
-  "updated": "2027-01-01T13:07:00Z"
+  "updated": "2027-01-01T14:10:00Z"
  },
  "stories": [
   {
@@ -14,17 +14,17 @@
    "score": 32,
    "kicker": "South Asia · Kashmir",
    "status": "Developing",
-   "title": "Avalanche buries a Kashmir border village, leaving 31 dead and 25 missing",
+   "title": "Avalanche buries a Kashmir border village, leaving at least 41 dead and 22 missing",
    "dek": "One of the deadliest avalanches in Kashmir in years cut off a village near the Line of Control, and another storm is due.",
    "facts": [
-    "Police in Jammu and Kashmir say 31 bodies, 18 of them women, had been recovered by New Year's Day from GG Sheikh, a village in the Gurez valley near the Line of Control, and that more than 25 people are missing. One child was pulled out alive. Some officials put the toll above 65, which police have not confirmed. With phone networks down, word reached the authorities days late; the slide probably came on the night of 27 December.",
-    "Blizzards grounded helicopters and a rescue team set out on foot. Chief Minister Omar Abdullah asked Delhi for more teams and aircraft; Prime Minister Narendra Modi announced Rs 2 lakh for each bereaved family. Avalanche warnings cover 12 districts, with another storm due on 2–4 January."
+    "Rescuers had recovered at least 41 bodies from GG Sheikh, a village in the Gurez valley of Bandipora district near the Line of Control, by the evening of Friday 1 January, with about 22 people still feared trapped under the snow, The Week reports. Eleven more bodies were found on Friday. Union Minister Jitendra Singh said on Thursday that the toll had passed 65, a figure not reconciled with the recovered bodies. With phone networks down, word reached the authorities days late: a survivor walked about 3 km to a hilltop to raise the alarm on Thursday, and the slide probably came on the night of 27 December.",
+    "Blizzards grounded helicopters; eight Army rescue teams reached the village on Friday after about 10 hours on foot, with sniffer dogs and a medical camp, and two technicians were airlifted in to restore phone links. Chief Minister Omar Abdullah asked Delhi for more teams and aircraft; Prime Minister Narendra Modi announced Rs 2 lakh for each bereaved family. A second avalanche hit the Chandanwari area near Pahalgam without casualties. Avalanche warnings cover 12 districts, with another storm due on 2–4 January."
    ],
    "marks": [
     {
      "kind": "disputed",
-     "words": "Some officials put the toll above 65",
-     "note": "Police confirm 31 bodies recovered and more than 25 missing; no independent count of the village toll exists yet."
+     "words": "the toll had passed 65",
+     "note": "Rescuers' count is 41 bodies and about 22 missing; no independent count of the village toll exists yet."
     }
    ],
    "views": [
@@ -86,6 +86,11 @@
    ],
    "links": [
     {
+     "outlet": "The Week",
+     "url": "https://www.theweek.in/news/india/2027/01/01/gurez-avalanche-death-toll-rises.html",
+     "title": "J&K avalanche updates: More than 40 killed in Gurez as Pahalgam hit in second wave"
+    },
+    {
      "outlet": "Kashmir Reader",
      "url": "https://kashmirreader.com/2027/01/01/31-killed-25-missing-as-avalanche-buries-gurez-village/",
      "title": "31 killed, 25 missing as avalanche buries Gurez village"
@@ -122,12 +127,12 @@
    },
    "stats": [
     {
-     "value": "31",
+     "value": "41+",
      "label": "bodies recovered in GG Sheikh"
     },
     {
-     "value": "25+",
-     "label": "people still missing"
+     "value": "22",
+     "label": "people still feared trapped"
     },
     {
      "value": "12",
@@ -152,8 +157,8 @@
      "text": "Snow toll across Kashmir, Ladakh and Himachal reaches 28"
     },
     {
-     "date": "31 Dec",
-     "text": "Police confirm 31 dead and 25 missing in GG Sheikh; one child found alive"
+     "date": "1 Jan",
+     "text": "Rescuers reach the village on foot; 41 bodies recovered, about 22 missing"
     },
     {
      "date": "2–4 Jan",
@@ -166,7 +171,7 @@
     "credit": "Photo: Zahid samoon / Wikimedia Commons, CC BY 3.0"
    },
    "published": "2026-12-27T05:45:00Z",
-   "updated": "2027-01-01T06:00:00Z",
+   "updated": "2027-01-01T14:08:00Z",
    "updates": [
     {
      "time": "2026-12-31T21:07:00Z",
@@ -188,7 +193,8 @@
      "time": "2026-12-28T20:07:00Z",
      "text": "On Monday 28 December, the bodies of four soldiers were recovered from an avalanche in Kupwara, taking the toll across Kashmir and Ladakh to at least 18."
     }
-   ]
+   ],
+   "whats_new": "On Friday 1 January, Army rescue teams reached GG Sheikh on foot and raised the recovered toll to at least 41, with about 22 still missing."
   },
   {
    "id": "trump-weighs-resuming-iran-strikes-hormuz-tankers",
@@ -697,7 +703,7 @@
    "status": "Truce ends 23:01 Fri",
    "title": "Ukraine's New Year truce mostly holds, but a Kharkiv drone kills a boy",
    "facts": [
-    "The 48-hour truce has largely held, with no missile or glide-bomb attacks, and ends at 23:01 Kyiv time on Friday. A Russian drone killed a boy in Kharkiv on 31 December; Ukraine counts three civilians killed, while Moscow logs 420 Ukrainian violations. In Russia's Kursk region the governor puts the toll of Wednesday's strike on Lgov at 19 dead and 40 hurt. Each side freed 700 prisoners."
+    "The 48-hour truce has largely held, with no missile or glide-bomb attacks, and ends at 23:01 Kyiv time on Friday. A Russian drone killed a boy in Kharkiv on 31 December; Ukraine's General Staff now counts six civilians killed and 15 hurt, and more than 5,000 Russian violations, while Moscow's defence ministry logs 4,007 Ukrainian ones. In Russia's Kursk region the governor puts the toll of Wednesday's strike on Lgov at 19 dead and 40 hurt. Each side freed 700 prisoners."
    ],
    "marks": [
     {
@@ -709,11 +715,11 @@
    "contrast": [
     {
      "who": "Ukraine's army",
-     "says": "Russia broke the truce thousands of times, killing three civilians"
+     "says": "Russia broke the truce 5,000 times, killing six civilians"
     },
     {
      "who": "Russia's defence ministry",
-     "says": "Ukraine broke it 420 times; Russian troops keep the truce"
+     "says": "Ukraine broke it over 4,000 times; Russian troops keep the truce"
     }
    ],
    "views": [
@@ -762,6 +768,11 @@
      "outlet": "The Moscow Times",
      "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647",
      "title": "Russia and Ukraine accuse each other of violating New Year's ceasefire as prisoner swap concludes"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+     "title": "Ukraine reports six civilians killed during New Year truce with Russia"
     }
    ],
    "place": {
@@ -785,13 +796,13 @@
    },
    "stats": [
     {
-     "value": "3",
+     "value": "6",
      "label": "civilians killed in truce, Kyiv says"
     }
    ],
    "no_photo": "People were killed; no photo of the places hit is available.",
    "published": "2026-12-30T06:05:00Z",
-   "updated": "2027-01-01T06:00:00Z",
+   "updated": "2027-01-01T14:08:00Z",
    "updates": [
     {
      "time": "2026-12-31T21:07:00Z",
@@ -1304,7 +1315,7 @@
    "whats_new": "Peru's regional emergency centre put the San Gabán mudslide toll at 73 dead and about 50 missing on Friday 25 December, while Ecuador's toll from the rains reached 108 on 28 December.",
    "facts": [
     "A mudslide on the night of Monday 21 December buried about two kilometres of the Interoceanic highway at Chacaneque, in San Gabán district, Puno region, and swept two intercity buses and other vehicles into a river. Peru's regional emergency centre counted 73 dead, about 60 injured and around 50 missing on 25 December; 51 bodies had been identified and returned to families, six of the dead are believed to be children, and the town was cut off without drinking water or internet. More than 250 rescuers, including firefighters, miners and residents, searched unstable ground; a group of 30 stranded people was brought out.",
-    "Peru's authorities link the rains to El Niño. Ecuador's risk agency counts 108 dead and 382,624 people affected, 190,494 of them displaced, since the rains began on 29 August, with more rain forecast until 1 January. In Bolivia, 26 miners were brought out alive from a flooded gold mine in Sorata after more than 40 hours, and one worker died. Peru's finance minister has warned El Niño could cost up to 1.5% of GDP next year."
+    "Peru's authorities link the rains to El Niño. Ecuador's risk agency counted 113 dead and 403,308 people affected by 31 December, since the red alert of 29 August, and Ecuadorian media put the toll at 114 at year's end. In Bolivia, 26 miners were brought out alive from a flooded gold mine in Sorata after more than 40 hours, and one worker died. Peru's finance minister has warned El Niño could cost up to 1.5% of GDP next year."
    ],
    "views": [
     {
@@ -1349,6 +1360,12 @@
      "url": "https://www.extra.ec/noticia/ecuador/fenomeno-nino-ecuador-108-fallecidos-382-000-personas-impactadas-172172_amp.html",
      "lang": "Spanish",
      "title": "El Niño in Ecuador: 108 dead and over 382,000 affected"
+    },
+    {
+     "outlet": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2027/01/01/asciende-a-113-el-numero-de-fallecidos-desde-agosto-por-el-fenomeno-de-el-nino-en-ecuador/",
+     "lang": "Spanish",
+     "title": "Toll since August from El Niño in Ecuador rises to 113"
     }
    ],
    "place": {
@@ -1366,7 +1383,7 @@
    },
    "no_photo": "No photo of the buried road at San Gabán is freely licensed.",
    "published": "2026-12-31T22:12:00Z",
-   "updated": "2026-12-31T22:12:00Z"
+   "updated": "2027-01-01T14:08:00Z"
   },
   {
    "id": "quilombo-santa-rosa-kitchen-water-lemons",
@@ -1685,83 +1702,6 @@
    "published": "2027-01-01T03:30:00Z",
    "updated": "2027-01-01T03:30:00Z",
    "no_photo": "The one free photo found could not be confirmed as showing the mine."
-  },
-  {
-   "id": "drc-ebola-bundibugyo-outbreak-13000-cases",
-   "region": "africa",
-   "score": 27,
-   "kicker": "Africa · DR Congo · Ebola",
-   "status": "Developing",
-   "title": "Ebola outbreak in eastern DR Congo passes 14,000 confirmed cases and 7,000 deaths, as Kenya declares itself free",
-   "facts": [
-    "The Bundibugyo-strain Ebola outbreak in eastern Congo has reached 14,196 confirmed cases and 7,184 deaths, a fatality rate of 50.6%, according to Congolese health authorities' figures to 28 December as reported by UN News. Ituri province has 8,870 cases and North Kivu 4,552, together 94% of the total; eight provinces and 70 health zones are affected, and 297 front-line health workers have been infected. The latest day brought 55 new confirmed cases, against 59 the day before. Four provinces (South Kivu, North and South Ubangi, Bas-Uélé) have gone 42 days without a new case, which the WHO says does not mean the national outbreak is ending.",
-    "The response is held back by insecurity, displacement, strikes by health workers and distrust in some communities; 22 WHO-backed rapid-response teams are deployed. The European disease agency ECDC's update with data to 15 December counted 13,392 cases and 6,710 deaths, with about 3,780 recoveries and 435 new cases in the week to 8 December. Congo's figures are still being reviewed and harmonised. It is the second-largest Ebola outbreak on record; Uganda had 20 cases and was declared free in August.",
-    "On Wednesday 23 December Kenya declared its outbreak over after 42 days without a new case: nine cases and two deaths, all traced to one man who came back from Congo through Uganda and was confirmed on 6 October. Health Secretary Aden Duale said the threat is not over; Kenya keeps stepped-up checks at entry points for 90 more days."
-   ],
-   "views": [
-    {
-     "who": "Kenya's health ministry (Aden Duale):",
-     "view": "says new cases could still be imported while Congo's outbreak is evolving, so surveillance continues for 90 days.",
-     "links": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
-       "title": "Kenya officially Ebola-free after 42 days with no new case"
-      }
-     ]
-    },
-    {
-     "who": "WHO:",
-     "view": "says Kenya's status matters for regional health security because it is a travel hub, but warns Ebola remains active in the region and insecurity is slowing the response in Congo.",
-     "links": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
-       "title": "Kenya officially Ebola-free after 42 days with no new case"
-      }
-     ]
-    }
-   ],
-   "links": [
-    {
-     "outlet": "UN News",
-     "url": "https://news.un.org/fr/story/2026/12/1160087",
-     "lang": "French",
-     "title": "DR Congo: Ebola passes 14,000 cases and 7,000 deaths"
-    },
-    {
-     "outlet": "ECDC",
-     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
-     "title": "Ebola disease outbreak caused by Bundibugyo virus, multi-country, 2026: update of 17 December"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
-     "title": "Kenya officially Ebola-free after 42 days with no new case"
-    }
-   ],
-   "place": {
-    "lon": 29.5,
-    "lat": 2.0,
-    "label": "Ituri and North Kivu, DR Congo",
-    "span": 14,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ],
-    "secondary": [
-     "Uganda",
-     "Kenya"
-    ]
-   },
-   "whats_new": "On Wednesday 30 December UN News reported that Congo's count had passed 14,000 confirmed cases and 7,000 deaths (14,196 and 7,184 on 28 December).",
-   "published": "2026-12-31T00:08:00Z",
-   "updated": "2026-12-31T01:09:00Z",
-   "updates": [
-    {
-     "time": "2026-12-31T00:08:00Z",
-     "text": "On Wednesday 23 December Kenya declared its Ebola outbreak over, while Congo's has passed 13,000 confirmed cases."
-    }
-   ]
   },
   {
    "id": "hungary-roma-girl-shot-zalaszentbalazs",
@@ -2577,61 +2517,6 @@
    }
   },
   {
-   "id": "south-korea-inflation-2-7-percent-2026",
-   "region": "asia",
-   "field": "Prices",
-   "where": "South Korea",
-   "countries": [
-    "South Korea"
-   ],
-   "title": "South Korea's prices rose 2.7% in 2026, the fastest in three years",
-   "text": "Diesel cost 18.2% more and petrol 10.9% more over the year, and processed food rose 4.0% in December, while fresh food was 3.9% cheaper; December inflation was 2.9%. The finance ministry says an oil-price cap cut the year's rise by about 0.5 points and expects pressure to ease after March 2027.",
-   "links": [
-    {
-     "outlet": "SBS (Korea)",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917683",
-     "title": "Consumer prices rise 2.7% this year, highest in 3 years"
-    }
-   ],
-   "place": {
-    "lon": 126.98,
-    "lat": 37.57,
-    "label": "Seoul",
-    "span": 8,
-    "highlight": [
-     "South Korea"
-    ]
-   },
-   "published": "2026-12-31T01:09:00Z",
-   "updated": "2026-12-31T01:09:00Z"
-  },
-  {
-   "id": "maybank-singapore-cyberattack-138-customers",
-   "region": "asia",
-   "field": "Banking",
-   "where": "Singapore",
-   "title": "Maybank Singapore says hackers took S$227,000 from 138 customers and will repay them",
-   "text": "Maybank detected unusual transactions on 24 December and suspended web banking the next day; about 1,160 customers were affected in all. The bank says it will reimburse those who lost money, has lowered online transfer limits, and is working with Singapore's financial regulator, cyber agency and police. Mobile banking, cards and ATMs still work.",
-   "links": [
-    {
-     "outlet": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/economy/maybank-singapore-says-cybersecurity-breach-affects-1-160-customers/4172961",
-     "title": "Maybank Singapore says cybersecurity breach affects 1,160 customers"
-    }
-   ],
-   "place": {
-    "lon": 103.85,
-    "lat": 1.29,
-    "label": "Singapore",
-    "span": 8,
-    "highlight": [
-     "Singapore"
-    ]
-   },
-   "published": "2026-12-31T02:07:00Z",
-   "updated": "2026-12-31T02:07:00Z"
-  },
-  {
    "id": "agoa-south-africa-rwanda-exit-1-january",
    "region": "africa",
    "where": "South Africa · Rwanda",
@@ -3083,6 +2968,75 @@
   }
  ],
  "roundup": [
+  {
+   "id": "al-faya-tanker-struck-hormuz-indian-crew-missing",
+   "region": "mena",
+   "where": "Strait of Hormuz",
+   "title": "Three crew missing after a projectile hits the tanker Al Faya near Hormuz",
+   "text": "The Liberia-flagged supertanker, bound for Fujairah with 13 Indian seafarers aboard, was struck on Thursday 31 December; three crew members, two of them Indian, are unaccounted for and a search is under way. No one has said who fired, and India's shipping minister says the government is monitoring.",
+   "countries": [
+    "Iran",
+    "United Arab Emirates",
+    "India"
+   ],
+   "links": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+     "title": "Indian consulate in Dubai focuses on safety of sailors after tanker attack in Strait of Hormuz"
+    },
+    {
+     "outlet": "ANI",
+     "url": "https://www.aninews.in/news/world/middle-east/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal20270101025128/",
+     "title": "Two Indian seafarers missing after Liberia-flagged oil tanker attacked near Strait of Hormuz"
+    }
+   ],
+   "place": {
+    "lon": 56.3,
+    "lat": 26.3,
+    "label": "Strait of Hormuz",
+    "span": 8,
+    "highlight": [
+     "Iran",
+     "United Arab Emirates"
+    ]
+   },
+   "published": "2027-01-01T14:08:00Z",
+   "updated": "2027-01-01T14:08:00Z"
+  },
+  {
+   "id": "sulawesi-parigi-moutong-flash-floods",
+   "region": "asia",
+   "where": "Indonesia",
+   "title": "Flash floods in Central Sulawesi leave 4 dead and 13 missing",
+   "text": "Monsoon rains made rivers overflow on Thursday 31 December in Parigi Moutong district, hitting three villages. Eight bridges were destroyed and dozens of families displaced; rescuers cannot yet reach the village of Pebounang by road.",
+   "countries": [
+    "Indonesia"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi",
+     "title": "At least 4 killed in flash flooding on Indonesia's Sulawesi"
+    },
+    {
+     "outlet": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-dead-and-13-missing-139296098",
+     "title": "Flash floods hit Indonesia's Sulawesi island, leaving at least 4 dead and 13 missing"
+    }
+   ],
+   "place": {
+    "lon": 120.2,
+    "lat": -0.6,
+    "label": "Parigi Moutong, Central Sulawesi",
+    "span": 6,
+    "highlight": [
+     "Indonesia"
+    ]
+   },
+   "published": "2027-01-01T14:08:00Z",
+   "updated": "2027-01-01T14:08:00Z"
+  },
   {
    "id": "uk-generational-tobacco-ban-starts",
    "region": "europe",
@@ -4233,93 +4187,6 @@
    }
   },
   {
-   "id": "leverkusen-apartment-block-collapse-eleven-missing",
-   "region": "europe",
-   "where": "Germany",
-   "countries": [
-    "Germany"
-   ],
-   "title": "Prosecutors seek murder charges after Leverkusen collapse; the suspect lies in a coma",
-   "text": "A court has issued an arrest warrant against the 56-year-old resident of the Alkenrath block, which prosecutors say was set on fire on the night of 28 December before it collapsed, killing eight, including a seven-year-old girl. He is in a coma and cannot be questioned; prosecutors cite eight counts of murder, two of attempted murder and arson, and are examining private motives. He is presumed innocent.",
-   "links": [
-    {
-     "outlet": "GMX (dpa)",
-     "url": "https://www.gmx.net/magazine/panorama/verbrechen-vermisste/haftbefehl-beschuldigten-hauseinsturz-43100726",
-     "lang": "German",
-     "title": "Arrest warrant against suspect after house collapse"
-    },
-    {
-     "outlet": "web.de (dpa)",
-     "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/letzter-vermisster-tot-geborgen-ermittler-verdacht-43097124",
-     "lang": "German",
-     "title": "Last missing person recovered dead; investigators suspect"
-    },
-    {
-     "outlet": "inFranken",
-     "url": "https://www.infranken.de/deutschland/hauseinsturz-leverkusen-zwei-tote-vier-ueberlebende-elf-vermisste-feuerwehr-widerspricht-geruechten-art-6421348",
-     "lang": "German",
-     "title": "Second victim recovered after house collapse; fire service denies rumours"
-    },
-    {
-     "outlet": "Berliner Zeitung",
-     "url": "https://berliner-zeitung.de/article/hauseinsturz-leverkusen-alkenrath-vermisste-polizei-ermittlungen-10742029",
-     "lang": "German",
-     "title": "House collapse in Leverkusen: six missing"
-    },
-    {
-     "outlet": "City of Leverkusen",
-     "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath",
-     "lang": "German",
-     "title": "Update on the building collapse in Alkenrath"
-    }
-   ],
-   "place": {
-    "lon": 6.98,
-    "lat": 51.06,
-    "label": "Leverkusen",
-    "span": 7,
-    "highlight": [
-     "Germany"
-    ]
-   },
-   "published": "2026-12-28T06:07:00Z",
-   "updated": "2026-12-31T01:09:00Z",
-   "correction": "An earlier version gave the toll as four dead and four missing; all eight have now been found dead.",
-   "corrected": "2026-12-30T09:09:00Z"
-  },
-  {
-   "id": "unhcr-sea-crossings-4400-dead-missing-2026",
-   "region": "world",
-   "where": "Mediterranean and other sea routes",
-   "countries": [
-    "Italy",
-    "Greece",
-    "Libya"
-   ],
-   "title": "At least 4,400 people died or went missing on sea crossings in 2026, the UN says",
-   "text": "About 90 a week, UNHCR says, with deaths up 87% on the Eastern Mediterranean route (625 to November, the most since 2014) and 1,133 on the Central Mediterranean, even though arrivals on Mediterranean and West African Atlantic routes fell 32% to about 78,500. The agency counts these as minimums.",
-   "links": [
-    {
-     "outlet": "UNHCR",
-     "url": "https://www.unhcr.org/news/press-releases/unhcr-urges-action-even-declining-maritime-arrivals-deaths-are-rising-places",
-     "title": "UNHCR urges action: even with declining maritime arrivals, deaths are rising in places"
-    }
-   ],
-   "place": {
-    "lon": 18.0,
-    "lat": 35.0,
-    "label": "Central Mediterranean",
-    "span": 30,
-    "highlight": [
-     "Italy",
-     "Greece",
-     "Libya"
-    ]
-   },
-   "published": "2026-12-31T01:09:00Z",
-   "updated": "2026-12-31T01:09:00Z"
-  },
-  {
    "id": "serbia-prva-iskra-blast-toll-21",
    "region": "europe",
    "where": "Serbia",
@@ -5128,6 +4995,38 @@
   }
  ],
  "colombia": [
+  {
+   "id": "pamplona-battalion-car-bomb-ejercito-eln",
+   "region": "americas",
+   "where": "Norte de Santander",
+   "title": "Car bomb hits an army battalion in Pamplona, killing two",
+   "text": "Explosions shook Pamplona's Infantry Battalion No. 13 at about 05:40 on Friday 1 January; the department's security adviser counts two dead and several wounded. The army says a car bomb was detonated near the unit and points to the ELN, which operates in the area; no group has claimed the attack.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2027/01/01/primer-atentado-terrorista-del-2027-ataque-contra-batallon-militar-en-pamplona-norte-de-santander-deja-al-menos-dos-personas-fallecidas/",
+     "title": "First terrorist attack of 2027: attack on military battalion in Pamplona leaves at least two dead",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "El Espectador",
+     "url": "https://www.elespectador.com/judicial/primer-atentado-de-2027-atacan-con-un-carro-bomba-el-batallon-del-ejercito-en-pamplona/",
+     "title": "First attack of 2027: car bomb hits army battalion in Pamplona",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -72.65,
+    "lat": 7.38,
+    "label": "Pamplona",
+    "span": 5,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2027-01-01T14:08:00Z",
+   "updated": "2027-01-01T14:08:00Z"
+  },
   {
    "id": "de-la-espriella-new-year-guajira-bombing",
    "region": "americas",

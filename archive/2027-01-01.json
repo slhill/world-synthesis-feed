@@ -288,6 +288,83 @@
      "text": "On Saturday 26 December Israel killed Hezbollah's chief of staff in a strike south of Beirut, and on Sunday hit the Beqaa Valley about 15 times."
     }
    ]
+  },
+  {
+   "id": "drc-ebola-bundibugyo-outbreak-13000-cases",
+   "region": "africa",
+   "score": 27,
+   "kicker": "Africa · DR Congo · Ebola",
+   "status": "Developing",
+   "title": "Ebola outbreak in eastern DR Congo passes 14,000 confirmed cases and 7,000 deaths, as Kenya declares itself free",
+   "facts": [
+    "The Bundibugyo-strain Ebola outbreak in eastern Congo has reached 14,196 confirmed cases and 7,184 deaths, a fatality rate of 50.6%, according to Congolese health authorities' figures to 28 December as reported by UN News. Ituri province has 8,870 cases and North Kivu 4,552, together 94% of the total; eight provinces and 70 health zones are affected, and 297 front-line health workers have been infected. The latest day brought 55 new confirmed cases, against 59 the day before. Four provinces (South Kivu, North and South Ubangi, Bas-Uélé) have gone 42 days without a new case, which the WHO says does not mean the national outbreak is ending.",
+    "The response is held back by insecurity, displacement, strikes by health workers and distrust in some communities; 22 WHO-backed rapid-response teams are deployed. The European disease agency ECDC's update with data to 15 December counted 13,392 cases and 6,710 deaths, with about 3,780 recoveries and 435 new cases in the week to 8 December. Congo's figures are still being reviewed and harmonised. It is the second-largest Ebola outbreak on record; Uganda had 20 cases and was declared free in August.",
+    "On Wednesday 23 December Kenya declared its outbreak over after 42 days without a new case: nine cases and two deaths, all traced to one man who came back from Congo through Uganda and was confirmed on 6 October. Health Secretary Aden Duale said the threat is not over; Kenya keeps stepped-up checks at entry points for 90 more days."
+   ],
+   "views": [
+    {
+     "who": "Kenya's health ministry (Aden Duale):",
+     "view": "says new cases could still be imported while Congo's outbreak is evolving, so surveillance continues for 90 days.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+       "title": "Kenya officially Ebola-free after 42 days with no new case"
+      }
+     ]
+    },
+    {
+     "who": "WHO:",
+     "view": "says Kenya's status matters for regional health security because it is a travel hub, but warns Ebola remains active in the region and insecurity is slowing the response in Congo.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+       "title": "Kenya officially Ebola-free after 42 days with no new case"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org/fr/story/2026/12/1160087",
+     "lang": "French",
+     "title": "DR Congo: Ebola passes 14,000 cases and 7,000 deaths"
+    },
+    {
+     "outlet": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "title": "Ebola disease outbreak caused by Bundibugyo virus, multi-country, 2026: update of 17 December"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+     "title": "Kenya officially Ebola-free after 42 days with no new case"
+    }
+   ],
+   "place": {
+    "lon": 29.5,
+    "lat": 2.0,
+    "label": "Ituri and North Kivu, DR Congo",
+    "span": 14,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Uganda",
+     "Kenya"
+    ]
+   },
+   "whats_new": "On Wednesday 30 December UN News reported that Congo's count had passed 14,000 confirmed cases and 7,000 deaths (14,196 and 7,184 on 28 December).",
+   "published": "2026-12-31T00:08:00Z",
+   "updated": "2026-12-31T01:09:00Z",
+   "updates": [
+    {
+     "time": "2026-12-31T00:08:00Z",
+     "text": "On Wednesday 23 December Kenya declared its Ebola outbreak over, while Congo's has passed 13,000 confirmed cases."
+    }
+   ]
   }
  ],
  "missing": []
