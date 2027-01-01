@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-01",
-  "updated": "2027-01-01T10:07:00Z"
+  "updated": "2027-01-01T11:08:00Z"
  },
  "stories": [
   {
@@ -4392,34 +4392,6 @@
    "corrected": "2026-12-30T09:09:00Z"
   },
   {
-   "id": "kinshasa-floods-115-dead-ndjili",
-   "region": "africa",
-   "where": "Kinshasa, DR Congo",
-   "countries": [
-    "Dem. Rep. Congo"
-   ],
-   "title": "Floods kill at least 115 in Kinshasa as the Ndjili river overflows",
-   "text": "Days of torrential rain from Monday 21 December to Thursday 24 December flooded Congo's capital, killing at least 115 people with 12 missing and affecting about 5,600 households, according to the health ministry as reported by Al Jazeera. The governor blamed collapsing walls, landslides and overflowing rivers; the weather agency expects heavy rain until at least February, and at least 10 health facilities and many wells and latrines were damaged.",
-   "links": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
-     "title": "Floods kill at least 115 in DR Congo's capital, affecting 5,600 households"
-    }
-   ],
-   "place": {
-    "lon": 15.31,
-    "lat": -4.33,
-    "label": "Kinshasa",
-    "span": 8,
-    "highlight": [
-     "Dem. Rep. Congo"
-    ]
-   },
-   "published": "2026-12-30T22:07:00Z",
-   "updated": "2026-12-30T22:07:00Z"
-  },
-  {
    "id": "unhcr-sea-crossings-4400-dead-missing-2026",
    "region": "world",
    "where": "Mediterranean and other sea routes",
@@ -4595,6 +4567,78 @@
     "credit": "csett86 (Christoph Settgast, Germany) / Wikimedia Commons, CC BY-SA 2.0",
     "source": "Cape_Otway.jpg"
    }
+  },
+  {
+   "id": "gaza-strikes-new-year-day-13-killed",
+   "region": "mena",
+   "where": "Gaza",
+   "title": "Israeli strikes kill 13 in Gaza on New Year's Day, seven of them from one family",
+   "text": "Gaza rescue services say at least 13 Palestinians, two of them children, were killed on Friday 1 January, including seven members of one family in a strike on a house in Gaza City's Tuffah district; Al-Shifa Hospital received a four-year-old and a 15-year-old among the dead. Three more died in a strike near Nuseirat and three around Deir al-Balah. Hamas condemned the killings; the October 2025 ceasefire is nominally in force and no Israeli statement on these strikes was in the report.",
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "links": [
+    {
+     "outlet": "The New Arab",
+     "url": "https://www.newarab.com/news/israeli-attacks-kill-13-palestinians-gaza-new-years-day",
+     "title": "Israeli attacks kill 13 Palestinians in Gaza on New Year's Day"
+    }
+   ],
+   "place": {
+    "lon": 34.45,
+    "lat": 31.5,
+    "label": "Gaza City",
+    "span": 1.2,
+    "highlight": [
+     "Palestine"
+    ],
+    "secondary": [
+     "Israel"
+    ]
+   },
+   "published": "2027-01-01T11:08:00Z",
+   "updated": "2027-01-01T11:08:00Z"
+  },
+  {
+   "id": "iran-hosts-five-foreign-ministers-security-talks",
+   "region": "mena",
+   "where": "Iran",
+   "title": "Iran invites five regional foreign ministers to Tehran as US strike fears grow",
+   "text": "Iran's state TV says the foreign ministers of Turkey, Pakistan, Egypt, Saudi Arabia and Qatar are expected in Tehran for talks on regional security and trust-building, with no date given. Foreign ministry spokesman Esmail Baghaei said lasting security needs regional states acting \"without the destructive intervention of foreign actors\"; Al Jazeera notes all five have direct ties to Washington and could carry messages.",
+   "countries": [
+    "Iran",
+    "Turkey",
+    "Pakistan",
+    "Egypt",
+    "Saudi Arabia",
+    "Qatar"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
+     "title": "Iran to host foreign ministers of five nations for regional security talks"
+    }
+   ],
+   "place": {
+    "lon": 51.4,
+    "lat": 35.7,
+    "label": "Tehran",
+    "span": 14,
+    "highlight": [
+     "Iran"
+    ],
+    "secondary": [
+     "Turkey",
+     "Pakistan",
+     "Egypt",
+     "Saudi Arabia",
+     "Qatar"
+    ]
+   },
+   "published": "2027-01-01T11:08:00Z",
+   "updated": "2027-01-01T11:08:00Z"
   }
  ],
  "swiss": [
@@ -5160,6 +5204,38 @@
   }
  ],
  "colombia": [
+  {
+   "id": "de-la-espriella-new-year-guajira-bombing",
+   "region": "americas",
+   "where": "La Guajira",
+   "title": "De la Espriella announces an air-force bombing in La Guajira on New Year's morning",
+   "text": "President Abelardo de la Espriella said on social media that he authorised an air-force bombing of \"narcoterrorist\" targets of \"high strategic value\" in La Guajira at about 01:30 on Friday 1 January. He named no group and gave no location or casualty figures, saying results would follow once verified.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2027/01/01/abelardo-de-la-espriella-autorizo-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-operacion-se-realizo-en-ano-nuevo/",
+     "title": "De la Espriella authorised a bombing of narcoterrorist targets in La Guajira",
+     "lang": "Spanish"
+    },
+    {
+     "outlet": "El Tiempo",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/abelardo-de-la-espriella-anuncio-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-esto-se-sabe-de-la-operacion-3613099",
+     "title": "President announces bombing of narcoterrorist targets in La Guajira",
+     "lang": "Spanish"
+    }
+   ],
+   "place": {
+    "lon": -72.4,
+    "lat": 11.5,
+    "label": "La Guajira",
+    "span": 5,
+    "highlight": [
+     "Colombia"
+    ]
+   },
+   "published": "2027-01-01T11:08:00Z",
+   "updated": "2027-01-01T11:08:00Z"
+  },
   {
    "id": "cepeda-national-strike-call-de-la-espriella",
    "region": "americas",
