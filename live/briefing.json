@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-01",
-  "updated": "2027-01-01T14:10:00Z"
+  "updated": "2027-01-01T16:07:00Z"
  },
  "stories": [
   {
@@ -1311,10 +1311,10 @@
    "score": 24,
    "kicker": "Americas · Peru and El Niño",
    "status": "Developing",
-   "title": "Peru's San Gabán mudslide kills 73 as El Niño rains hit Ecuador and Bolivia",
-   "whats_new": "Peru's regional emergency centre put the San Gabán mudslide toll at 73 dead and about 50 missing on Friday 25 December, while Ecuador's toll from the rains reached 108 on 28 December.",
+   "title": "Peru's San Gabán mudslide kills at least 79 as El Niño rains hit Ecuador and Bolivia",
+   "whats_new": "Radio Exitosa put the San Gabán toll at 79 on Sunday 27 December, up from 72 in the regional emergency centre's Friday count, and the Interoceanic highway partly reopened by day.",
    "facts": [
-    "A mudslide on the night of Monday 21 December buried about two kilometres of the Interoceanic highway at Chacaneque, in San Gabán district, Puno region, and swept two intercity buses and other vehicles into a river. Peru's regional emergency centre counted 73 dead, about 60 injured and around 50 missing on 25 December; 51 bodies had been identified and returned to families, six of the dead are believed to be children, and the town was cut off without drinking water or internet. More than 250 rescuers, including firefighters, miners and residents, searched unstable ground; a group of 30 stranded people was brought out.",
+    "A mudslide on the night of Monday 21 December buried about two kilometres of the Interoceanic highway at Chacaneque, in San Gabán district, Puno region, and swept two intercity buses and other vehicles into a river. Peru's regional emergency centre counted 72 dead, 57 injured and 31 missing on Friday 25 December; Radio Exitosa, cited by Infobae, put the toll at 79 on Sunday 27 December, the latest figure found. By the 25th, 51 bodies had been identified and returned to families, six of the dead were believed to be children, and the town was cut off without drinking water or internet. More than 250 rescuers, including firefighters, miners and residents, searched unstable ground; a group of 30 stranded people was brought out.",
     "Peru's authorities link the rains to El Niño. Ecuador's risk agency counted 113 dead and 403,308 people affected by 31 December, since the red alert of 29 August, and Ecuadorian media put the toll at 114 at year's end. In Bolivia, 26 miners were brought out alive from a flooded gold mine in Sorata after more than 40 hours, and one worker died. Peru's finance minister has warned El Niño could cost up to 1.5% of GDP next year."
    ],
    "views": [
@@ -1366,6 +1366,12 @@
      "url": "https://www.infobae.com/america/agencias/2027/01/01/asciende-a-113-el-numero-de-fallecidos-desde-agosto-por-el-fenomeno-de-el-nino-en-ecuador/",
      "lang": "Spanish",
      "title": "Toll since August from El Niño in Ecuador rises to 113"
+    },
+    {
+     "outlet": "Infobae",
+     "url": "https://infobae.com/peru/2026/12/27/puno-se-elevan-a-79-los-muertos-por-huaico-en-san-gaban-mientras-reabren-parcialmente-la-interoceanica",
+     "lang": "Spanish",
+     "title": "Puno: toll from San Gabán mudslide rises to 79 as the Interoceanic highway partly reopens"
     }
    ],
    "place": {
@@ -1383,7 +1389,13 @@
    },
    "no_photo": "No photo of the buried road at San Gabán is freely licensed.",
    "published": "2026-12-31T22:12:00Z",
-   "updated": "2027-01-01T14:08:00Z"
+   "updated": "2027-01-01T16:07:00Z",
+   "updates": [
+    {
+     "time": "2027-01-01T14:08:00Z",
+     "text": "Peru's regional emergency centre put the San Gabán mudslide toll at 73 dead and about 50 missing on Friday 25 December, while Ecuador's toll from the rains reached 108 on 28 December."
+    }
+   ]
   },
   {
    "id": "quilombo-santa-rosa-kitchen-water-lemons",
@@ -4184,151 +4196,6 @@
     "highlight": [
      "Philippines"
     ]
-   }
-  },
-  {
-   "id": "serbia-prva-iskra-blast-toll-21",
-   "region": "europe",
-   "where": "Serbia",
-   "countries": [
-    "Serbia"
-   ],
-   "title": "Serbia's Prva Iskra plant blasts have now killed 21 people and hurt more than 1,700",
-   "text": "The toll from the 12 December explosions at the state-owned explosives plant in Baric, south-west of Belgrade, rose to 21 on Wednesday 30 December, according to Serbia's interior ministry. Prosecutors have not ruled out sabotage and have taken servers and computers from the site; Moscow rejects any suggestion that Russia was involved.",
-   "links": [
-    {
-     "outlet": "Saudi Gazette (AP)",
-     "url": "https://saudigazette.com.sa/article/667143/world/death-toll-from-serbia-explosives-factory-blasts-climbs-to-20",
-     "title": "Death toll from Serbia explosives factory blasts climbs to 20"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
-     "title": "Serbia factory blast: What we know about the disaster and its implications"
-    }
-   ],
-   "place": {
-    "lon": 20.3,
-    "lat": 44.45,
-    "label": "Baric",
-    "span": 9,
-    "highlight": [
-     "Serbia"
-    ]
-   },
-   "published": "2026-12-31T03:07:00Z",
-   "updated": "2026-12-31T03:07:00Z"
-  },
-  {
-   "id": "mozambique-manlia-church-attack-34-beheaded",
-   "region": "africa",
-   "where": "Mozambique",
-   "countries": [
-    "Mozambique"
-   ],
-   "title": "At least 34 abducted Christians found beheaded after an attack on a church in northern Mozambique",
-   "text": "A friar and the local bishop say the attackers hit the Manlia community in Nipepe district on 20 December, burned houses and took most of the worshippers; at least 34 were later found beheaded. The figure has not been independently confirmed because access is restricted, no group has claimed the attack, and analysts suspect an Islamic State-linked network.",
-   "links": [
-    {
-     "outlet": "TimesLIVE",
-     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-28-at-least-34-feared-beheaded-in-mozambique-church-attack-friar-reports/",
-     "title": "At least 34 feared beheaded in Mozambique church attack, friar reports"
-    }
-   ],
-   "place": {
-    "lon": 36.8,
-    "lat": -12.9,
-    "label": "Nipepe",
-    "span": 9,
-    "highlight": [
-     "Mozambique"
-    ]
-   },
-   "published": "2026-12-31T03:07:00Z",
-   "updated": "2026-12-31T03:07:00Z"
-  },
-  {
-   "id": "jujuy-heat-34-elderly-deaths",
-   "region": "americas",
-   "where": "Argentina",
-   "countries": [
-    "Argentina"
-   ],
-   "title": "Heat wave in Argentina's Jujuy province is linked to 34 deaths of older people in four days",
-   "text": "The province's emergency service says 34 older adults died between 24 and 27 December, against about six in the same days of a usual year; most had chronic illnesses such as diabetes or high blood pressure. It also reported 123 road crashes, against 43 a year earlier, and the health ministry urged people to drink water and stay out of the sun from 10:00 to 16:00.",
-   "links": [
-    {
-     "outlet": "Infobae",
-     "url": "https://infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas",
-     "title": "Ola de calor en Jujuy: el SAME confirmó que murieron 34 adultos mayores en cuatro días",
-     "lang": "Spanish"
-    }
-   ],
-   "place": {
-    "lon": -65.3,
-    "lat": -24.2,
-    "label": "Jujuy",
-    "span": 9,
-    "highlight": [
-     "Argentina"
-    ]
-   },
-   "published": "2026-12-31T03:07:00Z",
-   "updated": "2026-12-31T03:07:00Z",
-   "connection": {
-    "words": "34 older adults died",
-    "note": "Argentina's La Capital attributes the Jujuy heat wave to El Niño, and Peruvian authorities link the rains behind the San Gabán mudslide to it.",
-    "to": [
-     "peru-san-gaban-mudslide-el-nino-andes"
-    ],
-    "links": [
-     {
-      "outlet": "La Capital",
-      "url": "https://www.lacapital.com.ar/informacion-general/jujuy-tuvo-34-muertes-cuatro-dias-una-ola-calor-n10300184.html",
-      "lang": "Spanish",
-      "title": "Jujuy had 34 deaths in four days from a heat wave"
-     },
-     {
-      "outlet": "Metro Libre (AFP)",
-      "url": "https://www.metrolibre.com/internacionales/al-menos-31-muertos-por-una-nueva-avalancha-de-lodo-en-peru-por-lluvias-de-el-nino-NP28145800",
-      "lang": "Spanish",
-      "title": "At least 31 dead in a new mudslide in Peru from El Niño rains"
-     }
-    ]
-   }
-  },
-  {
-   "id": "cape-otway-lighthouse-tobacco-in-wall",
-   "region": "oceania",
-   "where": "Australia · Cape Otway",
-   "title": "The lighthouse wall held a chew of tobacco for whoever came next",
-   "text": "Restorers opening wall panels at Cape Otway, the oldest lighthouse still standing on the Australian mainland, found two time capsules left by the workers of 1889 and 1939. Inside were a newspaper, a pencil, a list of names and a small wad of chewing tobacco, with a written invitation to try some. Nobody has, says the site's manager, Shannon McCartney. She would like the present crew to add their names before it all goes back into the wall for the next people to find.",
-   "countries": [
-    "Australia"
-   ],
-   "links": [
-    {
-     "outlet": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-31/cape-otway-lighthouse-renovation-oldest-light-station/107507604",
-     "title": "After 178 years, oldest lighthouse on Australian mainland gets restoration"
-    }
-   ],
-   "place": {
-    "lon": 143.51,
-    "lat": -38.86,
-    "label": "Cape Otway",
-    "span": 12,
-    "highlight": [
-     "Australia"
-    ]
-   },
-   "published": "2026-12-31T03:26:00Z",
-   "updated": "2026-12-31T03:26:00Z",
-   "image": {
-    "file": "images/cape-otway-lighthouse-tobacco-in-wall.jpg",
-    "caption": "Cape Otway, Victoria, Australia",
-    "credit": "csett86 (Christoph Settgast, Germany) / Wikimedia Commons, CC BY-SA 2.0",
-    "source": "Cape_Otway.jpg"
    }
   },
   {
