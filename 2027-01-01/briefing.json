@@ -1,0 +1,2167 @@
+{
+ "edition": {
+  "title": "The World Synthesis",
+  "tagline": "A daily reading of the world press, in its own languages",
+  "ear_left": "Lausanne edition",
+  "date_long": "Friday 1 January 2027",
+  "coverage": "81 outlets · 50 countries · 18 languages",
+  "edition_label": "Morning edition",
+  "coverage_note": "Coverage today: 15 regions, 22 of 22 sub-regions. Thin: Oceania, North America, Southern Africa."
+ },
+ "headlines": [
+  {
+   "text": "Avalanche buries a Kashmir border village: 31 dead, 25+ missing",
+   "story": 1
+  },
+  {
+   "text": "Trump says no Iran strike is imminent; Tehran says it is ready for war",
+   "story": 2
+  },
+  {
+   "text": "Congo's month-long aid pause begins as Kabila reviews rebel officers",
+   "story": 3
+  },
+  {
+   "text": "Minimum wages rise from Istanbul to Hanoi on 1 January",
+   "story": 4
+  },
+  {
+   "text": "Houthis say a Saudi strike killed 12 of one family",
+   "story": 5
+  },
+  {
+   "text": "Ukraine's truce mostly holds; a drone kills a boy in Kharkiv",
+   "story": 6
+  },
+  {
+   "text": "Mexico opens every public clinic to every patient",
+   "tag": "Under-covered"
+  }
+ ],
+ "stories": [
+  {
+   "id": "kashmir-snow-avalanches-nine-dead",
+   "region": "asia",
+   "score": 32,
+   "kicker": "South Asia · Kashmir",
+   "status": "Developing",
+   "title": "Avalanche buries a Kashmir border village, leaving 31 dead and 25 missing",
+   "dek": "One of the deadliest avalanches in Kashmir in years cut off a village near the Line of Control, and another storm is due.",
+   "facts": [
+    "Police in Jammu and Kashmir say 31 bodies, 18 of them women, had been recovered by New Year's Day from GG Sheikh, a village in the Gurez valley near the Line of Control, and that more than 25 people are missing. One child was pulled out alive. Some officials put the toll above 65, which police have not confirmed. With phone networks down, word reached the authorities days late; the slide probably came on the night of 27 December.",
+    "Blizzards grounded helicopters and a rescue team set out on foot. Chief Minister Omar Abdullah asked Delhi for more teams and aircraft; Prime Minister Narendra Modi announced Rs 2 lakh for each bereaved family. Avalanche warnings cover 12 districts, with another storm due on 2–4 January."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "Some officials put the toll above 65",
+     "note": "Police confirm 31 bodies recovered and more than 25 missing; no independent count of the village toll exists yet."
+    }
+   ],
+   "views": [
+    {
+     "who": "Kashmiri press (Kashmir Reader):",
+     "view": "calls it a disaster foretold, after smaller avalanches all week.",
+     "links": [
+      {
+       "outlet": "Kashmir Reader",
+       "url": "https://kashmirreader.com/2027/01/01/31-killed-25-missing-as-avalanche-buries-gurez-village/",
+       "title": "31 killed, 25 missing as avalanche buries Gurez village"
+      }
+     ]
+    },
+    {
+     "who": "Jammu and Kashmir government (Omar Abdullah):",
+     "view": "expected about 60 dead; nobody foresaw 10 to 13 feet of snow.",
+     "links": [
+      {
+       "outlet": "Kashmir Life",
+       "url": "https://kashmirlife.net/gurez-avalanche-around-60-feared-dead-in-gg-sheikh-village-says-omar-abdullah-468091/",
+       "title": "Gurez avalanche: around 60 feared dead in GG Sheikh village, says Omar Abdullah"
+      }
+     ]
+    },
+    {
+     "who": "Opposition (PDP leader Mehbooba Mufti, via PTC News):",
+     "view": "fears a second tragedy in nearby Checkwali and Nero.",
+     "links": [
+      {
+       "outlet": "PTC News",
+       "url": "https://www.ptcnews.tv/nation/jammu-kashmir-gurez-village-avalanche-tragedy-death-toll-rescue-operation-4433389",
+       "title": "Over 65 killed, several missing as massive avalanche flattens J&K's remote Gurez village"
+      }
+     ]
+    },
+    {
+     "who": "Pakistani press (Dawn):",
+     "view": "the same snow cut off Pakistan's upper Astore, where three died.",
+     "links": [
+      {
+       "outlet": "Dawn",
+       "url": "https://www.dawn.com/news/2053309/landslide-kills-two-near-skardu-as-snowfall-disrupts-traffic-to-china",
+       "title": "Landslide kills two near Skardu as snowfall disrupts traffic to China"
+      }
+     ]
+    },
+    {
+     "who": "Qatari press (Al Jazeera):",
+     "view": "calls it the heaviest snowfall in decades, with about 396 cm at Sonamarg.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+       "title": "Dozens feared dead as avalanche hits India-administered Kashmir's village"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Kashmir Reader",
+     "url": "https://kashmirreader.com/2027/01/01/31-killed-25-missing-as-avalanche-buries-gurez-village/",
+     "title": "31 killed, 25 missing as avalanche buries Gurez village"
+    },
+    {
+     "outlet": "PTC News",
+     "url": "https://www.ptcnews.tv/nation/jammu-kashmir-gurez-village-avalanche-tragedy-death-toll-rescue-operation-4433389",
+     "title": "Over 65 killed, several missing as massive avalanche flattens J&K's remote Gurez village"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+     "title": "Dozens feared dead as avalanche hits India-administered Kashmir's village"
+    }
+   ],
+   "place": {
+    "lon": 74.8,
+    "lat": 34.75,
+    "label": "Gurez",
+    "span": 7,
+    "highlight": [
+     "India"
+    ],
+    "secondary": [
+     "Pakistan"
+    ],
+    "extra": [
+     {
+      "lon": 74.8,
+      "lat": 34.08,
+      "label": "Srinagar"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "31",
+     "label": "bodies recovered in GG Sheikh"
+    },
+    {
+     "value": "25+",
+     "label": "people still missing"
+    },
+    {
+     "value": "12",
+     "label": "districts under avalanche warning"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "26 Dec",
+     "text": "Avalanches in Tulail kill three; another buries homes in Badugam that evening"
+    },
+    {
+     "date": "27 Dec",
+     "text": "Slide probably buries GG Sheikh at night"
+    },
+    {
+     "date": "29 Dec",
+     "text": "Search ends in three Tulail villages after 11 bodies are found"
+    },
+    {
+     "date": "30 Dec",
+     "text": "Snow toll across Kashmir, Ladakh and Himachal reaches 28"
+    },
+    {
+     "date": "31 Dec",
+     "text": "Police confirm 31 dead and 25 missing in GG Sheikh; one child found alive"
+    },
+    {
+     "date": "2–4 Jan",
+     "text": "New storm forecast for Kashmir; warnings in 12 districts"
+    }
+   ],
+   "image": {
+    "file": "images/kashmir-gurez.jpg",
+    "caption": "The Kishanganga river in the Gurez valley (2009)",
+    "credit": "Photo: Zahid samoon / Wikimedia Commons, CC BY 3.0"
+   }
+  },
+  {
+   "id": "trump-weighs-resuming-iran-strikes-hormuz-tankers",
+   "region": "mena",
+   "score": 31,
+   "kicker": "Middle East · US and Iran",
+   "status": "Developing",
+   "title": "Trump says no strike on Iran is imminent as Tehran says it is ready for war",
+   "dek": "Oil jumped on talk of renewed war, and five regional powers are expected in Tehran on Sunday to seek a way out.",
+   "facts": [
+    "After meeting his security team, President Donald Trump said on 31 December that there was \"nothing imminent\" on Iran, though it was \"misbehaving\". Foreign Minister Abbas Araqchi, speaking at a bombed girls' school, said Iran was more ready for war than ever. Iran's military says nine tankers have caught fire after hitting mines near Hormuz; no shipowner or monitor has confirmed it. Brent rose more than 5%. The foreign ministers of Pakistan, Qatar, Egypt, Saudi Arabia and Turkey are expected in Tehran on Sunday, Iranian sources say."
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "nine tankers have caught fire after hitting mines",
+     "note": "Only Iran's forces report the mine strikes; no ship was named and UKMTO, shipowners and the US have not confirmed them."
+    }
+   ],
+   "contrast": [
+    {
+     "who": "Iran",
+     "says": "Do not threaten us: Iran is more ready for war than at any time"
+    },
+    {
+     "who": "Trump",
+     "says": "Nothing is imminent, but Iran is misbehaving and no option is ruled out"
+    }
+   ],
+   "views": [
+    {
+     "who": "Iran's government (Araqchi, via Reuters):",
+     "view": "says threats will not work and aim to wreck its regional diplomacy.",
+     "links": [
+      {
+       "outlet": "Business Standard (Reuters)",
+       "url": "https://www.business-standard.com/world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes-127010100115_1.html",
+       "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes"
+      }
+     ]
+    },
+    {
+     "who": "US officials (via Axios):",
+     "view": "say strikes are weighed to push Tehran back to talks.",
+     "links": [
+      {
+       "outlet": "Axios",
+       "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+       "title": "Trump convenes Iran meeting as he considers fresh strikes"
+      }
+     ]
+    },
+    {
+     "who": "Pakistani press (The News):",
+     "view": "says five capitals are invited to discuss a regional security system without Washington.",
+     "links": [
+      {
+       "outlet": "The News",
+       "url": "https://www.thenews.pk/story/1457789-pakistan-qatar-egypt-saudi-arabia-and-turkey-fms-expected-in-iran-on-sunday",
+       "title": "Pakistan, Qatar, Egypt, Saudi Arabia and Turkey FMs expected in Iran on Sunday"
+      }
+     ]
+    },
+    {
+     "who": "Israeli government (Defence Minister Avigdor Lieberman, via Reuters):",
+     "view": "says Israel is preparing for every possibility.",
+     "links": [
+      {
+       "outlet": "GMA News (Reuters)",
+       "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/",
+       "title": "Trump: 'Nothing imminent' on Iran strikes as Tehran seeks regional talks"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "GMA News (Reuters)",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/",
+     "title": "Trump: 'Nothing imminent' on Iran strikes as Tehran seeks regional talks"
+    },
+    {
+     "outlet": "Business Standard (Reuters)",
+     "url": "https://www.business-standard.com/world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes-127010100115_1.html",
+     "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes"
+    },
+    {
+     "outlet": "The News",
+     "url": "https://www.thenews.pk/story/1457789-pakistan-qatar-egypt-saudi-arabia-and-turkey-fms-expected-in-iran-on-sunday",
+     "title": "Pakistan, Qatar, Egypt, Saudi Arabia and Turkey FMs expected in Iran on Sunday"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+     "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines"
+    }
+   ],
+   "place": {
+    "lon": 56.3,
+    "lat": 26.6,
+    "label": "Strait of Hormuz",
+    "span": 22,
+    "highlight": [
+     "Iran"
+    ],
+    "secondary": [
+     "Saudi Arabia",
+     "Qatar",
+     "Oman",
+     "United Arab Emirates"
+    ],
+    "extra": [
+     {
+      "lon": 51.39,
+      "lat": 35.69,
+      "label": "Tehran"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "9",
+     "label": "tankers Iran says hit mines"
+    },
+    {
+     "value": "5",
+     "label": "foreign ministers expected in Tehran"
+    }
+   ],
+   "image": {
+    "file": "images/hormuz.jpg",
+    "caption": "The Strait of Hormuz and the Musandam Peninsula seen from space (2018)",
+    "credit": "NASA GSFC, MODIS Rapid Response, public domain"
+   },
+   "whats_new": "On Thursday 31 December Trump said no strike on Iran was imminent, Iran said it was ready for war and now counts nine tankers hit, and five regional foreign ministers were said to be due in Tehran on Sunday."
+  },
+  {
+   "id": "drc-frn-one-month-humanitarian-pause",
+   "region": "africa",
+   "score": 28,
+   "kicker": "Africa · DR Congo · East",
+   "status": "Pause from 31 Dec",
+   "title": "Kabila reviews new rebel officers as Congo's month-long aid pause begins",
+   "facts": [
+    "A one-month humanitarian pause between Congo's government and the FRN rebels, formerly AFC/M23, took effect at 22:00 on 31 December across the east, promising free movement and safe aid, first to Minembwe and the Ruzizi plain. Qatar, the US, Switzerland and the AU back it; Radio Okapi had no reports of fighting after it began. The same day, former president Joseph Kabila, now the FRN's leader, appeared in uniform at a graduation of more than 600 of its officers, says Rwanda's New Times."
+   ],
+   "views": [
+    {
+     "who": "Kinshasa press (MediaCongo):",
+     "view": "calls Kabila's parade a \"show\" and doubts the truce will last.",
+     "links": [
+      {
+       "outlet": "MediaCongo",
+       "url": "https://www.mediacongo.net/article-actualite-171217_guerre_dans_l_est_malgre_le_show_de_kabila_kinshasa_et_le_frn_annoncent_une_treve_humanitaire.html",
+       "lang": "French",
+       "title": "Despite Kabila's 'show', Kinshasa and the FRN announce a humanitarian truce"
+      }
+     ]
+    },
+    {
+     "who": "Rwandan pro-government press (New Times):",
+     "view": "presents Kabila as the FRN's president building a disciplined army.",
+     "links": [
+      {
+       "outlet": "The New Times",
+       "url": "https://www.newtimes.co.rw/article/41597/news/africa/kabila-commissions-600-new-frn-soldiers",
+       "title": "Kabila commissions 600 new FRN soldiers"
+      }
+     ]
+    },
+    {
+     "who": "Congo's government (spokesman Patrick Muyaya, 21 December):",
+     "view": "could not oppose a pause but says Rwanda must commit and stop attacks.",
+     "links": [
+      {
+       "outlet": "Actualite.cd",
+       "url": "https://actualite.cd/2026/12/22/treve-humanitaire-nous-ne-pouvons-pas-nous-opposer-une-telle-idee-repete-kinshasa-mais",
+       "lang": "French",
+       "title": "Humanitarian truce: 'we cannot oppose such an idea', Kinshasa repeats, but..."
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/31/actualite/securite/guerre-dans-lest-de-la-rdc-le-gouvernement-et-le-frn-conviennent-dune",
+     "lang": "French",
+     "title": "War in eastern DRC: government and FRN agree a one-month humanitarian pause"
+    },
+    {
+     "outlet": "MediaCongo",
+     "url": "https://www.mediacongo.net/article-actualite-171217_guerre_dans_l_est_malgre_le_show_de_kabila_kinshasa_et_le_frn_annoncent_une_treve_humanitaire.html",
+     "lang": "French",
+     "title": "Despite Kabila's 'show', Kinshasa and the FRN announce a humanitarian truce"
+    },
+    {
+     "outlet": "The New Times",
+     "url": "https://www.newtimes.co.rw/article/41597/news/africa/kabila-commissions-600-new-frn-soldiers",
+     "title": "Kabila commissions 600 new FRN soldiers"
+    },
+    {
+     "outlet": "KOACI",
+     "url": "https://www.koaci.com/article/2026/12/27/congo-rdc/politique/rdc-dans-ses-voeux-tshisekedi-reconnait-que-la-paix-nest-pas-revenue-partout_204145.html",
+     "lang": "French",
+     "title": "DRC: in his New Year wishes, Tshisekedi acknowledges peace has not returned everywhere"
+    }
+   ],
+   "place": {
+    "lon": 28.9,
+    "lat": -3.6,
+    "label": "Minembwe",
+    "span": 12,
+    "highlight": [
+     "Dem. Rep. Congo"
+    ],
+    "secondary": [
+     "Rwanda",
+     "Burundi",
+     "Uganda"
+    ],
+    "extra": [
+     {
+      "lon": 29.23,
+      "lat": -1.68,
+      "label": "Goma"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "1 month",
+     "label": "renewable pause from 22:00, 31 Dec"
+    },
+    {
+     "value": "600+",
+     "label": "FRN officers graduated (New Times)"
+    }
+   ],
+   "image": {
+    "file": "images/minembwe.jpg",
+    "caption": "Aerial view of the Eben-Ezer University campus in Minembwe (2016)",
+    "credit": "Photo: Sputink / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "whats_new": "On Thursday 31 December the pause took effect at 22:00, the same day Joseph Kabila appeared in uniform at a graduation of more than 600 FRN officers."
+  },
+  {
+   "id": "minimum-wages-rise-1-january-2027",
+   "region": "world",
+   "score": 27,
+   "kicker": "World · Work and pay",
+   "status": "From 1 January",
+   "title": "Minimum wages rise from Istanbul to Hanoi as 2027 begins",
+   "facts": [
+    "Millions of the lowest-paid workers get raises from 1 January. Turkey's net minimum wage rises 30%, to 36,521 lira a month. Colombia's rises 10.1% to 1,927,746 pesos, the first agreed deal in three years. Côte d'Ivoire lifts its minimum from 75,000 to 82,500 CFA francs and adds a 13th month for civil servants. Vietnam's regional minimums rise 7.3–9.2%, Germany's reaches €14.60 an hour, and 16 US states raise theirs."
+   ],
+   "views": [
+    {
+     "who": "Colombian press (Portafolio, El Tiempo):",
+     "view": "argue workers gain in real terms, in the first agreed deal in three years.",
+     "links": [
+      {
+       "outlet": "Portafolio",
+       "url": "https://www.portafolio.co/economia/gobierno/gobierno-de-la-espriella-expidio-los-decretos-que-fijan-el-salario-minimo-y-el-auxilio-de-transporte-para-508943",
+       "lang": "Spanish",
+       "title": "De la Espriella government issues the decrees setting the 2027 minimum wage and transport allowance"
+      },
+      {
+       "outlet": "El Tiempo",
+       "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671",
+       "lang": "Spanish",
+       "title": "De la Espriella government issues decree making the 2027 minimum-wage rise official"
+      }
+     ]
+    },
+    {
+     "who": "Ivorian government (via APA):",
+     "view": "Ouattara says the minimum wage has more than doubled since 2011.",
+     "links": [
+      {
+       "outlet": "APA News",
+       "url": "https://fr.apanews.net/social/rci-le-smig-porte-a-82-500-fcfa-et-un-13e-mois-instaure/",
+       "lang": "French",
+       "title": "Côte d'Ivoire: minimum wage raised to 82,500 FCFA and a 13th month introduced"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Sözcü",
+     "url": "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765",
+     "lang": "Turkish",
+     "title": "2027 minimum wage announced: 30% raise"
+    },
+    {
+     "outlet": "El Tiempo",
+     "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671",
+     "lang": "Spanish",
+     "title": "De la Espriella government issues decree making the 2027 minimum-wage rise official"
+    },
+    {
+     "outlet": "APA News",
+     "url": "https://fr.apanews.net/social/rci-le-smig-porte-a-82-500-fcfa-et-un-13e-mois-instaure/",
+     "lang": "French",
+     "title": "Côte d'Ivoire: minimum wage raised to 82,500 FCFA and a 13th month introduced"
+    },
+    {
+     "outlet": "VnExpress",
+     "url": "https://vnexpress.net/luong-toi-thieu-vung-tang-310-000-390-000-dong-tu-nam-2027-5140183.html",
+     "lang": "Vietnamese",
+     "title": "Regional minimum wage rises 310,000–390,000 dong from 2027"
+    },
+    {
+     "outlet": "KTVU (Fox)",
+     "url": "https://www.ktvu.com/news/16-states-boosting-minimum-wage",
+     "title": "These 16 states are boosting minimum wage for millions of workers in 2027"
+    }
+   ],
+   "place": {
+    "lon": 20,
+    "lat": 20,
+    "label": "1 January raises",
+    "span": 90,
+    "highlight": [
+     "Turkey",
+     "Colombia",
+     "Côte d'Ivoire",
+     "Vietnam",
+     "Germany"
+    ]
+   },
+   "chart": {
+    "title": "Minimum wage rise on 1 Jan, %",
+    "bars": [
+     {
+      "label": "Turkey (net)",
+      "value": 30,
+      "highlight": true
+     },
+     {
+      "label": "Colombia",
+      "value": 10.1
+     },
+     {
+      "label": "Côte d'Ivoire",
+      "value": 10
+     },
+     {
+      "label": "Vietnam (top band)",
+      "value": 7.3
+     },
+     {
+      "label": "Germany",
+      "value": 5
+     }
+    ],
+    "source": "Source: Sözcü, El Tiempo, APA, VnExpress, dpa; Côte d'Ivoire, Vietnam and Germany from the old and new rates"
+   }
+  },
+  {
+   "id": "yemen-saudi-strikes-ras-isa-houthi-taiz-siege",
+   "region": "mena",
+   "score": 26,
+   "kicker": "Middle East · Yemen and Saudi Arabia",
+   "status": "Developing",
+   "title": "Houthis say a Saudi strike killed 12 of one family as missiles target Riyadh",
+   "facts": [
+    "The Houthi-run health ministry says a Saudi air strike hit a family car in Qataba, Dhale province, killing 12 civilians, among them eight children; Riyadh has not commented. The Saudi-led coalition said on 31 December it shot down a cruise missile and two drones aimed at Riyadh and the south-west and cleared 26 Houthi mines in the Red Sea."
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "killing 12 civilians",
+     "note": "The toll comes from the Houthi-run health ministry; the coalition has not responded and no independent count exists."
+    }
+   ],
+   "contrast": [
+    {
+     "who": "Houthis",
+     "says": "Saudi strikes kill families; Saudi towers, ports and ships are targets"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "It intercepts Houthi attacks and takes care to spare civilians"
+    }
+   ],
+   "views": [
+    {
+     "who": "Yemeni pro-government press (Ghad News):",
+     "view": "says the coalition is stopping Houthi attacks and clearing their mines.",
+     "links": [
+      {
+       "outlet": "Ghad News",
+       "url": "https://www.ghadnews.net/2027/01/01/%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D9%8A%D8%AD%D8%A8%D8%B7-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9/",
+       "lang": "Arabic",
+       "title": "Coalition foils Houthi attacks toward Saudi Arabia"
+      }
+     ]
+    },
+    {
+     "who": "Houthi-run health ministry (via Ean Libya):",
+     "view": "says the strike wiped out one family and accuses Riyadh of a tighter blockade.",
+     "links": [
+      {
+       "outlet": "Ean Libya",
+       "url": "https://www.eanlibya.com/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%AA%D8%AA/",
+       "lang": "Arabic",
+       "title": "Saudi–Houthi confrontation escalates; an entire family killed in Dhale"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Ghad News",
+     "url": "https://www.ghadnews.net/2027/01/01/%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D9%8A%D8%AD%D8%A8%D8%B7-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9/",
+     "lang": "Arabic",
+     "title": "Coalition foils Houthi attacks toward Saudi Arabia"
+    },
+    {
+     "outlet": "Khlaasa (Aden al-Ghad)",
+     "url": "https://www.khlaasa.net/1566158",
+     "lang": "Arabic",
+     "title": "Coalition intercepts cruise missile, two drones and a boat"
+    },
+    {
+     "outlet": "Ean Libya",
+     "url": "https://www.eanlibya.com/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%AA%D8%AA/",
+     "lang": "Arabic",
+     "title": "Saudi–Houthi confrontation escalates; an entire family killed in Dhale"
+    }
+   ],
+   "place": {
+    "lon": 44.7,
+    "lat": 13.86,
+    "label": "Qataba",
+    "span": 20,
+    "highlight": [
+     "Yemen",
+     "Saudi Arabia"
+    ],
+    "extra": [
+     {
+      "lon": 46.68,
+      "lat": 24.71,
+      "label": "Riyadh"
+     }
+    ]
+   },
+   "no_photo": "People were killed; no photo of Qataba is available.",
+   "whats_new": "The Houthi-run health ministry says a Saudi strike killed 12 members of one family in Dhale, as the coalition reported downing a cruise missile and drones aimed at Riyadh on 31 December."
+  },
+  {
+   "id": "ukraine-new-year-truce-kyiv-power",
+   "region": "europe",
+   "score": 25,
+   "kicker": "Europe · Russia–Ukraine war",
+   "status": "Truce ends 23:01 Fri",
+   "title": "Ukraine's New Year truce mostly holds, but a Kharkiv drone kills a boy",
+   "facts": [
+    "The 48-hour truce has largely held, with no missile or glide-bomb attacks, and ends at 23:01 Kyiv time on Friday. A Russian drone killed a boy in Kharkiv on 31 December; Ukraine counts three civilians killed, while Moscow logs 420 Ukrainian violations. In Russia's Kursk region the governor puts the toll of Wednesday's strike on Lgov at 19 dead and 40 hurt. Each side freed 700 prisoners."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "19 dead and 40 hurt",
+     "note": "Russian figures for Lgov differ: the governor gives 19 dead, state accounts up to 23. Ukraine has not commented."
+    }
+   ],
+   "contrast": [
+    {
+     "who": "Ukraine's army",
+     "says": "Russia broke the truce thousands of times, killing three civilians"
+    },
+    {
+     "who": "Russia's defence ministry",
+     "says": "Ukraine broke it 420 times; Russian troops keep the truce"
+    }
+   ],
+   "views": [
+    {
+     "who": "Russian exile press (Novaya Gazeta Europe):",
+     "view": "calls Lgov the deadliest strike on a Russian town in three years.",
+     "links": [
+      {
+       "outlet": "Novaya Gazeta Europe",
+       "url": "https://novayagazeta.eu/articles/2026/12/31/chislo-pogibshikh-pri-vcherashnem-udare-po-lgovu-vyroslo-do-19-postradavshikh-do-40-news",
+       "lang": "Russian",
+       "title": "Death toll from yesterday's strike on Lgov rises to 19, injured to 40"
+      }
+     ]
+    },
+    {
+     "who": "Ukrainian press (Kyiv Independent):",
+     "view": "says Russia kept flying attack drones during the truce.",
+     "links": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+       "title": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462",
+     "title": "Russia-Ukraine New Year truce appears to hold"
+    },
+    {
+     "outlet": "Novaya Gazeta Europe",
+     "url": "https://novayagazeta.eu/articles/2026/12/31/chislo-pogibshikh-pri-vcherashnem-udare-po-lgovu-vyroslo-do-19-postradavshikh-do-40-news",
+     "lang": "Russian",
+     "title": "Death toll from yesterday's strike on Lgov rises to 19, injured to 40"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+     "title": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647",
+     "title": "Russia and Ukraine accuse each other of violating New Year's ceasefire as prisoner swap concludes"
+    }
+   ],
+   "place": {
+    "lon": 35.0,
+    "lat": 50.5,
+    "label": "Kharkiv",
+    "span": 10,
+    "highlight": [
+     "Ukraine"
+    ],
+    "secondary": [
+     "Russia"
+    ],
+    "extra": [
+     {
+      "lon": 35.27,
+      "lat": 51.66,
+      "label": "Lgov"
+     }
+    ]
+   },
+   "stats": [
+    {
+     "value": "3",
+     "label": "civilians killed in truce, Kyiv says"
+    }
+   ],
+   "no_photo": "People were killed; no photo of the places hit is available."
+  },
+  {
+   "id": "mandar-women-swim-river-water-home",
+   "kind": "life",
+   "region": "asia",
+   "kicker": "Southeast Asia · Indonesia",
+   "title": "Four women who swim the river water home",
+   "facts": [
+    "Before four in the morning Yaya, 63, and three other women take a boat up the Mandar river, on Indonesia's Sulawesi island, with hundreds of empty jerrycans.",
+    "They dig holes in the sandy riverbed and each fills 100 five-litre cans. Then, inner tubes around their bodies, they swim some three hours home, towing the cans on ropes. A can sells for 500 rupiah, about three US cents. Yaya makes about a million rupiah a month, CNA reports, under a third of the provincial minimum wage, and supports three relatives. Half the district's villages have no piped water. A customer says hers \"tastes natural\", though it may not be safe. Floods have swept her away twice. Asri, 46, once looked back and saw a crocodile. \"What can I do about it? It's work,\" she said. The women's children do not gather water."
+   ],
+   "links": [
+    {
+     "outlet": "CNA (via Kiosk News)",
+     "url": "https://kiosknews.app/article/ea8b065583069cc3",
+     "title": "Swimming 3km in crocodile-inhabited waters: the Indonesian women risking their lives to make a living"
+    }
+   ],
+   "place": {
+    "lon": 119.03,
+    "lat": -3.5,
+    "label": "Tinambung",
+    "span": 14,
+    "highlight": [
+     "Indonesia"
+    ]
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "Brent",
+   "value": "$89.89",
+   "change": "+6.6%",
+   "asof": "Closes of Thu 31 Dec; SMI, EUR/CHF of Wed 30 Dec"
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,266",
+   "change": "-0.9%"
+  },
+  {
+   "name": "SMI",
+   "value": "15,106",
+   "change": "0.0%"
+  },
+  {
+   "name": "EUR/CHF",
+   "value": "0.921",
+   "change": "-0.2%"
+  },
+  {
+   "name": "USD/COP (TRM)",
+   "value": "3,467",
+   "change": "+1.4%",
+   "series": [
+    3386.6,
+    3406.91,
+    3419.64,
+    3466.66
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "id": "mexico-universal-health-service-starts",
+   "region": "americas",
+   "where": "Mexico",
+   "title": "Mexico opens every public clinic to every patient",
+   "text": "From 1 January anyone in Mexico, insured or not, can be treated at clinics of the IMSS, the ISSSTE or IMSS-Bienestar, the first stage of the Universal Health Service decreed in April. It starts with primary care, pregnancy, emergencies and continued treatment for cancer, HIV and kidney failure. Patients told TV Azteca the clinics are already overcrowded.",
+   "why": "It changes where more than 130 million people may seek public care.",
+   "evidence": "Covered by Mexican outlets (TV Azteca, El Cronista); no wire report found.",
+   "links": [
+    {
+     "outlet": "TV Azteca",
+     "url": "https://www.tvazteca.com/aztecanoticias/las-instalaciones-no-son-suficientes-para-todos-iniciara-el-servicio-universal-de-salud-en-mexico-asi-funcionara/",
+     "lang": "Spanish",
+     "title": "'The facilities are not enough for everyone': Mexico's Universal Health Service begins"
+    },
+    {
+     "outlet": "El Cronista",
+     "url": "https://www.cronista.com/mexico/actualidad-mx/el-servicio-universal-de-salud-comenzara-a-operar-el-1-de-enero-de-2027-quienes-seran-los-primeros-beneficiarios/",
+     "lang": "Spanish",
+     "title": "The Universal Health Service will start on 1 January 2027: who benefits first"
+    }
+   ],
+   "place": {
+    "lon": -99.13,
+    "lat": 19.43,
+    "label": "Mexico City",
+    "span": 25,
+    "highlight": [
+     "Mexico"
+    ]
+   },
+   "image": {
+    "file": "images/imss.jpg",
+    "caption": "An IMSS building on Tokio Street in Mexico City (2008)",
+    "credit": "Photo: Thelmadatter / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "id": "myanmar-migrant-remittance-28-month-rule",
+   "region": "asia",
+   "where": "Myanmar",
+   "title": "Myanmar's junta makes migrants prove 28 months of remittances before they can keep working abroad",
+   "text": "Since 22 December, Myanmar workers abroad must prove they sent a quarter of their wages home through official channels since October 2024, or be refused the card they need to return to their jobs, The Irrawaddy reported on 28 December. A worker in Singapore who is meant to send S$125 a month must now show transfers of about S$3,500. The official rate, about 4,600 kyat to the dollar against 5,550 on the street, means migrants and their families lose money on every transfer they make, and the labour minister has given contradictory figures, first 28 months and then a \"relaxed\" 12.",
+   "why": "Millions of Myanmar families depend on money from relatives working in Thailand, Malaysia and Singapore, and many workers cannot produce bank records going back more than two years.",
+   "evidence": "Led The Irrawaddy on 28 December, after Myanmar exile media reported the rule from 22 December; we found no report by Reuters, AP, AFP, the BBC or Al Jazeera English.",
+   "links": [
+    {
+     "outlet": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-tightens-remittance-grip-on-migrants-with-28-month-rule.html",
+     "title": "Myanmar Regime Tightens Remittance Grip on Migrants With 28-Month Rule"
+    }
+   ],
+   "place": {
+    "lon": 96.1,
+    "lat": 19.75,
+    "label": "Naypyitaw",
+    "span": 20,
+    "highlight": [
+     "Myanmar"
+    ],
+    "secondary": [
+     "Thailand",
+     "Malaysia"
+    ]
+   }
+  }
+ ],
+ "business": [
+  {
+   "id": "korea-record-december-exports-chips",
+   "region": "asia",
+   "field": "Trade",
+   "where": "South Korea",
+   "title": "Chips double South Korea's exports to a record in December",
+   "text": "Exports reached $141.3 billion in December, more than double a year earlier, as chip sales rose 258%. For 2026 exports rose 68% to $1.19 trillion, with a surplus of $404.8 billion.",
+   "stats": [
+    {
+     "value": "$141.3bn",
+     "label": "December exports"
+    },
+    {
+     "value": "+258%",
+     "label": "chip exports"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874",
+     "title": "South Korea exports hit record $141.3 billion in December on chip sales"
+    }
+   ]
+  },
+  {
+   "id": "wall-street-ends-2026-copper-tariff",
+   "region": "americas",
+   "field": "Markets",
+   "where": "United States",
+   "title": "Wall Street ends 2026 lower as a copper tariff starts",
+   "text": "The S&P 500 fell 0.9% on 31 December to 7,265.61, ending 2026 up 6.1%, its weakest year since 2022, as the 10-year Treasury yield ended at 5.21%. A 15% US tariff on refined copper starts on 1 January, rising to 30% in 2028.",
+   "links": [
+    {
+     "outlet": "Dimsum Daily",
+     "url": "https://www.dimsumdaily.hk/wall-street-ends-2026-on-four-day-losing-streak-cutting-sp-500-annual-gain-to-6-1/",
+     "title": "Wall Street ends 2026 on four-day losing streak, cutting S&P 500 annual gain to 6.1%"
+    }
+   ]
+  },
+  {
+   "id": "swiss-franc-half-safe-haven-2026",
+   "region": "home",
+   "field": "Currencies",
+   "where": "Switzerland",
+   "title": "The franc only half played its safe-haven role in 2026",
+   "text": "The dollar rose from about 0.79 to above 0.86 francs during the year as US rates climbed, while the euro ended near 0.93 francs, close to where it began, Le Temps reports. Banque Syz expects the franc's weakness to be temporary.",
+   "links": [
+    {
+     "outlet": "Le Temps",
+     "url": "https://www.letemps.ch/en/economy/finance/why-the-swiss-franc-did-not-fully-play-its-safe-haven-role-in-2026",
+     "title": "Why the Swiss franc did not fully play its safe-haven role in 2026"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-danantara-dsi-commodity-exports",
+   "region": "asia",
+   "field": "Commodities",
+   "where": "Indonesia",
+   "title": "Indonesia routes coal and palm oil exports through a state firm",
+   "text": "From 1 January, exports of coal, crude palm oil, ferro-alloys and other strategic commodities must go through PT Danantara Sumberdaya Indonesia, part of the state investment fund, after a transition since June; the company says its systems are ready.",
+   "links": [
+    {
+     "outlet": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261231175622-4-798935/perhatian-3-kebijakan-penting-prabowo-siap-jalan-di-1-januari-2027",
+     "lang": "Indonesian",
+     "title": "Attention: 3 important Prabowo policies take effect on 1 January 2027"
+    }
+   ]
+  },
+  {
+   "id": "sudan-2027-budget-inflation-target",
+   "region": "africa",
+   "field": "Public finance",
+   "where": "Sudan",
+   "title": "Sudan's wartime budget aims to cut inflation to 40%",
+   "text": "The cabinet approved a 2027 budget targeting 8.4% growth and inflation of 40%, down from 67% in 2026, financed by bonds, sukuk and a reconstruction fund rather than foreign loans.",
+   "links": [
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322986",
+     "title": "Sudan cabinet approves 2027 budget targeting 8.4% growth"
+    }
+   ]
+  },
+  {
+   "id": "hungary-refunds-mining-levy-wealth-tax",
+   "region": "europe",
+   "field": "Public finance",
+   "where": "Hungary",
+   "title": "Hungary refunds a mining levy the EU court struck down",
+   "text": "The new government set aside 117.3 billion forints to repay a supplementary mining royalty, with interest, that the EU Court of Justice ruled illegal in January 2026, and brought in a tax on net wealth above a billion forints, first due in August.",
+   "links": [
+    {
+     "outlet": "Index.hu",
+     "url": "https://index.hu/belfold/2026/12/29/kiegeszito-banyajaradek-europai-unio-birosaga-europai-bizottsag/",
+     "lang": "Hungarian",
+     "title": "The government will repay 117 billion forints"
+    }
+   ]
+  },
+  {
+   "id": "philippines-reenacted-budget-2027",
+   "region": "asia",
+   "field": "Public finance",
+   "where": "Philippines",
+   "title": "The Philippines starts 2027 on last year's budget",
+   "text": "The P7.2 trillion 2027 budget reached President Ferdinand Marcos only on 28 December, so the government runs on a reenacted 2026 budget; the executive secretary says operations are unhampered. Infrastructure spending was down 26.9% by November after a flood-control corruption scandal.",
+   "links": [
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/headlines/2027/01/01/2580293/budget-reenacted-govt-operations-unhampered",
+     "title": "'Budget reenacted; gov't operations unhampered'"
+    }
+   ]
+  }
+ ],
+ "opinion": [
+  {
+   "field": "Europe · 2027",
+   "where": "Irish and pan-Arab press",
+   "title": "A year of elections that could remake Europe",
+   "text": "The *Irish Times* (Ireland) warns that 2026's setbacks for the populist right are reversible, and that 2027 votes in France, Italy and Poland could bring Eurosceptics to power. *Al Majalla* (pan-Arab) calls 2027 a hard test of European cohesion.",
+   "links": [
+    {
+     "outlet": "ariva (Irish Times press voice)",
+     "url": "https://www.ariva.de/news/pressestimme-irish-times-eu-koennte-2027-vor-grossen-12252642",
+     "lang": "German",
+     "title": "Irish Times: the EU could face great challenges in 2027"
+    },
+    {
+     "outlet": "Al Majalla",
+     "url": "https://www.majalla.com/node/334990",
+     "lang": "Arabic",
+     "title": "Europe in 2027: a test of cohesion in an election year"
+    }
+   ]
+  },
+  {
+   "field": "Ukraine · Truces",
+   "where": "Ukrainian press",
+   "title": "Truces as gifts to Trump",
+   "text": "In *UNIAN* (Ukraine), political scientist Vadym Denysenko argues that Putin agrees to short holiday truces as gestures to the White House rather than steps to peace, and that the format of talks for 2027 is deadlocked.",
+   "links": [
+    {
+     "outlet": "UNIAN",
+     "url": "https://www.unian.ua/politics/naslidki-peremir-ya-yakimi-budut-peregovori-v-2027-roci-novini-ukrajina-amp-13603353.html",
+     "lang": "Ukrainian",
+     "title": "Consequences of the truce: what talks will look like in 2027"
+    }
+   ]
+  },
+  {
+   "field": "DR Congo · Kabila",
+   "where": "Congolese and Rwandan press",
+   "title": "A truce under a general's cap",
+   "text": "Kinshasa's *MediaCongo* calls Kabila's uniformed parade on the day the pause began a \"show\" that undercuts it; Rwanda's pro-government *New Times* presents him as the FRN's president building an army.",
+   "links": [
+    {
+     "outlet": "MediaCongo",
+     "url": "https://www.mediacongo.net/article-actualite-171217_guerre_dans_l_est_malgre_le_show_de_kabila_kinshasa_et_le_frn_annoncent_une_treve_humanitaire.html",
+     "lang": "French",
+     "title": "Despite Kabila's 'show', Kinshasa and the FRN announce a humanitarian truce"
+    },
+    {
+     "outlet": "The New Times",
+     "url": "https://www.newtimes.co.rw/article/41597/news/africa/kabila-commissions-600-new-frn-soldiers",
+     "title": "Kabila commissions 600 new FRN soldiers"
+    }
+   ]
+  },
+  {
+   "field": "Nigeria · Election",
+   "where": "Nigerian press",
+   "title": "What is the opposition for?",
+   "text": "In *The Guardian* (Nigeria), analyst Akin Olukiran writes that the coalitions against President Tinubu share a goal but no governing philosophy, and must say where they stand on his fuel-subsidy, currency and tax reforms; he adds that Tinubu must show those reforms are making lives better.",
+   "links": [
+    {
+     "outlet": "The Guardian Nigeria",
+     "url": "https://guardian.ng/opinion/columnists/elections-2027-making-sense-of-the-choices-before-nigerians/",
+     "title": "Elections 2027: making sense of the choices before Nigerians"
+    }
+   ]
+  },
+  {
+   "field": "Cuba · US strike",
+   "where": "Panamanian press",
+   "title": "Neither dictatorship nor intervention",
+   "text": "In *La Prensa* (Panama), Daniel Zovatto argues that US force can neutralise a supposed military threat in Cuba but cannot build democracy, as Venezuela showed; he rejects both the Cuban government and unilateral intervention and calls for a negotiated transition.",
+   "links": [
+    {
+     "outlet": "La Prensa",
+     "url": "https://www.prensa.com/politica/cuba-bajo-fuego-los-limites-de-la-diplomacia-de-la-fuerza/",
+     "lang": "Spanish",
+     "title": "Cuba under fire: the limits of the diplomacy of force"
+    }
+   ]
+  }
+ ],
+ "week": [
+  {
+   "date": "Fri 1 Jan",
+   "where": "Switzerland",
+   "text": "National commemoration for the Crans-Montana fire victims in Grône, 10:00"
+  },
+  {
+   "date": "Fri 1 Jan",
+   "where": "Colombia",
+   "text": "Petrol VAT rises to 19%; minimum wage 1,927,746 pesos"
+  },
+  {
+   "date": "Fri 1 Jan, 23:01",
+   "where": "Russia · Ukraine",
+   "text": "New Year truce ends (Kyiv time)"
+  },
+  {
+   "date": "Sat 2 Jan",
+   "where": "United States",
+   "text": "Rose Parade in Pasadena, postponed from Friday"
+  },
+  {
+   "date": "2–4 Jan",
+   "where": "Kashmir",
+   "text": "New western disturbance; avalanche warnings in 12 districts"
+  },
+  {
+   "date": "Sun 3 Jan",
+   "where": "Iran",
+   "text": "Foreign ministers of Pakistan, Qatar, Egypt, Saudi Arabia and Turkey expected in Tehran"
+  },
+  {
+   "date": "Tue 5 Jan",
+   "where": "Brazil",
+   "text": "Lula sworn in for a fourth term in Brasília"
+  },
+  {
+   "date": "Wed 6 Jan",
+   "where": "Nepal",
+   "text": "Chinese Communist Party delegation briefs all parliamentary parties in Kathmandu"
+  },
+  {
+   "date": "After 7 Jan",
+   "where": "Serbia",
+   "text": "President-elect Radomir Saičić takes the oath"
+  },
+  {
+   "date": "Fri 8 Jan",
+   "where": "United States",
+   "text": "December jobs report"
+  },
+  {
+   "date": "Wed 13 Jan",
+   "where": "United States",
+   "text": "December consumer prices"
+  },
+  {
+   "date": "Sat 16 Jan",
+   "where": "Nigeria",
+   "text": "First round of the general election"
+  }
+ ],
+ "science": [
+  {
+   "id": "finland-shoulder-osteoarthritis-often-painless",
+   "region": "europe",
+   "field": "Health",
+   "where": "Finland · University of Helsinki",
+   "title": "Shoulder arthritis is common in older Finns, and often painless",
+   "text": "X-rays of both shoulders of 601 randomly chosen Finns aged 41–76 found osteoarthritis in at least one shoulder in 39%, and in 82% of men and 50% of women aged 65–76. It was found in 36% of painful shoulders and 29% of pain-free ones. Peer-reviewed study in Annals of Internal Medicine.",
+   "chart": {
+    "title": "Shoulder arthritis on X-ray, %",
+    "bars": [
+     {
+      "label": "All, 41–76",
+      "value": 39
+     },
+     {
+      "label": "Men 65–76",
+      "value": 82,
+      "highlight": true
+     },
+     {
+      "label": "Women 65–76",
+      "value": 50
+     }
+    ],
+    "source": "Source: University of Helsinki, Annals of Internal Medicine"
+   },
+   "links": [
+    {
+     "outlet": "BrightSurf (University of Helsinki release)",
+     "url": "https://www.brightsurf.com/news/LMJY3J5L/many-finns-have-osteoarthritis-in-their-shoulder-but-it-doesnt-always-hurt.html",
+     "title": "Many Finns have osteoarthritis in their shoulder, but it doesn't always hurt"
+    }
+   ],
+   "why": "An X-ray finding alone may not explain shoulder pain."
+  },
+  {
+   "id": "eu-fp10-research-budget-2027",
+   "region": "europe",
+   "field": "Science policy",
+   "where": "European Union",
+   "title": "Europe argues over its next research budget",
+   "text": "Among Nature's events to watch in 2027 is the fight over the EU's research programme for 2028–34: about €175 billion in the Commission's draft against about €160 billion under António Costa's proposal.",
+   "chart": {
+    "title": "EU research programme, € billion",
+    "bars": [
+     {
+      "label": "Now (2021–27)",
+      "value": 95.5
+     },
+     {
+      "label": "FP10, Costa",
+      "value": 160
+     },
+     {
+      "label": "FP10, Commission",
+      "value": 175,
+      "highlight": true
+     }
+    ],
+    "source": "Source: APA, Xinhua (state), citing Nature"
+   },
+   "links": [
+    {
+     "outlet": "VOL.AT (APA)",
+     "url": "https://www.vol.at/wissenschaftsjahr-2027-bringt-weitere-ki-bomben-und-hitze/11702753",
+     "lang": "German",
+     "title": "Science year 2027 brings more 'AI bombs' and heat"
+    },
+    {
+     "outlet": "Xinhua (state)",
+     "url": "https://www.news.cn/tech/20261228/e70bd72adfea44db9f8a89c6b93c2f54/c.html",
+     "lang": "Chinese",
+     "title": "Scientific discoveries and events worth watching in 2027"
+    }
+   ],
+   "why": "The programme funds much of Switzerland's and Europe's academic research."
+  },
+  {
+   "id": "eth-food-waste-protein-co2-capture",
+   "region": "home",
+   "field": "Climate",
+   "where": "Switzerland · ETH Zurich",
+   "title": "ETH beads made from food-waste protein soak up CO2",
+   "text": "Researchers at ETH Zurich made beads from food-waste protein that capture 97 mg of carbon dioxide per gram, up to 50% more than synthetic materials used to pull CO2 from the air, swissinfo reports in a review of the year's Swiss research; no journal is named.",
+   "links": [
+    {
+     "outlet": "swissinfo",
+     "url": "https://www.swissinfo.ch/eng/research-frontiers/eight-swiss-inventions-and-breakthroughs-that-stood-out-in-2026/92498230",
+     "title": "Eight Swiss inventions and breakthroughs that stood out in 2026"
+    }
+   ],
+   "image": {
+    "file": "images/ethz.jpg",
+    "caption": "The main building of ETH Zurich (2019)",
+    "credit": "Photo: Ank Kumar / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "why": "Cheaper materials from waste could cut the cost of removing CO2 from the air."
+  },
+  {
+   "id": "china-mers-urumqi-relative-antibodies",
+   "region": "asia",
+   "field": "Health · Outbreaks",
+   "where": "China · WHO",
+   "title": "WHO won't yet call a MERS patient's relative a fourth case",
+   "text": "MERS antibodies were found in a symptom-free adult who lived with a man sick in Urumqi since November; the WHO said on 31 December it is too early to say the virus passed between people. China reported three cases on 18 December, its first since 2015.",
+   "links": [
+    {
+     "outlet": "GMA News (Reuters)",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1014251/who-says-household-contact-of-mers-patient-in-china-tests-positive/story/",
+     "title": "WHO says household contact of MERS patient in China tests positive"
+    }
+   ],
+   "why": "Sustained spread between people would raise the risk; so far there is no evidence of it."
+  },
+  {
+   "id": "china-brain-computer-interface-approval",
+   "region": "asia",
+   "field": "Neurotechnology",
+   "where": "China · Tsinghua University",
+   "title": "China approves an implanted brain-computer interface for sale",
+   "text": "State media's list of China's top ten science stories of 2026 puts first the market approval of an invasive brain-computer interface developed by Tsinghua University and Neuracle, which it calls the first such approval in the world. The list also includes a nuclear clock based on thorium-229, the confirmation of a glueball particle at the BESIII detector and rubidium atoms cooled to 9.7 picokelvin aboard China's space station.",
+   "links": [
+    {
+     "outlet": "Science and Technology Daily (state)",
+     "url": "https://www.stdaily.com/web/English/2026-12/28/content_637327.html",
+     "title": "2026 Top 10 Sci-tech News in China"
+    }
+   ],
+   "why": "This is state media's own ranking; the device's trial results were not given."
+  },
+  {
+   "id": "india-skyroot-vikram-1-space-year",
+   "region": "asia",
+   "field": "Space",
+   "where": "India · ISRO, Skyroot",
+   "title": "India's first private rocket reached orbit in 2026",
+   "text": "Skyroot's Vikram-1 reached orbit on 18 July, India's first private orbital launch, and EOS-05 became its first imaging satellite in geosynchronous orbit.",
+   "links": [
+    {
+     "outlet": "Deccan Herald",
+     "url": "https://www.deccanherald.com/science/space/yearender-2026-isro-indian-private-space-sector-push-new-frontiers-4264936",
+     "title": "Yearender 2026: ISRO, Indian private space sector push new frontiers"
+    }
+   ],
+   "why": "India now counts about 400 space start-ups in an $8.4 billion space economy."
+  },
+  {
+   "id": "mud-ghost-spider-phuket",
+   "region": "asia",
+   "field": "Life sciences",
+   "where": "Thailand · Phuket",
+   "title": "A spider that wears a coat of mud, named after a ghost",
+   "text": "In Phuket's forest leaf litter, scientists found 34 small spiders caked in soil, with only the lenses of their eight eyes bare. Described in ZooKeys as a new species, *Cryptothele dorotabo* is named after a one-eyed mud ghost of Japanese folklore; how the mud sticks is unknown.",
+   "links": [
+    {
+     "outlet": "Pensoft (ZooKeys)",
+     "url": "https://blog.pensoft.net/2026/11/30/muddy-spider-named-after-a-one-eyed-japanese-ghost-discovered-in-thailand/",
+     "title": "Muddy spider named after a one-eyed Japanese ghost discovered in Thailand"
+    }
+   ]
+  }
+ ],
+ "roundup": [
+  {
+   "id": "panama-martinelli-odebrecht-10-years",
+   "region": "americas",
+   "where": "Panama",
+   "title": "Panama court gives ex-president Martinelli 10 years for Odebrecht money laundering",
+   "text": "A court sentenced former president Ricardo Martinelli to 10 years and an $11.2 million fine for laundering Odebrecht bribes; he followed the trial from Colombia, where he has asylum.",
+   "countries": [
+    "Panama"
+   ],
+   "links": [
+    {
+     "outlet": "The Philadelphia Inquirer (AP)",
+     "url": "https://www.inquirer.com/news/nation-world/panama-martinelli-sentence-odenbrecht-bribery-20261231.html",
+     "title": "Panama's ex-President Martinelli sentenced to 10 years in prison in Odebrecht bribery scandal"
+    }
+   ]
+  },
+  {
+   "id": "brazil-lula-fourth-term-inauguration",
+   "region": "americas",
+   "where": "Brazil",
+   "title": "Lula prepares to start a fourth term the US has not recognised",
+   "text": "Lula, 81, is sworn in on 5 January; his rival Flávio Bolsonaro has not conceded, and the US is among few countries not to recognise the result.",
+   "countries": [
+    "Brazil"
+   ],
+   "links": [
+    {
+     "outlet": "O Povo (AFP)",
+     "url": "https://www.opovo.com.br/noticias/mundo/2026/12/29/amp/lula-inicia-ultimo-mandato-em-meio-a-desafios-economicos-e-tensoes-com-trump.html",
+     "lang": "Portuguese",
+     "title": "Lula begins last term amid economic challenges and tensions with Trump"
+    }
+   ]
+  },
+  {
+   "id": "macron-last-new-year-address",
+   "region": "europe",
+   "where": "France",
+   "title": "Macron admits he did not get everything right",
+   "text": "In his last New Year address, Emmanuel Macron said \"we did not succeed in everything\" and called the 2027 election an act of resistance against interference.",
+   "countries": [
+    "France"
+   ],
+   "links": [
+    {
+     "outlet": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/macron-concede-n-avoir-pas-tout-reussi-mais-proclame-sa-fidelite-a-la-france-ac286644d5238c4c07595fbdaceb3268",
+     "lang": "French",
+     "title": "Macron concedes he did not 'get everything right' but proclaims his 'fidelity' to France"
+    }
+   ]
+  },
+  {
+   "id": "denmark-king-greenland-europe-stood-together",
+   "region": "europe",
+   "where": "Denmark",
+   "title": "Denmark's king says Europe stood together over Greenland",
+   "text": "King Frederik's New Year speech thanked the negotiators of this year's Greenland deal with the US, saying outside pressure tested Europe's unity.",
+   "countries": [
+    "Denmark",
+    "Greenland"
+   ],
+   "links": [
+    {
+     "outlet": "Kendte.dk (Ritzau)",
+     "url": "https://www.kendte.dk/indland/kongen-europa-stod-sammen/2571484",
+     "lang": "Danish",
+     "title": "The King: Europe stood together"
+    }
+   ]
+  },
+  {
+   "id": "poland-nawrocki-tusk-us-base-minutes",
+   "region": "europe",
+   "where": "Poland",
+   "title": "Poland's president demands cabinet minutes over a US base",
+   "text": "President Karol Nawrocki's security office asked for the minutes of a cabinet meeting after reports of a row over a permanent US base; Donald Tusk's office says the base was not on the agenda and refused. In his New Year address Nawrocki warned about the 2027 deficit.",
+   "countries": [
+    "Poland"
+   ],
+   "links": [
+    {
+     "outlet": "Goniec.pl",
+     "url": "https://goniec.pl/nawrocki-zazadal-wyjasnien-od-tuska-jest-odpowiedz-kprm-szef-bbn-ujawnia-szczegoly-wk-wpd-311226",
+     "lang": "Polish",
+     "title": "Nawrocki demanded explanations from Tusk; the PM's office replies"
+    },
+    {
+     "outlet": "Onet",
+     "url": "https://wiadomosci.onet.pl/kraj/noworoczne-oredzie-karola-nawrockiego-zaapelowal-do-rzadu/fszm6rz",
+     "lang": "Polish",
+     "title": "Karol Nawrocki's New Year address"
+    }
+   ]
+  },
+  {
+   "id": "serbia-saicic-oath-soskic-government",
+   "region": "europe",
+   "where": "Serbia",
+   "title": "Serbia's student-backed president to take office after Orthodox Christmas",
+   "text": "Radomir Saičić, elected on 27 December with 83.7% after Vučić's party boycotted the vote, takes office after 7 January; a Šoškić government is expected by mid-month.",
+   "countries": [
+    "Serbia"
+   ],
+   "links": [
+    {
+     "outlet": "KoSSev",
+     "url": "https://kossev.info/cupic-saicic-polaze-zakletvu-posle-bozicnih-praznika-parlament-nece-biti-produzena-ruka-vlade/",
+     "lang": "Serbian",
+     "title": "Čupić: Saičić takes the oath after the Christmas holidays"
+    },
+    {
+     "outlet": "Vreme",
+     "url": "https://vreme.com/vesti/dejan-soskic-mandatar-premijer-nova-vlada/",
+     "lang": "Serbian",
+     "title": "When Serbia can expect a new government"
+    }
+   ]
+  },
+  {
+   "id": "kazakhstan-frees-emelianova-france",
+   "region": "asia",
+   "where": "Kazakhstan",
+   "title": "Kazakhstan frees a Navalny activist instead of sending her to Russia",
+   "text": "Navalny activist Yulia Emelianova, held since 2025 on a Russian warrant over a phone, was freed and left for France on 31 December.",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "links": [
+    {
+     "outlet": "Novaya Gazeta Europe",
+     "url": "https://novayagazeta.eu/articles/2026/12/31/aktivistka-iuliia-emelianova-vyshla-na-svobodu-i-uekhala-iz-kazakhstana-vo-frantsiiu-news",
+     "lang": "Russian",
+     "title": "Activist Yulia Emelianova released and left Kazakhstan for France"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-tinubu-new-year-tax-election",
+   "region": "africa",
+   "where": "Nigeria",
+   "title": "Tinubu opens the final election sprint with tax cuts",
+   "text": "Two weeks before the 16 January vote, Bola Tinubu raised the tax-free income threshold to N1.2m; Atiku Abubakar's campaign blamed him for hardship.",
+   "countries": [
+    "Nigeria"
+   ],
+   "links": [
+    {
+     "outlet": "The Guardian Nigeria",
+     "url": "https://guardian.ng/featured/tinubu-opposition-share-visions-court-voters-in-new-year-messages/",
+     "title": "Tinubu, opposition share visions, court voters in New Year messages"
+    },
+    {
+     "outlet": "Vanguard",
+     "url": "https://www.vanguardngr.com/2027/01/new-year-dont-turn-back-golden-era-is-here-tinubu-tells-nigerians/",
+     "title": "New Year: Don't turn back, golden era is here, Tinubu tells Nigerians"
+    }
+   ]
+  },
+  {
+   "id": "mozambique-north-73000-displaced-iom",
+   "region": "africa",
+   "where": "Mozambique",
+   "title": "More than 73,000 displaced in a month in Mozambique's north",
+   "text": "IOM counts more than 73,000 people displaced in Cabo Delgado, Niassa and Nampula since late November; people fleeing Nipepe report more than 30 killed.",
+   "countries": [
+    "Mozambique"
+   ],
+   "links": [
+    {
+     "outlet": "Mozambique Times",
+     "url": "https://moztimes.com/deslocados-de-nipepe-falam-de-mais-de-30-mortos-devido-a-ataques-de-insurgentes/",
+     "lang": "Portuguese",
+     "title": "Displaced from Nipepe speak of more than 30 dead from insurgent attacks"
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-hotel-netanyahu-keeps-residence",
+   "region": "mena",
+   "where": "Israel",
+   "title": "Netanyahu refuses to leave the prime minister's residence",
+   "text": "Benjamin Netanyahu, who had agreed to leave by 10 January, now says he will stay until work on his private home is done; PM Gadi Eisenkot lives in temporary lodgings.",
+   "countries": [
+    "Israel"
+   ],
+   "links": [
+    {
+     "outlet": "TIME",
+     "url": "https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/",
+     "title": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence"
+    }
+   ]
+  },
+  {
+   "id": "iraq-four-factions-state-arms",
+   "region": "mena",
+   "where": "Iraq",
+   "title": "Four Iran-aligned militias pledge to hand arms to the state",
+   "text": "Four Iran-aligned militias, among them Kataib Hezbollah and Nujaba, pledged to put their weapons under state control by June 2027.",
+   "countries": [
+    "Iraq"
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera Net",
+     "url": "https://www.aljazeera.net/news/2026/12/31/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-4-%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D8%AD%D8%B5%D8%B1",
+     "lang": "Arabic",
+     "title": "Zaidi welcomes 4 armed factions' commitment to restricting arms to the state"
+    }
+   ]
+  },
+  {
+   "id": "morocco-dams-two-years-water",
+   "region": "mena",
+   "where": "Morocco",
+   "title": "Morocco's dams are 64.5% full after years of drought",
+   "text": "Reservoirs are 64.5% full, enough for at least two years of drinking water, water minister Nizar Baraka says after years of drought.",
+   "countries": [
+    "Morocco"
+   ],
+   "links": [
+    {
+     "outlet": "Hespress FR",
+     "url": "https://fr.hespress.com/502409-revue-de-presse-de-ce-jeudi-31-decembre-2026.html",
+     "lang": "French",
+     "title": "Press review, Thursday 31 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "xi-new-year-message-taiwan-softer",
+   "region": "asia",
+   "where": "China · Taiwan",
+   "title": "Xi drops \"unstoppable\" from his Taiwan message",
+   "text": "Xi Jinping's New Year message, unlike last year's, did not call reunification unstoppable; Taiwan's Lai Ching-te said the two sides are \"not subordinate to each other\".",
+   "countries": [
+    "China",
+    "Taiwan"
+   ],
+   "links": [
+    {
+     "outlet": "Chinese foreign ministry (state)",
+     "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261231_12089513.html",
+     "title": "President Xi Jinping's 2027 New Year Message"
+    },
+    {
+     "outlet": "bne IntelliNews",
+     "url": "https://www.intellinews.com/chinas-xi-pairs-army-modernisation-with-softer-taiwan-reunification-call-in-new-year-address/",
+     "title": "China's Xi pairs army modernisation with softer Taiwan reunification call"
+    }
+   ]
+  },
+  {
+   "id": "thailand-new-year-road-deaths-fall",
+   "region": "asia",
+   "where": "Thailand",
+   "title": "Thailand's New Year road deaths fall by half on day one",
+   "text": "The first of the \"seven dangerous days\" on 29 December saw 22 killed on the roads, 55% fewer than a year earlier.",
+   "countries": [
+    "Thailand"
+   ],
+   "links": [
+    {
+     "outlet": "Thai PBS World",
+     "url": "https://www.thaipbsworld.com/travel-tourism/574991",
+     "title": "22 killed on first day of New Year 'seven dangerous days' on the roads"
+    }
+   ]
+  },
+  {
+   "id": "solomon-islands-pm-fiji-holiday",
+   "region": "oceania",
+   "where": "Solomon Islands",
+   "title": "Solomons opposition asks who pays for the PM's Fiji holiday",
+   "text": "The opposition asks who is paying for Prime Minister Matthew Wale's unannounced holiday in Fiji and who is acting for him.",
+   "countries": [
+    "Solomon Is.",
+    "Fiji"
+   ],
+   "links": [
+    {
+     "outlet": "Tavuli News",
+     "url": "https://www.tavulinews.com.sb/opposition-questions-pm-holiday-fiji/",
+     "title": "Opposition questions PM's silence over Denarau, Fiji holiday"
+    }
+   ]
+  }
+ ],
+ "swiss": [
+  {
+   "id": "crans-montana-grone-commemoration",
+   "region": "home",
+   "where": "Valais",
+   "title": "Switzerland remembers the 41 dead of Crans-Montana",
+   "text": "A national ceremony for the 41 people killed in the Le Constellation bar fire a year ago is held in Grône on 1 January at the families' request, with Federal President Ignazio Cassis; Crans-Montana cancelled its gala concert.",
+   "links": [
+    {
+     "outlet": "nau.ch (Keystone-SDA)",
+     "url": "https://www.nau.ch/news/schweiz/crans-montana-ein-silvesterabend-wie-kein-anderer-67220407",
+     "lang": "German",
+     "title": "Crans-Montana: a New Year's Eve like no other"
+    }
+   ]
+  },
+  {
+   "id": "storm-eric-switzerland-new-year",
+   "region": "home",
+   "where": "Weather",
+   "title": "Storm Eric brings gales and up to 1.4 metres of snow",
+   "text": "MeteoSwiss warned of level-3 winds almost nationwide, with gusts of 120–160 km/h in the mountains and 80–120 km/h in the lowlands, and up to 1.4 m of fresh snow in the Alps.",
+   "links": [
+    {
+     "outlet": "bluewin (Keystone-ATS)",
+     "url": "https://www.bluewin.ch/fr/infos/suisse/fortes-chutes-de-neige-et-vents-violents-le-debut-2027-sera-mouvemente--li.3735442",
+     "lang": "French",
+     "title": "Heavy snowfall and violent winds: the start of 2027 will be turbulent"
+    }
+   ]
+  },
+  {
+   "id": "parmelin-takes-responsibility-us-tariff-talks",
+   "region": "home",
+   "where": "Federal Council",
+   "title": "Parmelin takes responsibility for the US tariff talks",
+   "text": "After a Council of States committee found serious shortcomings in how the talks with Washington were run, outgoing economy minister Guy Parmelin said he takes responsibility and defended the 15% deal.",
+   "links": [
+    {
+     "outlet": "bluewin (Keystone-ATS)",
+     "url": "https://www.bluewin.ch/fr/infos/suisse/n-gociations-douani-res-guy-parmelin-prend-sa-responsabilit-li.3735322",
+     "lang": "French",
+     "title": "Tariff negotiations: Guy Parmelin takes responsibility"
+    }
+   ]
+  }
+ ],
+ "swiss_chart": null,
+ "local": [
+  {
+   "id": "bo-noel-last-edition-410000",
+   "region": "home",
+   "where": "Lausanne · Festivities",
+   "title": "Bô Noël ends its last edition with fewer visitors",
+   "text": "The Christmas festival drew about 410,000 people, down from 450,000; organisers blame the protests against cantonal budget cuts that blocked the city centre. \"Lausanne Magic Winter\" takes over from 2027.",
+   "links": [
+    {
+     "outlet": "Blick",
+     "url": "https://www.blick.ch/fr/suisse/romande/lausanne-bo-noel-tire-un-bilan-mitige-de-sa-derniere-edition/6r1bq2s",
+     "lang": "French",
+     "title": "Lausanne: Bô Noël draws mixed results from its last edition"
+    },
+    {
+     "outlet": "swissinfo (Keystone-ATS)",
+     "url": "https://www.swissinfo.ch/fre/lausanne%3a-bilan-mitig%c3%a9-pour-la-derni%c3%a8re-%c3%a9dition-b%c3%b4-no%c3%abl/92608741",
+     "lang": "French",
+     "title": "Lausanne: mixed results for the last Bô Noël"
+    }
+   ]
+  },
+  {
+   "id": "vaud-pays-denhaut-snow-warning",
+   "region": "home",
+   "where": "Pays-d'Enhaut · Weather",
+   "title": "Up to 1.4 metres of snow due in the Pays-d'Enhaut",
+   "text": "A level-3 snow warning covers the Pays-d'Enhaut and the Chablais above 1,200 metres, with more falling on 1 January and the snow line near 600 metres; gusts in the Vaud lowlands may reach 80–120 km/h.",
+   "links": [
+    {
+     "outlet": "bluewin (Keystone-ATS)",
+     "url": "https://www.bluewin.ch/fr/infos/suisse/fortes-chutes-de-neige-et-vents-violents-le-debut-2027-sera-mouvemente--li.3735442",
+     "lang": "French",
+     "title": "Heavy snowfall and violent winds: the start of 2027 will be turbulent"
+    }
+   ]
+  },
+  {
+   "id": "vaud-starts-2027-without-budget",
+   "region": "home",
+   "where": "Canton · Finances",
+   "title": "Vaud starts a year without a budget for the first time",
+   "text": "After the Grand Council rejected the 2027 budget 74–72, the canton runs on 2026 figures from 1 January: new spending is frozen unless offset, while salary indexation and investments go ahead.",
+   "links": [
+    {
+     "outlet": "Radio Lac (ATS)",
+     "url": "https://www.radiolac.ch/actualite/letat-de-vaud-se-retrouve-sans-budget-pour-2027/",
+     "lang": "French",
+     "title": "A historic first: the State of Vaud's 2027 budget is rejected"
+    }
+   ]
+  }
+ ],
+ "local_chart": null,
+ "colombia": [
+  {
+   "id": "cepeda-national-strike-call-de-la-espriella",
+   "region": "americas",
+   "where": "Politics",
+   "title": "Cepeda calls for a national strike against De la Espriella",
+   "text": "In his New Year message, Iván Cepeda of the Pacto Histórico, who still does not recognise June's result, called for peaceful mobilisation, civil disobedience and a general strike in 2027, with no date; President Abelardo de la Espriella said Colombians were \"saving the homeland together\".",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/31/en-su-mensaje-de-ano-nuevo-ivan-cepeda-convoco-a-paro-nacional-en-contra-del-gobierno-de-abelardo-de-la-espriella-confio-en-nuestro-pueblo/",
+     "lang": "Spanish",
+     "title": "In New Year message, Iván Cepeda calls a national strike against De la Espriella's government"
+    }
+   ]
+  },
+  {
+   "id": "colombia-petrol-vat-19-percent",
+   "region": "americas",
+   "where": "Cost of living",
+   "title": "Petrol gets dearer as VAT jumps to 19%",
+   "text": "Under the economic rescue law, VAT on petrol rises from 5% to 19% on 1 January and the carbon tax more than doubles; the hauliers' group Colfecar expects a gallon in Bogotá to cost about 17,884 pesos, 9.5% more. Diesel keeps 5% VAT. The minimum wage rises 10.1% the same day.",
+   "links": [
+    {
+     "outlet": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/colombia/precio-de-la-gasolina-en-colombia-en-enero-de-2027-cuanto-subiria-el-galon-con-el-iva-del-19-y-el-impuesto-al-carbono/",
+     "lang": "Spanish",
+     "title": "Petrol price in Colombia in January 2027: how much the gallon would rise with 19% VAT and carbon tax"
+    }
+   ]
+  },
+  {
+   "id": "colombian-peso-only-latam-gain-2026",
+   "region": "americas",
+   "where": "Economy",
+   "title": "The peso was Latin America's only currency to gain in 2026",
+   "text": "The official rate ended the year at 3,466.66 pesos to the dollar, against 3,757.08 at the start; the dollar fell 7.7%, and the year's average was 3,460 against 4,053 in 2025.",
+   "links": [
+    {
+     "outlet": "Infobae",
+     "url": "https://www.infobae.com/colombia/2027/01/01/el-peso-colombiano-fue-la-unica-moneda-de-america-latina-que-se-fortalecio-frente-al-dolar-en-2026-asi-cerro-y-lo-que-viene-para-2027/",
+     "lang": "Spanish",
+     "title": "The Colombian peso was the only Latin American currency to strengthen against the dollar in 2026"
+    }
+   ]
+  }
+ ],
+ "colombia_chart": {
+  "title": "Average pesos per US dollar",
+  "bars": [
+   {
+    "label": "2025",
+    "value": 4052.71
+   },
+   {
+    "label": "2026",
+    "value": 3459.68,
+    "highlight": true
+   }
+  ],
+  "source": "Source: Infobae, official rate (TRM)"
+ },
+ "sources": [
+  {
+   "region": "Europe",
+   "items": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/macron-concede-n-avoir-pas-tout-reussi-mais-proclame-sa-fidelite-a-la-france-ac286644d5238c4c07595fbdaceb3268"
+    },
+    {
+     "name": "Euronews Italia",
+     "url": "https://it.euronews.com/2026/12/31/discorso-di-fine-anno-del-presidente-mattarella-un-monito-contro-guerre-nuovo-colonialismo"
+    },
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-polizei-und-feuerwehr-ziehen-erste-bilanz--grosser-run-auf-pfannkuchen-und-kase-16459350.html"
+    },
+    {
+     "name": "Kendte.dk (Ritzau)",
+     "url": "https://www.kendte.dk/indland/kongen-europa-stod-sammen/2571484"
+    },
+    {
+     "name": "ERR News",
+     "url": "https://news.err.ee/1610237077/estonia-s-electricity-prices-hit-four-year-high-in-2026"
+    },
+    {
+     "name": "Onet",
+     "url": "https://wiadomosci.onet.pl/kraj/noworoczne-oredzie-karola-nawrockiego-zaapelowal-do-rzadu/fszm6rz"
+    },
+    {
+     "name": "Portfolio.hu",
+     "url": "https://www.portfolio.hu/gazdasag/20261231/tisza-kormany-dramai-esemenyekkel-zarul-az-ev-magyarorszagon-kozbelep-a-nemzeti-nyomozo-iroda-886405"
+    },
+    {
+     "name": "Index.hu",
+     "url": "https://index.hu/belfold/2026/12/29/kiegeszito-banyajaradek-europai-unio-birosaga-europai-bizottsag/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing"
+    }
+   ]
+  },
+  {
+   "region": "Switzerland",
+   "items": [
+    {
+     "name": "nau.ch (Keystone-SDA)",
+     "url": "https://www.nau.ch/news/schweiz/crans-montana-ein-silvesterabend-wie-kein-anderer-67220407"
+    },
+    {
+     "name": "bluewin (Keystone-ATS)",
+     "url": "https://www.bluewin.ch/fr/infos/suisse/n-gociations-douani-res-guy-parmelin-prend-sa-responsabilit-li.3735322"
+    },
+    {
+     "name": "Blick romand",
+     "url": "https://www.blick.ch/fr/suisse/romande/le-chef-des-pompiers-de-crans-montana-demissionne-un-an-apres-le-drame/qf8c5c7"
+    },
+    {
+     "name": "Le Temps",
+     "url": "https://www.letemps.ch/en/economy/finance/why-the-swiss-franc-did-not-fully-play-its-safe-haven-role-in-2026"
+    },
+    {
+     "name": "swissinfo",
+     "url": "https://www.swissinfo.ch/eng/research-frontiers/eight-swiss-inventions-and-breakthroughs-that-stood-out-in-2026/92498230"
+    }
+   ]
+  },
+  {
+   "region": "Lausanne & Vaud",
+   "items": [
+    {
+     "name": "La Télé",
+     "url": "https://latele.ch/articles/cambriolage-d-une-armurerie-a-renens-trois-suspects-arretes"
+    },
+    {
+     "name": "Radio Lac",
+     "url": "https://www.radiolac.ch/actualite/letat-de-vaud-se-retrouve-sans-budget-pour-2027/"
+    },
+    {
+     "name": "Blick romand",
+     "url": "https://www.blick.ch/fr/suisse/romande/lausanne-bo-noel-tire-un-bilan-mitige-de-sa-derniere-edition/6r1bq2s"
+    },
+    {
+     "name": "swissinfo (ATS)",
+     "url": "https://www.swissinfo.ch/fre/lausanne%3a-bilan-mitig%c3%a9-pour-la-derni%c3%a8re-%c3%a9dition-b%c3%b4-no%c3%abl/92608741"
+    }
+   ]
+  },
+  {
+   "region": "Russia, Ukraine & C. Asia",
+   "items": [
+    {
+     "name": "Novaya Gazeta Europe",
+     "url": "https://novayagazeta.eu/articles/2026/12/31/chislo-pogibshikh-pri-vcherashnem-udare-po-lgovu-vyroslo-do-19-postradavshikh-do-40-news"
+    },
+    {
+     "name": "UNIAN",
+     "url": "https://www.unian.ua/politics/naslidki-peremir-ya-yakimi-budut-peregovori-v-2027-roci-novini-ukrajina-amp-13603353.html"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
+    },
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647"
+    },
+    {
+     "name": "Eurasianet",
+     "url": "https://eurasianet.org/energy-crisis-looms-for-central-asia"
+    }
+   ]
+  },
+  {
+   "region": "Middle East & N. Africa",
+   "items": [
+    {
+     "name": "Al Jazeera Net",
+     "url": "https://www.aljazeera.net/news/2026/12/31/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-4-%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D8%AD%D8%B5%D8%B1"
+    },
+    {
+     "name": "Ghad News",
+     "url": "https://www.ghadnews.net/2027/01/01/%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D9%8A%D8%AD%D8%A8%D8%B7-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9/"
+    },
+    {
+     "name": "Khlaasa (Aden al-Ghad)",
+     "url": "https://www.khlaasa.net/1566158"
+    },
+    {
+     "name": "Ean Libya",
+     "url": "https://www.eanlibya.com/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%AA%D8%AA/"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+    },
+    {
+     "name": "Cairo Mubasher",
+     "url": "https://www.cairomubasher.com/295381"
+    },
+    {
+     "name": "Hespress FR",
+     "url": "https://fr.hespress.com/502409-revue-de-presse-de-ce-jeudi-31-decembre-2026.html"
+    },
+    {
+     "name": "Madar",
+     "url": "https://madar.mr/libya/libya-house-of-representatives-reservations-central-bank-2027-monetary-policy-plan-dbeibah-abukhzam-ramadan-imports-mechanism-20261231"
+    }
+   ]
+  },
+  {
+   "region": "Sub-Saharan Africa",
+   "items": [
+    {
+     "name": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/31/actualite/securite/guerre-dans-lest-de-la-rdc-le-gouvernement-et-le-frn-conviennent-dune"
+    },
+    {
+     "name": "MediaCongo",
+     "url": "https://www.mediacongo.net/article-actualite-171217_guerre_dans_l_est_malgre_le_show_de_kabila_kinshasa_et_le_frn_annoncent_une_treve_humanitaire.html"
+    },
+    {
+     "name": "Panorama Papers",
+     "url": "https://panoramapapers.com/%F0%9F%87%A8%F0%9F%87%A9-rdc-inondations-le-bilan-monte-a-123-morts-et-huit-disparus-judith-suminwa-tuluka-lance-la-deuxieme-phase-de-relocalisation-des-sinistres/"
+    },
+    {
+     "name": "Burkina24",
+     "url": "https://burkina24.com/2026/12/31/message-a-la-nation-le-bilan-de-2026-et-le-cap-de-la-souverainete-pour-2027/"
+    },
+    {
+     "name": "The New Times",
+     "url": "https://www.newtimes.co.rw/article/41597/news/africa/kabila-commissions-600-new-frn-soldiers"
+    },
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322986"
+    },
+    {
+     "name": "Radio Tamazuj",
+     "url": "https://www.radiotamazuj.org/en/news/article/south-sudan-bans-celebratory-gunfire-ahead-of-new-year-2027"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.the-star.co.ke/news/2026-12-31-running-kenya-requires-brains-ruto-defends-record-as-he-ushers-in-2027"
+    },
+    {
+     "name": "The Guardian Nigeria",
+     "url": "https://guardian.ng/featured/tinubu-opposition-share-visions-court-voters-in-new-year-messages/"
+    }
+   ]
+  },
+  {
+   "region": "South Asia",
+   "items": [
+    {
+     "name": "Kashmir Reader",
+     "url": "https://kashmirreader.com/2027/01/01/31-killed-25-missing-as-avalanche-buries-gurez-village/"
+    },
+    {
+     "name": "PTC News",
+     "url": "https://www.ptcnews.tv/nation/jammu-kashmir-gurez-village-avalanche-tragedy-death-toll-rescue-operation-4433389"
+    },
+    {
+     "name": "Deccan Herald",
+     "url": "https://deccanherald.com/india/jammu-and-kashmir/fresh-avalanche-hits-jammu-kashmirs-gurez-several-feared-trapped-4268551"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr"
+    },
+    {
+     "name": "The News",
+     "url": "https://www.thenews.pk/story/1457789-pakistan-qatar-egypt-saudi-arabia-and-turkey-fms-expected-in-iran-on-sunday"
+    }
+   ]
+  },
+  {
+   "region": "East Asia",
+   "items": [
+    {
+     "name": "Chinese foreign ministry (state)",
+     "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261231_12089513.html"
+    },
+    {
+     "name": "CNR (state)",
+     "url": "https://news.cnr.cn/native/gd/20261228/t20261228_527917985.shtml"
+    },
+    {
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870435"
+    },
+    {
+     "name": "Herald Business",
+     "url": "https://biz.heraldcorp.com/article/10985515"
+    },
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874"
+    }
+   ]
+  },
+  {
+   "region": "Southeast Asia",
+   "items": [
+    {
+     "name": "The Irrawaddy",
+     "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-tightens-remittance-grip-on-migrants-with-28-month-rule.html"
+    },
+    {
+     "name": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261231175622-4-798935/perhatian-3-kebijakan-penting-prabowo-siap-jalan-di-1-januari-2027"
+    },
+    {
+     "name": "Philstar",
+     "url": "https://www.philstar.com/headlines/2027/01/01/2580293/budget-reenacted-govt-operations-unhampered"
+    },
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/luong-toi-thieu-vung-tang-310-000-390-000-dong-tu-nam-2027-5140183.html"
+    },
+    {
+     "name": "Thai PBS World",
+     "url": "https://www.thaipbsworld.com/travel-tourism/574991"
+    }
+   ]
+  },
+  {
+   "region": "Colombia",
+   "items": [
+    {
+     "name": "Infobae Colombia",
+     "url": "https://www.infobae.com/colombia/2026/12/31/en-su-mensaje-de-ano-nuevo-ivan-cepeda-convoco-a-paro-nacional-en-contra-del-gobierno-de-abelardo-de-la-espriella-confio-en-nuestro-pueblo/"
+    },
+    {
+     "name": "El Tiempo",
+     "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671"
+    },
+    {
+     "name": "La República",
+     "url": "https://www.larepublica.co/economia/de-la-espriella-pidio-a-embajadores-de-centroamerica-estar-en-sus-puestos-en-fin-de-ano-4555843"
+    },
+    {
+     "name": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/colombia/precio-de-la-gasolina-en-colombia-en-enero-de-2027-cuanto-subiria-el-galon-con-el-iva-del-19-y-el-impuesto-al-carbono/"
+    },
+    {
+     "name": "Noticias RCN",
+     "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-29-de-diciembre-1096026"
+    }
+   ]
+  },
+  {
+   "region": "Latin America & Caribbean",
+   "items": [
+    {
+     "name": "O Povo (AFP)",
+     "url": "https://www.opovo.com.br/noticias/mundo/2026/12/29/amp/lula-inicia-ultimo-mandato-em-meio-a-desafios-economicos-e-tensoes-com-trump.html"
+    },
+    {
+     "name": "Página/12",
+     "url": "https://www.pagina12.com.ar/2026/12/25/en-su-mensaje-de-navidad-milei-anticipo-un-2027-electoral-y-volvio-a-celebrar-su-gestion/"
+    },
+    {
+     "name": "TV Azteca",
+     "url": "https://www.tvazteca.com/aztecanoticias/las-instalaciones-no-son-suficientes-para-todos-iniciara-el-servicio-universal-de-salud-en-mexico-asi-funcionara/"
+    },
+    {
+     "name": "El Cronista México",
+     "url": "https://www.cronista.com/mexico/actualidad-mx/el-servicio-universal-de-salud-comenzara-a-operar-el-1-de-enero-de-2027-quienes-seran-los-primeros-beneficiarios/"
+    },
+    {
+     "name": "La Prensa (Panama)",
+     "url": "https://www.prensa.com/politica/cuba-bajo-fuego-los-limites-de-la-diplomacia-de-la-fuerza/"
+    },
+    {
+     "name": "El Nuevo Día",
+     "url": "https://www.elnuevodia.com/noticias/mundo/notas/cubanos-cierran-uno-de-los-anos-mas-dificiles-en-decadas-entre-rumores-de-ataque-militar-de-estados-unidos/"
+    }
+   ]
+  },
+  {
+   "region": "North America",
+   "items": [
+    {
+     "name": "GMA News (Reuters)",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/"
+    },
+    {
+     "name": "TIME",
+     "url": "https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/"
+    },
+    {
+     "name": "FOX 13 (AP)",
+     "url": "https://www.fox13news.com/news/trump-launches-military-strikes-cuba-warns-against-retaliation"
+    },
+    {
+     "name": "KTVU (Fox)",
+     "url": "https://www.ktvu.com/news/16-states-boosting-minimum-wage"
+    }
+   ]
+  },
+  {
+   "region": "Oceania & Pacific",
+   "items": [
+    {
+     "name": "ABC News",
+     "url": "https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836"
+    },
+    {
+     "name": "Tavuli News",
+     "url": "https://www.tavulinews.com.sb/opposition-questions-pm-holiday-fiji/"
+    }
+   ]
+  },
+  {
+   "region": "Business & markets",
+   "items": [
+    {
+     "name": "Dimsum Daily",
+     "url": "https://www.dimsumdaily.hk/wall-street-ends-2026-on-four-day-losing-streak-cutting-sp-500-annual-gain-to-6-1/"
+    },
+    {
+     "name": "Portafolio",
+     "url": "https://www.portafolio.co/economia/gobierno/gobierno-de-la-espriella-expidio-los-decretos-que-fijan-el-salario-minimo-y-el-auxilio-de-transporte-para-508943"
+    },
+    {
+     "name": "Valora Analitik",
+     "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-estable-en-3-41815-en-una-jornada-de-baja-liquidez-de-fin-de-ano/"
+    },
+    {
+     "name": "t-online (dpa)",
+     "url": "https://www.t-online.de/finanzen/aktuelles/id_101595814/mindestlohn-steigt-minister-erwartet-impulse.html"
+    }
+   ]
+  },
+  {
+   "region": "Science & technology",
+   "items": [
+    {
+     "name": "EPFL Actu",
+     "url": "https://actu.epfl.ch/news/ai-and-beyond-our-top-10-stories-of-2026/"
+    },
+    {
+     "name": "Science and Technology Daily (state)",
+     "url": "https://www.stdaily.com/web/English/2026-12/28/content_637327.html"
+    },
+    {
+     "name": "Xinhua (state)",
+     "url": "https://www.news.cn/tech/20261228/e70bd72adfea44db9f8a89c6b93c2f54/c.html"
+    },
+    {
+     "name": "VOL.AT (APA)",
+     "url": "https://www.vol.at/wissenschaftsjahr-2027-bringt-weitere-ki-bomben-und-hitze/11702753"
+    },
+    {
+     "name": "Deccan Herald Science",
+     "url": "https://www.deccanherald.com/science/space/yearender-2026-isro-indian-private-space-sector-push-new-frontiers-4264936"
+    }
+   ]
+  }
+ ],
+ "gaps": "New Year's Day left many outlets stale or unreachable: BBC, the Guardian, El País, Tages-Anzeiger, 24 heures, Balkan Insight, Addis Standard, Hiiraan, Civil.ge, L'Orient-Le Jour, RNZ, Granma and 14ymedio could not be read, and were replaced by other outlets where possible (Euronews, Blick, La Télé, Radio Lac, Sudan Tribune, Radio Tamazuj, Tavuli News). We did not reach TASS, IRNA or Tasnim directly, so Russian and Iranian official positions come via other outlets. Oceania, North America and Southern Africa (Mozambique only) are thin; market figures for 31 December come from secondary sources, and the Swiss exchange was shut."
+}
