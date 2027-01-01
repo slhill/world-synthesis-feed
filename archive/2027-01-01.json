@@ -184,6 +184,110 @@
    },
    "published": "2026-12-30T03:27:00Z",
    "updated": "2026-12-30T06:05:00Z"
+  },
+  {
+   "id": "israel-kills-hezbollah-chief-of-staff-beirut-strike",
+   "region": "mena",
+   "score": 26,
+   "kicker": "Middle East · Lebanon",
+   "status": "Developing",
+   "title": "Israel strikes a bus near Tripoli after killing Hezbollah's military chief; Lebanon's army finds no arms",
+   "facts": [
+    "On Wednesday 30 December Israel struck a passenger bus with Syrian plates on a highway near Tripoli, in northern Lebanon, which its army says carried a weapons shipment for Hezbollah. Lebanon's civil defence and news agency report no one hurt; the Lebanese army's first inspection found no weapons and it is questioning two Syrians who fled the bus before it was hit. Hezbollah denies there were arms aboard and calls the strike an attempt to impose new terms. It comes as the UN peacekeeping mission Unifil's mandate ends on 31 December; a drawdown starts on 1 January 2027, and the Security Council has authorised limited tasks such as mine clearance and support to Lebanon's army and navy through the end of 2027.",
+    "Israel's air force killed Hezbollah's chief of staff, known as Abu Issa, in a strike on Saturday 26 December on an apartment building at Dohet al-Hoss, south of Beirut, Lebanon's news agency and Israel's military say. Hezbollah confirmed his death on Sunday 27 December and held a public funeral in the south; it has not announced a response. Reports give his name as Mohammad Ali Sharaf or Bilal Abu Issa. He took over after Israel killed his predecessor, Haytham Ali Tabatabai, in Beirut in November 2025.",
+    "On Sunday 27 December Israel followed with about 15 strikes in the eastern Beqaa Valley, hitting what its army calls an underground missile factory near Janta and a weapons depot at Nabi Chit, where it had warned residents to leave. No casualty figures have been given for the Beqaa strikes. Lebanese President Joseph Aoun called the Beirut strike \"unacceptable\" and the Beqaa strikes a \"dangerous escalation\" that breaks the US-backed framework of June, which ties Israeli withdrawal to Hezbollah's disarmament; he says Lebanon will keep to diplomacy. Israel says it is on alert for a reply."
+   ],
+   "views": [
+    {
+     "who": "Israel (army and officials):",
+     "view": "says Abu Issa led repeated attempts to rebuild Hezbollah's forces and was an immediate threat to Israeli civilians; an unnamed official says the US was told beforehand but not asked.",
+     "links": [
+      {
+       "outlet": "Times of Israel",
+       "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/",
+       "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon"
+      }
+     ]
+    },
+    {
+     "who": "Lebanon's government (President Aoun):",
+     "view": "calls the strikes a violation of Lebanon's sovereignty and of the US-brokered framework, and says Lebanon will keep to diplomatic channels.",
+     "links": [
+      {
+       "outlet": "Ynet",
+       "url": "https://www.ynetnews.com/article/dyej5t1z1",
+       "title": "Lebanese president condemns strike that killed Hezbollah chief of staff: 'Violation of agreement'"
+      }
+     ]
+    },
+    {
+     "who": "Hezbollah (via Al Mayadeen):",
+     "view": "says its commander was \"martyred in sacrifice for Lebanon and its people\"; it has not announced a retaliation.",
+     "links": [
+      {
+       "outlet": "JNS",
+       "url": "https://www.jns.org/news/israel-news/hezbollah-confirms-slaying-of-its-chief-of-staff-bilal-abu-issa",
+       "title": "Hezbollah confirms slaying of its chief of staff Bilal Abu Issa"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+     "title": "Israel says Hezbollah's chief of staff targeted in strike near Beirut"
+    },
+    {
+     "outlet": "Times of Israel",
+     "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/",
+     "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon"
+    },
+    {
+     "outlet": "Ynet",
+     "url": "https://www.ynetnews.com/article/dyej5t1z1",
+     "title": "Lebanese president condemns strike that killed Hezbollah chief of staff"
+    },
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.pk/middle-east/israel-says-bus-hit-in-northern-lebanon-carried-hezbollah-arms-lebanese-army-finds-none-3011506",
+     "title": "Israel says bus hit in northern Lebanon carried Hezbollah arms; Lebanese army finds none"
+    }
+   ],
+   "marks": [
+    {
+     "kind": "unknown",
+     "words": "Israel says it is on alert",
+     "note": "Hezbollah has announced no retaliation; Israel's claim that Abu Issa was rebuilding its forces comes from an unnamed official and could not be checked."
+    },
+    {
+     "kind": "disputed",
+     "words": "which its army says carried a weapons shipment for Hezbollah",
+     "note": "The Lebanese army's first inspection found no weapons and Hezbollah denies it; Israel has published no evidence."
+    }
+   ],
+   "whats_new": "On Wednesday 30 December, Israel struck a bus near Tripoli in northern Lebanon, saying it carried Hezbollah arms; the Lebanese army found none.",
+   "place": {
+    "lon": 35.5,
+    "lat": 33.8,
+    "label": "Dohet al-Hoss, south of Beirut",
+    "span": 6,
+    "highlight": [
+     "Lebanon"
+    ],
+    "secondary": [
+     "Israel",
+     "Syria"
+    ]
+   },
+   "published": "2026-12-29T11:08:00Z",
+   "updated": "2026-12-31T00:08:00Z",
+   "updates": [
+    {
+     "time": "2026-12-29T11:08:00Z",
+     "text": "On Saturday 26 December Israel killed Hezbollah's chief of staff in a strike south of Beirut, and on Sunday hit the Beqaa Valley about 15 times."
+    }
+   ]
   }
  ],
  "missing": []
