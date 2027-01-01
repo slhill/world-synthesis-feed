@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-01",
-  "updated": "2027-01-01T06:07:00Z"
+  "updated": "2027-01-01T07:07:00Z"
  },
  "stories": [
   {
@@ -2231,6 +2231,35 @@
  ],
  "business": [
   {
+   "id": "eu-russian-lng-ban-long-term-contracts",
+   "region": "europe",
+   "field": "Energy",
+   "where": "European Union",
+   "title": "EU ban on Russian LNG covers long-term contracts from 1 January",
+   "text": "The ban now reaches supplies under long-term contracts signed before 17 June 2025; short-term contracts were barred from 25 April 2026. Russia's share of EU gas imports fell from 45% in 2021 to 13% in 2026, but imports rose 84% in November from October, according to the CREA research centre.",
+   "links": [
+    {
+     "outlet": "Eunews",
+     "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/",
+     "title": "EU to halt Russian LNG imports from 1 January as last contract with Moscow ends"
+    }
+   ],
+   "place": {
+    "lon": 4.35,
+    "lat": 50.85,
+    "label": "Brussels",
+    "span": 30,
+    "highlight": [
+     "Belgium"
+    ],
+    "secondary": [
+     "Russia"
+    ]
+   },
+   "published": "2027-01-01T07:07:00Z",
+   "updated": "2027-01-01T07:07:00Z"
+  },
+  {
    "id": "korea-record-december-exports-chips",
    "region": "asia",
    "field": "Trade",
@@ -3148,6 +3177,34 @@
   }
  ],
  "roundup": [
+  {
+   "id": "uk-generational-tobacco-ban-starts",
+   "region": "europe",
+   "where": "United Kingdom",
+   "title": "UK stops tobacco sales to anyone born in 2009 or later",
+   "text": "From 1 January 2027 shops cannot sell tobacco to anyone born on or after 1 January 2009, and the bar does not lift at 18. Vapes are not covered; shops face a £200 on-the-spot fine, and smokers are not punished. NHS figures put smoking deaths at about 75,000 a year.",
+   "countries": [
+    "United Kingdom"
+   ],
+   "links": [
+    {
+     "outlet": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/28/smoking-ban-uk-january-2027/",
+     "title": "New smoking ban from 1 January 2027: who can't buy cigarettes, and does it cover vapes?"
+    }
+   ],
+   "place": {
+    "lon": -1.5,
+    "lat": 52.5,
+    "label": "United Kingdom",
+    "span": 12,
+    "highlight": [
+     "United Kingdom"
+    ]
+   },
+   "published": "2027-01-01T07:07:00Z",
+   "updated": "2027-01-01T07:07:00Z"
+  },
   {
    "id": "panama-martinelli-odebrecht-10-years",
    "region": "americas",
