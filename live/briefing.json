@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-02",
-  "updated": "2027-01-02T09:08:00Z"
+  "updated": "2027-01-02T11:07:00Z"
  },
  "stories": [
   {
@@ -16,10 +16,11 @@
    "status": "Day 1 of new strikes",
    "title": "US and Israel resume bombing Iran; Tehran says ex-negotiator Jalili is dead",
    "dek": "The ten-month war restarts two days before a Democratic Congress sworn to end it takes office; Iran's supreme leader may have been a target.",
-   "whats_new": "On Saturday 2 January Iran's Red Crescent said strikes had hit 28 of 31 provinces, and Trump put the odds that the supreme leader was killed at up to 70-30.",
+   "whats_new": "On Saturday 2 January, Iranian state TV reported 8 dead in Mashhad and drones hit the US embassy in Riyadh, while Hormuz shipping support and Qatar's gas ports were suspended.",
    "facts": [
     "The United States and Israel resumed their war on Iran early on Saturday 2 January. Iran's Red Crescent says strikes hit 28 of its 31 provinces, homes among the targets. State media say Saeed Jalili, the former chief nuclear negotiator, was killed with his wife and son, and that four people died in Bandar Abbas, among them a one-year-old girl; no national toll exists. The US says it dropped its largest conventional bomb on an island used by the Revolutionary Guards.",
-    "Axios reports that a strike in Mashhad was an attempt to kill Iran's supreme leader, Mojtaba Khamenei; Trump put the odds he was dead at up to \"70-30\", and Tehran is silent on his fate. Iran fired missiles and drones at Israel, where 40 people were hurt running for shelter, and at Gulf states: Saudi Arabia says it downed five missiles aimed at Al-Kharj. In Dubai, debris from an air-defence interception fell on a building in Nad Al Sheba, killing one man reported to be Indian and injuring two, the Dubai Media Office said."
+    "Axios reports that a strike in Mashhad was an attempt to kill Iran's supreme leader, Mojtaba Khamenei; Trump put the odds he was dead at up to \"70-30\", and Tehran is silent on his fate. Iran fired missiles and drones at Israel, where 40 people were hurt running for shelter, and at Gulf states: Saudi Arabia says it downed five missiles aimed at Al-Kharj. In Dubai, debris from an air-defence interception fell on a building in Nad Al Sheba, killing one man reported to be Indian and injuring two, the Dubai Media Office said.",
+    "Later on Saturday, Iranian state TV said at least 8 people were killed and 68 wounded in Mashhad, near the Imam Reza shrine, and Press TV reported the death of Ali Bagheri Kani, deputy secretary of the Supreme National Security Council; neither has been independently confirmed. Drones hit the US embassy in Riyadh three times, a Western diplomat reporting a fire. Iran told the IAEA that Fordow had been attacked; the agency reported no rise in radiation outside the site. The US suspended security support for Hormuz transits, QatarEnergy halted operations at Ras Laffan and Mesaieed, and Iraq and Syria closed their airspace for 24 hours. China has called for an immediate halt; Qatar says it is ready to mediate."
    ],
    "marks": [
     {
@@ -113,6 +114,11 @@
      "outlet": "The Week (India)",
      "url": "https://www.theweek.in/news/middle-east/2027/01/02/indian-man-killed-in-dubai-after-missile-debris-falls-on-building-two-injured.html",
      "title": "Indian man killed in Dubai after missile debris falls on building; two injured"
+    },
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/1976395/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency",
+     "title": "War returns to Iran with Israel, US strikes (live)"
     }
    ],
    "place": {
@@ -188,8 +194,12 @@
     "credit": "NASA LANCE FIRMS, public domain"
    },
    "published": "2026-12-31T01:09:00Z",
-   "updated": "2027-01-02T09:08:00Z",
+   "updated": "2027-01-02T11:07:00Z",
    "updates": [
+    {
+     "time": "2027-01-02T09:08:00Z",
+     "text": "On Saturday 2 January Iran's Red Crescent said strikes had hit 28 of 31 provinces, and Trump put the odds that the supreme leader was killed at up to 70-30."
+    },
     {
      "time": "2027-01-02T06:07:00Z",
      "text": "On Saturday 2 January, Trump put the chance that Iran's supreme leader was killed at 50-50 or better, and Russian outlets reported that the Fordow nuclear site was hit."
@@ -4189,36 +4199,6 @@
      "Switzerland"
     ]
    }
-  },
-  {
-   "id": "kof-barometer-december-103-9",
-   "region": "home",
-   "field": "Economy",
-   "where": "Switzerland",
-   "countries": [
-    "Switzerland"
-   ],
-   "title": "Swiss economic barometer falls to 103.9 as foreign demand weakens",
-   "text": "The KOF barometer fell 1.5 points to 103.9 in December, below the 105 economists expected, as foreign demand, services and industry weighed; private consumption was the only part that held. It remains above its medium-term average.",
-   "links": [
-    {
-     "outlet": "LFM (Keystone-ATS)",
-     "url": "https://www.lfm.ch/actualite/suisse/les-perspectives-sassombrissent-pour-leconomie-suisse/",
-     "lang": "French",
-     "title": "Prospects darken for the Swiss economy"
-    }
-   ],
-   "place": {
-    "lon": 8.54,
-    "lat": 47.37,
-    "label": "Zurich",
-    "span": 6,
-    "highlight": [
-     "Switzerland"
-    ]
-   },
-   "published": "2026-12-30T09:08:00Z",
-   "updated": "2026-12-30T09:08:00Z"
   },
   {
    "id": "skyguide-radio-outage-geneva-40-percent",
