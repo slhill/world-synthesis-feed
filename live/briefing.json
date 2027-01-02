@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-01",
-  "updated": "2027-01-01T23:08:00Z"
+  "updated": "2027-01-02T00:07:00Z"
  },
  "stories": [
   {
@@ -202,16 +202,17 @@
    "score": 31,
    "kicker": "Middle East · US and Iran",
    "status": "Developing",
-   "title": "Trump says no strike on Iran is imminent as Tehran says it is ready for war",
-   "dek": "Oil jumped on talk of renewed war, and five regional powers are expected in Tehran on Sunday to seek a way out.",
+   "title": "Blasts hit Tehran, Mashhad and other Iranian cities in apparent resumption of US-Israeli strikes",
+   "dek": "Iranian state media report explosions in at least six cities; no US or Israeli official has confirmed, and no casualty figures are out.",
    "facts": [
-    "After meeting his security team, President Donald Trump said on 31 December that there was \"nothing imminent\" on Iran, though it was \"misbehaving\". Foreign Minister Abbas Araqchi, speaking at a bombed girls' school, said Iran was more ready for war than ever. Iran's military says nine tankers have caught fire after hitting mines near Hormuz; no shipowner or monitor has confirmed it. Brent rose more than 5%. The foreign ministers of Pakistan, Qatar, Egypt, Saudi Arabia and Turkey are expected in Tehran on Sunday, Iranian sources say. Explosions were reported overnight into Friday 1 January near Bushehr and on Qeshm Island, but US Central Command denied carrying out any strikes, and officials in Isfahan and Hormozgan denied that their areas had been attacked."
+    "Explosions were reported in the early hours of Saturday 2 January in Tehran, Mashhad, Isfahan, Karaj, Sanandaj and other Iranian cities, according to Iranian state television, which also said air defences were active over the capital. Axios, citing unnamed officials, reported that the US and Israel had launched new strikes; neither government had confirmed on the record, and no casualty figures had been released. Sirens sounded across Israel and residents were told by text to prepare for possible missile fire. Britain said it had temporarily withdrawn staff from Iran.",
+    "Axios and Israeli media reported that the Mashhad strike was an attempt to kill Iran's supreme leader, Mojtaba Khamenei; this is unconfirmed. Security official Mohsen Rezaei warned of new offensive capabilities if Iran were attacked again, and the Red Crescent put rescue teams on full alert. The strikes came a day after President Donald Trump said nothing was imminent, and while Iran says nine tankers have hit mines near Hormuz, which no shipowner or monitor has confirmed."
    ],
    "marks": [
     {
      "kind": "unknown",
-     "words": "nine tankers have caught fire after hitting mines",
-     "note": "Only Iran's forces report the mine strikes; no ship was named and UKMTO, shipowners and the US have not confirmed them."
+     "words": "an attempt to kill Iran's supreme leader",
+     "note": "Only anonymous US and Israeli sources cited by Axios and Israeli media say so; no government has confirmed it."
     }
    ],
    "contrast": [
@@ -225,6 +226,17 @@
     }
    ],
    "views": [
+    {
+     "who": "Iran's security establishment (Rezaei):",
+     "view": "says Iran has new offensive capabilities and will answer any renewed attack.",
+     "links": [
+      {
+       "outlet": "Global News (Reuters)",
+       "url": "https://globalnews.ca/news/12212304/iran-strikes-resume-us/",
+       "title": "Iran's capital hit in apparent resumption of U.S. strikes"
+      }
+     ]
+    },
     {
      "who": "Iran's government (Araqchi, via Reuters):",
      "view": "says threats will not work and aim to wreck its regional diplomacy.",
@@ -272,6 +284,16 @@
    ],
    "links": [
     {
+     "outlet": "Global News (Reuters)",
+     "url": "https://globalnews.ca/news/12212304/iran-strikes-resume-us/",
+     "title": "Iran's capital hit in apparent resumption of U.S. strikes"
+    },
+    {
+     "outlet": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "title": "Live: US and Israel launch fresh strikes on Tehran and several other Iranian cities"
+    },
+    {
      "outlet": "GMA News (Reuters)",
      "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/",
      "title": "Trump: 'Nothing imminent' on Iran strikes as Tehran seeks regional talks"
@@ -298,46 +320,26 @@
     }
    ],
    "place": {
-    "lon": 56.3,
-    "lat": 26.6,
-    "label": "Strait of Hormuz",
-    "span": 22,
+    "lon": 51.4,
+    "lat": 35.7,
+    "label": "Tehran",
+    "span": 14,
     "highlight": [
      "Iran"
     ],
     "secondary": [
-     "Saudi Arabia",
-     "Qatar",
-     "Oman",
-     "United Arab Emirates"
-    ],
-    "extra": [
-     {
-      "lon": 51.39,
-      "lat": 35.69,
-      "label": "Tehran"
-     }
+     "Israel",
+     "Iraq"
     ]
    },
-   "stats": [
-    {
-     "value": "9",
-     "label": "tankers Iran says hit mines"
-    },
-    {
-     "value": "5",
-     "label": "foreign ministers expected in Tehran"
-    }
-   ],
-   "image": {
-    "file": "images/2027-01-01-hormuz.jpg",
-    "caption": "The Strait of Hormuz and the Musandam Peninsula seen from space (2018)",
-    "credit": "NASA GSFC, MODIS Rapid Response, public domain"
-   },
-   "whats_new": "On Thursday 31 December Trump said no strike on Iran was imminent, Iran said it was ready for war and now counts nine tankers hit, and five regional foreign ministers were said to be due in Tehran on Sunday.",
+   "whats_new": "Early on Saturday 2 January, Iranian state media reported explosions in Tehran, Mashhad and other cities, and Axios said the US and Israel had launched new strikes, which no government had confirmed.",
    "published": "2026-12-31T01:09:00Z",
-   "updated": "2027-01-01T10:07:00Z",
+   "updated": "2027-01-02T00:07:00Z",
    "updates": [
+    {
+     "time": "2027-01-01T10:07:00Z",
+     "text": "On Thursday 31 December Trump said no strike on Iran was imminent, Iran said it was ready for war and now counts nine tankers hit, and five regional foreign ministers were said to be due in Tehran on Sunday."
+    },
     {
      "time": "2026-12-31T01:09:00Z",
      "text": "On Wednesday evening 30 December Trump was due to meet his security team at Mar-a-Lago to weigh new strikes on Iran, while Iran's forces said six tankers had hit mines near Hormuz."
@@ -3484,8 +3486,8 @@
    "id": "de-la-espriella-new-year-guajira-bombing",
    "region": "americas",
    "where": "La Guajira",
-   "title": "De la Espriella announces an air-force bombing in La Guajira on New Year's morning",
-   "text": "President Abelardo de la Espriella said on social media that he authorised an air-force bombing of \"narcoterrorist\" targets of \"high strategic value\" in La Guajira at about 01:30 on Friday 1 January. He named no group and gave no location or casualty figures, saying results would follow once verified.",
+   "title": "Colombia's New Year bombing in La Guajira kills at least 29, the president says",
+   "text": "President Abelardo de la Espriella said a preliminary count showed at least 29 dead in the air-force bombing of 1 January, which he says hit the Conquistadores de la Sierra Nevada (Los Pachenca), a group of about 850 members; the New York Times reports 31. Authorities are checking whether its leader was among the dead, and no breakdown of the victims has been released.",
    "links": [
     {
      "outlet": "Infobae",
@@ -3498,6 +3500,16 @@
      "url": "https://www.eltiempo.com/colombia/otras-ciudades/abelardo-de-la-espriella-anuncio-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-esto-se-sabe-de-la-operacion-3613099",
      "title": "President announces bombing of narcoterrorist targets in La Guajira",
      "lang": "Spanish"
+    },
+    {
+     "outlet": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
+     "title": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries"
+    },
+    {
+     "outlet": "Political.org",
+     "url": "https://political.org/2027/01/01/colombia-airstrike-kills-at-least-29-members-of-armed-group-president-says/",
+     "title": "Colombia airstrike kills at least 29 members of armed group, president says"
     }
    ],
    "place": {
@@ -3510,7 +3522,7 @@
     ]
    },
    "published": "2027-01-01T11:08:00Z",
-   "updated": "2027-01-01T11:08:00Z"
+   "updated": "2027-01-02T00:07:00Z"
   },
   {
    "id": "cepeda-national-strike-call-de-la-espriella",
