@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-02",
-  "updated": "2027-01-02T07:07:00Z"
+  "updated": "2027-01-02T09:08:00Z"
  },
  "stories": [
   {
@@ -19,7 +19,7 @@
    "whats_new": "On Saturday 2 January Iran's Red Crescent said strikes had hit 28 of 31 provinces, and Trump put the odds that the supreme leader was killed at up to 70-30.",
    "facts": [
     "The United States and Israel resumed their war on Iran early on Saturday 2 January. Iran's Red Crescent says strikes hit 28 of its 31 provinces, homes among the targets. State media say Saeed Jalili, the former chief nuclear negotiator, was killed with his wife and son, and that four people died in Bandar Abbas, among them a one-year-old girl; no national toll exists. The US says it dropped its largest conventional bomb on an island used by the Revolutionary Guards.",
-    "Axios reports that a strike in Mashhad was an attempt to kill Iran's supreme leader, Mojtaba Khamenei; Trump put the odds he was dead at up to \"70-30\", and Tehran is silent on his fate. Iran fired missiles and drones at Israel, where 40 people were hurt running for shelter, and at Gulf states: Saudi Arabia says it downed five missiles aimed at Al-Kharj."
+    "Axios reports that a strike in Mashhad was an attempt to kill Iran's supreme leader, Mojtaba Khamenei; Trump put the odds he was dead at up to \"70-30\", and Tehran is silent on his fate. Iran fired missiles and drones at Israel, where 40 people were hurt running for shelter, and at Gulf states: Saudi Arabia says it downed five missiles aimed at Al-Kharj. In Dubai, debris from an air-defence interception fell on a building in Nad Al Sheba, killing one man reported to be Indian and injuring two, the Dubai Media Office said."
    ],
    "marks": [
     {
@@ -108,6 +108,11 @@
      "outlet": "Times of Israel",
      "url": "https://www.timesofisrael.com/liveblog_entry/home-front-command-issues-all-clear-after-iranian-missile-volleys-dozens-treated-for-minor-injuries-amid-attacks/",
      "title": "Home Front Command issues all-clear after Iranian missile volleys"
+    },
+    {
+     "outlet": "The Week (India)",
+     "url": "https://www.theweek.in/news/middle-east/2027/01/02/indian-man-killed-in-dubai-after-missile-debris-falls-on-building-two-injured.html",
+     "title": "Indian man killed in Dubai after missile debris falls on building; two injured"
     }
    ],
    "place": {
@@ -183,7 +188,7 @@
     "credit": "NASA LANCE FIRMS, public domain"
    },
    "published": "2026-12-31T01:09:00Z",
-   "updated": "2027-01-02T06:29:00Z",
+   "updated": "2027-01-02T09:08:00Z",
    "updates": [
     {
      "time": "2027-01-02T06:07:00Z",
@@ -3817,8 +3822,8 @@
    "id": "gaza-strikes-new-year-day-13-killed",
    "region": "mena",
    "where": "Gaza",
-   "title": "Israeli strikes kill 13 in Gaza on New Year's Day, seven of them from one family",
-   "text": "Gaza rescue services say at least 13 Palestinians, two of them children, were killed on Friday 1 January, including seven members of one family in a strike on a house in Gaza City's Tuffah district; Al-Shifa Hospital received a four-year-old and a 15-year-old among the dead. Three more died in a strike near Nuseirat and three around Deir al-Balah. Hamas condemned the killings; the October 2025 ceasefire is nominally in force and no Israeli statement on these strikes was in the report.",
+   "title": "Israeli strikes kill at least 18 in Gaza on New Year's Day, seven of them from one family",
+   "text": "Health officials say at least 18 Palestinians were killed on Friday 1 January, seven of them from one family in Gaza City, along with a four-year-old boy and the adult son of the Deir al-Balah mayor; strikes also hit Jabaliya and Zawaida. The Israeli military says it targeted militants, including the mayor's son, and is looking into a later strike in Deir al-Balah. The October 2025 ceasefire is nominally in force; the SCMP headline puts deaths under Israel's new government above 100.",
    "countries": [
     "Palestine",
     "Israel"
@@ -3828,6 +3833,11 @@
      "outlet": "The New Arab",
      "url": "https://www.newarab.com/news/israeli-attacks-kill-13-palestinians-gaza-new-years-day",
      "title": "Israeli attacks kill 13 Palestinians in Gaza on New Year's Day"
+    },
+    {
+     "outlet": "Euronews (AP)",
+     "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+     "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day"
     }
    ],
    "place": {
@@ -3843,7 +3853,7 @@
     ]
    },
    "published": "2027-01-01T11:08:00Z",
-   "updated": "2027-01-01T11:08:00Z"
+   "updated": "2027-01-02T09:08:00Z"
   },
   {
    "id": "iran-hosts-five-foreign-ministers-security-talks",
@@ -4209,6 +4219,32 @@
    },
    "published": "2026-12-30T09:08:00Z",
    "updated": "2026-12-30T09:08:00Z"
+  },
+  {
+   "id": "skyguide-radio-outage-geneva-40-percent",
+   "region": "home",
+   "where": "Aviation",
+   "title": "Radio faults cut western Swiss airspace capacity by 40%",
+   "text": "Skyguide says several radio frequencies at Geneva airport and the Geneva control centre failed on Saturday 2 January; as a precaution it cut capacity in western Swiss airspace by 40%. Safety is guaranteed, but passengers should expect delays at Geneva; the cause is not yet known.",
+   "links": [
+    {
+     "outlet": "Radio Chablais (Keystone-ATS)",
+     "url": "https://radiochablais.ch/infos/103435-des-pannes-radio-affectent-les-vols-dans-louest-de-la-suisse",
+     "lang": "French",
+     "title": "Radio faults affect flights in western Switzerland"
+    }
+   ],
+   "place": {
+    "lon": 6.11,
+    "lat": 46.24,
+    "label": "Geneva Airport",
+    "span": 5,
+    "highlight": [
+     "Switzerland"
+    ]
+   },
+   "published": "2027-01-02T09:08:00Z",
+   "updated": "2027-01-02T09:08:00Z"
   }
  ],
  "local": [
