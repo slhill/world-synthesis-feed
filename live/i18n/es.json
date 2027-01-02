@@ -428,13 +428,16 @@
   }
  },
  "lausanne-rally-support-cuba": {
-  "src": "ae90be75ba54007c",
+  "src": "178a56141fa78b98",
   "text": {
    "where": "Lausana · Place du 14 Juin",
    "title": "Cientos de personas se concentran en Lausana por Cuba",
-   "text": "Entre 200 y 300 personas se reunieron pacíficamente el martes por la tarde en la Place du 14 Juin, con el apoyo del POP Vaud, para protestar contra el ataque estadounidense; se quemó una bandera de Estados Unidos.",
+   "text": "Entre 200 y 300 personas se reunieron pacíficamente en la Place du 14 Juin el martes por la noche, con el apoyo del POP Vaud, para protestar contra el ataque estadounidense; se quemó una bandera de Estados Unidos.",
    "links.0.title": "Concentración en Lausana en apoyo a Cuba",
-   "place.label": "Place du 14 Juin, Lausana"
+   "place.label": "Place du 14 Juin, Lausana",
+   "connection.words": "el ataque estadounidense",
+   "connection.note": "La concentración se convocó para denunciar el ataque estadounidense del 28 de diciembre contra el puerto de La Habana.",
+   "connection.links.0.title": "Se celebró en Lausana una concentración en apoyo a Cuba"
   }
  },
  "musique-et-neige-les-diablerets": {
@@ -548,21 +551,6 @@
    "updates.3.text": "La tarde del miércoles 30 de diciembre Trump iba a reunirse con su equipo de seguridad en Mar-a-Lago para sopesar nuevos ataques contra Irán, mientras las fuerzas iraníes decían que seis petroleros habían chocado con minas cerca de Ormuz."
   }
  },
- "moscow-vladivostok-couple-walk-347-days": {
-  "src": "92e7c6bd94bb6c1f",
-  "text": {
-   "kicker": "Rusia · Vladivostok",
-   "title": "De Moscú a Vladivostok a pie, en 347 días",
-   "facts.0": "Pável Shabalin y Tamara Pogosián salieron a pie de la Plaza Roja el 19 de enero y entraron en Vladivostok, en el Extremo Oriente ruso, el 31 de diciembre.",
-   "facts.1": "Pável había preguntado a un programa de inteligencia artificial si dos personas podían hacerlo sin preparación; este calificó las posibilidades de prácticamente nulas. Partieron con una ruta trazada solo hasta Vladímir. El segundo día enviaron a casa por correo 10 kg de equipaje y pusieron el resto en un carrito. Siguieron trabajando a distancia y gastaron unos 500.000 rublos. Desconocidos les dieron de comer y los alojaron; algunos los recibieron disfrazados de ratones, o de oso. En Jabárovsk, unos guardias se ofrecieron a llevarlos en coche por el puente del Amur. Ellos cruzaron sobre el hielo, pese a una advertencia del servicio de emergencias. Medios locales cifran la distancia en 9.670 km. En Vladivostok, un importador de coches les regaló un Honda.",
-   "links.0.title": "Dos en la cuneta: cómo Pasha y Toma caminan de Moscú a Vladivostok",
-   "links.1.title": "Los caminantes Pasha y Toma, recibidos como estrellas de rock en el centro de Vladivostok",
-   "links.2.title": "Pasha y Toma caminaron de Moscú a Vladivostok en casi un año",
-   "links.3.title": "9.670 kilómetros en 347 días: una pareja de Moscú llega a pie a Vladivostok",
-   "place.label": "Vladivostok",
-   "image.caption": "Vladivostok. Grandes almacenes GUM"
-  }
- },
  "ghana-radio-reporter-screen-reader": {
   "src": "8cabb4e996a895ff",
   "text": {
@@ -573,19 +561,6 @@
    "links.1.title": "Ivan Heathcote-Fumador, de Ultimate FM, encabeza a los ganadores de los primeros premios TIMEA",
    "place.label": "Obuasi",
    "image.caption": "Tutuka es uno de los mayores barrios periféricos de Obuasi (2014)"
-  }
- },
- "beirut-port-trial-no-date-yet": {
-  "src": "80d6b5f737cb54dd",
-  "text": {
-   "kicker": "Oriente Medio · Líbano",
-   "title": "El caso de la explosión del puerto de Beirut tiene tribunal, pero no fecha de juicio",
-   "facts.0": "El sábado 26 de diciembre, el ministro de Justicia del Líbano, Adel Nassar, dijo que el tribunal que juzgará el caso del puerto de Beirut empezaría «pronto»; no dio fecha.",
-   "facts.1": "La explosión del 4 de agosto de 2020 mató a más de 220 personas. El 21 de diciembre, el juez Tarek Bitar acusó a decenas de antiguos responsables y la atribuyó a una acumulación de errores, no a un acto deliberado. El exjefe del ejército Jean Kahwaji y el exdirector de la Seguridad General Abbas Ibrahim fueron detenidos, Ibrahim en el hospital. Se cree que el ex primer ministro Hassan Diab está en el extranjero, y dos diputados citados en las órdenes de detención alegan inmunidad. «Tenemos que esperar», dijo Kayan Tlais, cuyo hermano Mohammad murió.",
-   "links.0.title": "Ministro de Justicia del Líbano: el tribunal de la explosión del puerto empezará pronto",
-   "links.1.title": "Las familias de las víctimas de la explosión de Beirut, con cauto optimismo tras la acusación",
-   "links.2.title": "Explosión del puerto de Beirut: ¿están las familias de las víctimas más cerca de la justicia?",
-   "place.label": "Puerto de Beirut"
   }
  },
  "magic-pass-cyberattack-customer-data": {
@@ -1402,6 +1377,54 @@
    "links.0.title": "Primer atentado terrorista de 2027: ataque contra un batallón militar en Pamplona deja al menos dos muertos",
    "links.1.title": "Primer atentado de 2027: un coche bomba golpea un batallón del Ejército en Pamplona",
    "place.label": "Pamplona"
+  }
+ },
+ "marko-puksing-thousand-saunas-estonia": {
+  "src": "1c18045678e1cc39",
+  "text": {
+   "kicker": "Norte de Europa · Estonia",
+   "title": "Mil saunas y un hueco para el gato",
+   "facts.0": "En Saunamaa, en el sureste de Estonia, Marko Puksing llegó a su sauna número 1.000 el 7 de noviembre, y unas 50 personas acudieron a celebrarlo.",
+   "facts.1": "Desde entonces ha sumado 11 más. Su regla es estricta: una sauna que no puede dar tres rondas de vapor no entra en la lista. También cuenta las saunas de humo de Estonia, que no tienen chimenea y tardan entre cuatro y seis horas en calentarse. Las busca en mapas y fotos aéreas, y luego a pie. Las primeras estimaciones iban de 2.000 a 4.000; en el solsticio de invierno el registro tenía 1.327. Los dueños pueden dejar la suya fuera del mapa público. Una sauna de humo tenía una abertura en la puerta para que el gato pudiera entrar a calentarse. «Es mi fe, es mi iglesia», dijo a la radio estonia.",
+   "links.0.title": "Un entusiasta estonio de la sauna visita más de 1.000 saunas: «Es mi iglesia»",
+   "links.1.title": "Marko Puksing, que ha pasado por más de mil saunas: la sauna es mi iglesia",
+   "links.2.title": "Mil saunas de humo contadas en un año",
+   "place.label": "Condado de Võru"
+  }
+ },
+ "anjouan-farmer-trees-hold-soil": {
+  "src": "1cf3ea14af13aea8",
+  "text": {
+   "kicker": "Océano Índico · Comoras",
+   "title": "El agricultor al que sus árboles le dieron más tierra",
+   "facts.0": "En una ladera empinada de Ngandzale, en la isla comorense de Anjouan, Ahmed Attoumane cultiva papayas entre los árboles forestales que plantó.",
+   "facts.1": "Antes la lluvia se llevaba su tierra. Ahora las raíces la sujetan y puede cultivar lo que nunca esperó cultivar. Las hojas caídas alimentan el suelo y a sus animales. Proyectos anteriores pagaban a gente por plantar en tierras que cultivaban otros, y muchos árboles fueron arrancados o descuidados. El grupo comorense Dahari deja que los agricultores elijan, entre unas 112 especies. Afirma que más de 6.000 de ellos han plantado 388.333 árboles y que sobrevivió cerca del 80% de los plantados en 2025, informa Mongabay. Anjouan tenía 49 ríos permanentes en los años cincuenta y unos diez en la década de 2010; el ministro de Medio Ambiente dice que los árboles por sí solos no los recuperarán. Attoumane cita un proverbio: quien planta un árbol antes de morir «no ha vivido en vano».",
+   "links.0.title": "En las Comoras, la reforestación arraiga cuando los agricultores eligen los árboles",
+   "place.label": "Anjouan"
+  }
+ },
+ "yaounde-stadium-flowers-barred-bodies-sealed": {
+  "src": "2803f5f61ab7cba6",
+  "text": {
+   "kicker": "África · Camerún",
+   "title": "Prohibidas las flores en el estadio de Yaundé donde murieron 21 personas",
+   "facts.0": "Desde el jueves 31 de diciembre, los soldados impiden el paso a quienes llevan flores y velas al estadio militar de Ngoa-Ekellé, en Yaundé.",
+   "facts.1": "Veintiuna personas, en su mayoría mujeres jóvenes, murieron allí el 26 de diciembre en una avalancha humana antes de un concierto del rapero Tiakola. A una mujer que llevaba una corona le dijeron que el lugar no era un cementerio, informa Camer.be; no se ha publicado ninguna explicación oficial. Citando a RFI, el medio dice que los cuerpos siguen bajo precinto y que varias familias aún no han enterrado a sus muertos. Los organizadores fueron detenidos; quien dirigía la organización ha quedado en libertad. La comisión de derechos humanos quiere que la investigación abarque también las entradas, los permisos y los servicios públicos.",
+   "links.0.title": "Duelo prohibido en Yaundé: las familias de las víctimas, privadas de su luto",
+   "links.1.title": "Yaundé: la comisión de derechos humanos quiere una investigación más amplia tras el concierto de Tiakola",
+   "links.2.title": "Tras la tragedia del concierto de Tiakola, las familias esperan los cuerpos de sus allegados",
+   "place.label": "Yaundé"
+  }
+ },
+ "sydney-capitol-theatre-polar-bear-tank": {
+  "src": "fcae39e15166f96a",
+  "text": {
+   "where": "Australia · Sídney",
+   "title": "Una piscina para osos polares yace bajo el suelo de un teatro de Sídney",
+   "text": "Bajo el Capitol Theatre de Sídney, con unas 2.000 butacas, sigue habiendo un tanque redondo de hormigón de 12 metros de ancho y 3,6 metros de profundidad. Data de 1916, cuando el antiguo mercado Belmore se convirtió en hipódromo para el circo de los hermanos Wirth, y en él actuaban focas y osos polares. Una plataforma subía desde el fondo para cubrir el agua y servir de pista del circo. El circo dejó de ser rentable al cabo de unos diez años. Parte de los túneles de los animales está hoy integrada en los camerinos y las zonas técnicas.",
+   "links.0.title": "La historia oculta de los últimos cines y teatros protegidos de Australia",
+   "links.1.title": "Nuestra historia",
+   "place.label": "Capitol Theatre, Sídney"
   }
  }
 }

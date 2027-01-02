@@ -428,13 +428,16 @@
   }
  },
  "lausanne-rally-support-cuba": {
-  "src": "ae90be75ba54007c",
+  "src": "178a56141fa78b98",
   "text": {
    "where": "Lausanne · Place du 14 Juin",
    "title": "Des centaines de personnes se rassemblent à Lausanne pour Cuba",
-   "text": "Entre 200 et 300 personnes se sont réunies pacifiquement mardi soir à la place du 14 Juin, à l'appel du POP Vaud, pour protester contre la frappe américaine ; un drapeau américain a été brûlé.",
+   "text": "Entre 200 et 300 personnes se sont réunies pacifiquement sur la place du 14 Juin mardi soir, avec le soutien du POP Vaud, pour protester contre la frappe américaine; un drapeau américain a été brûlé.",
    "links.0.title": "Rassemblement à Lausanne en soutien à Cuba",
-   "place.label": "Place du 14 Juin, Lausanne"
+   "place.label": "Place du 14 Juin, Lausanne",
+   "connection.words": "la frappe américaine",
+   "connection.note": "Le rassemblement a été organisé pour dénoncer la frappe américaine du 28 décembre contre le port de La Havane.",
+   "connection.links.0.title": "Un rassemblement en soutien à Cuba s'est tenu à Lausanne"
   }
  },
  "musique-et-neige-les-diablerets": {
@@ -548,21 +551,6 @@
    "updates.3.text": "Le mercredi 30 décembre au soir, Trump devait réunir son équipe de sécurité à Mar-a-Lago pour envisager de nouvelles frappes contre l'Iran, tandis que les forces iraniennes disaient que six pétroliers avaient heurté des mines près d'Ormuz."
   }
  },
- "moscow-vladivostok-couple-walk-347-days": {
-  "src": "92e7c6bd94bb6c1f",
-  "text": {
-   "kicker": "Russie · Vladivostok",
-   "title": "De Moscou à Vladivostok à pied, en 347 jours",
-   "facts.0": "Pavel Chabaline et Tamara Pogossian ont quitté la place Rouge à pied le 19 janvier et sont entrés dans Vladivostok, en Extrême-Orient russe, le 31 décembre.",
-   "facts.1": "Pavel avait demandé à un programme d'intelligence artificielle si deux personnes pouvaient le faire sans entraînement ; celui-ci a jugé les chances pratiquement nulles. Ils sont partis avec un itinéraire tracé seulement jusqu'à Vladimir. Le deuxième jour, ils ont renvoyé chez eux 10 kg de bagages par la poste et mis le reste sur un chariot. Ils ont continué à travailler à distance et dépensé quelque 500 000 roubles. Des inconnus les ont nourris et logés ; certains les ont accueillis déguisés en souris, ou en ours. À Khabarovsk, des gardes ont proposé de leur faire passer le pont sur l'Amour en voiture. Ils ont préféré traverser sur la glace, malgré un avertissement du service des urgences. Des médias locaux évaluent la distance à 9 670 km. À Vladivostok, un importateur de voitures leur a offert une Honda.",
-   "links.0.title": "Deux au bord de la route : comment Pacha et Toma marchent de Moscou à Vladivostok",
-   "links.1.title": "Les marcheurs Pacha et Toma accueillis comme des rock stars au centre de Vladivostok",
-   "links.2.title": "Pacha et Toma ont marché de Moscou à Vladivostok en presque un an",
-   "links.3.title": "9 670 kilomètres en 347 jours : un couple de Moscou arrive à pied à Vladivostok",
-   "place.label": "Vladivostok",
-   "image.caption": "Vladivostok. Grand magasin GOUM"
-  }
- },
  "ghana-radio-reporter-screen-reader": {
   "src": "8cabb4e996a895ff",
   "text": {
@@ -573,19 +561,6 @@
    "links.1.title": "Ivan Heathcote-Fumador, d'Ultimate FM, en tête des lauréats des premiers prix TIMEA",
    "place.label": "Obuasi",
    "image.caption": "Tutuka est l'un des plus grands faubourgs d'Obuasi (2014)"
-  }
- },
- "beirut-port-trial-no-date-yet": {
-  "src": "80d6b5f737cb54dd",
-  "text": {
-   "kicker": "Moyen-Orient · Liban",
-   "title": "L'affaire de l'explosion du port de Beyrouth a un tribunal, mais pas de date de procès",
-   "facts.0": "Samedi 26 décembre, le ministre libanais de la Justice, Adel Nassar, a déclaré que le tribunal qui jugera l'affaire du port de Beyrouth commencerait « bientôt » ; il n'a pas donné de date.",
-   "facts.1": "L'explosion du 4 août 2020 a tué plus de 220 personnes. Le 21 décembre, le juge Tarek Bitar a mis en accusation des dizaines d'anciens responsables, invoquant une accumulation d'erreurs et non un acte délibéré. L'ancien chef de l'armée Jean Kahwaji et l'ancien chef de la Sûreté générale Abbas Ibrahim ont été arrêtés, Ibrahim à l'hôpital. L'ancien Premier ministre Hassan Diab se trouverait à l'étranger, et deux députés visés par des mandats invoquent leur immunité. « Nous devons attendre », a dit Kayan Tlais, dont le frère Mohammad a été tué.",
-   "links.0.title": "Le ministre libanais de la Justice : le tribunal de l'explosion du port commencera bientôt",
-   "links.1.title": "Les familles des victimes de l'explosion de Beyrouth prudemment optimistes après l'acte d'accusation",
-   "links.2.title": "Explosion du port de Beyrouth : les familles des victimes sont-elles plus près de la justice ?",
-   "place.label": "Port de Beyrouth"
   }
  },
  "magic-pass-cyberattack-customer-data": {
@@ -1402,6 +1377,54 @@
    "links.0.title": "Premier attentat terroriste de 2027 : l'attaque d'un bataillon militaire à Pamplona fait au moins deux morts",
    "links.1.title": "Premier attentat de 2027 : une voiture piégée frappe un bataillon de l'armée à Pamplona",
    "place.label": "Pamplona"
+  }
+ },
+ "marko-puksing-thousand-saunas-estonia": {
+  "src": "1c18045678e1cc39",
+  "text": {
+   "kicker": "Europe du Nord · Estonie",
+   "title": "Mille saunas et un trou pour le chat",
+   "facts.0": "À Saunamaa, dans le sud-est de l'Estonie, Marko Puksing a atteint son 1000e sauna le 7 novembre, et une cinquantaine de personnes sont venues fêter l'événement.",
+   "facts.1": "Il en a ajouté 11 depuis. Sa règle est stricte: un sauna qui ne peut pas donner trois tournées de vapeur n'entre pas dans la liste. Il recense aussi les saunas à fumée d'Estonie, qui n'ont pas de cheminée et mettent quatre à six heures à chauffer. Il les cherche sur des cartes et des photos aériennes, puis à pied. Les premières estimations allaient de 2000 à 4000; au solstice d'hiver, le registre en comptait 1327. Les propriétaires peuvent garder le leur hors de la carte publique. Un sauna à fumée avait une ouverture découpée dans sa porte pour que le chat puisse entrer se réchauffer. «C'est ma foi, c'est mon église», a-t-il dit à la radio estonienne.",
+   "links.0.title": "Un passionné estonien a visité plus de 1000 saunas: «C'est mon église»",
+   "links.1.title": "Marko Puksing, passé par plus de mille saunas: le sauna est mon église",
+   "links.2.title": "Mille saunas à fumée recensés en un an",
+   "place.label": "Comté de Võru"
+  }
+ },
+ "anjouan-farmer-trees-hold-soil": {
+  "src": "1cf3ea14af13aea8",
+  "text": {
+   "kicker": "Océan Indien · Comores",
+   "title": "Le paysan à qui ses arbres ont donné plus de terre",
+   "facts.0": "Sur une pente raide à Ngandzale, sur l'île comorienne d'Anjouan, Ahmed Attoumane cultive des papayes parmi les arbres forestiers qu'il a plantés.",
+   "facts.1": "La pluie emportait autrefois sa terre. Aujourd'hui les racines la retiennent, et il peut faire pousser des cultures qu'il n'aurait jamais espérées. Les feuilles mortes nourrissent le sol et ses bêtes. Des projets antérieurs payaient des gens pour planter sur des terres cultivées par d'autres, et beaucoup d'arbres ont été arrachés ou négligés. Le groupe comorien Dahari laisse les paysans choisir, parmi quelque 112 espèces. Il dit que plus de 6000 d'entre eux ont planté 388 333 arbres et qu'environ 80% de ceux plantés en 2025 ont survécu, rapporte Mongabay. Anjouan avait 49 rivières permanentes dans les années 1950 et une dizaine dans les années 2010; le ministre de l'Environnement dit que les arbres seuls ne les feront pas revenir. Attoumane cite un proverbe: celui qui plante un arbre avant de mourir «n'a pas vécu en vain».",
+   "links.0.title": "Aux Comores, le reboisement prend racine quand les paysans choisissent les arbres",
+   "place.label": "Anjouan"
+  }
+ },
+ "yaounde-stadium-flowers-barred-bodies-sealed": {
+  "src": "2803f5f61ab7cba6",
+  "text": {
+   "kicker": "Afrique · Cameroun",
+   "title": "Les fleurs sont interdites au stade de Yaoundé où 21 personnes sont mortes",
+   "facts.0": "Depuis le jeudi 31 décembre, des soldats refoulent les personnes qui apportent des fleurs et des bougies au stade militaire de Ngoa-Ekellé, à Yaoundé.",
+   "facts.1": "Vingt et une personnes, pour la plupart de jeunes femmes, y sont mortes le 26 décembre dans une bousculade avant un concert du rappeur Tiakola. Une femme venue avec une gerbe s'est entendu dire que le lieu n'était pas un cimetière, rapporte Camer.be; aucune explication officielle n'a été publiée. Citant RFI, le site dit que les corps restent sous scellés et que plusieurs familles n'ont pas encore enterré leurs morts. Des organisateurs ont été placés en détention; la personne à la tête de l'organisation a été libérée. La commission des droits de l'homme veut que l'enquête porte aussi sur les billets, les autorisations et les services publics.",
+   "links.0.title": "Recueillement interdit à Yaoundé: les familles de victimes privées de deuil",
+   "links.1.title": "Yaoundé: la Commission des droits de l'homme veut une enquête plus large après le concert de Tiakola",
+   "links.2.title": "Après la tragédie du concert de Tiakola, des familles de victimes attendent les corps de leurs proches",
+   "place.label": "Yaoundé"
+  }
+ },
+ "sydney-capitol-theatre-polar-bear-tank": {
+  "src": "fcae39e15166f96a",
+  "text": {
+   "where": "Australie · Sydney",
+   "title": "Un bassin à ours polaires sous le plancher d'un théâtre de Sydney",
+   "text": "Sous le Capitol Theatre de Sydney, qui compte environ 2000 places, se trouve toujours une cuve ronde en béton de 12 mètres de large et 3,6 mètres de profondeur. Elle date de 1916, quand l'ancien marché de Belmore est devenu un hippodrome pour le cirque des frères Wirth, et des phoques et des ours polaires s'y produisaient. Une plateforme montait du fond pour couvrir l'eau et servir de piste. Le cirque a cessé d'être rentable au bout d'une dizaine d'années. Une partie des tunnels des animaux est aujourd'hui intégrée aux loges et aux locaux techniques.",
+   "links.0.title": "L'histoire cachée des derniers cinémas et théâtres classés d'Australie",
+   "links.1.title": "Notre histoire",
+   "place.label": "Capitol Theatre, Sydney"
   }
  }
 }

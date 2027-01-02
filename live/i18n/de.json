@@ -428,13 +428,16 @@
   }
  },
  "lausanne-rally-support-cuba": {
-  "src": "ae90be75ba54007c",
+  "src": "178a56141fa78b98",
   "text": {
    "where": "Lausanne · Place du 14 Juin",
-   "title": "Hunderte demonstrieren in Lausanne für Kuba",
-   "text": "Zwischen 200 und 300 Menschen versammelten sich am Dienstagabend friedlich auf der Place du 14 Juin, unterstützt von der POP Vaud, um gegen den US-Angriff zu protestieren; eine US-Flagge wurde verbrannt.",
+   "title": "Hunderte versammeln sich in Lausanne für Kuba",
+   "text": "Zwischen 200 und 300 Personen versammelten sich am Dienstagabend friedlich auf der Place du 14 Juin, unterstützt vom POP Vaud, um gegen den US-Angriff zu protestieren; eine US-Flagge wurde verbrannt.",
    "links.0.title": "Kundgebung in Lausanne zur Unterstützung Kubas",
-   "place.label": "Place du 14 Juin, Lausanne"
+   "place.label": "Place du 14 Juin, Lausanne",
+   "connection.words": "den US-Angriff",
+   "connection.note": "Die Kundgebung wurde einberufen, um den amerikanischen Angriff vom 28. Dezember auf den Hafen von Havanna anzuprangern.",
+   "connection.links.0.title": "In Lausanne fand eine Kundgebung zur Unterstützung Kubas statt"
   }
  },
  "musique-et-neige-les-diablerets": {
@@ -548,21 +551,6 @@
    "updates.3.text": "Am Abend des Mittwochs, 30. Dezember, wollte Trump sich in Mar-a-Lago mit seinem Sicherheitsteam treffen, um neue Angriffe auf den Iran zu erwägen, während Irans Streitkräfte sagten, sechs Tanker seien nahe Hormus auf Minen gelaufen."
   }
  },
- "moscow-vladivostok-couple-walk-347-days": {
-  "src": "92e7c6bd94bb6c1f",
-  "text": {
-   "kicker": "Russland · Wladiwostok",
-   "title": "Zu Fuß von Moskau nach Wladiwostok, in 347 Tagen",
-   "facts.0": "Pawel Schabalin und Tamara Pogosjan gingen am 19. Januar zu Fuß vom Roten Platz los und kamen am 31. Dezember in Wladiwostok im russischen Fernen Osten an.",
-   "facts.1": "Pawel hatte ein KI-Programm gefragt, ob zwei Menschen das ohne Training schaffen könnten; es bezifferte die Chancen auf praktisch null. Sie brachen mit einer Route auf, die nur bis Wladimir reichte. Am zweiten Tag schickten sie 10 kg Gepäck per Post nach Hause und luden den Rest auf einen Karren. Sie arbeiteten aus der Ferne weiter und gaben rund 500.000 Rubel aus. Fremde gaben ihnen zu essen und nahmen sie auf; manche empfingen sie als Mäuse oder als Bär verkleidet. In Chabarowsk boten Wachleute an, sie über die Amurbrücke zu fahren. Sie gingen stattdessen über das Eis, trotz einer Warnung des Katastrophenschutzes. Lokale Medien geben die Strecke mit 9.670 km an. In Wladiwostok schenkte ihnen ein Autoimporteur einen Honda.",
-   "links.0.title": "Zwei am Straßenrand: Wie Pascha und Toma von Moskau nach Wladiwostok gehen",
-   "links.1.title": "Die Wanderer Pascha und Toma werden im Zentrum von Wladiwostok wie Rockstars empfangen",
-   "links.2.title": "Pascha und Toma gingen in fast einem Jahr von Moskau nach Wladiwostok",
-   "links.3.title": "9.670 Kilometer in 347 Tagen: Moskauer Paar erreicht Wladiwostok zu Fuß",
-   "place.label": "Wladiwostok",
-   "image.caption": "Wladiwostok. Kaufhaus GUM"
-  }
- },
  "ghana-radio-reporter-screen-reader": {
   "src": "8cabb4e996a895ff",
   "text": {
@@ -573,19 +561,6 @@
    "links.1.title": "Ivan Heathcote-Fumador von Ultimate FM führt die Preisträger der ersten TIMEA-Auszeichnungen an",
    "place.label": "Obuasi",
    "image.caption": "Tutuka ist einer der größten Vororte von Obuasi (2014)"
-  }
- },
- "beirut-port-trial-no-date-yet": {
-  "src": "80d6b5f737cb54dd",
-  "text": {
-   "kicker": "Naher Osten · Libanon",
-   "title": "Der Fall der Hafenexplosion von Beirut hat ein Gericht, aber keinen Prozesstermin",
-   "facts.0": "Am Samstag, 26. Dezember, sagte Libanons Justizminister Adel Nassar, das Gericht, das den Fall des Beiruter Hafens verhandeln wird, werde «bald» beginnen; ein Datum nannte er nicht.",
-   "facts.1": "Die Explosion vom 4. August 2020 tötete mehr als 220 Menschen. Am 21. Dezember klagte Richter Tarek Bitar Dutzende frühere Amtsträger an und führte sie auf eine Anhäufung von Fehlern zurück, nicht auf eine vorsätzliche Tat. Der frühere Armeechef Jean Kahwaji und der frühere Chef der Allgemeinen Sicherheit, Abbas Ibrahim, wurden festgenommen, Ibrahim im Krankenhaus. Der frühere Ministerpräsident Hassan Diab soll sich im Ausland aufhalten, und zwei in Haftbefehlen genannte Abgeordnete berufen sich auf Immunität. «Wir müssen abwarten», sagte Kayan Tlais, dessen Bruder Mohammad getötet wurde.",
-   "links.0.title": "Libanons Justizminister: Gericht zur Hafenexplosion beginnt bald",
-   "links.1.title": "Familien der Opfer der Beiruter Explosion nach der Anklage vorsichtig optimistisch",
-   "links.2.title": "Hafenexplosion von Beirut: Sind die Familien der Opfer der Gerechtigkeit näher?",
-   "place.label": "Hafen von Beirut"
   }
  },
  "magic-pass-cyberattack-customer-data": {
@@ -1402,6 +1377,54 @@
    "links.0.title": "Erster Terroranschlag des Jahres 2027: Angriff auf Militärbataillon in Pamplona fordert mindestens zwei Tote",
    "links.1.title": "Erster Anschlag 2027: Autobombe trifft Armeebataillon in Pamplona",
    "place.label": "Pamplona"
+  }
+ },
+ "marko-puksing-thousand-saunas-estonia": {
+  "src": "1c18045678e1cc39",
+  "text": {
+   "kicker": "Nordeuropa · Estland",
+   "title": "Tausend Saunen und ein Loch für die Katze",
+   "facts.0": "In Saunamaa im Südosten Estlands erreichte Marko Puksing am 7. November seine 1000. Sauna, und rund 50 Menschen kamen, um das zu feiern.",
+   "facts.1": "Seither sind 11 dazugekommen. Seine Regel ist streng: Eine Sauna, die keine drei Aufgüsse hergibt, kommt nicht auf die Liste. Er zählt auch Estlands Rauchsaunen, die keinen Schornstein haben und vier bis sechs Stunden zum Aufheizen brauchen. Er sucht sie auf Karten und Luftbildern, dann zu Fuss. Frühe Schätzungen reichten von 2000 bis 4000; zur Wintersonnenwende standen 1327 im Register. Die Besitzer können ihre Sauna von der öffentlichen Karte fernhalten. In die Tür einer Rauchsauna war eine Öffnung geschnitten, damit die Katze hereinkommen und sich wärmen konnte. «Sie ist mein Glaube, sie ist meine Kirche», sagte er dem estnischen Radio.",
+   "links.0.title": "Estnischer Saunafreund besucht mehr als 1000 Saunen: «Sie ist meine Kirche»",
+   "links.1.title": "Marko Puksing, der in mehr als tausend Saunen war: Die Sauna ist meine Kirche",
+   "links.2.title": "Tausend Rauchsaunen in einem Jahr gezählt",
+   "place.label": "Kreis Võru"
+  }
+ },
+ "anjouan-farmer-trees-hold-soil": {
+  "src": "1cf3ea14af13aea8",
+  "text": {
+   "kicker": "Indischer Ozean · Komoren",
+   "title": "Der Bauer, dem seine Bäume mehr Land gaben",
+   "facts.0": "An einem steilen Hang in Ngandzale auf der Komoreninsel Anjouan baut Ahmed Attoumane Papayas zwischen den Waldbäumen an, die er gepflanzt hat.",
+   "facts.1": "Früher schwemmte der Regen seinen Boden weg. Jetzt halten ihn die Wurzeln, und er kann anbauen, was er nie erwartet hätte. Das gefallene Laub nährt den Boden und seine Tiere. Frühere Projekte bezahlten Leute dafür, auf Land zu pflanzen, das andere bewirtschafteten, und viele Bäume wurden ausgerissen oder vernachlässigt. Die komorische Organisation Dahari lässt die Bauern wählen, aus rund 112 Arten. Nach ihren Angaben haben über 6000 von ihnen 388 333 Bäume gepflanzt, und rund 80% der 2025 gepflanzten haben überlebt, berichtet Mongabay. Anjouan hatte in den 1950er-Jahren 49 ganzjährige Flüsse und in den 2010er-Jahren etwa zehn; der Umweltminister sagt, Bäume allein brächten sie nicht zurück. Attoumane zitiert ein Sprichwort: Wer vor dem Tod einen Baum pflanzt, «hat nicht umsonst gelebt».",
+   "links.0.title": "Auf den Komoren schlägt die Aufforstung Wurzeln, wenn die Bauern die Bäume wählen",
+   "place.label": "Anjouan"
+  }
+ },
+ "yaounde-stadium-flowers-barred-bodies-sealed": {
+  "src": "2803f5f61ab7cba6",
+  "text": {
+   "kicker": "Afrika · Kamerun",
+   "title": "Blumen sind am Stadion von Yaoundé, wo 21 Menschen starben, verboten",
+   "facts.0": "Seit Donnerstag, dem 31. Dezember, weisen Soldaten Menschen ab, die Blumen und Kerzen zum Militärstadion Ngoa-Ekellé in Yaoundé bringen.",
+   "facts.1": "Einundzwanzig Menschen, die meisten von ihnen junge Frauen, starben dort am 26. Dezember im Gedränge vor einem Konzert des Rappers Tiakola. Einer Frau mit einem Kranz wurde gesagt, der Ort sei kein Friedhof, berichtet Camer.be; eine offizielle Erklärung wurde nicht veröffentlicht. Unter Berufung auf RFI heisst es dort, die Leichen seien weiterhin unter Verschluss und mehrere Familien hätten ihre Toten noch nicht begraben. Organisatoren wurden festgenommen; die Person an der Spitze der Organisation ist wieder frei. Die Menschenrechtskommission will, dass die Untersuchung auch Tickets, Bewilligungen und Behörden umfasst.",
+   "links.0.title": "Trauern verboten in Yaoundé: Den Familien der Opfer wird der Abschied verwehrt",
+   "links.1.title": "Yaoundé: Menschenrechtskommission will nach dem Tiakola-Konzert eine breitere Untersuchung",
+   "links.2.title": "Nach der Tragödie beim Tiakola-Konzert warten Familien auf die Leichen ihrer Angehörigen",
+   "place.label": "Yaoundé"
+  }
+ },
+ "sydney-capitol-theatre-polar-bear-tank": {
+  "src": "fcae39e15166f96a",
+  "text": {
+   "where": "Australien · Sydney",
+   "title": "Unter dem Boden eines Theaters in Sydney liegt ein Eisbärenbecken",
+   "text": "Unter dem Capitol Theatre in Sydney mit seinen rund 2000 Plätzen befindet sich noch immer ein rundes Betonbecken, 12 Meter breit und 3,6 Meter tief. Es stammt von 1916, als die alten Belmore Markets zum Hippodrom für den Zirkus der Gebrüder Wirth wurden, und Robben und Eisbären traten darin auf. Eine Plattform stieg vom Grund auf, deckte das Wasser ab und diente als Manege. Nach etwa zehn Jahren rentierte der Zirkus nicht mehr. Ein Teil der Tiertunnel ist heute in die Garderoben und Technikräume eingebaut.",
+   "links.0.title": "Die verborgene Geschichte von Australiens letzten denkmalgeschützten Kinos und Theatern",
+   "links.1.title": "Unsere Geschichte",
+   "place.label": "Capitol Theatre, Sydney"
   }
  }
 }
