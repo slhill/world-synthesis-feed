@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-02",
-  "updated": "2027-01-02T06:29:00Z"
+  "updated": "2027-01-02T07:07:00Z"
  },
  "stories": [
   {
@@ -334,17 +334,18 @@
    "score": 25,
    "kicker": "South Asia · Kashmir",
    "status": "Developing",
-   "title": "Snow cuts off villages on both sides of Kashmir as more storms loom",
-   "whats_new": "On Friday 1 January the Karakoram Highway was blocked again and at least ten villages in Pakistan's Astore district were cut off, as India's air force flew 81 people out of Gurez.",
+   "title": "Gurez avalanches kill 73 in Indian Kashmir as snow cuts off villages on both sides of the line",
+   "whats_new": "On Friday 1 January J&K police put the Gurez toll at 73 bodies recovered across six villages, with 10 missing, after 13 more bodies were found in Abdulhan.",
    "facts": [
-    "In Indian-administered Kashmir, rescuers had recovered 41 bodies by Friday 1 January from GG Sheikh, the Gurez village buried by an avalanche last week, and about 13 people were thought still trapped under snow up to 14 feet deep; federal minister Jitendra Singh said the toll had passed 65. The air force flew 81 people out of Gurez and lifted seven injured, a child among them, to Srinagar.",
+    "Avalanches since 25 December have killed 73 people in six villages of Gurez, in Indian-administered Kashmir, J&K police said on Friday 1 January; 10 people are still missing, eight of them in GG Sheikh. GG Sheikh, where 47 to 48 bodies have been recovered, was hit hardest, and locals prepared two mass graves. In Abdulhan, a hamlet near the Line of Control cut off since 25 December, porters found 13 dead. Bodies were also recovered from Angaikot, Badogam and Mazgund.",
+    "The air force and army have flown civilians out of the valley, 120 of them on Friday (70 from Gurez, 41 from Niru and 9 from GG Sheikh); searches were suspended for the day. Chief Minister Omar Abdullah said the government was hiding nothing and only one village had been out of reach.",
     "Across the Line of Control, in Pakistan's Gilgit-Baltistan, avalanches blocked the Karakoram Highway again on Friday, stranding families in freezing cold. Astore district has up to ten feet of snow and at least ten villages cut off, short of food, firewood and power; phones and flights are down. More snow is forecast until 6 January."
    ],
    "marks": [
     {
-     "kind": "disputed",
-     "words": "the toll had passed 65",
-     "note": "Rescuers count 41 bodies recovered and about 13 people still trapped; no independent count of the village toll exists."
+     "kind": "unknown",
+     "words": "10 people are still missing",
+     "note": "Police list the missing by village, but counts changed as cut-off hamlets were reached and the date of the Abdulhan avalanche is unconfirmed."
     }
    ],
    "views": [
@@ -371,18 +372,28 @@
      ]
     },
     {
-     "who": "India's government (minister Jitendra Singh, via Reuters):",
-     "view": "puts the Gurez toll above 65, well beyond the rescuers' count, as news of the slide arrived three days late when survivors reached a phone signal.",
+     "who": "J&K government (Chief Minister Omar Abdullah, via The Tribune):",
+     "view": "says it is hiding no figures and only one village remained unreached, while rescuers say more people are trapped.",
      "links": [
       {
-       "outlet": "Kathmandu Post (Reuters)",
-       "url": "https://kathmandupost.com/world/2027/01/01/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site",
-       "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site"
+       "outlet": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/india/13-found-dead-in-another-remote-village-as-twin-gurez-avalanche-toll-climbs-to-61/",
+       "title": "13 found dead in another remote village as twin Gurez avalanche toll climbs to 61"
       }
      ]
     }
    ],
    "links": [
+    {
+     "outlet": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/j-k/multiple-avalanches-hit-gurez-13-killed-in-fresh-incident-73-bodies-recovered-so-far-10-missing/",
+     "title": "Multiple avalanches in Gurez: 13 killed in fresh incident, 73 bodies recovered so far, 10 missing"
+    },
+    {
+     "outlet": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/india/13-found-dead-in-another-remote-village-as-twin-gurez-avalanche-toll-climbs-to-61/",
+     "title": "13 found dead in another remote village as twin Gurez avalanche toll climbs to 61"
+    },
     {
      "outlet": "Dawn",
      "url": "https://dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
@@ -418,8 +429,12 @@
    },
    "stats": [
     {
-     "value": "41",
-     "label": "bodies recovered in Gurez by Friday"
+     "value": "73",
+     "label": "bodies recovered in six Gurez villages by Friday"
+    },
+    {
+     "value": "10",
+     "label": "people still missing"
     },
     {
      "value": "10 ft",
@@ -432,8 +447,12 @@
     "credit": "Obaid Hassan Qureshi / Wikimedia Commons, CC BY-SA 4.0"
    },
    "published": "2026-12-27T05:45:00Z",
-   "updated": "2027-01-02T06:29:00Z",
+   "updated": "2027-01-02T07:07:00Z",
    "updates": [
+    {
+     "time": "2027-01-02T06:29:00Z",
+     "text": "On Friday 1 January the Karakoram Highway was blocked again and at least ten villages in Pakistan's Astore district were cut off, as India's air force flew 81 people out of Gurez."
+    },
     {
      "time": "2027-01-01T14:08:00Z",
      "text": "On Friday 1 January, Army rescue teams reached GG Sheikh on foot and raised the recovered toll to at least 41, with about 22 still missing."
