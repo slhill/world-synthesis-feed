@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-01",
-  "updated": "2027-01-02T00:07:00Z"
+  "updated": "2027-01-02T01:08:00Z"
  },
  "stories": [
   {
@@ -201,12 +201,12 @@
    "region": "mena",
    "score": 31,
    "kicker": "Middle East · US and Iran",
-   "status": "Developing",
-   "title": "Blasts hit Tehran, Mashhad and other Iranian cities in apparent resumption of US-Israeli strikes",
-   "dek": "Iranian state media report explosions in at least six cities; no US or Israeli official has confirmed, and no casualty figures are out.",
+   "status": "Day 1",
+   "title": "Trump confirms US-Israeli strikes on Iran; Tehran fires missiles at Israel",
+   "dek": "Explosions hit Tehran, Mashhad and other cities; Iran launched missiles at Israel and, state-linked outlets say, at US bases in the Gulf. No casualty figures are out.",
    "facts": [
-    "Explosions were reported in the early hours of Saturday 2 January in Tehran, Mashhad, Isfahan, Karaj, Sanandaj and other Iranian cities, according to Iranian state television, which also said air defences were active over the capital. Axios, citing unnamed officials, reported that the US and Israel had launched new strikes; neither government had confirmed on the record, and no casualty figures had been released. Sirens sounded across Israel and residents were told by text to prepare for possible missile fire. Britain said it had temporarily withdrawn staff from Iran.",
-    "Axios and Israeli media reported that the Mashhad strike was an attempt to kill Iran's supreme leader, Mojtaba Khamenei; this is unconfirmed. Security official Mohsen Rezaei warned of new offensive capabilities if Iran were attacked again, and the Red Crescent put rescue teams on full alert. The strikes came a day after President Donald Trump said nothing was imminent, and while Iran says nine tankers have hit mines near Hormuz, which no shipowner or monitor has confirmed."
+    "President Donald Trump confirmed on Truth Social in the early hours of Saturday 2 January that the US and Israel had hit Iran with a \"missile, aerial and drone attack\", after explosions were reported in Tehran, Mashhad, Isfahan, Karaj, Sanandaj and other cities. He warned that if Iran attacks regional energy or its own infrastructure it would be \"obliterated\". The Israeli military said Iran then launched missiles at Israel; sirens sounded, Israel closed its airspace and banned gatherings. Russia's TASS, citing Iranian television, says Iran also fired at US bases in the Gulf, which no government has confirmed. No casualty figures had been released, Iran closed its airspace and Britain temporarily withdrew embassy staff.",
+    "Axios and Israeli media reported that the Mashhad strike was an attempt to kill Iran's supreme leader, Mojtaba Khamenei; this is unconfirmed. The attack came a day after Trump said nothing was imminent, and the US Congress was briefed beforehand, says the New York Times. Hakeem Jeffries, the incoming House speaker, promised binding legislation to end the attacks early next week, and Downing Street says Burnham urged Trump in a call to consider alternatives. Iran says nine tankers have hit mines near Hormuz, which no shipowner or monitor has confirmed."
    ],
    "marks": [
     {
@@ -284,6 +284,11 @@
    ],
    "links": [
     {
+     "outlet": "The Irish Times",
+     "url": "https://www.irishtimes.com/world/middle-east/2027/01/01/trump-says-us-has-hit-iran-with-a-missile-aerial-and-drone-attack/",
+     "title": "Trump says US has hit Iran with a missile, aerial and drone attack"
+    },
+    {
      "outlet": "Global News (Reuters)",
      "url": "https://globalnews.ca/news/12212304/iran-strikes-resume-us/",
      "title": "Iran's capital hit in apparent resumption of U.S. strikes"
@@ -332,10 +337,14 @@
      "Iraq"
     ]
    },
-   "whats_new": "Early on Saturday 2 January, Iranian state media reported explosions in Tehran, Mashhad and other cities, and Axios said the US and Israel had launched new strikes, which no government had confirmed.",
+   "whats_new": "Early on Saturday 2 January, Trump confirmed that the US and Israel had struck Iran, and Iran fired missiles at Israel.",
    "published": "2026-12-31T01:09:00Z",
-   "updated": "2027-01-02T00:07:00Z",
+   "updated": "2027-01-02T01:07:00Z",
    "updates": [
+    {
+     "time": "2027-01-02T00:07:00Z",
+     "text": "Early on Saturday 2 January, Iranian state media reported explosions in Tehran, Mashhad and other cities, and Axios said the US and Israel had launched new strikes, which no government had confirmed."
+    },
     {
      "time": "2027-01-01T10:07:00Z",
      "text": "On Thursday 31 December Trump said no strike on Iran was imminent, Iran said it was ready for war and now counts nine tankers hit, and five regional foreign ministers were said to be due in Tehran on Sunday."
@@ -1887,38 +1896,6 @@
      "Philippines"
     ]
    }
-  },
-  {
-   "id": "agoa-south-africa-rwanda-exit-1-january",
-   "region": "africa",
-   "where": "South Africa · Rwanda",
-   "title": "South Africa and Rwanda lose US duty-free trade access on 1 January",
-   "text": "The US ends both countries' place in the African Growth and Opportunity Act from 1 January 2027, a step announced on 2 November. South Africa sent about $1.7 billion of goods under it in 2025, including car parts, citrus and wine, roughly a tenth of its exports to the US; Pretoria says it will back affected sectors and look for other markets, and Washington cites rights and foreign-policy grounds that South Africa rejects.",
-   "field": "Trade",
-   "links": [
-    {
-     "outlet": "USTR (US government)",
-     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-issues-statement-president-trumps-intent-terminate-rwanda-and-south-africa-agoa",
-     "title": "Ambassador Greer issues statement on terminating Rwanda and South Africa from AGOA"
-    },
-    {
-     "outlet": "Nation (Kenya)",
-     "url": "https://nation.africa/kenya/news/africa/us-pulls-plug-on-south-africa-and-rwanda-under-agoa-5647128",
-     "title": "US pulls plug on South Africa and Rwanda under AGOA"
-    }
-   ],
-   "place": {
-    "lon": 25,
-    "lat": -15,
-    "label": "South Africa and Rwanda",
-    "span": 40,
-    "highlight": [
-     "South Africa",
-     "Rwanda"
-    ]
-   },
-   "published": "2026-12-31T12:13:00Z",
-   "updated": "2026-12-31T12:13:00Z"
   },
   {
    "id": "trump-canada-auto-tariff-35-percent",
@@ -3486,30 +3463,20 @@
    "id": "de-la-espriella-new-year-guajira-bombing",
    "region": "americas",
    "where": "La Guajira",
-   "title": "Colombia's New Year bombing in La Guajira kills at least 29, the president says",
-   "text": "President Abelardo de la Espriella said a preliminary count showed at least 29 dead in the air-force bombing of 1 January, which he says hit the Conquistadores de la Sierra Nevada (Los Pachenca), a group of about 850 members; the New York Times reports 31. Authorities are checking whether its leader was among the dead, and no breakdown of the victims has been released.",
+   "title": "Colombia's New Year bombing in La Guajira kills 31 and two are captured, the president says",
+   "text": "President Abelardo de la Espriella said a later, still preliminary count showed 31 members of the Conquistadores de la Sierra Nevada dead and two captured in the air-force bombing of 1 January, with 22 long guns seized. No names or breakdown of the dead have been released, and the president did not address civilian deaths.",
    "links": [
+    {
+     "outlet": "Semana",
+     "url": "https://www.semana.com/nacion/articulo/de-la-espriella-entrega-nuevo-balance-de-bombardeo-a-conquistadores-de-la-sierra-31-muertos-y-2-capturados/202715/",
+     "title": "De La Espriella gives new toll for bombing of Conquistadores de la Sierra: 31 dead, 2 captured",
+     "lang": "Spanish"
+    },
     {
      "outlet": "Infobae",
      "url": "https://www.infobae.com/colombia/2027/01/01/abelardo-de-la-espriella-autorizo-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-operacion-se-realizo-en-ano-nuevo/",
      "title": "De la Espriella authorised a bombing of narcoterrorist targets in La Guajira",
      "lang": "Spanish"
-    },
-    {
-     "outlet": "El Tiempo",
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/abelardo-de-la-espriella-anuncio-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-esto-se-sabe-de-la-operacion-3613099",
-     "title": "President announces bombing of narcoterrorist targets in La Guajira",
-     "lang": "Spanish"
-    },
-    {
-     "outlet": "New York Times",
-     "url": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
-     "title": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries"
-    },
-    {
-     "outlet": "Political.org",
-     "url": "https://political.org/2027/01/01/colombia-airstrike-kills-at-least-29-members-of-armed-group-president-says/",
-     "title": "Colombia airstrike kills at least 29 members of armed group, president says"
     }
    ],
    "place": {
@@ -3522,7 +3489,7 @@
     ]
    },
    "published": "2027-01-01T11:08:00Z",
-   "updated": "2027-01-02T00:07:00Z"
+   "updated": "2027-01-02T01:07:00Z"
   },
   {
    "id": "cepeda-national-strike-call-de-la-espriella",
