@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-02",
-  "updated": "2027-01-02T15:10:00Z"
+  "updated": "2027-01-02T16:07:00Z"
  },
  "stories": [
   {
@@ -4018,6 +4018,41 @@
    },
    "published": "2027-01-02T15:08:00Z",
    "updated": "2027-01-02T15:08:00Z"
+  },
+  {
+   "id": "dudinka-arctic-city-heating-outage",
+   "where": "Russia",
+   "region": "europe",
+   "countries": [
+    "Russia"
+   ],
+   "title": "Russian Arctic city of Dudinka is still short of heat two weeks after its network failed",
+   "text": "About 19,000 people in 126 homes lost heat and power on the night of 21–22 December at around −24°C; an emergency was declared and police opened a negligence case. On 31 December the governor said seven homes were still without heating, and the region is moving the utility networks under Nornickel's management.",
+   "links": [
+    {
+     "outlet": "The Moscow Times",
+     "url": "https://ru.themoscowtimes.com/2026/12/29/krasnoyarskie-vlasti-pereporuchili-vosstanovlenie-infrastruktury-v-a815206",
+     "lang": "Russian",
+     "title": "Krasnoyarsk authorities hand restoration of Dudinka's infrastructure to another operator"
+    },
+    {
+     "outlet": "News.ru",
+     "url": "https://news.ru/regions/poyavilas-novaya-informaciya-o-kommunalnoj-avarii-v-dudinke",
+     "lang": "Russian",
+     "title": "New information on the utility accident in Dudinka"
+    }
+   ],
+   "place": {
+    "lon": 86.18,
+    "lat": 69.4,
+    "label": "Dudinka",
+    "span": 14,
+    "highlight": [
+     "Russia"
+    ]
+   },
+   "published": "2027-01-02T16:07:00Z",
+   "updated": "2027-01-02T16:07:00Z"
   }
  ],
  "swiss": [
