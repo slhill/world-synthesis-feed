@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-02",
-  "updated": "2027-01-02T16:07:00Z"
+  "updated": "2027-01-02T17:07:00Z"
  },
  "stories": [
   {
@@ -1042,6 +1042,124 @@
    ]
   },
   {
+   "id": "sudan-ethiopia-rsf-gallabat-border-accusations",
+   "region": "africa",
+   "score": 22,
+   "kicker": "Africa · Sudan war",
+   "status": "Developing",
+   "title": "Sudan's army says RSF attacks came from Ethiopia; Addis Ababa denies it",
+   "whats_new": "On Thursday 31 December army chief Abdel Fattah al-Burhan said attacks on Kurmuk, Qeisan and Gallabat were launched from inside Ethiopia and that Sudan holds evidence.",
+   "facts": [
+    "Sudan's army says the Rapid Support Forces (RSF) attacked the border town of Gallabat, in Gedaref state, on 25–26 December from Ethiopian territory, after fighters were flown in from Darfur and eastern Libya. On Thursday 31 December army chief Abdel Fattah al-Burhan repeated that attacks on Kurmuk, Qeisan and Gallabat were launched from inside Ethiopia and said Sudan has evidence. He urged Ethiopia to stop backing what he called \"terrorist militias\".",
+    "Ethiopia's foreign ministry rejects blaming the Ethiopian state. An adviser to the prime minister, Getachew Reda, said the RSF has crossed the porous border before and that Ethiopia told it to leave. Khartoum has shut the Gallabat–Metema crossing, recalled its ambassador and asked the UN Security Council and the African Union to act. An RSF drone attack killed three people in Gallabat on Tuesday 29 December, and the UN migration agency counted at least 3,550 people newly displaced in two days. The claims could not be independently verified."
+   ],
+   "marks": [
+    {
+     "kind": "disputed",
+     "words": "launched from inside Ethiopia",
+     "note": "Sudan's army says it has evidence; Ethiopia denies any role. Neither side's evidence could be checked independently."
+    }
+   ],
+   "views": [
+    {
+     "who": "Sudan's army and government (Khartoum):",
+     "view": "calls Ethiopia an \"aggressor state\" and says it saw about 80 vehicles and fuel tankers massed at Metema before the attack.",
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
+       "title": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?"
+      }
+     ]
+    },
+    {
+     "who": "Ethiopian government:",
+     "view": "rejects the accusation and says Sudan's army itself backs the Tigrayan TPLF, an accusation Khartoum has denied.",
+     "links": [
+      {
+       "outlet": "The EastAfrican",
+       "url": "https://theeastafrican.co.ke/tea/news/eastern-africa/ethiopia-sudan-junta-bicker-again-over-rsf-support-claims--5587730",
+       "title": "Ethiopia, Sudan Junta bicker again over RSF support claims"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
+     "title": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?"
+    },
+    {
+     "outlet": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/323000",
+     "title": "Friday, January 1, 2027"
+    },
+    {
+     "outlet": "The EastAfrican",
+     "url": "https://theeastafrican.co.ke/tea/news/eastern-africa/ethiopia-sudan-junta-bicker-again-over-rsf-support-claims--5587730",
+     "title": "Ethiopia, Sudan Junta bicker again over RSF support claims"
+    }
+   ],
+   "place": {
+    "lon": 36.15,
+    "lat": 12.97,
+    "label": "Gallabat",
+    "span": 14,
+    "highlight": [
+     "Sudan"
+    ],
+    "secondary": [
+     "Ethiopia"
+    ]
+   },
+   "contrast": [
+    {
+     "who": "Sudan's army",
+     "says": "RSF attacked from Ethiopian soil and Sudan has evidence"
+    },
+    {
+     "who": "Ethiopia",
+     "says": "Rejects the charge and accuses Sudan's army of backing the TPLF"
+    }
+   ],
+   "published": "2027-01-02T17:07:00Z",
+   "updated": "2027-01-02T17:07:00Z"
+  },
+  {
+   "id": "anjouan-farmer-trees-hold-soil",
+   "kind": "life",
+   "region": "africa",
+   "kicker": "Indian Ocean · Comoros",
+   "title": "The farmer whose trees gave him more land",
+   "facts": [
+    "On a steep slope at Ngandzale, on the Comorian island of Anjouan, Ahmed Attoumane grows papaya among the forest trees he planted.",
+    "Rain used to wash his soil away. Now the roots hold it, and he can grow crops he never expected to. Fallen leaves feed the ground and his animals. Earlier projects paid people to plant on land others farmed, and many trees were uprooted or neglected. The Comorian group Dahari lets farmers choose, from about 112 species. It says over 6,000 of them have planted 388,333 trees, and that about 80% of those planted in 2025 survived, Mongabay reports. Anjouan had 49 permanent rivers in the 1950s and about ten by the 2010s; the environment minister says trees alone will not restore them. Attoumane cites a proverb: whoever plants a tree before dying \"has not lived in vain\"."
+   ],
+   "links": [
+    {
+     "outlet": "Mongabay",
+     "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+     "title": "In the Comoros, reforestation takes root when farmers pick the trees"
+    }
+   ],
+   "place": {
+    "lon": 44.43,
+    "lat": -12.22,
+    "label": "Anjouan",
+    "span": 9,
+    "highlight": [
+     "Comoros"
+    ],
+    "secondary": [
+     "Madagascar",
+     "Mozambique"
+    ]
+   },
+   "published": "2027-01-02T03:25:00Z",
+   "updated": "2027-01-02T03:25:00Z"
+  },
+  {
    "id": "minimum-wages-rise-1-january-2027",
    "region": "world",
    "score": 27,
@@ -1156,39 +1274,6 @@
    },
    "published": "2027-01-01T06:00:00Z",
    "updated": "2027-01-01T06:00:00Z"
-  },
-  {
-   "id": "anjouan-farmer-trees-hold-soil",
-   "kind": "life",
-   "region": "africa",
-   "kicker": "Indian Ocean · Comoros",
-   "title": "The farmer whose trees gave him more land",
-   "facts": [
-    "On a steep slope at Ngandzale, on the Comorian island of Anjouan, Ahmed Attoumane grows papaya among the forest trees he planted.",
-    "Rain used to wash his soil away. Now the roots hold it, and he can grow crops he never expected to. Fallen leaves feed the ground and his animals. Earlier projects paid people to plant on land others farmed, and many trees were uprooted or neglected. The Comorian group Dahari lets farmers choose, from about 112 species. It says over 6,000 of them have planted 388,333 trees, and that about 80% of those planted in 2025 survived, Mongabay reports. Anjouan had 49 permanent rivers in the 1950s and about ten by the 2010s; the environment minister says trees alone will not restore them. Attoumane cites a proverb: whoever plants a tree before dying \"has not lived in vain\"."
-   ],
-   "links": [
-    {
-     "outlet": "Mongabay",
-     "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
-     "title": "In the Comoros, reforestation takes root when farmers pick the trees"
-    }
-   ],
-   "place": {
-    "lon": 44.43,
-    "lat": -12.22,
-    "label": "Anjouan",
-    "span": 9,
-    "highlight": [
-     "Comoros"
-    ],
-    "secondary": [
-     "Madagascar",
-     "Mozambique"
-    ]
-   },
-   "published": "2027-01-02T03:25:00Z",
-   "updated": "2027-01-02T03:25:00Z"
   },
   {
    "id": "yemen-saudi-strikes-ras-isa-houthi-taiz-siege",
@@ -1306,6 +1391,54 @@
      "text": "On Tuesday 29 December air strikes were again reported on Ras Isa, days after Saudi-led strikes hit more tankers and the Houthis fired missiles at Taiz."
     }
    ]
+  },
+  {
+   "id": "yaounde-stadium-flowers-barred-bodies-sealed",
+   "kind": "followup",
+   "followup_of": "yaounde-tiakola-concert-crush-nine-dead",
+   "region": "africa",
+   "kicker": "Africa · Cameroon",
+   "title": "Flowers are barred at the Yaoundé stadium where 21 died",
+   "facts": [
+    "Since Thursday 31 December soldiers have turned away people bringing flowers and candles to the Ngoa-Ekellé military stadium in Yaoundé.",
+    "Twenty-one people, most of them young women, died there on 26 December in a crush before a concert by the rapper Tiakola. A woman with a wreath was told the site was no cemetery, Camer.be reports; no official explanation has been published. Citing RFI, it says the bodies remain under seal and several families have yet to bury their dead. Organisers were detained; the chief organiser has been released. The human rights commission wants the inquiry to cover tickets, permits and public services too."
+   ],
+   "links": [
+    {
+     "outlet": "Camer.be",
+     "url": "https://www.camer.be/index.php/actualites/societe/cameroun-recueillement-interdit-a-yaounde-les-familles-de-victimes-privees-de-deuil",
+     "lang": "French",
+     "title": "Mourning barred in Yaoundé: victims' families deprived of their grief"
+    },
+    {
+     "outlet": "Voici (via Head Topics)",
+     "url": "https://fr.headtopics.com/news/yaounde-la-commission-des-droits-de-l-homme-veut-une-91156177",
+     "lang": "French",
+     "title": "Yaoundé: the human rights commission wants a wider inquiry after the Tiakola concert"
+    },
+    {
+     "outlet": "TV5MONDE (via Yahoo)",
+     "url": "https://fr.news.yahoo.com/cameroun-apr%C3%A8s-trag%C3%A9die-concert-tiakola-180817336.html",
+     "lang": "French",
+     "title": "After the Tiakola concert tragedy, families wait for the bodies of their relatives"
+    }
+   ],
+   "place": {
+    "lon": 11.5,
+    "lat": 3.87,
+    "label": "Yaoundé",
+    "span": 8,
+    "highlight": [
+     "Cameroon"
+    ],
+    "secondary": [
+     "Nigeria",
+     "Gabon"
+    ]
+   },
+   "no_photo": "People were killed and no free photo of the stadium exists.",
+   "published": "2027-01-02T03:25:00Z",
+   "updated": "2027-01-02T03:25:00Z"
   },
   {
    "id": "ukraine-new-year-truce-kyiv-power",
@@ -1452,54 +1585,6 @@
     }
    ],
    "whats_new": "On Saturday 2 January, Kyiv put the civilian toll from Russian truce violations at 16 dead and 44 wounded, and a third truce was planned for 6 to 8 January."
-  },
-  {
-   "id": "yaounde-stadium-flowers-barred-bodies-sealed",
-   "kind": "followup",
-   "followup_of": "yaounde-tiakola-concert-crush-nine-dead",
-   "region": "africa",
-   "kicker": "Africa · Cameroon",
-   "title": "Flowers are barred at the Yaoundé stadium where 21 died",
-   "facts": [
-    "Since Thursday 31 December soldiers have turned away people bringing flowers and candles to the Ngoa-Ekellé military stadium in Yaoundé.",
-    "Twenty-one people, most of them young women, died there on 26 December in a crush before a concert by the rapper Tiakola. A woman with a wreath was told the site was no cemetery, Camer.be reports; no official explanation has been published. Citing RFI, it says the bodies remain under seal and several families have yet to bury their dead. Organisers were detained; the chief organiser has been released. The human rights commission wants the inquiry to cover tickets, permits and public services too."
-   ],
-   "links": [
-    {
-     "outlet": "Camer.be",
-     "url": "https://www.camer.be/index.php/actualites/societe/cameroun-recueillement-interdit-a-yaounde-les-familles-de-victimes-privees-de-deuil",
-     "lang": "French",
-     "title": "Mourning barred in Yaoundé: victims' families deprived of their grief"
-    },
-    {
-     "outlet": "Voici (via Head Topics)",
-     "url": "https://fr.headtopics.com/news/yaounde-la-commission-des-droits-de-l-homme-veut-une-91156177",
-     "lang": "French",
-     "title": "Yaoundé: the human rights commission wants a wider inquiry after the Tiakola concert"
-    },
-    {
-     "outlet": "TV5MONDE (via Yahoo)",
-     "url": "https://fr.news.yahoo.com/cameroun-apr%C3%A8s-trag%C3%A9die-concert-tiakola-180817336.html",
-     "lang": "French",
-     "title": "After the Tiakola concert tragedy, families wait for the bodies of their relatives"
-    }
-   ],
-   "place": {
-    "lon": 11.5,
-    "lat": 3.87,
-    "label": "Yaoundé",
-    "span": 8,
-    "highlight": [
-     "Cameroon"
-    ],
-    "secondary": [
-     "Nigeria",
-     "Gabon"
-    ]
-   },
-   "no_photo": "People were killed and no free photo of the stadium exists.",
-   "published": "2027-01-02T03:25:00Z",
-   "updated": "2027-01-02T03:25:00Z"
   },
   {
    "id": "peru-san-gaban-mudslide-el-nino-andes",
