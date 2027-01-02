@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T06:00:49Z",
+ "updated": "2027-01-02T06:27:34Z",
  "editions": [
+  {
+   "date": "2027-01-02",
+   "date_long": "Saturday 2 January 2027",
+   "headlines": [
+    "US and Israel resume bombing Iran; Tehran says Jalili is among the dead",
+    "Ecuador orders 157,000 people out of El Niño danger zones",
+    "Snow cuts off villages on both sides of Kashmir"
+   ],
+   "json": "2027-01-02/briefing.json",
+   "pdf": "2027-01-02/World Synthesis 2027-01-02.pdf"
+  },
   {
    "date": "2027-01-01",
    "date_long": "Friday 1 January 2027",
@@ -236,12 +247,12 @@
  ],
  "live": {
   "json": "live/briefing.json",
-  "updated": "2027-01-02T06:07:00Z",
-  "stories": 16,
+  "updated": "2027-01-02T06:29:00Z",
+  "stories": 18,
   "headlines": [
-   "Avalanche buries a Kashmir border village, leaving at least 41 dead and 22 missing",
-   "Iran says ex-nuclear negotiator Jalili and his family died as US-Israeli strikes hit Iran; Tehran fires on Israel",
-   "Kabila reviews new rebel officers as Congo's month-long aid pause begins"
+   "US and Israel resume bombing Iran; Tehran says ex-negotiator Jalili is dead",
+   "Ecuador orders 157,000 people out of El Niño danger zones as deaths reach 111",
+   "Snow cuts off villages on both sides of Kashmir as more storms loom"
   ]
  }
 }

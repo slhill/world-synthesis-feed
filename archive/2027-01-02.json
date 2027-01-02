@@ -209,6 +209,141 @@
    },
    "published": "2026-12-31T03:26:00Z",
    "updated": "2026-12-31T05:45:00Z"
+  },
+  {
+   "id": "pakistan-deadliest-year-crss-3801",
+   "region": "asia",
+   "score": 25,
+   "kicker": "South Asia · Pakistan",
+   "status": "Developing",
+   "title": "Pakistan's army says 18 soldiers died in one attack near the Afghan border, in its deadliest year in a decade",
+   "facts": [
+    "Pakistan's army says militants attacked a security post in the Ani area north of Noshki, Balochistan, near the Afghan border, on Thursday 31 December, using armed quadcopters and gunfire, and that 18 soldiers died. The army's media wing says 23 militants were killed there, 13 of them by reinforcements, and that clearance operations continue. No group had claimed the attack in the reports we read, and the army's figures could not be independently checked. Separately, it says 72 hours of operations in North Waziristan, Bannu, Khyber and South Waziristan killed 22 militants, including a commander with a 4 million rupee bounty, and five soldiers died in South Waziristan.",
+    "The day follows a bleak tally: militant violence killed 3,801 people in Pakistan in 2026, 11% more than in 2025 and the most since 2015, the Islamabad think tank CRSS said on 29 December; it is the sixth year in a row that the toll has risen, and 2,364 of the dead were militants. Deaths in Balochistan doubled to 1,926, while Khyber Pakhtunkhwa's fell by a quarter. Islamabad again demanded \"verifiable\" Taliban action against the TTP and Baloch separatists; Kabul's foreign minister called the demands impossible but says talks go on."
+   ],
+   "contrast": [
+    {
+     "who": "Pakistan's government",
+     "says": "Militants who kill Pakistanis are sheltered in Afghanistan; Kabul must act"
+    },
+    {
+     "who": "Afghanistan's Taliban",
+     "says": "Islamabad's demands are impossible to carry out; talks should go on"
+    }
+   ],
+   "views": [
+    {
+     "who": "Pakistani press (Express Tribune):",
+     "view": "the CRSS figures show Balochistan, not the north-west, is now the centre of the conflict.",
+     "links": [
+      {
+       "outlet": "Express Tribune",
+       "url": "https://tribune.com.pk/story/2648010/pakistan-records-3801-fatalities-in-deadliest-year-since-2015-report",
+       "title": "Pakistan records 3,801 fatalities in deadliest year since 2015"
+      }
+     ]
+    },
+    {
+     "who": "Afghan exile press (Kabul Now):",
+     "view": "ties the surge to the collapse of relations with Kabul and border closures now over a year old.",
+     "links": [
+      {
+       "outlet": "Kabul Now",
+       "url": "https://kabulnow.com/2026/12/pakistan-records-deadliest-year-in-a-decade-as-militant-attacks-surge-report-says/",
+       "title": "Pakistan records deadliest year in a decade as militant attacks surge"
+      }
+     ]
+    },
+    {
+     "who": "Taliban government (via Amu TV):",
+     "view": "Muttaqi says Pakistan's conditions are unacceptable; the UN says Pakistani strikes in Paktika killed at least eight civilians.",
+     "links": [
+      {
+       "outlet": "Amu TV",
+       "url": "https://amu.tv/260032/",
+       "title": "Taliban reject Pakistan's demands"
+      },
+      {
+       "outlet": "Amu TV",
+       "url": "https://amu.tv/259820/",
+       "title": "Paktika air strikes"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+     "title": "18 soldiers martyred in Noshki attack, 5 in KP operations; 45 terrorists killed: ISPR"
+    },
+    {
+     "outlet": "Aaj News",
+     "url": "https://english.aaj.tv/news/330487176/23-militants-killed-18-soldiers-martyred-in-noshki-operations",
+     "title": "23 militants killed, 18 soldiers martyred in Noshki operations"
+    },
+    {
+     "outlet": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2648010/pakistan-records-3801-fatalities-in-deadliest-year-since-2015-report",
+     "title": "Pakistan records 3,801 fatalities in deadliest year since 2015"
+    },
+    {
+     "outlet": "Kabul Now",
+     "url": "https://kabulnow.com/2026/12/pakistan-records-deadliest-year-in-a-decade-as-militant-attacks-surge-report-says/",
+     "title": "Pakistan records deadliest year in a decade"
+    },
+    {
+     "outlet": "Amu TV",
+     "url": "https://amu.tv/260032/",
+     "title": "Taliban reject Pakistan's demands"
+    }
+   ],
+   "place": {
+    "lon": 66.0,
+    "lat": 29.55,
+    "label": "Noshki, Balochistan",
+    "span": 14,
+    "highlight": [
+     "Pakistan"
+    ],
+    "secondary": [
+     "Afghanistan"
+    ],
+    "extra": [
+     {
+      "lon": 73.05,
+      "lat": 33.69,
+      "label": "Islamabad"
+     }
+    ]
+   },
+   "chart": {
+    "title": "Deaths by province",
+    "bars": [
+     {
+      "label": "Balochistan 2026",
+      "value": 1926,
+      "highlight": true
+     },
+     {
+      "label": "Balochistan 2025",
+      "value": 956
+     },
+     {
+      "label": "Khyber P. 2026",
+      "value": 1733,
+      "highlight": true
+     },
+     {
+      "label": "Khyber P. 2025",
+      "value": 2331
+     }
+    ],
+    "source": "Source: CRSS annual security report, via Express Tribune"
+   },
+   "published": "2026-12-30T06:05:00Z",
+   "updated": "2026-12-31T18:07:00Z",
+   "whats_new": "On Thursday 31 December, Pakistan's army said 18 soldiers were killed in an attack on a post near Noshki, Balochistan, and 45 militants died in operations in two provinces."
   }
  ],
  "missing": []
