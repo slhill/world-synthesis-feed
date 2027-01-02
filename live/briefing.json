@@ -5,7 +5,7 @@
   "date_long": "Live",
   "edition_label": "Live",
   "paper": "2027-01-02",
-  "updated": "2027-01-02T13:07:00Z"
+  "updated": "2027-01-02T14:07:00Z"
  },
  "stories": [
   {
@@ -2790,6 +2790,39 @@
   }
  ],
  "roundup": [
+  {
+   "id": "iraq-strikes-karbala-pmf-dead",
+   "region": "mena",
+   "where": "Iraq",
+   "title": "Strikes across Iraq kill dozens, and a Shia hall in Karbala is destroyed",
+   "text": "Iraqi authorities say strikes on Saturday 2 January killed at least 28 people and wounded about 120, while Iran International's count is 42 dead and 165 wounded; the counts are not reconciled. The Popular Mobilisation Forces reported hits on eight of its sites, and residents say the destroyed religious centre in Karbala province stood among homes. Baghdad condemned the attacks as a violation of sovereignty without saying who carried them out; the PMF blames the US-Israeli offensive on Iran.",
+   "countries": [
+    "Iraq"
+   ],
+   "links": [
+    {
+     "outlet": "Iran International",
+     "url": "https://www.iranintl.com/en/202701026091",
+     "title": "Strikes kill dozens in Iraq as Lebanon fears being dragged into Iran war"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/video/2027/01/02/iraq-counts-dead-and-wounded-as-us-israeli-strikes-hit-karbala-religious-sites",
+     "title": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites"
+    }
+   ],
+   "place": {
+    "lon": 44.03,
+    "lat": 32.62,
+    "label": "Karbala",
+    "span": 9,
+    "highlight": [
+     "Iraq"
+    ]
+   },
+   "published": "2027-01-02T14:07:00Z",
+   "updated": "2027-01-02T14:07:00Z"
+  },
   {
    "id": "mexico-anti-extortion-financial-intelligence",
    "region": "americas",
